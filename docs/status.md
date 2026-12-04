@@ -22,7 +22,7 @@ Step 3: strip it down. First a list of what goes and what stays, for Rafael's ap
 ## Open
 
 - Test baseline (first GitHub Actions run, 3 Dec 2026): 145 of 158 tests pass. The 13 failures are Lexicommons' own state, not caused by us:
-  - 9 need data Lexicommons never published (a Dutch word-frequency list, a Dutch recordings list): `test-study`, `test-plan-speed`, `test-first-words`, `test-word-index`, `test-fill-speed`, `test-match-pairs`, `test-new-ideas`, `test-ai-pack-path`, `test-library-recordings`. `test-study` and `test-plan-speed` test the learning engine itself, so step 3 gives them our own test data (a small test language) instead.
+  - 9 need an argument the test run doesn't pass yet (8 the Dutch word list in `library/lists/`, with which they pass; 1 a recordings list): `test-study`, `test-plan-speed`, `test-first-words`, `test-word-index`, `test-fill-speed`, `test-match-pairs`, `test-new-ideas`, `test-ai-pack-path`, `test-library-recordings`. Step 3 gives the test run a list of each test's arguments.
   - 4 fail on any machine but the author's: `test-inapp-ai` (AI, goes in step 3), `test-quiet-browser` (expects his Mac's Chrome), `test-sample-learner` and `test-readable` (books and the sample learner). Each is fixed or removed with its part in step 3.
   - Until then the test run shows red; that is expected, and no deploy exists yet that it could block.
 - `NOTICE`: the third-party parts (packages in `package.json`, `public/vendor/`, fonts) are listed once step 3 has decided what stays.
