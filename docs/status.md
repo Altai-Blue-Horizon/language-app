@@ -4,7 +4,7 @@ Updated: 4 Dec 2026
 
 ## Where we are
 
-Phase 0 (Foundation), step 3 under way. Cloud storage is removed (approved). The deletions of the landing and legal pages and of push reminders were undone on 4 Dec 2026: features are parked, not deleted (see `docs/decisions.md`). Nothing else has changed yet.
+Phase 0 (Foundation), step 3 under way. Cloud storage is removed (approved). The deletions of the landing and legal pages and of push reminders were undone on 4 Dec 2026: features are parked, not deleted (see `docs/decisions.md`). Parked so far: cloud storage (`parked/cloud-storage/`). `parked/README.md` lists every approved item and whether it is parked yet.
 
 ## Phase 0 steps
 

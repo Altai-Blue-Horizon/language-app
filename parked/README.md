@@ -1,0 +1,30 @@
+# Parked features
+
+Lexicommons features that the app doesn't use yet. Each one is kept here with its code and its tests, so it can come back when its phase comes, instead of being rebuilt. The app never loads anything from this folder. Rule and approved list: `AGENTS.md` (engineering rules) and `docs/decisions.md` (4 Dec 2026).
+
+**How a parked feature is kept:**
+
+- Its own files, at the path they had in the app (e.g. `cloud-storage/public/js/storage.js` was `public/js/storage.js`).
+- `wiring.patch`: the changes to the app's other files that took it out (menu rows, links, imports). Applied in reverse (`git apply -R`), it puts the wiring back; the app will have changed in between, so expect to fit it by hand.
+- Its tests, under `scripts/` in its folder; they come back with it.
+
+**Bringing one back:** propose it to Rafael first; move its files back, re-apply its wiring, run all tests, check the app in the browser; then remove its line below.
+
+| # | Feature | Folder | Comes back | Parked |
+| --- | --- | --- | --- | --- |
+| 12 | AI: ask your AI, own key, the AI tab, practice with AI, connecting an AI | – | Phase 6 | not yet |
+| 13 | Push reminders | – | Phase 4, on our server | not yet |
+| 14 | Book reader and library: books, woven texts, highlights | – | Phase 6 (stories) | not yet |
+| 15 | Anki import | – | Phase 6 (own word lists) | not yet |
+| 16 | Community and Explore | – | Not in the strategy; decided later | not yet |
+| 17 | On-device translator | – | Not in the strategy; decided later | not yet |
+| 18 | Whisper (speech recognition on the device) | – | When a Kazakh recognizer is tested (phase 3) | not yet |
+| 19 | Pricing page | – | As "Support us", later | not yet |
+| 20 | Cloud storage (Google Drive, Dropbox, OneDrive) | `cloud-storage/` | No plan: progress goes with the account | 4 Dec 2026 |
+| 21 | Admin feature flags and "see as learner" | – | With our server | not yet |
+| 22 | The other ~115 languages' course files | – | One language at a time, when Rafael wants it | not yet |
+| 23 | Lexicommons' old server (`src/`) | – | Model for our server in step 4 | not yet |
+
+## 20 – Cloud storage
+
+Learners could sync their progress through their own Google Drive, Dropbox or OneDrive. Taken out on 3 Dec 2026 (commit `caf98d0`): sync now goes only through the learner's account. Settings → Sync across devices shows the account sync and Sync now. No test of its own was in the app (the server's storage routes stay with `src/` until it is parked).

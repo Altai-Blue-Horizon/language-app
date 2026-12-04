@@ -1,0 +1,732 @@
+commit caf98d0f2048f87134b5e81ff16125ba4fd50b35
+Author: Claude <noreply@anthropic.com>
+Date:   Thu Dec 3 22:02:30 2026 -0500
+
+    Remove cloud storage (Google Drive, Dropbox, OneDrive)
+    
+    Sync now goes only through the account's own copy, which our backend will keep.
+    Settings → Sync across devices shows that sync and Sync now; the provider list,
+    sign-in callbacks and their settings are gone. The sync engine itself (and its
+    tests against a store in memory) is unchanged. sha256Hex moved to lx/hash.js.
+    The sample-learner test now watches the account copy instead of Dropbox.
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+    Claude-Session: https://claude.ai/code/session_01UCMXg6irgUTLkdxd81Cunb
+
+diff --git a/public/js/anki/import.js b/public/js/anki/import.js
+index 3376354..fcf55e7 100644
+--- a/public/js/anki/import.js
++++ b/public/js/anki/import.js
+@@ -3,7 +3,7 @@
+ // picks a file; none of it is in the app's shell.
+ 
+ import { DeckError } from "./zip.js";
+-import { sha256Hex } from "../storage.js";
++import { sha256Hex } from "../lx/hash.js";
+ import { keepClip } from "../study/clips.js";
+ 
+ export const QUIET_MS = 45_000; // no word from the worker for this long ends it
+diff --git a/public/js/lx/hash.js b/public/js/lx/hash.js
+new file mode 100644
+index 0000000..47c2bff
+--- /dev/null
++++ b/public/js/lx/hash.js
+@@ -0,0 +1,5 @@
++// A SHA-256 hash as hex: for names made from content (a recording, a file), and the account's tag in sync files.
++export async function sha256Hex(data) {
++  const digest = await crypto.subtle.digest("SHA-256", data);
++  return [...new Uint8Array(digest)].map((b) => b.toString(16).padStart(2, "0")).join("");
++}
+diff --git a/public/js/shell/main.js b/public/js/shell/main.js
+index 4cf26e3..96ddd24 100644
+--- a/public/js/shell/main.js
++++ b/public/js/shell/main.js
+@@ -24,7 +24,6 @@ import { LANGUAGES } from "../lang/index.js";
+ import { loadClips } from "../study/clips.js";
+ import { checkPackInbox, startPackInbox } from "../study/pack-inbox.js";
+ import { startStudyRecord } from "../ai/study-record.js";
+-import { rememberProviders } from "../storage.js";
+ import { startSync, syncNow } from "../sync.js";
+ import { loadFrequency } from "../study/frequency.js";
+ import { warmWhileIdle } from "../study/warm-idle.js";
+@@ -1304,7 +1303,6 @@ async function start() {
+   const tintaFirst = Promise.race([tintaComing.catch(() => {}), new Promise((resolve) => setTimeout(resolve, TINTA_WAIT))]);
+   const [me] = await Promise.all([whoAmI(), loadProgress(), loadPacks(), loadClips(), loadWordIndex(), loadPlanKept(), listFirst, tintaFirst]);
+   state.me = me;
+-  rememberProviders(me.stores);
+   setAiConnected(me.aiConnected);
+   checkKeyPresence(me).catch(() => {});
+   // Explore's home as last seen is this account's own (explore/home-data.js).
+@@ -1334,8 +1332,7 @@ async function start() {
+           }),
+       }),
+   });
+-  // Your own storage (Settings → Storage), when one is connected: what's yours, the same on every device (sync.js).
+-  // And your account's own copy of your progress, where the site keeps one (sync.js ACCOUNT_STORE): on from sign-in, nothing to connect.
++  // Your account's own copy of your progress, where the site keeps one (sync.js ACCOUNT_STORE): on from sign-in, nothing to connect.
+   const syncStarted = startSync({ account: state.me.user.id, store: state.me.accountSync === true });
+   // While an AI is connected, what you study goes to where it can read it (ai/study-record.js); with none, nothing does.
+   startStudyRecord();
+diff --git a/public/js/shell/other-owner.js b/public/js/shell/other-owner.js
+index 58ff2b1..aabd197 100644
+--- a/public/js/shell/other-owner.js
++++ b/public/js/shell/other-owner.js
+@@ -14,13 +14,13 @@ const SAID = "lx.other-owner.said";
+ /**
+  * What this device holds that lives nowhere else: { studied, texts, packs }. studied: an answer recorded after the device last synced clean
+  * with its owner's account (or it never did). texts and packs: how many of the owner's own (texts added here, packs made or copied) were
+- * added or changed after the device last synced clean with a storage of theirs, which is all of them when none ever was.
++ * added or changed after that, which is all of them when it never did.
+  */
+ export async function onlyHere() {
+   const owner = deviceOwner();
+   const rows = allEvidence();
+   const last = rows.reduce((latest, row) => Math.max(latest, row.at ?? 0), 0);
+-  const since = (at) => !owner?.ownAt || (at ?? 0) > owner.ownAt;
++  const since = (at) => !owner?.syncedAt || (at ?? 0) > owner.syncedAt;
+   const [texts, packs] = await Promise.all([
+     import("../read/store.js").then(async (m) => (await m.listBooks()).filter((book) => ["upload", "paste"].includes(book.source?.kind) && since(book.addedAt)).length).catch(() => 0),
+     import("../study/packs.js").then((m) => m.yourPacks().filter((record) => since(record.changedAt ?? record.addedAt)).length).catch(() => 0),
+diff --git a/public/js/shell/settings-pack-edit.js b/public/js/shell/settings-pack-edit.js
+index 74c8c34..8251271 100644
+--- a/public/js/shell/settings-pack-edit.js
++++ b/public/js/shell/settings-pack-edit.js
+@@ -12,7 +12,6 @@ import { isSentence } from "../study/pack-items.js";
+ import { allPacks, onPacksChange, packAudio, yourPack } from "../study/packs.js";
+ import { entersTheDayNew } from "../study/deck.js";
+ import { changePack, packOnAccount, packSharedHere, undoPackChange } from "../study/pack-inbox.js";
+-import { isConnected, PROVIDERS } from "../storage.js";
+ import { twoStepRow } from "./settings.js";
+ import { lookToast } from "./look-watch.js";
+ 
+@@ -30,7 +29,6 @@ const hasRecording = (id, itemId) => Object.values(packAudio(id)?.voices ?? {}).
+ // What the page can promise about where a change goes, and no more.
+ function reachLine(id) {
+   if (packOnAccount(id)) return `Changes reach your other devices.${packSharedHere(id) ? " Explore keeps the version you shared until you share this one." : ""}`;
+-  if (Object.keys(PROVIDERS).some((provider) => isConnected(provider))) return "Changes reach your other devices through your own storage. If two devices change this pack before they sync, one device's changes are lost.";
+   return "Changes stay on this device.";
+ }
+ 
+diff --git a/public/js/shell/settings-packs.js b/public/js/shell/settings-packs.js
+index 1c790cd..2a86961 100644
+--- a/public/js/shell/settings-packs.js
++++ b/public/js/shell/settings-packs.js
+@@ -23,7 +23,6 @@ import { drawnEmpty, twoStepRow, wordsRow } from "./settings.js";
+ import { lookToast } from "./look-watch.js";
+ import { hasClip, onClipsChange } from "../study/clips.js";
+ import { clipsOf } from "../study/pack-audio.js";
+-import { ACCOUNT_STORE, onSyncStatus, syncTargets } from "../sync.js";
+ import { openLanguageSheet, primeLanguageChoices } from "./welcome.js";
+ import { canGrow, iSpeak, interfaceSetting, isShipped, onInterfaceChange, setAppLanguage, setGrow, setISpeak, speaks } from "./interface-language.js";
+ import { shippedLocales } from "../lx/locales.js";
+@@ -335,30 +334,18 @@ function voicesGroup(id) {
+ }
+ 
+ // Its recordings on your other device (12 Nov 2026): your account keeps your packs but never their recordings (sync.js ACCOUNT_KINDS; the
+-// relay holds a recording only on its way, clips.js), so a device that took this pack from your account has none of them until a storage
+-// of your own brings them; meanwhile the device's own voice reads it. Said with the way to bring them, and gone once they're here or
+-// coming (a storage of your own connected).
+-const ownStorage = () => syncTargets().some((target) => target.id !== ACCOUNT_STORE);
+-/** Calls fn when a storage of your own is connected or let go (not at every sync). Returns a stop. */
+-function onOwnStorage(fn) {
+-  let had = ownStorage();
+-  return onSyncStatus(() => {
+-    if (ownStorage() === had) return;
+-    had = ownStorage();
+-    fn();
+-  });
+-}
++// relay holds a recording only on its way, clips.js), so a device that took this pack from your account has none of them; meanwhile the
++// device's own voice reads it. Said once, and gone once they're here.
+ function recordingsElsewhereGroup(id) {
+   const manifest = yourPack(id)?.audio?.manifest;
+   const clips = manifest ? clipsOf(manifest) : [];
+   const missing = clips.filter((clip) => !hasClip(clip)).length;
+-  if (!missing || ownStorage()) return null;
++  if (!missing) return null;
+   return ui.group(null, [
+     ui.listRow({
+       icon: "cloud",
+       title: "Its recordings are on your other device",
+-      sub: `Your account keeps your packs but not their recordings. Connect your own cloud storage to bring ${missing === clips.length ? "them" : `the ${missing} missing`} here; until then this device's own voice reads it.`,
+-      trailing: ui.button("Connect", { size: "sm", variant: "fade", onclick: () => (location.hash = "#settings/storage") }),
++      sub: `Your account keeps your packs but not their recordings, so ${missing === clips.length ? "they aren't" : `${missing} of them aren't`} here; this device's own voice reads it.`,
+     }),
+   ]);
+ }
+@@ -523,6 +510,6 @@ export function packSettings(page, id, back = toPacks) {
+   };
+   readChanges();
+   follow(keepingNow(id));
+-  const dispose = live(draw, voice.onVoicesChange, onClipsChange, onOwnStorage, () => onPacksChange(readChanges), () => onKeptChange((entry) => entry.packId === id && readChanges()), () => onKeeping((packId, now) => packId === id && follow(now)));
++  const dispose = live(draw, voice.onVoicesChange, onClipsChange, () => onPacksChange(readChanges), () => onKeptChange((entry) => entry.packId === id && readChanges()), () => onKeeping((packId, now) => packId === id && follow(now)));
+   return { title, back, dispose };
+ }
+diff --git a/public/js/shell/settings.js b/public/js/shell/settings.js
+index c4cae01..d2c9321 100644
+--- a/public/js/shell/settings.js
++++ b/public/js/shell/settings.js
+@@ -15,7 +15,7 @@
+ //   #settings/install[/<id>]         Add to Home Screen: this device's steps, or any device's (settings-install.js), from About
+ //   #settings/admin                  an admin's: the sample learner, the first run, the sound test, the design system
+ //   #settings/report                 Report a bug: what happened, a screenshot, and what goes along, shown (settings-report.js)
+-//   #settings/language · ai · storage (Sync across devices) · data · about
++//   #settings/language · ai · sync (Sync across devices) · data · about
+ // Every value from the server goes in as text, never as HTML.
+ 
+ import { startRegistration } from "/vendor/simplewebauthn/index.js";
+@@ -60,7 +60,6 @@ import { featureFlagsPage } from "./settings-flags.js";
+ import { picturesPage } from "./settings-pictures.js";
+ import { learnerView, mayShare, setLearnerView, sharingOpen } from "./sharing.js";
+ import { learning, learningFromName, learningName } from "../study/learning.js";
+-import { connect, disconnect, isConnected, knownProviders, listFiles, PROVIDERS, readFile, signInEnded, writeFile } from "/js/storage.js";
+ import * as sync from "/js/sync.js";
+ import { api, del, forgetMe, post, whoAmI } from "./api.js";
+ import { forgetKeys } from "../ai/own-key.js";
+@@ -192,7 +191,7 @@ function menu(page, ctx) {
+     },
+     refresh: () => menu(page, ctx),
+   };
+-  const key = JSON.stringify([ctx.me.user.name, learning(), learningName(), themeName, knownProviders().length ? Object.keys(PROVIDERS).filter((id) => isConnected(id)) : null, document.documentElement.lang]);
++  const key = JSON.stringify([ctx.me.user.name, learning(), learningName(), themeName, document.documentElement.lang]);
+   if (drawnMenu.get(page) === key && page.childElementCount) return view;
+   drawnMenu.set(page, key);
+   const adminGroup = ui.group(null, [
+@@ -213,7 +212,7 @@ function menu(page, ctx) {
+     ui.group(null, [ui.listRow({ symbol: "palette-q", icon: "palette", title: "Appearance", value: themeName, href: "#settings/appearance" })]),
+     ui.group(null, [
+       ui.listRow({ symbol: "download-q", icon: "download", title: t("settings.downloads.title"), href: "#settings/downloads" }),
+-      ...(knownProviders().length ? [storageRow()] : []),
++      syncRow(),
+       ui.listRow({ symbol: "ai-q", icon: "plug", title: "AI", href: "#ai" }),
+       ui.listRow({ symbol: "data-q", icon: "download", title: "Your data", href: "#settings/data" }),
+     ]),
+@@ -253,13 +252,10 @@ function voiceMenu(page) {
+ 
+ // ---------- Account ----------
+ 
+-const STORE_SHORT = { google: "Drive", dropbox: "Dropbox", onedrive: "OneDrive" };
+-/** Settings' Storage row, naming the stores this site offers. */
+-const storageRow = () => {
+-  const on = Object.keys(PROVIDERS).filter((id) => isConnected(id));
+-  // Your progress, packs and texts are with your account wherever the site keeps its copy (sync.js ACCOUNT_STORE); a storage of your own carries the rest.
++/** Settings' Sync row: your progress is with your account wherever the site keeps its copy (sync.js ACCOUNT_STORE). */
++const syncRow = () => {
+   const account = sync.syncTargets().some((t) => t.id === sync.ACCOUNT_STORE);
+-  return ui.listRow({ symbol: "cloud-q", icon: "cloud", title: "Sync across devices", value: [account ? "Your account" : null, ...on.map((id) => STORE_SHORT[id])].filter(Boolean).join(", ") || "Off", href: "#settings/storage" });
++  return ui.listRow({ symbol: "cloud-q", icon: "cloud", title: "Sync across devices", value: account ? "Your account" : "Off", href: "#settings/sync" });
+ };
+ 
+ const PROVIDER_NAMES = { google: "Google", github: "GitHub", apple: "Apple" };
+@@ -1013,88 +1009,25 @@ function gameSettings(page, way, back) {
+ 
+ // ---------- Your AI ----------
+ 
+-// ---------- Storage ----------
++// ---------- Sync ----------
+ 
+-function storage(page) {
+-  // A copy on someone's own computer: no store's app is registered for its address, so there's nothing to connect here.
+-  if (!knownProviders().length) {
+-    page.replaceChildren(ui.pageTitle("Sync across devices", "A copy on your own computer has no cloud storage to connect. What's yours stays in this browser, and Your data can download all of it."));
+-    return { title: "Sync across devices" };
+-  }
++/** Sync across devices: when your progress last went to your account's own copy, Sync now, and what's kept there. */
++function syncPage(page) {
+   const msg = message();
+-  const list = el("ul", { part: "list" });
+-  const check = async (provider) => {
+-    const name = "lexicommons-check.json";
+-    const payload = JSON.stringify({ hello: "Lexicommons", writtenAt: new Date().toISOString() });
+-    await writeFile(provider, name, new Blob([payload], { type: "application/json" }), "application/json");
+-    const listed = (await listFiles(provider)).find((f) => f.name === name);
+-    if (!listed) throw new Error("the file was written but isn't in the folder");
+-    const back = await (await readFile(provider, name)).text();
+-    if (back !== payload) throw new Error("the file read back doesn't match what was written");
+-    return `${PROVIDERS[provider]} works: wrote a file, found it, and read it back the same.`;
+-  };
+-  const offered = knownProviders();
+-  const render = () => {
+-    const synced = Object.fromEntries(sync.syncStatus().targets.map((t) => [t.id, t]));
+-    list.replaceChildren(
+-      ...Object.entries(PROVIDERS).filter(([provider]) => offered.includes(provider)).map(([provider, name]) => {
+-        const connected = isConnected(provider);
+-        const act = (label, run) => async () => {
+-          try {
+-            const text = await run();
+-            if (text) msg.say(text, "right");
+-          } catch (error) {
+-            // A sign-in that ended (storage.js) is said on its own row, beside Connect: no second line saying it again.
+-            if (error?.ended) msg.say("");
+-            else msg.say(`${label}: ${error.message}`, "wrong");
+-          }
+-          render();
+-          renderSync();
+-        };
+-        const target = synced[provider];
+-        return ui.listRow({
+-          title: name,
+-          // A sign-in that ended (storage.js signInEnded) says so once, beside the Connect that makes a new one.
+-          sub: connected
+-            ? target?.error
+-              ? `The last sync failed: ${target.error}`
+-              : target?.at
+-                ? `Synced ${when(target.at)}`
+-                : "Connected"
+-            : signInEnded(provider)
+-              ? "Its sign-in ended. Connect it again to keep syncing."
+-              : undefined,
+-          trailing: el(
+-            "span",
+-            { class: "lx-row-end" },
+-            connected
+-              ? [
+-                  ui.button("Check", { size: "sm", onclick: act(name, () => check(provider)) }),
+-                  ui.button("Disconnect", { variant: "fade", size: "sm", onclick: act(name, async () => (await disconnect(provider), `${name} disconnected; its sign-in is gone from this device.`)) }),
+-                ]
+-              : ui.button("Connect", { variant: "fade", size: "sm", onclick: act(name, () => connect(provider)) }),
+-          ),
+-        });
+-      }),
+-    );
+-  };
+-  // What syncs through it, and when it last did.
+   const state = el("ul", { part: "list" });
+   const kept = el("ul", { part: "list" });
+   const renderSync = (status = sync.syncStatus()) => {
+-    // "Through your account", mid-sentence; a storage by its own name.
+-    const names = status.targets.map((t) => (t.id === sync.ACCOUNT_STORE ? "your account" : t.name)).join(" and ");
+     state.replaceChildren(
+       ui.listRow({
+         title: status.syncing ? "Syncing…" : !status.targets.length ? "Not syncing" : status.at ? `Last synced ${when(status.at)}` : "Not synced yet",
+-        sub: !status.targets.length ? undefined : status.error ? `It didn't finish: ${status.error}` : `Through ${names}`,
++        sub: !status.targets.length ? undefined : status.error ? `It didn't finish: ${status.error}` : "Through your account",
+         trailing: status.targets.length
+           ? ui.button("Sync now", {
+               size: "sm",
+               onclick: async () => {
+                 const after = await sync.syncNow();
+                 if (after.error) msg.say(after.error, "wrong");
+-                else msg.say(`Synced with ${names}`, "right");
++                else msg.say("Synced with your account", "right");
+               },
+             })
+           : el("span"),
+@@ -1110,16 +1043,10 @@ function storage(page) {
+         }),
+       ),
+     );
+-    render();
+   };
+   renderSync();
+   const stop = sync.onSyncStatus(renderSync);
+   sync.syncNow();
+-  const flash = sessionStorage.getItem("lc_storage_flash");
+-  if (flash) {
+-    sessionStorage.removeItem("lc_storage_flash");
+-    msg.say(flash, "right");
+-  }
+   // What's kept there and how it syncs, a press away.
+   const whatsKept = () => {
+     const sheet = ui.sheetLayer({ label: "What's kept there" });
+@@ -1129,9 +1056,7 @@ function storage(page) {
+         { class: "lx-stack lx-sheet-words" },
+         el("h2", { class: "lx-sheet-title" }, "What's kept there"),
+         kept,
+-        el("p", {}, "Lexicommons only sees its own folder there, and the connection lives on this device."),
+-        el("p", {}, "Each storage you connect keeps a whole copy, and your devices sync through it: a few seconds after a change, when you come back to the app, and every 15 minutes. When two devices change the same thing, the later change wins, going by each device's clock."),
+-        el("p", {}, "Anyone who can change the files Lexicommons keeps there can change what syncs to your devices, so keep that storage to yourself; clearing your study progress everywhere goes through your account, so no file can do that. A book from the shelf or Explore goes as its place in your library, and is fetched again on the device that opens it."),
++        el("p", {}, "Your devices sync through your account's copy: a few seconds after a change, when you come back to the app, and every 15 minutes. When two devices change the same thing, the later change wins."),
+       ),
+     );
+     sheet.lxOpen();
+@@ -1139,11 +1064,8 @@ function storage(page) {
+   page.replaceChildren(
+     ui.pageTitle(
+       "Sync across devices",
+-      sync.syncTargets().some((t) => t.id === sync.ACCOUNT_STORE)
+-        ? "Your progress, your packs and your texts are kept with your account, the same on every device you sign in on. Connect your own cloud to keep your packs' sounds in step too."
+-        : "Your progress, packs and texts, the same on each of your devices, through your own cloud.",
++      sync.syncTargets().some((t) => t.id === sync.ACCOUNT_STORE) ? "Your progress, your packs and your texts are kept with your account, the same on every device you sign in on." : "Your progress stays on this device.",
+     ),
+-    el("section", { class: "lx-group" }, list),
+     msg,
+     el("section", { class: "lx-group" }, state, el("ul", { part: "list" }, ui.listRow({ title: "What's kept there", opens: "sheet", onclick: whatsKept }))),
+   );
+@@ -1155,29 +1077,14 @@ function storage(page) {
+ const answers = (n) => `${n.toLocaleString()} ${n === 1 ? "answer" : "answers"}`;
+ const day = (ms) => new Date(ms).toLocaleDateString(undefined, { month: "short", day: "numeric" });
+ 
+-/** What syncs, said after "live on this device." (nothing without a storage connected). */
+-function syncedNote() {
+-  const status = sync.syncStatus();
+-  // (Your account's own copy carries your progress, said where this note goes; this is about a storage of your own.)
+-  const own = status.targets.filter((t) => t.id !== sync.ACCOUNT_STORE);
+-  if (!own.length) return "";
+-  const labels = status.kinds.map((k) => k.label.toLowerCase());
+-  const list = labels.length > 1 ? `${labels.slice(0, -1).join(", ")} and ${labels.at(-1)}` : labels[0];
+-  return ` With ${own.map((t) => t.name).join(" and ")} connected, your ${list} sync between your devices.`;
+-}
+-
+ /**
+- * Clearing study progress: on this device (two presses), or with a storage connected, everywhere (a sheet that says
++ * Clearing study progress: on this device (two presses), or with your account keeping its copy, everywhere (a sheet that says
+  * so), and while a clear can still be undone, a row to bring it back.
+  */
+ function clearProgressRows(page, msg) {
+   const targets = sync.syncTargets();
+-  // Where a clear reaches, in words: with your account keeping its own copy, every device you're signed in on and that copy; and any
+-  // storage of your own that's connected.
+-  const kept = targets.some((t) => t.id === sync.ACCOUNT_STORE);
+-  const own = targets.filter((t) => t.id !== sync.ACCOUNT_STORE).map((t) => t.name);
+-  const names = kept ? ["your account's own copy", ...own].join(" and ") : own.join(" and ");
+-  const reach = kept ? `on every other device you're signed in on at its next sync, and in ${names}` : `on every device using ${names} at its next sync`;
++  // Where a clear reaches, in words: with your account keeping its own copy, every device you're signed in on and that copy.
++  const reach = "on every other device you're signed in on at its next sync, and in your account's own copy";
+   const again = () => data(page);
+   const undo = async (id) => {
+     try {
+@@ -1242,7 +1149,7 @@ function clearProgressRows(page, msg) {
+       page.append(sheet);
+       sheet.lxOpen();
+     };
+-    rows.push(ui.listRow({ title: "Clear study progress everywhere", sub: kept ? `${answers(allEvidence().length)} so far, on every device and in your account's copy` : `${answers(allEvidence().length)} so far, on every device using ${names}`, trailing: el("span"), onclick: confirm }));
++    rows.push(ui.listRow({ title: "Clear study progress everywhere", sub: `${answers(allEvidence().length)} so far, on every device and in your account's copy`, trailing: el("span"), onclick: confirm }));
+   }
+   for (const batch of clearedProgress()) {
+     rows.push(
+@@ -1303,7 +1210,6 @@ function data(page) {
+           wordBank: bankExport(),
+           // The things you finished each day and your pauses: what your streak counts.
+           streak: streakExport(),
+-          storageConnections: Object.keys(PROVIDERS).filter((p) => isConnected(p)),
+         },
+       };
+       const name = `lexicommons-export-${new Date().toISOString().slice(0, 10)}.json`;
+@@ -1321,7 +1227,7 @@ function data(page) {
+       ui.listRow({ title: "Download everything", trailing: el("span"), onclick: exportAll }),
+       wordsRow(
+         "What's in the download",
+-        `Your account, your ways to sign in${aiConnected() ? " and tokens (no secrets)" : ""}, sessions, ${aiConnected() ? "connected apps, what your AI sent, " : ""}and from this device your appearance, study settings, study progress, your packs, ${aiConnected() ? "practices with your AI, " : ""}your texts' titles, where you are in each and your highlights and notes, and which storage you've connected.`,
++        `Your account, your ways to sign in${aiConnected() ? " and tokens (no secrets)" : ""}, sessions, ${aiConnected() ? "connected apps, what your AI sent, " : ""}and from this device your appearance, study settings, study progress, your packs, ${aiConnected() ? "practices with your AI, " : ""}your texts' titles, where you are in each, and your highlights and notes.`,
+       ),
+     ]),
+     // The deletes, each saying what it takes: no heading over them (the 6 Nov audit).
+@@ -1349,7 +1255,7 @@ function data(page) {
+         practicesRow,
+       ),
+       ...(sync.syncTargets().length
+-        ? [el("p", { part: "group-note" }, `${sync.syncTargets().some((t) => t.id === sync.ACCOUNT_STORE) ? "Your study progress, your packs and your texts are kept with your account." : "Your study progress, your packs and your texts go to your other devices through your own storage."}${syncedNote()}`)]
++        ? [el("p", { part: "group-note" }, `${sync.syncTargets().some((t) => t.id === sync.ACCOUNT_STORE) ? "Your study progress, your packs and your texts are kept with your account." : "Your study progress, your packs and your texts stay on this device."}`)]
+         : []),
+     ),
+ 
+@@ -1381,8 +1287,7 @@ async function forgetDerived() {
+ }
+ 
+ /**
+- * Everything Lexicommons keeps on this device, gone: progress, practices, packs, texts, the word bank, settings, the look, storage
+- * connections, and what was worked out from them. After an account is deleted, and when another account takes the device for its own
++ * Everything Lexicommons keeps on this device, gone: progress, practices, packs, texts, the word bank, settings, the look, and what was worked out from them. After an account is deleted, and when another account takes the device for its own
+  * progress (shell/other-owner.js). Nothing here asks the server anything.
+  */
+ export async function clearThisDevice() {
+@@ -1397,7 +1302,6 @@ export async function clearThisDevice() {
+   resetStudySettings();
+   await theme.resetLook().catch(() => {});
+   await theme.clearHistory();
+-  for (const provider of Object.keys(PROVIDERS)) if (isConnected(provider)) await disconnect(provider).catch(() => {});
+   await forgetKeys().catch(() => {});
+   // Last, so nothing above brings them back: what was worked out from the progress and the packs, and kept.
+   await forgetDerived();
+@@ -1427,8 +1331,8 @@ function deleteAccountGroup(msg) {
+       }),
+       wordsRow(
+         "What deleting takes",
+-        "It removes your account from Lexicommons for good: your passkeys and other ways to sign in, tokens, connected apps, notes and files, and this device's progress, packs, texts, settings and storage connections.",
+-        "What your own storage keeps stays there, yours to delete. Download everything first if you want a copy.",
++        "It removes your account from Lexicommons for good: your passkeys and other ways to sign in, tokens, connected apps, notes and files, and this device's progress, packs, texts, settings.",
++        "Download everything first if you want a copy.",
+       ),
+     ],
+   );
+@@ -1615,7 +1519,7 @@ export function renderSettings(page, rest, ctx, params = {}) {
+   else if (section === "study") view = studyMenu(page);
+   else if (section === "streak") view = streakSettings(page, params);
+   else if (section === "language") view = languageSettings(page);
+-  else if (section === "storage") view = storage(page);
++  else if (section === "sync") view = syncPage(page);
+   else if (section === "data") view = data(page);
+   else if (section === "install") view = installSettings(page, sub, ctx, params);
+   else if (section === "about") view = about(page, ctx);
+diff --git a/public/js/study/clips.js b/public/js/study/clips.js
+index 5f6a860..452616c 100644
+--- a/public/js/study/clips.js
++++ b/public/js/study/clips.js
+@@ -6,7 +6,7 @@
+ // offers only those, and the device's own voice reads the rest. A clip nothing on this device names any more goes
+ // (pruneClips): recordings are personal, so none is kept for nothing.
+ 
+-import { sha256Hex } from "../storage.js";
++import { sha256Hex } from "../lx/hash.js";
+ import { soundsRight } from "./audio-bytes.js";
+ 
+ const CLIPS = "lx-audio-v1";
+diff --git a/public/js/sync.js b/public/js/sync.js
+index 66288d3..50cda77 100644
+--- a/public/js/sync.js
++++ b/public/js/sync.js
+@@ -1,6 +1,5 @@
+-// Your own storage keeping what's yours the same on every device (storage.js: Google Drive's hidden app-data folder,
+-// Dropbox's Apps/Lexicommons, OneDrive's app folder). The connection lives on the device, and nothing passes through
+-// Lexicommons' server.
++// Your account's own copy keeping what's yours the same on every device (the account's sync files on the server: below,
++// "the account's own copy"). The engine (syncWith) works with any store that lists, reads and writes files.
+ // Each kind of data registers itself (registerSync) and gives its records by key: { at, value } for what's there, or
+ // { at, gone: true, about? } for a deletion, so a sync never brings it back (about: what the kind needs to order it).
+ // Deletions are kept for good: they're small, and a device away for months mustn't bring back what was deleted.
+@@ -21,10 +20,10 @@
+ // by its content, lexicommons-<kind>.<account>.<name>: written once by whichever device has one the storage hasn't,
+ // read by a device that wants one it hasn't, and kept only if the kind says its bytes are its name (keep checks).
+ // When: once started (startSync, after signing in), a few seconds after a kind says it changed, on coming back to the
+-// app, when the network returns, every 15 minutes, and on Sync now (Settings → Storage). One sync at a time, across the
+-// device's tabs.
++// app, when the network returns, every 15 minutes, and on Sync now (Settings → Sync across devices). One sync at a time,
++// across the device's tabs.
+ 
+-import { isConnected, listFiles, PROVIDERS, readFile, sha256Hex, signInEnded, writeFile } from "./storage.js";
++import { sha256Hex } from "./lx/hash.js";
+ import { sampleOn } from "./study/sample-mode.js";
+ import { onReconnect } from "./lx/retry.js";
+ 
+@@ -602,7 +601,7 @@ export async function syncWith(store, tag, device, remembered = {}, list = [...k
+  * A kind of data that syncs: { id, label, icon?, counted?(n), records() → { key: record }, apply(newer) → [keys it
+  * turned down]?, onChange?(fn), check?(record, key), shard?(key), shards?, prefer?(a, b), settle?(held), prepare?() }.
+  *   id        lowercase letters, digits and dashes (it names the files)
+- *   label, icon (icons.js), counted (how a count of its records reads, "12 answers"): how Settings → Storage lists it; counts(key):
++ *   label, icon (icons.js), counted (how a count of its records reads, "12 answers"): how Settings → Sync across devices lists it; counts(key):
+  *             whether a record counts (a text's weave doesn't: it goes with its text)
+  *   records   this device's records, deletions included; apply gets the ones newer than them. Given a Set of shards (a quiet sync's), it
+  *             may give only theirs (any others are left out here)
+@@ -652,7 +651,7 @@ export function registerBlobs(kind) {
+ // accountSync). Its kinds (ACCOUNT_KINDS: the server refuses any other kind's file): answers, the done log and streak, the place on the path,
+ // the word bank, reading places, highlights, sound settings, your packs (12 Nov 2026: one your AI made reached only the devices signed in
+ // while the relay held it), your texts (a shelf or Explore book as its entry alone) and how you like to study (study/settings.js, less
+-// what belongs to one device). Never the packs' recordings: those sync with a storage of your own.
++// what belongs to one device). Never the packs' recordings (blobs): those stay on the device for now.
+ // Nothing is sent before sign-in (sync starts with the account), and signing out leaves this device's copy as it is.
+ export const ACCOUNT_STORE = "account";
+ export const ACCOUNT_KINDS = ["progress", "streak", "path", "word-bank", "highlights", "reading-place", "sound", "packs", "texts", "study-settings"];
+@@ -683,14 +682,13 @@ const accountAdapter = {
+ // merging one person's into another's account would follow them everywhere. So the device remembers the account its progress belongs to
+ // ({ tag, syncedAt }): a device with no owner is adopted by the first account that syncs here; while another account is signed in, nothing
+ // syncs either way (ownedByAnother), and the app offers that account its own progress here instead (shell/other-owner.js). syncedAt: when
+-// this device last synced clean with its owner's copy, so the offer can say when some of it exists only here; ownAt: the same for a
+-// storage of the owner's own (Drive, Dropbox, OneDrive), which is where their texts and packs go.
++// this device last synced clean with its owner's copy, so the offer can say when some of it exists only here.
+ const OWNER_KEY = "lx.device.owner.v1";
+ /** The device's owner as kept: { tag, syncedAt } or null. */
+ export function deviceOwner() {
+   try {
+     const kept = JSON.parse(localStorage.getItem(OWNER_KEY) ?? "null");
+-    return isObject(kept) && DEVICE.test(kept.tag ?? "") ? { tag: kept.tag, syncedAt: Number.isFinite(kept.syncedAt) ? kept.syncedAt : null, ownAt: Number.isFinite(kept.ownAt) ? kept.ownAt : null } : null;
++    return isObject(kept) && DEVICE.test(kept.tag ?? "") ? { tag: kept.tag, syncedAt: Number.isFinite(kept.syncedAt) ? kept.syncedAt : null } : null;
+   } catch {
+     return null;
+   }
+@@ -707,16 +705,11 @@ export const ownedByAnother = () => {
+ };
+ /** Makes the account signed in this device's owner (after the device's own data has been cleared for it: shell/other-owner.js). */
+ export function ownThisDevice() {
+-  if (accountTag) keepOwner({ tag: accountTag, syncedAt: null, ownAt: null });
++  if (accountTag) keepOwner({ tag: accountTag, syncedAt: null });
+ }
+ 
+-/** The storages this device syncs with: your account's own copy first (when the site keeps one), then each of yours that's connected: [{ id, name }]. */
+-export const syncTargets = () => [
+-  ...(accountStore ? [{ id: ACCOUNT_STORE, name: "Your account" }] : []),
+-  ...Object.entries(PROVIDERS)
+-    .filter(([id]) => isConnected(id))
+-    .map(([id, name]) => ({ id, name })),
+-];
++/** The stores this device syncs with: your account's own copy, when the site keeps one: [{ id, name }]. */
++export const syncTargets = () => (accountStore ? [{ id: ACCOUNT_STORE, name: "Your account" }] : []);
+ 
+ function readState() {
+   try {
+@@ -768,15 +761,6 @@ export function syncStatus() {
+   };
+ }
+ 
+-const adapter = (provider) => (provider === ACCOUNT_STORE ? accountAdapter : storageAdapter(provider));
+-const storageAdapter = (provider) => ({
+-  list: () => listFiles(provider),
+-  read: async (name) => (await readFile(provider, name)).text(),
+-  write: (name, text, options) => writeFile(provider, name, new Blob([text], { type: "application/json" }), "application/json", options),
+-  readBlob: (name) => readFile(provider, name),
+-  writeBlob: (name, blob, options) => writeFile(provider, name, blob, blob.type || "application/octet-stream", options),
+-});
+-
+ /** How many records of a kind this device has, deletions aside: what Settings → Sync across devices shows, "N on this device". */
+ export async function localCount(id) {
+   const kind = kinds.get(id);
+@@ -875,7 +859,7 @@ async function syncAll({ quietly = false } = {}) {
+   if (sampleOn()) return "Paused while the sample learner is on.";
+   if (ownedByAnother()) return null;
+   // A device with no owner yet is this account's from here on.
+-  if (!deviceOwner()) keepOwner({ tag: accountTag, syncedAt: null, ownAt: null });
++  if (!deviceOwner()) keepOwner({ tag: accountTag, syncedAt: null });
+   const state = readState();
+   const remembered = (state[accountTag] ??= {});
+   const device = deviceTag();
+@@ -884,24 +868,17 @@ async function syncAll({ quietly = false } = {}) {
+   for (const { id, name } of syncTargets()) {
+     let targetError = null;
+     try {
+-      // Your account's copy takes progress alone, and no blobs (recordings, books' files): its kinds, as the server keeps them.
+-      const own = id === ACCOUNT_STORE;
++      // Your account's copy takes its kinds alone, as the server keeps them, and no blobs (recordings).
+       // A quiet sync passes by a kind with nothing new either way (syncWith's clean); Sync now, and Settings opening, go through all.
+       const clean = cleanWith.get(id) ?? cleanWith.set(id, new Map()).get(id);
+       if (!quietly) clean.clear();
+-      const report = own
+-        ? await syncWith(adapter(id), accountTag, device, (remembered[id] ??= {}), [...kinds.values()].filter((kind) => ACCOUNT_KINDS.includes(kind.id)), Date.now(), [], { clean })
+-        : await syncWith(adapter(id), accountTag, device, (remembered[id] ??= {}), undefined, Date.now(), undefined, { clean });
+-      // Its sign-in ended during this round (storage.js signInEnded): Settings says so on its row, beside Connect, so neither this
+-      // line nor what's kept says it again; the next round leaves it out.
+-      // Disconnected during this round (Settings → Sync across devices' Disconnect while it ran): its error is no one's now either.
+-      if (!own && (signInEnded(id) || !isConnected(id))) continue;
++      const report = await syncWith(accountAdapter, accountTag, device, (remembered[id] ??= {}), [...kinds.values()].filter((kind) => ACCOUNT_KINDS.includes(kind.id)), Date.now(), [], { clean });
+       for (const [kindId, r] of Object.entries(report)) {
+         if (kindId.startsWith("blobs:")) {
+           targetError ??= r.error;
+           continue;
+         }
+-        if (own && r.notKept) {
++        if (r.notKept) {
+           const here = notKept.get(kindId) ?? notKept.set(kindId, new Map()).get(kindId);
+           for (const key of r.keptHere ?? []) here.delete(key);
+           for (const [key, why] of Object.entries(r.notKept)) here.set(key, why);
+@@ -919,14 +896,13 @@ async function syncAll({ quietly = false } = {}) {
+         targetError ??= r.error;
+       }
+     } catch (e) {
+-      if (id !== ACCOUNT_STORE && (signInEnded(id) || !isConnected(id))) continue;
+       // A network failure is the browser's own words ("Failed to fetch", "Load failed"): say what it means instead.
+       const network = e instanceof TypeError && /^(Failed to fetch|Load failed|NetworkError)/.test(e.message);
+       targetError = network ? (navigator.onLine === false ? "you're offline; it syncs again once you're back." : "it couldn't be reached; it tries again in a while.") : (e?.message ?? String(e));
+     }
+     status.targets[id] = { at: targetError ? (status.targets[id]?.at ?? null) : Date.now(), error: targetError };
+     // A clean sync with the account's own copy: what's on this device is with its owner's account as of now.
+-    if (!targetError) keepOwner({ ...deviceOwner(), tag: accountTag, [id === ACCOUNT_STORE ? "syncedAt" : "ownAt"]: Date.now() });
++    if (!targetError) keepOwner({ ...deviceOwner(), tag: accountTag, syncedAt: Date.now() });
+     if (targetError) error ??= `${name}: ${targetError}`;
+   }
+   keepState(state);
+diff --git a/public/sw.js b/public/sw.js
+index 269eb65..f25a44f 100644
+--- a/public/sw.js
++++ b/public/sw.js
+@@ -589,7 +589,7 @@ const SHELL = [
+   "/js/read/fetch-again.js",
+   "/audio/starter-word-order/manifest.json",
+   "/audio/silence.mp3",
+-  "/js/storage.js",
++  "/js/lx/hash.js",
+   "/js/sync.js",
+   "/js/speech/speech.js",
+   "/js/speech/match.js",
+@@ -643,8 +643,6 @@ const NEVER_CACHE = [
+   "/token",
+   "/register",
+   "/.well-known/",
+-  "/app/storage/callback",
+-  "/app/storage/onedrive",
+   "/app/key/callback",
+   // The speech models: public/js/speech/store.js downloads and keeps them in its own cache, never here.
+   "/models/",
+diff --git a/scripts/test-history.mjs b/scripts/test-history.mjs
+index 87a9bcd..eb4da78 100644
+--- a/scripts/test-history.mjs
++++ b/scripts/test-history.mjs
+@@ -11,8 +11,8 @@ import { join, relative, resolve } from "node:path";
+ const APP = resolve(process.argv[2] ?? new URL("..", import.meta.url).pathname);
+ const PUBLIC = join(APP, "public");
+ const ROUTER = "js/shell/main.js";
+-// Pages of their own, outside the app: the two callbacks before it.
+-const OUTSIDE = new Set(["js/storage-callback.js", "js/ai/own-key-callback.js"]);
++// Pages of their own, outside the app: the callback before it.
++const OUTSIDE = new Set(["js/ai/own-key-callback.js"]);
+ let failed = 0;
+ const report = (ok, what, detail = "") => {
+   if (!ok) failed++;
+diff --git a/scripts/test-sample-learner.mjs b/scripts/test-sample-learner.mjs
+index 4dc013a..5a237ad 100644
+--- a/scripts/test-sample-learner.mjs
++++ b/scripts/test-sample-learner.mjs
+@@ -4,7 +4,7 @@
+ //      talking mixed in; the done log matching the evidence day by day; lessons in the path's order, a few passed by; and read back by the
+ //      app's own sums (summary.js, the scheduler): about the words the preset names known, some slipping, a streak alive;
+ //   2. the mode, in a child process with every store and the network stood in: while it's on, the progress stores it opens and the keys it
+-//      writes are the sample's own, the person's keys stay byte for byte, and nothing goes out (sync with a connected storage, the study
++//      writes are the sample's own, the person's keys stay byte for byte, and nothing goes out (sync with the account's copy, the study
+ //      record for an AI, an error report, practices collected, the practice snapshot, the account's clears); a reading
+ //      place stays put. Its control: the same run with the switch off must fail every one of those, and four planted copies (the keys not
+ //      the sample's, then sync's, the study record's and the practice collection's guard each taken out) must each be caught;
+@@ -39,7 +39,6 @@ const REAL = {
+   "lx.ai.record.v1": JSON.stringify({ device: "00112233aabbccdd" }),
+   "lx.sync.v1": JSON.stringify({}),
+   "lx.sync.device.v1": "a1b2c3d4",
+-  "lc_storage_dropbox": JSON.stringify({ accessToken: "fake-access", refreshToken: "fake-refresh", expiresAt: Date.now() + 3_600_000 }),
+ };
+ 
+ async function scenario(mode, appDir) {
+@@ -149,7 +148,7 @@ async function scenario(mode, appDir) {
+   await attempt("clears", () => progress.refreshClears());
+   await attempt("clear everywhere", () => progress.clearProgress({ everywhere: true }));
+   await attempt("sync", async () => {
+-    await sync.startSync({ account: "an-account" });
++    await sync.startSync({ account: "an-account", store: true });
+     await sync.syncNow();
+   });
+   await new Promise((resolve) => setTimeout(resolve, 300));
+@@ -187,7 +186,7 @@ const OUTBOUND = [
+   [/\/api\/errors/, "an error report"],
+   [/\/api\/practice\b/, "the practice room (collecting, or the snapshot)"],
+   [/\/api\/progress\/clears/, "the account's clears"],
+-  [/dropbox|googleapis|graph\.microsoft|\/api\/storage/, "your storage (sync)"],
++  [/\/api\/account\/sync/, "your account's copy (sync)"],
+ ];
+ function leaks(run) {
+   const out = [];
+@@ -231,7 +230,7 @@ await test("while it's on, only the sample's own stores are opened and written,
+ await test("its control: the same run with the switch off writes the person's stores and sends every one of those, and is caught", () => {
+   const run = runScenario("real", APP);
+   const found = leaks(run);
+-  const need = ["opened lexicommons-study", "wrote lx.streak.v1", "changed lx.path.v1", "the study record for an AI", "an error report", "the practice room", "the account's clears", "your storage (sync)"];
++  const need = ["opened lexicommons-study", "wrote lx.streak.v1", "changed lx.path.v1", "the study record for an AI", "an error report", "the practice room", "the account's clears", "your account's copy (sync)"];
+   const missed = need.filter((what) => !found.some((f) => f.includes(what)));
+   ok(missed.length === 0, `the checker didn't see: ${missed.join(", ")} (it saw: ${found.join("; ")})`);
+   return `${found.length} leaks seen`;
+@@ -239,7 +238,7 @@ await test("its control: the same run with the switch off writes the person's st
+ 
+ const PLANTS = [
+   ["the sample's keys made the person's own", [["study/sample-mode.js", "export const sampleKey = (key) => (DEMO ? `${DEMO_PREFIX}${key}` : atStart ? `${SAMPLE_PREFIX}${key}` : key);", "export const sampleKey = (key) => key;"], ["study/sample-mode.js", "export const sampleDb = (name) => (DEMO ? `${name}${DEMO_DB_SUFFIX}` : atStart ? `${name}${SAMPLE_DB_SUFFIX}` : name);", "export const sampleDb = (name) => name;"]], ["wrote lx.streak.v1", "opened lexicommons-study"]],
+-  ["sync's guard taken out", [["sync.js", "  if (sampleOn()) {\n    status = { ...status, syncing: false, error: \"Paused while the sample learner is on.\" };\n    tell();\n    return Promise.resolve(syncStatus());\n  }\n", ""], ["sync.js", '  if (sampleOn()) return "Paused while the sample learner is on.";\n', ""], ["sync.js", "  if (started || !account || sampleOn()) return;", "  if (started || !account) return;"], ["sync.js", "  if (!accountTag || sampleOn()) return;", "  if (!accountTag) return;"]], ["your storage (sync)"]],
++  ["sync's guard taken out", [["sync.js", "  if (sampleOn()) {\n    status = { ...status, syncing: false, error: \"Paused while the sample learner is on.\" };\n    tell();\n    return Promise.resolve(syncStatus());\n  }\n", ""], ["sync.js", '  if (sampleOn()) return "Paused while the sample learner is on.";\n', ""], ["sync.js", "  if (started || !account || sampleOn()) return;", "  if (started || !account) return;"], ["sync.js", "  if (!accountTag || sampleOn()) return;", "  if (!accountTag) return;"]], ["your account's copy (sync)"]],
+   ["the study record's guard taken out", [["ai/study-record.js", "  if (sampleOn()) return;\n", ""]], ["the study record for an AI"]],
+   ["the practice collection's guard taken out", [["practice/store.js", "  if (sampleOn()) return Promise.resolve({ count: 0, open: [] });\n", ""]], ["the practice room"]],
+ ];
+diff --git a/scripts/test-sync.mjs b/scripts/test-sync.mjs
+index 95be67b..1d00fb2 100644
+--- a/scripts/test-sync.mjs
++++ b/scripts/test-sync.mjs
+@@ -1557,7 +1557,7 @@ await test("pack inbox: a grammar download's 503 leaves a valid update to retry
+ 
+ const MP3 = ["boek-gelezen.mp3", "morgen-oma.mp3", "denk-regent.mp3"].map((name) => new Uint8Array(readFileSync(join(APP, "public/audio/starter-word-order/emma", name))));
+ const clipOf = (bytes) => `${createHash("sha256").update(bytes).digest("hex").slice(0, 16)}.mp3`;
+-/** A storage in memory that also keeps blobs (storage.js's readFile/writeFile for files that aren't JSON). */
++/** A storage in memory that also keeps blobs (readBlob/writeBlob for files that are not JSON). */
+ function blobStore() {
+   const store = memoryStore();
+   let n = 0;
