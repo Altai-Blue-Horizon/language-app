@@ -13,7 +13,7 @@ Lexicommons features that the app doesn't use yet. Each one is kept here with it
 | # | Feature | Folder | Comes back | Parked |
 | --- | --- | --- | --- | --- |
 | 12 | AI: ask your AI, own key, the AI tab, practice with AI, connecting an AI | – | Phase 6 | not yet |
-| 13 | Push reminders | – | Phase 4, on our server | not yet |
+| 13 | Push reminders | `reminders/` | Phase 4, on our server | 4 Dec 2026 |
 | 14 | Book reader and library: books, woven texts, highlights | – | Phase 6 (stories) | not yet |
 | 15 | Anki import | `anki/` | Phase 6 (own word lists) | 4 Dec 2026 |
 | 16 | Community and Explore | – | Not in the strategy; decided later | not yet |
@@ -42,3 +42,7 @@ Two admin-only tools in Settings → Admin. Feature flags (`settings-flags.js`) 
 Reading Anki decks (.apkg, .colpkg) into a pack of yours (`public/js/anki/`: its zip and SQLite readers, run in a worker, and the import page `#study/import`). Its tests: `scripts/test-anki.mjs` (needs `fixtures/anki-decks.mjs`, which stays because the server's test uses it too) and the browser check `scripts/anki-check.mjs`. Taken out with it: the "Add an Anki deck" button under Study → Your packs, its row in Settings → Packs, on Add your own pack and in Explore → Yours, and their wording; all in `wiring.patch`. Plain-card packs (a deck's front and back) stay in the app: the packs need that code too.
 
 For later (Rafael, 4 Dec 2026): own word lists should also come in from Excel (.xlsx), CSV, and cells copied from a spreadsheet. An .xlsx file is a zip of XML, so this folder's zip reader (`anki/zip.js`) is the place to start.
+
+## 13 – Push reminders
+
+Notifications on the phone (study reminders, the streak at risk), sent by the server (Lexicommons' `src/reminders.ts`, `src/webpush.ts`, parked with the server, item 23). The app's side: `push.js` (subscribing, the device's report) and Settings → Reminders (`shell/settings-reminders.js`); tests `scripts/test-reminder-turn-on.mjs` and the browser check `scripts/push-check.mjs`. Taken out with it (`wiring.patch`): the Reminders row and page in Settings, the "Want a reminder?" step after the first finished session (Done now goes straight out), Home's "Reminders are paused" card, the service worker's notification handling, and their wording, styles and design-page demos.

@@ -723,8 +723,7 @@ function keepState(state) {
     localStorage.setItem(STATE_KEY, JSON.stringify(state));
   } catch {}
 }
-/** This browser's device id in the files' names (8 hex, made once), or null when the browser keeps nothing. Reminders
- * (push.js) name the device by it too. */
+/** This browser's device id in the files' names (8 hex, made once), or null when the browser keeps nothing. */
 export function deviceTag() {
   try {
     const saved = localStorage.getItem(DEVICE_KEY);
