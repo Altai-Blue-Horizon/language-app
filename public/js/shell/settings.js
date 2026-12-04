@@ -15,7 +15,7 @@
 //   #settings/install[/<id>]         Add to Home Screen: this device's steps, or any device's (settings-install.js), from About
 //   #settings/admin                  an admin's: the sample learner, the first run, the sound test, the design system
 //   #settings/report                 Report a bug: what happened, a screenshot, and what goes along, shown (settings-report.js)
-//   #settings/language · ai · storage (Sync across devices) · data · about
+//   #settings/language · ai · sync (Sync across devices) · data · about
 // Every value from the server goes in as text, never as HTML.
 
 import { startRegistration } from "/vendor/simplewebauthn/index.js";
@@ -60,7 +60,6 @@ import { featureFlagsPage } from "./settings-flags.js";
 import { picturesPage } from "./settings-pictures.js";
 import { learnerView, mayShare, setLearnerView, sharingOpen } from "./sharing.js";
 import { learning, learningFromName, learningName } from "../study/learning.js";
-import { connect, disconnect, isConnected, knownProviders, listFiles, PROVIDERS, readFile, signInEnded, writeFile } from "/js/storage.js";
 import * as sync from "/js/sync.js";
 import { api, del, forgetMe, post, whoAmI } from "./api.js";
 import { forgetKeys } from "../ai/own-key.js";
@@ -192,7 +191,7 @@ function menu(page, ctx) {
     },
     refresh: () => menu(page, ctx),
   };
-  const key = JSON.stringify([ctx.me.user.name, learning(), learningName(), themeName, knownProviders().length ? Object.keys(PROVIDERS).filter((id) => isConnected(id)) : null, document.documentElement.lang]);
+  const key = JSON.stringify([ctx.me.user.name, learning(), learningName(), themeName, document.documentElement.lang]);
   if (drawnMenu.get(page) === key && page.childElementCount) return view;
   drawnMenu.set(page, key);
   const adminGroup = ui.group(null, [
@@ -213,7 +212,7 @@ function menu(page, ctx) {
     ui.group(null, [ui.listRow({ symbol: "palette-q", icon: "palette", title: "Appearance", value: themeName, href: "#settings/appearance" })]),
     ui.group(null, [
       ui.listRow({ symbol: "download-q", icon: "download", title: t("settings.downloads.title"), href: "#settings/downloads" }),
-      ...(knownProviders().length ? [storageRow()] : []),
+      syncRow(),
       ui.listRow({ symbol: "ai-q", icon: "plug", title: "AI", href: "#ai" }),
       ui.listRow({ symbol: "data-q", icon: "download", title: "Your data", href: "#settings/data" }),
     ]),
@@ -253,13 +252,10 @@ function voiceMenu(page) {
 
 // ---------- Account ----------
 
-const STORE_SHORT = { google: "Drive", dropbox: "Dropbox", onedrive: "OneDrive" };
-/** Settings' Storage row, naming the stores this site offers. */
-const storageRow = () => {
-  const on = Object.keys(PROVIDERS).filter((id) => isConnected(id));
-  // Your progress, packs and texts are with your account wherever the site keeps its copy (sync.js ACCOUNT_STORE); a storage of your own carries the rest.
+/** Settings' Sync row: your progress is with your account wherever the site keeps its copy (sync.js ACCOUNT_STORE). */
+const syncRow = () => {
   const account = sync.syncTargets().some((t) => t.id === sync.ACCOUNT_STORE);
-  return ui.listRow({ symbol: "cloud-q", icon: "cloud", title: "Sync across devices", value: [account ? "Your account" : null, ...on.map((id) => STORE_SHORT[id])].filter(Boolean).join(", ") || "Off", href: "#settings/storage" });
+  return ui.listRow({ symbol: "cloud-q", icon: "cloud", title: "Sync across devices", value: account ? "Your account" : "Off", href: "#settings/sync" });
 };
 
 const PROVIDER_NAMES = { google: "Google", github: "GitHub", apple: "Apple" };
@@ -1013,88 +1009,25 @@ function gameSettings(page, way, back) {
 
 // ---------- Your AI ----------
 
-// ---------- Storage ----------
+// ---------- Sync ----------
 
-function storage(page) {
-  // A copy on someone's own computer: no store's app is registered for its address, so there's nothing to connect here.
-  if (!knownProviders().length) {
-    page.replaceChildren(ui.pageTitle("Sync across devices", "A copy on your own computer has no cloud storage to connect. What's yours stays in this browser, and Your data can download all of it."));
-    return { title: "Sync across devices" };
-  }
+/** Sync across devices: when your progress last went to your account's own copy, Sync now, and what's kept there. */
+function syncPage(page) {
   const msg = message();
-  const list = el("ul", { part: "list" });
-  const check = async (provider) => {
-    const name = "lexicommons-check.json";
-    const payload = JSON.stringify({ hello: "Lexicommons", writtenAt: new Date().toISOString() });
-    await writeFile(provider, name, new Blob([payload], { type: "application/json" }), "application/json");
-    const listed = (await listFiles(provider)).find((f) => f.name === name);
-    if (!listed) throw new Error("the file was written but isn't in the folder");
-    const back = await (await readFile(provider, name)).text();
-    if (back !== payload) throw new Error("the file read back doesn't match what was written");
-    return `${PROVIDERS[provider]} works: wrote a file, found it, and read it back the same.`;
-  };
-  const offered = knownProviders();
-  const render = () => {
-    const synced = Object.fromEntries(sync.syncStatus().targets.map((t) => [t.id, t]));
-    list.replaceChildren(
-      ...Object.entries(PROVIDERS).filter(([provider]) => offered.includes(provider)).map(([provider, name]) => {
-        const connected = isConnected(provider);
-        const act = (label, run) => async () => {
-          try {
-            const text = await run();
-            if (text) msg.say(text, "right");
-          } catch (error) {
-            // A sign-in that ended (storage.js) is said on its own row, beside Connect: no second line saying it again.
-            if (error?.ended) msg.say("");
-            else msg.say(`${label}: ${error.message}`, "wrong");
-          }
-          render();
-          renderSync();
-        };
-        const target = synced[provider];
-        return ui.listRow({
-          title: name,
-          // A sign-in that ended (storage.js signInEnded) says so once, beside the Connect that makes a new one.
-          sub: connected
-            ? target?.error
-              ? `The last sync failed: ${target.error}`
-              : target?.at
-                ? `Synced ${when(target.at)}`
-                : "Connected"
-            : signInEnded(provider)
-              ? "Its sign-in ended. Connect it again to keep syncing."
-              : undefined,
-          trailing: el(
-            "span",
-            { class: "lx-row-end" },
-            connected
-              ? [
-                  ui.button("Check", { size: "sm", onclick: act(name, () => check(provider)) }),
-                  ui.button("Disconnect", { variant: "fade", size: "sm", onclick: act(name, async () => (await disconnect(provider), `${name} disconnected; its sign-in is gone from this device.`)) }),
-                ]
-              : ui.button("Connect", { variant: "fade", size: "sm", onclick: act(name, () => connect(provider)) }),
-          ),
-        });
-      }),
-    );
-  };
-  // What syncs through it, and when it last did.
   const state = el("ul", { part: "list" });
   const kept = el("ul", { part: "list" });
   const renderSync = (status = sync.syncStatus()) => {
-    // "Through your account", mid-sentence; a storage by its own name.
-    const names = status.targets.map((t) => (t.id === sync.ACCOUNT_STORE ? "your account" : t.name)).join(" and ");
     state.replaceChildren(
       ui.listRow({
         title: status.syncing ? "Syncing…" : !status.targets.length ? "Not syncing" : status.at ? `Last synced ${when(status.at)}` : "Not synced yet",
-        sub: !status.targets.length ? undefined : status.error ? `It didn't finish: ${status.error}` : `Through ${names}`,
+        sub: !status.targets.length ? undefined : status.error ? `It didn't finish: ${status.error}` : "Through your account",
         trailing: status.targets.length
           ? ui.button("Sync now", {
               size: "sm",
               onclick: async () => {
                 const after = await sync.syncNow();
                 if (after.error) msg.say(after.error, "wrong");
-                else msg.say(`Synced with ${names}`, "right");
+                else msg.say("Synced with your account", "right");
               },
             })
           : el("span"),
@@ -1110,16 +1043,10 @@ function storage(page) {
         }),
       ),
     );
-    render();
   };
   renderSync();
   const stop = sync.onSyncStatus(renderSync);
   sync.syncNow();
-  const flash = sessionStorage.getItem("lc_storage_flash");
-  if (flash) {
-    sessionStorage.removeItem("lc_storage_flash");
-    msg.say(flash, "right");
-  }
   // What's kept there and how it syncs, a press away.
   const whatsKept = () => {
     const sheet = ui.sheetLayer({ label: "What's kept there" });
@@ -1129,9 +1056,7 @@ function storage(page) {
         { class: "lx-stack lx-sheet-words" },
         el("h2", { class: "lx-sheet-title" }, "What's kept there"),
         kept,
-        el("p", {}, "Lexicommons only sees its own folder there, and the connection lives on this device."),
-        el("p", {}, "Each storage you connect keeps a whole copy, and your devices sync through it: a few seconds after a change, when you come back to the app, and every 15 minutes. When two devices change the same thing, the later change wins, going by each device's clock."),
-        el("p", {}, "Anyone who can change the files Lexicommons keeps there can change what syncs to your devices, so keep that storage to yourself; clearing your study progress everywhere goes through your account, so no file can do that. A book from the shelf or Explore goes as its place in your library, and is fetched again on the device that opens it."),
+        el("p", {}, "Your devices sync through your account's copy: a few seconds after a change, when you come back to the app, and every 15 minutes. When two devices change the same thing, the later change wins."),
       ),
     );
     sheet.lxOpen();
@@ -1139,11 +1064,8 @@ function storage(page) {
   page.replaceChildren(
     ui.pageTitle(
       "Sync across devices",
-      sync.syncTargets().some((t) => t.id === sync.ACCOUNT_STORE)
-        ? "Your progress, your packs and your texts are kept with your account, the same on every device you sign in on. Connect your own cloud to keep your packs' sounds in step too."
-        : "Your progress, packs and texts, the same on each of your devices, through your own cloud.",
+      sync.syncTargets().some((t) => t.id === sync.ACCOUNT_STORE) ? "Your progress, your packs and your texts are kept with your account, the same on every device you sign in on." : "Your progress stays on this device.",
     ),
-    el("section", { class: "lx-group" }, list),
     msg,
     el("section", { class: "lx-group" }, state, el("ul", { part: "list" }, ui.listRow({ title: "What's kept there", opens: "sheet", onclick: whatsKept }))),
   );
@@ -1155,29 +1077,14 @@ function storage(page) {
 const answers = (n) => `${n.toLocaleString()} ${n === 1 ? "answer" : "answers"}`;
 const day = (ms) => new Date(ms).toLocaleDateString(undefined, { month: "short", day: "numeric" });
 
-/** What syncs, said after "live on this device." (nothing without a storage connected). */
-function syncedNote() {
-  const status = sync.syncStatus();
-  // (Your account's own copy carries your progress, said where this note goes; this is about a storage of your own.)
-  const own = status.targets.filter((t) => t.id !== sync.ACCOUNT_STORE);
-  if (!own.length) return "";
-  const labels = status.kinds.map((k) => k.label.toLowerCase());
-  const list = labels.length > 1 ? `${labels.slice(0, -1).join(", ")} and ${labels.at(-1)}` : labels[0];
-  return ` With ${own.map((t) => t.name).join(" and ")} connected, your ${list} sync between your devices.`;
-}
-
 /**
- * Clearing study progress: on this device (two presses), or with a storage connected, everywhere (a sheet that says
+ * Clearing study progress: on this device (two presses), or with your account keeping its copy, everywhere (a sheet that says
  * so), and while a clear can still be undone, a row to bring it back.
  */
 function clearProgressRows(page, msg) {
   const targets = sync.syncTargets();
-  // Where a clear reaches, in words: with your account keeping its own copy, every device you're signed in on and that copy; and any
-  // storage of your own that's connected.
-  const kept = targets.some((t) => t.id === sync.ACCOUNT_STORE);
-  const own = targets.filter((t) => t.id !== sync.ACCOUNT_STORE).map((t) => t.name);
-  const names = kept ? ["your account's own copy", ...own].join(" and ") : own.join(" and ");
-  const reach = kept ? `on every other device you're signed in on at its next sync, and in ${names}` : `on every device using ${names} at its next sync`;
+  // Where a clear reaches, in words: with your account keeping its own copy, every device you're signed in on and that copy.
+  const reach = "on every other device you're signed in on at its next sync, and in your account's own copy";
   const again = () => data(page);
   const undo = async (id) => {
     try {
@@ -1242,7 +1149,7 @@ function clearProgressRows(page, msg) {
       page.append(sheet);
       sheet.lxOpen();
     };
-    rows.push(ui.listRow({ title: "Clear study progress everywhere", sub: kept ? `${answers(allEvidence().length)} so far, on every device and in your account's copy` : `${answers(allEvidence().length)} so far, on every device using ${names}`, trailing: el("span"), onclick: confirm }));
+    rows.push(ui.listRow({ title: "Clear study progress everywhere", sub: `${answers(allEvidence().length)} so far, on every device and in your account's copy`, trailing: el("span"), onclick: confirm }));
   }
   for (const batch of clearedProgress()) {
     rows.push(
@@ -1303,7 +1210,6 @@ function data(page) {
           wordBank: bankExport(),
           // The things you finished each day and your pauses: what your streak counts.
           streak: streakExport(),
-          storageConnections: Object.keys(PROVIDERS).filter((p) => isConnected(p)),
         },
       };
       const name = `lexicommons-export-${new Date().toISOString().slice(0, 10)}.json`;
@@ -1321,7 +1227,7 @@ function data(page) {
       ui.listRow({ title: "Download everything", trailing: el("span"), onclick: exportAll }),
       wordsRow(
         "What's in the download",
-        `Your account, your ways to sign in${aiConnected() ? " and tokens (no secrets)" : ""}, sessions, ${aiConnected() ? "connected apps, what your AI sent, " : ""}and from this device your appearance, study settings, study progress, your packs, ${aiConnected() ? "practices with your AI, " : ""}your texts' titles, where you are in each and your highlights and notes, and which storage you've connected.`,
+        `Your account, your ways to sign in${aiConnected() ? " and tokens (no secrets)" : ""}, sessions, ${aiConnected() ? "connected apps, what your AI sent, " : ""}and from this device your appearance, study settings, study progress, your packs, ${aiConnected() ? "practices with your AI, " : ""}your texts' titles, where you are in each, and your highlights and notes.`,
       ),
     ]),
     // The deletes, each saying what it takes: no heading over them (the 6 Nov audit).
@@ -1349,7 +1255,7 @@ function data(page) {
         practicesRow,
       ),
       ...(sync.syncTargets().length
-        ? [el("p", { part: "group-note" }, `${sync.syncTargets().some((t) => t.id === sync.ACCOUNT_STORE) ? "Your study progress, your packs and your texts are kept with your account." : "Your study progress, your packs and your texts go to your other devices through your own storage."}${syncedNote()}`)]
+        ? [el("p", { part: "group-note" }, `${sync.syncTargets().some((t) => t.id === sync.ACCOUNT_STORE) ? "Your study progress, your packs and your texts are kept with your account." : "Your study progress, your packs and your texts stay on this device."}`)]
         : []),
     ),
 
@@ -1381,8 +1287,7 @@ async function forgetDerived() {
 }
 
 /**
- * Everything Lexicommons keeps on this device, gone: progress, practices, packs, texts, the word bank, settings, the look, storage
- * connections, and what was worked out from them. After an account is deleted, and when another account takes the device for its own
+ * Everything Lexicommons keeps on this device, gone: progress, practices, packs, texts, the word bank, settings, the look, and what was worked out from them. After an account is deleted, and when another account takes the device for its own
  * progress (shell/other-owner.js). Nothing here asks the server anything.
  */
 export async function clearThisDevice() {
@@ -1397,7 +1302,6 @@ export async function clearThisDevice() {
   resetStudySettings();
   await theme.resetLook().catch(() => {});
   await theme.clearHistory();
-  for (const provider of Object.keys(PROVIDERS)) if (isConnected(provider)) await disconnect(provider).catch(() => {});
   await forgetKeys().catch(() => {});
   // Last, so nothing above brings them back: what was worked out from the progress and the packs, and kept.
   await forgetDerived();
@@ -1427,8 +1331,8 @@ function deleteAccountGroup(msg) {
       }),
       wordsRow(
         "What deleting takes",
-        "It removes your account from Lexicommons for good: your passkeys and other ways to sign in, tokens, connected apps, notes and files, and this device's progress, packs, texts, settings and storage connections.",
-        "What your own storage keeps stays there, yours to delete. Download everything first if you want a copy.",
+        "It removes your account from Lexicommons for good: your passkeys and other ways to sign in, tokens, connected apps, notes and files, and this device's progress, packs, texts, settings.",
+        "Download everything first if you want a copy.",
       ),
     ],
   );
@@ -1615,7 +1519,7 @@ export function renderSettings(page, rest, ctx, params = {}) {
   else if (section === "study") view = studyMenu(page);
   else if (section === "streak") view = streakSettings(page, params);
   else if (section === "language") view = languageSettings(page);
-  else if (section === "storage") view = storage(page);
+  else if (section === "sync") view = syncPage(page);
   else if (section === "data") view = data(page);
   else if (section === "install") view = installSettings(page, sub, ctx, params);
   else if (section === "about") view = about(page, ctx);

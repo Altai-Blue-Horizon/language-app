@@ -3,7 +3,7 @@
 // picks a file; none of it is in the app's shell.
 
 import { DeckError } from "./zip.js";
-import { sha256Hex } from "../storage.js";
+import { sha256Hex } from "../lx/hash.js";
 import { keepClip } from "../study/clips.js";
 
 export const QUIET_MS = 45_000; // no word from the worker for this long ends it

@@ -24,7 +24,6 @@ import { LANGUAGES } from "../lang/index.js";
 import { loadClips } from "../study/clips.js";
 import { checkPackInbox, startPackInbox } from "../study/pack-inbox.js";
 import { startStudyRecord } from "../ai/study-record.js";
-import { rememberProviders } from "../storage.js";
 import { startSync, syncNow } from "../sync.js";
 import { loadFrequency } from "../study/frequency.js";
 import { warmWhileIdle } from "../study/warm-idle.js";
@@ -1304,7 +1303,6 @@ async function start() {
   const tintaFirst = Promise.race([tintaComing.catch(() => {}), new Promise((resolve) => setTimeout(resolve, TINTA_WAIT))]);
   const [me] = await Promise.all([whoAmI(), loadProgress(), loadPacks(), loadClips(), loadWordIndex(), loadPlanKept(), listFirst, tintaFirst]);
   state.me = me;
-  rememberProviders(me.stores);
   setAiConnected(me.aiConnected);
   checkKeyPresence(me).catch(() => {});
   // Explore's home as last seen is this account's own (explore/home-data.js).
@@ -1334,8 +1332,7 @@ async function start() {
           }),
       }),
   });
-  // Your own storage (Settings → Storage), when one is connected: what's yours, the same on every device (sync.js).
-  // And your account's own copy of your progress, where the site keeps one (sync.js ACCOUNT_STORE): on from sign-in, nothing to connect.
+  // Your account's own copy of your progress, where the site keeps one (sync.js ACCOUNT_STORE): on from sign-in, nothing to connect.
   const syncStarted = startSync({ account: state.me.user.id, store: state.me.accountSync === true });
   // While an AI is connected, what you study goes to where it can read it (ai/study-record.js); with none, nothing does.
   startStudyRecord();

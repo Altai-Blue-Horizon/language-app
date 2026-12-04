@@ -6,7 +6,7 @@
 // offers only those, and the device's own voice reads the rest. A clip nothing on this device names any more goes
 // (pruneClips): recordings are personal, so none is kept for nothing.
 
-import { sha256Hex } from "../storage.js";
+import { sha256Hex } from "../lx/hash.js";
 import { soundsRight } from "./audio-bytes.js";
 
 const CLIPS = "lx-audio-v1";

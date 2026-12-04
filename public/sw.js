@@ -589,7 +589,7 @@ const SHELL = [
   "/js/read/fetch-again.js",
   "/audio/starter-word-order/manifest.json",
   "/audio/silence.mp3",
-  "/js/storage.js",
+  "/js/lx/hash.js",
   "/js/sync.js",
   "/js/speech/speech.js",
   "/js/speech/match.js",
@@ -643,8 +643,6 @@ const NEVER_CACHE = [
   "/token",
   "/register",
   "/.well-known/",
-  "/app/storage/callback",
-  "/app/storage/onedrive",
   "/app/key/callback",
   // The speech models: public/js/speech/store.js downloads and keeps them in its own cache, never here.
   "/models/",

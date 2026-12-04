@@ -4,7 +4,7 @@
 //      talking mixed in; the done log matching the evidence day by day; lessons in the path's order, a few passed by; and read back by the
 //      app's own sums (summary.js, the scheduler): about the words the preset names known, some slipping, a streak alive;
 //   2. the mode, in a child process with every store and the network stood in: while it's on, the progress stores it opens and the keys it
-//      writes are the sample's own, the person's keys stay byte for byte, and nothing goes out (sync with a connected storage, the study
+//      writes are the sample's own, the person's keys stay byte for byte, and nothing goes out (sync with the account's copy, the study
 //      record for an AI, an error report, practices collected, the practice snapshot, the account's clears); a reading
 //      place stays put. Its control: the same run with the switch off must fail every one of those, and four planted copies (the keys not
 //      the sample's, then sync's, the study record's and the practice collection's guard each taken out) must each be caught;
@@ -39,7 +39,6 @@ const REAL = {
   "lx.ai.record.v1": JSON.stringify({ device: "00112233aabbccdd" }),
   "lx.sync.v1": JSON.stringify({}),
   "lx.sync.device.v1": "a1b2c3d4",
-  "lc_storage_dropbox": JSON.stringify({ accessToken: "fake-access", refreshToken: "fake-refresh", expiresAt: Date.now() + 3_600_000 }),
 };
 
 async function scenario(mode, appDir) {
@@ -149,7 +148,7 @@ async function scenario(mode, appDir) {
   await attempt("clears", () => progress.refreshClears());
   await attempt("clear everywhere", () => progress.clearProgress({ everywhere: true }));
   await attempt("sync", async () => {
-    await sync.startSync({ account: "an-account" });
+    await sync.startSync({ account: "an-account", store: true });
     await sync.syncNow();
   });
   await new Promise((resolve) => setTimeout(resolve, 300));
@@ -187,7 +186,7 @@ const OUTBOUND = [
   [/\/api\/errors/, "an error report"],
   [/\/api\/practice\b/, "the practice room (collecting, or the snapshot)"],
   [/\/api\/progress\/clears/, "the account's clears"],
-  [/dropbox|googleapis|graph\.microsoft|\/api\/storage/, "your storage (sync)"],
+  [/\/api\/account\/sync/, "your account's copy (sync)"],
 ];
 function leaks(run) {
   const out = [];
@@ -231,7 +230,7 @@ await test("while it's on, only the sample's own stores are opened and written, 
 await test("its control: the same run with the switch off writes the person's stores and sends every one of those, and is caught", () => {
   const run = runScenario("real", APP);
   const found = leaks(run);
-  const need = ["opened lexicommons-study", "wrote lx.streak.v1", "changed lx.path.v1", "the study record for an AI", "an error report", "the practice room", "the account's clears", "your storage (sync)"];
+  const need = ["opened lexicommons-study", "wrote lx.streak.v1", "changed lx.path.v1", "the study record for an AI", "an error report", "the practice room", "the account's clears", "your account's copy (sync)"];
   const missed = need.filter((what) => !found.some((f) => f.includes(what)));
   ok(missed.length === 0, `the checker didn't see: ${missed.join(", ")} (it saw: ${found.join("; ")})`);
   return `${found.length} leaks seen`;
@@ -239,7 +238,7 @@ await test("its control: the same run with the switch off writes the person's st
 
 const PLANTS = [
   ["the sample's keys made the person's own", [["study/sample-mode.js", "export const sampleKey = (key) => (DEMO ? `${DEMO_PREFIX}${key}` : atStart ? `${SAMPLE_PREFIX}${key}` : key);", "export const sampleKey = (key) => key;"], ["study/sample-mode.js", "export const sampleDb = (name) => (DEMO ? `${name}${DEMO_DB_SUFFIX}` : atStart ? `${name}${SAMPLE_DB_SUFFIX}` : name);", "export const sampleDb = (name) => name;"]], ["wrote lx.streak.v1", "opened lexicommons-study"]],
-  ["sync's guard taken out", [["sync.js", "  if (sampleOn()) {\n    status = { ...status, syncing: false, error: \"Paused while the sample learner is on.\" };\n    tell();\n    return Promise.resolve(syncStatus());\n  }\n", ""], ["sync.js", '  if (sampleOn()) return "Paused while the sample learner is on.";\n', ""], ["sync.js", "  if (started || !account || sampleOn()) return;", "  if (started || !account) return;"], ["sync.js", "  if (!accountTag || sampleOn()) return;", "  if (!accountTag) return;"]], ["your storage (sync)"]],
+  ["sync's guard taken out", [["sync.js", "  if (sampleOn()) {\n    status = { ...status, syncing: false, error: \"Paused while the sample learner is on.\" };\n    tell();\n    return Promise.resolve(syncStatus());\n  }\n", ""], ["sync.js", '  if (sampleOn()) return "Paused while the sample learner is on.";\n', ""], ["sync.js", "  if (started || !account || sampleOn()) return;", "  if (started || !account) return;"], ["sync.js", "  if (!accountTag || sampleOn()) return;", "  if (!accountTag) return;"]], ["your account's copy (sync)"]],
   ["the study record's guard taken out", [["ai/study-record.js", "  if (sampleOn()) return;\n", ""]], ["the study record for an AI"]],
   ["the practice collection's guard taken out", [["practice/store.js", "  if (sampleOn()) return Promise.resolve({ count: 0, open: [] });\n", ""]], ["the practice room"]],
 ];

@@ -11,8 +11,8 @@ import { join, relative, resolve } from "node:path";
 const APP = resolve(process.argv[2] ?? new URL("..", import.meta.url).pathname);
 const PUBLIC = join(APP, "public");
 const ROUTER = "js/shell/main.js";
-// Pages of their own, outside the app: the two callbacks before it.
-const OUTSIDE = new Set(["js/storage-callback.js", "js/ai/own-key-callback.js"]);
+// Pages of their own, outside the app: the callback before it.
+const OUTSIDE = new Set(["js/ai/own-key-callback.js"]);
 let failed = 0;
 const report = (ok, what, detail = "") => {
   if (!ok) failed++;

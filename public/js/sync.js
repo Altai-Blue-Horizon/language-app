@@ -1,6 +1,5 @@
-// Your own storage keeping what's yours the same on every device (storage.js: Google Drive's hidden app-data folder,
-// Dropbox's Apps/Lexicommons, OneDrive's app folder). The connection lives on the device, and nothing passes through
-// Lexicommons' server.
+// Your account's own copy keeping what's yours the same on every device (the account's sync files on the server: below,
+// "the account's own copy"). The engine (syncWith) works with any store that lists, reads and writes files.
 // Each kind of data registers itself (registerSync) and gives its records by key: { at, value } for what's there, or
 // { at, gone: true, about? } for a deletion, so a sync never brings it back (about: what the kind needs to order it).
 // Deletions are kept for good: they're small, and a device away for months mustn't bring back what was deleted.
@@ -21,10 +20,10 @@
 // by its content, lexicommons-<kind>.<account>.<name>: written once by whichever device has one the storage hasn't,
 // read by a device that wants one it hasn't, and kept only if the kind says its bytes are its name (keep checks).
 // When: once started (startSync, after signing in), a few seconds after a kind says it changed, on coming back to the
-// app, when the network returns, every 15 minutes, and on Sync now (Settings → Storage). One sync at a time, across the
-// device's tabs.
+// app, when the network returns, every 15 minutes, and on Sync now (Settings → Sync across devices). One sync at a time,
+// across the device's tabs.
 
-import { isConnected, listFiles, PROVIDERS, readFile, sha256Hex, signInEnded, writeFile } from "./storage.js";
+import { sha256Hex } from "./lx/hash.js";
 import { sampleOn } from "./study/sample-mode.js";
 import { onReconnect } from "./lx/retry.js";
 
@@ -602,7 +601,7 @@ export async function syncWith(store, tag, device, remembered = {}, list = [...k
  * A kind of data that syncs: { id, label, icon?, counted?(n), records() → { key: record }, apply(newer) → [keys it
  * turned down]?, onChange?(fn), check?(record, key), shard?(key), shards?, prefer?(a, b), settle?(held), prepare?() }.
  *   id        lowercase letters, digits and dashes (it names the files)
- *   label, icon (icons.js), counted (how a count of its records reads, "12 answers"): how Settings → Storage lists it; counts(key):
+ *   label, icon (icons.js), counted (how a count of its records reads, "12 answers"): how Settings → Sync across devices lists it; counts(key):
  *             whether a record counts (a text's weave doesn't: it goes with its text)
  *   records   this device's records, deletions included; apply gets the ones newer than them. Given a Set of shards (a quiet sync's), it
  *             may give only theirs (any others are left out here)
@@ -652,7 +651,7 @@ export function registerBlobs(kind) {
 // accountSync). Its kinds (ACCOUNT_KINDS: the server refuses any other kind's file): answers, the done log and streak, the place on the path,
 // the word bank, reading places, highlights, sound settings, your packs (12 Nov 2026: one your AI made reached only the devices signed in
 // while the relay held it), your texts (a shelf or Explore book as its entry alone) and how you like to study (study/settings.js, less
-// what belongs to one device). Never the packs' recordings: those sync with a storage of your own.
+// what belongs to one device). Never the packs' recordings (blobs): those stay on the device for now.
 // Nothing is sent before sign-in (sync starts with the account), and signing out leaves this device's copy as it is.
 export const ACCOUNT_STORE = "account";
 export const ACCOUNT_KINDS = ["progress", "streak", "path", "word-bank", "highlights", "reading-place", "sound", "packs", "texts", "study-settings"];
@@ -683,14 +682,13 @@ const accountAdapter = {
 // merging one person's into another's account would follow them everywhere. So the device remembers the account its progress belongs to
 // ({ tag, syncedAt }): a device with no owner is adopted by the first account that syncs here; while another account is signed in, nothing
 // syncs either way (ownedByAnother), and the app offers that account its own progress here instead (shell/other-owner.js). syncedAt: when
-// this device last synced clean with its owner's copy, so the offer can say when some of it exists only here; ownAt: the same for a
-// storage of the owner's own (Drive, Dropbox, OneDrive), which is where their texts and packs go.
+// this device last synced clean with its owner's copy, so the offer can say when some of it exists only here.
 const OWNER_KEY = "lx.device.owner.v1";
 /** The device's owner as kept: { tag, syncedAt } or null. */
 export function deviceOwner() {
   try {
     const kept = JSON.parse(localStorage.getItem(OWNER_KEY) ?? "null");
-    return isObject(kept) && DEVICE.test(kept.tag ?? "") ? { tag: kept.tag, syncedAt: Number.isFinite(kept.syncedAt) ? kept.syncedAt : null, ownAt: Number.isFinite(kept.ownAt) ? kept.ownAt : null } : null;
+    return isObject(kept) && DEVICE.test(kept.tag ?? "") ? { tag: kept.tag, syncedAt: Number.isFinite(kept.syncedAt) ? kept.syncedAt : null } : null;
   } catch {
     return null;
   }
@@ -707,16 +705,11 @@ export const ownedByAnother = () => {
 };
 /** Makes the account signed in this device's owner (after the device's own data has been cleared for it: shell/other-owner.js). */
 export function ownThisDevice() {
-  if (accountTag) keepOwner({ tag: accountTag, syncedAt: null, ownAt: null });
+  if (accountTag) keepOwner({ tag: accountTag, syncedAt: null });
 }
 
-/** The storages this device syncs with: your account's own copy first (when the site keeps one), then each of yours that's connected: [{ id, name }]. */
-export const syncTargets = () => [
-  ...(accountStore ? [{ id: ACCOUNT_STORE, name: "Your account" }] : []),
-  ...Object.entries(PROVIDERS)
-    .filter(([id]) => isConnected(id))
-    .map(([id, name]) => ({ id, name })),
-];
+/** The stores this device syncs with: your account's own copy, when the site keeps one: [{ id, name }]. */
+export const syncTargets = () => (accountStore ? [{ id: ACCOUNT_STORE, name: "Your account" }] : []);
 
 function readState() {
   try {
@@ -767,15 +760,6 @@ export function syncStatus() {
     kinds: [...kinds.values()].map((k) => ({ id: k.id, label: k.label, icon: k.icon, counted: k.counted, ...status.kinds[k.id] })),
   };
 }
-
-const adapter = (provider) => (provider === ACCOUNT_STORE ? accountAdapter : storageAdapter(provider));
-const storageAdapter = (provider) => ({
-  list: () => listFiles(provider),
-  read: async (name) => (await readFile(provider, name)).text(),
-  write: (name, text, options) => writeFile(provider, name, new Blob([text], { type: "application/json" }), "application/json", options),
-  readBlob: (name) => readFile(provider, name),
-  writeBlob: (name, blob, options) => writeFile(provider, name, blob, blob.type || "application/octet-stream", options),
-});
 
 /** How many records of a kind this device has, deletions aside: what Settings → Sync across devices shows, "N on this device". */
 export async function localCount(id) {
@@ -875,7 +859,7 @@ async function syncAll({ quietly = false } = {}) {
   if (sampleOn()) return "Paused while the sample learner is on.";
   if (ownedByAnother()) return null;
   // A device with no owner yet is this account's from here on.
-  if (!deviceOwner()) keepOwner({ tag: accountTag, syncedAt: null, ownAt: null });
+  if (!deviceOwner()) keepOwner({ tag: accountTag, syncedAt: null });
   const state = readState();
   const remembered = (state[accountTag] ??= {});
   const device = deviceTag();
@@ -884,24 +868,17 @@ async function syncAll({ quietly = false } = {}) {
   for (const { id, name } of syncTargets()) {
     let targetError = null;
     try {
-      // Your account's copy takes progress alone, and no blobs (recordings, books' files): its kinds, as the server keeps them.
-      const own = id === ACCOUNT_STORE;
+      // Your account's copy takes its kinds alone, as the server keeps them, and no blobs (recordings).
       // A quiet sync passes by a kind with nothing new either way (syncWith's clean); Sync now, and Settings opening, go through all.
       const clean = cleanWith.get(id) ?? cleanWith.set(id, new Map()).get(id);
       if (!quietly) clean.clear();
-      const report = own
-        ? await syncWith(adapter(id), accountTag, device, (remembered[id] ??= {}), [...kinds.values()].filter((kind) => ACCOUNT_KINDS.includes(kind.id)), Date.now(), [], { clean })
-        : await syncWith(adapter(id), accountTag, device, (remembered[id] ??= {}), undefined, Date.now(), undefined, { clean });
-      // Its sign-in ended during this round (storage.js signInEnded): Settings says so on its row, beside Connect, so neither this
-      // line nor what's kept says it again; the next round leaves it out.
-      // Disconnected during this round (Settings → Sync across devices' Disconnect while it ran): its error is no one's now either.
-      if (!own && (signInEnded(id) || !isConnected(id))) continue;
+      const report = await syncWith(accountAdapter, accountTag, device, (remembered[id] ??= {}), [...kinds.values()].filter((kind) => ACCOUNT_KINDS.includes(kind.id)), Date.now(), [], { clean });
       for (const [kindId, r] of Object.entries(report)) {
         if (kindId.startsWith("blobs:")) {
           targetError ??= r.error;
           continue;
         }
-        if (own && r.notKept) {
+        if (r.notKept) {
           const here = notKept.get(kindId) ?? notKept.set(kindId, new Map()).get(kindId);
           for (const key of r.keptHere ?? []) here.delete(key);
           for (const [key, why] of Object.entries(r.notKept)) here.set(key, why);
@@ -919,14 +896,13 @@ async function syncAll({ quietly = false } = {}) {
         targetError ??= r.error;
       }
     } catch (e) {
-      if (id !== ACCOUNT_STORE && (signInEnded(id) || !isConnected(id))) continue;
       // A network failure is the browser's own words ("Failed to fetch", "Load failed"): say what it means instead.
       const network = e instanceof TypeError && /^(Failed to fetch|Load failed|NetworkError)/.test(e.message);
       targetError = network ? (navigator.onLine === false ? "you're offline; it syncs again once you're back." : "it couldn't be reached; it tries again in a while.") : (e?.message ?? String(e));
     }
     status.targets[id] = { at: targetError ? (status.targets[id]?.at ?? null) : Date.now(), error: targetError };
     // A clean sync with the account's own copy: what's on this device is with its owner's account as of now.
-    if (!targetError) keepOwner({ ...deviceOwner(), tag: accountTag, [id === ACCOUNT_STORE ? "syncedAt" : "ownAt"]: Date.now() });
+    if (!targetError) keepOwner({ ...deviceOwner(), tag: accountTag, syncedAt: Date.now() });
     if (targetError) error ??= `${name}: ${targetError}`;
   }
   keepState(state);

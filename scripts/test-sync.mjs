@@ -1557,7 +1557,7 @@ await test("pack inbox: a grammar download's 503 leaves a valid update to retry 
 
 const MP3 = ["boek-gelezen.mp3", "morgen-oma.mp3", "denk-regent.mp3"].map((name) => new Uint8Array(readFileSync(join(APP, "public/audio/starter-word-order/emma", name))));
 const clipOf = (bytes) => `${createHash("sha256").update(bytes).digest("hex").slice(0, 16)}.mp3`;
-/** A storage in memory that also keeps blobs (storage.js's readFile/writeFile for files that aren't JSON). */
+/** A storage in memory that also keeps blobs (readBlob/writeBlob for files that are not JSON). */
 function blobStore() {
   const store = memoryStore();
   let n = 0;

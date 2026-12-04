@@ -12,7 +12,6 @@ import { isSentence } from "../study/pack-items.js";
 import { allPacks, onPacksChange, packAudio, yourPack } from "../study/packs.js";
 import { entersTheDayNew } from "../study/deck.js";
 import { changePack, packOnAccount, packSharedHere, undoPackChange } from "../study/pack-inbox.js";
-import { isConnected, PROVIDERS } from "../storage.js";
 import { twoStepRow } from "./settings.js";
 import { lookToast } from "./look-watch.js";
 
@@ -30,7 +29,6 @@ const hasRecording = (id, itemId) => Object.values(packAudio(id)?.voices ?? {}).
 // What the page can promise about where a change goes, and no more.
 function reachLine(id) {
   if (packOnAccount(id)) return `Changes reach your other devices.${packSharedHere(id) ? " Explore keeps the version you shared until you share this one." : ""}`;
-  if (Object.keys(PROVIDERS).some((provider) => isConnected(provider))) return "Changes reach your other devices through your own storage. If two devices change this pack before they sync, one device's changes are lost.";
   return "Changes stay on this device.";
 }
 

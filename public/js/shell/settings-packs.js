@@ -23,7 +23,6 @@ import { drawnEmpty, twoStepRow, wordsRow } from "./settings.js";
 import { lookToast } from "./look-watch.js";
 import { hasClip, onClipsChange } from "../study/clips.js";
 import { clipsOf } from "../study/pack-audio.js";
-import { ACCOUNT_STORE, onSyncStatus, syncTargets } from "../sync.js";
 import { openLanguageSheet, primeLanguageChoices } from "./welcome.js";
 import { canGrow, iSpeak, interfaceSetting, isShipped, onInterfaceChange, setAppLanguage, setGrow, setISpeak, speaks } from "./interface-language.js";
 import { shippedLocales } from "../lx/locales.js";
@@ -335,30 +334,18 @@ function voicesGroup(id) {
 }
 
 // Its recordings on your other device (12 Nov 2026): your account keeps your packs but never their recordings (sync.js ACCOUNT_KINDS; the
-// relay holds a recording only on its way, clips.js), so a device that took this pack from your account has none of them until a storage
-// of your own brings them; meanwhile the device's own voice reads it. Said with the way to bring them, and gone once they're here or
-// coming (a storage of your own connected).
-const ownStorage = () => syncTargets().some((target) => target.id !== ACCOUNT_STORE);
-/** Calls fn when a storage of your own is connected or let go (not at every sync). Returns a stop. */
-function onOwnStorage(fn) {
-  let had = ownStorage();
-  return onSyncStatus(() => {
-    if (ownStorage() === had) return;
-    had = ownStorage();
-    fn();
-  });
-}
+// relay holds a recording only on its way, clips.js), so a device that took this pack from your account has none of them; meanwhile the
+// device's own voice reads it. Said once, and gone once they're here.
 function recordingsElsewhereGroup(id) {
   const manifest = yourPack(id)?.audio?.manifest;
   const clips = manifest ? clipsOf(manifest) : [];
   const missing = clips.filter((clip) => !hasClip(clip)).length;
-  if (!missing || ownStorage()) return null;
+  if (!missing) return null;
   return ui.group(null, [
     ui.listRow({
       icon: "cloud",
       title: "Its recordings are on your other device",
-      sub: `Your account keeps your packs but not their recordings. Connect your own cloud storage to bring ${missing === clips.length ? "them" : `the ${missing} missing`} here; until then this device's own voice reads it.`,
-      trailing: ui.button("Connect", { size: "sm", variant: "fade", onclick: () => (location.hash = "#settings/storage") }),
+      sub: `Your account keeps your packs but not their recordings, so ${missing === clips.length ? "they aren't" : `${missing} of them aren't`} here; this device's own voice reads it.`,
     }),
   ]);
 }
@@ -523,6 +510,6 @@ export function packSettings(page, id, back = toPacks) {
   };
   readChanges();
   follow(keepingNow(id));
-  const dispose = live(draw, voice.onVoicesChange, onClipsChange, onOwnStorage, () => onPacksChange(readChanges), () => onKeptChange((entry) => entry.packId === id && readChanges()), () => onKeeping((packId, now) => packId === id && follow(now)));
+  const dispose = live(draw, voice.onVoicesChange, onClipsChange, () => onPacksChange(readChanges), () => onKeptChange((entry) => entry.packId === id && readChanges()), () => onKeeping((packId, now) => packId === id && follow(now)));
   return { title, back, dispose };
 }
