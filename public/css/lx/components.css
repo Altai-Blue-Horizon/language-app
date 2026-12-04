@@ -1646,7 +1646,7 @@
   .lx-answer-head > [data-part="feedback"] { flex: 1; min-width: 0; }
 
   [data-part="session-summary"] { display: flex; flex-direction: column; gap: var(--space-5); }
-  :is([data-part="session-summary"], [data-part="reminder-step"]) h2 { margin: 0; font: 500 var(--size-28) / 1.1 var(--type-head); letter-spacing: var(--track-head); }
+  [data-part="session-summary"] h2 { margin: 0; font: 500 var(--size-28) / 1.1 var(--type-head); letter-spacing: var(--track-head); }
   .lx-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-2); }
   .lx-stat { display: flex; flex-direction: column; gap: 2px; padding: var(--space-3); border: 1px solid var(--hair); border-radius: var(--radius-16); background: var(--well); }
   .lx-stat strong { font: 600 var(--size-28) / 1 var(--type-mono); letter-spacing: -0.02em; }
@@ -2422,40 +2422,6 @@
   .lx-install-find > summary::-webkit-details-marker { display: none; }
   .lx-install-find[open] > summary > .lx-icon:last-child { transform: rotate(90deg); }
   .lx-install-done { display: flex; align-items: center; gap: var(--space-2); }
-  /* Reminders (shell/settings-reminders.js): "Reminders are paused" (the ask after a first finished session is a session step: below) */
-  [data-part="reminder-ask"] {
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-3);
-    margin-top: var(--space-5);
-    padding: var(--space-4);
-    border: 1px solid var(--edge);
-    border-radius: var(--radius-16);
-    background: var(--well);
-  }
-  [data-part="reminder-ask"] h3 { margin: 0; font: 600 var(--size-16) / 1.3 var(--type-ui); color: var(--ink-1); }
-  [data-part="reminder-ask"] p { margin: 0; color: var(--ink-2); font-size: var(--size-14); line-height: 1.45; }
-  [data-part="reminder-ask"][data-state="paused"] { margin: 0 0 var(--space-4); }
-  /* Tinta up in the top corner (shell/settings-reminders.js cardHead), floating: the title and the line's start beside him, the
-     rest of the line under him at the card's width. His box ends above the line's second row, so that row is already a full one. */
-  [data-part="reminder-ask"] .lx-ask-head { display: flow-root; }
-  [data-part="reminder-ask"] .lx-ask-head > [data-part="character"] { float: right; margin: calc(-1 * var(--space-3)) calc(-1 * var(--space-1)) 0 var(--space-3); }
-  [data-part="reminder-ask"] .lx-ask-text { display: block; min-width: 0; }
-  [data-part="reminder-ask"] .lx-ask-text > h3 + p { margin-top: var(--space-1); }
-  /* The ask after a first finished session: a step of its own after the summary's Done (study/session.js finish), one job and one Tinta.
-     Its title and line beside Tinta, as the day's moment stands on the summary before it; the time under them; its buttons in the bar. */
-  [data-part="reminder-step"] { display: flex; flex-direction: column; gap: var(--space-5); }
-  [data-part="reminder-step"] .lx-remind-head { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--space-3); align-items: center; }
-  [data-part="reminder-step"] .lx-remind-head > h2 { grid-column: 1; grid-row: 1; }
-  [data-part="reminder-step"] .lx-remind-head > p { grid-column: 1; grid-row: 2; margin: 0; color: var(--ink-2); font-size: var(--size-16); line-height: 1.45; }
-  /* Room at its side, as the moment's Tinta has. */
-  [data-part="reminder-step"] .lx-remind-head > [data-part="character"] { grid-column: 2; grid-row: 1 / span 2; margin-right: var(--space-4); }
-  /* "At" beside its time, on one line. */
-  [data-part="reminder-step"] [data-part="field"] { flex-direction: row; align-items: center; align-self: flex-start; gap: var(--space-3); font-size: var(--size-16); }
-  [data-part="reminder-step"] [data-part="field"] > [data-part="text-field"] { width: auto; min-width: 0; }
-  [data-part="reminder-step"] .lx-ask-status { margin: 0; color: var(--ink-2); }
-  [data-part="reminder-step"] .lx-ask-status:empty { display: none; }
-  .lx-reminder-fields { display: grid; grid-template-columns: minmax(7rem, 1fr) 2fr; gap: var(--space-3); padding: var(--space-2) var(--space-3) var(--space-3); }
 
   /* A finished session's moment (know/celebration-ui.js): the number, its line; a milestone's bigger, with Share */
   [data-part="celebration"] { display: flex; flex-direction: column; align-items: center; gap: var(--space-1); padding: var(--space-4) 0; text-align: center; }

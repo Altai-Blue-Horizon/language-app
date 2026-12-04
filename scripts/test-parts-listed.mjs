@@ -21,7 +21,7 @@ const OWED = {
   hundred: "desk-know", "hundred-head": "desk-know", "idea-card": "desk-know", "word-pile": "desk-know", "word-tile": "desk-know", "word-shelf": "desk-know",
   "concept-practice": "desk-study", "game-toggle": "desk-study", "game-toggles": "desk-study", "learn-more": "desk-study", "learn-sheet": "desk-study",
   "word-picture": "desk-study", "other-gender": "desk-study", "session-idea": "desk-study", "step-tags": "desk-study", reword: "desk-study",
-  "streak-calendar": "desk-read", "streak-month": "desk-read", "streak-month-days": "desk-read", "streak-day": "desk-read", "reminder-step": "desk-read",
+  "streak-calendar": "desk-read", "streak-month": "desk-read", "streak-month-days": "desk-read", "streak-day": "desk-read",
   "ai-practice": "desk-read", "reader-parallel": "desk-read", "reader-offer": "desk-read",
 };
 // Styled and never built or listed: rules that match nothing, to take out.

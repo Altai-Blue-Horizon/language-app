@@ -2,6 +2,10 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 3 Dec 2026 – Browser checks wait for step 5
+
+Lexicommons has about 150 browser checks (`scripts/*-check.mjs`). They drive the real app in Chrome against its local Cloudflare server, so none of them can run until the app runs on our own backend (step 5). Until then: a check whose whole subject is removed goes with it (e.g. `push-check.mjs` with reminders); the others stay as they are and are reviewed one by one in step 5, adapted to our local server or removed with a reason. Meanwhile every removal is checked by the automated tests and by loading the app in Chrome with a stand-in for the server's account answer.
+
 ## 3 Dec 2026 – What stays from Lexicommons (approved by Rafael)
 
 **Kept:** the learning engine (lessons, path, FSRS timing, placement, the 18 games, typed answers, scripts, packs and the pack editor); the app shell, interface-language system, themes, sounds and celebrations; home, streak and statistics; the try-out without an account; device sync (app side); speech through the phone's own recognizer; the mascot Tinta until the golden eagle replaces it; the Italian and Kazakh courses with their grammar notes, word pictures and audio; Dutch word list and packs as test data only.

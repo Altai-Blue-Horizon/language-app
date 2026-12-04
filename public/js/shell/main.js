@@ -52,7 +52,6 @@ import { renderExplore } from "../explore/explore.js";
 import { setExploreAccount } from "../explore/home-data.js";
 import { setAiAccount } from "../ai/client.js";
 import { copyOf, followSwipeBack, picture, slide as slidePage } from "./page-slide.js";
-import { startReminders } from "../push.js";
 import { sampleAtStart } from "../study/sample-mode.js";
 import { SAMPLE_PRESETS } from "../study/sample-learner.js";
 import { sampleMark as sampleMarkOf } from "./sample-mark.js";
@@ -1338,8 +1337,6 @@ async function start() {
   // Your own storage (Settings → Storage), when one is connected: what's yours, the same on every device (sync.js).
   // And your account's own copy of your progress, where the site keeps one (sync.js ACCOUNT_STORE): on from sign-in, nothing to connect.
   const syncStarted = startSync({ account: state.me.user.id, store: state.me.accountSync === true });
-  // Reminders on this device (push.js): the badge clears, and the device's report goes out when they're on.
-  startReminders();
   // While an AI is connected, what you study goes to where it can read it (ai/study-record.js); with none, nothing does.
   startStudyRecord();
   // Back or forward to an entry with the same address as this one (a page that put another's address in its place) fires no

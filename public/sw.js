@@ -591,8 +591,6 @@ const SHELL = [
   "/audio/silence.mp3",
   "/js/storage.js",
   "/js/sync.js",
-  "/js/push.js",
-  "/js/shell/settings-reminders.js",
   "/js/speech/speech.js",
   "/js/speech/match.js",
   "/js/speech/errors.js",
@@ -803,53 +801,3 @@ async function partOf(response, range) {
     },
   });
 }
-
-// ---------- reminders (src/reminders.ts sends them; push.js subscribes) ----------
-
-// Where a notification may open: only a page of the app itself.
-const appUrl = (value) => {
-  try {
-    const url = new URL(typeof value === "string" ? value : "/app/", location.origin);
-    return url.origin === location.origin && url.pathname.startsWith("/app/") ? url.href : `${location.origin}/app/`;
-  } catch {
-    return `${location.origin}/app/`;
-  }
-};
-
-// Every push shows a notification (Safari ends a subscription whose pushes don't). The message is Declarative Web
-// Push's JSON ({ web_push: 8030, notification: { title, body, navigate, … } }): newer Safari shows it itself, every
-// other browser hands it here. The app icon's badge counts the notifications not yet opened.
-self.addEventListener("push", (event) => {
-  let n = {};
-  try {
-    n = event.data?.json()?.notification ?? {};
-  } catch {}
-  const title = typeof n.title === "string" && n.title ? n.title.slice(0, 80) : "Lexicommons";
-  const body = typeof n.body === "string" ? n.body.slice(0, 200) : "";
-  event.waitUntil(
-    self.registration
-      .showNotification(title, { body, lang: "en", dir: "ltr", icon: "/icons/icon-192.png", data: { url: appUrl(n.navigate) } })
-      .then(() => self.registration.getNotifications())
-      .then((shown) => self.navigator.setAppBadge?.(shown.length))
-      .catch(() => {}),
-  );
-});
-
-// A tap opens the page it names: in the app's window when it's open, else a new one.
-self.addEventListener("notificationclick", (event) => {
-  event.notification.close();
-  const url = appUrl(event.notification.data?.url);
-  event.waitUntil(
-    (async () => {
-      const shown = await self.registration.getNotifications();
-      await self.navigator.setAppBadge?.(shown.length).catch?.(() => {});
-      const windows = await self.clients.matchAll({ type: "window", includeUncontrolled: true });
-      const app = windows.find((w) => new URL(w.url).pathname.startsWith("/app/"));
-      if (app) {
-        await app.focus();
-        return app.navigate(url).catch(() => app.postMessage({ type: "open", url }));
-      }
-      return self.clients.openWindow(url);
-    })(),
-  );
-});

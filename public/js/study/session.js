@@ -35,7 +35,6 @@ import { finishedGame, finishedLesson, finishedPractice, finishedSession, lesson
 import { applyPlacement, keepPlacement, placedSeeds, placementPlan } from "./placement.js";
 import { understoodWith } from "../know/word-index.js";
 import { placementOn } from "./path-place.js";
-import { beforeReminderStep, reminderStep } from "../shell/settings-reminders.js";
 import { streakNow } from "./done.js";
 import { momentOf } from "../know/celebrate.js";
 import { edge } from "../lx/edge.js";
@@ -328,8 +327,8 @@ function afterLessons(start) {
 }
 
 /**
- * tryOut (the try-out page, /try/): its summary says what the lesson taught and nothing that promises more (no streak, no "they're yours", no
- * reminder ask, nothing about keeping it), and its bar is the page's own actions ([{ label, variant, onclick }]), each ending the session first.
+ * tryOut (the try-out page, /try/): its summary says what the lesson taught and nothing that promises more (no streak, no "they're yours",
+ * nothing about keeping it), and its bar is the page's own actions ([{ label, variant, onclick }]), each ending the session first.
  */
 function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", tryOut = null } = {}) {
   // Find your level (study/placement.js) is a session of its own kind: its questions come one at a time as it finds where you are.
@@ -689,10 +688,6 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
   };
   root.addEventListener("pointerdown", rememberStep, true);
   document.addEventListener("keydown", rememberStep, true);
-  // Where and when the last press in the session went down (finish: the reminder step's double-tap guard).
-  let lastPress = null;
-  const notePress = (event) => (lastPress = { x: event.clientX, y: event.clientY, at: performance.now() });
-  root.addEventListener("pointerdown", notePress, true);
   const barPace = () => ({ duration: motion.duration("--dur-320", 320) });
   let barHoldsResult = false;
   let barMove = null; // what the bar was before this press: settled once the press's handlers have all run
@@ -2424,7 +2419,7 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
   let counted = false;
   function summary() {
     if (plan.placement) return placementResult();
-    current = { answered: true, continue: () => finish() };
+    current = { answered: true, continue: () => end() };
     // A finished session: the streak counts its day (done.js), once however often its summary is drawn, and the summary says what that made
     // (celebrate.js).
     if (!counted) {
@@ -2437,8 +2432,6 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
       if (!tryOut) keepStorage();
     }
     const moment = momentOf({ before: atStart.streak, after: streakNow(), wordsBefore: atStart.words, wordsAfter: wordsKnown() });
-    // Whether the server can send reminders, asked while the summary's up, so the ask after its Done knows (finish). (Not on a try-out.)
-    if (!tryOut) beforeReminderStep();
     updateProgress();
     const graded = results.filter((r) => r === "right" || r === "wrong");
     const right = graded.filter((r) => r === "right").length;
@@ -2489,7 +2482,7 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
         ? nextRow({ icon: "compass", title: `That was the last ${learningName()} lesson here`, sub: "See what's next", href: MORE_LESSONS })
         : null;
     const taught = plan.lesson ? plan.lesson.units.filter((unit) => touched.has(unit) && conceptState(unit, { until: startedAt }).isNew).length : 0;
-    const done = ui.button("Done", { variant: "white", size: "lg", onclick: () => finish() });
+    const done = ui.button("Done", { variant: "white", size: "lg", onclick: () => end() });
     // The tally on a till receipt: a list of what you did, torn off at the foot.
     const tallied = [
       plan.lesson ? null : el("div", { class: "lx-stats" }, stat(accuracy, "right", (n) => `${Math.round(n)}%`), stat(plan.steps.length, "steps", (n) => String(Math.round(n))), stat(minutes, minutes === 1 ? "minute" : "minutes", (n) => String(Math.round(n)))),
@@ -2506,7 +2499,7 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
         : plan.lesson && !taught && plan.lesson.idea && !plan.lesson.units.length
           ? el("p", { class: "lx-muted" }, `New: ${plan.lesson.idea.name}. It'll come up when you practice.`)
           : null;
-    // The summary is what the session gave you, and only that: the reminder ask comes after its Done, as a step of its own (finish).
+    // The summary is what the session gave you, and only that.
     show(
       el(
         "section",
@@ -2533,23 +2526,6 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
       return;
     }
     setBar(null, el("div", { class: "lx-answer-actions" }, again, done));
-  }
-
-  // A summary's Done (and Enter there). The first time, "Want a reminder?" comes as a step of its own (shell/settings-reminders.js
-  // reminderStep), shown once, in the session's own step change with its buttons in the bar, then out as Done goes. Every other time,
-  // straight out. (Not a sheet over the page it goes back to: that page has its own moment after a session, Study's Tinta hopping onto the
-  // new place, Home's throwing his drip into today's square.)
-  function finish() {
-    if (tryOut) return end();
-    const bar = (...buttons) => setBar(null, el("div", { class: "lx-answer-actions" }, ...buttons));
-    // Done's own press, when a finger or a pointer pressed it just now (not Enter): its second tap, in a double tap, is Done's too.
-    const from = lastPress && performance.now() - lastPress.at < 1000 ? lastPress : null;
-    const ask = reminderStep({ bar, done: () => end(), from });
-    if (!ask) return end();
-    // Enter goes on as Not now does: Turn on asks the system, so it waits for a press of its own.
-    current = { answered: true, continue: ask.notNow };
-    show(ask.node);
-    bar(...ask.buttons);
   }
 
   function emptyPlan() {

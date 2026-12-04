@@ -318,12 +318,3 @@ export function installCard({ inApp, onDismiss }) {
   );
 }
 
-/** Reminders that paused themselves, as a door: what's true now and the way back on (never what went unanswered). No drawing. */
-export function pausedCard() {
-  return el(
-    "a",
-    { part: "home-card", variant: "paused", href: "#settings/reminders?from=today" },
-    el("span", { class: "lx-hc-text" }, el("span", { class: "lx-hc-title" }, t("home.remindersArePaused")), el("span", { class: "lx-hc-sub" }, t("home.cardTurnThemBackOn"))),
-    icon("chevron"),
-  );
-}

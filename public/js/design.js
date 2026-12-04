@@ -1017,10 +1017,6 @@ function progressSection() {
       ["a milestone", celebration({ counted: true, days: 30, from: 29, firstDay: false, mended: false, restEarned: false, milestone: { kind: "days", n: 30 } }, { sound: false })],
       ["words", celebration({ counted: false, days: 30, from: 30, firstDay: false, mended: false, restEarned: false, milestone: { kind: "words", n: 500 } }, { sound: false })],
     ]),
-    demo(
-      "Reminders: the note when they've paused themselves (the ask after a first finished session is a step of the session: study/session.js finish)",
-      el("div", { part: "reminder-ask", state: "paused" }, el("div", { class: "lx-ask-head" }, ui.character({ size: 56, hidden: true }), el("div", { class: "lx-ask-text" }, el("p", {}, "Reminders are paused because the last few went unanswered."))), ui.button("Turn them back on")),
-    ),
   );
 }
 

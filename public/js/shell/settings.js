@@ -13,7 +13,6 @@
 //   #settings/study/packs/<id>       a pack's page (settings-packs.js); the list is Study's (#study/packs), and its old address opens it
 //   #settings/streak                 your streak, how it counts, and pausing it (settings-streak.js), from Home's streak
 //   #settings/install[/<id>]         Add to Home Screen: this device's steps, or any device's (settings-install.js), from About
-//   #settings/reminders              reminders on this device: each kind, the time, quiet hours (settings-reminders.js)
 //   #settings/admin                  an admin's: the sample learner, the first run, the sound test, the design system
 //   #settings/report                 Report a bug: what happened, a screenshot, and what goes along, shown (settings-report.js)
 //   #settings/language · ai · storage (Sync across devices) · data · about
@@ -66,8 +65,6 @@ import * as sync from "/js/sync.js";
 import { api, del, forgetMe, post, whoAmI } from "./api.js";
 import { forgetKeys } from "../ai/own-key.js";
 import { askAnywhereOn, setAskAnywhere } from "../ai/ask.js";
-import { remindersSettings } from "./settings-reminders.js";
-import { pushSupport } from "../push.js";
 import { openWelcome } from "./welcome.js";
 import { readSample, sampleOn } from "../study/sample-mode.js";
 import { newVersionReady, onNewVersionReady, reloadIntoNewVersion, runningVersion } from "./new-version.js";
@@ -195,7 +192,7 @@ function menu(page, ctx) {
     },
     refresh: () => menu(page, ctx),
   };
-  const key = JSON.stringify([ctx.me.user.name, learning(), learningName(), pushSupport().on, themeName, knownProviders().length ? Object.keys(PROVIDERS).filter((id) => isConnected(id)) : null, document.documentElement.lang]);
+  const key = JSON.stringify([ctx.me.user.name, learning(), learningName(), themeName, knownProviders().length ? Object.keys(PROVIDERS).filter((id) => isConnected(id)) : null, document.documentElement.lang]);
   if (drawnMenu.get(page) === key && page.childElementCount) return view;
   drawnMenu.set(page, key);
   const adminGroup = ui.group(null, [
@@ -212,7 +209,6 @@ function menu(page, ctx) {
     ui.group(null, [
       ui.listRow({ symbol: "tabs2-study-a", icon: "cards", title: "Study", href: "#settings/study" }),
       ui.listRow({ symbol: "speaker", icon: "speaker", title: "Sound and speech", href: "#settings/voice" }),
-      ui.listRow({ symbol: "bell-q", icon: "clock", title: "Reminders", value: pushSupport().on ? "On" : "Off", href: "#settings/reminders" }),
     ]),
     ui.group(null, [ui.listRow({ symbol: "palette-q", icon: "palette", title: "Appearance", value: themeName, href: "#settings/appearance" })]),
     ui.group(null, [
@@ -1619,7 +1615,6 @@ export function renderSettings(page, rest, ctx, params = {}) {
   else if (section === "study") view = studyMenu(page);
   else if (section === "streak") view = streakSettings(page, params);
   else if (section === "language") view = languageSettings(page);
-  else if (section === "reminders") view = remindersSettings(page, params);
   else if (section === "storage") view = storage(page);
   else if (section === "data") view = data(page);
   else if (section === "install") view = installSettings(page, sub, ctx, params);
