@@ -15,7 +15,7 @@ Lexicommons features that the app doesn't use yet. Each one is kept here with it
 | 12 | AI: ask your AI, own key, the AI tab, practice with AI, connecting an AI | – | Phase 6 | not yet |
 | 13 | Push reminders | – | Phase 4, on our server | not yet |
 | 14 | Book reader and library: books, woven texts, highlights | – | Phase 6 (stories) | not yet |
-| 15 | Anki import | – | Phase 6 (own word lists) | not yet |
+| 15 | Anki import | `anki/` | Phase 6 (own word lists) | 4 Dec 2026 |
 | 16 | Community and Explore | – | Not in the strategy; decided later | not yet |
 | 17 | On-device translator | – | Not in the strategy; decided later | not yet |
 | 18 | Whisper (speech recognition on the device) | – | When a Kazakh recognizer is tested (phase 3) | not yet |
@@ -36,3 +36,9 @@ Lexicommons' page with its plans and prices (`public/pricing.html`). The app is 
 ## 21 – Admin feature flags and "See the app as a learner"
 
 Two admin-only tools in Settings → Admin. Feature flags (`settings-flags.js`) turned features the server holds back on or off for previews; it needs Lexicommons' server (`/api/admin/flags`, `src/flags.ts`). "See the app as a learner" was a switch hiding what only an admin sees. Their two rows, the flags page's route and its wording (`settings.flags.*`, `settings.admin.flags`, `settings.admin.learnerView*`) are in `wiring.patch`. The learner view itself (`shell/sharing.js`) stays, since the AI and community code read it; it stays as it was last set. Three browser checks (`admin-ui-check`, `own-pack-check`, `privacy-check`) still use the switch; they are adapted in step 5.
+
+## 15 – Anki import
+
+Reading Anki decks (.apkg, .colpkg) into a pack of yours (`public/js/anki/`: its zip and SQLite readers, run in a worker, and the import page `#study/import`). Its tests: `scripts/test-anki.mjs` (needs `fixtures/anki-decks.mjs`, which stays because the server's test uses it too) and the browser check `scripts/anki-check.mjs`. Taken out with it: the "Add an Anki deck" button under Study → Your packs, its row in Settings → Packs, on Add your own pack and in Explore → Yours, and their wording; all in `wiring.patch`. Plain-card packs (a deck's front and back) stay in the app: the packs need that code too.
+
+For later (Rafael, 4 Dec 2026): own word lists should also come in from Excel (.xlsx), CSV, and cells copied from a spreadsheet. An .xlsx file is a zip of XML, so this folder's zip reader (`anki/zip.js`) is the place to start.

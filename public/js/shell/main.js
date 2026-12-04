@@ -116,11 +116,8 @@ const tabOf = (page) => {
   return page;
 };
 const SETTINGS_TAB = ["settings", "Settings", "gear"];
-// The tab lit for a page: its own, but Add an Anki deck (#study/import) lights the tab it was opened from (?from=), whose way back it
-// takes: Explore's Add your own and Explore's list, Settings → Packs. Study's own button opens it with no from: Study.
-const IMPORT_FROM = { own: "explore", explore: "explore", packs: "settings" };
-const litTab = ({ tab, rest, params }) =>
-  tab === "study" && rest[0] === "import" && Object.hasOwn(IMPORT_FROM, params?.from ?? "") ? IMPORT_FROM[params.from] : tab === "settings" ? "settings" : tabOf(tab);
+// The tab lit for a page: its own.
+const litTab = ({ tab }) => (tab === "settings" ? "settings" : tabOf(tab));
 
 const state = {
   me: null,

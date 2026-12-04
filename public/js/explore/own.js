@@ -24,8 +24,7 @@ export const ownRow = (lang) => ui.listRow({ icon: "plus", title: t("explore.own
 
 export function renderOwn(page, params = {}) {
   const lang = params.lang && LANGUAGES[params.lang] && params.lang !== "en" ? params.lang : learning();
-  const anki = ui.group(null, [ui.listRow({ symbol: "deck-q", title: t("explore.own.anki"), sub: t("explore.own.ankiSub"), href: `#study/import?${new URLSearchParams({ from: "own", lang })}` })]);
-  page.replaceChildren(ui.pageTitle(t("explore.own.title"), t("explore.own.sub", { language: languageName(lang) })), anki, byHand(lang), ...(aiConnected() ? [withYourAi(lang)] : []));
+  page.replaceChildren(ui.pageTitle(t("explore.own.title"), t("explore.own.sub", { language: languageName(lang) })), byHand(lang), ...(aiConnected() ? [withYourAi(lang)] : []));
   return { title: "Explore", back: { href: `#explore?lang=${lang}`, label: "Explore" } };
 }
 

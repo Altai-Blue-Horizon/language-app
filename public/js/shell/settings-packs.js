@@ -241,7 +241,6 @@ export function packsSettings(page, back) {
         : [drawnEmpty("empty-packs", `No packs for ${learningName()} on this device.`, "box")]),
       ui.group(null, [
         ui.listRow({ title: "Find packs in Explore", href: "#explore" }),
-        ui.listRow({ title: "Add an Anki deck", href: "#study/import?from=packs" }),
       ]),
       // The foot: what studying runs on now.
       el("p", { class: "lx-small lx-muted lx-packs-line" }, packsLine()),

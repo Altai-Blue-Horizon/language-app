@@ -1,0 +1,135 @@
+diff --git a/public/js/explore/explore.js b/public/js/explore/explore.js
+index f637794..3efe3b2 100644
+--- a/public/js/explore/explore.js
++++ b/public/js/explore/explore.js
+@@ -2179,7 +2179,6 @@ function renderYours(page) {
+   const foot = el(
+     "ul",
+     { part: "list", class: "lx-yours-more" },
+-    ui.listRow({ icon: "plus", title: t("explore.yours.anki"), href: "#study/import?from=explore" }),
+     // Asking and the terms only while sharing is open to this person; with it off, this page is what you shared before, to withdraw.
+     mayShare() ? ui.listRow({ icon: "chat", title: t("explore.yours.askForPack"), href: `#explore/requests?lang=${encodeURIComponent(learning())}` }) : null,
+     mayShare() ? ui.listRow({ icon: "globe", title: t("explore.yours.terms"), href: "#explore/terms" }) : null,
+diff --git a/public/js/explore/own.js b/public/js/explore/own.js
+index 349a803..5ed0ff3 100644
+--- a/public/js/explore/own.js
++++ b/public/js/explore/own.js
+@@ -24,8 +24,7 @@ export const ownRow = (lang) => ui.listRow({ icon: "plus", title: t("explore.own
+ 
+ export function renderOwn(page, params = {}) {
+   const lang = params.lang && LANGUAGES[params.lang] && params.lang !== "en" ? params.lang : learning();
+-  const anki = ui.group(null, [ui.listRow({ symbol: "deck-q", title: t("explore.own.anki"), sub: t("explore.own.ankiSub"), href: `#study/import?${new URLSearchParams({ from: "own", lang })}` })]);
+-  page.replaceChildren(ui.pageTitle(t("explore.own.title"), t("explore.own.sub", { language: languageName(lang) })), anki, byHand(lang), ...(aiConnected() ? [withYourAi(lang)] : []));
++  page.replaceChildren(ui.pageTitle(t("explore.own.title"), t("explore.own.sub", { language: languageName(lang) })), byHand(lang), ...(aiConnected() ? [withYourAi(lang)] : []));
+   return { title: "Explore", back: { href: `#explore?lang=${lang}`, label: "Explore" } };
+ }
+ 
+diff --git a/public/js/i18n/en/explore.js b/public/js/i18n/en/explore.js
+index 4111dab..cd417a4 100644
+--- a/public/js/i18n/en/explore.js
++++ b/public/js/i18n/en/explore.js
+@@ -107,7 +107,6 @@ export default {
+   "explore.yours.copy": ["Copy", "Explore's Share page: the button that copies the words to send your AI. One word."],
+   "explore.yours.copied": ["Copied", "Explore's Share page: said beside Copy once the words are copied. One word."],
+   "explore.yours.copyFailed": ["Couldn't copy: select the words and copy them.", "Explore's Share page: said beside Copy when the phone refuses the copy. One sentence."],
+-  "explore.yours.anki": ["Add an Anki deck", "Explore's Share page: the quiet row to bring in an Anki deck. A few words."],
+   "explore.yours.askForPack": ["Ask for a pack", "Explore's Share page: the quiet row to the request board. A few words."],
+   "explore.yours.terms": ["The sharing terms", "Explore's Share page: the quiet row to the sharing terms. A few words."],
+   "explore.changeTarget": ["Change target language", "Explore's home (explore.js renderHome): the row, with the language's flag and name at its end, that opens the list of languages whose packs to look at. A few words."],
+@@ -133,8 +132,6 @@ export default {
+   "explore.own.row": ["Add your own pack", "Explore's home (own.js ownRow): the row to Add your own pack, for everyone. A few words."],
+   "explore.own.title": ["Add your own pack", "Add your own pack (explore/own.js): the page's title. A few words."],
+   "explore.own.sub": ["Your own words and sentences in {language}, studied like any pack. It stays yours: nothing here is shared.", "Add your own pack: the line under its title. {language}: the language the pack is in (Dutch, …). One or two sentences."],
+-  "explore.own.anki": ["Add an Anki deck", "Add your own pack: the row to bring in a deck from Anki. A few words."],
+-  "explore.own.ankiSub": ["A deck file from Anki: .apkg or .colpkg", "Add your own pack: the line under Add an Anki deck. Keep the file endings as they are."],
+   "explore.own.byHand": ["Start one by hand", "Add your own pack: the heading over its name field, which starts an empty pack of yours. A few words."],
+   "explore.own.byHandNote": ["Give it a name, then add its words and sentences one at a time. You can change or delete any of them later.", "Add your own pack: the line under Start one by hand. One or two sentences."],
+   "explore.own.name": ["Its name", "Add your own pack, Start one by hand: the label over its name field. A few words."],
+diff --git a/public/js/shell/main.js b/public/js/shell/main.js
+index 25fd4fb..c51ac74 100644
+--- a/public/js/shell/main.js
++++ b/public/js/shell/main.js
+@@ -116,11 +116,8 @@ const tabOf = (page) => {
+   return page;
+ };
+ const SETTINGS_TAB = ["settings", "Settings", "gear"];
+-// The tab lit for a page: its own, but Add an Anki deck (#study/import) lights the tab it was opened from (?from=), whose way back it
+-// takes: Explore's Add your own and Explore's list, Settings → Packs. Study's own button opens it with no from: Study.
+-const IMPORT_FROM = { own: "explore", explore: "explore", packs: "settings" };
+-const litTab = ({ tab, rest, params }) =>
+-  tab === "study" && rest[0] === "import" && Object.hasOwn(IMPORT_FROM, params?.from ?? "") ? IMPORT_FROM[params.from] : tab === "settings" ? "settings" : tabOf(tab);
++// The tab lit for a page: its own.
++const litTab = ({ tab }) => (tab === "settings" ? "settings" : tabOf(tab));
+ 
+ const state = {
+   me: null,
+diff --git a/public/js/shell/settings-packs.js b/public/js/shell/settings-packs.js
+index 2a86961..78e8227 100644
+--- a/public/js/shell/settings-packs.js
++++ b/public/js/shell/settings-packs.js
+@@ -241,7 +241,6 @@ export function packsSettings(page, back) {
+         : [drawnEmpty("empty-packs", `No packs for ${learningName()} on this device.`, "box")]),
+       ui.group(null, [
+         ui.listRow({ title: "Find packs in Explore", href: "#explore" }),
+-        ui.listRow({ title: "Add an Anki deck", href: "#study/import?from=packs" }),
+       ]),
+       // The foot: what studying runs on now.
+       el("p", { class: "lx-small lx-muted lx-packs-line" }, packsLine()),
+diff --git a/public/js/shell/study.js b/public/js/shell/study.js
+index 29bd7f9..ea8d00a 100644
+--- a/public/js/shell/study.js
++++ b/public/js/shell/study.js
+@@ -4,7 +4,6 @@
+ // More ways to study and its pickers (#study/more, #study/concepts, #study/topics) are gone: an old link to one is Study.
+ 
+ import * as ui from "../lx/ui.js";
+-import { drawnEmpty } from "./settings.js";
+ import { el } from "../lx/ui.js";
+ import { CHUNKS, PACKS, PATTERNS, PATTERNS_IN_USE, TOPICS, ITEMS, WORD_PACKS, contentLanguage, describe, nameLang, sentenceUnits } from "../study/content.js";
+ import { conceptState, evidenceVersion } from "../study/progress.js";
+@@ -79,7 +78,6 @@ function packsSection() {
+       "div",
+       { class: "lx-inline-form lx-study-more" },
+       ui.button("Find packs", { icon: "compass", onclick: go(`#explore?lang=${learning()}`) }),
+-      ui.button("Add an Anki deck", { icon: "plus", onclick: go("#study/import") }),
+     ),
+     el("p", { class: "lx-muted lx-study-note" }, `Find packs in Explore for ${learningName()} or another language.`),
+   );
+@@ -319,37 +317,8 @@ function moreLessonsPage(page) {
+ 
+ 
+ 
+-// Where Add an Anki deck goes back to: the page it was opened from (?from=), else Your packs.
+-const IMPORT_FROM = { packs: { href: "#study/packs", label: "Your packs" }, explore: { href: "#explore/yours", label: "Share" }, own: { href: "#explore/own", label: "Add your own pack" } };
+-
+-// Add an Anki deck: the parser and its page load only now, so none of it is in the app's shell.
+-function importPage(page) {
+-  const from = new URLSearchParams(location.hash.split("?")[1] ?? "").get("from");
+-  let gone = false;
+-  let stop = null;
+-  // The router holds the page for its module (400 ms at most), so it comes in drawn, never empty and then filled.
+-  const loaded = import("../anki/page.js").then(
+-    ({ ankiImportPage }) => {
+-      if (!gone) stop = ankiImportPage(page).dispose;
+-    },
+-    () => !gone && page.replaceChildren(drawnEmpty("empty-offline", "Reading a deck needs a connection the first time. Try again once you're online.", "off")),
+-  );
+-  const lang = new URLSearchParams(location.hash.split("?")[1] ?? "").get("lang");
+-  const back = from === "own" && lang ? { ...IMPORT_FROM.own, href: `#explore/own?${new URLSearchParams({ lang })}` } : IMPORT_FROM[from] ?? IMPORT_FROM.packs;
+-  return {
+-    title: "Add an Anki deck",
+-    back,
+-    ready: loaded,
+-    dispose() {
+-      gone = true;
+-      stop?.();
+-    },
+-  };
+-}
+-
+ /** Renders the Study tab (or one of its pickers) into `page`; returns { title, back }. */
+ export function renderStudy(page, rest, params = {}) {
+-  if (rest[0] === "import") return importPage(page);
+   // Your packs: the one page (settings-packs.js), Study's way in.
+   if (rest[0] === "packs") return packsSettings(page, { href: "#study", label: "Study" });
+   // More ways to study and its pickers are gone (Study cards is a game, a concept is Choose your concepts, a topic its own pack): an old link

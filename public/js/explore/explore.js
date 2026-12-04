@@ -2179,7 +2179,6 @@ function renderYours(page) {
   const foot = el(
     "ul",
     { part: "list", class: "lx-yours-more" },
-    ui.listRow({ icon: "plus", title: t("explore.yours.anki"), href: "#study/import?from=explore" }),
     // Asking and the terms only while sharing is open to this person; with it off, this page is what you shared before, to withdraw.
     mayShare() ? ui.listRow({ icon: "chat", title: t("explore.yours.askForPack"), href: `#explore/requests?lang=${encodeURIComponent(learning())}` }) : null,
     mayShare() ? ui.listRow({ icon: "globe", title: t("explore.yours.terms"), href: "#explore/terms" }) : null,

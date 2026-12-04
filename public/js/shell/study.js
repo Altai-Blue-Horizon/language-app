@@ -4,7 +4,6 @@
 // More ways to study and its pickers (#study/more, #study/concepts, #study/topics) are gone: an old link to one is Study.
 
 import * as ui from "../lx/ui.js";
-import { drawnEmpty } from "./settings.js";
 import { el } from "../lx/ui.js";
 import { CHUNKS, PACKS, PATTERNS, PATTERNS_IN_USE, TOPICS, ITEMS, WORD_PACKS, contentLanguage, describe, nameLang, sentenceUnits } from "../study/content.js";
 import { conceptState, evidenceVersion } from "../study/progress.js";
@@ -79,7 +78,6 @@ function packsSection() {
       "div",
       { class: "lx-inline-form lx-study-more" },
       ui.button("Find packs", { icon: "compass", onclick: go(`#explore?lang=${learning()}`) }),
-      ui.button("Add an Anki deck", { icon: "plus", onclick: go("#study/import") }),
     ),
     el("p", { class: "lx-muted lx-study-note" }, `Find packs in Explore for ${learningName()} or another language.`),
   );
@@ -319,37 +317,8 @@ function moreLessonsPage(page) {
 
 
 
-// Where Add an Anki deck goes back to: the page it was opened from (?from=), else Your packs.
-const IMPORT_FROM = { packs: { href: "#study/packs", label: "Your packs" }, explore: { href: "#explore/yours", label: "Share" }, own: { href: "#explore/own", label: "Add your own pack" } };
-
-// Add an Anki deck: the parser and its page load only now, so none of it is in the app's shell.
-function importPage(page) {
-  const from = new URLSearchParams(location.hash.split("?")[1] ?? "").get("from");
-  let gone = false;
-  let stop = null;
-  // The router holds the page for its module (400 ms at most), so it comes in drawn, never empty and then filled.
-  const loaded = import("../anki/page.js").then(
-    ({ ankiImportPage }) => {
-      if (!gone) stop = ankiImportPage(page).dispose;
-    },
-    () => !gone && page.replaceChildren(drawnEmpty("empty-offline", "Reading a deck needs a connection the first time. Try again once you're online.", "off")),
-  );
-  const lang = new URLSearchParams(location.hash.split("?")[1] ?? "").get("lang");
-  const back = from === "own" && lang ? { ...IMPORT_FROM.own, href: `#explore/own?${new URLSearchParams({ lang })}` } : IMPORT_FROM[from] ?? IMPORT_FROM.packs;
-  return {
-    title: "Add an Anki deck",
-    back,
-    ready: loaded,
-    dispose() {
-      gone = true;
-      stop?.();
-    },
-  };
-}
-
 /** Renders the Study tab (or one of its pickers) into `page`; returns { title, back }. */
 export function renderStudy(page, rest, params = {}) {
-  if (rest[0] === "import") return importPage(page);
   // Your packs: the one page (settings-packs.js), Study's way in.
   if (rest[0] === "packs") return packsSettings(page, { href: "#study", label: "Study" });
   // More ways to study and its pickers are gone (Study cards is a game, a concept is Choose your concepts, a topic its own pack): an old link
