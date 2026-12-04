@@ -2,7 +2,7 @@
 // decides for every sound after it: on 5 Nov 2026 the celebration's chime set "ambient" and left it, and on an iPhone with the
 // silent switch on, every recording after a first finished lesson played nothing.
 //   1. no file under public/ but lx/audio-session.js names navigator.audioSession (the scan has a control: a planted line fails it;
-//      the temporary public/sound-test/ measures the types on a phone, and is left out);
+//      the scan covers every file);
 //   2. audioSessionFor: "microphone" → play-and-record, "idle" → auto, nothing else; no Audio Session API, or one that throws,
 //      changes nothing and throws nothing.
 // node scripts/test-audio-session.mjs [<app dir>]   (another copy's dir to see it fail on one from before) (exit 0 = pass)
@@ -40,8 +40,7 @@ let scanned = 0;
 for (const path of files(PUBLIC)) {
   scanned++;
   const rel = relative(PUBLIC, path);
-  // The temporary sound test (public/sound-test/) sets the types the app doesn't use, on purpose: it measures them on a phone.
-  if (rel === OWNER || rel.startsWith("sound-test/")) continue;
+  if (rel === OWNER) continue;
   const lines = touches(readFileSync(path, "utf8"));
   if (lines.length) others.push(`${rel}:${lines.join(",")}`);
 }

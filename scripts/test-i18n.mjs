@@ -253,9 +253,8 @@ check("the language family: every language has its name", i18n.languageLabel("nl
 
 // Every t("…") key in the app has English; every English key is used somewhere.
 const walk = (dir) => readdirSync(dir, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(join(dir, e.name)) : e.name.endsWith(".js") ? [join(dir, e.name)] : []));
-// The public home page uses its keys as data-t="<key>" (public/js/site.js puts a locale's words in; test-site-pages.mjs holds its English).
 // The server's own pages (src/pages.ts: the sign-in pages, Report a bug, the not-found page) take their words from the same English catalogs.
-const sources = [...walk(join(APP, "public/js")).filter((path) => !path.includes("/vendor/")), join(APP, "public/index.html"), ...readdirSync(join(APP, "src")).filter((name) => name.endsWith(".ts")).map((name) => join(APP, "src", name))];
+const sources = [...walk(join(APP, "public/js")).filter((path) => !path.includes("/vendor/")), ...readdirSync(join(APP, "src")).filter((name) => name.endsWith(".ts")).map((name) => join(APP, "src", name))];
 const keyUses = (files) => {
   const used = new Set();
   const calls = [];

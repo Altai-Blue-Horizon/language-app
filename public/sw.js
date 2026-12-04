@@ -31,7 +31,6 @@ const SHELL = [
   "/js/i18n/en/translate.js",
   "/js/i18n/en/settings.js",
   "/js/i18n/en/explore.js",
-  "/js/i18n/en/site.js",
   "/js/shell/interface-language.js",
   "/js/shell/interface-rules.js",
   "/js/translate/models.js",

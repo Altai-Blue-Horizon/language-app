@@ -11,9 +11,8 @@ import { join, relative, resolve } from "node:path";
 const APP = resolve(process.argv[2] ?? new URL("..", import.meta.url).pathname);
 const PUBLIC = join(APP, "public");
 const ROUTER = "js/shell/main.js";
-// Pages of their own, outside the app: the two callbacks before it, and the edge swipe test (public/edge-test/, temporary), which puts entries
-// in its own page's history on purpose to see what an iPhone's edge swipe does with them.
-const OUTSIDE = new Set(["js/storage-callback.js", "js/ai/own-key-callback.js", "edge-test/run.js"]);
+// Pages of their own, outside the app: the two callbacks before it.
+const OUTSIDE = new Set(["js/storage-callback.js", "js/ai/own-key-callback.js"]);
 let failed = 0;
 const report = (ok, what, detail = "") => {
   if (!ok) failed++;
