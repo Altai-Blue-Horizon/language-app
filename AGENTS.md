@@ -24,7 +24,7 @@ Every Claude session reads this file fully before touching the code.
 ## The project
 
 - **What:** a language-learning app by Altai Blue Horizon (ABH), a nonprofit. Mission: make languages accessible to everyone, especially underserved ones (Kazakh first), fun and effective; a learning tool for the children in Ulgii.
-- **Base:** a one-time copy of Lexicommons (AGPL-3.0 code, CC BY-SA 4.0 content), from the copy of its public repository `Imaginative-Prompting/lexicommons` downloaded in December 2026 (files dated 13 Nov 2026). Lexicommons is credited in the README, in `NOTICE`, and wherever its content is used. Its later changes are not merged; useful fixes may be picked up by hand.
+- **Base:** a one-time copy of Lexicommons (AGPL-3.0 code, CC BY-SA 4.0 content), from the copy of its public repository `Imaginative-Prompting/lexicommons` at commit `2130fd2` (12 Nov 2026), brought in unchanged on 3 Dec 2026 (see `docs/decisions.md`). Lexicommons is credited in the README, in `NOTICE`, and wherever its content is used. Its later changes are not merged; useful fixes may be picked up by hand.
 - **Hosting:** the ABH hosting (iTools, WordPress). App files served at `/app/`; backend = the WordPress plugin `abh-learn`; deploy = GitHub Actions → FTPS.
 - **Repository:** public, in the ABH GitHub organisation (`altai-blue-horizon/language-app`). The ABH website repository stays separate and private.
 - **Languages:** Italian (test language), then Kazakh; interface in English at launch.
@@ -99,7 +99,11 @@ Planned layout (confirmed and completed in phase 0):
 
 At the top level: `AGENTS.md` (this rulebook), `CLAUDE.md` (a pointer to it), `README.md` (with credits to Lexicommons), `NOTICE` (licences), `LICENSE` (AGPL-3.0).
 
-**Commands:** to be written in phase 0: how to run the app locally (WordPress with SQLite and PHP's built-in server, as in the earlier beta), run all tests, and deploy. Each command is listed with what it does and how to tell it passed.
+**Commands:**
+
+- `node scripts/test-<name>.mjs`: one test; exit 0 = pass. GitHub Actions (`.github/workflows/tests.yml`) runs all of them on every push; the run's summary lists failures.
+
+Still to be written in phase 0: how to run the app locally (WordPress with SQLite and PHP's built-in server, as in the earlier beta), run all tests, and deploy. Each command is listed with what it does and how to tell it passed.
 
 ## Definition of done
 

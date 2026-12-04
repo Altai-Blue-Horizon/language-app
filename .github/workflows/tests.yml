@@ -1,0 +1,52 @@
+# Runs every automated test on each push and pull request.
+# A test is a scripts/test-*.mjs file; it passes when it exits with 0.
+# Checks that need a running app and a browser (scripts/*-check.mjs) are not run here yet.
+name: Tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install packages
+        run: npm ci
+
+      - name: Run all tests
+        run: |
+          passed=0; failed=0; failures=""
+          mkdir -p test-logs
+          for t in scripts/test-*.mjs; do
+            name=$(basename "$t" .mjs)
+            if timeout 300 node "$t" > "test-logs/$name.log" 2>&1; then
+              passed=$((passed+1))
+            else
+              failed=$((failed+1)); failures="$failures $name"
+              echo "::group::FAILED $name"; tail -n 40 "test-logs/$name.log"; echo "::endgroup::"
+            fi
+          done
+          {
+            echo "## Tests: $passed passed, $failed failed"
+            for f in $failures; do echo "- $f"; done
+          } >> "$GITHUB_STEP_SUMMARY"
+          echo "passed=$passed failed=$failed"
+          [ "$failed" -eq 0 ]
+
+      - name: Keep the logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-logs
+          path: test-logs/
+          retention-days: 14
