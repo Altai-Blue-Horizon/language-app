@@ -19,7 +19,7 @@ Lexicommons features that the app doesn't use yet. Each one is kept here with it
 | 16 | Community and Explore | – | Not in the strategy; decided later | not yet |
 | 17 | On-device translator | – | Not in the strategy; decided later | not yet |
 | 18 | Whisper (speech recognition on the device) | – | When a Kazakh recognizer is tested (phase 3) | not yet |
-| 19 | Pricing page | – | As "Support us", later | not yet |
+| 19 | Pricing page | `pricing/` | As "Support us", later | 4 Dec 2026 |
 | 20 | Cloud storage (Google Drive, Dropbox, OneDrive) | `cloud-storage/` | No plan: progress goes with the account | 4 Dec 2026 |
 | 21 | Admin feature flags and "see as learner" | – | With our server | not yet |
 | 22 | The other ~115 languages' course files | – | One language at a time, when Rafael wants it | not yet |
@@ -28,3 +28,7 @@ Lexicommons features that the app doesn't use yet. Each one is kept here with it
 ## 20 – Cloud storage
 
 Learners could sync their progress through their own Google Drive, Dropbox or OneDrive. Taken out on 3 Dec 2026 (commit `caf98d0`): sync now goes only through the learner's account. Settings → Sync across devices shows the account sync and Sync now. No test of its own was in the app (the server's storage routes stay with `src/` until it is parked).
+
+## 19 – Pricing page
+
+Lexicommons' page with its plans and prices (`public/pricing.html`). The app is free; the page comes back reworked as "Support us" (donations with cosmetic goodies only, as the strategy says). Nothing in the app linked to it, so it has no `wiring.patch`. Lexicommons' old server (`src/app.ts`, `src/gate.ts`, `src/flags.ts`) and two of its browser checks (`scripts/flags-check.mjs`, `scripts/gate-check.mjs`) still name it; they are parked with the server (item 23).
