@@ -2,13 +2,38 @@
 
 Newest first. Each entry: date, decision, reason.
 
-## 3 Dec 2026 – What stays from Lexicommons (approved by Rafael)
+## 4 Dec 2026 – Parked, not deleted: what stays in the app (approved by Rafael)
 
-**Kept:** the learning engine (lessons, path, FSRS timing, placement, the 18 games, typed answers, scripts, packs and the pack editor); the app shell, interface-language system, themes, sounds and celebrations; home, streak and statistics; the try-out without an account; device sync (app side); speech through the phone's own recognizer; the mascot Tinta until the golden eagle replaces it; the Italian and Kazakh courses with their grammar notes, word pictures and audio; Dutch word list and packs as test data only.
+Replaces the list of 3 Dec 2026, which deleted features. Features not needed yet are **parked**: their code (with its tests) moves to `parked/`, the app no longer loads it, and its menu rows and links come out. Each comes back in its phase. The git history (commit `2130fd2`) is the backup.
 
-**Removed:** Lexicommons' Cloudflare server (at the end of step 4, once the plugin replaces it); AI features (ask, own key, practice room, MCP connections; back in phase 6); community (shared books, boards, moderation, corrections, requests, challenges); payments and pricing; the book reader and library; the on-device translator and Whisper; cloud storage (Google Drive, Dropbox, OneDrive); push reminders (back in phase 4); Anki import (back in phase 6); all other languages; the landing page, terms and test pages. Tests of removed parts go with them; tests that check kept code are adapted.
+**Stays in the app:**
+1. Learning engine: lessons, path, FSRS timing, placement, the 18 games, typed answers, letters and scripts, the session summary.
+2. The tabs Home, Study and Knowledge: words, grammar points (ideas), days, streak, statistics.
+3. The grammar book: back, reading the app's own grammar files (where it goes, Knowledge proposed, still to be confirmed).
+4. Courses: Italian, Kazakh (starter), Dutch (as test data only).
+5. Your own packs: Add your own pack by hand and the pack editor (its server part in step 4).
+6. Settings: language, study settings, sound and speech (the phone's own recognizer), appearance and themes, downloads, sync, your data, account, about, install.
+7. Admin: sample learner, pictures, first run, design system page.
+8. The try-out without an account and the first-run welcome.
+9. The mascot Tinta, until the golden eagle replaces it.
+10. Look sync and bug reports (our server takes them over in step 4).
+11. Landing page, privacy, terms and the two test pages: back, unlinked for now.
 
-Reason: phase 0 needs the smallest app that learns and syncs on our backend. Everything removed stays in the history at commit `2130fd2` and can be brought back when its phase comes.
+**Parked (with when each comes back):**
+12. AI: ask your AI, own key, the AI tab, practice with AI, connecting an AI (phase 6).
+13. Push reminders (phase 4, on our server).
+14. The book reader and library: books, woven texts, highlights (phase 6, stories).
+15. Anki import (phase 6, own word lists); its row in Add your own pack goes until then.
+16. Community and Explore: shared packs and books, requests, likes, reports, grammar suggestions (not in the strategy; decided later).
+17. The on-device translator (not in the strategy; decided later).
+18. Whisper, speech recognition on the device (until a Kazakh recognizer is tested, phase 3).
+19. The pricing page (becomes "Support us" later).
+20. Cloud storage (no plan to bring it back; progress goes with the account).
+21. Admin feature flags and "see as learner" (with our server).
+22. The other ~115 languages' course files (one language at a time, when Rafael wants them).
+23. Lexicommons' old server (`src/`), as the model for our own server in step 4.
+
+Reason: Rafael wants nothing lost and the app small; the strategy needs several of these features in later phases.
 
 ## 3 Dec 2026 – Lexicommons brought in unchanged, at commit 2130fd2
 

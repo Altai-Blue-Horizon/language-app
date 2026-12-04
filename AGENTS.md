@@ -52,7 +52,8 @@ Rafael is the director: he decides what the app does and how it looks. Claude bu
 
 - Fix the cause, never the symptom. No workarounds, no special cases bolted on to make a test pass.
 - If a fix needs a design change, stop and propose it first.
-- Code that is no longer used is removed in the same change, never left behind.
+- Our own code that is no longer used is removed in the same change, never left behind.
+- **Lexicommons features not needed yet are parked, never deleted:** their code and tests move to `parked/` (listed in `parked/README.md` with the phase each comes back in), and the app stops loading them. Nothing is parked or removed unless Rafael approved that exact item (4 Dec 2026).
 
 **Tests.**
 
@@ -125,4 +126,5 @@ Each entry: date, what happened, the rule it led to. Newest first.
 
 | Date | What happened | Rule |
 | --- | --- | --- |
+| 4 Dec 2026 | Stripping Lexicommons, Claude deleted whole features and went beyond the approved list (the grammar book, admin tools, new wording) without asking; Rafael wanted them hidden and kept, and lost track of what had changed. | Park, don't delete; touch only items approved one by one; before each step say in a few lines what will change, after it what did. |
 | 3 Dec 2026 | The first version of the app (Oct–Nov 2026) grew by adding features in batches from feedback, without tests or a written strategy; the code became hard to change and was abandoned. | Strategy before code; a test for every rule; small finished steps; foundations before features. |

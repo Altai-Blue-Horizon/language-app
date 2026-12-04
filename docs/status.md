@@ -1,23 +1,23 @@
 # Status
 
-Updated: 3 Dec 2026
+Updated: 4 Dec 2026
 
 ## Where we are
 
-Phase 0 (Foundation), step 2 done: Lexicommons is in the repository unchanged (commit 2130fd2) and GitHub Actions runs its tests on every push.
+Phase 0 (Foundation), step 3 under way. Cloud storage is removed (approved). The deletions of the landing and legal pages and of push reminders were undone on 4 Dec 2026: features are parked, not deleted (see `docs/decisions.md`). Nothing else has changed yet.
 
 ## Phase 0 steps
 
 1. [x] Create the repository with strategy, rulebook, licence and credits.
 2. [x] Bring in Lexicommons: copy the code, record its version, set up GitHub Actions to run the tests.
-3. [ ] Strip it down: remove community, AI, billing, translator and other parts not in the plan; adapt their tests.
+3. [ ] Strip it down: park the approved list (decisions.md, 4 Dec 2026) in `parked/`, one item at a time; bring back the grammar book.
 4. [ ] Backend: extend the `abh-learn` plugin with the jobs the app needs (login, sync files, progress clears, error reports).
 5. [ ] Connect and deploy: the app talks to the plugin and runs on staging at `/app/`.
 6. [ ] Check: Rafael logs in with a test account, does a lesson, and sees the progress on a second device.
 
 ## Next
 
-Step 3: strip it down. First a list of what goes and what stays, for Rafael's approval.
+Step 3: park the approved items. Before moving anything, describe the parking step to Rafael in a few lines.
 
 ## Open
 
