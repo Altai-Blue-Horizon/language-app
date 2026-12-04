@@ -57,9 +57,8 @@ import { reportPage } from "./settings-report.js";
 import { downloadsPage } from "./settings-downloads.js";
 import { languageSettings, packSettings, packsSettings, packsSummary } from "./settings-packs.js";
 import { packEditSettings } from "./settings-pack-edit.js";
-import { featureFlagsPage } from "./settings-flags.js";
 import { picturesPage } from "./settings-pictures.js";
-import { learnerView, mayShare, setLearnerView, sharingOpen } from "./sharing.js";
+import { learnerView, mayShare, sharingOpen } from "./sharing.js";
 import { learning, learningFromName, learningName } from "../study/learning.js";
 import * as sync from "/js/sync.js";
 import { api, del, forgetMe, post, whoAmI } from "./api.js";
@@ -1387,19 +1386,11 @@ function adminPage(page) {
       // One look for the four: a symbol as the root's, the value where there is one, and the end saying what a press does (the
       // sample learner's sheet with no chevron, the first run starting here, the two pages with theirs). No box on the sheet's row
       // here (shell.css .lx-admin), so the list reads as one.
-      // The learner view first (on until turned off here): with it on, the app shows what a learner sees. Feature flags under it. With
-      // it off and sharing closed to learners, Share and Ask for it are reached from here (Explore's face leaves them out).
-      const learnerRow = ui.switchRow({ symbol: "phone-q", title: t("settings.admin.learnerView"), sub: t("settings.admin.learnerViewSub"), checked: learnerView(), onchange: (on) => (setLearnerView(on), drawSharing()) });
-      const sharingRows = el("ul", { part: "list" });
-      const drawSharing = () =>
-        sharingRows.replaceChildren(
-          ...(learnerView() || sharingOpen()
-            ? []
-            : [ui.listRow({ symbol: "hint-q", title: t("settings.admin.ask"), href: `#explore/requests?lang=${learning()}` }), ui.listRow({ symbol: "share-q", title: t("settings.admin.share"), href: "#explore/yours" })]),
-        );
-      drawSharing();
+      // With the learner view off and sharing closed to learners, Share and Ask for it are reached from here (Explore's face leaves them
+      // out). The learner view's switch and Feature flags are parked (parked/admin-tools/); the learner view stays as it was set.
+      const sharingRows = learnerView() || sharingOpen() ? [] : [ui.listRow({ symbol: "hint-q", title: t("settings.admin.ask"), href: `#explore/requests?lang=${learning()}` }), ui.listRow({ symbol: "share-q", title: t("settings.admin.share"), href: "#explore/yours" })];
       body.replaceChildren(
-        el("section", { class: "lx-group lx-admin" }, el("ul", { part: "list" }, learnerRow, ui.listRow({ symbol: "data-q", title: t("settings.admin.flags"), href: "#settings/admin/flags" })), sharingRows),
+        ...(sharingRows.length ? [el("section", { class: "lx-group lx-admin" }, el("ul", { part: "list" }, ...sharingRows))] : []),
         el(
           "section",
           { class: "lx-group lx-admin" },
@@ -1533,7 +1524,6 @@ export function renderSettings(page, rest, ctx, params = {}) {
   else if (section === "install") view = installSettings(page, sub, ctx, params);
   else if (section === "about") view = about(page, ctx);
   else if (section === "report") view = reportPage(page, ctx);
-  else if (section === "admin" && sub === "flags") view = featureFlagsPage(page);
   else if (section === "admin" && sub === "pictures") view = picturesPage(page);
   else if (section === "admin") view = adminPage(page);
   else if (section === "downloads") view = downloadsPage(page, params.from === "speaking" ? { href: "#settings/study/speaking", label: "Speaking" } : undefined);

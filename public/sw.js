@@ -39,7 +39,6 @@ const SHELL = [
   "/js/shell/settings-translate.js",
   "/js/shell/settings-downloads.js",
   "/js/shell/sharing.js",
-  "/js/shell/settings-flags.js",
   "/js/shell/settings-pictures.js",
   "/vendor/bergamot/bergamot-translator.js",
   "/js/shell/study.js",

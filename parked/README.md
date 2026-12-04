@@ -21,7 +21,7 @@ Lexicommons features that the app doesn't use yet. Each one is kept here with it
 | 18 | Whisper (speech recognition on the device) | – | When a Kazakh recognizer is tested (phase 3) | not yet |
 | 19 | Pricing page | `pricing/` | As "Support us", later | 4 Dec 2026 |
 | 20 | Cloud storage (Google Drive, Dropbox, OneDrive) | `cloud-storage/` | No plan: progress goes with the account | 4 Dec 2026 |
-| 21 | Admin feature flags and "see as learner" | – | With our server | not yet |
+| 21 | Admin feature flags and "see as learner" | `admin-tools/` | With our server | 4 Dec 2026 |
 | 22 | The other ~115 languages' course files | – | One language at a time, when Rafael wants it | not yet |
 | 23 | Lexicommons' old server (`src/`) | – | Model for our server in step 4 | not yet |
 
@@ -32,3 +32,7 @@ Learners could sync their progress through their own Google Drive, Dropbox or On
 ## 19 – Pricing page
 
 Lexicommons' page with its plans and prices (`public/pricing.html`). The app is free; the page comes back reworked as "Support us" (donations with cosmetic goodies only, as the strategy says). Nothing in the app linked to it, so it has no `wiring.patch`. Lexicommons' old server (`src/app.ts`, `src/gate.ts`, `src/flags.ts`) and two of its browser checks (`scripts/flags-check.mjs`, `scripts/gate-check.mjs`) still name it; they are parked with the server (item 23).
+
+## 21 – Admin feature flags and "See the app as a learner"
+
+Two admin-only tools in Settings → Admin. Feature flags (`settings-flags.js`) turned features the server holds back on or off for previews; it needs Lexicommons' server (`/api/admin/flags`, `src/flags.ts`). "See the app as a learner" was a switch hiding what only an admin sees. Their two rows, the flags page's route and its wording (`settings.flags.*`, `settings.admin.flags`, `settings.admin.learnerView*`) are in `wiring.patch`. The learner view itself (`shell/sharing.js`) stays, since the AI and community code read it; it stays as it was last set. Three browser checks (`admin-ui-check`, `own-pack-check`, `privacy-check`) still use the switch; they are adapted in step 5.
