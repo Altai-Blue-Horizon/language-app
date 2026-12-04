@@ -1,0 +1,241 @@
+# Language app – learning strategy
+
+Copied from the working document on 3 Dec 2026. How learning works in the app. Every later decision and every line of code is checked against this document; a change to the rules is made here first.
+
+## Purpose and users
+
+**Mission:** make languages accessible to everyone, especially underserved ones, in a way that is fun and really works.
+
+- **Main user:** systematic learners of any language who find Duolingo too shallow and Anki too dry (grammar fans, Memrise users). They shape the product: depth, grammar, freedom.
+- **First niche:** serious learners of underserved languages, Kazakh first (people heading to Kazakhstan or Mongolia, diaspora, volunteers).
+- **Mission goal:** a learning tool for the children in Ulgii (English first, later more), the reason ABH builds the app.
+- Everyone else is welcome, but doesn't drive decisions.
+- **Nonprofit** for now, run by ABH. Later possibly donations that unlock goodies (e.g. a supporter badge, special avatar items): cosmetic only, never an advantage in learning, and coins are never sold.
+
+## Core principles
+
+- **Simple and intuitive.** A first-time user understands every screen without explanation. Every feature must earn the complexity it adds.
+- **Learners set their own speed.** Nothing blocks progress; the app informs and suggests, the learner decides.
+- **Rules before code.** A rule is decided and written here first, then built, then held by a test.
+- **Base:** the Lexicommons shell and learning engine (FSRS, evidence store, games), adapted carefully. Languages are added one at a time.
+- **Lean content.** No padding: fast learners must be able to move fast.
+
+## Learn and Repeat
+
+Repeat is the default and Learn is the choice. Learn moves you forward; Repeat keeps what you learned.
+
+- **Both have a path,** and learners see it often.
+- **Repeat** shows what is due. Later it offers focused choices (words only, verb drills such as "present tense" or "essere", lesson-style mix, one tense such as the subjunctive) and possibly a proposed repetition path.
+- **A large due pile** shows a warning before a new lesson. It never blocks.
+- **Extra practice** of items that aren't due is always allowed and counts by what it is worth (FSRS): early right answers add little, due ones a lot, mistakes always count; on the same day a right answer adds nothing. This leaves nothing to farm.
+
+**The Repeat section** has three parts: a Repeat path made of short paths of 5 stops, each stop one Repeat session filled with due and weak items first; finishing one raises a counter ("Paths solved: 12") and a new one appears, with a chosen focus (a grammar point, a topic, difficult words) or one picked by the system; a main Repeat button that picks the most pressing items (due first, weakest first); and menus for focused drills on a chosen topic (e.g. *por* vs. *para*, "Verbs → present tense").
+
+**On the Learn path,** each unit shows its memory strength, and a "Prove it" challenge (typing, no hints) can be taken per unit; passing it lifts the unit's items.
+
+**Session size** is one setting for both modes: Small (default), Medium or Large = 5, 7 or 9 new items in Learn, 10, 15 or 20 due items in Repeat, about 3–5, 5–7 or 8–9 minutes. Mistakes come back once before the end; another session can always follow.
+
+## Learn lessons
+
+- **Items first:** words and verb forms are introduced one at a time, Memrise style, with a picture where possible.
+- **Then in sentences:** each new item soon appears in short sentences where everything else is known.
+- **Grammar is discovered:** learners meet the forms in exercises first; the rule card follows after the first examples. Grammar has three depths: a plain-words rule card for everyone; a "More" view with terms, full tables and exceptions (default set by "Grammar: simple / detailed"); and a grammar section to look up every pattern met. Exercises always ask for forms; naming a grammar term only exists with detailed grammar on and counts little.
+- **Size, chosen by the learner:** 5, 7 or 9 new items per lesson, default 5. A new item is a new word, a new pattern, or each new irregular form; regular forms come along with their pattern. Each item comes back about 5 times in the lesson (about 25, 35 or 45 questions). At 9, early items return more often so they aren't lost.
+- **Mistakes in a lesson** come back before the lesson ends.
+
+## Items and verbs
+
+Three kinds of items keep the number of reviews small while tracking everything that matters.
+
+| Item | Example | Tracks |
+| --- | --- | --- |
+| Word | *parlare* | the word and its meaning |
+| Pattern | present · -are verbs | applying a rule to any regular verb |
+| Irregular paradigm | *essere* · present | forms that must be learned as they are |
+
+- A regular form (*parliamo*) counts for its word and its pattern; an irregular form (*siamo*) for its word and its paradigm.
+- The conjugation sheet trains a pattern (with mixed regular verbs) or an irregular paradigm.
+- **Every answer stores full detail** (verb, person, tense, form), so tracking can later switch to one item per form by recalculation, without losing progress.
+- Weak persons (e.g. voi forms) are kept as statistics, not tiers, and can drive focused Repeat.
+- **Exercise difficulty follows the item's tier:** recognition while an item is new, recall with help in the middle, recall from memory at the top. There is no strict split of exercises between Learn and Repeat.
+
+## Exercises
+
+The full Lexicommons set (18 games) plus new exercise families. Each exercise has a difficulty; the planner picks it to fit the item's tier. Mastery is the item's memory strength, fed by every exercise according to its difficulty.
+
+- **Building forms:** conjugation exercises and the ending builder as one family (stem + endings, slots per language). Variants from tapping tiles into a sheet to typing a full sheet or a stacked word.
+- **Transform it:** change one thing in a sentence (past, plural, negative, formal, other person); later several at once at high tiers.
+- **Find the mistake:** easy = exactly 1 error; medium = 1 or 2, number given; hard = 0, 1 or 2, number not given ("no mistake" about 1 in 4). Two errors always touch different words.
+- **Prepositions and cases:** pick or type the preposition or case form; counts for a pattern item.
+- **Challenge at the end (idea):** after a strong session, the last 1–2 exercises are a step harder.
+- **Listening:** sound pairs (one word, two near-identical options) and "tap the bubble you hear". Sound pairs start as a plain exercise counting for the words' hearing memory; full answer detail is kept, so they can become trackable items later.
+- **Dictation:** hear a sentence, type it. Low = some words given; middle = whole sentence with slow replay and word count; high = whole sentence, normal replay only. Checked word by word.
+- **Typing slips:** a small slip (accent, one letter) is "almost": second try, and right then counts as a small step. A slip that makes another real form (*parla* for *parli*) is wrong.
+- **Script and phonetics, for every language:** letters, sounds and reading rules. A short first-letters lesson (6–8 letters), then 1–2 new letters per lesson as words need them; the second script as an optional helper; a full script course on the side. Kazakh gets Latin/Cyrillic switching.
+- **Short stories:** every word tappable (meaning, sound, add to words), read-aloud with highlighting, 2–3 comprehension questions. One optional story at the end of each unit, plus a reading section where stories unlock at about 90% known words. Reading is exposure; only the questions count.
+- **Podcasts and songs:** both planned as formats, starting with openly licensed material (licence and credit kept), own content later.
+- **Dialogues:** scripted dialogues for everyone; conversation with the learner's own AI as an option for those who have one. No paid AI for now.
+- **Output (speaking and writing), three levels, all working offline.** Core rule: only grade what can be checked reliably; never mark a right answer wrong.
+  - **Closed:** e.g. translate a sentence. Main answers listed in the pack, usual variants generated (dropped subject, free word order, gender). "My answer should be accepted" reports feed the pack after review. Counts fully.
+  - **Guided:** free within a frame, e.g. *Mi chiamo [name] e abito a [city].* Slots accept categories; required forms are checked with grammar data; feedback per part; parts the app can't check are shown as "couldn't check", never as wrong. Counts per checked part.
+  - **Free:** e.g. describe your weekend. Offline: a model answer and a checklist, self-rated (counts little). With a teacher (groups) or the learner's own AI: real feedback.
+  - Exercises: answer the question, describe the picture, guided writing, shadowing. **Every unit ends with one output task.** Speaking follows the same levels; offline and for Kazakh it is "say it, compare with the model, rate yourself".
+- **The app learns from use:** anonymous answers from online learners reveal missing correct variants and common mistakes (which get their own feedback); answers graded by learners' own AI (with consent) become candidate model answers. Nothing goes live without a human check in the editor; improvements then reach every learner, offline ones included.
+
+## Repeat and timing
+
+Timing is adaptive (FSRS), shown as tiers. Every item has three memories, reading, hearing and saying (typing counts as saying), whatever mode reviews it. The planner picks the exercise for the weakest skill that is due. The tier shown is the lowest of the skills the learner trains.
+
+- **FSRS** tracks per item: stability (how long it would be remembered now), difficulty (how hard it is for this learner) and recall chance. An item is due when its recall chance falls to the target, 90%.
+- **Tiers** are stability ranges: tier 1 = under a day, up to tier 8 = over a year (exact boundaries to define).
+- **Answer rules in a real review:**
+  - Typing or speaking from memory: full credit, can lift an item to any tier.
+  - Recognition (choices, matching, listening): feeds reading or hearing only, so the saying memory, and with it the tier, stays low until the item is produced.
+  - Hint used (partial help, e.g. the first letter): counts as "hard": the memory grows a little and the item comes back soon. Shown the full answer: counts as not known.
+  - Wrong: FSRS lowers the stability; the tier follows.
+- **The tier system is explained to learners** inside the app (form to be decided).
+- **Patterns and irregular paradigms** are judged by pooled answers between reviews (85% right = good, 70% = hard, below = again); a run of misses (6 of the last 10) counts as a miss at once.
+- **Wrong choices** in recognition exercises come only from learned material or the current lesson, never from later material, and never words with heavy meanings.
+
+## Placement, breaks and difficult items
+
+- **Placement and test-out:** a placement test at the start, plus a short test-out for any unit at any time. Skipped items start with a medium memory and are checked soon in Repeat.
+- **After a break:** today's share comes first ("Today: 45"), with the full pile visible below it ("300 in total, spread over 7 days") and always doable.
+- **Difficult items:** detected in two steps, first quiet help (shown next to the word it is confused with, a memory hook), then the "Difficult words" drill. Never paused or hidden. Thresholds start at about 3 and 5 misses on different days and are tuned with real data.
+
+## Audio, typing and offline
+
+- **Course audio as stored files** (every lesson word and sentence), synthetic voices first, open recordings where licences allow; the phone's voice only as a fallback.
+- **Speaking exercises** for Italian from the start; for Kazakh only once a recognizer is tested.
+- **Kazakh typing:** a row with the special letters (ә ғ қ ң ө ұ ү һ і) above the keyboard; a close letter counts as "almost" unless it makes another real word. The app suggests installing the Kazakh keyboard once.
+- **Offline is a requirement:** learning works fully without internet; sign-up, groups, leaderboards, AI and new downloads need a connection. Audio is kept per unit to save space.
+
+## The first 5 minutes
+
+1. Pick a language (interface language from the phone).
+2. "New to it, or know some?" New: straight into lesson 1. Know some: short placement test.
+3. First lesson right away, without an account: 5 new words with pictures, sound and the eagle reacting.
+4. First success: "You learned 5 words!", the flame lights up.
+5. Then the account: "Save your progress" with nickname or email and password.
+6. One small choice: daily goal level and an optional reminder time.
+
+No settings tour; defaults stay until changed. The first lesson is the most polished part of the app. Exceptions: during the hidden test phase, sign-up with an invite code comes first; children's accounts are created by an adult.
+
+## Concept budget
+
+Everything is built, but learners meet one system at a time, when it starts to matter. How things are shown, hidden and introduced is decided in the design phase.
+
+| When | What appears |
+| --- | --- |
+| Day 1 | a lesson, first words, the streak flame |
+| First Repeat | tiers |
+| Day 3–7 | flame levels, Repeat paths |
+| Week 2 | daily quests, coins, avatar |
+| First unit done | unit levels, Prove it, grammar map |
+| Week 3+ | friends, leagues, Legendary |
+
+- Each new system gets a short introduction the first time (one screen, ideally with the mascot).
+- "Show me everything" in settings lets experienced learners skip ahead.
+- The three memories are never explained to normal learners; they see one tier, details live under "More".
+
+## Motivation
+
+Full gamification in the long term, designed fresh (not copied from the old app) and built in steps after the learning core works.
+
+- **What is rewarded:** a mix of consistency, real learning progress and effort; effort counts less per session above the daily goal, so nothing can be farmed.
+- **Streak with four daily levels:** any level keeps the streak alive; the flame takes the colour of the level reached, so doing more is visible without making the streak hard to keep. Colours to be decided.
+- **Learning milestones** on top (e.g. words at high tiers, patterns mastered, units finished).
+- **Reminders:** push notifications at a time the learner chooses (optional).
+- **Game feel is very important:** sounds, animations and reactions on every answer and milestone.
+- **Daily quests:** small changing tasks each day.
+- **Streak protection:** can be bought with coins earned in the app (coins are never sold for money).
+- **Friends:** follow friends, friend streaks.
+- **Unit levels on the Learn path:** each unit can be levelled up (e.g. 1–5, then Legendary) with harder challenges. Earned levels stay (for now); memory strength is shown separately, e.g. as a glow that dims when the unit is neglected. This is how learners keep going after the last unit, together with the Repeat section.
+
+## Me page
+
+- **My space:** avatar, level, coins, today's flame.
+- **Achievements:** a showcase of awards and milestones; locked ones as outlines with a hint.
+- **Statistics, two layers:** nice (word pile, everyday coverage, activity calendar in flame colours, growth, can-do list) and useful, one tap deeper (three skills, weak spots with "drill this", grammar map, memory health, forecast).
+- **Idea for later:** the avatar's space as a room (a yurt or a flat) where awards appear as objects and coins buy decorations.
+
+## Learners and accounts
+
+- **Open to everyone in the end; hidden at first** for testing (site gate and invite-only sign-up, both switches).
+- **Sign-in with nickname or email, plus a password,** on WordPress user accounts: passwords stored only as secure hashes, limited wrong attempts, tested. Passkeys can be added later as an option.
+- **Password reset:** by email link; for nickname-only accounts by an admin (later a group leader).
+- **Groups with leaders** (e.g. teachers): invite codes, password resets, the group's progress. Later group rankings and a global leaderboard; children are not shown on the global leaderboard.
+- **Teachers (groups phase):** assignments of units, lessons, word lists or drills with a due date, shown as highlighted tasks and counting toward quests; teachers see totals per child, not answers. Class word lists created or imported and pushed to the group. Shared devices: quick switching between children's accounts on one phone or tablet (avatar plus a simple PIN), progress kept separate, offline included. Idea for later: a classroom mode on a projector.
+- **Children's mode and adult mode.** Content items can be tagged (e.g. adult topics, slang, strong language). Adult mode includes real-life language: adult topics by default, slang and curse words as an opt-in switch, since they matter for real use. Children's mode (set automatically on accounts created by an adult) never shows tagged items; it has fewer menus, no leaderboards outside the group, no friends with strangers, audio and icon instructions, and short sessions. Courses for children are child-friendly from the start. Later: an optional daily screen-time limit set by a parent or teacher.
+- **Interface language:** the phone's language when available, otherwise chosen at the start, changeable in settings. English at launch; the translation system ready from day one; a Kazakh interface before the English course for children. Each course is "from X to Y"; explanations are written per interface language.
+- **Children's privacy:** as little data as possible (nickname, no real name, email, photos or location); never public; leaders see progress, not answers; children's accounts created by an adult with an invite code; deletion on request; a plain-words privacy notice. Legal details (Swiss law, GDPR, Mongolian law) checked before the app opens to children.
+
+## Content
+
+- **Kazakh:** standard Kazakh as the base; Ulgii variants as notes and accepted answers, checked by the ABH team (e.g. answering the phone: алло in standard use, бар ма? in Ulgii, a literal Mongolian borrowing). Cyrillic is the main script; a switch shows Latin instead (or either small beneath the other). Latin text is generated from Cyrillic with a conversion table using the 2021 alphabet, so a future change only updates the table. Register (сіз / сен, and *Lei* / *tu* in Italian) is taught deliberately, with culture notes.
+- **Idea for later: community recordings.** Native speakers record course words and sentences in the app under an open licence; recordings are checked before use; children don't record without an adult's consent.
+- **Content pipeline:** (1) curriculum per level; (2) Claude drafts units as pack files; (3) automatic checks, then a human check: the builder for languages he knows well, a native speaker for the others (required, e.g. the ABH team for Kazakh); (4) publish through the editor. Learners can report mistakes.
+- **Courses are extended, improved and revised regularly,** guided by learner reports and by which items most learners get wrong.
+- **Sustainability:** costs near zero for now (hosting already paid, no paid AI); later costs (voices, hosting) covered by ABH, donations or grants. The app must not depend on one person: the rulebook and docs let others continue, the code is public, and content review is a shareable role.
+- **Pack files and an editor, one source of truth.** Courses are pack files as in Lexicommons; the in-app editor edits the pack itself. Editor changes, imported files and AI-written content all pass the same checks before going live. Changes are drafts until published; earlier versions can be restored.
+- **First languages:** Italian and Kazakh. English for Kazakh speakers later.
+- **Curriculum by CEFR level:** each course is planned as a syllabus mapped to A1–C2 (what each unit teaches); levels are visible on the path and in statistics.
+- **Culture:** cultural notes and content (e.g. Kazakhstan, Bayan-Ulgii, the Italian-speaking world) are part of the courses.
+- **Own word lists:** learners can import vocabulary (tab-separated lists, Anki decks), create their own sets, keep them online and share them.
+- **Reference section:** look up any verb's full conjugation or any word's endings, also outside the course.
+- **Courses grow by adding units** (written by hand or with AI help, through the editor or as files).
+- **Open material** (books, audio, songs) always keeps its licence and credit.
+
+## Identity
+
+The app has its own character, not a reskin of Lexicommons.
+
+- **One design system, several themes:** buttons, layout and functions stay exactly the same; themes change colours, fonts, backgrounds, decorations and mascot style. Planned themes: NGO (clean, corporate), Kazakh, Mongolian, School. One theme is finished first, the others follow.
+- **Mascots:** animals from Mongolia, with the golden eagle as the main mascot.
+- **Name:** to brainstorm later.
+
+**Start:** the first phases use Lexicommons' design and word pictures (credited); the own identity (themes, mascots, art) comes later. Word pictures can then be extended in the same style; the mascots get their own look, ideally set by an artist from the region.
+
+**Design rules:** animations stay light and never block a tap; pictures and audio load per unit. Phones in the target regions are mostly capable and village internet is good, so the real need is offline use when people leave network coverage. **Accessibility:** tiers never shown by colour alone (each also has a shape or symbol), adjustable text size, good contrast, large touch targets, audio instructions for children who can't yet read the interface.
+
+## Measuring what works
+
+A few anonymous numbers guide course revision and what to build next.
+
+- **Measured:** learners active after 1, 7 and 30 days; items reaching higher tiers per week and memory health; where learners stop; items and exercises with the most mistakes; use of Learn vs. Repeat, drills and session sizes.
+- **Rules:** counts only, never content; children's data only as group totals; a visible, switchable setting (on by default for adults); stored on the app's own server, no third-party trackers.
+
+## Hosting
+
+- **ABH hosting (iTools).** The app's files are served from the hosting (e.g. `/app/`); the backend is the adapted WordPress plugin `abh-learn`; course packs, pictures and audio are plain files; deploy stays GitHub Actions → FTPS.
+- **The backend's jobs (about 15):** sign-up, login, logout, password change and reset (on WordPress user accounts), account info, export and deletion, storing progress files for sync, clearing progress with undo, error reports. Learning itself runs on the phone.
+- **Limits:** fine for hundreds to a few thousand active learners; WordPress updates are checked before going live; regular backups. Because the backend only stores accounts and files, it can move to a bigger server later without changing the app.
+- **Later:** connecting learners' own AI needs extra work in PHP (phase 6).
+
+**Relation to Lexicommons:** a one-time copy. The code is fully ABH's from then on; the rulebook records the Lexicommons version it started from, so later improvements can be compared and picked up by hand.
+
+**Open source:** the app and the `abh-learn` plugin live in a public repository in the ABH GitHub organisation (altai-blue-horizon) under AGPL; all course content is CC BY-SA. Lexicommons is credited clearly, and others (Lexicommons' creator included) are welcome to take inspiration from the project. The ABH website repository stays private.
+
+## Phases
+
+Each phase ends with a usable, tested app; nothing from a later phase is started early.
+
+| Phase | Goal | Contains | Done when |
+| --- | --- | --- | --- |
+| 0. Foundation | Base runs | Lexicommons stripped down, rulebook, backend jobs added to the abh-learn plugin | The stripped app runs at /app/ on the ABH hosting; a test account logs in, learns and syncs between two devices |
+| 1. Core (MVP) | Learning works | Learn/Repeat, three memories, tiers, session sizes, Repeat paths, nickname/email login, offline, sounds and reactions, first-5-minutes flow, anonymous measuring | The builder and 5 testers use it daily for 2 weeks |
+| 2. Italian | First real course (test language) | A1 curriculum with output tasks, editor and import, building forms, transform, find the mistake | A tester finishes A1 |
+| 3. Kazakh | Main language | Script course and switch, ending builder, letter row, audio, Ulgii variants, Kazakh A1 checked by the ABH team | First Kazakh learners from ABH |
+| 4. Motivation | Retention | Streak flames, quests, achievements, Me page, notifications, avatar, coins, unit levels, concept budget | Testers return more often (measured) |
+| 5. Groups and children | Ulgii and classes | Groups, leaders, assignments, class lists, shared devices, children's mode, privacy check | A first class uses it |
+| 6. Depth | Rich app | Stories, dialogues, podcasts, reference, own lists, friends, leagues, culture, community recordings, English for Kazakh speakers | — |
+
+Italian comes first as the test language: problems in the core show up faster in a well-known language, before Kazakh content that needs native-speaker checks is built on top.
+
+## Open questions
+
+- [ ] The end of a lesson: separate screen, path with panel, or path only. To be decided with mockups.
+- [ ] Exact tier boundaries and tier colours.
+- [ ] How the tier system is explained in the app.
+- [ ] A better name for Repeat.
+- [ ] Design of the Repeat path, the end of a lesson and the streak colours, in the mockup phase.

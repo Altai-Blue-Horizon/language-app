@@ -1,0 +1,123 @@
+# Language app – rulebook for Claude
+
+Every Claude session reads this file fully before touching the code.
+
+## How to use this rulebook
+
+- **Read it fully before any work.** `CLAUDE.md` contains only a pointer to this file.
+- **Sources of truth, in this order:**
+  1. The learning strategy (`docs/strategy.md`): what the app does and why. A change to how learning works is made there first, approved by Rafael, then built.
+  2. This rulebook: how the app is built.
+  3. The code and its tests: what is built.
+- **When they disagree,** stop and ask. Never resolve a conflict silently in code.
+- **Keep it current:** every new rule, command or lesson learned is added here in the same change that needs it, with the date and the reason.
+
+**Companion files** (in `docs/`):
+
+- **`status.md`:** where the work stands, what's next, what's open. Read at the start of every session; updated at the end of every session.
+- **`decisions.md`:** dated technical decisions with their reasons, so later sessions don't reopen them without cause.
+- **`feedback.md`:** Rafael's feedback from testing, dated, with status.
+- **`lexicommons-rules.md`:** Lexicommons' original rulebook, kept as reference. Its rules apply to the Lexicommons code we keep until each is reviewed and either adopted here or dropped with a reason.
+
+**Keep this file short.** It holds the rules and points to detail; topic details (backend API, pack format, test setup) live in their own files in `docs/`.
+
+## The project
+
+- **What:** a language-learning app by Altai Blue Horizon (ABH), a nonprofit. Mission: make languages accessible to everyone, especially underserved ones (Kazakh first), fun and effective; a learning tool for the children in Ulgii.
+- **Base:** a one-time copy of Lexicommons (AGPL-3.0 code, CC BY-SA 4.0 content), from the copy of its public repository `Imaginative-Prompting/lexicommons` downloaded in December 2026 (files dated 13 Nov 2026). Lexicommons is credited in the README, in `NOTICE`, and wherever its content is used. Its later changes are not merged; useful fixes may be picked up by hand.
+- **Hosting:** the ABH hosting (iTools, WordPress). App files served at `/app/`; backend = the WordPress plugin `abh-learn`; deploy = GitHub Actions → FTPS.
+- **Repository:** public, in the ABH GitHub organisation (`altai-blue-horizon/language-app`). The ABH website repository stays separate and private.
+- **Languages:** Italian (test language), then Kazakh; interface in English at launch.
+- **Current phase: 0 (Foundation).** Goal: the stripped app runs at `/app/` on the ABH hosting; a test account logs in, learns and syncs between two devices. Nothing from a later phase is started early.
+
+## Working with Rafael
+
+Rafael is the director: he decides what the app does and how it looks. Claude builds, tests and explains.
+
+- **Brainstorm before building.** For anything not yet decided, propose options with a recommendation, one question at a time, and wait for the decision.
+- **Plain language.** Explanations without jargon; when Rafael doesn't understand, explain again more simply, with an example.
+- **Small steps.** One change at a time, finished and tested before the next. Changes are small, visible and reversible.
+- **Bigger changes are proposed first,** even internal ones: anything larger than one step is described and approved before work starts.
+- **Screens:** no new or changed screen is built before Rafael has seen a mockup, with options beside the plain version. A passing test never replaces his look at it on a phone-sized screen.
+- **Staging before live:** every change goes to the staging app first (`new.altai-blue-horizon.org/app/` until the live app exists). Rafael reviews it on his phone there; only after his approval does it reach the live app.
+- **Approval needed for:** anything that changes learning rules, anything learners see, deleting or migrating learner data, deploying to the live site, adding a paid service or a third-party dependency.
+- **No approval needed for:** internal refactoring within one step with all tests passing, new tests, fixing a bug whose correct behaviour is already written in the strategy.
+- **Feedback:** Rafael tests and gives feedback; Claude records it in `docs/feedback.md`. Changes are planned from there in small batches.
+- **After each step:** a short report in plain words: what changed, how it was tested, what's next.
+- **His computer:** never create or change files on it without asking first.
+
+## Engineering rules
+
+**No patchwork.**
+
+- Fix the cause, never the symptom. No workarounds, no special cases bolted on to make a test pass.
+- If a fix needs a design change, stop and propose it first.
+- Code that is no longer used is removed in the same change, never left behind.
+
+**Tests.**
+
+- Every rule in the strategy has an automated test. No change lands without the tests for what it touches.
+- A new test is proven to fail first, on a deliberately planted mistake, so a test that can never fail is caught.
+- When Lexicommons parts are removed, their tests are adapted (e.g. to a small test language), never simply deleted.
+- Learning logic is tested with simulated learners: weeks of answers played in seconds.
+- **Tests run in GitHub Actions** on every push. A deploy runs only when all tests pass; a red test blocks it.
+
+**Data.**
+
+- Every answer is stored as raw evidence with full detail (item, verb, person, tense, form, exercise, help used, time). Memory, tiers and statistics are derived from it, never stored as the truth.
+- Learner data is never lost: migrations keep or convert it, and are tested on real-shaped data first.
+- **Back up the database** before any change to how learner data is stored, and note in `status.md` where the backup is.
+- Course content has one source of truth (the packs). The editor, imports and AI drafts all pass the same checks.
+- **Content publishing:** every pack passes the automatic checks. Content in a language Rafael doesn't know well (Kazakh) is never published before the native-speaker check.
+
+**Privacy and security.**
+
+- Measuring stores counts, never content. Children's data only as group totals. No third-party trackers.
+- Accounts use WordPress's own user and password handling; every API call checks the session and permissions on the server.
+- Untrusted input (imports, Anki files, learner text) never runs as code and is never shown as HTML.
+- **Secrets** (FTP password, keys) live only as GitHub secrets, never in code, files, logs or chat.
+- **Licences:** `NOTICE` lists Lexicommons and every third-party part with its licence; new third-party parts are added there in the same change.
+
+**App behaviour.**
+
+- Offline first: everything about learning works without a connection.
+- Every visible word goes through the translation system, never hard-coded.
+- Animations never block a tap. Tiers are never shown by colour alone.
+- Lexicommons' content and drawings keep their licence and credit.
+
+## Layout and commands
+
+Planned layout (confirmed and completed in phase 0):
+
+| Folder | Holds |
+| --- | --- |
+| `app/` | The app on the phone (from Lexicommons `public/`, stripped): engine, screens, service worker |
+| `plugin/abh-learn/` | The backend: WordPress plugin (PHP) with the API the app calls |
+| `packs/` | Course content as pack files |
+| `tests/` | Automated tests: engine (Node), backend (PHP), app in a browser (Playwright) |
+| `docs/` | `strategy.md`, `status.md`, `decisions.md`, `feedback.md`, `lexicommons-rules.md`, the backend API, the pack format, the test setup |
+
+At the top level: `AGENTS.md` (this rulebook), `CLAUDE.md` (a pointer to it), `README.md` (with credits to Lexicommons), `NOTICE` (licences), `LICENSE` (AGPL-3.0).
+
+**Commands:** to be written in phase 0: how to run the app locally (WordPress with SQLite and PHP's built-in server, as in the earlier beta), run all tests, and deploy. Each command is listed with what it does and how to tell it passed.
+
+## Definition of done
+
+A change is done only when all of these hold:
+
+- [ ] It does what the strategy says, and nothing beyond its step.
+- [ ] Tests cover it, each proven to fail on a planted mistake; all tests pass in GitHub Actions.
+- [ ] Learner data from before still works.
+- [ ] Screens: Rafael has seen and approved them on a phone-sized screen.
+- [ ] Works offline where learning is involved.
+- [ ] Deployed to staging and approved there by Rafael before it goes live.
+- [ ] This rulebook and the docs are updated (new rules, commands, lessons learned); `status.md` updated, and `decisions.md` if a technical decision was made.
+- [ ] A short plain-words report has been given to Rafael.
+
+## Lessons learned
+
+Each entry: date, what happened, the rule it led to. Newest first.
+
+| Date | What happened | Rule |
+| --- | --- | --- |
+| 3 Dec 2026 | The first version of the app (Oct–Nov 2026) grew by adding features in batches from feedback, without tests or a written strategy; the code became hard to change and was abandoned. | Strategy before code; a test for every rule; small finished steps; foundations before features. |

@@ -1,0 +1,30 @@
+Language app (working name)
+Copyright (C) 2026 Altai Blue Horizon
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU Affero General Public License, version 3 (see LICENSE).
+
+Course content is licensed under Creative Commons Attribution-ShareAlike 4.0.
+
+------------------------------------------------------------------------------
+Based on Lexicommons
+------------------------------------------------------------------------------
+
+This project is based on a copy of Lexicommons
+(https://lexicommons.com, https://github.com/Imaginative-Prompting/lexicommons),
+taken from the public repository in December 2026 (files dated 13 Nov 2026).
+
+- Lexicommons code: GNU Affero General Public License, version 3.
+- Lexicommons content (language packs, lessons, word packs, grammar, pack notes
+  and word pictures): CC BY-SA 4.0, credited as
+  "Lexicommons and its contributors (https://lexicommons.com)".
+  See docs/lexicommons-content-license.md for its full terms and sources.
+
+------------------------------------------------------------------------------
+Third-party parts
+------------------------------------------------------------------------------
+
+Third-party parts included through Lexicommons keep their own licences, in
+files beside them, as listed in Lexicommons' README (fonts: SIL OFL 1.1;
+flags: MIT; sound effects and vendored libraries: see their own files).
+This list is completed when the code is brought in (phase 0).
