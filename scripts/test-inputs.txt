@@ -1,0 +1,12 @@
+# Inputs for tests that need them: one line per test, "<test name> <arguments>".
+# The test run (.github/workflows/tests.yml) passes these arguments; every other test runs without any.
+test-study --list library/lists/frequency.nl.d5c772c488b2.json
+test-plan-speed --list library/lists/frequency.nl.d5c772c488b2.json
+test-scheduler --list library/lists/frequency.nl.d5c772c488b2.json
+test-first-words --list library/lists/frequency.nl.d5c772c488b2.json
+test-word-index --list library/lists/frequency.nl.d5c772c488b2.json
+test-sample-learner --list library/lists/frequency.nl.d5c772c488b2.json
+test-fill-speed --list library/lists/frequency.nl.d5c772c488b2.json
+test-match-pairs --list library/lists/frequency.nl.d5c772c488b2.json
+test-new-ideas --list library/lists/frequency.nl.d5c772c488b2.json
+test-ai-pack-path --list library/lists/frequency.nl.d5c772c488b2.json

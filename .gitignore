@@ -16,3 +16,4 @@ public/models/
 # a check run from app/ with a relative --persist-to once wrote a local state here (6 Nov); never commit one
 /08-lexicommons/
 .state-*/
+test-logs/

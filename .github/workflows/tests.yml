@@ -1,5 +1,6 @@
 # Runs every automated test on each push and pull request.
 # A test is a scripts/test-*.mjs file; it passes when it exits with 0.
+# scripts/run-tests.sh runs them; tests that need inputs get them from scripts/test-inputs.txt.
 # Checks that need a running app and a browser (scripts/*-check.mjs) are not run here yet.
 name: Tests
 
@@ -24,24 +25,7 @@ jobs:
         run: npm ci
 
       - name: Run all tests
-        run: |
-          passed=0; failed=0; failures=""
-          mkdir -p test-logs
-          for t in scripts/test-*.mjs; do
-            name=$(basename "$t" .mjs)
-            if timeout 300 node "$t" > "test-logs/$name.log" 2>&1; then
-              passed=$((passed+1))
-            else
-              failed=$((failed+1)); failures="$failures $name"
-              echo "::group::FAILED $name"; tail -n 40 "test-logs/$name.log"; echo "::endgroup::"
-            fi
-          done
-          {
-            echo "## Tests: $passed passed, $failed failed"
-            for f in $failures; do echo "- $f"; done
-          } >> "$GITHUB_STEP_SUMMARY"
-          echo "passed=$passed failed=$failed"
-          [ "$failed" -eq 0 ]
+        run: scripts/run-tests.sh test-logs
 
       - name: Keep the logs
         if: always()

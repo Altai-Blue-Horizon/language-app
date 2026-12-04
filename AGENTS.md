@@ -101,7 +101,8 @@ At the top level: `AGENTS.md` (this rulebook), `CLAUDE.md` (a pointer to it), `R
 
 **Commands:**
 
-- `node scripts/test-<name>.mjs`: one test; exit 0 = pass. GitHub Actions (`.github/workflows/tests.yml`) runs all of them on every push; the run's summary lists failures.
+- `scripts/run-tests.sh`: all tests; ends with `passed=… failed=…`, exit 0 = all passed. GitHub Actions (`.github/workflows/tests.yml`) runs it on every push; the run's summary lists failures.
+- `node scripts/test-<name>.mjs [inputs]`: one test; exit 0 = pass. Tests that need inputs (e.g. the word list) have them in `scripts/test-inputs.txt`.
 
 Still to be written in phase 0: how to run the app locally (WordPress with SQLite and PHP's built-in server, as in the earlier beta), run all tests, and deploy. Each command is listed with what it does and how to tell it passed.
 
