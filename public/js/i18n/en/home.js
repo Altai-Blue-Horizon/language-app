@@ -39,6 +39,7 @@ export default {
   "home.moreWords": ["{count, plural, one {# more word} other {# more words}}", "Home (know/today.js): under “Last 4 weeks”, how many more words you'd recall than 4 weeks ago."],
   "home.dayByDay": ["Day by day", "Home (know/today.js, progressNode): words on the screen."],
   "home.wordsAndPhrasesYoudRecall": ["words and phrases you'd recall", "Home (know/today.js, progressNode): words on the screen."],
+  "home.remindersArePaused": ["Reminders are paused", "Home (know/today.js, drawBook): a title (a card's, a row's or a page's)."],
   "home.yourAi": ["Your AI", "Home (know/today.js, drawBook): a title (a card's, a row's or a page's)."],
   "home.count.word": ["{count, plural, one {# word} other {# words}}", "Knowledge (know/today.js, countsLine): a count of words you know, in a line like “212 words · 9 patterns · 1 phrase known”. The space after the number doesn't break."],
   "home.count.pattern": ["{count, plural, one {# pattern} other {# patterns}}", "Knowledge (know/today.js, countsLine): a count of grammar patterns you know, in the same line."],
@@ -71,4 +72,5 @@ export default {
   "home.reading": ["Reading", "Home (know/today.js, drawBook): the heading over the card of the book you're reading."],
   "home.allBooks": ["All books", "Home (know/today.js, drawBook): the link at the end of the Reading heading, to Read (your books and the shelf). About 14 characters."],
   "home.cardYourTurn": ["Your turn", "Home (know/home-cards.js, aiCard): in the empty speech bubble on the AI card when your AI is waiting for your answer. About 14 characters."],
+  "home.cardTurnThemBackOn": ["Turn them back on anytime", "Home (know/home-cards.js, pausedCard): the line under “Reminders are paused” on its card; the card opens Settings → Reminders."],
 };

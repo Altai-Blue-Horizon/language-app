@@ -19,7 +19,7 @@ import { KINDS as PRACTICE_KINDS } from "../practice/protocol.js";
 import { collectFinished, languageOf, listPractices } from "../practice/store.js";
 import { continueReading, coverOfBook } from "../read/library.js";
 import { loadCatalog, shelfStart } from "../read/shelf.js";
-import { aiCard, aiCardReads, bookCard, bookOpens, installCard, lastExchange } from "./home-cards.js";
+import { aiCard, aiCardReads, bookCard, bookOpens, installCard, lastExchange, pausedCard } from "./home-cards.js";
 import { KIND_ORDER, dayOf, growth, knowledge, sourceOf, sources, warmKnowledge, week } from "./summary.js";
 import { startedWords } from "./word-index.js";
 import { shownName } from "../study/content.js";
@@ -32,6 +32,7 @@ import { lessonsFinished, onDoneChange, streakNow } from "../study/done.js";
 import { scriptFirst } from "../study/deck.js";
 import { dayKey } from "./streak.js";
 import { todayPose } from "./today-pose.js";
+import { report } from "../push.js";
 import { symbol } from "../lx/symbols.js";
 import { aiConnected, thirdTab } from "../shell/layout.js";
 import { formatDate, languageLabel, t } from "../lx/i18n.js";
@@ -552,6 +553,7 @@ export function renderToday(page, { onTranslate } = {}) {
     keepHeight("today.next", card);
     if (!first && !held) motion.appear(card, { rise: 0 });
   };
+  let remindersPaused = false;
   // What the cards show beside what you're reading: its cover (Read's), the shelf's first books when you aren't, your last exchange with your AI.
   let cover = { cover: {}, picture: null, urls: [] };
   let shelf = null;
@@ -561,9 +563,11 @@ export function renderToday(page, { onTranslate } = {}) {
   let shown = new Map(); // key → { node, stop }
   const drawBook = () => {
     const language = languageLabel(learning());
-    // On a phone that hasn't added Lexicommons to its Home Screen once you've studied, the way to (settings-install.js).
+    // Reminders paused after going unanswered (src/reminders.ts): said once here, with the way back on. Then, on a phone that hasn't added
+    // Lexicommons to its Home Screen once you've studied, the way to (settings-install.js).
     const offer = installOffer({ finishedSomething: streakNow().longest > 0 });
     const wanted = [];
+    if (remindersPaused) wanted.push({ key: "paused", make: () => ({ node: pausedCard() }) });
     if (offer) wanted.push({ key: JSON.stringify(["install", offer.inApp]), make: () => ({ node: installCard({ inApp: offer.inApp, onDismiss: () => (offer.dismiss(), drawBook()) }) }) });
     // What has no tab: Read (for now, always: the book you're reading, else Read's own), and your AI once one's connected when it isn't in the bar.
     const where = reading ? whereIn(reading) : null;
@@ -735,6 +739,12 @@ export function renderToday(page, { onTranslate } = {}) {
   const offFrequency = onFrequency(follow);
   const translateClosed = new MutationObserver(() => alive && waiting && onScreen() && drawNext());
   translateClosed.observe(page, { attributes: true, attributeFilter: ["data-translating"] });
+  // Whether reminders have paused themselves: the report (push.js) says, a moment after the page.
+  report().then((r) => {
+    if (!alive || !r?.stopped) return;
+    remindersPaused = true;
+    drawBook();
+  });
 
   // Coming back to Today (the shell keeps it): the same page, brought up to date in place, what's already there staying
   // until what replaces it is ready.

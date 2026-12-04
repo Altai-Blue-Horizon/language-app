@@ -413,6 +413,8 @@
   [data-settings] [data-part="empty-state"] { padding-block: var(--space-4); border: 0; }
   /* Reminders' fields: on the page's own edge, and wide enough that a time keeps its am or pm. */
   .lx-settings-body { display: flex; flex-direction: column; gap: var(--space-4); }
+  [data-settings] .lx-reminder-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 0 0 var(--space-2); }
+  @media (max-width: 359.98px) { [data-settings] .lx-reminder-fields { grid-template-columns: minmax(0, 1fr); } }
   /* An empty state's own drawing, where there's one for it. */
   .lx-empty-picture { display: block; width: 168px; height: 168px; margin: 0 auto var(--space-3); border-radius: var(--radius-24); overflow: hidden; }
   /* A page that couldn't load, online (ui.loadFailed): as an empty state, Tinta at its full size over the words, Retry under them. */

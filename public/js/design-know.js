@@ -8,7 +8,7 @@ import { itemById } from "./study/content.js";
 import { cardItem } from "./study/session.js";
 import { conceptHead, credit, forecastBars, grammarLegend, grammarMap, growthChart, knowHeadline, knowHighlight, knowLinkCard, nextStep, shareRing, skillBars, skillTable, skillTiles, sourceBars, statTiles, stripLegend, streakSpot, streakSummary, studyCalendar, translateBest, translateField, translateGuesses, translateResult, translateWord, weekStrip, wordStrip, translatePack, translateStatus, translateWide } from "./know/ui.js";
 import { languagePicker } from "./translate/picker.js";
-import { aiCard, bookCard, installCard } from "./know/home-cards.js";
+import { aiCard, bookCard, installCard, pausedCard } from "./know/home-cards.js";
 import { timeCard } from "./know/cards-more.js";
 import { wordsCard } from "./know/cards.js";
 import { knowledge } from "./know/summary.js";
@@ -93,6 +93,7 @@ export function knowledgeSection({ section, demo, states }) {
         "Back after days away: Welcome back, nothing about the gap (Tinta waves once from Home's streak spot, not here)",
         nextStep({ kicker: "Welcome back", title: "Pick up where you left off", meta: "5 for today · the rest over the next 6 days · 1 new · about 5 min", action: { label: "Start", icon: "play", href: "#knowledge" } }),
       ),
+      demo("Home's cards: reminders paused (a door, no drawing)", el("div", { class: "lx-home-cards" }, pausedCard())),
       demo("Home's cards: adding the app to the Home Screen (a door; its cross is Not now)", el("div", { class: "lx-home-cards" }, installCard({ inApp: false }))),
       demo(
         "Home's cards: your AI's last exchange drawn on a sun tile, Tinta beside your answer",
