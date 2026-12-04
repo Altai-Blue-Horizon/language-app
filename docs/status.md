@@ -21,7 +21,10 @@ Step 3: strip it down. First a list of what goes and what stays, for Rafael's ap
 
 ## Open
 
-- Test baseline: in Claude's workspace (Node 22, no packages) 128 of 158 tests pass; the failures there need packages, Node 24 or a local Cloudflare database. The first GitHub Actions run gives the real baseline.
+- Test baseline (first GitHub Actions run, 3 Dec 2026): 145 of 158 tests pass. The 13 failures are Lexicommons' own state, not caused by us:
+  - 9 need data Lexicommons never published (a Dutch word-frequency list, a Dutch recordings list): `test-study`, `test-plan-speed`, `test-first-words`, `test-word-index`, `test-fill-speed`, `test-match-pairs`, `test-new-ideas`, `test-ai-pack-path`, `test-library-recordings`. `test-study` and `test-plan-speed` test the learning engine itself, so step 3 gives them our own test data (a small test language) instead.
+  - 4 fail on any machine but the author's: `test-inapp-ai` (AI, goes in step 3), `test-quiet-browser` (expects his Mac's Chrome), `test-sample-learner` and `test-readable` (books and the sample learner). Each is fixed or removed with its part in step 3.
+  - Until then the test run shows red; that is expected, and no deploy exists yet that it could block.
 - `NOTICE`: the third-party parts (packages in `package.json`, `public/vendor/`, fonts) are listed once step 3 has decided what stays.
 
 - The old beta at `new.altai-blue-horizon.org/app/` (from the private website repository) will be replaced by this app; its test accounts go.
