@@ -18,7 +18,7 @@ Lexicommons features that the app doesn't use yet. Each one is kept here with it
 | 15 | Anki import | `anki/` | Phase 6 (own word lists) | 4 Dec 2026 |
 | 16 | Community and Explore | – | Not in the strategy; decided later | not yet |
 | 17 | On-device translator | – | Not in the strategy; decided later | not yet |
-| 18 | Whisper (speech recognition on the device) | – | When a Kazakh recognizer is tested (phase 3) | not yet |
+| 18 | Whisper (speech recognition on the device) | stays in place, inactive | When a Kazakh recognizer is tested (phase 3) | not parked (Rafael, 4 Dec 2026) |
 | 19 | Pricing page | `pricing/` | As "Support us", later | 4 Dec 2026 |
 | 20 | Cloud storage (Google Drive, Dropbox, OneDrive) | `cloud-storage/` | No plan: progress goes with the account | 4 Dec 2026 |
 | 21 | Admin feature flags and "see as learner" | `admin-tools/` | With our server | 4 Dec 2026 |
@@ -39,10 +39,14 @@ Two admin-only tools in Settings → Admin. Feature flags (`settings-flags.js`) 
 
 ## 15 – Anki import
 
-Reading Anki decks (.apkg, .colpkg) into a pack of yours (`public/js/anki/`: its zip and SQLite readers, run in a worker, and the import page `#study/import`). Its tests: `scripts/test-anki.mjs` (needs `fixtures/anki-decks.mjs`, which stays because the server's test uses it too) and the browser check `scripts/anki-check.mjs`. Taken out with it: the "Add an Anki deck" button under Study → Your packs, its row in Settings → Packs, on Add your own pack and in Explore → Yours, and their wording; all in `wiring.patch`. Plain-card packs (a deck's front and back) stay in the app: the packs need that code too.
+Reading Anki decks (.apkg, .colpkg) into a pack of yours (`public/js/anki/`: its zip and SQLite readers, run in a worker, and the import page `#study/import`). Its tests: `scripts/test-anki.mjs` (needs `fixtures/anki-decks.mjs`, which stays because the server's test uses it too) and the browser check `scripts/anki-check.mjs`. Taken out with it: the "Add an Anki deck" button under Study → Your packs, its row in Settings → Packs, on Add your own pack and in Explore → Yours, and their wording; all in `wiring.patch`. Plain-card packs (a deck's front and back) stay in the app: the packs need that code too. Its two libraries (`public/vendor/anki/`: sql.js and fzstd) stay where they are until the old server is parked (item 23), because the server's test builds its test decks with them (`scripts/fixtures/anki-decks.mjs`).
 
 For later (Rafael, 4 Dec 2026): own word lists should also come in from Excel (.xlsx), CSV, and cells copied from a spreadsheet. An .xlsx file is a zip of XML, so this folder's zip reader (`anki/zip.js`) is the place to start.
 
 ## 13 – Push reminders
 
 Notifications on the phone (study reminders, the streak at risk), sent by the server (Lexicommons' `src/reminders.ts`, `src/webpush.ts`, parked with the server, item 23). The app's side: `push.js` (subscribing, the device's report) and Settings → Reminders (`shell/settings-reminders.js`); tests `scripts/test-reminder-turn-on.mjs` and the browser check `scripts/push-check.mjs`. Taken out with it (`wiring.patch`): the Reminders row and page in Settings, the "Want a reminder?" step after the first finished session (Done now goes straight out), Home's "Reminders are paused" card, the service worker's notification handling, and their wording, styles and design-page demos.
+
+## 18 – Whisper (not parked)
+
+Whisper, speech recognition that runs on the device (`public/js/speech/whisper.js`, `whisper-worker.js`, `models.js`, `store.js`, and the libraries in `public/vendor/transformers/` and `public/vendor/ort/`), is woven into the speech module that stays. Parking it would mean rebuilding that module, so Rafael chose (4 Dec 2026) to leave it in place. It is inactive on its own: it needs its model files on the server (`store.siteHasModels`), which our hosting doesn't have, so the app never offers it and uses the phone's own recognizer. It is parked or switched on in phase 3, when speech recognition for Kazakh is tested.

@@ -2,6 +2,10 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 4 Dec 2026 – Whisper stays in place, inactive (Rafael)
+
+Item 18 of the parking list: Whisper is not moved to `parked/`. It is woven into the speech module, which stays, and it switches itself off without its model files, which our hosting doesn't have. Decided again in phase 3 (see `parked/README.md`).
+
 ## 4 Dec 2026 – Parked, not deleted: what stays in the app (approved by Rafael)
 
 Replaces the list of 3 Dec 2026, which deleted features. Features not needed yet are **parked**: their code (with its tests) moves to `parked/`, the app no longer loads it, and its menu rows and links come out. Each comes back in its phase. The git history (commit `2130fd2`) is the backup.
