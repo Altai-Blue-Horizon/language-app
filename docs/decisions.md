@@ -2,6 +2,10 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 5 Dec 2026 – The reader, Translate and the AI parked together; the theming list is version 4
+
+Items 14, 17 and 12 were parked in one step (Rafael approved doing them together), because their code is woven through the same files: one wiring patch for the three (`parked/wiring-ai-reader-translator.patch`). The 57 parts only they built left the theming list (`lx/parts.js`), so `THEMING_SURFACE_VERSION` went from 3 to 4, as that file's rule asks; nobody has a look of their own yet, so nothing breaks. The word bank (`read/bank.js`) and the text tools (`read/book-format.js`) stay, since the rest of the app uses them. `sync.js ACCOUNT_KINDS` keeps the reader's kinds until our backend (step 4) decides which kinds it accepts.
+
 ## 4 Dec 2026 – Other languages: in step 5, with our own catalogue (Rafael)
 
 Item 22 of the parking list moves to step 5. The language picker will show only Italian and Kazakh, because our catalogue (the courses our server offers) will list only those; the other languages' files stay in place until then (details: `parked/README.md`).

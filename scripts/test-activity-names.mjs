@@ -14,7 +14,6 @@ const APP = join(dirname(fileURLToPath(import.meta.url)), "..");
 const { activityName } = await import("../public/js/know/activity-names.js");
 const { GAMES } = await import("../public/js/study/plan.js");
 const { TESTS } = await import("../public/js/study/progress.js");
-const { KINDS: PRACTICE_KINDS } = await import("../public/js/practice/protocol.js");
 
 let failed = 0;
 const test = async (name, fn) => {
@@ -34,7 +33,8 @@ const unnamed = (nameOf, kinds) =>
     return typeof name !== "string" || !name.trim() || name === kind;
   });
 
-const recorded = [...Object.keys(TESTS), "reader", ...Object.keys(PRACTICE_KINDS).map((kind) => `practice:${kind}`)];
+// (A talk with your AI, practice:<kind>, is parked with the AI: parked/ai/scripts/test-activity-names-practice.txt.)
+const recorded = [...Object.keys(TESTS), "reader"];
 
 // Every string an `activity:` key is given in the code (a literal, or each one in a ternary), where it sits as an object's key.
 function activityStrings(files) {
@@ -62,7 +62,7 @@ function sources(dir) {
 const nameless = (strings, nameOf) =>
   strings.filter(({ value, template }) => (template ? !/^practice:\$\{\w+\}$/.test(value) : unnamed(nameOf, [value]).length > 0));
 
-await test("every kind a session records (TESTS', the reader's, each talk with your AI) has a name, never its id", async () => {
+await test("every kind a session records (TESTS', the reader's) has a name, never its id", async () => {
   const missing = unnamed(activityName, recorded);
   assert.deepEqual(missing, [], `no name: ${missing.join(", ")}`);
   return `${recorded.length} kinds`;
@@ -89,7 +89,6 @@ await test("the ones History showed as ids, and the rest it lacked, by their nam
     write: GAMES.type.name,
   };
   for (const [kind, name] of Object.entries(expected)) assert.equal(activityName(kind), name, kind);
-  assert.equal(activityName("practice:conversation"), `Talk: ${PRACTICE_KINDS.conversation.name}`);
   assert.equal(activityName("brand-new-game"), null, "one nothing knows is null, for History's fallback");
 });
 
@@ -127,7 +126,7 @@ await test("the control: History's names from before leave the four, and more, a
     say: "Say it",
     reader: "Reading",
   };
-  const before = (activity = "") => ACTIVITY[activity] ?? (activity.startsWith("practice:") ? `Talk: ${PRACTICE_KINDS[activity.slice(9)]?.name ?? "with your AI"}` : activity);
+  const before = (activity = "") => ACTIVITY[activity] ?? activity;
   const missing = unnamed(before, recorded);
   for (const kind of ["translate", "meaning", "see", "word", "repeat", "read-aloud"]) assert.ok(missing.includes(kind), `${kind} not caught`);
   return `caught ${missing.join(", ")}`;

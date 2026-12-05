@@ -257,8 +257,9 @@ await test("a rule's own words (its name, short line, why, explanation, contrast
   return [...cases.map(([text, own]) => runs(text, own)), ...quoteCases.map(([text, own]) => shown(words.ruleQuotes(words.readingsOfRuleText(text, own))))].join(" · ");
 });
 
-// No file under public/js decides a reading by knows(): Study's steps and choices, Explore's previews and the reader all read readingHides.
-const SCREENS = ["public/js/study/session.js", "public/js/study/content.js", "public/js/explore/explore.js", "public/js/read/reader.js"];
+// No file under public/js decides a reading by knows(): Study's steps and choices and Explore's previews all read readingHides. (The reader did
+// too: its check is parked with it, parked/reader/scripts/test-reading-hides-reader.txt.)
+const SCREENS = ["public/js/study/session.js", "public/js/study/content.js", "public/js/explore/explore.js"];
 // knows() for anything but a reading, each with its reason.
 const OTHER_USES = { "public/js/read/bank.js": "studied: the words weaving counts as yours (knownSet), not a reading" };
 const files = (dir) => readdirSync(dir).flatMap((name) => (statSync(join(dir, name)).isDirectory() ? files(join(dir, name)) : name.endsWith(".js") ? [join(dir, name)] : []));
@@ -272,8 +273,6 @@ await test("one rule on every screen: no file under public/js decides a reading 
   assert(!stray.length, `deciding by knows(): ${stray.join(", ")}`);
   const missing = SCREENS.filter((rel) => !/\breadingHides\(/.test(sources.find(([one]) => one === rel)?.[1] ?? ""));
   assert(!missing.length, `not reading readingHides: ${missing.join(", ")}`);
-  const reader = sources.find(([one]) => one === "public/js/read/reader.js")[1];
-  assert(/const readingKnown = \(lemma\) => Boolean\(lemma\) && readingHides\(/.test(reader), "the reader's readingKnown isn't readingHides");
   const ui = sources.find(([one]) => one === "public/js/lx/ui.js")[1];
   assert(/"spoken-word"[^\n]*onclick: \(event\) => showReading\(event\.currentTarget\)/.test(ui), "a spoken word's tap no longer brings its reading back (ui.showReading)");
   return `${SCREENS.length} screens; knows() otherwise only in ${Object.keys(OTHER_USES).join(", ")}`;

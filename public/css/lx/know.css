@@ -389,161 +389,11 @@
   /* ============ Today: the date, Translate, your progress ============ */
   .lx-today-date { margin: 0; color: var(--ink-2); font-size: var(--size-16); }
 
-  /* Translate's field: the globe, what you type, a clear button once there's text, and which way it goes. One line on
-     Today; on Translate's page the box holds what you type over its controls. */
-  [data-part="translate-field"] { position: relative; display: flex; align-items: flex-start; border-radius: var(--radius-16); }
-  [data-part="translate-field"] > .lx-icon { position: absolute; left: var(--space-4); top: 18px; width: 20px; height: 20px; color: var(--ink-3); pointer-events: none; }
-  [data-part="translate-field"] textarea[data-part="text-field"] {
-    display: block;
-    width: 100%;
-    min-height: 56px;
-    /* A long phrase scrolls inside it, leaving the answer in reach above the keys. */
-    max-height: calc(var(--lx-vv-height, 100dvh) * 0.3);
-    padding: 14px 184px 14px calc(var(--space-4) + 30px);
-    border-radius: var(--radius-16);
-    font-family: var(--type-ui);
-    font-size: var(--size-20);
-    line-height: 1.3;
-    resize: none;
-    field-sizing: content;
-    overflow-y: auto;
-  }
-  .lx-tr-controls { position: absolute; top: 6px; right: var(--space-2); display: flex; align-items: center; gap: var(--space-2); }
-  [data-part="translate-clear"] {
-    position: relative;
-    display: none;
-    place-items: center;
-    width: 44px;
-    height: 44px;
-    padding: 0;
-    border: 0;
-    border-radius: var(--radius-12);
-    background: none;
-    color: var(--ink-2);
-    cursor: pointer;
-  }
-  [data-part="translate-clear"] > .lx-icon { width: 18px; height: 18px; }
-  [data-part="translate-field"] [data-part="mic-button"][data-size="sm"] { width: 44px; height: 44px; flex: none; border: 0; border-radius: var(--radius-12); background: var(--fill); color: var(--ink-2); }
-  [data-part="translate-field"] [data-part="mic-button"][data-size="sm"] > .lx-icon { width: 20px; height: 20px; }
-  [data-part="translate-field"] [data-part="mic-button"][data-size="sm"]:active { background: var(--fill-active); }
-  /* Home's box: the box is the field, and its middle opens Translate. Which way it goes is a chip of its own beside the mic (its codes and
-     arrow, no flags), drawn as a control: it sat flagged across the box's middle, unboxed, and a tap meant for the field flipped the way
-     instead (a new learner's rehearsal, 7 Nov 2026). */
-  .lx-today-translate:not([data-open]) [data-part="translate-direction"] { min-width: 44px; padding: 0 var(--space-2); border: 1px solid var(--hair); background: var(--fill); }
-  .lx-today-translate:not([data-open]) [data-part="translate-direction"] [data-part="language-flag"] { display: none; }
-  .lx-today-translate:not([data-open]) [data-part="translate-direction"] > .lx-icon { margin-inline: 2px; }
-  .lx-today-translate:not([data-open]) [data-part="translate-direction"]:active { background: var(--fill-active); }
-  /* A narrow phone: the chip's sides tighter, so it stands clear of the box's middle (12 px at 320 with the wider sides; now 20). */
-  @media (max-width: 359px) { .lx-today-translate:not([data-open]) [data-part="translate-direction"] { padding: 0 var(--space-1); } }
-  .lx-today-translate:not([data-open]) [data-part="translate-field"] textarea[data-part="text-field"] { padding-right: 140px; }
-  @media (hover: hover) { [data-part="translate-clear"]:hover { color: var(--ink-1); } }
-  [data-part="translate-clear"]:active { background: var(--fill-active); }
-  .lx-tr-ghost { box-sizing: border-box; padding: 12px var(--space-4); border: 1px solid var(--hair); border-radius: var(--radius-16); background: var(--well); color: var(--ink-1); font: 400 var(--size-20) / 1.3 var(--type-ui); white-space: pre-wrap; overflow: hidden; }
-  /* On the page: the words the whole width, the clear button in their corner, which way under them. */
-  [data-open] > [data-part="translate-field"] { flex-direction: column; align-items: stretch; flex: none; border: 1px solid var(--hair); background: var(--well); }
-  [data-open] > [data-part="translate-field"]:focus-within { border-color: var(--ink-3); }
-  [data-open] > [data-part="translate-field"] > .lx-icon { display: none; }
-  [data-open] > [data-part="translate-field"] textarea[data-part="text-field"] { padding: 12px 52px 4px var(--space-4); min-height: 44px; border: 0; background: none; outline: 0; box-shadow: none; }
-  [data-open] > [data-part="translate-field"] .lx-tr-controls { position: static; justify-content: flex-start; padding: 0 var(--space-2) var(--space-2); }
-  [data-open] > [data-part="translate-field"] [data-part="mic-button"] { margin-inline-start: auto; }
-  [data-open] > [data-part="translate-field"] textarea[data-part="text-field"] { min-height: 54px; } /* Clear, above the mic: 8 px apart */
-  [data-open] > [data-part="translate-field"] [data-part="translate-clear"] { position: absolute; top: 2px; right: 2px; }
-  [data-open] > [data-part="translate-field"][data-has-text] [data-part="translate-clear"] { display: grid; }
-  [data-part="translate-direction"] {
-    display: inline-flex;
-    align-items: center;
-    gap: 2px;
-    min-height: 44px;
-    padding: 0 var(--space-3);
-    border: 0;
-    border-radius: var(--radius-12);
-    background: var(--fill);
-    color: var(--ink-2);
-    font: 500 var(--size-12) / 1 var(--type-ui);
-    cursor: pointer;
-  }
-  [data-part="translate-direction"] [data-part="language-flag"] { width: 16px; height: 12px; margin-inline-end: 3px; }
-  [data-part="translate-direction"] > .lx-icon { width: 14px; height: 14px; margin-inline: 4px; }
-  @media (hover: hover) { [data-part="translate-direction"]:hover { color: var(--ink-1); } }
-  [data-part="translate-direction"]:active { background: var(--fill-active); }
+  /* On the page: the words the whole width, the clear button in their corner, which way under them. */ /* Clear, above the mic: 8 px apart */
 
-  /* What it found: the word or sentence in its language, what it means, where from, and hearing it. */
-  [data-part="translate-result"] { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; gap: var(--space-3); padding: var(--space-4); border-radius: var(--radius-16); background: var(--well); border: 1px solid var(--hair); }
-  [data-part="translate-result"] .lx-tr-text { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
-  [data-part="translate-result"] .lx-tr-said { color: var(--ink-1); font: 500 var(--size-28) / 1.15 var(--type-head); letter-spacing: var(--track-head); overflow-wrap: anywhere; }
-  [data-part="translate-result"][data-variant="sentence"] .lx-tr-said { font: 500 var(--size-20) / 1.3 var(--type-ui); letter-spacing: 0; }
-  [data-part="translate-result"] .lx-tr-meaning { color: var(--ink-2); font-size: var(--size-16); line-height: 1.4; }
-  [data-part="translate-result"] .lx-tr-from { margin-top: var(--space-1); color: var(--ink-3); font-size: var(--size-12); }
-  /* Translate's best guess, large: the answer first, whichever side it is. */
-  [data-part="translate-result"][data-state="best"] { display: flex; flex-direction: column; align-items: stretch; gap: var(--space-2); }
-  [data-part="translate-result"][data-state="best"] .lx-tr-rough { margin: 0; color: var(--ink-2); font-size: var(--size-14); }
-  [data-part="translate-result"][data-state="best"] .lx-tr-line { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; gap: var(--space-3); }
-  [data-part="translate-result"][data-state="best"] .lx-tr-big :is(.lx-tr-said, .lx-tr-meaning) { display: block; color: var(--ink-1); font: 500 var(--size-28) / 1.2 var(--type-head); letter-spacing: var(--track-head); overflow-wrap: anywhere; }
-  [data-part="translate-result"][data-state="best"]:is([data-variant="sentence"], [data-variant="line"]) .lx-tr-big :is(.lx-tr-said, .lx-tr-meaning) { font: 500 var(--size-20) / 1.35 var(--type-ui); letter-spacing: 0; }
-  [data-part="translate-result"][data-state="best"] .lx-tr-small :is(.lx-tr-said, .lx-tr-meaning) { display: block; color: var(--ink-2); font: 400 var(--size-16) / 1.4 var(--type-ui); letter-spacing: 0; overflow-wrap: anywhere; }
-  [data-part="translate-result"][data-variant="two"] { gap: var(--space-4); }
-  [data-part="translate-result"][data-variant="two"] .lx-tr-big :is(.lx-tr-said, .lx-tr-meaning) { font: 500 var(--size-20) / 1.3 var(--type-ui); letter-spacing: 0; }
-  .lx-tr-reading { display: flex; flex-direction: column; gap: var(--space-1); }
-  [data-part="translate-result"] .lx-tr-miss { padding: 0; background: none; color: inherit; text-decoration: underline dotted var(--ink-3); text-underline-offset: 3px; }
-  .lx-tr-notfound { margin: 0; color: var(--ink-2); font-size: var(--size-14); }
-  /* The next best guesses, behind one tap. */
-  [data-part="translate-guesses"] { display: flex; flex-direction: column; gap: var(--space-2); }
-  .lx-tr-guess-toggle, .lx-tr-word-more, .lx-tr-clip { -webkit-tap-highlight-color: transparent; }
-  .lx-tr-guess-toggle { display: flex; align-items: center; justify-content: space-between; gap: var(--space-2); width: 100%; min-height: 44px; padding: 0 var(--space-3); border: 0; border-radius: var(--radius-12); background: var(--fill); color: var(--ink-2); font: 500 var(--size-14) / 1.2 var(--type-ui); text-align: start; cursor: pointer; }
-  .lx-tr-guess-toggle > .lx-icon { width: 16px; height: 16px; transition: none; }
-  .lx-tr-guess-toggle[aria-expanded="true"] > .lx-icon { rotate: 90deg; }
-  @media (hover: hover) { .lx-tr-guess-toggle:hover { color: var(--ink-1); } }
-  .lx-tr-guess-toggle:active { background: var(--fill-active); }
-  .lx-tr-guess-list { display: flex; flex-direction: column; gap: var(--space-2); }
-  .lx-tr-guess-list:empty { display: none; }
-  .lx-tr-guess-list [data-part="translate-result"] .lx-tr-said { font: 500 var(--size-20) / 1.25 var(--type-ui); letter-spacing: 0; }
-  /* The main words: each with what it means and its sentences. */
-  [data-part="translate-word"] { display: flex; flex-direction: column; gap: var(--space-2); }
-  .lx-tr-word-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-2); margin: 0; }
-  .lx-tr-word-name { color: var(--ink-1); font: 500 var(--size-16) / 1.3 var(--type-ui); }
-  .lx-tr-word-meaning { color: var(--ink-2); font-size: var(--size-14); }
-  .lx-tr-word-rows { display: flex; flex-direction: column; gap: var(--space-2); }
-  .lx-tr-word-more { align-self: flex-start; min-height: 44px; padding: 0 var(--space-3); border: 0; border-radius: var(--radius-12); background: none; color: var(--ink-2); font: 500 var(--size-14) / 1.2 var(--type-ui); cursor: pointer; }
-  @media (hover: hover) { .lx-tr-word-more:hover { color: var(--ink-1); } }
-  .lx-tr-word-more:active { background: var(--fill-active); }
-  .lx-tr-studied { display: block; margin-top: var(--space-1); color: var(--ink-3); font-size: var(--size-12); }
-  .lx-tr-voice { display: flex; flex-direction: column; gap: var(--space-2); }
-  .lx-tr-voice > :empty { display: none; }
-  .lx-tr-voice:not(:has(> :not(:empty))) { display: none; }
-  .lx-tr-voice p { margin: 0; }
-  .lx-tr-offer { display: flex; flex-direction: column; gap: var(--space-2); }
-  .lx-tr-listen-in { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); }
-  .lx-today-translate:not([data-open]) > .lx-tr-voice { display: none; }
-  .lx-tr-pack { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-2); }
-  .lx-tr-pack p { margin: 0; }
-  .lx-tr-top:empty, .lx-tr-foot:empty { display: none; }
-  .lx-tr-foot { display: flex; flex-direction: column; gap: var(--space-2); padding-top: var(--space-3); }
   /* The page below the field, on Today nothing at all. */
-  .lx-tr-scroll { display: flex; flex-direction: column; gap: var(--space-3); }
-  .lx-tr-scroll > .lx-settings-message:empty { display: none; }
-  .lx-today-translate:not([data-open]) > .lx-tr-scroll { display: none; }
-  .lx-today-translate[data-open] { display: flex; flex-direction: column; gap: var(--space-3); height: 100%; min-height: 0; padding-top: var(--space-1); }
-  .lx-today-translate[data-open] > .lx-tr-scroll { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior-y: contain; -webkit-overflow-scrolling: touch; padding-bottom: calc(var(--space-7) + env(safe-area-inset-bottom)); }
   [data-translating] > :not(.lx-today-translate) { display: none; }
   [data-translating] { height: 100%; }
-  .lx-tr-results { display: flex; flex-direction: column; gap: var(--space-3); }
-  .lx-tr-results:empty { display: none; }
-  /* What your packs have with it, under the answer: a section of the page, its title as every page's section titles. */
-  .lx-tr-inline { display: flex; flex-direction: column; gap: var(--space-3); margin-top: var(--space-3); }
-  .lx-tr-inline-title { margin: 0; color: var(--ink-1); font: 700 var(--size-20) / 1.2 var(--type-head); letter-spacing: -0.01em; }
-  .lx-tr-credits { margin-top: var(--space-2); }
-  /* What scrolls up under the field fades out at its edge, never runs under the swap button whole (the answer at rest starts below it). */
-  .lx-today-translate[data-open] > .lx-tr-scroll { -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 24px); mask-image: linear-gradient(to bottom, transparent 0, #000 24px); }
-  .lx-tr-results h3 { margin: var(--space-2) 0 0; color: var(--ink-2); font: 500 var(--size-14) / 1.3 var(--type-ui); }
-  /* A long sentence clipped around what was found, the word marked (by weight as well as a shade); a tap shows it
-   * whole, and its English with it. */
-  .lx-tr-clip { display: inline; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
-  .lx-tr-clip mark { padding: 0 2px; border-radius: 4px; background: var(--fill-active); color: var(--ink-1); font-weight: 600; }
-  .lx-tr-clip:active { border-radius: 4px; background: var(--fill-active); }
-  .lx-tr-results [data-part="sentence-row"][data-clipped] .lx-sentence-en { display: -webkit-box; overflow: hidden; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
-  .lx-tr-results [data-part="empty-state"] { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-3); text-align: left; color: var(--ink-2); }
-  .lx-tr-results [data-part="empty-state"] p { margin: 0; line-height: 1.45; }
-  .lx-tr-results [data-part="empty-state"] strong { color: var(--ink-1); }
 
   /* Numbers at a glance. */
   [data-part="stat-tiles"] { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-3); }
@@ -623,9 +473,6 @@
      border, nothing behind it, a hard edge under it (Study's). Where most of a card is its colored tile (the book, your AI), the tile is the card,
      with a hard edge in its own deep tone, and its words under it. */
   .lx-home-cards { display: grid; gap: var(--space-5); }
-  .lx-hc-head { margin-bottom: calc(-1 * var(--space-2)); }
-  .lx-hc-head:not(:first-child) { margin-top: var(--space-4); }
-  .lx-hc-head [data-part="section-title"] { font-weight: 700; }
   [data-part="home-card"] { position: relative; display: block; color: var(--ink-1); text-decoration: none; -webkit-tap-highlight-color: transparent; }
   [data-part="home-card"] .lx-hc-text { display: grid; gap: 2px; min-width: 0; }
   [data-part="home-card"] .lx-hc-title { display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 2; margin: 0; font: 700 22px / 1.2 var(--type-head); letter-spacing: var(--track-head); overflow-wrap: break-word; text-wrap: balance; }
@@ -662,122 +509,12 @@
   /* ---- The book: Read's symbol drawn big, on Read's teal tile ---- */
   [data-part="home-card"]:is([data-variant="book"], [data-variant="ai"]) { display: grid; gap: var(--space-3); }
   :is([data-variant="book"], [data-variant="ai"]) .lx-hc-text { padding: 0 var(--space-1); }
-  .lx-hb-tile { position: relative; overflow: hidden; container-type: inline-size; margin-bottom: 4px; padding: 18px 0 30px; border-radius: 20px; background: var(--art-teal); box-shadow: 0 4px 0 var(--art-teal-deep); }
-  a[data-variant="book"]:active .lx-hb-tile { transform: translateY(3px); box-shadow: 0 1px 0 var(--art-teal-deep); }
   /* With a mouse, the tile lifts as its press sinks it (its edge as much deeper, so its foot stays put), and the card's name underlines. */
   @media (hover: hover) {
-    a[data-variant="book"]:not(:active):hover .lx-hb-tile { transform: translateY(-2px); box-shadow: 0 6px 0 var(--art-teal-deep); }
     a[data-variant="book"]:not(:active):hover .lx-hc-title { text-decoration: underline; text-underline-offset: 3px; }
   }
-  /* The cover's paints and inks, a title cover's (components.css): its name reads at 4.5:1 on both tones, in color and in a theme's ink. */
-  .lx-hb-tile[data-paint="violet"] { --paint: color-mix(in oklab, var(--art-violet) 78%, var(--art-violet-deep)); --paint-deep: var(--art-violet-deep); --on-paint: var(--art-paper); --ribbon: var(--art-sun); }
-  .lx-hb-tile[data-paint="clay"] { --paint: var(--art-clay); --paint-deep: color-mix(in oklab, var(--art-clay) 62%, var(--art-clay-deep)); --on-paint: var(--art-ink); --ribbon: var(--art-sun); }
-  .lx-hb-tile[data-paint="sun"] { --paint: var(--art-sun); --paint-deep: var(--art-sun-deep); --on-paint: var(--art-ink); --ribbon: var(--art-violet); }
-  [data-art="theme"] .lx-hb-tile[data-paint="violet"] { --paint: var(--art-violet); }
-  [data-art="theme"] .lx-hb-tile[data-paint="clay"] { --paint: var(--art-clay-deeper); --paint-deep: var(--art-ink); --on-paint: var(--art-paper); }
-  [data-art="theme"] .lx-hb-tile[data-paint="sun"] { --paint-deep: color-mix(in oklab, var(--art-sun) 50%, var(--art-sun-deep)); }
-  /* A cover W wide hinged at the spine, over the page block. Shut, the cover sits in the middle; open, the spread does (its frame a pure function of
-     --open, which bookOpens writes from where the card is on the screen; by transform only). */
-  .lx-hb-book { --open: 0; --w: min(140px, 43cqi); --h: calc(var(--w) * 1.36); position: relative; width: calc(var(--w) * 2); height: var(--h); margin: 0 auto; perspective: calc(var(--w) * 11.43); transform: translateX(calc(var(--w) * -0.5 * (1 - var(--open)))); }
-  /* What's down casts a long hard shadow down to the right in the tile's deep tone, from a light at the top left at 45°: the band between the
-     45° lines through the book's two outermost points that way, its top right and its bottom left, as the book is drawn at that moment.
-     The cover turns in perspective (11.43 covers away: 1600px at 390), so a point of it as near as z draws s = 1 / (1 - z / P) times as far
-     from the book's middle; everything here is in covers (--w), the height 1.36 of them.
-     - Top right: the turning cover's outer top corner (1 + cos·s across, 0.68·(1 - s) down, above the top as it comes near), or the right
-       page's corner (2 across, its top 3% down: pageShape), whichever reaches further down and right.
-     - Bottom left: the spine's foot (1 across, 1.36 down), or the turning cover's outer foot (its full height while its front shows, the left
-       page's foot 98% down once its back does), whichever reaches further down and left.
-     Where one point takes over from the other, both lie on the same 45° line, so the shadow follows the book through the turn and never jumps;
-     shut and open it starts from the cover's corners and the pages' (the same points as before). Its box ends at the tile's right and bottom
-     edges (the book is centered in the tile and slides left by half a cover while shut), so nothing of it reaches past the tile and widens the
-     page (it did at 320, for a few frames as Home came back after a resize); the polygon's far points may lie outside the box. */
-  .lx-hb-cast {
-    --a: calc(var(--open) * 180deg);
-    --s: calc(1 / (1 - sin(var(--a)) / 11.43));
-    --cs: calc(cos(var(--a)) * var(--s));
-    --kt: clamp(0, (1 + var(--cs) - 0.68 * (1 - var(--s)) - 1.9592) * 1000, 1);
-    --tx: calc(var(--w) * (var(--kt) * (1 + var(--cs)) + (1 - var(--kt)) * 2));
-    --ty: calc(var(--w) * (var(--kt) * 0.68 * (1 - var(--s)) + (1 - var(--kt)) * 0.0408));
-    --foot: calc(1.36 * (0.5 + (0.5 - 0.02 * clamp(0, (var(--open) - 0.5) * 1000, 1)) * var(--s)));
-    /* (Only while one of its faces is drawn: edge on, at half open, both are hidden, and nothing of the cover casts.) */
-    --drawn: calc(clamp(0, (0.499 - var(--open)) * 1000, 1) + clamp(0, (var(--open) - 0.501) * 1000, 1));
-    --kb: calc(clamp(0, (-0.36 - (1 + var(--cs) - var(--foot))) * 1000, 1) * var(--drawn));
-    --bx: calc(var(--w) * (var(--kb) * (1 + var(--cs)) + (1 - var(--kb))));
-    --by: calc(var(--w) * (var(--kb) * var(--foot) + (1 - var(--kb)) * 1.36));
-    /* The turning cover's top corner C, while its front shows: its top edge rises above the pages' as it comes near, and casts too, along the
-       45° line from C down to the right page's top (D, 1.5% down: under the page's edge from there to its corner); otherwise both are the
-       top right's own point. */
-    --kc: clamp(0, (0.499 - var(--open)) * 1000, 1);
-    --cx: calc(var(--w) * (var(--kc) * (1 + var(--cs))) + (1 - var(--kc)) * var(--tx));
-    --cy: calc(var(--w) * (var(--kc) * 0.68 * (1 - var(--s))) + (1 - var(--kc)) * var(--ty));
-    --dx: min(calc(var(--cx) + max(0px, var(--w) * 0.0204 - var(--cy))), var(--tx));
-    --dy: calc(var(--cy) + var(--dx) - var(--cx));
-    /* Its box starts 12px above the book (the near cover's top rises up to 0.07 covers above it: 9px at 390), so every point is 12px down. */
-    position: absolute;
-    left: 0;
-    top: -12px;
-    width: calc(50cqi + var(--w) * (1.5 - 0.5 * var(--open)) + 1px);
-    height: calc(var(--h) + 43px);
-    background: var(--art-teal-deep);
-    clip-path: polygon(var(--cx) calc(var(--cy) + 12px), var(--dx) calc(var(--dy) + 12px), var(--tx) calc(var(--ty) + 12px), calc(var(--tx) + 600px) calc(var(--ty) + 612px), calc(var(--bx) + 600px) calc(var(--by) + 612px), var(--bx) calc(var(--by) + 12px));
-  }
-  .lx-hb-block { position: absolute; left: var(--w); top: 0; width: var(--w); height: var(--h); }
-  .lx-hb-sheet { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; overflow: visible; }
-  .lx-hb-sheet[data-flip] { transform: scaleX(-1); }
-  .lx-hb-block .lx-hb-leaf { fill: var(--art-ink); }
-  .lx-hb-block .lx-hb-leaves { fill: var(--art-ink-lit); }
-  .lx-hb-back .lx-hb-leaf { fill: var(--art-paper); }
-  .lx-hb-back .lx-hb-leaves { fill: var(--art-paper-deep); }
-  /* The page in the book's shadow: the sentence you're at, ending on a whole line as a page does. */
-  .lx-hb-page { position: absolute; inset: 11% 10% calc(8% + 5px) 11%; overflow: hidden; color: var(--art-paper); }
-  .lx-hb-text { display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 7; margin: 0; font: 400 13px / 1.45 var(--type-read); hyphens: auto; hyphenate-limit-chars: 9 4 4; -webkit-hyphenate-limit-before: 4; -webkit-hyphenate-limit-after: 4; overflow-wrap: anywhere; text-wrap: pretty; }
-  @container (max-width: 300px) { .lx-hb-text { font-size: 12px; -webkit-line-clamp: 6; } }
-  /* A woven book's words in the language you're learning, marked as the reader marks them. */
-  .lx-hb-woven { text-decoration: underline dotted color-mix(in oklab, var(--art-paper) 55%, var(--art-ink)) 1.5px; text-underline-offset: 4px; }
-  .lx-hb-contents { display: block; margin-bottom: 8px; color: color-mix(in oklab, var(--art-paper) 70%, var(--art-ink)); font: 400 12px / 1.3 var(--type-ui); }
-  .lx-hb-list { display: grid; gap: 7px; margin: 0; padding: 0; list-style: none; counter-reset: lx-hb; }
-  .lx-hb-list li { display: flex; gap: 6px; font: 400 13px / 1.3 var(--type-read); counter-increment: lx-hb; }
-  .lx-hb-list li::before { content: counter(lx-hb); flex: none; min-width: 1ch; color: color-mix(in oklab, var(--art-paper) 60%, var(--art-ink)); }
-  .lx-hb-list bdi { display: -webkit-box; overflow: hidden; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
   /* A small book holds three, so the list never runs off its page. */
   /* As many titles as fit show, each whole (home-cards.js fitWhole): no fixed count by width. */
-  /* The ribbon marks the page, out under its foot. */
-  .lx-hb-ribbon { position: absolute; right: 20%; top: calc(100% - 20px); width: 10px; height: 34px; background: var(--ribbon); clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 80%, 0 100%); }
-  /* The cover: front and back, turning about the spine. */
-  .lx-hb-cover { position: absolute; left: var(--w); top: 0; width: var(--w); height: var(--h); transform-origin: left center; transform: rotateY(calc(var(--open) * -180deg)); transform-style: preserve-3d; }
-  .lx-hb-front, .lx-hb-back { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
-  /* WebKit draws a turned layer's own edge without antialiasing (the cover's top edge in stair steps on an iPhone); a transparent pixel round
-     each face makes its layer that much bigger, so the edge you see is inside it and smoothed. Nothing drawn, nothing moved. */
-  .lx-hb-front, .lx-hb-back { outline: 1px solid transparent; }
-  /* Each face only while it faces you, by --open itself (past half, the cover is past upright): WebKit showed the front's paint
-     through the back's page corners with backface-visibility alone. */
-  .lx-hb-front { opacity: clamp(0, (0.5 - var(--open)) * 1000, 1); }
-  .lx-hb-back { opacity: clamp(0, (var(--open) - 0.5) * 1000, 1); }
-  .lx-hb-front { overflow: hidden; border-radius: 2px 6px 6px 2px; background: var(--paint); }
-  .lx-hb-split { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; fill: var(--paint-deep); }
-  .lx-hb-cover-title { position: relative; display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 5; margin: 14% 14% 0 13%; color: var(--on-paint); font: 700 calc(var(--w) * 0.125) / 1.15 var(--type-head); letter-spacing: var(--track-head); overflow-wrap: break-word; }
-  .lx-hb-back { overflow: visible; transform: rotateY(180deg); }
-  /* The lit page: where you are, the number first (Home's numbers' face), what it is under it. */
-  .lx-hb-inside { position: absolute; inset: 0 0 5px 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; padding: 0 12%; color: var(--art-ink); text-align: center; }
-  .lx-hb-n { font: 700 40px / 1 var(--type-head); }
-  .lx-hb-what { display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 3; color: var(--art-ink-lit); font: 400 14px / 1.3 var(--type-read); overflow-wrap: anywhere; text-wrap: balance; }
-  /* A picture book's page's picture, as a plate on the lit page. */
-  .lx-hb-inside[data-picture] { padding: 8%; }
-  .lx-hb-inside[data-picture] img { display: block; width: 100%; height: 100%; object-fit: contain; border-radius: 2px; }
-
-  /* ---- Your AI: the exchange drawn in hard light on a sun tile, Tinta on its floor beside your answer ---- */
-  .lx-hc-scene { position: relative; display: flex; flex-direction: column; gap: 16px; overflow: hidden; margin-bottom: 4px; padding: 18px 16px 16px; border-radius: 20px; background: var(--art-sun); box-shadow: 0 4px 0 var(--art-sun-deep); }
-  a[data-variant="ai"]:active .lx-hc-scene { transform: translateY(3px); box-shadow: 0 1px 0 var(--art-sun-deep); }
-  /* A tap on Tinta's ink there is his (a poke, character.js data-poking): the card doesn't look pressed. Beside his ink it's the card's. */
-  a[data-variant="ai"]:active:has(.lx-hc-perch[data-poking]) .lx-hc-scene { transform: none; box-shadow: 0 4px 0 var(--art-sun-deep); }
-  .lx-hc-bubble { position: relative; display: grid; gap: 3px; max-width: 86%; padding: 11px 15px 12px; border-radius: 20px; font: 500 17px / 1.3 var(--type-read); overflow-wrap: anywhere; text-wrap: pretty; box-shadow: 1px 1px 0 var(--art-sun-deep), 2px 2px 0 var(--art-sun-deep), 3px 3px 0 var(--art-sun-deep), 4px 4px 0 var(--art-sun-deep), 5px 5px 0 var(--art-sun-deep), 6px 6px 0 var(--art-sun-deep), 7px 7px 0 var(--art-sun-deep), 8px 8px 0 var(--art-sun-deep), 9px 9px 0 var(--art-sun-deep), 10px 10px 0 var(--art-sun-deep), 11px 11px 0 var(--art-sun-deep), 12px 12px 0 var(--art-sun-deep), 13px 13px 0 var(--art-sun-deep), 14px 14px 0 var(--art-sun-deep), 15px 15px 0 var(--art-sun-deep), 16px 16px 0 var(--art-sun-deep), 17px 17px 0 var(--art-sun-deep), 18px 18px 0 var(--art-sun-deep), 19px 19px 0 var(--art-sun-deep), 20px 20px 0 var(--art-sun-deep), 21px 21px 0 var(--art-sun-deep), 22px 22px 0 var(--art-sun-deep), 23px 23px 0 var(--art-sun-deep), 24px 24px 0 var(--art-sun-deep), 25px 25px 0 var(--art-sun-deep), 26px 26px 0 var(--art-sun-deep), 27px 27px 0 var(--art-sun-deep), 28px 28px 0 var(--art-sun-deep), 29px 29px 0 var(--art-sun-deep), 30px 30px 0 var(--art-sun-deep), 31px 31px 0 var(--art-sun-deep), 32px 32px 0 var(--art-sun-deep), 33px 33px 0 var(--art-sun-deep), 34px 34px 0 var(--art-sun-deep), 35px 35px 0 var(--art-sun-deep), 36px 36px 0 var(--art-sun-deep), 37px 37px 0 var(--art-sun-deep), 38px 38px 0 var(--art-sun-deep), 39px 39px 0 var(--art-sun-deep), 40px 40px 0 var(--art-sun-deep), 41px 41px 0 var(--art-sun-deep), 42px 42px 0 var(--art-sun-deep), 43px 43px 0 var(--art-sun-deep), 44px 44px 0 var(--art-sun-deep), 45px 45px 0 var(--art-sun-deep), 46px 46px 0 var(--art-sun-deep), 47px 47px 0 var(--art-sun-deep), 48px 48px 0 var(--art-sun-deep), 49px 49px 0 var(--art-sun-deep), 50px 50px 0 var(--art-sun-deep), 51px 51px 0 var(--art-sun-deep), 52px 52px 0 var(--art-sun-deep), 53px 53px 0 var(--art-sun-deep), 54px 54px 0 var(--art-sun-deep), 55px 55px 0 var(--art-sun-deep), 56px 56px 0 var(--art-sun-deep), 57px 57px 0 var(--art-sun-deep), 58px 58px 0 var(--art-sun-deep), 59px 59px 0 var(--art-sun-deep), 60px 60px 0 var(--art-sun-deep); }
-  .lx-hc-bubble[data-who="ai"] { align-self: flex-start; border-bottom-left-radius: 5px; background: var(--art-paper); color: var(--art-ink); }
-  .lx-hc-bubble .lx-hc-means { color: color-mix(in oklab, var(--art-ink) 66%, var(--art-paper)); font: 400 var(--size-14) / 1.3 var(--type-ui); }
-  .lx-hc-floor { position: relative; display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; min-height: 52px; padding-top: 4px; }
-  .lx-hc-floor > .lx-hc-perch { position: relative; z-index: 1; flex: none; }
-  .lx-hc-bubble[data-who="you"] { max-width: calc(100% - 68px); border-bottom-right-radius: 5px; background: var(--art-ink); color: var(--art-paper); }
-  /* Waiting on you: your bubble still empty, the place an answer goes. */
-  .lx-hc-bubble[data-who="turn"] { max-width: calc(100% - 68px); padding: 9px 15px 10px; border: 2px dashed var(--art-ink); border-bottom-right-radius: 5px; background: none; box-shadow: none; color: var(--art-ink); font: 600 16px / 1.3 var(--type-ui); }
 
   /* ---------- The Knowledge page's big cards (know/cards.js): one page you scroll, a picture of one thing on each card. ---------- */
   .lx-know-board { display: flex; flex-direction: column; gap: var(--space-5); padding-bottom: var(--space-5); }

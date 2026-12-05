@@ -1,14 +1,13 @@
-// The Lexicommons app: four tabs (Home, Study, Read, Explore; with an AI connected, a setting puts AI in Read's place) and Settings, on
-// hash routes:
+// The app: four tabs (Home, Study, Knowledge, Explore) and Settings, on hash routes:
 //   #today · #study · #study/path[/<lesson>] ·
 //   #study/session/<mode>[/<arg>][?from=today|know|path|explore] ·
-//   #study/practice[/…] · #read · #read/paste · #read/book/<id> · #know · #know/<unit> · #know/skills ·
+//   #know · #know/<unit> · #know/skills ·
 //   #know/list/<kind>/<skill> · #know/grammar · #know/common · #know/words/<start> · #know/week · #know/days ·
-//   #ai · #ai/new/<kind> · #ai/request/<id> · #practice[/…] · #explore · #settings[/<section>]
-// Know, Read and AI always have their addresses; a page with no tab opens under Home (#today, the address from before it was called Home). Practice lives
-// in the AI section; #study/practice[/…] still opens it in Study.
+//   #explore · #settings[/<section>]
+// An address of no page opens Home (#today, the address from before it was called Home). Read, Translate, the AI section and Practice are
+// parked (parked/reader, parked/translator, parked/ai): their addresses open Home until they come back.
 // Built from the design system (lx/ui.js) under the person's appearance (lx/theme.js). A session opens over the
-// Study page, and a text opens in the reader over the Read page, so closing either lands back where you were.
+// Study page, so closing it lands back where you were.
 
 // First, so it's listening before anything else runs: what breaks reaches us, cleaned (lx/error-report.js).
 import "../lx/error-report.js";
@@ -22,16 +21,13 @@ import { loadPlanKept } from "../study/plan-kept.js";
 import { loadPacks, onPacksChange, syncLibraryPacks } from "../study/packs.js";
 import { LANGUAGES } from "../lang/index.js";
 import { loadClips } from "../study/clips.js";
-import { checkPackInbox, startPackInbox } from "../study/pack-inbox.js";
-import { startStudyRecord } from "../ai/study-record.js";
+import { startPackInbox } from "../study/pack-inbox.js";
 import { startSync, syncNow } from "../sync.js";
 import { loadFrequency } from "../study/frequency.js";
 import { warmWhileIdle } from "../study/warm-idle.js";
 import { fromFor, learning, learningFrom, learningFromName, learningName, onLearningChange, setLearning } from "../study/learning.js";
 import { runSession } from "../study/session.js";
-import { SignedOut, keptMe, whoAmI } from "./api.js";
-import { hostedReady } from "../ai/hosted.js";
-import { checkKeyPresence, ownKeyPresent } from "../ai/own-key.js";
+import { SignedOut, whoAmI } from "./api.js";
 import { renderStudy } from "./study.js";
 import { watchForUpdates } from "./new-version.js";
 import { renderSettings } from "./settings.js";
@@ -40,16 +36,10 @@ import { applyInterface, onInterfaceShown, speaks } from "./interface-language.j
 import { htmlDir, htmlLang, languageLabel } from "../lx/i18n.js";
 import { lookToast, watchLook } from "./look-watch.js";
 import { renderTodo, TODO_TABS } from "./todo.js";
-import { renderRead } from "../read/library.js";
-import { openReader } from "../read/reader.js";
 import { renderToday } from "../know/today.js";
 import { renderKnow } from "../know/page.js";
-import { renderPractice } from "../practice/home.js";
-import { renderAi } from "../ai/tab.js";
-import { aiConnected, onLayoutChange, setAiConnected, THIRD_TABS, thirdTab } from "./layout.js";
 import { renderExplore } from "../explore/explore.js";
 import { setExploreAccount } from "../explore/home-data.js";
-import { setAiAccount } from "../ai/client.js";
 import { copyOf, followSwipeBack, picture, slide as slidePage } from "./page-slide.js";
 import { sampleAtStart } from "../study/sample-mode.js";
 import { SAMPLE_PRESETS } from "../study/sample-learner.js";
@@ -97,23 +87,15 @@ async function bringProgress(started) {
   else if (!splash) drop();
 }
 
-const PAGES = { today: "Home", study: "Study", read: "Read", know: "Knowledge", ai: "AI", practice: "Practice", explore: "Explore" };
+const PAGES = { today: "Home", study: "Study", know: "Knowledge", explore: "Explore" };
 const tabs = () => [
   ["today", "Home", "sun"],
   ["study", "Study", "cards"],
   ["know", "Knowledge", "chart"],
-  ...(thirdTab() ? [[thirdTab(), THIRD_TABS[thirdTab()].label, THIRD_TABS[thirdTab()].icon]] : []),
   ["explore", "Explore", "compass"],
 ];
-// The page without a tab lights up the tab it lives under, and shows that tab's background.
-// Practice is the AI tab's; the AI section with no tab of its own is a row in Settings, and lives under it.
-// With no AI connected the AI section is a row in Settings, and lives under it; once one is, a row on Home.
-const UNDER = { read: "today", ai: "today", practice: "ai" };
-const underOf = (page) => (page === "ai" && !aiConnected() ? "settings" : UNDER[page]);
-const tabOf = (page) => {
-  for (let at = page, hops = 0; at && hops < 3; at = underOf(at), hops++) if (at === "settings" || tabs().some(([id]) => id === at)) return at;
-  return page;
-};
+// The tab a page lives under: every page has its own now (Read, AI and Practice, which lived under another, are parked).
+const tabOf = (page) => page;
 const SETTINGS_TAB = ["settings", "Settings", "gear"];
 // The tab lit for a page: its own.
 const litTab = ({ tab }) => (tab === "settings" ? "settings" : tabOf(tab));
@@ -194,16 +176,16 @@ function phoneHasItsOwnBack() {
   noAppSwipe = true;
 }
 let noAppSwipe = false;
-const SESSION_OR_BOOK = /^#(study\/session|read\/book)(\/|$)/;
+const SESSION = /^#study\/session(\/|$)/;
 /** A tab's own page (Home, Study, Knowledge, Explore, the AI tab, Settings' menu). */
 function isTabsOwnPage(route) {
   const [first, ...rest] = routeOf(route).slice(1).split("/");
   return rest.length === 0 && (first === "settings" || tabs().some(([id]) => id === first));
 }
-/** The entry a back goes to from here, when one may: the one before, never a session or a book (going back into one would open it again). */
+/** The entry a back goes to from here, when one may: the one before, never a session (going back into one would open it again). */
 function backEntry() {
   const route = nav.routes[nav.i - 1];
-  if (route === undefined || SESSION_OR_BOOK.test(route)) return null;
+  if (route === undefined || SESSION.test(route)) return null;
   return { i: nav.i - 1, route };
 }
 /** A tab's own page reached from another tab: the history goes back to its first entry, and that entry becomes this page. */
@@ -309,9 +291,7 @@ const initials = (name) =>
 
 // Addresses from before American spelling, still followed.
 const OLD_ADDRESSES = [
-  [/^#\/?practise(?=[/?]|$)/, "#practice"],
   [/^#\/?settings\/appearance\/colours(?=[/?]|$)/, "#settings/appearance/colors"],
-  [/^#\/?settings\/ai(?=[/?]|$)/, "#ai/connect"],
 ];
 
 // "#settings/study/quick?from=study" → tab "settings", rest ["study", "quick"], params { from: "study" }.
@@ -545,27 +525,6 @@ function openSession(rest, params = {}, entrance = state.session ? "push" : "up"
   });
 }
 
-// The reader over the Read page: #read/book/<id>.
-function openBook(id) {
-  closeBook();
-  state.bookId = id;
-  state.reader = openReader(app, {
-    bookId: id,
-    onClose: () => {
-      closeBook();
-      if (location.hash.startsWith("#read/book")) location.hash = "#read";
-      // The Read page underneath shows where you got to.
-      render(true);
-    },
-  });
-}
-
-function closeBook() {
-  state.reader?.end();
-  state.reader = null;
-  state.bookId = null;
-}
-
 // Ends a session because the route moved away from it (not because the person closed it). now: at once, with no move of its own.
 function closeSession({ push = false, now = false } = {}) {
   if (!state.session) return;
@@ -584,15 +543,12 @@ function closeSession({ push = false, now = false } = {}) {
 // draw over the page in view.
 const views = new Map();
 // The pages kept: each tab's, and Settings' menu (Practice and the rest are pages under a tab, built when opened).
-const KEPT_TABS = new Set(["today", "study", "read", "ai", "know", "explore", "settings"]);
+const KEPT_TABS = new Set(["today", "study", "know", "explore", "settings"]);
 // The pages that take the wider column on a wide screen (data-column="wide" on the app: shell.css, 1280 and up): the grids, Study's, Explore's
 // and Knowledge's own pages, Your words, the days and the topics. Their lists and forms (Your packs, the path, a topic, a pack's page, Browse,
 // Add your own) keep the 720 column: a list's switches sat 900 px from their names at 960 (the director, 9 Nov 2026). The column's move
 // between the two rides the page's push.
-// Read's own page too (its lists, the shelf's grid and the paste form stay 720): the book up front and Weave your own in one row, the shelf
-// across the frame (desk-read, 11 Nov 2026).
-// The AI section's own page too: its main column and an aside (its request pages, Your requests and the connection keep the 720).
-const WIDE_PAGES = new Set(["study", "know", "know/words", "know/days", "know/ideas", "explore", "explore/topics", "read", "ai"]);
+const WIDE_PAGES = new Set(["study", "know", "know/words", "know/days", "know/ideas", "explore", "explore/topics"]);
 // The pages that are one block centered as a whole on a wide screen (data-column="center": shell.css, 1280 and up), their way back with them,
 // not a 720 column at the frame's start: the path (Where you are), whose winding path sat left of the middle of its ground (the director,
 // 11 Nov 2026).
@@ -611,7 +567,7 @@ function placeAside(on, rest) {
   if (!aside) {
     // (Not a page's view, .lx-view: no scene after it, and never taken for the page in view.)
     const host = el("nav", { class: "lx-settings-aside", "aria-label": "Settings" });
-    aside = { host, view: build(host, "settings", [], {}, { inSession: false, inBook: false }) };
+    aside = { host, view: build(host, "settings", [], {}, { inSession: false }) };
   } else aside.view.refresh?.();
   if (page.firstElementChild !== aside.host) page.prepend(aside.host);
   app.setAttribute("data-split", "settings");
@@ -736,56 +692,13 @@ function shown(host) {
  * at most). place(): puts the page where it opens when that isn't its top (a card it was opened at), called while it's still unseen, right
  * before its first frame, so it never shows its top first and then scrolls.
  */
-function build(host, tab, rest, params, { inSession, inBook }) {
+function build(host, tab, rest, params, { inSession }) {
   if (tab === "study") return renderStudy(host, inSession ? (params.from === "path" ? ["path"] : []) : rest, params);
-  if (tab === "read") return renderRead(host, inBook ? [] : rest);
   if (tab === "settings") return renderSettings(host, rest, ctx, params);
-  if (tab === "today") return renderToday(host, { onTranslate });
+  if (tab === "today") return renderToday(host);
   if (tab === "know") return renderKnow(host, rest, { asTab: true });
-  if (tab === "ai") return renderAi(host, rest);
-  // Practice waits for an AI, so with none connected the section's own page takes its place (what you already did stays). A key of
-  // your own on this device (ai/own-key.js) is an AI here: Practice runs on it.
-  // Practice opens with an AI connected, a key of yours on this device, or the plan's in-app AI (ai/hosted.js).
-  if (tab === "practice" && !aiConnected() && !ownKeyPresent() && !hostedReady(keptMe()) && rest[0] !== "past") return renderAi(host, []);
-  if (tab === "practice") return renderPractice(host, rest, app, { base: "#practice", back: { href: "#ai", label: "AI" } });
   if (tab === "explore") return renderExplore(host, rest, params);
   return { title: renderTodo(host, tab) };
-}
-
-// Translate's page in the app's frame: the tabs and the header's language and settings step away, and the header holds
-// the way back (shell.css :root[data-translate]).
-function translateFrame(open) {
-  if (Boolean(state.translating) === open) return;
-  state.translating = open;
-  document.documentElement.toggleAttribute("data-translate", open);
-  if (open) setHeader("Translate", { href: "#today", label: "Home", title: "Translate" });
-  else if (state.view) {
-    setHeader(state.view.view.title, state.view.view.back);
-    // Today where it was left.
-    if (state.todayScroll) page.scrollTop = state.todayScroll;
-    state.todayScroll = 0;
-  }
-  document.title = `${open ? "Translate" : (state.view?.view.title ?? "Home")} · Lexicommons`;
-}
-
-/**
- * Translate's page opening or closing from the page itself (the first thing typed, the field cleared), in that same
- * moment: the frame changes now and the address follows. A swipe back shows Today as it was.
- */
-function onTranslate(open) {
-  const onRoute = /^#\/?today\/translate(?=[/?]|$)/.test(location.hash);
-  if (open) {
-    if (!onRoute) {
-      nav.pictures[nav.i] = { host: copyOf(state.view.host), scroll: page.scrollTop };
-      nav.scrolls[nav.i] = page.scrollTop;
-      state.todayScroll = page.scrollTop;
-      location.hash = "#today/translate";
-    }
-    translateFrame(true);
-  } else {
-    translateFrame(false);
-    if (onRoute) goBackTo("#today");
-  }
 }
 
 /**
@@ -828,28 +741,21 @@ function render(force = false, { kind = null, from = nav.i, replaced = false, sy
   const swiped = state.swiping;
   let swipePlaced = false;
   const inSession = tab === "study" && rest[0] === "session";
-  const inBook = tab === "read" && rest[0] === "book" && Boolean(rest[1]);
-  const inTranslate = tab === "today" && rest[0] === "translate";
-  // A session sits over the Study page (a text over the Read page), so they share its key: opening one doesn't
-  // rebuild the page. Translate's page is Today's own, everything else away (translate/page.js): the same field, so
-  // the keyboard never drops.
+  // A session sits over the Study page, so they share its key: opening one doesn't rebuild the page.
   // Know draws as a tab of its own or as a page under Today (Settings → Appearance), so which it is goes in its key.
   const asTab = "";
   // A session started from the path (?from=path) sits over the path itself, so it shares the path's key: the path stays under it, as it was.
   const overPath = inSession && params.from === "path";
   // (Study's own page is "study/?": a session's key is that, so Study stays as it was under it, scrolled where you were. It was "study/", and
   // every session built Study again under it and again after it, at its top: 6 Nov 2026, in and out of a game after scrolling jumped.)
-  const key = overPath ? "study/path?" : inSession ? "study/?" : inBook ? "read/?" : inTranslate ? "today/?" : `${path}?${new URLSearchParams(params)}${asTab}`;
+  const key = overPath ? "study/path?" : inSession ? "study/?" : `${path}?${new URLSearchParams(params)}${asTab}`;
   if (tab !== "settings") {
-    // (The AI section with no tab of its own lives under Settings: Settings' Back still goes to the tab you came from.)
-    if (tabOf(tab) !== "settings") {
-      state.lastTab = inSession ? "#study" : inBook ? "#read" : `#${tab}`;
-      state.lastTabName = PAGES[tab] ?? "Home";
-      state.lastScreen = `/app/#${path}`;
-    }
+    state.lastTab = inSession ? "#study" : `#${tab}`;
+    state.lastTabName = PAGES[tab] ?? "Home";
+    state.lastScreen = `/app/#${path}`;
   }
-  // Whether a session or a book was over the page as this began (a move from under one never slides).
-  const wasOver = Boolean(state.session || state.reader);
+  // Whether a session was over the page as this began (a move from under one never slides).
+  const wasOver = Boolean(state.session);
   // Leaving a session by the route (Back, the phone's back): the page kept under it shows the new numbers, drawn again in place. A back the
   // phone made and animated itself (its swipe from the edge) has already shown that page: the session goes in this frame, never slid down
   // over it (8 Nov 2026).
@@ -857,33 +763,28 @@ function render(force = false, { kind = null, from = nav.i, replaced = false, sy
     closeSession({ now: system && PHONE_ANIMATES_ITS_BACK });
     force = true;
   }
-  // A book closed by the route (the browser's or the phone's back) leaves the Read page as it was before the book was
-  // opened, kept and read in: drawn again, as the reader's own Back does.
-  const leftBook = !inBook && Boolean(state.reader);
-  if (!inBook) closeBook();
 
-  if (force || leftBook || state.view?.key !== key) {
+  if (force || state.view?.key !== key) {
     // The section's own background, if the look has one (a page can preview another's, as Settings → Images does).
-    // The AI tab and Practice show Study's.
-    theme.setSection(tab === "practice" || tab === "ai" ? "study" : tab);
+    theme.setSection(tab);
     const changed = state.view?.key !== key;
     // Come to from another tab (a tab tapped, a link to another tab's page).
     const fromAnotherTab = changed && Boolean(state.view) && tabOf(state.view.tab) !== tabOf(tab);
     // The same page drawn again (a session closed over it), when it has a quieter way than being built again: it stays, and draws itself again where
     // it's scrolled to. (Built again, it showed nothing until it was drawn: the path, coming back from a lesson, was black for a moment.)
-    const redrawsItself = !changed && !leftBook && Boolean(state.view?.view?.refresh) && views.get(state.view.tab) !== state.view;
+    const redrawsItself = !changed && Boolean(state.view?.view?.refresh) && views.get(state.view.tab) !== state.view;
     // The page leaving: a tab's own page is kept as it is (where it's scrolled to as well), off the screen; any other
     // stops following what it listened to and goes. One drawn again in place (the same route, forced) goes too.
     const leaving = state.view?.host && !redrawsItself ? state.view : null;
     const leavingKept = Boolean(leaving) && views.get(leaving.tab) === leaving;
-    // Between two pages of one tab, not from under a session or a book, nor after a swipe back (it drew the move), the
+    // Between two pages of one tab, not from under a session, nor after a swipe back (it drew the move), the
     // pages slide; anything else comes in as before.
     state.pending?.remove();
     state.pending = null;
     const afterSwipe = state.swiping;
     state.swiping = false;
     // (Settings' pages beside its menu change in place, as a computer's do.)
-    const slideKind = changed && kind && !afterSwipe && !wasOver && leaving && !inSession && !inBook && motion.motionOn() && !(system && PHONE_ANIMATES_ITS_BACK) && !(tab === "settings" && SPLIT.matches) &&
+    const slideKind = changed && kind && !afterSwipe && !wasOver && leaving && !inSession && motion.motionOn() && !(system && PHONE_ANIMATES_ITS_BACK) && !(tab === "settings" && SPLIT.matches) &&
       (state.lit ?? (leaving.tab === "settings" ? "settings" : tabOf(leaving.tab))) === litTab({ tab, rest, params }) ? kind : null;
     // A picture of the page leaving, made only if the arriving one has to be waited for (reveal's held): from its host as it was, in this task.
     let held = null;
@@ -903,9 +804,9 @@ function render(force = false, { kind = null, from = nav.i, replaced = false, sy
       if (leavingKept) leaving.view.hide?.();
       else leaving.view.dispose?.();
     }
-    // A tab's own page (no sub-page), and the pages a session or a book open over: kept while you're elsewhere.
+    // A tab's own page (no sub-page), and the page a session opens over: kept while you're elsewhere.
     // (Not the path under a session started from it: that's the path's own page, not Study's, and it draws itself again when the session's over.)
-    const kept = KEPT_TABS.has(tab) && ((inSession && !overPath) || inBook || inTranslate || rest.length === 0);
+    const kept = KEPT_TABS.has(tab) && ((inSession && !overPath) || rest.length === 0);
     let entry = redrawsItself ? state.view : kept ? views.get(tab) : null;
     if (entry && entry.key !== key) {
       entry.view.dispose?.();
@@ -915,7 +816,7 @@ function render(force = false, { kind = null, from = nav.i, replaced = false, sy
     }
     let built = false;
     if (entry && !changed && force && !entry.view.refresh) {
-      // Asked to draw it again (a session or a book closed over it), and it has no quieter way: built again.
+      // Asked to draw it again (a session closed over it), and it has no quieter way: built again.
       entry.view.dispose?.();
       entry.host.remove();
       views.delete(tab);
@@ -924,9 +825,7 @@ function render(force = false, { kind = null, from = nav.i, replaced = false, sy
     if (!entry) {
       const host = el("div", { class: "lx-view" });
       page.append(host);
-      entry = { key, tab, host, scroll: 0, view: build(host, tab, rest, params, { inSession, inBook }) };
-      // Read with no tab of its own is a page under Home, with its way back.
-      if (tab === "read" && !entry.view.back) entry.view.back = { href: "#today", label: "Home" };
+      entry = { key, tab, host, scroll: 0, view: build(host, tab, rest, params, { inSession }) };
       if (kept) views.set(tab, entry);
       built = true;
     } else {
@@ -938,8 +837,8 @@ function render(force = false, { kind = null, from = nav.i, replaced = false, sy
       else entry.view.refresh?.({ now: true });
     }
     state.view = entry;
-    // (The page under a session or a book: its own.)
-    const column = overPath ? "study/path" : inSession ? "study" : inBook ? "read" : inTranslate ? "today" : [tab, ...rest].join("/");
+    // (The page under a session: its own.)
+    const column = overPath ? "study/path" : inSession ? "study" : [tab, ...rest].join("/");
     if (WIDE_PAGES.has(column)) app.setAttribute("data-column", "wide");
     else if (CENTER_PAGES.has(column)) app.setAttribute("data-column", "center");
     else app.removeAttribute("data-column");
@@ -947,7 +846,7 @@ function render(force = false, { kind = null, from = nav.i, replaced = false, sy
     setHeader(entry.view.title, entry.view.back);
     setTabs(litTab({ tab, rest, params }));
     document.title = `${entry.view.title} · Lexicommons`;
-    if (changed && !inSession && !inBook) {
+    if (changed && !inSession) {
       // The page scrolls in its own area (shell.css): a page kept goes back to where it was, a new one to the top, and
       // one gone back to where it was left (this entry's scroll).
       page.scrollTop = built ? 0 : entry.scroll;
@@ -988,16 +887,11 @@ function render(force = false, { kind = null, from = nav.i, replaced = false, sy
       else place();
     }
   }
-  // Translate's page: open on its route, closed on Today's (a press on Back, the phone's back, a swipe). Coming back from
-  // a page it opened (Find a pack), it's as it was.
-  // A back (or forward) the phone made and animated itself has already shown where the box ends up: it's there, with no flight of the app's after it.
-  if (tab === "today") state.view?.view?.translate?.(inTranslate, { still: swiped || (system && PHONE_ANIMATES_ITS_BACK) });
-  translateFrame(inTranslate);
-  if (tab === "today" && !inTranslate && state.swiping) {
+  if (tab === "today" && state.swiping) {
     state.swiping = false;
     swipe?.settle();
   }
-  // Nothing else here put it back (no new page drawn, or a session or a book opened over it): now.
+  // Nothing else here put it back (no new page drawn, or a session opened over it): now.
   if (swiped && !swipePlaced) {
     state.swiping = false;
     swipe?.settle();
@@ -1007,7 +901,6 @@ function render(force = false, { kind = null, from = nav.i, replaced = false, sy
   // came back higher than it was left (6 Nov 2026). Put back once that page is in view again.
   if (inSession && !state.session) state.under = { key: state.view?.key, y: page.scrollTop };
   if (inSession && (!state.session || state.sessionRoute !== rest.join("/"))) openSession(rest, params, system && PHONE_ANIMATES_ITS_BACK ? "now" : undefined);
-  if (inBook && state.bookId !== rest[1]) openBook(rest[1]);
   if (!inSession && state.under) {
     if (state.view?.key === state.under.key && Math.abs(page.scrollTop - state.under.y) > 1) page.scrollTop = state.under.y;
     state.under = null;
@@ -1247,22 +1140,15 @@ async function start() {
   };
   swipe = followSwipeBack({
     page,
-    enabled: () => (installed() || checking()) && !noAppSwipe && !systemSwipes() && !afresh && !state.session && !state.reader && !document.documentElement.hasAttribute("data-scroll-lock") && !document.documentElement.hasAttribute("data-keyboard"),
+    enabled: () => (installed() || checking()) && !noAppSwipe && !systemSwipes() && !afresh && !state.session && !document.documentElement.hasAttribute("data-scroll-lock") && !document.documentElement.hasAttribute("data-keyboard"),
     underneath: () => {
-      // Only to the page you came from in this tab, never back into a session or a book (backEntry): closing one goes to its page as a new
-      // entry, so the entry before is the session (or the book) you've finished, and going back there opens it again.
+      // Only to the page you came from in this tab, never back into a session (backEntry): closing one goes to its page as a new
+      // entry, so the entry before is the session you've finished, and going back there opens it again.
       const before = backEntry();
       const shot = before && nav.pictures[before.i];
       if (!shot || tabOfRoute(before.route) !== tabOfRoute(nav.routes[nav.i])) return null;
       swipeFrom = nav.i;
-      // Back from Translate, Home as it will be: Translate leaves its box empty (translate/page.js), so the picture's is too.
-      const prepare = nav.routes[nav.i] === "#today/translate" ? (copy) => {
-        for (const field of copy.querySelectorAll('[data-part="translate-field"]')) {
-          field.removeAttribute("data-has-text");
-          for (const text of field.querySelectorAll("textarea, input")) text.value = "";
-        }
-      } : undefined;
-      return picture(page, shot.host, shot.scroll, { prepare });
+      return picture(page, shot.host, shot.scroll);
     },
     back: () => {
       // One gesture, one step: anything that already went back (the phone's own swipe) leaves only the page to put in place.
@@ -1271,19 +1157,6 @@ async function start() {
       appBack = true;
       swipeWent = { at: performance.now(), to: nav.i - 1 };
       history.back();
-    },
-    // From Translate (where the tabs step aside), the tabs come in with the page underneath, as far as it has come.
-    onMove: (p, { duration = 0 } = {}) => {
-      const root = document.documentElement;
-      if (p === null || !root.hasAttribute("data-translate")) {
-        root.removeAttribute("data-swipe-back");
-        tabBar.style.removeProperty("opacity");
-        tabBar.style.removeProperty("transition");
-        return;
-      }
-      root.setAttribute("data-swipe-back", "");
-      tabBar.style.transition = duration ? `opacity ${duration}ms linear` : "none";
-      tabBar.style.opacity = String(p);
     },
   });
   await theme.initTheme();
@@ -1300,8 +1173,6 @@ async function start() {
   const tintaFirst = Promise.race([tintaComing.catch(() => {}), new Promise((resolve) => setTimeout(resolve, TINTA_WAIT))]);
   const [me] = await Promise.all([whoAmI(), loadProgress(), loadPacks(), loadClips(), loadWordIndex(), loadPlanKept(), listFirst, tintaFirst]);
   state.me = me;
-  setAiConnected(me.aiConnected);
-  checkKeyPresence(me).catch(() => {});
   // Explore's home as last seen is this account's own (explore/home-data.js).
   setExploreAccount(me.user.id);
   // Public packs (the starter first) from the open library, in the background: studying starts on what this device has.
@@ -1309,16 +1180,14 @@ async function start() {
   if (!needsWelcome()) syncLibraryPacks();
   // The two flags every screen shows, loaded ahead: a page that has them draws them in its first frame (ui.languageFlag).
   ui.warmFlags([learning(), learningFrom()]);
-  // The account's own: what your AI's requests were (ai/client.js), as Explore's home (above).
-  setAiAccount(me.user.id);
   app.replaceChildren(...frameParts());
   // Undo toasts, safe mode, and undoing a look that would hide the app.
   watchLook(app);
   // Your AI's changes to your packs, from the relay (study/pack-inbox.js), each shown with Undo.
   startPackInbox({
     account: state.me.user.id,
-    aiConnected,
-    onAiChange: onLayoutChange,
+    // No AI can connect while it's parked (parked/ai): the inbox keeps its quiet pace.
+    aiConnected: () => false,
     notify: (meaning, text, undo) =>
       lookToast(meaning, text, {
         undo:
@@ -1331,8 +1200,6 @@ async function start() {
   });
   // Your account's own copy of your progress, where the site keeps one (sync.js ACCOUNT_STORE): on from sign-in, nothing to connect.
   const syncStarted = startSync({ account: state.me.user.id, store: state.me.accountSync === true });
-  // While an AI is connected, what you study goes to where it can read it (ai/study-record.js); with none, nothing does.
-  startStudyRecord();
   // Back or forward to an entry with the same address as this one (a page that put another's address in its place) fires no
   // hashchange: the app's place in its history goes with it all the same.
   // The start is done: the router's own listeners take over from the start's.
@@ -1442,38 +1309,6 @@ async function start() {
   addEventListener("lx-route-replaced", () => {
     nav.routes[nav.i] = routeOf(location.hash);
     render(false, { kind: null, from: nav.i, replaced: true });
-  });
-  // Which page has the third tab (Settings → Appearance): the tabs change at once.
-  // An AI connected or let go changes the tab bar. It, or the third tab changing, changes the AI section's page too (what it
-  // shows, and its way back): the one in view is drawn again, a kept one when it's next shown.
-  let wasConnected = aiConnected();
-  let wasThird = thirdTab();
-  onLayoutChange(() => {
-    const route = parseRoute();
-    const { tab, rest } = route;
-    setTabs(litTab(route));
-    if (aiConnected() === wasConnected && thirdTab() === wasThird) return;
-    // An AI just connected works from the account's copies of your packs: they go now.
-    if (aiConnected() && !wasConnected) checkPackInbox();
-    wasConnected = aiConnected();
-    wasThird = thirdTab();
-    const kept = views.get("ai");
-    if (kept && kept !== state.view) {
-      kept.view.dispose?.();
-      kept.host.remove();
-      views.delete("ai");
-    }
-    // Not the Connection page: connecting is what it's for, and a token it has just made is shown once.
-    if ((tab === "ai" && rest[0] !== "connect") || tab === "practice") render(true);
-  });
-  // Connecting happens in the AI's own app: coming back to this one, ask again (at most once a minute, or every time from the
-  // pages about connecting one).
-  let askedAt = Date.now();
-  document.addEventListener("visibilitychange", () => {
-    if (document.visibilityState !== "visible") return;
-    if (parseRoute().tab !== "ai" && Date.now() - askedAt < 60_000) return;
-    askedAt = Date.now();
-    whoAmI().then((fresh) => setAiConnected(fresh.aiConnected)).catch(() => {});
   });
   // The language you're learning: the lang attribute and labels every builder gives its text (ui.js), and on a change
   // its frequency list and the page in view, in that language.

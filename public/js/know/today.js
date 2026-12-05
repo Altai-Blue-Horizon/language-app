@@ -1,6 +1,5 @@
-// Today, the app's home: the date, Translate up front (the first thing typed turns the page into Translate's own:
-// translate/page.js), one clear next step, then your progress at a glance. The next step, picked in order: a practice with your AI that's still
-// open; what's due (today's session); a text you're reading; else something new, a text or your AI. Your progress: the
+// Today, the app's home: the date, one clear next step, then your progress at a glance. The next step, picked in order: a first lesson;
+// what's due (today's session); else something new. Your progress: the
 // words you'd recall now and what you did this week, the words you knew each day for four weeks (it opens What you
 // know), the streak (know/streak.js: forgiving, never a warning) and the days you studied this week. Then where to
 // keep going. Everything on it opens something.
@@ -15,25 +14,18 @@ import * as packs from "../study/packs.js";
 import { onFrequency } from "../study/frequency.js";
 import { comebackDays, comebackNow, planStale, studyOverview, warmPlan } from "../study/plan.js";
 import { inSlices } from "./slices.js";
-import { KINDS as PRACTICE_KINDS } from "../practice/protocol.js";
-import { collectFinished, languageOf, listPractices } from "../practice/store.js";
-import { continueReading, coverOfBook } from "../read/library.js";
-import { loadCatalog, shelfStart } from "../read/shelf.js";
-import { aiCard, aiCardReads, bookCard, bookOpens, installCard, lastExchange } from "./home-cards.js";
+import { installCard } from "./home-cards.js";
 import { KIND_ORDER, dayOf, growth, knowledge, sourceOf, sources, warmKnowledge, week } from "./summary.js";
 import { startedWords } from "./word-index.js";
 import { shownName } from "../study/content.js";
 import { growthChart, heldText, knowLinkCard, nextStep, statTiles, streakSpot, streakSummary, weekStrip } from "./ui.js";
-import { translatePage } from "../translate/page.js";
 import { learning, learningName } from "../study/learning.js";
-import { isOwnLanguage } from "../lang/index.js";
 import { installOffer } from "../shell/settings-install.js";
 import { lessonsFinished, onDoneChange, streakNow } from "../study/done.js";
 import { scriptFirst } from "../study/deck.js";
 import { dayKey } from "./streak.js";
 import { todayPose } from "./today-pose.js";
 import { symbol } from "../lx/symbols.js";
-import { aiConnected, thirdTab } from "../shell/layout.js";
 import { formatDate, languageLabel, t } from "../lx/i18n.js";
 import { sampleKey } from "../study/sample-mode.js";
 
@@ -42,7 +34,6 @@ const KIND_NAMES = { word: "home.count.word", pattern: "home.count.pattern", phr
 const WEEKDAY = ["M", "T", "W", "T", "F", "S", "S"];
 
 /** Where Practice with your AI lives: in the AI tab (under Study when Know has the tab). */
-export const practiceHref = () => "#practice";
 
 /** About how long a session takes, in minutes: a step is about 36 seconds, and nothing's shorter than two. */
 export const minutesOf = (plan) => Math.max(2, Math.round(plan.steps.length * 0.6));
@@ -58,14 +49,6 @@ export function countsLine(kinds) {
   });
   return t("home.countsKnown", { counts: parts.join("\u00a0· ") });
 }
-
-/** Where you are in what you're reading: a picture book's page, else its chapter, else (one chapter) how much you've read, as Read says it. */
-const whereIn = (reading) =>
-  reading.page
-    ? t("home.pageOf", { page: reading.page.n, pages: reading.page.of })
-    : reading.chapter.of > 1
-      ? t("home.chapterOf", { chapter: reading.chapter.n, chapters: reading.chapter.of })
-      : t("home.percentRead", { share: reading.read ?? 0 });
 
 // The language's lessons on their way to this device (study/packs.js lessonsComing: the catalog's lessons pack, 15 s at most; offline, a failed
 // download or a language with none ends it at once). Read through the module, so Home loads on a copy of packs.js from before it.
@@ -124,18 +107,8 @@ const heldPractice = () =>
     art: symbol("practice2", { size: 88 }),
   });
 
-// The next step, in order. open: a practice that's open in the app.
-function pickNext({ open, now, letters = "off" }) {
-  const practice = practiceHref();
-  if (open) {
-    return {
-      variant: "practice",
-      kicker: t("home.upNext"),
-      title: t("home.isOpen", { kind: PRACTICE_KINDS[open.settings?.kind]?.name ?? t("home.yourPractice") }),
-      meta: open.client ? t("home.withPickUpWhereYou", { client: open.client }) : t("home.pickUpWhereYouLeft"),
-      action: { label: t("home.backToIt"), icon: "chat", href: `${practice}/room/${encodeURIComponent(open.id)}` },
-    };
-  }
+// The next step, in order.
+function pickNext({ now, letters = "off" }) {
   const comeback = comebackNow(now);
   const study = studyOverview(now);
   const learn = study.lesson ? { text: t("home.learnSomethingNew", { title: study.lesson.title }), href: "#study/session/lesson?from=today" } : null;
@@ -170,7 +143,6 @@ function pickNext({ open, now, letters = "off" }) {
       secondary: learn,
     };
   }
-  // (What you're reading is never the next step: its own card is right below, in More to do.)
   if (study.practice) {
     return {
       variant: "session",
@@ -190,11 +162,10 @@ function pickNext({ open, now, letters = "off" }) {
       secondary: { text: t("home.findMoreInExplore"), href: "#explore" },
     };
   }
+  // Nothing due and nothing new: said plainly, with where to find more (the reader's "Read something" is parked).
   return {
     variant: "new",
-    title: t("home.readSomething"),
-    meta: t("home.theresNothingNewToStudy"),
-    action: { label: t("home.read"), icon: "book", href: "#read" },
+    title: t("home.theresNothingNewToStudy"),
     secondary: { text: t("home.findMoreInExplore"), href: "#explore" },
   };
 }
@@ -203,7 +174,7 @@ function pickNext({ open, now, letters = "off" }) {
 function artOf(next) {
   if (next.lessonId) return symbol("learn", { size: 88 });
   if (next.calm) return symbol("studied", { size: 88 });
-  return symbol(next.variant === "reading" ? "reading" : next.variant === "practice" ? "ai-q" : next.variant === "session" ? "practice2" : "reading", { size: 88 });
+  return symbol(next.variant === "session" ? "practice2" : "learn", { size: 88 });
 }
 
 
@@ -446,10 +417,8 @@ function waveWhenSeen(tinta, progressSlot, now) {
 }
 
 /** Renders Today into `page`. Returns { title, dispose }. */
-export function renderToday(page, { onTranslate } = {}) {
+export function renderToday(page) {
   let alive = true;
-  let open = null;
-  let reading = null;
   const now = () => Date.now();
   // What's next: its place held as it was last time (lx/shapes.js) until it's drawn, never filled with a guess that changes under you.
   const nextSlot = el("div", { class: "lx-today-next" }, ...heldPlace("today.next"));
@@ -458,8 +427,7 @@ export function renderToday(page, { onTranslate } = {}) {
   const spotTinta = ui.character({ state: "ready", size: 64, hidden: true, pokeable: true });
   const throwing = throwWhenSeen(spotTinta, progressSlot, () => Date.now());
   const waving = waveWhenSeen(spotTinta, progressSlot, () => Date.now());
-  // Home's cards under Your progress: the app's own notes, then Reading (the book you're reading, with the way to every book at its heading's end),
-  // then Your AI under its own heading. Each card and heading is drawn once and kept (drawBook).
+  // Home's cards under Your progress: the app's own notes. Each card is drawn once and kept (drawCards).
   const keepList = el("div", { class: "lx-home-cards" });
   const keepSection = el("section", { part: "section", hidden: true }, keepList);
 
@@ -552,52 +520,19 @@ export function renderToday(page, { onTranslate } = {}) {
     keepHeight("today.next", card);
     if (!first && !held) motion.appear(card, { rise: 0 });
   };
-  // What the cards show beside what you're reading: its cover (Read's), the shelf's first books when you aren't, your last exchange with your AI.
-  let cover = { cover: {}, picture: null, urls: [] };
-  let shelf = null;
-  let talk = null;
-  // Each card drawn from what it shows (its key), and kept while that's the same: a redraw (the shelf arriving, coming back to Home) never puts a new
-  // card under a finger, restarts its book or its Tinta, or moves the list.
-  let shown = new Map(); // key → { node, stop }
-  const drawBook = () => {
-    const language = languageLabel(learning());
+  // Each card drawn from what it shows (its key), and kept while that's the same: a redraw never puts a new card under a finger or moves the list.
+  let shown = new Map(); // key → { node }
+  const drawCards = () => {
     // On a phone that hasn't added Lexicommons to its Home Screen once you've studied, the way to (settings-install.js).
     const offer = installOffer({ finishedSomething: streakNow().longest > 0 });
     const wanted = [];
-    if (offer) wanted.push({ key: JSON.stringify(["install", offer.inApp]), make: () => ({ node: installCard({ inApp: offer.inApp, onDismiss: () => (offer.dismiss(), drawBook()) }) }) });
-    // What has no tab: Read (for now, always: the book you're reading, else Read's own), and your AI once one's connected when it isn't in the bar.
-    const where = reading ? whereIn(reading) : null;
-    // With a book, its heading's end is the way to every book (as All of it is on Your progress); with none, the card itself opens Read.
-    if (reading) wanted.push({ key: "reading-head", make: () => ({ node: el("div", { class: "lx-hc-head" }, ui.sectionHead(t("home.reading"), { link: { href: "#read", label: t("home.allBooks") } })) }) });
-    // A language of your own has no books (they're in the languages Lexicommons lists): its card only while you're reading one.
-    if (reading || !isOwnLanguage(learning()))
-      wanted.push({
-        key: JSON.stringify(["book", reading, cover.picture, where, shelf, language]),
-        make: () => ({ node: bookCard({ reading, picture: reading ? cover.picture : null, where, shelf, language }) }),
-      });
-    if (aiConnected() && thirdTab() !== "ai") {
-      const exchange = talk?.exchange ?? null;
-      const client = talk?.client ?? null;
-      // Under its own heading, never read as part of Reading.
-      wanted.push({ key: "ai-head", make: () => ({ node: el("div", { class: "lx-hc-head" }, ui.sectionHead(t("home.yourAi"))) }) });
-      wanted.push({ key: JSON.stringify(["ai", exchange, client, language]), make: () => ({ node: aiCard({ exchange, client, lang: learning(), language }) }) });
-    }
+    if (offer) wanted.push({ key: JSON.stringify(["install", offer.inApp]), make: () => ({ node: installCard({ inApp: offer.inApp, onDismiss: () => (offer.dismiss(), drawCards()) }) }) });
     const next = new Map();
     for (const { key, make } of wanted) next.set(key, shown.get(key) ?? make());
-    for (const [key, card] of shown) if (!next.has(key)) card.stop?.();
     const nodes = [...next.values()].map((card) => card.node);
     if (nodes.length !== keepList.children.length || nodes.some((node, i) => keepList.children[i] !== node)) keepList.replaceChildren(...nodes);
-    // What a new card starts once it's in the page: the book opening with the scroll, Tinta reading your AI's line.
-    for (const [key, card] of next) {
-      if (shown.get(key) === card) continue;
-      const stops = [card.node.matches('[data-variant="book"]') ? bookOpens(card.node) : null, card.node.matches('[data-variant="ai"]') ? aiCardReads(card.node) : null].filter(Boolean);
-      card.stop = () => stops.forEach((stop) => stop());
-    }
     shown = next;
     keepSection.hidden = !nodes.length;
-  };
-  const stopBook = () => {
-    for (const card of shown.values()) card.stop?.();
   };
   // The small movements play once, as the page first arrives; never on a redraw.
   if (motion.motionOn()) {
@@ -636,7 +571,7 @@ export function renderToday(page, { onTranslate } = {}) {
   const drawAll = () => {
     drawNext();
     drawProgress();
-    drawBook();
+    drawCards();
     throwing.check();
     waving.check();
     drawnFrom = drawnFromNow();
@@ -648,10 +583,8 @@ export function renderToday(page, { onTranslate } = {}) {
     if (dateLine.textContent !== text) dateLine.textContent = text;
   };
   drawDate();
-  const translating = translatePage({ host: page, onChange: onTranslate });
   page.replaceChildren(
     dateLine,
-    translating.node,
     nextSlot,
     progressSlot,
     keepSection,
@@ -668,62 +601,14 @@ export function renderToday(page, { onTranslate } = {}) {
   beside?.addEventListener("change", placeProgress);
   drawAll();
 
-  // What only comes later: a practice that's open (from the server), what you're reading (from this device), and
-  // practices your AI finished while you were away, saved here now (their evidence moves what you know).
-  const later = () => {
-    const version = evidenceVersion();
-    collectFinished()
-      .then((result) => {
-        if (!alive) return;
-        open = result.open.find((p) => p.mode === "app") ?? null;
-        if (evidenceVersion() !== version) drawAll();
-        else drawNext();
-      })
-      .catch(() => {});
-    // Your last exchange with your AI (this device's practices, in the language you're learning), only with one connected.
-    const talking = aiConnected()
-      ? listPractices()
-          .then((list) => {
-            const practice = list.find((one) => languageOf(one) === learning() && lastExchange(one));
-            talk = practice ? { exchange: lastExchange(practice), client: practice.client ?? null } : null;
-          })
-          .catch(() => {})
-      : Promise.resolve((talk = null));
-    return Promise.all([
-      continueReading().then(async (found) => {
-        if (!alive) return;
-        reading = found;
-        const key = found ? `${found.id} ${found.picture}` : null;
-        if (!found || key === cover.key) return;
-        const next = await coverOfBook(found.id, found.picture).catch(() => ({ cover: {}, picture: null, urls: [] }));
-        for (const url of cover.urls) URL.revokeObjectURL(url);
-        cover = { ...next, key };
-      }),
-      talking,
-    ])
-      .catch(() => {})
-      .then(() => {
-        if (!alive) return;
-        drawNext();
-        drawBook();
-        if (!reading && !shelf)
-          loadCatalog()
-            .then((catalog) => {
-              if (!alive) return;
-              shelf = shelfStart(catalog);
-              if (!reading) drawBook();
-            })
-            .catch(() => {});
-      });
-  };
-  // Shown whole once what you're reading is known (shell/main.js reveal).
-  const ready = later();
+  // Shown whole once it's drawn (shell/main.js reveal).
+  const ready = Promise.resolve();
   // A first open: the packs and the word list arrive after the page is drawn, and today's one thing follows them, while Home is on the
   // screen. Off it (another tab, a session or a book over it, Translate open in it), what's next waits until it's shown again, so only what's
   // on the screen works anything out: a kept Home is brought up to date as it comes back (stale, shell/main.js), and Translate closing
   // brings it up to date before that frame (a sync's new packs worked out the plan while you typed: a phone's page held for a fifth of a
   // second at 4×, 7 Nov 2026).
-  const onScreen = () => page.isConnected && !page.hasAttribute("data-translating");
+  const onScreen = () => page.isConnected;
   const follow = () => {
     if (!alive) return;
     if (onScreen()) drawNext();
@@ -733,8 +618,6 @@ export function renderToday(page, { onTranslate } = {}) {
   // The lessons' wait given up (offline, a failed download, its 15 s): no content changes, so this alone draws the card then.
   const offLessons = typeof packs.onLessonsComing === "function" ? packs.onLessonsComing(follow) : null;
   const offFrequency = onFrequency(follow);
-  const translateClosed = new MutationObserver(() => alive && waiting && onScreen() && drawNext());
-  translateClosed.observe(page, { attributes: true, attributeFilter: ["data-translating"] });
 
   // Coming back to Today (the shell keeps it): the same page, brought up to date in place, what's already there staying
   // until what replaces it is ready.
@@ -747,7 +630,6 @@ export function renderToday(page, { onTranslate } = {}) {
     if (now && !onlyContentChanged()) {
       drawDate();
       drawAll();
-      later();
       return;
     }
     drawDate();
@@ -757,11 +639,10 @@ export function renderToday(page, { onTranslate } = {}) {
       drawProgress();
       setTimeout(() => {
         if (!alive) return;
-        drawBook();
+        drawCards();
         throwing.check();
         waving.check();
         if (now) drawnFrom = drawnFromNow();
-        later();
       }, 0);
     };
     // What you know (summary.js knowledge) first, a piece at a time: it's kept for the minute, so a return a minute on works it out again, and
@@ -779,17 +660,12 @@ export function renderToday(page, { onTranslate } = {}) {
       offContent?.();
       offLessons?.();
       offFrequency?.();
-      translateClosed.disconnect();
       throwing.stop();
       waving.stop();
       offDone();
       offContentCount();
-      translating.dispose();
-      stopBook();
-      for (const url of cover.urls) URL.revokeObjectURL(url);
     },
     refresh,
     stale: () => waiting || drawnFromNow() !== drawnFrom,
-    translate: translating.setOpen,
   };
 }

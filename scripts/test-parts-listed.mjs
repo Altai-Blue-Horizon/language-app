@@ -22,7 +22,7 @@ const OWED = {
   "concept-practice": "desk-study", "game-toggle": "desk-study", "game-toggles": "desk-study", "learn-more": "desk-study", "learn-sheet": "desk-study",
   "word-picture": "desk-study", "other-gender": "desk-study", "session-idea": "desk-study", "step-tags": "desk-study", reword: "desk-study",
   "streak-calendar": "desk-read", "streak-month": "desk-read", "streak-month-days": "desk-read", "streak-day": "desk-read",
-  "ai-practice": "desk-read", "reader-parallel": "desk-read", "reader-offer": "desk-read",
+  // (ai-practice, reader-parallel and reader-offer, owed to desk-read, are parked with the AI and the reader.)
 };
 // Styled and never built or listed: rules that match nothing, to take out.
 const OWED_DEAD = { "word-field": "desk-know", "word-chip": "desk-know", "word-map": "desk-know", "map-word": "desk-know", "week-bars": "desk-know", "idea-tile": "desk-know" };
@@ -123,7 +123,8 @@ const sources = [...files(join(ROOT, "public/js"), ".js"), ...files(join(ROOT, "
 for (const path of sources) for (const name of builtIn(readFileSync(path, "utf8"))) note(built, name, path);
 const sheets = files(join(ROOT, "public/css"), ".css");
 for (const path of sheets) for (const name of styledIn(readFileSync(path, "utf8"))) note(styled, name, path);
-check("the app's files are here", sources.length > 300 && sheets.length > 10 && listed.size > 200, `${sources.length} scripts and pages, ${sheets.length} stylesheets, ${listed.size} parts listed`);
+// (Over 150 parts listed: 190 since the reader's, Translate's and the AI's 57 were parked, 4 Dec 2026; it was over 200.)
+check("the app's files are here", sources.length > 300 && sheets.length > 10 && listed.size > 150, `${sources.length} scripts and pages, ${sheets.length} stylesheets, ${listed.size} parts listed`);
 const wrong = judge({ built, styled, listed, owed: OWED, owedDead: OWED_DEAD });
 check(
   "every part built is in parts.js (or owed), and every part styled is built or listed (or owed dead)",

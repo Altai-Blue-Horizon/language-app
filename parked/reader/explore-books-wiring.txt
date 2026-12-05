@@ -1,0 +1,17 @@
+Cut from public/js/explore/explore.js when the reader was parked (4 Dec 2026); the books' own code is parked/reader/public/js/explore-books.js.
+- import { booksShelf, renderBook, renderBooks, renderShareBook, yourBooks } from "./books.js";
+- drawHome: `books = []` from the entry, `const booksNode = booksShelf(books, lang, ...)` drawn first in `rest`, and counted in the empty check.
+- renderYours: yourBooks() fetched beside the packs (its failure row "explore.yours.booksShared"/"booksFailed"), drawn after sharedPart.
+- routes:
+  if (rest[0] === "books") return renderBooks(page, params);
+  if (rest[0] === "book" && rest[1]) return renderBook(page, rest[1], params);
+  if (rest[0] === "share-book" && rest[1]) {
+    // With sharing off for this person, an old link to sharing a book opens Yours.
+    if (!mayShare()) {
+      queueMicrotask(() => replaceRoute("#explore/yours"));
+      return { title: "Explore" };
+    }
+    return renderShareBook(page, rest[1], params);
+  }
+
+(home-data.js still keeps the server's books in the entry: harmless, and it goes with Explore, item 16.)

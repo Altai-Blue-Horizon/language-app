@@ -4,7 +4,9 @@
 // keep the old name working for a release.
 
 // 3 (7 Nov 2026): quick-start, meet-card, meet-title and meet-means gone; no screen drew them, so a look that styles them matches nothing.
-export const THEMING_SURFACE_VERSION = 3;
+// 4 (4 Dec 2026, this app): the reader's, Translate's and the AI's own parts gone with them (parked/reader, parked/translator, parked/ai); a
+// look that styles them matches nothing until they come back.
+export const THEMING_SURFACE_VERSION = 4;
 
 /** Attributes a part can carry, besides data-part. */
 export const STATE_ATTRIBUTES = {
@@ -124,51 +126,16 @@ export const PARTS = [
   { name: "diff-char", group: "Games", about: "One character of it", states: ["right", "wrong", "missing"] },
   // Reader (css/lx/reader.css)
   { name: "reader", group: "Reader", about: "The reading screen, over the Read tab (zen: the bars are away; spread: two pages side by side, in pages on a landscape or wide screen)", states: ["zen"], variants: ["spread"] },
-  { name: "reader-bar", group: "Reader", about: "The bar over the top of the text: back, the title, contents", variants: ["top"] },
-  { name: "reader-title", group: "Reader", about: "The text's title in the bar" },
-  { name: "reader-collapse", group: "Reader", about: "The chevron that puts the bars away and brings them back (aria-pressed while they're away)" },
-  { name: "reader-settings-button", group: "Reader", about: "Opens the reading settings (aria-expanded while they're open)" },
-  { name: "reader-size", group: "Reader", about: "The text-size slider" },
-  { name: "reader-text", group: "Reader", about: "The text (on the reading screen, the page that scrolls)" },
-  { name: "reader-heading", group: "Reader", about: "A chapter heading (variant title: its own title, under “Chapter 3”)", variants: ["title"] },
-  { name: "reader-verse", group: "Reader", about: "A line of verse (or of a sign): each its own paragraph, set close together" },
-  { name: "reader-scene", group: "Reader", about: "A scene break" },
-  { name: "reader-chapter-nav", group: "Reader", about: "The way to the chapter before or after (scroll)", variants: ["prev", "next"] },
-  { name: "reader-fullscreen", group: "Reader", about: "On a computer: full screen, a faint button bottom right while the bars are away (aria-pressed while it's on)" },
-  { name: "reader-status", group: "Reader", about: "The page number, bottom left (pages)" },
-  { name: "reader-turn-button", group: "Reader", about: "On a computer by mouse: the page before and the next page, an arrow at each side of the book (pages, 1240 px and up; disabled at the book's first and last page)", variants: ["back", "on"] },
-  { name: "read-drop", group: "Reader", about: "Shown over the Read tab while a file is dragged onto it: drop it to add it" },
-  { name: "reader-turn", group: "Reader", about: "The page turning: the sheet cut along the fold and its mirrored back (--reader-turn-back), over the real next page (pages)" },
   { name: "reader-sentence", group: "Reader", about: "A woven sentence shown whole: flipped (all in the learned language, its literal line under it) or ordered (the English in that language's order)", states: ["flipped", "ordered"] },
   { name: "woven-word", group: "Reader", about: "A word of the learned language woven into English (tap: its meaning; looked-up: tapped this sitting)", states: ["looked-up", "new"] },
   { name: "reader-literal", group: "Reader", about: "The literal line under a flipped sentence (or in its popover, on tap)" },
-  { name: "reader-literal-toggle", group: "Reader", about: "With the literal line on tap: the button at a flipped sentence's end that opens it (aria-expanded while it's open)" },
-  { name: "reader-picture", group: "Reader", about: "A picture book's picture, over its page's text (each book page starts a page; two to a spread). In pages the reader sizes it (data-fit: with-text, at the page's top as large as fits over its text; alone, a page of its own when its text needs the room, and on a spread then every picture on the left facing its text)" },
-  { name: "reader-word", group: "Reader", about: "A word of a book in the language you're learning: tap it for its English (looked-up: after a tap on a word you knew)", states: ["looked-up"] },
-  { name: "reader-help", group: "Reader", about: "A word's English shown in its place, in a book in the language you're learning (its help in place)" },
-  { name: "reader-credits", group: "Reader", about: "About this book: the credits its license asks for, at the end of the book and from Contents" },
-  { name: "reader-gloss", group: "Reader", about: "A word you've just added: its English, small, over it, for its first few times (under: under it, where a reading has the space over it)", states: ["under"] },
-  { name: "reader-handle", group: "Reader", about: "A handle at an end of the words you're holding: drag it to widen the selection (landing: where a drag will land)", variants: ["start", "end"], states: ["landing"] },
-  { name: "reader-hold", group: "Reader", about: "The toolbar over the words you're holding (data-below: under them, when there's no room above)" },
-  { name: "reader-preview", group: "Reader", about: "The held words in their other language, in the toolbar" },
   { name: "word-popover", group: "Reader", about: "A word's meaning after a tap (in a study session too), a flipped sentence's literal line, or a suggested word to add" },
-  { name: "reader-note-mark", group: "Reader", about: "A highlight's ✦, in the margin by its last word: tap it for its note, or to take the highlight out (noted: it has a note)", states: ["noted"] },
-  { name: "word-card", group: "Reader", about: "A word's card (its sheet): the word and its base form, its English here, how often it's in the text, its sentence, your words, Ask your AI" },
-  { name: "word-senses", group: "Reader", about: "A word's meanings from the book's definitions, in its card: each its part of speech, its definition, an example and its translation" },
-  { name: "sentence-card", group: "Reader", about: "A sentence's card (its sheet): the sentence in both languages, its word-order line, hear it, Copy" },
-  { name: "reader-search-hit", group: "Reader", about: "The words a search in the text found, marked in a place's snippet (Contents)" },
-  { name: "reader-note", group: "Reader", about: "A highlight's note, in its sheet: the highlighted words, your note, Remove highlight and Save" },
-  { name: "reader-suggestion", group: "Reader", about: "A word to learn next, lit up where it's still English after a few pages with nothing added; a tap offers it" },
-  { name: "known-grid", group: "Reader", about: "Words you already know: the next words of a text to tap if you know them" },
-  { name: "known-word", group: "Reader", about: "One word in that grid, with × to pass it over (known: as it goes, once tapped)", states: ["known"] },
   // The library (the Read tab)
   { name: "book-list", group: "Library", about: "Books: a grid (your library) or a row that scrolls sideways (a shelf)", variants: ["grid", "row"] },
   { name: "book-tile", group: "Library", about: "A book: its cover, its title, a line about it, how far you are" },
   { name: "picture", group: "Surfaces", about: "A word picture: our own drawing of what a word means, on its tile, sized by what holds it, colored by the art tokens (study/pictures.js)" },
   { name: "book-cover", group: "Library", about: "A book's cover, always one: its own picture, art made for it (an AI's SVG, as an image), or its title on a plain cover", variants: ["picture", "art", "type"] },
   { name: "book-progress", group: "Library", about: "How far into a book you are (--progress, 0 to 1)" },
-  { name: "weave-your-own", group: "Library", about: "Read's lead where texts can be woven: what weaving your own text is, how it's done, what to expect, and the way to connect an AI" },
-  { name: "own-copy-note", group: "Library", about: "The line under the last shelf: why the books people read today aren't on it, and to add your own copy" },
   { name: "continue-card", group: "Library", about: "The book you're reading: its cover, where you are, how much you'd follow, and Continue at the foot" },
   { name: "ask-ai", group: "Library", about: "A way in through your AI wherever you add your own: what it can do, prompts to copy, a note" },
   { name: "ask-prompt", group: "Library", about: "One prompt to copy into your AI, with its Copy button" },
@@ -210,15 +177,6 @@ export const PARTS = [
   { name: "stat-tiles", group: "Knowledge", about: "Home's numbers at a glance, each opening what's behind it" },
   { name: "stat-tile", group: "Knowledge", about: "One number: what it counts, and a line under it" },
   { name: "pack-cover", group: "Explore", about: "A pack's cover: its drawing, or a designed one with its title" },
-  { name: "translate-field", group: "Knowledge", about: "Home's Translate: what you type, English or the language, and which way it goes" },
-  { name: "translate-clear", group: "Knowledge", about: "Clearing what's typed in Translate's field, once there's text" },
-  { name: "translate-guesses", group: "Knowledge", about: "Translate's next best guesses behind one tap: how many, then each one" },
-  { name: "translate-more", group: "Knowledge", about: "The one wide button under Translate's answer: what your packs have with this in it, or finding a pack that does" },
-  { name: "translate-pack", group: "Knowledge", about: "A pack that has what you typed, to add: its name, whose it is and one of its sentences" },
-  { name: "language-picker", group: "Knowledge", about: "Choosing a language on a wheel: rows, the band across the middle, Reset and the check" },
-  { name: "translate-word", group: "Knowledge", about: "One of Translate's main words: what it means and the sentences that use it" },
-  { name: "translate-direction", group: "Knowledge", about: "Which way Translate goes: either way, or one way (each language's flag and code)" },
-  { name: "translate-result", group: "Knowledge", about: "What Translate found, in its language: what it means, where from, and hearing it (variant sentence: a whole sentence)", variants: ["sentence"] },
   { name: "share-ring", group: "Knowledge", about: "That share as a ring: the arc is the share itself, its number inside" },
   { name: "growth-chart", group: "Knowledge", about: "What you know over time: a bar a day for four weeks, today last, with its scale" },
   { name: "growth-day", group: "Knowledge", about: "One day's bar (--fill: its height, 0 to 1)", states: ["today"] },
@@ -285,19 +243,6 @@ export const PARTS = [
   { name: "sheet-handle", group: "Surfaces", about: "A sheet's grab handle: drag it down to close the sheet (short of a third it springs back, and pulled up it gives and springs back); a tap closes it too" },
   // Practice with your AI (css/lx/practice.css): the room is a session's frame with these inside
   { name: "chat", group: "Practice", about: "The conversation with your AI" },
-  { name: "chat-line", group: "Practice", about: "One line: your AI's (variant ai), yours (you), or a sentence to put into the learned language (task)", states: ["sending", "sent", "failed", "graded"], variants: ["ai", "you", "task"] },
-  { name: "chat-said", group: "Practice", about: "What you said or typed, in your line" },
-  { name: "chat-mark", group: "Practice", about: "A stretch of your line your AI marked wrong" },
-  { name: "chat-fix", group: "Practice", about: "What a marked stretch should be" },
-  { name: "chat-note", group: "Practice", about: "English from your AI: a tip, the why of a correction" },
-  { name: "chat-event", group: "Practice", about: "What happened: your AI joined, the practice ended" },
-  { name: "chat-typing", group: "Practice", about: "Your AI is working on its reply" },
-  { name: "correction", group: "Practice", about: "Your AI's grade of a line: the verdict, the better version, the concepts", meanings: true },
-  { name: "practice-scene", group: "Practice", about: "A role-play's scene: where, the goal, who's who" },
-  { name: "practice-card", group: "Practice", about: "A game your AI dealt, played with the app's own games" },
-  { name: "composer", group: "Practice", about: "Where you answer: the microphone, a text field, Hint and End (data-answer: both · speak · type)" },
-  { name: "ai-status", group: "Practice", about: "Where your AI is, in the room's bar", states: ["absent", "here", "thinking", "slow", "away", "ended", "offline", "logging"] },
-  { name: "ai-wait", group: "Practice", about: "What to tell your AI, with a copy button" },
 ];
 
 /** Compares the registry with the parts actually on the page. Returns what's missing on each side. */

@@ -8,26 +8,24 @@
 //   - lessons in the path's order, as many new words a day as the preset's pace, now and then one of the worked-out lessons passed by;
 //   - Practice on what's due, the most overdue first, in sessions of 8 to 30 answers, and on some days a quick round of games;
 //   - answers in the games' own kinds: sentences built and filled, words picked and matched, some by ear, some said aloud or typed;
-//   - from four months, reading pages in a book (patterns read with help, words met, now and then one looked up), and conversations;
 //   - what it's asked and whether it gets it right come from the app's own scheduler (scheduler.js, FSRS): each strength of each word,
 //     phrase and idea is a card, an answer is right about as often as the card predicts recall then, and Practice takes what the card says
 //     is due. So a week away brings misses, and what's left due at the end is slipping;
-//   - the done log the streak counts holds every lesson, practice, session, five minutes of reading and conversation, on its own day.
+//   - the done log the streak counts holds every lesson, practice and session, on its own day.
 
 import { addDays, dayKey } from "../know/streak.js";
 import { kindOf, nextMemory, recallAt, strengthAt } from "./scheduler.js";
 
 const DAY = 86_400_000;
-const MINUTE = 60_000;
 
 /**
  * The presets: how long it's been, how many words it set out to learn (it knows somewhat fewer: some slip), how many days in a hundred
- * it studies on a weekday and at a weekend, its run up to yesterday, its breaks ({ ago, days, paused }), reading and conversations.
+ * it studies on a weekday and at a weekend, its run up to yesterday and its breaks ({ ago, days, paused }).
  */
 export const SAMPLE_PRESETS = [
-  { id: "weeks", name: "3 weeks in", about: "About 150 words", days: 21, introduce: 120, weekday: 0.9, weekend: 0.7, run: 6, breaks: [], reading: 0, talk: 0 },
-  { id: "months", name: "4 months in", about: "About 900 words", days: 122, introduce: 825, weekday: 0.88, weekend: 0.66, run: 23, breaks: [{ ago: 61, days: 8, paused: false }], reading: 0.18, talk: 0.05 },
-  { id: "year", name: "A year in", about: "About 2,500 words, and ideas met", days: 365, introduce: 2370, weekday: 0.86, weekend: 0.64, run: 41, breaks: [{ ago: 214, days: 9, paused: true }, { ago: 97, days: 5, paused: false }], reading: 0.3, talk: 0.07 },
+  { id: "weeks", name: "3 weeks in", about: "About 150 words", days: 21, introduce: 120, weekday: 0.9, weekend: 0.7, run: 6, breaks: [] },
+  { id: "months", name: "4 months in", about: "About 900 words", days: 122, introduce: 825, weekday: 0.88, weekend: 0.66, run: 23, breaks: [{ ago: 61, days: 8, paused: false }] },
+  { id: "year", name: "A year in", about: "About 2,500 words, and ideas met", days: 365, introduce: 2370, weekday: 0.86, weekend: 0.64, run: 41, breaks: [{ ago: 214, days: 9, paused: true }, { ago: 97, days: 5, paused: false }] },
 ];
 export const presetById = (id) => SAMPLE_PRESETS.find((preset) => preset.id === id) ?? null;
 
@@ -327,75 +325,6 @@ export function sampleLearner(presetId, course, { now = Date.now() } = {}) {
     finished(kind, rng.hex(16), clock);
   }
 
-  // ----- reading and talking -----
-  const book = `sample-${rng.hex(6)}`;
-  const readMoments = new Map(); // a day → its pages' moments, every reading that day
-  const version = rng.hex(16);
-  let sentenceAt = 0;
-  function doReading(minutes, ago) {
-    const start = clock;
-    const end = start + minutes * MINUTE;
-    const known = [...introduced].filter((unit) => unit.startsWith("p:"));
-    const vocabulary = [...introduced].filter((unit) => unit.startsWith("w:"));
-    if (!known.length || vocabulary.length < 30) return;
-    const moments = [];
-    while (clock < end) {
-      const at = tick(40, 95);
-      moments.push(at);
-      const page = [];
-      for (let s = 0; s < rng.whole(3, 6); s++) {
-        sentenceAt++;
-        const item = `${book}@${version}#${sentenceAt}`;
-        for (let n = 0; n < rng.whole(1, 2); n++) {
-          // A sentence read with its patterns' help: right, with a nudge (a hard grade).
-          const unit = rng.pick(known);
-          review(unit, "read", clock, "hard");
-          page.push({ concept: unit, outcome: "right", help: "nudge", test: "recall", skill: "read", activity: "reader", item });
-        }
-        for (let n = 0; n < rng.whole(3, 7); n++) {
-          const unit = rng.pick(vocabulary);
-          if (!(memory.get(unit)?.cards.read?.stability >= SOLID)) page.push({ concept: unit, outcome: "met", test: "recall", skill: "read", activity: "reader", item });
-        }
-        // A word looked up: you didn't know it there.
-        if (rng.next() < 0.18) {
-          const unit = rng.pick(vocabulary);
-          review(unit, "read", clock, "again");
-          page.push({ concept: unit, outcome: "wrong", test: "recall", skill: "read", activity: "reader", item });
-        }
-      }
-      rows(at, page);
-    }
-    // Five minutes of reading is a finished thing, by the gaps between the day's pages, each up to 3 minutes (done.js counts them the same
-    // way, over all of a day's reading).
-    const day = dayKey(dayStart(ago) + 12 * 3_600_000);
-    const all = [...(readMoments.get(day) ?? []), ...moments];
-    readMoments.set(day, all);
-    let ms = 0;
-    for (let i = 1; i < all.length; i++) ms += Math.min(3 * MINUTE, all[i] - all[i - 1]);
-    for (let n = 1; n <= Math.floor(ms / (5 * MINUTE)); n++) finished("read", `${day}#${n}`, all.at(-1));
-  }
-  function doTalk() {
-    const known = [...introduced].filter((unit) => memory.get(unit)?.graded);
-    if (known.length < 40) return;
-    const practice = rng.hex(16);
-    const turns = rng.whole(4, 9);
-    const at = [];
-    for (let t = 0; t < turns; t++) {
-      const when = tick(35, 110);
-      at.push(when);
-      const how = rng.next() < 0.7 ? "spoken" : "typed";
-      const graded = [];
-      for (let n = 0; n < rng.whole(1, 3); n++) {
-        const unit = rng.pick(known);
-        const marked = rng.next() < 0.6;
-        const outcome = answer(unit, when, { test: "free", skill: "say", ease: -0.03, how }, marked);
-        graded.push({ concept: unit, outcome, test: "free", skill: "say", how, activity: "practice:conversation", source: "ai", practice, item: `practice:${practice}:${t * 2 + 1}`, ...(outcome === "wrong" ? { marked } : {}) });
-      }
-      rows(when, graded);
-    }
-    if (at.length >= 3) finished("talk", practice, at[2]);
-  }
-
   // ----- every day -----
   const studyDays = studied.length;
   let introducedWords = 0;
@@ -446,8 +375,6 @@ export function sampleLearner(presetId, course, { now = Date.now() } = {}) {
         }
       }
       if (quick) doPractice(6, "session");
-      if (preset.reading && rng.next() < preset.reading) doReading(rng.whole(6, 26), ago);
-      if (preset.talk && rng.next() < preset.talk) doTalk();
     });
   });
 

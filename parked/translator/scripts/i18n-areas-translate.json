@@ -1,0 +1,43 @@
+{
+  "about": "Taken out of scripts/fixtures/i18n-areas.json when Translate was parked (4 Dec 2026): its area (areas.translate), its two states (states.translate-typed, states.translate-word, also listed in text).",
+  "area": {
+    "catalog": "public/js/i18n/en/translate.js",
+    "files": [
+      "public/js/translate/page.js"
+    ],
+    "allow": {
+      "public/js/translate/page.js": [
+        {
+          "text": "Lexicommons",
+          "why": "the app's name, as the credit of a pack whose credit isn't known: a name, never translated"
+        }
+      ]
+    },
+    "complete": false,
+    "states": [
+      "translate-typed",
+      "translate-word"
+    ],
+    "names": true
+  },
+  "states": {
+    "translate-typed": {
+      "url": "/app/#today/translate",
+      "root": ".lx-today-translate",
+      "type": [
+        "[data-part=\"translate-field\"] textarea",
+        "De oude molenaar fietst langzaam langs de bevroren sloot."
+      ],
+      "settle": 2500
+    },
+    "translate-word": {
+      "url": "/app/#today/translate",
+      "root": ".lx-today-translate",
+      "type": [
+        "[data-part=\"translate-field\"] textarea",
+        "hond"
+      ],
+      "settle": 2500
+    }
+  }
+}

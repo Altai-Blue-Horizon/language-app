@@ -55,33 +55,14 @@
     "study": {
       "catalog": "public/js/i18n/en/study.js",
       "files": [
-        "public/js/study/concept-picture.js", "public/js/study/learn-more.js"
+        "public/js/study/concept-picture.js",
+        "public/js/study/learn-more.js"
       ],
       "allow": {},
       "complete": false,
       "states": [
         "design"
       ]
-    },
-    "translate": {
-      "catalog": "public/js/i18n/en/translate.js",
-      "files": [
-        "public/js/translate/page.js"
-      ],
-      "allow": {
-        "public/js/translate/page.js": [
-          {
-            "text": "Lexicommons",
-            "why": "the app's name, as the credit of a pack whose credit isn't known: a name, never translated"
-          }
-        ]
-      },
-      "complete": false,
-      "states": [
-        "translate-typed",
-        "translate-word"
-      ],
-      "names": true
     },
     "settings": {
       "catalog": "public/js/i18n/en/settings.js",
@@ -174,24 +155,6 @@
     "explore": {
       "url": "/app/#explore",
       "settle": 1200
-    },
-    "translate-typed": {
-      "url": "/app/#today/translate",
-      "root": ".lx-today-translate",
-      "type": [
-        "[data-part=\"translate-field\"] textarea",
-        "De oude molenaar fietst langzaam langs de bevroren sloot."
-      ],
-      "settle": 2500
-    },
-    "translate-word": {
-      "url": "/app/#today/translate",
-      "root": ".lx-today-translate",
-      "type": [
-        "[data-part=\"translate-field\"] textarea",
-        "hond"
-      ],
-      "settle": 2500
     }
   },
   "text": [
@@ -204,9 +167,7 @@
     "settings",
     "settings-language",
     "explore",
-    "design",
-    "translate-typed",
-    "translate-word"
+    "design"
   ],
   "fit": {
     "oneLine": [

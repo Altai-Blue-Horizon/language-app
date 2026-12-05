@@ -227,19 +227,7 @@
   .lx-inline-form { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); }
   /* Its lines 12 px apart when they hold small buttons (Explore's and Read's filters): components.css's "rows of small controls". */
   .lx-inline-form:has(> [data-part="button"][data-size="sm"]) { row-gap: 12px; }
-  .lx-inline-form > [data-part="text-field"],
-  .lx-inline-form > .lx-code { flex: 1 1 220px; min-width: 0; }
-  .lx-code {
-    display: block;
-    overflow-x: auto;
-    padding: var(--space-2) var(--space-3);
-    border: 1px solid var(--hair);
-    border-radius: var(--radius-12);
-    background: var(--well);
-    font: 400 var(--size-12) / 1.5 var(--type-mono);
-    white-space: nowrap;
-  }
-  .lx-secret { color: var(--ink-1); }
+  .lx-inline-form > [data-part="text-field"] { flex: 1 1 220px; min-width: 0; }
   /* A box that opens (Appearance → CSS's parts): its summary a row the control's height, edge to edge in the box, shaded while pressed. */
   .lx-details { border: 1px solid var(--hair); border-radius: var(--radius-12); padding: 0 var(--space-3); }
   .lx-details[open] { padding-bottom: var(--space-3); }
@@ -287,11 +275,6 @@
   .lx-listening-sample { padding: var(--space-4); border: 1px solid var(--edge); border-radius: var(--radius-16); background: var(--fill); }
   .lx-row-empty { min-height: 44px; }
   /* "How to connect": a row that opens its instructions in place. */
-  .lx-disclosure > summary { list-style: none; }
-  .lx-disclosure > summary::-webkit-details-marker { display: none; }
-  .lx-disclosure > summary > .lx-icon:last-child { transition: transform var(--dur-150) var(--ease-standard); }
-  .lx-disclosure[open] > summary > .lx-icon:last-child { transform: rotate(90deg); }
-  .lx-disclosure-body { display: flex; flex-direction: column; gap: var(--space-2); padding: var(--space-1) 0 var(--space-3) calc(34px + var(--space-3)); }
   summary[data-part="list-row"] { cursor: pointer; -webkit-tap-highlight-color: transparent; }
   @media (hover: hover) { summary[data-part="list-row"]:hover { background: var(--fill-hover); } }
   summary[data-part="list-row"]:active { background: var(--fill-active); }
@@ -329,10 +312,6 @@
   /* The AI tab (and the sheet asking about something): a request's own fields are prose, not code; the question
    * asked, and its answer with the language's words marked (by weight, as well as their lang). */
   :is(.lx-ai-form, .lx-ask-sheet) textarea[data-part="text-field"] { min-height: 96px; font-family: var(--type-ui); font-size: max(16px, var(--size-16)); }
-  .lx-ai-asked { margin: 0; color: var(--ink-2); font-size: var(--size-16); line-height: 1.5; }
-  .lx-ai-answer { display: flex; flex-direction: column; gap: var(--space-3); padding: var(--space-5); border: 1px solid var(--hair); border-radius: var(--radius-24); background: var(--well); }
-  .lx-ai-answer p { margin: 0; line-height: 1.6; }
-  .lx-ai-said { font-weight: 600; }
 
   /* Study's page: your packs and the ways to study, each a heading over its rows or tiles. */
   .lx-study-packs,

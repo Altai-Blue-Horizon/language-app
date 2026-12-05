@@ -1140,7 +1140,7 @@
      starts: a row's lines, a page head's line under its title, a pack's About, a page's quiet line (Study's packs, Everyday's ink), a folded
      explanation, a source's credit, a book's credits. A phone's column is narrower than the measure, so nothing changes there. (Not a block
      of words like Everyday's hundreds: a run of single words, not lines to read.) */
-  :is(.lx-row-title, .lx-row-sub, .lx-page-head > p, .lx-pack-about > p, .lx-packs-line, .lx-know-caption, .lx-quiet-body > p, [data-part="credit"], [data-part="reader-credits"] p) { max-width: var(--measure); }
+  :is(.lx-row-title, .lx-row-sub, .lx-page-head > p, .lx-pack-about > p, .lx-packs-line, .lx-know-caption, .lx-quiet-body > p, [data-part="credit"]) { max-width: var(--measure); }
   .lx-row-end { display: flex; flex: none; align-items: center; gap: var(--space-2); color: var(--ink-3); font-size: var(--size-14); }
   .lx-row-value { display: block; flex: 0 1 auto; min-width: 0; max-width: 50%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-align: right; }
   [data-part="list-row"][data-state="soon"] .lx-row-title { color: var(--ink-3); }
@@ -2104,8 +2104,6 @@
   [data-part="retry-line"] { display: flex; flex: 1 1 100%; align-items: center; gap: var(--space-2); min-width: 0; }
   [data-part="retry-line"] > .lx-retry-words { flex: 1 1 auto; min-width: 0; }
   [data-part="retry-line"] > [data-part="character"] { flex: none; }
-  .lx-ask-actions { display: flex; flex-wrap: wrap; gap: var(--space-2); }
-  .lx-ask-actions > [data-part="button"] { flex: 1 1 12em; }
 
   /* ============ Explore: finding packs ============ */
   /* A language's flag: a mark beside its name, with a hairline so a white field holds on a light page. */

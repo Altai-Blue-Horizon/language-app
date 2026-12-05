@@ -9,13 +9,10 @@ import { el } from "../lx/ui.js";
 import { t } from "../lx/i18n.js";
 import { languageName, LANGUAGES } from "../lang/index.js";
 import { fromFor, learning, learningFrom } from "../study/learning.js";
-import { aiConnected } from "../shell/layout.js";
 import * as packs from "../study/packs.js";
 import { newPack, packIdFor } from "../study/pack-authoring.js";
 
-const LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"];
 const NAME_LIMIT = 80;
-const ABOUT_LIMIT = 120;
 
 export const ownHref = (lang) => `#explore/own?${new URLSearchParams({ lang })}`;
 
@@ -24,7 +21,7 @@ export const ownRow = (lang) => ui.listRow({ icon: "plus", title: t("explore.own
 
 export function renderOwn(page, params = {}) {
   const lang = params.lang && LANGUAGES[params.lang] && params.lang !== "en" ? params.lang : learning();
-  page.replaceChildren(ui.pageTitle(t("explore.own.title"), t("explore.own.sub", { language: languageName(lang) })), byHand(lang), ...(aiConnected() ? [withYourAi(lang)] : []));
+  page.replaceChildren(ui.pageTitle(t("explore.own.title"), t("explore.own.sub", { language: languageName(lang) })), byHand(lang));
   return { title: "Explore", back: { href: `#explore?lang=${lang}`, label: "Explore" } };
 }
 
@@ -57,68 +54,5 @@ function byHand(lang) {
     el("label", { class: "lx-stack lx-ask-field" }, el("span", { class: "lx-choice-title" }, t("explore.own.name")), name),
     start,
     status,
-  );
-}
-
-/** Only with an AI connected: the words to ask it for a pack, on what you say and at a level you pick, with Copy. */
-function withYourAi(lang) {
-  const state = { level: "" };
-  const about = el("input", { part: "text-field", maxlength: ABOUT_LIMIT, placeholder: t("explore.own.aboutHint"), "aria-label": t("explore.own.about") });
-  const words = el("p", { class: "lx-yours-prompt-words" });
-  const said = el("span", { class: "lx-small lx-muted", role: "status" });
-  const promptNow = () => {
-    const topic = about.value.trim();
-    const values = { language: languageName(lang), level: state.level, about: topic };
-    if (topic) return t(state.level ? "explore.own.promptLevel" : "explore.own.prompt", values);
-    return t(state.level ? "explore.own.promptAskLevel" : "explore.own.promptAsk", values);
-  };
-  const draw = () => {
-    words.textContent = promptNow();
-    said.textContent = "";
-  };
-  about.addEventListener("input", draw);
-  // The level as a row with its value, its choices in a sheet: seven of them don't fit a phone's width side by side at a press's size.
-  const levelValue = el("span", {}, t("explore.own.anyLevel"));
-  const pickLevel = () => {
-    const sheet = ui.sheetLayer({ label: t("explore.own.level") });
-    const options = [["", t("explore.own.anyLevel")], ...LEVELS.map((l) => [l, l])];
-    sheet.lxBody.append(
-      el(
-        "div",
-        { class: "lx-stack", "data-settings": "" },
-        el("h2", { class: "lx-sheet-title" }, t("explore.own.level")),
-        ui.group(
-          null,
-          options.map(([value, label]) =>
-            ui.radioRow({ title: label, name: "own-level", value, checked: value === state.level, onchange: () => (sheet.lxClose(), (state.level = value), (levelValue.textContent = label), draw()) }),
-          ),
-        ),
-      ),
-    );
-    sheet.lxOpen();
-  };
-  const level = ui.listRow({ title: t("explore.own.level"), value: levelValue, opens: "sheet", onclick: pickLevel });
-  const copy = ui.button(t("explore.yours.copy"), {
-    variant: "gray",
-    size: "sm",
-    icon: "copy",
-    onclick: async () => {
-      try {
-        await navigator.clipboard.writeText(promptNow());
-        said.textContent = t("explore.yours.copied");
-      } catch {
-        said.textContent = t("explore.yours.copyFailed");
-      }
-    },
-  });
-  draw();
-  return el(
-    "section",
-    { class: "lx-stack lx-own-ai" },
-    ui.sectionHead(t("explore.own.withAi")),
-    el("p", { class: "lx-muted" }, t("explore.own.withAiSub")),
-    el("label", { class: "lx-stack lx-ask-field" }, el("span", { class: "lx-choice-title" }, t("explore.own.about")), about),
-    el("ul", { part: "list" }, level),
-    el("div", { class: "lx-yours-prompt" }, el("p", { class: "lx-yours-prompt-label" }, t("explore.own.sendIt")), words, copy, said),
   );
 }

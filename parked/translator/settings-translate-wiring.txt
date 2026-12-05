@@ -1,0 +1,6 @@
+Cut from public/js/shell/settings.js when Translate was parked (4 Dec 2026):
+- import { translateSettings } from "./settings-translate.js";   (the file is parked/translator/public/js/shell/settings-translate.js)
+- route: else if (section === "translate") view = translateSettings(page);
+- header: //   #settings/translate  the full translator on this device, a language at a time (no longer linked: Downloads has it)
+- clearThisDevice: // Translate's index kept on this device holds your packs' sentences.
+  await import("../translate/translate.js").then((m) => m.forgetTranslateIndex()).catch(() => {});

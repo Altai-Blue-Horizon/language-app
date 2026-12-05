@@ -12,8 +12,8 @@ import { allEvidence } from "../study/progress.js";
 const SAID = "lx.other-owner.said";
 
 /**
- * What this device holds that lives nowhere else: { studied, texts, packs }. studied: an answer recorded after the device last synced clean
- * with its owner's account (or it never did). texts and packs: how many of the owner's own (texts added here, packs made or copied) were
+ * What this device holds that lives nowhere else: { studied, packs }. studied: an answer recorded after the device last synced clean
+ * with its owner's account (or it never did). packs: how many of the owner's own (packs made or copied) were
  * added or changed after that, which is all of them when it never did.
  */
 export async function onlyHere() {
@@ -21,11 +21,9 @@ export async function onlyHere() {
   const rows = allEvidence();
   const last = rows.reduce((latest, row) => Math.max(latest, row.at ?? 0), 0);
   const since = (at) => !owner?.syncedAt || (at ?? 0) > owner.syncedAt;
-  const [texts, packs] = await Promise.all([
-    import("../read/store.js").then(async (m) => (await m.listBooks()).filter((book) => ["upload", "paste"].includes(book.source?.kind) && since(book.addedAt)).length).catch(() => 0),
-    import("../study/packs.js").then((m) => m.yourPacks().filter((record) => since(record.changedAt ?? record.addedAt)).length).catch(() => 0),
-  ]);
-  return { studied: rows.length > 0 && (!owner?.syncedAt || last > owner.syncedAt), texts, packs };
+  // (Texts added here are the reader's, parked in parked/reader: none can be added while it is.)
+  const packs = await import("../study/packs.js").then((m) => m.yourPacks().filter((record) => since(record.changedAt ?? record.addedAt)).length).catch(() => 0);
+  return { studied: rows.length > 0 && (!owner?.syncedAt || last > owner.syncedAt), packs };
 }
 
 /** That, in a few words ("some of what was studied here, 2 texts and a pack"), or "" when everything here is somewhere else too. */

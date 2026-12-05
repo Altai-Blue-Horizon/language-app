@@ -1,0 +1,4 @@
+Cut from scripts/test-reading-hides.mjs ("one rule on every screen") when the reader was parked (4 Dec 2026):
+- SCREENS also held "public/js/read/reader.js"
+- const reader = sources.find(([one]) => one === "public/js/read/reader.js")[1];
+  assert(/const readingKnown = \(lemma\) => Boolean\(lemma\) && readingHides\(/.test(reader), "the reader's readingKnown isn't readingHides");

@@ -33,7 +33,6 @@ import * as motion from "../lx/motion.js";
 import { api, del, post } from "../shell/api.js";
 import { languageName, withArticle } from "../lang/index.js";
 import { learning } from "../study/learning.js";
-import { aiConnected } from "../shell/layout.js";
 import { onProgressChange, readingHides } from "../study/progress.js";
 import * as packs from "../study/packs.js";
 import { addPackAction } from "../study/pack-actions.js";
@@ -61,7 +60,6 @@ import { renderGrammar, renderPattern, yourSuggestions } from "./grammar.js";
 import { reasonPicker, termsFirst, termsGroup } from "./terms.js";
 import { nextStep } from "../know/ui.js";
 import { sharedFromHere } from "../study/pack-inbox.js";
-import { booksShelf, renderBook, renderBooks, renderShareBook, yourBooks } from "./books.js";
 import { fetchRetrying } from "../lx/retry.js";
 
 const LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"];
@@ -582,7 +580,7 @@ function renderHome(page, params = {}) {
     }
   };
   const drawHome = (entry) => {
-    const { home, topics, down, books = [] } = entry;
+    const { home, topics, down } = entry;
     // Change target language's sheet draws its first rows' flags at once, the first time too (lx/ui.js warmFlags).
     ui.warmFlags(languagesOf().slice(0, ui.FLAG_ROWS_SHOWN));
     // Packs you added that a report took down: off your devices, and here, why (they come back if restored).
@@ -616,11 +614,9 @@ function renderHome(page, params = {}) {
     const learnersNode = learners.length ? coverShelf(t("explore.sharedByLearners"), learners.slice(0, 6), { href: `#explore/browse?${new URLSearchParams({ lang, sort: "new" })}`, label: t("explore.seeAll") }, `#explore?lang=${lang}`) : null;
     top.replaceChildren(...[gone.length ? ui.group("Off your devices", gone) : null, lessonsSlot, pickNode, shelfNode].filter(Boolean));
     top.hidden = ![...top.children].some((child) => !child.hidden);
-    const booksNode = booksShelf(books, lang, `#explore?lang=${lang}`);
     rest.replaceChildren(
       ...[
-        booksNode,
-        shelfNode || pickNode || lessonsSlot.childElementCount || learnersNode || booksNode ? null : ui.emptyState([el("p", {}, `Nobody has shared ${withArticle(name)} pack yet.`), ui.button("How sharing works", { onclick: () => (location.hash = "#explore/terms") })], { pose: "box" }),
+        shelfNode || pickNode || lessonsSlot.childElementCount || learnersNode ? null : ui.emptyState([el("p", {}, `Nobody has shared ${withArticle(name)} pack yet.`), ui.button("How sharing works", { onclick: () => (location.hash = "#explore/terms") })], { pose: "box" }),
         // Another language: what adding one of its packs does.
         lang !== learning()
           ? el("p", { class: "lx-small lx-muted" }, `Packs you add in ${name} wait on this device: Study and Home follow the language you're learning (${languageName(learning())}). Change it any time in `, el("a", { href: "#settings/language" }, "Settings → Language"), ".")
@@ -2196,45 +2192,30 @@ function renderYours(page) {
   let stale = false;
   const load = async () => {
     try {
-      const [items, books, requests, suggestions] = await Promise.all([
+      const [items, requests, suggestions] = await Promise.all([
         api("/api/community/mine"),
-        yourBooks().catch((error) => [ui.group(t("explore.yours.booksShared"), [ui.listRow({ icon: "info", title: t("explore.yours.booksFailed"), sub: error.message })])]),
         yourRequests().catch((error) => ui.group("Your requests", [ui.listRow({ icon: "info", title: "Your requests couldn't be read", sub: error.message })])),
         yourSuggestions().catch((error) => ui.group("Your suggestions to a grammar", [ui.listRow({ icon: "info", title: "Your suggestions couldn't be read", sub: error.message })])),
       ]);
       if (stale) return;
       const state = (i) => (i.down ? "Withdrawn, then taken down after a report" : { live: null, hidden: "Hidden after a report", removed: "Taken down", withdrawn: "Withdrawn" }[i.state]);
-      // What's yours and not out there yet. With an AI connected (and only then: outside the AI section the app names no AI), what it made
-      // comes first, under its own name, each with the words to ask it to share that pack over MCP; without one, every pack of yours is just yours.
+      // What's yours and not out there yet.
       const shared = new Set(items.filter((i) => i.state !== "removed").map((i) => i.sourceId));
-      const records = packs.yourPacks().filter((record) => !shared.has(record.id));
-      const madeByAi = (record) => aiConnected() && record.by && record.by !== "you" && record.by !== "An Anki deck";
-      const theirs = records.filter(madeByAi);
-      const mine = records.filter((record) => !madeByAi(record));
+      const mine = packs.yourPacks().filter((record) => !shared.has(record.id));
       const sizeOf = (pack) => (plainItems(pack).length ? plural(plainItems(pack).length, "card") : plural(pack.items.length, "sentence"));
       const coverOf = (pack) => packCover({ id: pack.id, title: pack.name, topics: Object.keys(pack.topics ?? {}) });
       const readyRow = (record, by) => ui.listRow({ art: coverOf(record.pack), title: record.pack.name, sub: [sizeOf(record.pack), ...(by ? [" · ", el("b", { class: "lx-yours-by" }, t("explore.yours.madeBy", { name: by }))] : [])], href: shareHref(record.id, "#explore/yours") });
       const section = (heading, ...children) => el("section", { class: "lx-group lx-stack" }, ui.sectionHead(heading), ...children);
-      const names = [...new Set(theirs.map((record) => record.by))];
-      const aiPart = theirs.length && mayShare()
-        ? section(
-            names.length === 1 ? t("explore.yours.madeBy", { name: names[0] }) : t("explore.yours.madeByYourAi"),
-            // Each marked with its maker only when they come from more than one (one AI's name is the heading already).
-            ...theirs.map((record) => el("div", { class: "lx-yours-ai" }, el("ul", { part: "list" }, readyRow(record, names.length > 1 ? record.by : null)), askToShare(record.pack.name, record.by))),
-          )
-        : null;
       const readyPart = mine.length && mayShare() ? section(t("explore.yours.ready"), el("ul", { part: "list" }, mine.map((record) => readyRow(record, null)))) : null;
       const sharedPart = items.length
         ? section(t("explore.yours.shared"), el("ul", { part: "list" }, items.map((i) => ui.listRow({ art: packCover(i), title: i.title, sub: [state(i), itemSub(i)].filter(Boolean).join(" · "), href: itemLink(i.id, "#explore/yours") }))))
         : null;
       // Nothing to show is what's drawn (with sharing off, packs ready to share aren't).
-      const nothing = !aiPart && !readyPart && !sharedPart && !books && !requests && !suggestions;
+      const nothing = !readyPart && !sharedPart && !requests && !suggestions;
       show(
         ...[
-          aiPart,
           readyPart,
           sharedPart,
-          ...(books ?? []),
           nothing ? ui.emptyState(mayShare() ? "Nothing shared yet. What you share shows here." : "Nothing of yours is in Explore.", { pose: "page" }) : null,
           // Your own requests and grammar suggestions, while you have some: their answers and decisions show here.
           requests,
@@ -2247,26 +2228,6 @@ function renderYours(page) {
   };
   const loaded = load();
   return { title: "Explore", back: { href: "#explore", label: "Explore" }, ready: loaded, dispose: () => (stale = true) };
-}
-
-/** The words to ask your AI to share one of its packs over MCP, with Copy (only drawn with an AI connected). */
-function askToShare(name, by) {
-  const words = t("explore.yours.prompt", { name });
-  const said = el("span", { class: "lx-small lx-muted", role: "status" });
-  const copy = ui.button(t("explore.yours.copy"), {
-    variant: "gray",
-    size: "sm",
-    icon: "copy",
-    onclick: async () => {
-      try {
-        await navigator.clipboard.writeText(words);
-        said.textContent = t("explore.yours.copied");
-      } catch {
-        said.textContent = t("explore.yours.copyFailed");
-      }
-    },
-  });
-  return el("div", { class: "lx-yours-prompt" }, el("p", { class: "lx-yours-prompt-label" }, t("explore.yours.askYourAi", { name: by })), el("p", { class: "lx-yours-prompt-words" }, words), copy, said);
 }
 
 // ---------- the sharing terms ----------
@@ -2317,16 +2278,6 @@ export function renderExplore(page, rest = [], params = {}) {
     return renderShare(page, rest[1], params);
   }
   if (rest[0] === "browse") return renderBrowse(page, params);
-  if (rest[0] === "books") return renderBooks(page, params);
-  if (rest[0] === "book" && rest[1]) return renderBook(page, rest[1], params);
-  if (rest[0] === "share-book" && rest[1]) {
-    // With sharing off for this person, an old link to sharing a book opens Yours.
-    if (!mayShare()) {
-      queueMicrotask(() => replaceRoute("#explore/yours"));
-      return { title: "Explore" };
-    }
-    return renderShareBook(page, rest[1], params);
-  }
   if (rest[0] === "topics") return renderTopics(page, params);
   if (rest[0] === "terms") return renderTerms(page);
   if (rest[0] === "yours") return renderYours(page);

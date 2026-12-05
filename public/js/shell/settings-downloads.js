@@ -1,11 +1,10 @@
-// Settings → Downloads (#settings/downloads, the 6 Nov audit): everything that takes room on this phone, each with its size and Remove: the full
-// translator for each language it's here for, Whisper's models (Speaking), and the recordings kept for offline. Getting them stays where
-// each is used (Translate offers its translator, Speaking its Whisper); this is where they're seen and let go.
+// Settings → Downloads (#settings/downloads, the 6 Nov audit): everything that takes room on this phone, each with its size and Remove:
+// Whisper's models (Speaking) and the recordings kept for offline. Getting them stays where each is used (Speaking offers its Whisper); this
+// is where they're seen and let go. (The translators' rows are parked with Translate: parked/translator/settings-downloads-translator.js.)
 
 import * as ui from "../lx/ui.js";
 import { el } from "../lx/ui.js";
-import { formatNumber, languageLabel, t } from "../lx/i18n.js";
-import { onTranslatorChange, removeTranslator, translatorsHere } from "../translate/translator.js";
+import { formatNumber, t } from "../lx/i18n.js";
 import { MODELS } from "../speech/models.js";
 import { speechApi } from "../study/speaking.js";
 import { CLIPS } from "../study/keep-clips.js";
@@ -71,11 +70,6 @@ export function downloadsPage(page, back) {
     const rows = [];
     let bytes = 0;
     let big = false;
-    for (const { lang, bytes: size } of translatorsHere()) {
-      bytes += size ?? 0;
-      big = true;
-      rows.push(ui.listRow({ title: t("settings.downloads.translator", { language: languageLabel(lang) }), sub: mb(size), trailing: removeButton(async () => ((await removeTranslator(lang)), draw()), status) }));
-    }
     const api = await speechApi().catch(() => null);
     if (api) {
       for (const model of MODELS) {
@@ -116,14 +110,12 @@ export function downloadsPage(page, back) {
   const place = ui.held({ height: 72 }, "downloads");
   page.replaceChildren(head, place, status);
   const drawn = draw();
-  const stop = onTranslatorChange(() => draw());
   return {
     title: t("settings.downloads.title"),
     back,
     ready: drawn,
     dispose() {
       gone = true;
-      stop?.();
     },
   };
 }

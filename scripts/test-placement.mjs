@@ -679,20 +679,6 @@ await test("two devices: placed at 8 here, then another device's newer record pl
   return `${at8} at 8 → ${index.counts({ lang: "nl" }).understood} at 6 from the other device`;
 });
 
-await test("your AI's study record: a placed thing with answers, and every idea, marked placed with only its answers counted; a placed word never answered left out", async () => {
-  await fresh();
-  const rightWord = unitsNl[6].words[0].key;
-  record([{ concept: `w:${rightWord}`, outcome: "right", ...TESTS.word }]);
-  placeAt(8);
-  const { buildStudyRecord } = await from("public/js/ai/study-record.js");
-  const r = await buildStudyRecord({ device: "test" });
-  const answered = r.words.find((unit) => unit.id === `w:${rightWord}`);
-  ok(answered?.placed && answered.seen === 1, `the answered word: ${JSON.stringify(answered && { placed: answered.placed, seen: answered.seen })}`);
-  const never = wordish(seedsNow()).find(([unit]) => unit !== `w:${rightWord}` && unit.startsWith("w:"))[0];
-  ok(!r.words.some((unit) => unit.id === never), `${never}, never answered, listed`);
-  const idea = r.patterns.find((unit) => seedsNow().some(([seeded]) => seeded === unit.id));
-  ok(idea?.placed && idea.seen === 0, `a placed idea: ${JSON.stringify(idea && { placed: idea.placed, seen: idea.seen })}`);
-});
 
 await test("a placement costs the plan little: an answer's re-plan with one at unit 8 under test-plan-speed's 60 ms (median of 15), beside the same without", async () => {
   await fresh();

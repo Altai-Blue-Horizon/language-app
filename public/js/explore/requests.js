@@ -15,7 +15,6 @@ import { LANGUAGES, languageName, ourLanguages } from "../lang/index.js";
 import { learning } from "../study/learning.js";
 import { t } from "../lx/i18n.js";
 import { symbol } from "../lx/symbols.js";
-import { aiConnected } from "../shell/layout.js";
 import { heldHeight, keepHeight } from "../lx/shapes.js";
 import { mayShare } from "../shell/sharing.js";
 
@@ -159,8 +158,6 @@ export function renderRequests(page, params = {}) {
     quiet("cards-q", { title: t("explore.requests.askPack"), sub: t("explore.requests.askPackSub"), opens: "sheet", onclick: () => packSheet(lang, { msg }) }),
     quiet("reading-q", { title: t("explore.requests.askBook"), sub: t("explore.requests.askBookSub", { language: name }), opens: "sheet", onclick: () => bookSheet(lang, { msg }) }),
   );
-  // With an AI connected (only then), the other way: it makes the pack now, in the AI tab.
-  const yourAi = aiConnected() ? [el("ul", { part: "list" }, quiet("ai-q", { title: t("explore.requests.askAi"), sub: t("explore.requests.askAiSub"), href: "#ai" }))] : [];
   // Which requests, in one row of small buttons, each opening its choices in a sheet: the list is what the page is for.
   const choice = (label, options, value, onpick) => {
     const shown = options.find(([v]) => v === value)?.[1] ?? options[0][1];
@@ -190,7 +187,7 @@ export function renderRequests(page, params = {}) {
   };
   page.replaceChildren(
     ui.pageTitle(t("explore.requests.title"), mayShare() ? t("explore.requests.lead", { language: name }) : undefined),
-    ...(mayShare() ? [asks, ...yourAi] : []),
+    ...(mayShare() ? [asks] : []),
     msg,
     el("p", { class: "lx-choice-title" }, t("explore.requests.wanted", { language: name })),
     el(

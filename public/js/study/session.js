@@ -17,7 +17,7 @@ import { allEvidence, conceptState, meaningOf, readingHides, record as recordEvi
 import { allWrong, orderOutcome, patternOutcomes, slipBetween, slipOfResult, typedRight, wordOutcomes } from "./attribute.js";
 import { conceptKind } from "../lang/form-concepts.js";
 import { formNow, formsReady, notesNow, notesReady } from "./notes.js";
-import { MORE_LESSONS, GAMES, beforeFirstWords, planSession, setHearing, setRecorded, setWordHearing, setWordRecorded, slipInSteps, strayYouKnow, studyOverview } from "./plan.js";
+import { MORE_LESSONS, beforeFirstWords, planSession, setHearing, setRecorded, setWordHearing, setWordRecorded, slipInSteps, strayYouKnow, studyOverview } from "./plan.js";
 import { pathThing, taughtForm } from "./path.js";
 import { lessonsComing, onLessonsComing } from "./packs.js";
 import { getStudySettings } from "./settings.js";
@@ -30,7 +30,6 @@ import { asWritten as subjectsAsWritten, genderVariants, sameEnglishVariants, su
 import { optionText, separatorOf } from "./pack-format.js";
 import { fillChoices, heardChoices, readingOfForm, matchEnglish, meaningChoices, meaningOfWord, meaningsOfWord, shortMeaning, strayTile, targetOf } from "./new-words.js";
 import { loadPictures, pictureNode } from "./pictures.js";
-import { askMenu } from "../ai/ask.js";
 import { finishedGame, finishedLesson, finishedPractice, finishedSession, lessonsFinished } from "./done.js";
 import { applyPlacement, keepPlacement, placedSeeds, placementPlan } from "./placement.js";
 import { understoodWith } from "../know/word-index.js";
@@ -912,7 +911,6 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
     // Tinta answers your answer: a hop when it's right, curious (never sad) when it isn't; nothing when you skipped.
     if (!skipped) ui.playCharacter(tinta, outcome === "wrong" ? "wrong" : "right");
     const fb = ui.feedback(feedbackMeaning, title, text);
-    const ask = item ? askAboutAnswer(item, { right: outcome !== "wrong", answer, skipped }) : null;
     // Something to learn on every result, right or wrong: the "?" at the end of its line opens the drawer (learn-more.js), the session waiting.
     const learnMore = learnOf(asked, { item, answer: outcome === "wrong" ? answer : undefined, learn });
     const extras = [...also];
@@ -967,7 +965,7 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
     const englishLine = extras.find((part) => part?.classList?.contains("lx-answer-english")) ?? null;
     const parts = spoken && why ? { feedback: fb, why, more: null, holder: el("div", { class: "lx-answer-why" }), after: englishLine ?? spoken, keep: current.answersInEnglish && englishLine ? [spoken, englishLine] : [spoken] } : null;
     current.answerParts = parts;
-    setBar(feedbackMeaning, ask || learnMore ? el("div", { class: "lx-answer-head" }, fb, learnMore, ask?.button) : fb, ask?.status, ...extras, el("div", { class: "lx-answer-actions" }, next));
+    setBar(feedbackMeaning, learnMore ? el("div", { class: "lx-answer-head" }, fb, learnMore) : fb, ...extras, el("div", { class: "lx-answer-actions" }, next));
     // It hangs off the sentence: its first word's edge.
     const firstWord = spoken?.querySelector('[data-part="spoken-word"]');
     if (wayIn && firstWord) wayIn.style.setProperty("--hang", `${Math.max(0, firstWord.getBoundingClientRect().left - spoken.getBoundingClientRect().left)}px`);
@@ -1008,29 +1006,6 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
     current.continue = advance;
     // Finished games stay as they are, but can't be answered again.
     activity.querySelector(".lx-game")?.setAttribute("inert", "");
-  }
-
-  // The "…" on a result: ask your AI about the sentence, with the game and what you answered.
-  function askAboutAnswer(item, { right, answer, skipped }) {
-    const game = GAMES[plan.steps[index].kind]?.name;
-    const shown = sentence(item);
-    const unit = sentenceUnits(item)[0];
-    return askMenu({
-      about: {
-        language: contentLanguage(),
-        where: "study",
-        sentence: { id: item.id, text: shown, literal: item.literal.map(([text]) => text).join(" "), natural: item.means },
-        ...(game ? { game } : {}),
-        right,
-        ...(answer ? { answer } : {}),
-        ...(unit ? { unit } : {}),
-      },
-      thing: "this sentence",
-      subject: "this sentence and why it goes this way",
-      explain: right || skipped ? "Explain this sentence: why its words go in this order, and the grammar in it." : "Explain this sentence, and why my answer was wrong: why its words go in this order, and the grammar in it.",
-      card: { text: shown, lang: contentLanguage(), meta: [game, skipped ? "you didn't know it" : right ? "your answer was right" : "your answer was wrong"].filter(Boolean).join(" · ") },
-      label: "More about this sentence",
-    });
   }
 
   // One row per unit the step tested or met (progress.js has the format). activity picks how strong a test it is and

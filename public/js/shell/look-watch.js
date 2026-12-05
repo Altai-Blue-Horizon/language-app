@@ -12,7 +12,6 @@ import * as ui from "../lx/ui.js";
 import { el } from "../lx/ui.js";
 import { contrast, visible } from "../lx/appearance.js";
 import { startLookSync } from "../lx/look-sync.js";
-import { aiConnected, onLayoutChange } from "./layout.js";
 
 const TOAST_MS = 8000;
 
@@ -100,7 +99,8 @@ export function watchLook(app) {
     } else if (SAID[change?.kind]) show("right", SAID[change.kind](change), change.undo);
   });
 
-  startLookSync({ aiConnected, onAiChange: onLayoutChange });
+  // No AI can connect while it is parked (parked/ai), so the look syncs at the quiet pace.
+  startLookSync({ aiConnected: () => false });
 
   if (theme.SAFE_MODE) {
     const leave = new URL(location.href);

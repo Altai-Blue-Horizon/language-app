@@ -92,20 +92,6 @@
   }
 
   /* ---------- Translate: a background and a border, because you type in it. Nothing boxed inside it. ---------- */
-  /* (Over the field: on iOS the textarea would paint over it.) */
-  [data-part="translate-field"] > svg:not(.lx-icon) { position: absolute; left: 14px; top: 16px; z-index: 1; width: 24px; height: 24px; color: var(--ink-3); pointer-events: none; }
-  [data-part="translate-field"] textarea[data-part="text-field"] { padding-left: 46px; }
-  [data-part="translate-field"] [data-part="mic-button"] > svg[data-symbol] { width: 22px; height: 22px; color: var(--ink-3); }
-  [data-part="translate-field"] [data-part="translate-direction"],
-  [data-part="translate-field"] [data-part="mic-button"][data-size="sm"] { background: none; }
-  [data-part="translate-field"] [data-part="mic-button"][data-size="sm"]:active,
-  [data-part="translate-field"] [data-part="translate-direction"]:active { background: var(--fill-active); }
-  /* With a mouse: the tint, and the ink darker (on the field's own --fill the tint alone is 1.07:1 in Paper, as the settings button's is). */
-  @media (hover: hover) {
-    [data-part="translate-field"] [data-part="mic-button"][data-size="sm"]:not(:active):hover,
-    [data-part="translate-field"] [data-part="translate-direction"]:not(:active):hover { background: var(--fill-hover); color: var(--ink-1); }
-    [data-part="translate-field"] [data-part="mic-button"][data-size="sm"]:not(:active):hover > svg[data-symbol] { color: var(--ink-1); }
-  }
   /* While a small mic listens, its bars take the place of the drawn symbol. */
   [data-part="mic-button"][data-size="sm"]:is([data-state="listening"], [data-state="hearing"], [data-state="thinking"], [data-state="loading"]) > svg[data-symbol] { display: none; }
 

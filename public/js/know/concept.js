@@ -4,7 +4,7 @@
 
 import * as ui from "../lx/ui.js";
 import { el } from "../lx/ui.js";
-import { conceptsOf, describe, nameLang, onContentChange, sentence, shownName, writtenName } from "../study/content.js";
+import { conceptsOf, describe, onContentChange, shownName, writtenName } from "../study/content.js";
 import { unitState } from "../study/progress.js";
 import { allPacks, isPackOn, setPackOn } from "../study/packs.js";
 import { buildView } from "../study/pack-format.js";
@@ -17,7 +17,6 @@ import { rankOf } from "../study/frequency.js";
 import { learning } from "../study/learning.js";
 import { languageName } from "../lang/index.js";
 import { conceptHead, fill, ordinal, wideButton } from "./ui.js";
-import { askMenu } from "../ai/ask.js";
 
 const DAY = 86_400_000;
 const SKILL = {
@@ -81,30 +80,6 @@ function example(unit) {
     el("div", { class: "lx-answer-literal" }, line, line.lxCanFlip ? ui.orderSwitch(line) : null),
     el("p", { class: "lx-small lx-muted" }, item.means),
   );
-}
-
-// The "…" by a concept's name: ask your AI about it, with the sentence the page shows it in.
-const EXPLAIN = {
-  pattern: (name) => `Explain the pattern “${name}”: how it works, with a few examples.`,
-  word: (name) => `Explain the word “${name}”: what it means and how it's used, with a few examples.`,
-  phrase: (name) => `Explain the phrase “${name}”: what it means and when to use it, with a few examples.`,
-};
-function askAboutConcept(unit, info) {
-  const item = itemsWith(unit)[0];
-  const lang = learning();
-  return askMenu({
-    about: {
-      language: lang,
-      where: "concept",
-      unit,
-      ...(item ? { sentence: { id: item.id, text: sentence(item), literal: item.literal.map(([text]) => text).join(" "), natural: item.means } } : {}),
-    },
-    thing: `this ${info.kind}`,
-    subject: `this ${info.kind}, with examples`,
-    explain: (EXPLAIN[info.kind] ?? EXPLAIN.word)(writtenName(unit)),
-    card: { text: writtenName(unit), lang: nameLang(unit, lang), meta: [info.kind[0].toUpperCase() + info.kind.slice(1), info.en].filter(Boolean).join(" · ") },
-    label: `More about ${writtenName(unit)}`,
-  });
 }
 
 /** Renders a unit's page into `page`. Returns { title, back }. */
@@ -206,9 +181,8 @@ export function renderConcept(page, unit, { back = { href: "#know", label: "What
         )
       : el("p", { class: "lx-small lx-muted" }, "None of your packs has a sentence with this yet.");
 
-  const ask = askAboutConcept(unit, info);
   fill(page,
-    conceptHead({ name: ui.wordLabel(shownName(unit)), kind: info.kind, about: info.about ?? frequencyLine(unit), en: info.en, example: example(unit), more: ask.button, status: ask.status }),
+    conceptHead({ name: ui.wordLabel(shownName(unit)), kind: info.kind, about: info.about ?? frequencyLine(unit), en: info.en, example: example(unit) }),
     action,
     ui.group("How well you know it", strengths, s.isNew ? "It counts once a game asks you about it." : undefined),
     s.leech

@@ -66,7 +66,6 @@
   .ds-state { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; min-width: 0; max-width: 100%; margin: 0; }
   /* A demo never wider than the screen gives it (its box sizes to it): a field takes the width, as it does in the app. */
   .ds-state > * { max-width: 100%; }
-  .ds-state > [data-part="translate-field"] { align-self: stretch; }
   .ds-state [data-part="session-progress"] { width: 96px; }
   .ds-state [data-part="download-bar"] { width: 168px; }
   /* A word with its reading, at the size the app shows one (24px: components.css, reader.css), so the reading is too. */

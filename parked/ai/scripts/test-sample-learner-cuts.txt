@@ -1,0 +1,67 @@
+Cut from scripts/test-sample-learner.mjs when the reader and the AI were parked (4 Dec 2026). wiring.patch has the file as it was.
+
+  const highlights = await mod("read/highlights.js");
+  const readStore = await mod("read/store.js");
+  const practiceStore = await mod("practice/store.js");
+  const learner = await mod("practice/learner.js");
+  const layout = await mod("shell/layout.js");
+  const studyRecord = await mod("ai/study-record.js");
+
+----
+  await attempt("highlight", () => highlights.saveHighlight({ id: "h1", book: "a-book", version: null, start: 1, end: 2, quote: "x", note: "", at: Date.now() }));
+  await attempt("position", () => readStore.setPosition("a-book", 12, null));
+  await attempt("touch", () => readStore.touchBook("a-book"));
+
+----
+  await attempt("collect", () => practiceStore.collectFinished());
+  await attempt("learner", () => learner.sendLearner());
+  layout.setAiConnected(true);
+  await attempt("study record", () => studyRecord.flushStudyRecord());
+
+----
+  // Studying, as a session and the reader would.
+----
+, "the study record for an AI", "an error report", "the practice room", "the account's clears"
+----
+  ["the study record's guard taken out", [["ai/study-record.js", "  if (sampleOn()) return;\n", ""]], ["the study record for an AI"]],
+  ["the practice collection's guard taken out", [["practice/store.js", "  if (sampleOn()) return Promise.resolve({ count: 0, open: [] });\n", ""]], ["the practice room"]],
+
+----
+await test("a practice with an AI is refused before it's posted, while it's on", () => {
+  const text = readFileSync(join(APP, "public/js/practice/home.js"), "utf8");
+  const guard = text.indexOf("if (sampleOn()) throw new Error(");
+  const post = text.indexOf('post("/api/practice", {');
+  ok(guard > 0 && post > guard && text.slice(guard, post).split("\n").length < 12, `the guard ${guard < 0 ? "is missing" : "isn't just before the post"}`);
+});
+
+
+----
+    if (preset.reading) ok(L.evidence.some((row) => row.activity === "reader") && Object.keys(L.done.things).some((k) => k.startsWith("read:")), "no reading");
+    if (preset.talk) ok(Object.keys(L.done.things).some((k) => k.startsWith("talk:")), "no conversation");
+
+----
+    // Reading: the day's 5-minute blocks, counted as done.js counts them from the pages' moments.
+    for (const day of [...new Set(L.evidence.filter((r) => r.activity === "reader").map((r) => dayOf(r.at)))]) {
+      const moments = [...new Set(L.evidence.filter((r) => r.activity === "reader" && dayOf(r.at) === day).map((r) => r.at))].sort((a, b) => a - b);
+      let ms = 0;
+      for (let i = 1; i < moments.length; i++) ms += Math.min(180_000, moments[i] - moments[i - 1]);
+      const blocks = Object.keys(L.done.things).filter((k) => k.startsWith(`read:${day}#`)).length;
+      ok(blocks === Math.floor(ms / 300_000), `${day}: ${blocks} reading things for ${Math.round(ms / 60000)} minutes`);
+    }
+    for (const key of Object.keys(L.done.things).filter((k) => k.startsWith("talk:"))) {
+      const turns = [...new Set(L.evidence.filter((r) => r.practice === key.slice(5)).map((r) => r.at))].sort((a, b) => a - b);
+      ok(turns.length >= 3 && L.done.things[key].at === turns[2], `${key}: ${turns.length} turns`);
+    }
+
+----
+sessions of many sizes; reading, listening and talking mixed in`
+----
+//      app keeps them, every unit a real one; days studied with gaps (a week away), sessions of different sizes, reading, listening and
+//      talking mixed in;
+----
+//      writes are the sample's own, the person's keys stay byte for byte, and nothing goes out (sync with the account's copy, the study
+//      record for an AI, an error report, practices collected, the practice snapshot, the account's clears); a reading
+//      place stays put. Its control: the same run with the switch off must fail every one of those, and four planted copies (the keys not
+//      the sample's, then sync's, the study record's and the practice collection's guard each taken out) must each be caught;
+//   3. the source: no module names one of these stores but through sampleKey / sampleDb (a planted line caught), practice/home.js refusing a
+//      practice before it posts; Off: the switch and every sample key gone, the person's keys as they were.

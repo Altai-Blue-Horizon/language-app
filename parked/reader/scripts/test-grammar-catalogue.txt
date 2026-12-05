@@ -1,0 +1,6 @@
+Cut from scripts/test-grammar.mjs when the reader was parked (4 Dec 2026): the open library's catalog rules are read/catalogue.js's
+(parked/reader). The catalog's grammar entry test also checked them:
+- const { catalogueProblems, emptyCatalogue } = await import(join(APP, "public/js/read/catalogue.js"));
+- eq(catalogueProblems(cat), []);
+- const base = { ...emptyCatalogue(), packs: { nl: [] } };
+- ok(grammarCatalogueProblems(bad).length && catalogueProblems(bad).length, ...)

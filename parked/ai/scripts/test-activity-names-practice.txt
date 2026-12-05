@@ -1,0 +1,5 @@
+Cut from scripts/test-activity-names.mjs when the AI was parked (4 Dec 2026); scripts' wiring is in wiring.patch too.
+- const { KINDS: PRACTICE_KINDS } = await import("../public/js/practice/protocol.js");
+- recorded also held ...Object.keys(PRACTICE_KINDS).map((kind) => `practice:${kind}`)
+- assert.equal(activityName("practice:conversation"), `Talk: ${PRACTICE_KINDS.conversation.name}`);
+- the control's `before` named practice:<kind> as `Talk: ${PRACTICE_KINDS[activity.slice(9)]?.name ?? "with your AI"}`

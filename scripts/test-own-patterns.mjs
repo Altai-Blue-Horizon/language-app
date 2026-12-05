@@ -9,7 +9,6 @@
 import { clearProgress, record, setUnitAliases, studiedUnits, unitEvidence, unitState, canonicalUnit } from "../public/js/study/progress.js";
 import { buildView, checkPack, isPatternId } from "../public/js/study/pack-format.js";
 import { ownPatternIds } from "../public/js/study/pack-authoring.js";
-import { checkCard } from "../public/js/practice/protocol.js";
 import { LANGUAGES } from "../public/js/lang/index.js";
 import { BUILT_IN } from "../public/js/packs/index.js";
 
@@ -75,39 +74,7 @@ await test("the pack format takes a pack's own <pack>.<id>, a copy keeps its ids
   ok(!bad.pack && bad.errors.some((e) => e.message.includes("isn't a pattern id")), JSON.stringify(bad.errors));
 });
 
-await test("a practice card may name a pack's own pattern; a malformed one is refused", () => {
-  const card = { game: "match", patterns: ["travel.nadruk", "p:v2"], pairs: [["huis", "house"], ["boom", "tree"], ["kat", "cat"]] };
-  eq(checkCard(card, "c1", "nl").item.concepts, ["travel.nadruk", "v2"]);
-  let refused = null;
-  try {
-    checkCard({ ...card, patterns: ["Travel.x"] }, "c2", "nl");
-  } catch (error) {
-    refused = error.message;
-  }
-  ok(refused?.includes("isn't a pattern id"), String(refused));
-});
 
-await test("your AI's grade, and a question to it, may name a pack's own pattern", async () => {
-  const { conceptId } = await import("../public/js/practice/protocol.js");
-  eq(conceptId("p:travel.nadruk"), "p:travel.nadruk");
-  let refused = null;
-  try {
-    conceptId("p:travel..x");
-  } catch (error) {
-    refused = error.message;
-  }
-  ok(refused?.includes("isn't a concept id"), String(refused));
-  const { checkAbout } = await import("../public/js/ai/requests.js");
-  eq(checkAbout({ language: "nl", unit: "p:travel.nadruk" }).unit, { id: "p:travel.nadruk", kind: "pattern" });
-  eq(checkAbout({ language: "nl", unit: "p:v2" }).unit.name, "Verb second");
-  let unknown = null;
-  try {
-    checkAbout({ language: "nl", unit: "p:nope" });
-  } catch (error) {
-    unknown = error.message;
-  }
-  ok(unknown?.includes('has no pattern "nope"'), String(unknown));
-});
 
 await test("same: a pack's own pattern that's the shared grammar's, checked against it", () => {
   const good = checkPack(packWith("travel", "travel.nadruk", { "travel.nadruk": { name: "Nadruk", about: "zelf after a word.", same: "perfect" } }));

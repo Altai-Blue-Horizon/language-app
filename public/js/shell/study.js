@@ -29,7 +29,6 @@ import { courseHere } from "../study/placement.js";
 import { onFrequency } from "../study/frequency.js";
 import { WAYS, getStudySettings, setStudySetting } from "../study/settings.js";
 import { icon } from "../lx/icons.js";
-import { renderPractice } from "../practice/home.js";
 import { onPacksChange } from "../study/packs.js";
 import * as packs from "../study/packs.js";
 import { packsSettings, packsSummary, togglePack } from "./settings-packs.js";
@@ -331,8 +330,6 @@ export function renderStudy(page, rest, params = {}) {
     const view = pathPage(page, rest[1] ? decodeURIComponent(rest.slice(1).join("/")) : null);
     return { title: view.title, ready: view.ready, place: view.place, hide: view.leave, dispose: view.dispose, back: { href: "#study", label: "Study" }, ...(rest[1] ? {} : { refresh: view.redraw }) };
   }
-  // Practice with your AI is a section of its own (practice/home.js).
-  if (rest[0] === "practice") return renderPractice(page, rest.slice(1));
   // The page draws again when a pack is turned on or off (here or anywhere), so the session follows at once.
   // What it last drew from: a kept Study whose data changed while you were away (stale) is drawn again before it's shown (shell/main.js).
   let changes = 0;

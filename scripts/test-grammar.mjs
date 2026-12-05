@@ -37,7 +37,6 @@ const {
 } = grammarJs;
 const { LANGUAGES } = await import(join(APP, "public/js/lang/index.js"));
 const { checkPack, buildView } = await import(join(APP, "public/js/study/pack-format.js"));
-const { catalogueProblems, emptyCatalogue } = await import(join(APP, "public/js/read/catalogue.js"));
 const { BUILT_IN } = await import(join(APP, "public/js/packs/index.js"));
 
 const FROZEN = JSON.parse(readFileSync(join(APP, "scripts/fixtures/pattern-ids.json"), "utf8"));
@@ -212,20 +211,19 @@ await test("a version is the checked grammar's content: the same content, the sa
 await test("the catalog's entry: set beside everything else, read only when well formed, and a catalog with a bad one refused", async () => {
   const g = checkGrammar(dutch2()).grammar;
   const v = await grammarVersion(g);
-  const base = { ...emptyCatalogue(), packs: { nl: [] } };
+  const base = { v: 1, packs: { nl: [] } }; // (a catalog as read/catalogue.js makes one is parked with the reader)
   const cat = withGrammarEntry(base, "nl", grammarEntry(g, v));
   eq(cat.packs, { nl: [] });
   eq(grammarRef(cat, "nl"), { revision: 2, version: v, url: `/library/grammar/nl/${v}.json` });
   eq(grammarRef(cat, "de"), null);
   eq(grammarRef(base, "nl"), null);
-  eq(catalogueProblems(cat), []);
   for (const bad of [
     { ...cat, grammar: [] },
     withGrammarEntry(base, "nl", { ...grammarEntry(g, v), url: "/library/grammar/nl/elsewhere.json" }),
     withGrammarEntry(base, "nl", { ...grammarEntry(g, v), revision: 1 }),
     withGrammarEntry(base, "xx", grammarEntry({ ...g, language: "xx" }, v)),
   ]) {
-    ok(grammarCatalogueProblems(bad).length && catalogueProblems(bad).length, JSON.stringify(bad.grammar));
+    ok(grammarCatalogueProblems(bad).length, JSON.stringify(bad.grammar));
     ok(!grammarRef(bad, "nl") || bad.grammar.nl.revision !== 1, "a bad entry read");
   }
   // A restore of an older catalog keeps each grammar's newest revision.

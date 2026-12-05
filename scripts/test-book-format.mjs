@@ -11,8 +11,6 @@ import {
   validateDefinitions, DEFINITION_POS, glossFrame,
   LANGUAGES, layerCredit, MADE_WITH_AI,
 } from "../public/js/read/book-format.js";
-import { auditWeave } from "../public/js/read/weave-audit.js";
-import { bookFromText } from "../public/js/read/import-text.js";
 
 let passed = 0;
 const failures = [];
@@ -85,18 +83,6 @@ await test("splitWords: a text someone brings in, in a language written without 
   assert.deepEqual(splitWords("Ik drink koffie—maar niet nu.", "nl"), tokenize("Ik drink koffie—maar niet nu.", "nl"));
 });
 
-await test("a pasted Japanese or Chinese text comes in as a book: split into words, its sentences found, its title joined with no spaces", async () => {
-  const ja = await bookFromText("今日はいい天気です。私は公園で本を読みます。\n\n明日は学校に行きます。", { lang: "ja" });
-  assert.equal(ja.lang, "ja");
-  assert.ok(ja.words.length >= 12 && ja.paras.length === 2 && ja.sentences.length === 3, `${ja.words.length} words, ${ja.paras.length} paragraphs, ${ja.sentences.length} sentences`);
-  assert.ok(!/\s/u.test(ja.title) && ja.title.startsWith("今日は"), `title: ${ja.title}`);
-  assert.deepEqual(await validateBook(ja), []);
-  const zh = await bookFromText("今天天气很好。我在公园看书。", { lang: "zh" });
-  assert.ok(zh.words.length >= 4 && zh.sentences.length === 2, `${zh.words.length} words, ${zh.sentences.length} sentences`);
-  // The control: read as English (the importer from before, for a file), a paragraph is one word.
-  const asEnglish = await bookFromText("今日はいい天気です。私は公園で本を読みます。", { lang: "en" });
-  assert.equal(asEnglish.words.length, 1);
-});
 
 await test("tokenize: every word it makes is a fixed point", () => {
   const words = tokenize("“Well!” thought Alice—to herself—“after such a fall as this, I shall think nothing of tumbling down stairs!”");
@@ -850,76 +836,6 @@ await test("rights: an open license needs its attribution; NC and ND never pass"
 
 // ---------- the audit (public/js/read/weave-audit.js) ----------
 
-await test("audit: a valid weave holds both invariants at every bank", async () => {
-  const { report, problems } = await auditWeave(BOOK, WEAVE);
-  assert.deepEqual(problems, []);
-  assert.equal(report.ok, true);
-  assert.deepEqual(report.invariants, { "known-but-silent": 0, "unknown-shown": 0, doubled: 0 });
-  assert.deepEqual(Object.keys(report.banks), ["none", "top100", "top400", "top1200", "all"]);
-  // Every lemma known: the idiom (ging zitten) shows over its run, so 4 of the 5 learnable words show one by one.
-  assert.deepEqual(report.banks.all, { lemmas: 5, shownInTarget: 80, sentencesFullyKnown: 2 });
-  assert.deepEqual(report.banks.none, { lemmas: 0, shownInTarget: 0, sentencesFullyKnown: 0 });
-});
-await test("audit: one target word shown twice in a row for two book words fails (a group without its upgrade); with the upgrade, the book's own repeats and two clauses it doesn't", async () => {
-  // The plant: "sat down" as one verb group, both words "ging zitten", without the upgrade that shows it once.
-  const planted = clone(WEAVE);
-  planted.sentences[1].t[2] = ["ging zitten.", "gaan"];
-  delete planted.sentences[1].u;
-  const bad = await auditWeave(BOOK, planted);
-  assert.equal(bad.report.invariants.doubled, 1, JSON.stringify(bad.report.invariants));
-  assert.equal(bad.report.ok, false);
-  assert.deepEqual(bad.report.findings.doubled.samples[0], { x: 1, words: "sat down.", shown: "ging zitten ging zitten.", bank: "top100" });
-  // The same group with its upgrade over both words: shown once.
-  const grouped = clone(planted);
-  grouped.sentences[1].u = [[1, 2, "ging zitten."]];
-  const good = await auditWeave(BOOK, grouped);
-  assert.equal(good.report.invariants.doubled, 0);
-  assert.equal(good.report.ok, true);
-  // A longer upgrade over the pair waits for every word in it: before then the pair shows twice, found at the pair's own bank.
-  const book = await makeBook("He tried to find the way.");
-  const [s, e] = book.sentences[0];
-  const t = [["Él", "él"], ["intentó", "intentar"], ["encontrar", "encontrar"], ["encontrar", "encontrar"], ["el", "el"], ["camino.", "camino"]];
-  const m = [["Intentó", "he tried", [0, 1], "intentar"], ["encontrar", "to find", [2, 3], "encontrar"], ["el", "the", [4], "el"], ["camino.", "way", [5], "camino"]];
-  const weaveOf = async (u) => ({ ...clone(WEAVE), to: "es", variant: undefined, book: book.id, bookVersion: book.version, sentences: [{ s, e, h: await sentenceHash(book.words, s, e), t, text: "Intentó encontrar el camino.", m, ...(u ? { u } : {}), c: [] }] });
-  const long = await auditWeave(book, await weaveOf([[2, 4, "encontrar el camino."]]));
-  assert.deepEqual(long.problems, []);
-  assert.equal(long.report.invariants.doubled, 1);
-  assert.equal(long.report.findings.doubled.samples[0].bank, "just encontrar, encontrar");
-  assert.equal((await auditWeave(book, await weaveOf([[2, 2, "encontrar"]]))).report.invariants.doubled, 0);
-  // The book repeating itself, and two clauses with punctuation between them: no double.
-  const said = await makeBook("Run run, he said.");
-  const [rs, re] = said.sentences[0];
-  const repeat = { ...clone(WEAVE), to: "es", variant: undefined, book: said.id, bookVersion: said.version, sentences: [{ s: rs, e: re, h: await sentenceHash(said.words, rs, re), t: [["Corre", "correr"], ["corre,", "correr"], ["él", "él"], ["dijo.", "decir"]], text: "Corre corre, dijo él.", m: [["Corre", "Run", [0], "correr"], ["corre,", "run", [1], "correr"], ["dijo", "said", [3], "decir"], ["él.", "he", [2], "él"]], c: [] }] };
-  assert.equal((await auditWeave(said, repeat)).report.invariants.doubled, 0);
-  const near = await makeBook("Near him, he heard it.");
-  const [ns, ne] = near.sentences[0];
-  const clauses = { ...clone(WEAVE), to: "es", variant: undefined, book: near.id, bookVersion: near.version, sentences: [{ s: ns, e: ne, h: await sentenceHash(near.words, ns, ne), t: [["Cerca de", "cerca"], ["él,", "él"], ["él", "él"], ["oyó", "oír"], ["lo.", "lo"]], text: "Cerca de él, lo oyó.", m: [["Cerca", "near", [0], "cerca"], ["de", "near", [0], "de"], ["él,", "him", [1], "él"], ["lo", "it", [4], "lo"], ["oyó.", "he heard", [2, 3], "oír"]], c: [] }] };
-  assert.equal((await auditWeave(near, clauses)).report.invariants.doubled, 0);
-});
-await test("audit: a weave that doesn't validate is not ok, and says why", async () => {
-  const broken = clone(WEAVE);
-  broken.sentences[0].t.pop();
-  const { report, problems } = await auditWeave(BOOK, broken);
-  assert.equal(report.ok, false);
-  assert.equal(report.valid, false);
-  assert.ok(problems.length > 0 && report.validation.length === problems.length);
-});
-await test("audit: findings are for reading, never a failure (a word left in English with a lemma)", async () => {
-  const odd = clone(WEAVE);
-  odd.sentences[0].t[2] = ["tired.", "moe"];
-  const { report } = await auditWeave(BOOK, odd);
-  assert.equal(report.ok, true);
-  // "was" (zijn) was already one; "tired." glossed as itself is the second.
-  assert.equal(report.findings["same-as-english"].count, 2);
-});
-await test("audit: samples are capped, counts aren't", async () => {
-  const odd = clone(WEAVE);
-  odd.sentences[0].t[2] = ["tired.", "moe"];
-  odd.sentences[1].t[0] = ["She", "zij"];
-  const { report } = await auditWeave(BOOK, odd, { samples: 1 });
-  assert.equal(report.findings["same-as-english"].count, 3);
-  assert.equal(report.findings["same-as-english"].samples.length, 1);
-});
 
 await test("a language is one of the registry's own: never \"__proto__\", never an object a lookup would turn into a key", async () => {
   const trap = JSON.parse('{"toString": null}');

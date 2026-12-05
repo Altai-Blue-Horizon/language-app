@@ -221,7 +221,6 @@ const THROUGH = [
   ["public/js/study/pack-inbox.js", /send\("PUT", "\/api\/packs\/device", body, \{ idempotent: true \}\)/],
   ["public/js/explore/explore.js", /fetchRetrying\("\/api\/community\/following"/],
   ["public/js/login.js", /async function post\(path, body\) \{\n  const response = await fetchRetrying\(/],
-  ["public/js/ai/study-record.js", /fetchRetrying\("\/api\/ai\/record", .*\{ idempotent: method === "PUT" \}\)/],
 ];
 const BACKGROUND = ["public/js/lx/look-sync.js", "public/js/study/pack-inbox.js", "public/js/sync.js", "public/js/study/packs.js"];
 const rawFetch = (text) => /(^|[^.\w])fetch\(/m.test(text.replace(/fetchRetrying\(/g, ""));

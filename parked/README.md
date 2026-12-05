@@ -12,12 +12,12 @@ Lexicommons features that the app doesn't use yet. Each one is kept here with it
 
 | # | Feature | Folder | Comes back | Parked |
 | --- | --- | --- | --- | --- |
-| 12 | AI: ask your AI, own key, the AI tab, practice with AI, connecting an AI | – | Phase 6 | not yet |
+| 12 | AI: ask your AI, own key, the AI tab, practice with AI, connecting an AI | `ai/` | Phase 6 | 5 Dec 2026 |
 | 13 | Push reminders | `reminders/` | Phase 4, on our server | 4 Dec 2026 |
-| 14 | Book reader and library: books, woven texts, highlights | – | Phase 6 (stories) | not yet |
+| 14 | Book reader and library: books, woven texts, highlights | `reader/` | Phase 6 (stories) | 5 Dec 2026 |
 | 15 | Anki import | `anki/` | Phase 6 (own word lists) | 4 Dec 2026 |
 | 16 | Community and Explore | – | Not in the strategy; decided later | not yet |
-| 17 | On-device translator | – | Not in the strategy; decided later | not yet |
+| 17 | On-device translator | `translator/` | Not in the strategy; decided later | 5 Dec 2026 |
 | 18 | Whisper (speech recognition on the device) | stays in place, inactive | When a Kazakh recognizer is tested (phase 3) | not parked (Rafael, 4 Dec 2026) |
 | 19 | Pricing page | `pricing/` | As "Support us", later | 4 Dec 2026 |
 | 20 | Cloud storage (Google Drive, Dropbox, OneDrive) | `cloud-storage/` | No plan: progress goes with the account | 4 Dec 2026 |
@@ -67,3 +67,34 @@ Notes for bringing parts back:
 - `src/startup-images.ts` moved to `scripts/startup-images.ts`, since the app's icon build uses it; `src/pages.ts` still imports it from its old place.
 - `package.json`: its commands for the server (`local`, `dev`, `deploy`, `typecheck`, `db:migrate`) are gone; its packages for the server (hono, wrangler, the MCP and OAuth libraries) stay listed until a fresh `package-lock.json` can be made (it needs the npm registry, which Claude's workspace can't reach): step 4, when our own build is set up.
 - The browser checks (`scripts/*-check.mjs`) still start this server; they are reviewed in step 5 (see `docs/decisions.md`).
+
+## 14, 17 and 12 – The reader, Translate and the AI (parked together)
+
+The three lean on each other (the reader's books feed Translate and the AI; the AI practices from the reader), so they were parked in one step. Shared by the three, at the top of `parked/`:
+
+- `wiring-ai-reader-translator.patch`: every change to the app's other files and to the tests in that step, in one patch (the three touch the same files: Home, the shell, Settings). Applied in reverse it puts all three back; to bring back only one, take its hunks.
+- `parts-removed.txt`: the 57 parts taken out of the theming list (`lx/parts.js`, `THEMING_SURFACE_VERSION` 3 → 4) and the styles cut with them (in the patch).
+- `wording-removed.txt`: the 163 English wording lines only their screens used, under their files.
+
+What changed for a learner: no Read, Translate, AI or Practice anywhere; their old addresses (`#read`, `#ai`, `#practice`, `#today/translate`) open Home. Home's cards keep only "Add to your Home Screen"; with nothing new to study Home says "There's nothing new to study right now." with "Find more in Explore" (it offered a book before). Settings: Layout keeps density and cards; Your data no longer lists or deletes texts and practices; Downloads lists Whisper and the recordings; Sync says "Your progress and your packs are kept with your account". The tab bar is unchanged (Home, Study, Knowledge, Explore).
+
+Left in place on purpose:
+
+- `read/bank.js` (your words, synced as `word-bank`) and `read/book-format.js` (the text tools the languages, the word lists and the interface use). Their test `scripts/test-word-bank-sync.mjs` is the word-bank half of Lexicommons' `test-reader-sync.mjs`.
+- The design system's builders for these parts (`lx/ui.js`: book tiles, the AI card, requests, chat) and the parts they build, still listed in `lx/parts.js`.
+- `sync.js ACCOUNT_KINDS` still names the reader's kinds (`highlights`, `reading-place`, `texts`): it mirrors what Lexicommons' server accepts, so it is decided with our own backend (step 4).
+- A few style selectors name a parked part inside `:is()` or `:not()` (e.g. `.lx-ai-body`, `.lx-today-translate`): taking an alternative out of those changes which rule wins, so they stay; they match nothing.
+- `look-sync.js` and `pack-inbox.js` keep their AI pace; the app now tells them no AI is connected, so they check at the quiet pace.
+
+### 14 – Book reader and library (`reader/`)
+
+Read and the reader (`public/js/read/` but `bank.js` and `book-format.js`; `read.css`, `reader.css`; the design page's library), Explore's books (`public/js/explore-books.js`, was `explore/books.js`; `explore-books-wiring.txt`), Home's book card (`home-cards-book.js`), Settings' texts rows (`settings-reader.js`), the sample learner's reading (`sample-learner-reading-and-talk.js`), Home's reading and practice code (`today-cuts.js`). `read/catalogue.js`, the open library's catalog rules, came with it, since only Read used it; our own catalogue (step 5) decides whether it comes back. Tests in `scripts/`: catalogue, cover-svg, paste-language, read-store, readable, search, woven-tint, reader-sync, and the reader halves of book-format (`test-book-format.mjs`), grammar and reading-hides (the `.txt` notes).
+
+### 17 – Translate (`translator/`)
+
+Home's Translate and its full on-device translator (`public/js/translate/`, `vendor/bergamot/`, `translate.css`, its wording file, Settings' translator page), the translators' rows in Downloads (`settings-downloads-translator.js`), its builders and design demos (`know-ui-translate.js`, `design-know-translate.js`). Its test: `scripts/test-translate.mjs`.
+
+### 12 – The AI (`ai/`)
+
+The AI tab, connecting an AI, requests, your own key, the in-app AI, Practice (`public/js/ai/`, `public/js/practice/`, `shell/layout.js`, `app/key/`, `practice.css`, the design pages), the "…" ask menus (`ask-menus.js`), Home's AI card (`home-cards-ai.js`), Settings' AI parts (`settings-ai.js`: Layout's switches, Ask your AI, deleting practices), "With your AI" on Add your own pack and "Made by your AI" in Explore → Yours. Tests in `scripts/`: practice, inapp-ai, requests, and the AI halves of own-patterns, placement, activity-names, retry and sample-learner. It needs a server (Lexicommons' was parked, item 23): it comes back with ours.
+

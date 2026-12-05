@@ -1,0 +1,2 @@
+Cut from scripts/test-retry.mjs's THROUGH list when the AI was parked (4 Dec 2026):
+  ["public/js/ai/study-record.js", /fetchRetrying\("\/api\/ai\/record", .*\{ idempotent: method === "PUT" \}\)/],

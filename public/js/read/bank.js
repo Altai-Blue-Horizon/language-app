@@ -5,17 +5,12 @@
 // The learning strategy's rules (docs/design/learning-strategy.md, "Known words drive the weave"):
 //   known        a word shows without being in the bank when you know it by reading (progress.js knows: its predicted
 //                recall is at least 80% and would last a day, after at least one real test)
-//   FLIP_AT      the share of a sentence's words you must know (%) for the whole sentence to show in the language:
-//                the strategy's 90% (its value is woven-text.js's, so the try-out reads the same way; 95 until 10 Nov 2026)
 
 import { knows, studiedUnits } from "../study/progress.js";
 import { LANGUAGES } from "../lang/index.js";
 import { BOOK_ID } from "./book-format.js";
 import { registerSync } from "../sync.js";
 import { sampleKey } from "../study/sample-mode.js";
-// The flip threshold lives with the woven text (woven-text.js) so the try-out and the reader share it.
-export { FLIP_AT, FLIP_CHOICES, flipAtOf } from "./woven-text.js";
-
 
 // The sample learner's own while it's on (study/sample-mode.js), and the two below.
 const KEY = sampleKey("lx.reader.bank.v1");

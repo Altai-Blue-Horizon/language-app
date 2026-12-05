@@ -82,13 +82,10 @@
   .lx-explore-units .lx-row-sub { text-wrap: pretty; }
   /* Add pack: the page's one way forward, the full width, over the page. */
   .lx-explore-item [data-part="pinned-actions"] .lx-pinned-buttons > [data-part="button"] { flex: 1; }
-  /* The AI section: who's there, what to ask for; the rest a press away. */
-  .lx-ai-body [data-part="list-row"] { width: 100%; margin-inline: 0; padding-inline: 0; background: none; }
   /* Everything you can press shows it. */
   :is(.lx-explore-body, .lx-ai-body) :is(a, button)[data-part="list-row"]:active,
   .lx-ai-kinds [data-part="request-kind"]:active,
   [data-part="language-choice"]:active { background: var(--fill-active); }
-  .lx-ai-body [data-part="list-row"] .lx-row-icon { border: 0; background: none; color: var(--ink-2); }
   [data-part="ai-card"] { padding: var(--space-4); border: 2px solid var(--edge-strong); border-radius: 22px; background: none; box-shadow: 0 4px 0 var(--edge-strong); margin-bottom: 4px; }
   [data-part="ai-card"] > [data-part="button"] { margin-top: var(--space-3); }
   /* An empty state with its own drawing: no box round it. */
@@ -106,33 +103,11 @@
   /* Connected: who's there is one quiet line, and practicing with it the one thing up front. */
   [data-part="ai-card"][data-state="on"] { min-height: 56px; padding: 0; margin: 0; border: 0; border-radius: 0; background: none; box-shadow: none; }
   .lx-ai-focal [data-part="request-kinds"] { display: block; }
-  /* Practice with me (ai/tab.js practiceCard): the AI page's one card, a border and a hard edge as Home's main card; a conversation drawn in
-     hard light (Home's AI card's scene, small) at its left, what it is beside it, and Start. */
-  [data-part="ai-practice"] { display: grid; gap: var(--space-4); margin-bottom: 4px; padding: var(--space-4); border: 2px solid var(--line-strong); border-radius: var(--radius-24); box-shadow: 0 4px 0 var(--line-strong); }
-  /* The scene at the left and the words at the right, 44:56, so the words keep over half the card even at 320. */
-  .lx-ap-top { display: grid; grid-template-columns: minmax(0, 11fr) minmax(0, 14fr); gap: var(--space-4); align-items: center; }
-  /* No pair of your sentences fits beside the title (tab.js practiceCard): the conversation across the card, over the title. */
-  [data-part="ai-practice"][data-fit="across"] .lx-ap-top { grid-template-columns: minmax(0, 1fr); }
-  [data-part="ai-practice"][data-fit="across"] .lx-hc-bubble[data-who] { max-width: 85%; }
-  .lx-ap-title { margin: 0; font: 700 28px / 1.1 var(--type-head); letter-spacing: var(--track-head); }
-  .lx-ap-sub { margin: 6px 0 0; color: var(--ink-2); font-size: var(--size-16); line-height: 1.35; }
-  [data-part="ai-practice"] .lx-hc-scene { gap: 10px; margin-bottom: 4px; padding: 12px 10px 8px; border-radius: 16px; }
-  [data-part="ai-practice"] .lx-hc-bubble { max-width: 100%; padding: 7px 10px 8px; border-radius: 14px; font-size: 13px; line-height: 1.25; }
-  [data-part="ai-practice"] .lx-hc-bubble[data-who="ai"] { border-bottom-left-radius: 4px; }
-  [data-part="ai-practice"] .lx-hc-bubble[data-who="you"] { align-self: flex-end; max-width: 100%; border-bottom-right-radius: 4px; }
-  [data-part="ai-practice"] .lx-hc-floor { min-height: 40px; padding-top: 0; }
-  @media (max-width: 359px) {
-    [data-part="ai-practice"] .lx-hc-scene { padding: 10px 6px 6px; }
-    [data-part="ai-practice"] .lx-hc-bubble { padding: 6px 8px 7px; font-size: 12px; }
-  }
   /* Never connected: the apps that work, by their own marks, over the card's words. */
   /* Your requests' page: each request a plain row, a hairline between them, its kind's mark with no well (no box around each). */
   .lx-requests:has(> [data-part="request-row"]) { display: flex; flex-direction: column; gap: 0; }
   .lx-requests > [data-part="request-row"] { border: 0; border-bottom: 1px solid var(--hair); border-radius: 0; background: none; }
   .lx-requests > [data-part="request-row"] .lx-request-main > :first-child { background: none; }
-  .lx-ai-marks { display: flex; gap: var(--space-3); }
-  .lx-ai-mark { flex: none; display: block; }
-  [data-part="ai-practice"] .lx-ai-mark { color: var(--ink-1); }
   .lx-ai-focal [data-part="request-kind"] { display: flex; align-items: center; gap: var(--space-3); min-height: 96px; padding: var(--space-4); margin-bottom: 4px; border: 2px solid var(--edge-strong); border-radius: 22px; background: none; box-shadow: 0 4px 0 var(--edge-strong); }
   .lx-ai-focal [data-part="request-kind"]:active { transform: translateY(4px); box-shadow: 0 0 0 var(--edge-strong); background: var(--fill-active); }
   .lx-ai-focal .lx-kind-title { font: 700 22px / 1.18 var(--type-head); letter-spacing: -0.01em; }
@@ -236,16 +211,7 @@
      ink; the words to ask it to share a pack as a place you take from (background and border), Copy beside them. */
   .lx-explore-yours [data-part="list-row"] .lx-row-icon:not([data-art]) { border: 0; background: none; color: var(--ink-2); }
   .lx-yours-by { color: var(--ink-1); font-weight: 600; }
-  .lx-yours-ai { display: grid; gap: var(--space-2); }
-  .lx-yours-prompt { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 4px var(--space-3); padding: var(--space-3) 14px; border: 1px solid var(--edge); border-radius: 14px; background: var(--well); }
-  .lx-yours-prompt-label { grid-column: 1 / -1; margin: 0; color: var(--ink-2); font-size: var(--size-14); }
-  .lx-yours-prompt-words { margin: 0; color: var(--ink-1); font: 500 var(--size-16) / 1.35 var(--type-read); overflow-wrap: anywhere; user-select: text; }
-  .lx-yours-prompt [role="status"] { grid-column: 1 / -1; }
-  .lx-yours-prompt [role="status"]:empty { display: none; }
   .lx-yours-more { margin-top: var(--space-2); }
-  /* Add your own pack's words to send your AI (explore/own.js): the words across the box, Copy under them, so a small phone keeps them whole. */
-  .lx-own-ai .lx-yours-prompt { grid-template-columns: 1fr; }
-  .lx-own-ai .lx-yours-prompt > [data-part="button"] { justify-self: start; }
 
   /* Packs face-out (explore.js coverShelf): three a row, each its cover and who shared it. */
   .lx-covers { display: flex; flex-direction: column; gap: var(--space-4); }
@@ -297,22 +263,6 @@
   .lx-terms > li { display: flex; flex-direction: column; gap: 2px; }
   .lx-terms b { color: var(--ink-1); font: 600 var(--size-16) / 1.3 var(--type-ui); }
   .lx-terms span { color: var(--ink-2); font-size: var(--size-14); line-height: 1.45; text-wrap: pretty; }
-
-  /* A shared book (explore/books.js): on its page, its cover book-shaped over its title (the pack page's head); its first lines as they
-     read, in the reading face, the words woven in by the reader's own violet (reader.css --reader-woven); in a row, a small cover. */
-  .lx-book-head-cover { width: 132px; margin-bottom: var(--space-2); }
-  .lx-book-head-cover > [data-part="book-cover"] { width: 100%; border-radius: 10px; box-shadow: 0 16px 40px -14px rgba(0, 0, 0, 0.6); }
-  .lx-book-by { margin: 0; color: var(--ink-1); font: 500 var(--size-16) / 1.35 var(--type-ui); }
-  .lx-book-lines { display: flex; flex-direction: column; gap: var(--space-3); }
-  .lx-book-line { margin: 0; color: var(--ink-1); font: 400 var(--size-18) / 1.55 var(--type-read); text-wrap: pretty; }
-  .lx-book-woven { color: color-mix(in oklab, var(--go) 70%, var(--ink-1)); }
-  .lx-book-source { color: var(--ink-1); font-weight: 600; }
-  .lx-book-mini { display: block; width: 28px; }
-  .lx-book-mini > [data-part="book-cover"] { width: 100%; border-radius: 4px; }
-  /* Too small for its words: the cover alone, its title beside it in the row or the field. */
-  .lx-book-mini :is(.lx-cover-head, .lx-cover-by) { display: none; }
-  .lx-share-head > .lx-share-book-cover { width: 64px; flex: none; }
-  .lx-share-head > .lx-share-book-cover > [data-part="book-cover"] { border-radius: 8px; }
 
   /* ---------- Explore on a computer (docs/design-system.md, "Tablets and computers") ----------
      Where the tabs are a sidebar: the language's lessons as one line (its cover, its words, Continue at its end), not a card with a bar across

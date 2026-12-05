@@ -1,15 +1,14 @@
 // The sample learner (study/sample-mode.js, sample-learner.js, sample-start.js), in Node:
 //   1. the learner each preset makes, from the real Dutch path and word packs: the same preset the same learner; every row and record as the
-//      app keeps them, every unit a real one; days studied with gaps (a week away), sessions of different sizes, reading, listening and
-//      talking mixed in; the done log matching the evidence day by day; lessons in the path's order, a few passed by; and read back by the
+//      app keeps them, every unit a real one; days studied with gaps (a week away), sessions of different sizes, listening mixed in
+//      (reading and talking with your AI are parked: parked/reader, parked/ai); the done log matching the evidence day by day; lessons in the path's order, a few passed by; and read back by the
 //      app's own sums (summary.js, the scheduler): about the words the preset names known, some slipping, a streak alive;
 //   2. the mode, in a child process with every store and the network stood in: while it's on, the progress stores it opens and the keys it
-//      writes are the sample's own, the person's keys stay byte for byte, and nothing goes out (sync with the account's copy, the study
-//      record for an AI, an error report, practices collected, the practice snapshot, the account's clears); a reading
-//      place stays put. Its control: the same run with the switch off must fail every one of those, and four planted copies (the keys not
-//      the sample's, then sync's, the study record's and the practice collection's guard each taken out) must each be caught;
-//   3. the source: no module names one of these stores but through sampleKey / sampleDb (a planted line caught), practice/home.js refusing a
-//      practice before it posts; Off: the switch and every sample key gone, the person's keys as they were.
+//      writes are the sample's own, the person's keys stay byte for byte, and nothing goes out (sync with the account's copy, an error
+//      report, the account's clears). Its control: the same run with the switch off must fail every one of those, and two planted copies
+//      (the keys not the sample's, then sync's guard taken out) must each be caught;
+//   3. the source: no module names one of these stores but through sampleKey / sampleDb (a planted line caught); Off: the switch and every
+//      sample key gone, the person's keys as they were.
 // node scripts/test-sample-learner.mjs --list <frequency.nl.json>   (exit 0 = pass)
 // (Run with --scenario <sample|real> <app dir>, it's the child: one run of the mode, printed as JSON.)
 
@@ -113,12 +112,6 @@ async function scenario(mode, appDir) {
   const learning = await mod("study/learning.js");
   const focus = await mod("study/concept-focus.js");
   const bank = await mod("read/bank.js");
-  const highlights = await mod("read/highlights.js");
-  const readStore = await mod("read/store.js");
-  const practiceStore = await mod("practice/store.js");
-  const learner = await mod("practice/learner.js");
-  const layout = await mod("shell/layout.js");
-  const studyRecord = await mod("ai/study-record.js");
   await mod("lx/error-report.js");
   const sync = await mod("sync.js");
   const attempt = async (what, fn) => {
@@ -128,7 +121,7 @@ async function scenario(mode, appDir) {
       errors.push(`${what}: ${error?.message ?? error}`);
     }
   };
-  // Studying, as a session and the reader would.
+  // Studying, as a session would (the reader's and your AI's stores are parked: parked/reader, parked/ai).
   await attempt("record", () => progress.record([{ concept: "w:huis", outcome: "right", test: "recall", skill: "read", activity: "type", item: "x" }]));
   await attempt("finished", () => done.finishedSession());
   await attempt("pause", () => done.addPause("2030-01-02", "2030-01-04"));
@@ -136,14 +129,7 @@ async function scenario(mode, appDir) {
   await attempt("learning", () => learning.setLearning("nl", "en"));
   await attempt("focus", () => focus.setFocus(["word-order"]));
   await attempt("bank", () => bank.addWord("nl", "fiets"));
-  await attempt("highlight", () => highlights.saveHighlight({ id: "h1", book: "a-book", version: null, start: 1, end: 2, quote: "x", note: "", at: Date.now() }));
-  await attempt("position", () => readStore.setPosition("a-book", 12, null));
-  await attempt("touch", () => readStore.touchBook("a-book"));
   // What goes out.
-  await attempt("collect", () => practiceStore.collectFinished());
-  await attempt("learner", () => learner.sendLearner());
-  layout.setAiConnected(true);
-  await attempt("study record", () => studyRecord.flushStudyRecord());
   for (const fn of listeners.get("error") ?? []) fn(new ErrorEvent("error", { error: new Error("a planted failure"), message: "a planted failure", filename: "http://localhost/js/x.js", lineno: 1, colno: 1 }));
   await attempt("clears", () => progress.refreshClears());
   await attempt("clear everywhere", () => progress.clearProgress({ everywhere: true }));
@@ -230,7 +216,7 @@ await test("while it's on, only the sample's own stores are opened and written, 
 await test("its control: the same run with the switch off writes the person's stores and sends every one of those, and is caught", () => {
   const run = runScenario("real", APP);
   const found = leaks(run);
-  const need = ["opened lexicommons-study", "wrote lx.streak.v1", "changed lx.path.v1", "the study record for an AI", "an error report", "the practice room", "the account's clears", "your account's copy (sync)"];
+  const need = ["opened lexicommons-study", "wrote lx.streak.v1", "changed lx.path.v1", "an error report", "the account's clears", "your account's copy (sync)"];
   const missed = need.filter((what) => !found.some((f) => f.includes(what)));
   ok(missed.length === 0, `the checker didn't see: ${missed.join(", ")} (it saw: ${found.join("; ")})`);
   return `${found.length} leaks seen`;
@@ -239,8 +225,6 @@ await test("its control: the same run with the switch off writes the person's st
 const PLANTS = [
   ["the sample's keys made the person's own", [["study/sample-mode.js", "export const sampleKey = (key) => (DEMO ? `${DEMO_PREFIX}${key}` : atStart ? `${SAMPLE_PREFIX}${key}` : key);", "export const sampleKey = (key) => key;"], ["study/sample-mode.js", "export const sampleDb = (name) => (DEMO ? `${name}${DEMO_DB_SUFFIX}` : atStart ? `${name}${SAMPLE_DB_SUFFIX}` : name);", "export const sampleDb = (name) => name;"]], ["wrote lx.streak.v1", "opened lexicommons-study"]],
   ["sync's guard taken out", [["sync.js", "  if (sampleOn()) {\n    status = { ...status, syncing: false, error: \"Paused while the sample learner is on.\" };\n    tell();\n    return Promise.resolve(syncStatus());\n  }\n", ""], ["sync.js", '  if (sampleOn()) return "Paused while the sample learner is on.";\n', ""], ["sync.js", "  if (started || !account || sampleOn()) return;", "  if (started || !account) return;"], ["sync.js", "  if (!accountTag || sampleOn()) return;", "  if (!accountTag) return;"]], ["your account's copy (sync)"]],
-  ["the study record's guard taken out", [["ai/study-record.js", "  if (sampleOn()) return;\n", ""]], ["the study record for an AI"]],
-  ["the practice collection's guard taken out", [["practice/store.js", "  if (sampleOn()) return Promise.resolve({ count: 0, open: [] });\n", ""]], ["the practice room"]],
 ];
 for (const [name, changes, expect] of PLANTS) {
   await test(`a plant is caught: ${name}`, () => {
@@ -310,13 +294,6 @@ await test("no module names a store the sample has its own of but through sample
   return `${files.length} modules read`;
 });
 
-await test("a practice with an AI is refused before it's posted, while it's on", () => {
-  const text = readFileSync(join(APP, "public/js/practice/home.js"), "utf8");
-  const guard = text.indexOf("if (sampleOn()) throw new Error(");
-  const post = text.indexOf('post("/api/practice", {');
-  ok(guard > 0 && post > guard && text.slice(guard, post).split("\n").length < 12, `the guard ${guard < 0 ? "is missing" : "isn't just before the post"}`);
-});
-
 // ---------- 1. the learner ----------
 
 const listAt = process.argv.indexOf("--list");
@@ -380,7 +357,7 @@ for (const preset of S.SAMPLE_PRESETS) {
     return `${L.evidence.length.toLocaleString()} rows, ${Object.keys(L.done.things).length} things`;
   });
 
-  await test(`${preset.name}: most days studied, with gaps; sessions of many sizes; reading, listening and talking mixed in`, () => {
+  await test(`${preset.name}: most days studied, with gaps; sessions of many sizes; listening mixed in`, () => {
     const days = [...new Set(L.evidence.map((row) => dayOf(row.at)))].sort();
     const share = days.length / preset.days;
     ok(share > 0.6 && share < 0.96, `days studied: ${days.length} of ${preset.days}`);
@@ -411,8 +388,6 @@ for (const preset of S.SAMPLE_PRESETS) {
     ok(wrong > 0.05 && wrong < 0.2, `wrong answers: ${(wrong * 100).toFixed(1)}%`);
     for (const skill of ["hear", "say"]) ok(graded.filter((row) => row.skill === skill).length / graded.length > 0.04, `too few answers by ${skill}`);
     ok(graded.some((row) => row.how === "spoken"), "nothing said aloud");
-    if (preset.reading) ok(L.evidence.some((row) => row.activity === "reader") && Object.keys(L.done.things).some((k) => k.startsWith("read:")), "no reading");
-    if (preset.talk) ok(Object.keys(L.done.things).some((k) => k.startsWith("talk:")), "no conversation");
     ok(Object.keys(L.done.pauses).length === preset.breaks.filter((b) => b.paused).length, "its pauses");
     return `${days.length} days, longest gap ${longest}, ${sizes[0]}–${sizes.at(-1)} answers a day, ${(wrong * 100).toFixed(1)}% wrong`;
   });
@@ -424,18 +399,6 @@ for (const preset of S.SAMPLE_PRESETS) {
     const empty = [...thingDays].filter((d) => !evidenceDays.has(d));
     ok(!without.length, `days studied with nothing finished: ${without.join(", ")}`);
     ok(!empty.length, `days with something finished and no answer: ${empty.join(", ")}`);
-    // Reading: the day's 5-minute blocks, counted as done.js counts them from the pages' moments.
-    for (const day of [...new Set(L.evidence.filter((r) => r.activity === "reader").map((r) => dayOf(r.at)))]) {
-      const moments = [...new Set(L.evidence.filter((r) => r.activity === "reader" && dayOf(r.at) === day).map((r) => r.at))].sort((a, b) => a - b);
-      let ms = 0;
-      for (let i = 1; i < moments.length; i++) ms += Math.min(180_000, moments[i] - moments[i - 1]);
-      const blocks = Object.keys(L.done.things).filter((k) => k.startsWith(`read:${day}#`)).length;
-      ok(blocks === Math.floor(ms / 300_000), `${day}: ${blocks} reading things for ${Math.round(ms / 60000)} minutes`);
-    }
-    for (const key of Object.keys(L.done.things).filter((k) => k.startsWith("talk:"))) {
-      const turns = [...new Set(L.evidence.filter((r) => r.practice === key.slice(5)).map((r) => r.at))].sort((a, b) => a - b);
-      ok(turns.length >= 3 && L.done.things[key].at === turns[2], `${key}: ${turns.length} turns`);
-    }
     return `${thingDays.size} days`;
   });
 

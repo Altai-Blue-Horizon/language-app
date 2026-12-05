@@ -1,0 +1,324 @@
+Wording taken out of public/js/i18n/en/*.js when the reader, Translate and the AI were parked (4 Dec 2026): each line as it was, under its file.
+test-i18n said each was used nowhere once its screen was parked. Put back the lines of the part you bring back.
+
+## public/js/i18n/en/home.js
+  "home.yourPractice": ["Your practice", "Home (know/today.js): what an open practice with your AI is called when its kind has no name; it goes into “{kind} is open”."],
+  "home.pageOf": ["Page {page} of {pages}", "Home (know/today.js, whereIn): where you are in a book you're reading, under its title on its card. {page}: the page; {pages}: how many there are."],
+  "home.chapterOf": ["Chapter {chapter} of {chapters}", "Home (know/today.js, whereIn): where you are in a book with chapters, under its title on its card. {chapter}: the chapter; {chapters}: how many."],
+  "home.percentRead": ["{share, number, percent} read", "Home (know/today.js, whereIn): where you are in a book with one chapter, under its title on its card. {share}: how much of it you've read."],
+  "home.upNext": ["Up next", "Home (know/today.js, pickNext): the small line above a card's title."],
+  "home.isOpen": ["{kind} is open", "Home (know/today.js): a card's title while a practice with your AI is open. {kind}: the kind of practice, or “Your practice”."],
+## public/js/i18n/en/home.js
+  "home.withPickUpWhereYou": ["With {client}. Pick up where you left off.", "Home (know/today.js, pickNext): the line under a card's title. {client}: open.client."],
+## public/js/i18n/en/home.js
+  "home.pickUpWhereYouLeft": ["Pick up where you left off.", "Home (know/today.js, pickNext): words on the screen."],
+## public/js/i18n/en/home.js
+  "home.backToIt": ["Back to it", "Home (know/today.js, pickNext): a button's or a link's words."],
+## public/js/i18n/en/home.js
+  "home.readSomething": ["Read something", "Home (know/today.js, pickNext): a title (a card's, a row's or a page's)."],
+## public/js/i18n/en/home.js
+  "home.read": ["Read", "Home (know/today.js, pickNext): a button's or a link's words."],
+## public/js/i18n/en/home.js
+  "home.yourAi": ["Your AI", "Home (know/today.js, drawBook): a title (a card's, a row's or a page's)."],
+## public/js/i18n/en/home.js
+  "home.cardChapter": ["Chapter {chapter}", "Home (know/home-cards.js, bookCard): on the inside of the book's cover as it opens on the card, the chapter you're in. {chapter}: its number. Small, about 14 characters."],
+## public/js/i18n/en/home.js
+  "home.cardRead": ["Read", "Home (know/home-cards.js, bookCard): the small line above the card's title when you aren't reading a book, and on the inside of its cover. The section for books and texts."],
+## public/js/i18n/en/home.js
+  "home.cardOpenABook": ["Open a book", "Home (know/home-cards.js, bookCard): the card's title when you aren't reading a book; the card opens Read. About 24 characters."],
+## public/js/i18n/en/home.js
+  "home.cardToStartWith": ["To start with", "Home (know/home-cards.js, bookCard): the heading of the page the book on the card opens to when you aren't reading one, over a list of the shelf's first books. Small, about 16 characters."],
+## public/js/i18n/en/home.js
+  "home.cardNoBooksIn": ["No books in {language} yet", "Home (know/home-cards.js, bookCard): the heading on the page the card's book opens to when you aren't reading a book and the open library has none for the language you're learning yet. Small, about 30 characters. {language}: the language you're learning."],
+## public/js/i18n/en/home.js
+  "home.cardNoBooksWhat": ["Add a text of your own, or read in another language.", "Home (know/home-cards.js, bookCard): under home.cardNoBooksIn, what you can do meanwhile: Read (which the card opens) takes a text of your own, and offers books in other languages."],
+## public/js/i18n/en/home.js
+  "home.cardBooksIn": ["Books and texts in {language}", "Home (know/home-cards.js, bookCard): the line under the card's title when you aren't reading a book and the shelf isn't known. {language}: the language you're learning."],
+## public/js/i18n/en/home.js
+  "home.cardBooksToRead": ["{count, plural, one {book to read in {language}} other {books to read in {language}}}", "Home (know/home-cards.js, bookCard): on the inside of the book's cover when you aren't reading one, under the number of books the shelf has for your language (the number is shown above, not in these words). {language}: the language you're learning."],
+## public/js/i18n/en/home.js
+  "home.cardWithClient": ["With {client}", "Home (know/home-cards.js, aiCard): the small line above the AI card's title. {client}: your AI's name (Claude, ChatGPT), or “Your AI”."],
+## public/js/i18n/en/home.js
+  "home.cardPickUpTheConversation": ["Pick up the conversation", "Home (know/home-cards.js, aiCard): the AI card's title, over the last thing you and your AI said to each other. About 26 characters."],
+## public/js/i18n/en/home.js
+  "home.cardHaveAConversation": ["Have a conversation", "Home (know/home-cards.js, aiCard): the AI card's title before you've practiced with your AI. About 26 characters."],
+## public/js/i18n/en/home.js
+  "home.cardTalkWith": ["Talk with {client} in {language}. It answers, and helps where you're stuck.", "Home (know/home-cards.js, aiCard): in the AI's speech bubble on its card before you've practiced with it. {client}: your AI's name; {language}: the language you're learning."],
+## public/js/i18n/en/home.js
+  "home.reading": ["Reading", "Home (know/today.js, drawBook): the heading over the card of the book you're reading."],
+## public/js/i18n/en/home.js
+  "home.allBooks": ["All books", "Home (know/today.js, drawBook): the link at the end of the Reading heading, to Read (your books and the shelf). About 14 characters."],
+## public/js/i18n/en/home.js
+  "home.cardYourTurn": ["Your turn", "Home (know/home-cards.js, aiCard): in the empty speech bubble on the AI card when your AI is waiting for your answer. About 14 characters."],
+## public/js/i18n/en/know.js
+  "know.translateOr": ["Translate, {left} or {right}", "Translate (know/ui.js, translateBar): what a screen reader reads for the field when it takes either language. {left}, {right}: the languages' names."],
+## public/js/i18n/en/know.js
+  "know.translateFromTo": ["Translate from {from} to {to}", "Translate (know/ui.js, translateBar): what a screen reader reads for the field. {from}, {to}: the languages' names."],
+## public/js/i18n/en/know.js
+  "know.translate": ["Translate", "Home, Knowledge and Translate's parts (know/ui.js, label): a field's placeholder, shown until something's typed."],
+## public/js/i18n/en/know.js
+  "know.clear": ["Clear", "Home, Knowledge and Translate's parts (know/ui.js, keepFocus): what a screen reader reads for it (not shown)."],
+## public/js/i18n/en/know.js
+  "know.clear2": ["Clear", "Home, Knowledge and Translate's parts (know/ui.js, keepFocus): a title (a card's, a row's or a page's)."],
+## public/js/i18n/en/know.js
+  "know.eitherWayAnd": ["Either way, {left} and {right}", "Translate (know/ui.js): the line saying a word was looked up both ways. {left}, {right}: the languages' names."],
+## public/js/i18n/en/know.js
+  "know.translateTheOtherWay": ["Translate the other way", "Home, Knowledge and Translate's parts (know/ui.js, keepFocus): what a screen reader reads for it (not shown)."],
+## public/js/i18n/en/know.js
+  "know.translateTheOtherWay2": ["Translate the other way", "Home, Knowledge and Translate's parts (know/ui.js, keepFocus): a title (a card's, a row's or a page's)."],
+## public/js/i18n/en/know.js
+  "know.hear": ["Hear “{text}”", "Home, Knowledge and Translate's parts (know/ui.js, translateResult): a button's or a link's words. {text}: text."],
+## public/js/i18n/en/know.js
+  "know.hearIt": ["Hear it", "Home, Knowledge and Translate's parts (know/ui.js, translateTwo): a button's or a link's words."],
+## public/js/i18n/en/know.js
+  "know.hearItInTheLanguage": ["Hear it in the language", "Home, Knowledge and Translate's parts (know/ui.js, translateBest): a button's or a link's words."],
+## public/js/i18n/en/know.js
+  "know.roughGuessWordByWord": ["Rough guess, word by word", "Home, Knowledge and Translate's parts (know/ui.js, translateBest): a line of text."],
+## public/js/i18n/en/know.js
+  "know.notFound": ["Not found: {words}.", "Translate (know/ui.js): under the word-by-word guess, the words that weren't found. {words}: those words, listed."],
+## public/js/i18n/en/know.js
+  "know.theLanguageYoureTyping": ["The language you're typing", "Home, Knowledge and Translate's parts (know/ui.js, lensItems): what a screen reader reads for it (not shown)."],
+## public/js/i18n/en/know.js
+  "know.listening": ["Listening", "Home, Knowledge and Translate's parts (know/ui.js, translateListening): a section's heading."],
+## public/js/i18n/en/know.js
+  "know.more": ["{count, plural, one {# more guess} other {# more guesses}}", "Translate (know/ui.js): a button that shows the next best guesses."],
+## public/js/i18n/en/know.js
+  "know.more2": ["{count, plural, one {# more sentence} other {# more sentences}}", "Translate (know/ui.js): a button that shows more sentences using a word."],
+## public/js/i18n/en/settings.js
+  "settings.downloads.translator": ["Translator: {language} ↔ English", "Settings → Downloads: a row's title, the full translator downloaded for one language and English, both ways. About 30 characters with a language's name."],
+## public/js/i18n/en/explore.js
+  "explore.requests.askAi": ["Or ask your AI to make it now", "Requests (requests.js): a row under the two asks, only when the person has an AI connected, going to the AI tab. A few words."],
+## public/js/i18n/en/explore.js
+  "explore.requests.askAiSub": ["It makes the pack for you, then you can share it here", "Requests (requests.js): the line under that row. One or two lines."],
+## public/js/i18n/en/explore.js
+  "explore.yours.madeByYourAi": ["Made by your AI", "Explore's Share page, shown only with AIs connected: the heading when packs come from more than one AI. A few words."],
+## public/js/i18n/en/explore.js
+  "explore.yours.askYourAi": ["Ask {name} to share it", "Explore's Share page, shown only with an AI connected: the label over the words to send it. {name}: the AI's own name."],
+## public/js/i18n/en/explore.js
+  "explore.yours.prompt": ["Share my pack \"{name}\" in Explore.", "Explore's Share page, shown only with an AI connected: the words to copy and send your AI, asking it to share one of its packs. {name}: the pack's name. Keep the quotes."],
+## public/js/i18n/en/explore.js
+  "explore.yours.copy": ["Copy", "Explore's Share page: the button that copies the words to send your AI. One word."],
+## public/js/i18n/en/explore.js
+  "explore.yours.copied": ["Copied", "Explore's Share page: said beside Copy once the words are copied. One word."],
+## public/js/i18n/en/explore.js
+  "explore.yours.copyFailed": ["Couldn't copy: select the words and copy them.", "Explore's Share page: said beside Copy when the phone refuses the copy. One sentence."],
+## public/js/i18n/en/explore.js
+  "explore.own.withAi": ["Make one with your AI", "Add your own pack, shown only with an AI connected: the heading over the words to ask it for a pack. A few words."],
+## public/js/i18n/en/explore.js
+  "explore.own.withAiSub": ["Copy these words into your AI. It makes the pack with Lexicommons' tools, and the pack comes to this device.", "Add your own pack, shown only with an AI connected: the line under Make one with your AI. One or two sentences."],
+## public/js/i18n/en/explore.js
+  "explore.own.about": ["What should it be about?", "Add your own pack, shown only with an AI connected: the label over the field saying what the pack is about. A question."],
+## public/js/i18n/en/explore.js
+  "explore.own.aboutHint": ["Ordering at a café", "Add your own pack, shown only with an AI connected: the example in the empty field. A few words, a topic."],
+## public/js/i18n/en/explore.js
+  "explore.own.level": ["Level", "Add your own pack, shown only with an AI connected: the row with the level picked, and the title of the sheet choosing it (Any, A1 … C2). One word."],
+## public/js/i18n/en/explore.js
+  "explore.own.anyLevel": ["Any", "Add your own pack, shown only with an AI connected: the level choice that names none, and the Level row's value while it's picked. One word."],
+## public/js/i18n/en/explore.js
+  "explore.own.sendIt": ["Send this to your AI", "Add your own pack, shown only with an AI connected: the label over the words to copy. A few words."],
+## public/js/i18n/en/explore.js
+  "explore.own.prompt": ["Make me a Lexicommons pack for learning {language}, about {about}. Read get_pack_guide first, then make it with create_pack.", "Add your own pack, shown only with an AI connected: the words to copy into your AI, with no level picked. {language}: the language; {about}: what the person typed. Keep get_pack_guide and create_pack as they are (they're the tools' names)."],
+## public/js/i18n/en/explore.js
+  "explore.own.promptLevel": ["Make me a Lexicommons pack for learning {language} at {level}, about {about}. Read get_pack_guide first, then make it with create_pack.", "Add your own pack, shown only with an AI connected: the words to copy, with a level picked. {level}: A1 … C2. Keep get_pack_guide and create_pack as they are."],
+## public/js/i18n/en/explore.js
+  "explore.own.promptAsk": ["Make me a Lexicommons pack for learning {language}. Ask me what it should be about, then read get_pack_guide and make it with create_pack.", "Add your own pack, shown only with an AI connected: the words to copy while nothing is typed about it and no level is picked. Keep get_pack_guide and create_pack as they are."],
+## public/js/i18n/en/explore.js
+  "explore.own.promptAskLevel": ["Make me a Lexicommons pack for learning {language} at {level}. Ask me what it should be about, then read get_pack_guide and make it with create_pack.", "Add your own pack, shown only with an AI connected: the words to copy while nothing is typed about it, with a level picked. Keep get_pack_guide and create_pack as they are."],
+## public/js/i18n/en/explore.js
+  "explore.books.title": ["Books", "Explore (books.js): the heading of the home's shelf of shared books, and the title of the page with all of them. One word."],
+## public/js/i18n/en/explore.js
+  "explore.books.seeAll": ["See all", "Explore's home (books.js booksShelf): the link at the end of the Books heading, to every book for the language. Short."],
+## public/js/i18n/en/explore.js
+  "explore.books.sub": ["In {language}, or with {language} woven in", "Explore's Books page (books.js renderBooks): the line under its title. {language}: the language being learned. A woven book is in English with that language's words put in."],
+## public/js/i18n/en/explore.js
+  "explore.books.popular": ["Popular", "Explore's Books page (books.js renderBooks): the choice that lists the most added and liked books first. One word."],
+## public/js/i18n/en/explore.js
+  "explore.books.new": ["New", "Explore's Books page (books.js renderBooks): the choice that lists the newest books first. One word."],
+## public/js/i18n/en/explore.js
+  "explore.books.sort": ["Order", "Explore's Books page (books.js renderBooks): what the Popular / New choice is named for a screen reader. One word."],
+## public/js/i18n/en/explore.js
+  "explore.books.none": ["Nobody has shared a book for {language} yet.", "Explore's Books page (books.js renderBooks): what it says when there are none. {language}: the language being learned."],
+## public/js/i18n/en/explore.js
+  "explore.books.more": ["More", "Explore's Books page (books.js renderBooks): the button under the books that shows the next ones. One word."],
+## public/js/i18n/en/explore.js
+  "explore.books.offline": ["Books need a connection. They'll come back by themselves once you're online.", "Explore's Books page (books.js renderBooks): what it says offline."],
+## public/js/i18n/en/explore.js
+  "explore.books.today": ["today", "Explore's book pages (books.js): when something happened, in a line of facts (updated today). Lowercase."],
+## public/js/i18n/en/explore.js
+  "explore.books.yesterday": ["yesterday", "Explore's book pages (books.js): when something happened, in a line of facts. Lowercase."],
+## public/js/i18n/en/explore.js
+  "explore.books.daysAgo": ["{count, plural, one {# day ago} other {# days ago}}", "Explore's book pages (books.js): when something happened, up to a month ago, in a line of facts. Lowercase."],
+## public/js/i18n/en/explore.js
+  "explore.books.translatedBy": ["translated by {names}", "Explore's book pages (books.js byLine): after a book's author, who translated it. {names}: their names. Lowercase: it follows a comma."],
+## public/js/i18n/en/explore.js
+  "explore.books.wovenInto": ["Woven into {language}", "Explore (books.js): how a book is for the language being learned, under its cover and on its page: its words in that language woven into another's text. {language}: that language. Read's shelf says the same."],
+## public/js/i18n/en/explore.js
+  "explore.books.inLanguage": ["In {language}", "Explore (books.js): how a book is for the language being learned, under its cover and on its page: written in it. {language}: the book's language."],
+## public/js/i18n/en/explore.js
+  "explore.book.read": ["Read it", "A book's page in Explore (books.js renderBook): the main button once the book is in your library, opening it in Read. Two words."],
+## public/js/i18n/en/explore.js
+  "explore.book.add": ["Add to my library", "A book's page in Explore (books.js renderBook): the main button, which puts the book in your reading library on this device. A few words: it's a wide button."],
+## public/js/i18n/en/explore.js
+  "explore.book.adding": ["Adding {title}", "A book's page in Explore (books.js renderBook): what the bar over its cover is named for a screen reader while it downloads. {title}: the book's title."],
+## public/js/i18n/en/explore.js
+  "explore.book.added": ["Added. It's in your library in Read.", "A book's page in Explore (books.js renderBook): said once the book is on this device."],
+## public/js/i18n/en/explore.js
+  "explore.book.notHere": ["Added, but it couldn't be put on this device yet: {why}", "A book's page in Explore (books.js renderBook): said when the book was added to the account but its files couldn't be fetched or checked. {why}: the reason in words. Pressing the button again tries again."],
+## public/js/i18n/en/explore.js
+  "explore.book.like": ["Like", "A book's page in Explore (books.js renderBook): the button to like it, before anyone has. One word."],
+## public/js/i18n/en/explore.js
+  "explore.book.likeCount": ["Like · {count}", "A book's page in Explore (books.js renderBook): the button to like it, with how many have. {count}: that number."],
+## public/js/i18n/en/explore.js
+  "explore.book.liked": ["Liked · {count}", "A book's page in Explore (books.js renderBook): the button once you've liked it (pressing it takes the like back). {count}: how many have liked it."],
+## public/js/i18n/en/explore.js
+  "explore.book.more": ["More", "A book's page in Explore (books.js renderBook): the button that opens a sheet with Report (or, for your own book, taking it out of Explore), and that sheet's title. One word."],
+## public/js/i18n/en/explore.js
+  "explore.book.report": ["Report", "A book's page in Explore (books.js renderBook): the row in More that opens the report sheet. One word."],
+## public/js/i18n/en/explore.js
+  "explore.book.reportSub": ["Copyright, abuse, spam or anything else that shouldn't be here", "A book's page in Explore (books.js renderBook): the line under Report in More."],
+## public/js/i18n/en/explore.js
+  "explore.book.withdraw": ["Take it out of Explore", "Your own book's page in Explore (books.js renderBook): the row in More that withdraws it. A few words."],
+## public/js/i18n/en/explore.js
+  "explore.book.withdrawSub": ["Whoever added it keeps their copy", "Your own book's page in Explore (books.js renderBook): the line under Take it out of Explore."],
+## public/js/i18n/en/explore.js
+  "explore.book.withdrawnSaid": ["Taken out of Explore. Whoever added it keeps their copy.", "Your own book's page in Explore (books.js renderBook): said once it's withdrawn."],
+## public/js/i18n/en/explore.js
+  "explore.book.pending": ["Waiting for an admin to look at where it's from. Until then only you can see it.", "Your own book's page in Explore (books.js renderBook): a book from a source Lexicommons doesn't know yet, before an admin has looked."],
+## public/js/i18n/en/explore.js
+  "explore.book.declined": ["An admin didn't open it in Explore.", "Your own book's page in Explore (books.js renderBook): an admin said no and gave no reason."],
+## public/js/i18n/en/explore.js
+  "explore.book.declinedWhy": ["An admin didn't open it in Explore: {why}", "Your own book's page in Explore (books.js renderBook): an admin said no. {why}: their reason, in their words."],
+## public/js/i18n/en/explore.js
+  "explore.book.withdrawn": ["Taken out of Explore by whoever shared it. Whoever added it keeps their copy.", "A book's page in Explore (books.js renderBook): a book its sharer withdrew."],
+## public/js/i18n/en/explore.js
+  "explore.book.level": ["Level {level}", "A book's page in Explore (books.js renderBook): its level in a line of facts. {level}: A1 to C2."],
+## public/js/i18n/en/explore.js
+  "explore.book.sharedBy": ["shared by {name}", "A book's page in Explore (books.js renderBook): who shared it, at the end of a line of facts. {name}: their name. Lowercase: it follows a dot."],
+## public/js/i18n/en/explore.js
+  "explore.book.howItReads": ["How it starts", "A book's page in Explore (books.js renderBook): the heading over its first sentences. Three or four words."],
+## public/js/i18n/en/explore.js
+  "explore.book.howItReadsYours": ["How it starts, with the {language} you know woven in", "A book's page in Explore (books.js sampleSection): the heading over its first sentences woven as the reader shows them, with the words you know in color. {language}: the language being learned."],
+## public/js/i18n/en/explore.js
+  "explore.book.howItReadsCommon": ["How it starts, with common {language} words woven in", "A book's page in Explore (books.js sampleSection): the heading over its first sentences woven with the text's most common words (when the words you know weave in none of them). {language}: the language being learned."],
+## public/js/i18n/en/explore.js
+  "explore.book.wovenNote": ["As you read, the {language} words you know take the place of the English ones.", "A book's page in Explore (books.js sampleSection): under the heading of a woven book's first sentences when they're shown as written (a long book, or offline). {language}: the language being learned."],
+## public/js/i18n/en/explore.js
+  "explore.book.about": ["About this book", "A book's page in Explore (books.js renderBook): the fold with what it's about, where it's from and its license. A few words."],
+## public/js/i18n/en/explore.js
+  "explore.book.addedBy": ["{count, plural, one {added by # person} other {added by # people}}", "A book's page in Explore (books.js renderBook): how many have added it, in a line of facts. Lowercase."],
+## public/js/i18n/en/explore.js
+  "explore.book.updated": ["updated {when}", "A book's page in Explore (books.js renderBook): when it last changed, in a line of facts. {when}: today, yesterday, 3 days ago or a date. Lowercase."],
+## public/js/i18n/en/explore.js
+  "explore.book.publicDomain": ["In the public domain in the US and the EU: free for anyone to read, share and change.", "A book's page in Explore (books.js renderBook): what may be done with a public-domain book's text."],
+## public/js/i18n/en/explore.js
+  "explore.book.licensed": ["License: {line}", "A book's page in Explore (books.js renderBook): an openly licensed book's license and whom it credits. {line}: the license's name, then its credit (CC BY 4.0: …)."],
+## public/js/i18n/en/explore.js
+  "explore.book.from": ["From", "A book's page in Explore (books.js renderBook): before the link to where its text came from (From Project Gutenberg). One word."],
+## public/js/i18n/en/explore.js
+  "explore.book.layersLicence": ["Woven by {name} into {languages}, under {licence}: anyone may use, change and share the weave, crediting {name}, under the same license.", "A book's page in Explore (books.js renderBook): the license of its woven layers. {name}: who shared it. {languages}: the languages it's woven into, as a list. {licence}: CC BY-SA 4.0."],
+## public/js/i18n/en/explore.js
+  "explore.book.versions": ["Versions", "A book's page in Explore (books.js renderBook): the fold listing its versions, when it has more than one. One word."],
+## public/js/i18n/en/explore.js
+  "explore.book.version": ["Version {seq}", "A book's page in Explore (books.js renderBook): a version's row. {seq}: its number."],
+## public/js/i18n/en/explore.js
+  "explore.book.versionNote": ["Version {seq}: {note}", "A book's page in Explore (books.js renderBook): a version's row with its sharer's note. {seq}: its number. {note}: their words."],
+## public/js/i18n/en/explore.js
+  "explore.book.first": ["the first", "A book's page in Explore (books.js changesOf): the first version's line, after when it came. Lowercase."],
+## public/js/i18n/en/explore.js
+  "explore.book.newText": ["a new text", "A book's page in Explore (books.js changesOf): a version whose text changed. Lowercase."],
+## public/js/i18n/en/explore.js
+  "explore.book.layersAdded": ["{languages} added", "A book's page in Explore (books.js changesOf): a version that added woven layers. {languages}: their languages, as a list."],
+## public/js/i18n/en/explore.js
+  "explore.book.layersReplaced": ["{languages} replaced", "A book's page in Explore (books.js changesOf): a version that put new woven layers in place of old ones. {languages}: their languages, as a list."],
+## public/js/i18n/en/explore.js
+  "explore.book.layersDropped": ["{languages} taken off", "A book's page in Explore (books.js changesOf): a version that took woven layers off. {languages}: their languages, as a list."],
+## public/js/i18n/en/explore.js
+  "explore.book.offline": ["This book's page needs a connection. It'll come back by itself once you're online.", "A book's page in Explore (books.js renderBook): what it says offline."],
+## public/js/i18n/en/explore.js
+  "explore.book.back": ["Back", "Sharing a book (books.js renderShareBook): Back's label when it was opened from somewhere other than Yours. One word."],
+## public/js/i18n/en/explore.js
+  "explore.yours.booksReady": ["Books of yours to share", "Explore's Yours (books.js yourBooks): the heading over the texts in your reading library that aren't shared yet. A few words."],
+## public/js/i18n/en/explore.js
+  "explore.yours.booksShared": ["Books you've shared", "Explore's Yours (books.js yourBooks): the heading over the books you've shared, in every state. A few words."],
+## public/js/i18n/en/explore.js
+  "explore.yours.booksFailed": ["Your books couldn't be read", "Explore's Yours (explore.js renderYours): a row in place of your books when they couldn't be fetched, the reason under it."],
+## public/js/i18n/en/explore.js
+  "explore.yours.bookWords": ["{count, plural, one {# word} other {# words}}", "Explore's Yours (books.js yourBooks): how long a text of yours is, under its title."],
+## public/js/i18n/en/explore.js
+  "explore.yours.bookPictures": ["Books with pictures can't be shared yet, only text.", "Explore's Yours and sharing a book (books.js): under a text of yours with pictures, and the page's words if one is opened."],
+## public/js/i18n/en/explore.js
+  "explore.yours.bookPending": ["Waiting for an admin to look", "Explore's Yours (books.js yourBooks): a shared book from a source Lexicommons doesn't know yet. A few words."],
+## public/js/i18n/en/explore.js
+  "explore.yours.bookDeclined": ["Not opened by an admin", "Explore's Yours (books.js yourBooks): a shared book an admin said no to. A few words."],
+## public/js/i18n/en/explore.js
+  "explore.yours.bookHidden": ["Hidden after a report", "Explore's Yours (books.js yourBooks): a shared book hidden while a report is looked at. A few words."],
+## public/js/i18n/en/explore.js
+  "explore.yours.bookRemoved": ["Taken down", "Explore's Yours (books.js yourBooks): a shared book taken down after a report. Two words."],
+## public/js/i18n/en/explore.js
+  "explore.yours.bookWithdrawn": ["Taken out", "Explore's Yours (books.js yourBooks): a shared book you withdrew. Two words."],
+## public/js/i18n/en/explore.js
+  "explore.yours.bookDown": ["Taken out, then taken down after a report", "Explore's Yours (books.js yourBooks): a book you withdrew that a report then took down for whoever had it."],
+## public/js/i18n/en/explore.js
+  "explore.shareBook.title": ["Share a book", "Sharing a book of yours in Explore (books.js renderShareBook): the page's title. A few words."],
+## public/js/i18n/en/explore.js
+  "explore.shareBook.sub": ["Anyone learning its language can add it to their library and read it.", "Sharing a book (books.js renderShareBook): the line under the title."],
+## public/js/i18n/en/explore.js
+  "explore.shareBook.name": ["Its name in Explore", "Sharing a book (books.js renderShareBook): the label over its title's field. A few words."],
+## public/js/i18n/en/explore.js
+  "explore.shareBook.free": ["Is it free to share?", "Sharing a book (books.js renderShareBook): the first question, over the three answers (public domain, an open license, neither). A few words."],
+## public/js/i18n/en/explore.js
+  "explore.shareBook.pd": ["It's in the public domain", "Sharing a book (books.js renderShareBook): the first answer to Is it free to share?"],
+## public/js/i18n/en/explore.js
+  "explore.shareBook.pdSub": ["Its copyright has ended in both the US and the EU. For most books, that's 70 years after the author died.", "Sharing a book (books.js renderShareBook): the line under It's in the public domain."],
+## public/js/i18n/en/explore.js
+  "explore.shareBook.open": ["It has an open license", "Sharing a book (books.js renderShareBook): the second answer to Is it free to share?"],
+## public/js/i18n/en/explore.js
+  "explore.shareBook.openSub": ["CC BY-SA, CC BY or CC0, with whom to credit", "Sharing a book (books.js renderShareBook): the line under It has an open license. Keep the licenses' names as they are."],
+## public/js/i18n/en/explore.js
+  "explore.shareBook.neither": ["Neither, or I'm not sure", "Sharing a book (books.js renderShareBook): the third answer to Is it free to share?"],
+## public/js/i18n/en/explore.js
+  "explore.shareBook.neitherSaid": ["Then it can't go in Explore. It stays in your library, to read as before.", "Sharing a book (books.js renderShareBook): said under the answers once Neither is chosen (Share can't be pressed then)."],
+## public/js/i18n/en/explore.js
+  "explore.shareBook.which": ["Which license", "Sharing a book (books.js renderShareBook): the row choosing the license, under It has an open license. Two words."],
+## public/js/i18n/en/explore.js
+  "explore.shareBook.credit": ["Whom it credits", "Sharing a book (books.js renderShareBook): the label over the credit's field, under the license. A few words."],
+## public/js/i18n/en/explore.js
+  "explore.shareBook.creditHint": ["As the license asks: its author, and where it's published", "Sharing a book (books.js renderShareBook): the credit field's placeholder. Fits a field about 300 px wide."],
+## public/js/i18n/en/explore.js
+  "explore.shareBook.where": ["Where it came from", "Sharing a book (books.js renderShareBook): the heading over the link field. A few words."],
+## public/js/i18n/en/explore.js
+  "explore.shareBook.whereNote": ["A link anyone can open to check it. Books from {libraries} go into Explore at once. From anywhere else, an admin looks first.", "Sharing a book (books.js renderShareBook): the note under Where it came from. {libraries}: the open libraries Lexicommons knows, as a list (their names stay as they are)."],
+## public/js/i18n/en/explore.js
+  "explore.shareBook.aboutHint": ["What it's like to read, and who it's for (optional)", "Sharing a book (books.js renderShareBook): the placeholder in What it's about."],
+## public/js/i18n/en/explore.js
+  "explore.shareBook.topicsNote": ["People find books by topic too. Pick up to three.", "Sharing a book (books.js renderShareBook): the note under the topics heading (the pack form's heading, Which shelves it goes on)."],
+## public/js/i18n/en/explore.js
+  "explore.shareBook.badLink": ["That link doesn't open a page. Paste the whole address, as it shows in the browser.", "Sharing a book (books.js renderShareBook): said by Share when Where it came from isn't a web address."],
+## public/js/i18n/en/explore.js
+  "explore.shareBook.twin": ["Someone has shared this same text in Explore already.", "Sharing a book (books.js refusalOf): said by Share when the text is already in Explore, followed by a link to its page (Open its page)."],
+## public/js/i18n/en/explore.js
+  "explore.shareBook.onShelf": ["This text is on Lexicommons' own shelf already: it's in Read for everyone.", "Sharing a book (books.js refusalOf): said by Share when the text is one of the books Lexicommons has on Read's shelf."],
+## public/js/i18n/en/explore.js
+  "explore.shareBook.twinWaiting": ["Someone has shared this same text already, and it's being looked at.", "Sharing a book (books.js renderShareBook): said by Share when the same text is in Explore but its page isn't open to you (waiting for an admin, or hidden)."],
+## public/js/i18n/en/explore.js
+  "explore.shareBook.layers": ["What goes with it", "Sharing a book (books.js renderShareBook): the heading over its woven layers on this device, each a switch. A few words."],
+## public/js/i18n/en/explore.js
+  "explore.shareBook.layer": ["Its {language} weave", "Sharing a book (books.js renderShareBook): a woven layer's switch. {language}: the language woven in."],
+## public/js/i18n/en/explore.js
+  "explore.shareBook.layerSub": ["Shared as your work, under CC BY-SA 4.0", "Sharing a book (books.js renderShareBook): the line under a woven layer's switch. Keep the license's name as it is."],
+## public/js/i18n/en/explore.js
+  "explore.shareBook.go": ["Share", "Sharing a book (books.js renderShareBook): the main button. One word."],
+## public/js/i18n/en/explore.js
+  "explore.shareBook.sayRights": ["Say whether it's free to share first.", "Sharing a book (books.js renderShareBook): said by Share when no answer to Is it free to share? is chosen."],
+## public/js/i18n/en/explore.js
+  "explore.shareBook.sayCredit": ["Say whom the license credits.", "Sharing a book (books.js renderShareBook): said by Share when an open license has no credit."],
+## public/js/i18n/en/explore.js
+  "explore.shareBook.sayLink": ["Add the link it came from.", "Sharing a book (books.js renderShareBook): said by Share when Where it came from is empty."],
+## public/js/i18n/en/explore.js
+  "explore.shareBook.failed": ["It couldn't be shared. Try again in a moment.", "Sharing a book (books.js renderShareBook): said by Share when the server gave no reason."],
+## public/js/i18n/en/explore.js
+  "explore.shareBook.notYours": ["This text isn't in your library.", "Sharing a book (books.js renderShareBook): the page's words when its text isn't a text of yours on this device."],
+## public/js/i18n/en/explore.js
+  "explore.shareBook.already": ["It's in Explore already.", "Sharing a book (books.js renderShareBook): the line under its title when it's shared already."],
+## public/js/i18n/en/explore.js
+  "explore.shareBook.openPage": ["Open its page", "Sharing a book (books.js renderShareBook): the button to its page in Explore when it's shared already. A few words."],

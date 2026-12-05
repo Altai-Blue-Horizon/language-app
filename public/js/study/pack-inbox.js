@@ -17,7 +17,7 @@
 // back into view, the network returns or an AI connects, and never while hidden; a check that finds nothing is one 204. It says it's here again at least every 6 hours.
 // It remembers (localStorage "lx.pack-inbox.v1", per account) this device's id, the copies it last sent (by their
 // content), copies the account refused, and the packs a change named that aren't here ({ id, name }).
-// The same round takes the texts your AI adds to your reading library (read/text-inbox.js), so there's one poll.
+// (The same round took the texts your AI adds to your reading library: read/text-inbox.js, parked with the reader in parked/reader.)
 // Recordings your AI made for a pack (a change of kind "audio": what it set, merged into what the pack has) are taken
 // only once every clip the change carries is here: each fetched from where the change serves it while it's on its way,
 // kept by its bytes (clips.js); one it can't get yet leaves the change for the next round. A clip from before that this
@@ -35,7 +35,6 @@ import { checkAudio, fitAudio, mergeAudio } from "./pack-audio.js";
 import { fetchClip } from "./clips.js";
 import { allPacks, changesOf, claimPack, deletePack, isPackOn, keepChange, keptChange, loadPacks, onPacksChange, packsBatch, savePack, setPacksAccount, setRelayAsk, setRelayLatest, yourPack, yourPacks } from "./packs.js";
 import { deviceLabel } from "../lx/look-sync.js";
-import { startTexts, takeText, textsHere } from "../read/text-inbox.js";
 import { fetchRetrying, jittered, onReconnect } from "../lx/retry.js";
 
 const KEY = "lx.pack-inbox.v1";
@@ -129,7 +128,7 @@ const packsHere = () =>
 
 let registered = { key: "", at: 0 };
 async function register() {
-  const body = { device: state.device, label: deviceLabel(), packs: packsHere(), texts: await textsHere().catch(() => []) };
+  const body = { device: state.device, label: deviceLabel(), packs: packsHere() };
   const key = JSON.stringify(body);
   if (key === registered.key && Date.now() - registered.at < SAY_HERE_EVERY) return;
   const response = await send("PUT", "/api/packs/device", body, { idempotent: true });
@@ -380,16 +379,15 @@ async function round() {
   const response = await call(`/api/packs/inbox?device=${encodeURIComponent(state.device)}`);
   if (response.status === 204) return 0;
   if (!response.ok) throw new Error(`inbox: ${await errorOf(response)}`);
-  const { changes, texts = [] } = await response.json();
+  const { changes } = await response.json();
   // What another tab of this device did is in storage: read it before changing anything.
   await loadPacks();
   // A round's changes told once (packs.js packsBatch): an AI's four packs and a deck made a whole view each, one after another.
   await packsBatch(async () => {
     for (const relayed of changes) await take(relayed);
   });
-  for (const relayed of texts) await takeText(relayed, { device: state.device, send, notify });
   await register();
-  return changes.length + texts.length;
+  return changes.length;
 }
 
 // One round at a time on this device: across its tabs where the browser can lock, within this tab always.
@@ -580,7 +578,6 @@ export function startPackInbox({ account: id, notify: show, aiConnected, onAiCha
   });
   keep();
   if (show) notify = show;
-  startTexts({ account: id, check: checkPackInbox });
   let lastInput = Date.now();
   let timer = null;
   const schedule = () => {

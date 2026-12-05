@@ -2,14 +2,13 @@
 //   #settings                        the menu
 //   #settings/account                name, ways to sign in (passkeys, Google, GitHub), sign out
 //   #settings/appearance[/<page>]    animations, the theme (built-in or yours), text and layout; then the theme in
-//                                    use's colors · css · images · ai; themes (yours, import, recent looks) and
+//                                    use's colors · css · images; themes (yours, import, recent looks) and
 //                                    themes/<id> (one of yours); flags (every flag's theme). (#settings/appearance/customize, the old single page,
 //                                    opens the menu; #settings/appearance/share opens themes.)
 //   #settings/study[/<way>]          practice, the quick session, remembering, the games and each one's own settings, resetting them
 //                                    (#settings/study/say, Say it's page before 6 Nov, opens Speaking)
 //   #settings/voice                  Sound and speech: voices, speaking (Say it's options too), sound effects, saying the words you tap
 //   #settings/downloads              what's downloaded on this device, each with its size and Remove (settings-downloads.js)
-//   #settings/translate              the full translator on this device, a language at a time (no longer linked: Downloads has it)
 //   #settings/study/packs/<id>       a pack's page (settings-packs.js); the list is Study's (#study/packs), and its old address opens it
 //   #settings/streak                 your streak, how it counts, and pausing it (settings-streak.js), from Home's streak
 //   #settings/install[/<id>]         Add to Home Screen: this device's steps, or any device's (settings-install.js), from About
@@ -26,15 +25,11 @@ import { SIGN_IN_WAYS } from "../lx/brands.js";
 import * as theme from "../lx/theme.js";
 import { anyTokenEditor, colourEditor, cssEditor, flagPicker, imageEditor, importTheme, partsReference, recentLooks, sectionImageEditor, statusLine, themeDetails, themeList, themePicker, typeAndShapeEditor } from "../lx/appearance.js";
 import { lookToast } from "./look-watch.js";
-import { getSyncStatus, onSyncStatus, sourceLabel, syncNow } from "../lx/look-sync.js";
 import { ITEMS, contentLanguage } from "../study/content.js";
 import { placementOn } from "../study/path-place.js";
 import { clearPlacement, courseHere, undoPlacement } from "../study/placement.js";
 import { allEvidence, clearedProgress, clearProgress, UNDO_CLEAR_DAYS, undoClear } from "../study/progress.js";
 import { clearPacks, packsOff, yourPacks } from "../study/packs.js";
-import { clearPractices, listPractices } from "../practice/store.js";
-import { bringBackTexts, clearReading, deleteTextsEverywhere, readingExport, TEXTS_BACK_DAYS, textsToBringBack } from "../read/store.js";
-import { clearRemovedTexts } from "../read/text-inbox.js";
 import { bankExport, clearBanks } from "../read/bank.js";
 import { streakExport, streakNow } from "../study/done.js";
 import { streakSettings } from "./settings-streak.js";
@@ -45,10 +40,8 @@ import { LENGTHS, WAYS, getStudySettings, resetStudySettings, setStudySetting } 
 import { cardItem } from "../study/session.js";
 import { targetOf } from "../study/new-words.js";
 import { currentVoiceName } from "../study/voice.js";
-import { aiConnected, setThirdTab, thirdTab } from "./layout.js";
 import { engineName, speakingSettings, voicesSettings } from "./settings-voice.js";
 import { setSoundEffects } from "../lx/sound.js";
-import { translateSettings } from "./settings-translate.js";
 import { t } from "../lx/i18n.js";
 import { themeLabel } from "../lx/theme-names.js";
 import { replaceRoute } from "./route.js";
@@ -61,8 +54,6 @@ import { learnerView, mayShare, sharingOpen } from "./sharing.js";
 import { learning, learningFromName, learningName } from "../study/learning.js";
 import * as sync from "/js/sync.js";
 import { api, del, forgetMe, post, whoAmI } from "./api.js";
-import { forgetKeys } from "../ai/own-key.js";
-import { askAnywhereOn, setAskAnywhere } from "../ai/ask.js";
 import { openWelcome } from "./welcome.js";
 import { readSample, sampleOn } from "../study/sample-mode.js";
 import { newVersionReady, onNewVersionReady, reloadIntoNewVersion, runningVersion } from "./new-version.js";
@@ -435,8 +426,6 @@ function account(page, ctx, params = {}) {
         title: "Sign out",
         trailing: el("span"),
         onclick: async () => {
-          // A key of your own for the in-app AI goes with you (ai/own-key.js): it's never left on a device you've signed out of.
-          await forgetKeys().catch(() => {});
           await post("/api/auth/logout");
           // Signed out: an offline start no longer starts as you (api.js whoAmI).
           forgetMe();
@@ -478,7 +467,7 @@ function flagsPage(page) {
   return { title: t("settings.appearance.flagsTitle"), back: toAppearance, dispose: () => picker.dispose() };
 }
 
-// Density, cards, the reader and the third tab: what few people change.
+// Density and cards: what few people change. (The reader's and the AI's choices are parked: parked/reader, parked/ai.)
 function layoutPage(page) {
   const s = theme.getSettings();
   const choice = (name, sub) => ui.choiceRow({ title: theme.PRESETS[name].label, sub, options: theme.PRESETS[name].options, value: s.presets[name], onchange: (value) => theme.setPreset(name, value) });
@@ -487,25 +476,6 @@ function layoutPage(page) {
     ui.group(null, [
       choice("density"),
       choice("card"),
-      choice("reader", "How long texts open"),
-      // A choice only once an AI is connected: with none, What you know has the tab (layout.js).
-      ...(aiConnected()
-        ? [
-            ui.switchRow({
-              title: "AI in the tab bar",
-              sub: "Otherwise it's a row on Home",
-              checked: thirdTab() === "ai",
-              onchange: (on) => setThirdTab(on ? "ai" : "none"),
-            }),
-            ui.switchRow({
-              icon: "chat",
-              title: "Ask from anywhere",
-              sub: "A … beside an answer, a word or an idea, to ask your AI about it",
-              checked: askAnywhereOn(),
-              onchange: (on) => setAskAnywhere(on),
-            }),
-          ]
-        : []),
     ]),
   );
   return { title: "Layout", back: toAppearance };
@@ -645,51 +615,6 @@ function sectionImages(page, id) {
   const editor = sectionImageEditor({ say: status.say, section: id });
   page.replaceChildren(ui.pageTitle(editor.title), ...safeNote(), status, editor.node);
   return { title: editor.title, back: { href: "#settings/appearance/images", label: "Images" }, dispose: editor.dispose };
-}
-
-const ask = () => [
-  "Make my Lexicommons look like Delft pottery: white, cobalt blue, and a tile pattern behind everything.",
-  `Give the study cards rounder corners, and use a serif for the ${learningName()} sentence.`,
-  `Make moved words stand out more on the ${learningName()}-order line, without relying on color.`,
-  "Use this photo as my background and pick colors that go with it.",
-];
-
-function askAi(page) {
-  const state = el("ul", { part: "list" });
-  const renderState = async () => {
-    const sync = getSyncStatus();
-    let look = null;
-    try {
-      look = sync.ok ? await api("/api/look") : null;
-    } catch {}
-    state.replaceChildren(
-      ui.listRow({
-        icon: sync.ok ? "check" : "cross",
-        title: sync.ok ? "This device is in step" : "Not in step right now",
-        sub: sync.ok
-          ? look?.rev
-            ? `Revision ${look.rev}, last changed by ${look.source === "device" ? "a device" : sourceLabel(look.source)}, ${when(look.updatedAt)}`
-            : "No changes yet: your look is the theme as it comes"
-          : `${sync.error ?? "No connection"}. It tries again every few seconds.`,
-      }),
-    );
-  };
-  renderState();
-  const stop = onSyncStatus(() => renderState());
-  syncNow();
-  const prompt = (text) => el("li", { class: "lx-row-item" }, el("div", { part: "list-row" }, el("span", { class: "lx-row-text" }, el("span", { class: "lx-row-title" }, text)), copyButton(() => text)));
-  page.replaceChildren(
-    ui.pageTitle("Ask your AI", "Your connected AI can read your look and change it: colors, fonts, shapes, CSS and images. Changes show up here within seconds, with Undo."),
-    labelled("Things to ask", el("ul", { part: "list" }, ask().map(prompt))),
-    labelled(
-      "In Claude Code",
-      el("div", { class: "lx-inline-form" }, el("code", { class: "lx-code" }, "/mcp__lexicommons__restyle"), copyButton(() => "/mcp__lexicommons__restyle")),
-      el("p", { part: "group-note" }, "The restyle prompt: it asks for what you want, then reads how theming works and your current look before changing it. Any app connected to Lexicommons can do the same from a plain request."),
-    ),
-    labelled("Your look on your account", state, el("p", { part: "group-note" }, "Your themes, and which one is in use, are kept with your account so your AI can see them and every device you use follows. Ask for a new look and your AI makes it a new theme, so the ones you have stay as they are. Text size, density and animations stay on each device.")),
-    ui.group(null, [ui.listRow({ icon: "plug", title: "Connect your AI", sub: "Claude, Codex, or any app that speaks MCP", href: "#ai/connect" })]),
-  );
-  return { title: "Ask your AI", back: toEdit, dispose: stop };
 }
 
 // ---------- Study ----------
@@ -1063,7 +988,7 @@ function syncPage(page) {
   page.replaceChildren(
     ui.pageTitle(
       "Sync across devices",
-      sync.syncTargets().some((t) => t.id === sync.ACCOUNT_STORE) ? "Your progress, your packs and your texts are kept with your account, the same on every device you sign in on." : "Your progress stays on this device.",
+      sync.syncTargets().some((t) => t.id === sync.ACCOUNT_STORE) ? "Your progress and your packs are kept with your account, the same on every device you sign in on." : "Your progress stays on this device.",
     ),
     msg,
     el("section", { class: "lx-group" }, state, el("ul", { part: "list" }, ui.listRow({ title: "What's kept there", opens: "sheet", onclick: whatsKept }))),
@@ -1173,19 +1098,6 @@ function clearProgressRows(page, msg) {
 }
 
 function data(page) {
-  let deleteTexts = null;
-  const practicesRow = twoStepRow({
-    title: "Delete practices with your AI on this device",
-    confirm: "Press again to delete them",
-    action: async () => {
-      await clearPractices();
-      msg.say("Practices on this device deleted", "right");
-    },
-  });
-  practicesRow.hidden = true;
-  listPractices()
-    .then((list) => (practicesRow.hidden = !list.length))
-    .catch(() => {});
   const msg = message();
   const exportAll = async () => {
     try {
@@ -1201,10 +1113,6 @@ function data(page) {
           // The packs your AI made, and which packs (yours or built-in) you've turned off.
           packs: yourPacks().map(({ pack, addedAt, changedAt, by }) => ({ ...pack, addedAt: new Date(addedAt).toISOString(), changedAt: new Date(changedAt).toISOString(), by })),
           packsOff: packsOff(),
-          practices: await listPractices(),
-          // Your texts' titles, where you are in each and your highlights (the texts themselves stay out: they can be whole
-          // books).
-          texts: await readingExport(),
           // The words you've said you know, as you read (per language).
           wordBank: bankExport(),
           // The things you finished each day and your pauses: what your streak counts.
@@ -1226,7 +1134,7 @@ function data(page) {
       ui.listRow({ title: "Download everything", trailing: el("span"), onclick: exportAll }),
       wordsRow(
         "What's in the download",
-        `Your account, your ways to sign in${aiConnected() ? " and tokens (no secrets)" : ""}, sessions, ${aiConnected() ? "connected apps, what your AI sent, " : ""}and from this device your appearance, study settings, study progress, your packs, ${aiConnected() ? "practices with your AI, " : ""}your texts' titles, where you are in each, and your highlights and notes.`,
+        "Your account, your ways to sign in, sessions, and from this device your appearance, study settings, study progress and your packs.",
       ),
     ]),
     // The deletes, each saying what it takes: no heading over them (the 6 Nov audit).
@@ -1237,46 +1145,13 @@ function data(page) {
         "ul",
         { part: "list" },
         ...clearProgressRows(page, msg),
-        // Your texts go to your other devices (read/store.js, the texts kind): deleting them is everywhere, with a week to bring them back.
-        (deleteTexts = twoStepRow({
-          title: "Delete your texts everywhere",
-          sub: `Everything in Read on every device you're signed in on, your place in each, your highlights and notes. For ${TEXTS_BACK_DAYS} days you can bring them back here.`,
-          confirm: "Press again to delete them everywhere",
-          action: async () => {
-            const n = await deleteTextsEverywhere();
-            await clearRemovedTexts();
-            // A toast, as Bring back's: the page is drawn again at once, with the row that brings them back.
-            lookToast("right", n ? `${n === 1 ? "Your text" : "Your texts"} deleted everywhere` : "There were no texts to delete");
-            data(page);
-          },
-        })),
-        // Only with some to delete (they come from an AI, connected now or once).
-        practicesRow,
       ),
       ...(sync.syncTargets().length
-        ? [el("p", { part: "group-note" }, `${sync.syncTargets().some((t) => t.id === sync.ACCOUNT_STORE) ? "Your study progress, your packs and your texts are kept with your account." : "Your study progress, your packs and your texts stay on this device."}`)]
+        ? [el("p", { part: "group-note" }, `${sync.syncTargets().some((t) => t.id === sync.ACCOUNT_STORE) ? "Your study progress and your packs are kept with your account." : "Your study progress and your packs stay on this device."}`)]
         : []),
     ),
 
   );
-  // Texts deleted everywhere from here, for their week: one row to bring them all back (on every device).
-  textsToBringBack().then((kept) => {
-    if (!kept.length || !deleteTexts?.isConnected) return;
-    deleteTexts.after(
-      ui.listRow({
-        title: "Bring back deleted texts",
-        sub: `${kept.length === 1 ? "1 text" : `${kept.length} texts`}; you can bring them back until ${day(Math.min(...kept.map((t) => t.until)))}`,
-        trailing: ui.button("Bring back", {
-          size: "sm",
-          onclick: async () => {
-            const n = await bringBackTexts();
-            lookToast("right", `${n === 1 ? "1 text" : `${n} texts`} brought back`);
-            data(page);
-          },
-        }),
-      }),
-    );
-  });
   return { title: "Your data" };
 }
 
@@ -1291,17 +1166,11 @@ async function forgetDerived() {
  */
 export async function clearThisDevice() {
   await clearProgress();
-  await clearPractices();
   await clearPacks();
-  // Translate's index kept on this device holds your packs' sentences.
-  await import("../translate/translate.js").then((m) => m.forgetTranslateIndex()).catch(() => {});
-  await clearReading();
-  await clearRemovedTexts();
   clearBanks();
   resetStudySettings();
   await theme.resetLook().catch(() => {});
   await theme.clearHistory();
-  await forgetKeys().catch(() => {});
   // Last, so nothing above brings them back: what was worked out from the progress and the packs, and kept.
   await forgetDerived();
   for (const key of Object.keys(localStorage)) if (key.startsWith("lx.") || key.startsWith("lc_")) localStorage.removeItem(key);
@@ -1480,7 +1349,6 @@ export function renderSettings(page, rest, ctx, params = {}) {
     if (sub === "share") history.replaceState(history.state, "", "#settings/appearance/themes");
     view = themesPage(page);
   }
-  else if (section === "appearance" && sub === "ai") view = askAi(page);
   else if (section === "appearance" && sub === "flags") view = flagsPage(page);
   else if (section === "appearance") {
     // The old single page's address opens the menu that replaced it.
@@ -1488,7 +1356,6 @@ export function renderSettings(page, rest, ctx, params = {}) {
     view = appearance(page);
   }
   else if (section === "voice") view = voiceMenu(page);
-  else if (section === "translate") view = translateSettings(page);
   else if (section === "study" && sub === "games") view = gamesMenu(page);
   else if (section === "study" && (sub === "practice" || sub === "day")) view = practiceSettings(page, toStudy);
   else if (section === "study" && sub === "quick") view = quickSettings(page, toStudy);
