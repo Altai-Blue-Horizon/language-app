@@ -15,7 +15,7 @@ import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { registerHooks } from "node:module";
 import { join } from "node:path";
-import { APP, workerEnv } from "./fixtures/worker-env.mjs";
+import { clearsAccount } from "./fixtures/clears-account.mjs";
 
 // Each device is its own copy of the app's modules: an import from a module loaded as ?device=x is ?device=x too.
 registerHooks({
@@ -34,12 +34,11 @@ globalThis.BroadcastChannel = undefined;
 const stored = new Map();
 globalThis.localStorage = { getItem: (k) => stored.get(k) ?? null, setItem: (k, v) => stored.set(k, String(v)), removeItem: (k) => stored.delete(k) };
 
-// The account's side of clears (src/progress-clears.ts) on the real migrations in Node's SQLite, answering the app's
-// fetches as /api/progress/clears would; down: no connection.
-const { env, sqlite } = workerEnv();
-const clearsApi = await import(join(APP, "src/progress-clears.ts"));
+// The account's side of clears (its rules: scripts/fixtures/clears-account.mjs), answering the app's fetches as
+// /api/progress/clears would; down: no connection.
+const clearsApi = clearsAccount();
 const USER = "user-sync";
-sqlite.prepare("INSERT INTO users (id, name, created_at) VALUES (?, ?, ?)").run(USER, "Sync test", Date.now());
+const APP = new URL("..", import.meta.url).pathname;
 const account = { down: false, stale: null };
 // What the server answers at other addresses (a change's clips): path → { status, bytes }.
 const served = new Map();
@@ -55,9 +54,9 @@ globalThis.fetch = async (url, init = {}) => {
     return json(200, stale);
   }
   try {
-    if (path === "/api/progress/clears") return json(200, init.method === "POST" ? await clearsApi.addClear(env, USER, JSON.parse(init.body)) : await clearsApi.listClears(env, USER));
+    if (path === "/api/progress/clears") return json(200, init.method === "POST" ? await clearsApi.addClear(USER, JSON.parse(init.body)) : await clearsApi.listClears(USER));
     const undo = /^\/api\/progress\/clears\/([^/]+)\/undo$/.exec(path);
-    if (undo && init.method === "POST") return json(200, await clearsApi.undoClear(env, USER, undo[1]));
+    if (undo && init.method === "POST") return json(200, await clearsApi.undoClear(USER, undo[1]));
   } catch (error) {
     return json(400, { error: error.message });
   }
@@ -884,12 +883,12 @@ await test("progress: a later clear keeps what it covers for its own 7 days; a l
   answer(G, C1 + DAY, "w:twee");
   // Day 6: another device clears everywhere; G hears of it only from the account, on day 8, when the first clear's 7
   // days are up and the second's aren't: what both cover is the second's now, so nothing goes.
-  await at$(C1 + 6 * DAY, () => clearsApi.addClear(env, USER, { id: "6666666666666666", before: C1 + 6 * DAY }));
+  await at$(C1 + 6 * DAY, () => clearsApi.addClear(USER, { id: "6666666666666666", before: C1 + 6 * DAY }));
   await at$(C1 + 8 * DAY, () => G.progress.refreshClears());
   const [second] = at$(C1 + 8 * DAY, () => G.progress.clearedProgress());
   eq(second?.rows, 2, "both answers kept, under the later clear");
   // A slow answer from the account, from before an Undo, arrives after it: the Undo stands.
-  const listed = await clearsApi.listClears(env, USER);
+  const listed = await clearsApi.listClears(USER);
   await at$(C1 + 8 * DAY, () => G.progress.undoClear(second.id));
   eq(G.progress.allEvidence().map((r) => r.concept), ["w:twee"], "the second clear undone (the first still covers its own)");
   account.stale = listed;
@@ -907,12 +906,12 @@ await test("progress: kept rows go only once the account says the clear is final
   // Just past Undo's 7 days (an Undo sent a moment ago may still be landing): nothing goes yet.
   await at$(C + 7 * DAY + 60_000, () => H.progress.refreshClears());
   eq(H.progress.clearedProgress(C + 1000)[0]?.rows, 1, "still kept");
-  await at$(C + 7 * DAY + 60_000, () => clearsApi.undoClear(env, USER, batch.id)).then(
+  await at$(C + 7 * DAY + 60_000, () => clearsApi.undoClear(USER, batch.id)).then(
     () => ok(false, "an Undo past its days was taken"),
     (error) => ok(/7 days/.test(error.message), error.message),
   );
   // Undo's days are judged when the account writes it, not only when it reads.
-  const listed = (await clearsApi.listClears(env, USER)).find((c) => c.id === batch.id);
+  const listed = (await clearsApi.listClears(USER)).find((c) => c.id === batch.id);
   eq([listed.undone, listed.final], [false, false], "in force, not yet final");
   await at$(C + 7 * DAY + 60_000, () => H.progress.undoClear(batch.id)).catch(() => {});
   await at$(C + 8 * DAY, () => H.progress.refreshClears());
@@ -1379,90 +1378,7 @@ await test("pack inbox: its next round isn't scheduled once the page is gone (no
   }
 });
 
-await test("pack inbox: a missing pack doesn't delete another device's valid account copy", async () => {
-  const relay = await import(join(APP, "src/packs.ts"));
-  const { env, sqlite, row } = workerEnv();
-  const user = "user-inbox";
-  const [a, b] = ["device-inbox-a", "device-inbox-b"];
-  sqlite.prepare("INSERT INTO users (id, name, created_at) VALUES (?, ?, ?)").run(user, "Inbox", Date.now());
-  for (const id of [a, b]) await relay.putDevice(env, user, id, id, []);
-  await relay.putCopy(env, user, a, NL.id, { through: 0, pack: NL });
-  const edited = await relay.editPack(env, user, "oauth:Test", { pack_id: NL.id, name: "Renamed" });
-  ok(edited.ok, JSON.stringify(edited));
-  const [change] = await relay.inbox(env, user, a);
-  const A = await device("inbox-a");
-  await A.packs.loadPacks();
-  A.packs.setPacksAccount(user);
-  // A applied the change and sent its copy before B, which has never had this pack, opens its inbox.
-  ok((await A.packs.savePack({ ...NL, name: "Renamed" }, { by: "test", change: change.id, through: change.seq, account: user, applied: change.id })).ok, "applied on A");
-  await relay.putCopy(env, user, a, NL.id, { through: change.seq, pack: A.packs.yourPack(NL.id).pack });
-  await relay.report(env, user, a, change.id, { state: "applied" });
-  const copy = row("SELECT pack, through FROM pack_copies WHERE user_id = ? AND pack_id = ?", user, NL.id);
-  const real = { fetch, document: globalThis.document, addEventListener: globalThis.addEventListener, setTimeout: globalThis.setTimeout, clearTimeout: globalThis.clearTimeout };
-  const saved = stored.get("lx.pack-inbox.v1");
-  // Only the browser's device label is stood in; the inbox and the relay run their own code.
-  const label = registerHooks({
-    load(url, context, next) {
-      if (url === moduleOf("lx/look-sync.js", "inbox-b")) return { format: "module", source: 'export const deviceLabel = () => "B, browser";', shortCircuit: true };
-      return next(url, context);
-    },
-  });
-  try {
-    stored.set("lx.pack-inbox.v1", JSON.stringify({ accounts: { [user]: { device: b } } }));
-    globalThis.document = { hidden: true, addEventListener() {} };
-    globalThis.addEventListener = () => {};
-    // No timer of B's inbox may outlive the test: a pack change sets one for its next round, which would run against
-    // a later test's stand-in server and report there (the grammar test's "no refusal was reported" failed that way).
-    globalThis.setTimeout = () => 0;
-    globalThis.clearTimeout = () => {};
-    globalThis.fetch = async (url, init = {}) => {
-      const path = new URL(url, "https://local.invalid");
-      const body = init.body ? JSON.parse(init.body) : {};
-      let answer;
-      if (path.pathname === "/api/packs/device") answer = await relay.putDevice(env, user, body.device, body.label, body.packs, body.texts);
-      else if (path.pathname === "/api/packs/inbox") answer = { changes: await relay.inbox(env, user, path.searchParams.get("device")) };
-      else if (path.pathname === `/api/packs/copies/${NL.id}` && init.method === "DELETE") answer = await relay.deleteCopy(env, user, path.searchParams.get("device"), NL.id, Number(path.searchParams.get("through")));
-      else if (path.pathname === `/api/packs/changes/${change.id}/report`) answer = await relay.report(env, user, body.device, change.id, body);
-      else throw new Error(`unexpected request: ${init.method ?? "GET"} ${url}`);
-      return Response.json(answer);
-    };
-    const inbox = await import(moduleOf("study/pack-inbox.js", "inbox-b"));
-    inbox.startPackInbox({ account: user });
-    await inbox.checkPackInbox();
-    ok(inbox.packInboxStatus().ok, JSON.stringify(inbox.packInboxStatus()));
-    eq(inbox.missingPacks().map((p) => p.id), [NL.id], "missing on B");
-    eq(row("SELECT state FROM pack_deliveries WHERE change_seq = ? AND device_id = ?", change.seq, b).state, "missing", "B reported missing");
-    eq(row("SELECT body FROM pack_changes WHERE id = ?", change.id).body, null, "the completed change's content is gone");
-    eq(row("SELECT pack, through FROM pack_copies WHERE user_id = ? AND pack_id = ?", user, NL.id), copy, "A's account copy survives B's missing report");
-    ok((await relay.editPack(env, user, "oauth:Test", { pack_id: NL.id, name: "Renamed again" })).ok, "a later AI edit still has its base");
-  } finally {
-    label.deregister();
-    for (const [key, value] of Object.entries(real)) {
-      if (value === undefined) delete globalThis[key];
-      else globalThis[key] = value;
-    }
-    if (saved === undefined) stored.delete("lx.pack-inbox.v1");
-    else stored.set("lx.pack-inbox.v1", saved);
-  }
-});
 
-await test("the account's clears: the limit holds for clears sent at once, and a clear sent again is the one recorded", async () => {
-  const OTHER = "user-clears";
-  sqlite.prepare("INSERT INTO users (id, name, created_at) VALUES (?, ?, ?)").run(OTHER, "Clears", Date.now());
-  const insert = sqlite.prepare("INSERT INTO progress_clears (user_id, id, before_at, at, undone) VALUES (?, ?, ?, ?, 0)");
-  for (let i = 0; i < clearsApi.CLEAR_LIMITS.perAccount - 1; i++) insert.run(OTHER, i.toString(16).padStart(16, "0"), 1000, 1000);
-  const ids = ["aaaaaaaaaaaaaaa1", "aaaaaaaaaaaaaaa2"];
-  const results = await Promise.allSettled(ids.map((id) => clearsApi.addClear(env, OTHER, { id, before: Date.now() })));
-  const n = sqlite.prepare("SELECT COUNT(*) AS n FROM progress_clears WHERE user_id = ?").get(OTHER).n;
-  eq(n, clearsApi.CLEAR_LIMITS.perAccount, "no more than the limit");
-  eq(results.filter((r) => r.status === "fulfilled").length, 1, "one of the two recorded");
-  const recorded = results.find((r) => r.status === "fulfilled").value;
-  eq(await clearsApi.addClear(env, OTHER, { id: recorded.id, before: 1 }), recorded, "sent again at the limit: the one recorded");
-  await clearsApi.addClear(env, OTHER, { id: "bbbbbbbbbbbbbbbb", before: Date.now() + 2 * DAY }).then(
-    () => ok(false, "a clear two days ahead was kept"),
-    (error) => ok(/no later than a day/.test(error.message), error.message),
-  );
-});
 
 await test("packs: a delete beats a copy of the same change from a device whose clock ran ahead", async () => {
   const [QA, QB] = [await device("qa"), await device("qb")];

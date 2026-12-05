@@ -3,16 +3,17 @@
 // grows); the check's every refusal, and the rule between revisions (the next number, every id kept, retire instead of
 // remove); versions named by content, the library's key, the catalog's entry and its rules, a restore never taking a
 // grammar back; installing only ever moving forward, and what's checked against it (a pack's pattern the newer
-// revision adds, a retired one warned about, an id like "constructor" never a pattern); then the Worker's side
-// (src/grammar.ts, R2 in memory): a pack checked against the library's revision once the catalog names it, a file that
-// doesn't pass left out; a grammar's and its longer file's readings for their own words' forms (9 Nov 2026). Runs in Node:
+// revision adds, a retired one warned about, an id like "constructor" never a pattern); a grammar's and its longer file's
+// readings for their own words' forms (9 Nov 2026). The Worker's side (src/grammar.ts) is parked with Lexicommons' server:
+// parked/server/scripts/test-grammar.mjs. Runs in Node:
 // `node scripts/test-grammar.mjs` (exit 0 = pass).
 
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
-import { APP, workerEnv } from "./fixtures/worker-env.mjs";
+import { dirname } from "node:path";
+import { fileURLToPath } from "node:url";
 
-const { env, sqlite } = workerEnv();
+const APP = join(dirname(fileURLToPath(import.meta.url)), "..");
 const grammarJs = await import(join(APP, "public/js/lang/grammar.js"));
 const {
   GRAMMAR_FORMAT,
@@ -36,11 +37,8 @@ const {
 } = grammarJs;
 const { LANGUAGES } = await import(join(APP, "public/js/lang/index.js"));
 const { checkPack, buildView } = await import(join(APP, "public/js/study/pack-format.js"));
-const { authoringItem } = await import(join(APP, "public/js/study/pack-authoring.js"));
 const { catalogueProblems, emptyCatalogue } = await import(join(APP, "public/js/read/catalogue.js"));
 const { BUILT_IN } = await import(join(APP, "public/js/packs/index.js"));
-const { grammarReady } = await import(join(APP, "src/grammar.ts"));
-const { checkItems } = await import(join(APP, "src/packs.ts"));
 
 const FROZEN = JSON.parse(readFileSync(join(APP, "scripts/fixtures/pattern-ids.json"), "utf8"));
 
@@ -279,61 +277,6 @@ await test('an id like "constructor" is never a pattern of the language (the cat
   ok(!result.pack && result.errors.some((e) => e.message.includes('"constructor" isn\'t in the language\'s catalog')), JSON.stringify(result.errors));
   const own = checkPack({ ...packUsing("constructor"), patterns: { constructor: { name: "Own", about: "A pack's own.", after: [] } } });
   ok(own.pack && own.pack.patterns.constructor?.name === "Own", JSON.stringify([own.errors, own.warnings]));
-});
-
-// ---------- the Worker's side ----------
-
-const OWNER = "user-grammar";
-sqlite.prepare("INSERT INTO users (id, name, created_at) VALUES (?, ?, ?)").run(OWNER, "Grammar", Date.now());
-const aiItem = (pattern) => ({ ...authoringItem(starter.items[1], "nl"), id: undefined, patterns: [pattern] });
-
-await test("the server checks against the library's revision once the catalog names it, and keeps it for good", async () => {
-  resetGrammar("nl");
-  const g = checkGrammar(dutch2()).grammar;
-  const v = await grammarVersion(g);
-  const first = await checkItems(env, OWNER, { language: "nl", items: [aiItem("test-added")] });
-  ok(!first.ok && JSON.stringify(first.errors).includes("test-added"), JSON.stringify(first));
-  await env.LIBRARY.put(grammarKey("nl", v), grammarText(g));
-  await env.LIBRARY.put("catalogue.json", JSON.stringify(withGrammarEntry(emptyCatalogue(), "nl", grammarEntry(g, v))));
-  const second = await checkItems(env, OWNER, { language: "nl", items: [aiItem("test-added")] });
-  ok(second.ok, JSON.stringify(second));
-  eq(grammarNow("nl").revision, 2);
-  // A catalog restored to before it: the grammar here stays (packs checked since may use it).
-  await env.LIBRARY.put("catalogue.json", JSON.stringify(emptyCatalogue()));
-  await grammarReady(env, "nl");
-  eq(grammarNow("nl").revision, 2);
-  resetGrammar("nl");
-});
-
-await test("a grammar file that doesn't pass, or isn't what the catalog says, is left out: the one installed stays", async () => {
-  resetGrammar("nl");
-  // Its own content (a grammar fetched once is kept by its version: files are never changed), at its own key.
-  const own = dutch2();
-  own.patterns.v2.name = "Verb second (a file left out)";
-  const g = checkGrammar(own).grammar;
-  const v = await grammarVersion(g);
-  const warned = [];
-  const warn = console.warn;
-  console.warn = (line) => warned.push(String(line));
-  try {
-    const cases = [
-      ["missing", null],
-      ["not a grammar", "{ nope"],
-      ["another content", grammarText({ ...g, patterns: { ...g.patterns, v2: { ...g.patterns.v2, name: "Changed" } } })],
-      ["an id taken away", grammarText({ ...g, patterns: Object.fromEntries(Object.entries(g.patterns).filter(([id]) => id !== "niet")) })],
-    ];
-    for (const [what, text] of cases) {
-      env.LIBRARY.objects.delete(grammarKey("nl", v));
-      if (text !== null) await env.LIBRARY.put(grammarKey("nl", v), text);
-      await env.LIBRARY.put("catalogue.json", JSON.stringify(withGrammarEntry(emptyCatalogue(), "nl", grammarEntry(g, v))));
-      await grammarReady(env, "nl");
-      ok(grammarNow("nl").revision === 1, `${what}: installed`);
-    }
-  } finally {
-    console.warn = warn;
-  }
-  ok(warned.length === 4 && warned.every((w) => w.includes("grammar_not_installed")), warned.join("\n"));
-  resetGrammar("nl");
 });
 
 const moreOf = (grammar, concepts) => ({ format: "lexicommons-grammar-more", version: 1, language: grammar.language, concepts });

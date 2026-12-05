@@ -23,7 +23,7 @@ Lexicommons features that the app doesn't use yet. Each one is kept here with it
 | 20 | Cloud storage (Google Drive, Dropbox, OneDrive) | `cloud-storage/` | No plan: progress goes with the account | 4 Dec 2026 |
 | 21 | Admin feature flags and "see as learner" | `admin-tools/` | With our server | 4 Dec 2026 |
 | 22 | The other ~115 languages' course files | stay in place, not published | One language at a time, when Rafael wants it | moved to step 5 (Rafael, 4 Dec 2026) |
-| 23 | Lexicommons' old server (`src/`) | – | Model for our server in step 4 | not yet |
+| 23 | Lexicommons' old server (`src/`) | `server/` | Model for our server in step 4 | 4 Dec 2026 |
 
 ## 20 – Cloud storage
 
@@ -54,3 +54,16 @@ Whisper, speech recognition that runs on the device (`public/js/speech/whisper.j
 ## 22 – The other languages (moved to step 5)
 
 The other languages' packs, notes, grammar and picture-word lists are tied together (`library/pictures` word lists per language, `library/catalogue-seed.json`, one grammar index for all languages) and about 15 tests use single packs of them (Thai, Cantonese, Japanese, Russian, Spanish, German, French and others). Parking them now would mean cutting those indexes and adapting the tests, so Rafael decided (4 Dec 2026) to do it in step 5 instead: our own catalogue, the list of courses our server offers, will hold Italian and Kazakh only, so the language picker shows only those two. Until then the files stay where they are, unseen by learners, and the tests keep using them.
+
+## 23 – Lexicommons' old server
+
+The Cloudflare Worker that was Lexicommons' backend: `src/` (TypeScript), its 31 database migrations, `wrangler.jsonc` and `tsconfig.json`, its local tooling (`scripts/local.mjs` and the seed scripts, the sign-in stand-ins, the VAPID and billing helpers, the fixtures `worker-env.mjs`, `local-r2.mjs`, `overload-server.mjs`, `anki-decks.mjs`) and its tests: 52 files in `server/scripts/`. It is the model for our own backend (the `abh-learn` plugin, step 4): its tests are the checklist of behaviour to keep (accounts, sessions, limits, account sync, clears, error and bug reports, ...).
+
+Split, not moved whole (the app's half stays in `scripts/`, the server's half is here under the same name): `test-errors` (cleaning stays; storing, counting and alerts here), `test-grammar` (the server's check against the library's revision here), `test-sync` (the pack relay's missing-copy case and the clears limit here; the app's clearing tests now run against `scripts/fixtures/clears-account.mjs`, the account's clears rules in plain JavaScript, which our backend must keep), `test-install` (the check against the server's routes here; the app now checks that progress is kept with the account), `test-shape-marks` (the pack guide's examples here), `test-refusal-words` (the check of every code the server sends here; the sign-in pages' rule stays). `test-i18n` no longer reads the server's pages; their wording (`core.notFound.*`, `core.computer.*`) went with them.
+
+Notes for bringing parts back:
+
+- Paths: the parked code still points where it was (`../public/js/...` from `src/`), so run it from a copy put back at the repository's root.
+- `src/startup-images.ts` moved to `scripts/startup-images.ts`, since the app's icon build uses it; `src/pages.ts` still imports it from its old place.
+- `package.json`: its commands for the server (`local`, `dev`, `deploy`, `typecheck`, `db:migrate`) are gone; its packages for the server (hono, wrangler, the MCP and OAuth libraries) stay listed until a fresh `package-lock.json` can be made (it needs the npm registry, which Claude's workspace can't reach): step 4, when our own build is set up.
+- The browser checks (`scripts/*-check.mjs`) still start this server; they are reviewed in step 5 (see `docs/decisions.md`).

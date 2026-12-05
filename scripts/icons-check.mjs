@@ -5,7 +5,7 @@
 //   maskable safe zone (a circle of 40% radius); apple-touch-icon is 180 and opaque;
 // - the tab icons are 16 and 32 px, /favicon.ico exists; the notification badge is white wherever it shows (Android
 //   keeps only its alpha) with clear around it;
-// - each launch image in src/startup-images.ts exists at its pixel size, both installable pages carry exactly its
+// - each launch image in scripts/startup-images.ts exists at its pixel size, both installable pages carry exactly its
 //   tags, and both of src/pages.ts's layouts write them;
 // - the service worker's precached /icons/ files exist.
 // Exit 0 = pass.
@@ -18,7 +18,7 @@ import { inflateSync } from "node:zlib";
 
 const APP = resolve(process.argv[2] || join(dirname(fileURLToPath(import.meta.url)), ".."));
 const PUBLIC = join(APP, "public");
-const { startupImages, startupLinks } = await import(join(APP, "src", "startup-images.ts"));
+const { startupImages, startupLinks } = await import(join(APP, "scripts", "startup-images.ts"));
 const problems = [];
 const ok = [];
 const fail = (m) => problems.push(m);
@@ -138,7 +138,7 @@ for (const s of images) {
 const block = startupLinks();
 for (const page of ["index.html", "app/index.html"]) {
   const text = readFileSync(join(PUBLIC, page), "utf8");
-  if (!text.includes(block)) fail(`public/${page}: its launch-image tags aren't src/startup-images.ts's (run scripts/build-icons.mjs)`);
+  if (!text.includes(block)) fail(`public/${page}: its launch-image tags aren't scripts/startup-images.ts's (run scripts/build-icons.mjs)`);
   const n = (text.match(/apple-touch-startup-image/g) || []).length;
   if (n !== images.length * 2) fail(`public/${page}: ${n} launch-image tags, ${images.length} images (each has two: exact, then iOS 27's)`);
 }
@@ -159,7 +159,7 @@ const matches = (media, env) =>
     return { "device-width": env.w === n, "device-height": env.h === n, "min-device-height": env.h >= n, "max-device-height": env.h <= n, "-webkit-device-pixel-ratio": env.dpr === n }[feature] ?? fail(`launch-image query feature ${feature}`);
   });
 const taken = (list, env) => [...new Set(list.filter((t) => matches(t.media, env)).map((t) => t.href))];
-const { STARTUP_DEVICES } = await import(join(APP, "src", "startup-images.ts"));
+const { STARTUP_DEVICES } = await import(join(APP, "scripts", "startup-images.ts"));
 let devices = 0;
 let windows = 0;
 for (const d of STARTUP_DEVICES) {

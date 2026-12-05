@@ -1,4 +1,3 @@
-import { readFileSync } from "node:fs";
 // Add to Home Screen (shell/install-guide.js), case by case: which device and browser a real user agent is (iPhone and
 // iPad Safari before and after iOS 26, an iPad asking for desktop pages, Chrome, Firefox and Edge on iPhone, apps'
 // own browsers, Android's browsers and its WebView, Mac Safari, Chrome, Edge and Firefox on a computer), an installed
@@ -112,15 +111,12 @@ test("where progress is kept (shell/keep-rules.js), on a site whose account keep
   eq(keepWords(null), null);
 });
 
-test("the keep-here lines go the day the account keeps its own copy of your progress (a route under /api/account/sync)", () => {
-  const server = readFileSync(new URL("../src/app.ts", import.meta.url), "utf8");
-  const kept = /["'`]\/api\/account\/sync/.test(server);
-  const says = keepKind(detect({ ua: UA.iphoneSafari26 })) !== null;
-  ok(!(kept && says), "the server keeps an account's progress now (/api/account/sync), and keep-rules.js still tells learners their progress stays in the browser: set KEPT_WITH_ACCOUNT and take the notes out");
-  // The control: the same rule on a server that has the route, with the notes as they are today.
-  ok(/["'`]\/api\/account\/sync/.test(`app.get("/api/account/sync/list", …)`) && keepKind(detect({ ua: UA.iphoneSafari26 }), { kept: false }) === "ios-browser", "control: the route's shape is found, and with no copy kept the notes say something");
-  ok(kept === KEPT_WITH_ACCOUNT, `the switch (${KEPT_WITH_ACCOUNT}) and the server (${kept ? "keeps" : "doesn't keep"} an account's progress) disagree`);
-  return kept ? "kept with the account: nothing said" : "not kept with the account yet: the notes stand";
+
+test("the account keeps its own copy of your progress (our backend's sync, phase 0), so no keep-here line is said", () => {
+  ok(KEPT_WITH_ACCOUNT === true, "keep-rules.js says progress stays in the browser, but our backend keeps the account's copy (/api/account/sync): set KEPT_WITH_ACCOUNT");
+  eq(keepKind(detect({ ua: UA.iphoneSafari26 })), null, "with the account's copy, an iPhone's browser hears nothing");
+  // The control: with no copy kept, the same browser is told to add the app first.
+  eq(keepKind(detect({ ua: UA.iphoneSafari26 }), { kept: false }), "ios-browser", "control: without the account's copy the note is said");
 });
 
 test("Android: Chrome, Samsung Internet, Firefox; Edge and others get the general steps", () => {

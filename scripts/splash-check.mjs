@@ -485,7 +485,7 @@ await stage("an app that never draws: the first frame steps aside at 12 s, fadin
 
 await stage("the first paint is the launch image for this screen (1170 × 2532), in the page below its status bar", async () => {
   // The splash's runner held back, so the first paint (static markup) stays on screen to be photographed (before 6 s).
-  // The page is what's below the status bar (47 px on this phone, src/startup-images.ts): the two must match there.
+  // The page is what's below the status bar (47 px on this phone, scripts/startup-images.ts): the two must match there.
   const STATUS_BAR = 47;
   await page.setViewportSize({ width: 390, height: 844 - STATUS_BAR });
   const release = await holdRunner();

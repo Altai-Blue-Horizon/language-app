@@ -1,8 +1,8 @@
 // What the sign-in pages say when the server refuses (public/js/refusal-words.js, used by login.js and login-recover.js): the server's words, never
 // its code. On an iOS 26.4 Simulator the sign-up showed "cross_site" (app.ts sends that code in `error` with its words in `message`); a 500's
-// internal_error would have shown bare too. Each refusal shape the server sends, every bare code it can send (read out of src/), the rule from before
+// internal_error would have shown bare too. Each refusal shape the server sends, the rule from before
 // as the plant, and both pages taking their words from it. Exit 0 = pass.
-import { readdirSync, readFileSync } from "node:fs";
+import { readFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ROOT = new URL("..", import.meta.url).pathname;
@@ -46,16 +46,6 @@ test("each refusal's words, never its code", () => {
   return `${CASES.length} shapes`;
 });
 
-test("every bare code the server sends in `error` reads as words", () => {
-  const codes = new Set();
-  for (const name of readdirSync(join(ROOT, "src")).filter((n) => n.endsWith(".ts"))) {
-    for (const m of readFileSync(join(ROOT, "src", name), "utf8").matchAll(/error: "([a-z0-9_]+)"/g)) codes.add(m[1]);
-  }
-  ok(codes.size > 5, `only ${codes.size} codes found in src/: the scan broke`);
-  const shown = [...codes].filter((code) => refusalWords({ error: code }) === code);
-  ok(!shown.length, `shown bare: ${shown.join(", ")}`);
-  return `${codes.size} codes`;
-});
 
 test("both sign-in pages take their words from it, and build none from a body's error", () => {
   for (const page of ["login.js", "login-recover.js"]) {

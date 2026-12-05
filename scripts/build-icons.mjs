@@ -9,7 +9,7 @@ import { execFileSync } from "node:child_process";
 import { mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { startupImages, startupLinks } from "../src/startup-images.ts";
+import { startupImages, startupLinks } from "./startup-images.ts";
 
 const APP = join(dirname(fileURLToPath(import.meta.url)), "..");
 const icons = join(APP, "public", "icons");
@@ -49,7 +49,7 @@ for (const s of startupImages()) {
 }
 
 // The tags, between the markers in each page that can be added to the Home Screen.
-const START = "<!-- launch images: written by scripts/build-icons.mjs from src/startup-images.ts -->";
+const START = "<!-- launch images: written by scripts/build-icons.mjs from scripts/startup-images.ts -->";
 const END = "<!-- /launch images -->";
 for (const page of ["public/index.html", "public/app/index.html"]) {
   const path = join(APP, page);
