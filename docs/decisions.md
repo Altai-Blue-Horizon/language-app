@@ -2,6 +2,10 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 4 Dec 2026 – Other languages: in step 5, with our own catalogue (Rafael)
+
+Item 22 of the parking list moves to step 5. The language picker will show only Italian and Kazakh, because our catalogue (the courses our server offers) will list only those; the other languages' files stay in place until then (details: `parked/README.md`).
+
 ## 4 Dec 2026 – Whisper stays in place, inactive (Rafael)
 
 Item 18 of the parking list: Whisper is not moved to `parked/`. It is woven into the speech module, which stays, and it switches itself off without its model files, which our hosting doesn't have. Decided again in phase 3 (see `parked/README.md`).

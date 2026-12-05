@@ -22,7 +22,7 @@ Lexicommons features that the app doesn't use yet. Each one is kept here with it
 | 19 | Pricing page | `pricing/` | As "Support us", later | 4 Dec 2026 |
 | 20 | Cloud storage (Google Drive, Dropbox, OneDrive) | `cloud-storage/` | No plan: progress goes with the account | 4 Dec 2026 |
 | 21 | Admin feature flags and "see as learner" | `admin-tools/` | With our server | 4 Dec 2026 |
-| 22 | The other ~115 languages' course files | – | One language at a time, when Rafael wants it | not yet |
+| 22 | The other ~115 languages' course files | stay in place, not published | One language at a time, when Rafael wants it | moved to step 5 (Rafael, 4 Dec 2026) |
 | 23 | Lexicommons' old server (`src/`) | – | Model for our server in step 4 | not yet |
 
 ## 20 – Cloud storage
@@ -50,3 +50,7 @@ Notifications on the phone (study reminders, the streak at risk), sent by the se
 ## 18 – Whisper (not parked)
 
 Whisper, speech recognition that runs on the device (`public/js/speech/whisper.js`, `whisper-worker.js`, `models.js`, `store.js`, and the libraries in `public/vendor/transformers/` and `public/vendor/ort/`), is woven into the speech module that stays. Parking it would mean rebuilding that module, so Rafael chose (4 Dec 2026) to leave it in place. It is inactive on its own: it needs its model files on the server (`store.siteHasModels`), which our hosting doesn't have, so the app never offers it and uses the phone's own recognizer. It is parked or switched on in phase 3, when speech recognition for Kazakh is tested.
+
+## 22 – The other languages (moved to step 5)
+
+The other languages' packs, notes, grammar and picture-word lists are tied together (`library/pictures` word lists per language, `library/catalogue-seed.json`, one grammar index for all languages) and about 15 tests use single packs of them (Thai, Cantonese, Japanese, Russian, Spanish, German, French and others). Parking them now would mean cutting those indexes and adapting the tests, so Rafael decided (4 Dec 2026) to do it in step 5 instead: our own catalogue, the list of courses our server offers, will hold Italian and Kazakh only, so the language picker shows only those two. Until then the files stay where they are, unseen by learners, and the tests keep using them.
