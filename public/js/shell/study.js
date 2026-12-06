@@ -12,7 +12,6 @@ import { GAMES, MORE_LESSONS, lessonFinished, lessonsSkippedBy, markLessonsDone,
 import { coverOfPack } from "../study/pack-format.js";
 import { loadPictures, pictureNode } from "../study/pictures.js";
 import { t } from "../lx/i18n.js";
-import { mayShare } from "./sharing.js";
 import { deckLine, deckOverview, decksHere, scriptFirst } from "../study/deck.js";
 import { quickPlay } from "../study/quick-play.js";
 import { focusNames } from "../study/concepts-sheet.js";
@@ -20,7 +19,6 @@ import { focusNow, onFocusChange } from "../study/concept-focus.js";
 import { articled, meaningOfThing } from "../study/lesson.js";
 import { pathLessons } from "../study/path.js";
 import { pathPageTake } from "../study/path-page.js";
-import { starterNote } from "../study/starter-note.js";
 import { pathStrip, studyDoor } from "../study/doors.js";
 import { symbol } from "../lx/symbols.js";
 import { onVoicesChange } from "../study/voice.js";
@@ -294,16 +292,13 @@ function moreLessonsPage(page) {
       "div",
       { class: "lx-more-lessons" },
       ui.character({ state: "present", size: 72, hidden: true }),
-      // With sharing off (for launch) nobody adds lessons for now: no promise of what comes next, only where to carry on.
-      ui.pageTitle(atEnd ? `You've done every ${name} lesson here` : `More ${name} lessons`, mayShare() ? "What comes next is up to the people learning it." : "Explore has packs to carry on with."),
+      // Nobody adds lessons here (sharing and requests are parked with the community, parked/community): only where to carry on.
+      ui.pageTitle(atEnd ? `You've done every ${name} lesson here` : `More ${name} lessons`, "Explore has packs to carry on with."),
     ),
     el(
       "ul",
       { part: "list", class: "lx-study-rows" },
-      !mayShare() ? null : quiet("hint-q", { title: "Ask for more", sub: `What you'd like to learn next in ${name}`, href: `#explore/requests?lang=${encodeURIComponent(lang)}&ask=lessons` }),
-      // With sharing off (for launch), Explore holds Lexicommons' own packs: finding them, not what people shared.
-      quiet("globe-q", { title: mayShare() ? "See what people have shared" : "Find packs in Explore", href: `#explore?lang=${encodeURIComponent(lang)}` }),
-      mayShare() ? quiet("share-q", { title: "Share what you've made", href: "#explore/yours" }) : null,
+      quiet("globe-q", { title: "Find packs in Explore", href: `#explore?lang=${encodeURIComponent(lang)}` }),
       // The words the list has left, as lessons worked out one after another, for anyone who'd rather carry on.
       // A pack written for its words carries on with them, under its name.
       lesson?.id.startsWith("words/") ? quiet("words-q", lesson.wordsFrom ? { title: `Carry on with ${lesson.wordsFrom}`, sub: "Its own words, most common first", href: "#study/session/lesson" } : { title: "Carry on with more words", sub: "Made from the word list", href: "#study/session/lesson" }) : null,

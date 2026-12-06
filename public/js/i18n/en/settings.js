@@ -46,8 +46,6 @@ export default {
   "settings.language.growNotReady": ["Needs the app in {language}, which isn't ready yet.", "Settings → Language: the line under Grow when the app hasn't been translated into the language being learned (no switch then). One line."],
   "settings.language.appSheet": ["App language", "Settings → Language: the title of the sheet listing the languages the app's words can come in. A few words."],
   "settings.language.appSheetNote": ["More languages come as the app is translated.", "Settings → Language, App language's sheet: a small note under the list. One line."],
-  "settings.admin.share": ["Share", "Settings → Admin, with the learner view off and sharing closed to learners: the row to Explore's Share page. One word."],
-  "settings.admin.ask": ["Ask for it", "Settings → Admin, with the learner view off and sharing closed to learners: the row to the request board. A few words."],
   "settings.report.title": ["Report a bug", "Settings: the row that opens the page for telling us something went wrong, that page's title, and the link to it at the foot of the sign-in pages. A few words."],
   "settings.report.signedOutLead": ["Can't sign in, or something else isn't working? Tell us what happened.", "Report a bug from the sign-in pages (for someone who isn't signed in): the line under the page's title. One or two short sentences."],
   "settings.report.what": ["What happened?", "Report a bug: the label over the box where the person writes what went wrong. A short question."],

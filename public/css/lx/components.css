@@ -2325,7 +2325,6 @@
   [data-part="request-kind"]:active { background: var(--fill-active); }
 
   /* A request: its state is an icon and words; the colors only follow them. */
-  .lx-requests { display: flex; flex-direction: column; gap: var(--space-2); margin: 0; padding: 0; list-style: none; }
   [data-part="request-row"] { display: flex; align-items: center; gap: var(--space-2); padding-right: var(--space-2); border: 1px solid var(--hair); border-radius: var(--radius-16); background: var(--well); }
   [data-part="request-row"] .lx-request-main { display: grid; flex: 1; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: var(--space-3); min-width: 0; padding: var(--space-3) var(--space-3) var(--space-3) var(--space-4); color: var(--ink-1); text-decoration: none; }
   [data-part="request-row"] .lx-request-text { display: flex; flex-direction: column; gap: 2px; min-width: 0; }

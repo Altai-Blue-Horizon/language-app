@@ -18,7 +18,6 @@ import { articled, meaningOfThing } from "./lesson.js";
 import { pathLayout, stopSize } from "./path-layout.js";
 import { symbol, SYMBOL_NAMES } from "../lx/symbols.js";
 import { stopArt, STOP_THEMES } from "../lx/stop-art.js";
-import { starterNote } from "./starter-note.js";
 import { play } from "../lx/sound.js";
 import { standOn } from "../character/stand.js";
 import { onChange as onThemeChange } from "../lx/theme.js";
@@ -161,50 +160,39 @@ export function pathPageTake(page, { upTo = 40, moreLessons, open = null } = {})
     const headers = new Map();
     const headerOf = (group) => {
       if (headers.has(group.id)) return headers.get(group.id);
-      const note = starterNote({ id: group.id, title: group.title });
       const head = el(
         "header",
         { class: "lx-pu-head" },
         el("span", { class: "lx-pu-kicker" }, `Unit ${(headers.size + 1).toLocaleString()}`),
         el("h2", { class: "lx-pu-title", "aria-label": group.title }, group.title),
       );
-      headers.set(group.id, { head, note });
+      headers.set(group.id, { head });
       return headers.get(group.id);
     };
     const probe = el("div", { class: "lx-path-probe" });
     probe.style.width = `${width}px`;
     page.append(probe);
     const heights = new Map();
-    // Its name, and under it the starter's line when it has one: each measured at the width it'll have.
+    // Its name, measured at the width it'll have. (Under a starter's, a line asked to tell us what's off: parked with the community,
+    // parked/community/public/js/study/starter-note.js.)
     const headerHeight = (group) => {
-      if (heights.has(group.id)) return heights.get(group.id).total;
-      const { head, note } = headerOf(group);
+      if (heights.has(group.id)) return heights.get(group.id);
+      const { head } = headerOf(group);
       probe.replaceChildren(head);
-      const h = head.offsetHeight;
-      let noteH = 0;
-      if (note) {
-        probe.replaceChildren(note);
-        noteH = note.offsetHeight;
-      }
-      const total = h + (note ? 10 + noteH : 0);
-      heights.set(group.id, { head: h, total });
-      return total;
+      heights.set(group.id, head.offsetHeight);
+      return heights.get(group.id);
     };
     const layout = pathLayout(lessons, width, { labelSize, headerHeight });
     probe.remove();
 
     const stopsById = new Map();
     const sections = layout.units.map((unit) => {
-      const { head, note } = headers.get(unit.id) ?? headerOf(unit);
+      const { head } = headers.get(unit.id) ?? headerOf(unit);
       head.style.top = `${unit.headerTop - unit.top}px`;
       // Its own ground, blending in from the unit before it over a band at its top: painted once, nothing written as you scroll.
       const inner = el("section", { class: "lx-pu", "data-hue": String((unit.n - 1) % 3), "data-from": String(((unit.n > 1 ? unit.n - 1 : unit.n) - 1) % 3) }, head);
       inner.style.top = `${unit.top}px`;
       inner.style.height = `${unit.bottom - unit.top}px`;
-      if (note) {
-        note.style.top = `${unit.headerTop - unit.top + heights.get(unit.id).head + 10}px`;
-        inner.append(note);
-      }
       const nodes = unit.stops.map((stop) => stopNode(unit, stop, S, { onOpen: (node) => pressOpen(node), onStart: (lesson) => startLesson(lesson) }));
       for (const node of nodes) {
         inner.append(...node.parts);
@@ -227,7 +215,7 @@ export function pathPageTake(page, { upTo = 40, moreLessons, open = null } = {})
       ? null
       : more
       ? el("button", { class: "lx-path-more", type: "button", onclick: () => ((shown += upTo), draw({ keep: true })) }, "Show more")
-      : el("ul", { part: "list", class: "lx-path-foot" }, ui.listRow({ icon: "chat", title: "Want more lessons?", sub: "Ask for them, or share what you've made", href: `${moreLessons}?from=path` }));
+      : el("ul", { part: "list", class: "lx-path-foot" }, ui.listRow({ icon: "chat", title: "Want more lessons?", href: `${moreLessons}?from=path` }));
     const backToGap = !here && gap ? el("button", { class: "lx-path-more", type: "button", onclick: () => openOn(gap.id) }, "Go back to what you skipped") : null;
     const path = el("div", { class: "lx-path" }, sections.map((s) => s.inner));
     path.style.height = `${layout.height}px`;
@@ -777,7 +765,6 @@ function wordsSheet(shown) {
   if (!lesson) return;
   const lang = contentLanguage();
   const layer = ui.sheetLayer({ label: `${lesson.title}: its words` });
-  const note = starterNote(lesson.unit, lesson);
   layer.lxBody.append(
     el(
       "div",
@@ -789,7 +776,6 @@ function wordsSheet(shown) {
         lesson.things.map((thing) => ui.listRow({ title: el("span", { lang }, thing.article && !thing.formOnly ? articled(thing.article, thing.text) : thing.text), sub: meaningOfThing(thing) })),
       ),
       ...(lesson.concept ? [el("p", { class: "lx-muted" }, lesson.concept.line)] : []),
-      ...(note ? [note] : []),
     ),
   );
   document.body.append(layer);

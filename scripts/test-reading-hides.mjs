@@ -257,9 +257,9 @@ await test("a rule's own words (its name, short line, why, explanation, contrast
   return [...cases.map(([text, own]) => runs(text, own)), ...quoteCases.map(([text, own]) => shown(words.ruleQuotes(words.readingsOfRuleText(text, own))))].join(" · ");
 });
 
-// No file under public/js decides a reading by knows(): Study's steps and choices and Explore's previews all read readingHides. (The reader did
-// too: its check is parked with it, parked/reader/scripts/test-reading-hides-reader.txt.)
-const SCREENS = ["public/js/study/session.js", "public/js/study/content.js", "public/js/explore/explore.js"];
+// No file under public/js decides a reading by knows(): Study's steps and choices read readingHides. (The reader and Explore's previews did
+// too: parked with them, parked/reader/scripts/test-reading-hides-reader.txt and parked/community/scripts-cuts.txt.)
+const SCREENS = ["public/js/study/session.js", "public/js/study/content.js"];
 // knows() for anything but a reading, each with its reason.
 const OTHER_USES = { "public/js/read/bank.js": "studied: the words weaving counts as yours (knownSet), not a reading" };
 const files = (dir) => readdirSync(dir).flatMap((name) => (statSync(join(dir, name)).isDirectory() ? files(join(dir, name)) : name.endsWith(".js") ? [join(dir, name)] : []));

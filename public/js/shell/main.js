@@ -39,7 +39,6 @@ import { renderTodo, TODO_TABS } from "./todo.js";
 import { renderToday } from "../know/today.js";
 import { renderKnow } from "../know/page.js";
 import { renderExplore } from "../explore/explore.js";
-import { setExploreAccount } from "../explore/home-data.js";
 import { copyOf, followSwipeBack, picture, slide as slidePage } from "./page-slide.js";
 import { sampleAtStart } from "../study/sample-mode.js";
 import { SAMPLE_PRESETS } from "../study/sample-learner.js";
@@ -1173,8 +1172,6 @@ async function start() {
   const tintaFirst = Promise.race([tintaComing.catch(() => {}), new Promise((resolve) => setTimeout(resolve, TINTA_WAIT))]);
   const [me] = await Promise.all([whoAmI(), loadProgress(), loadPacks(), loadClips(), loadWordIndex(), loadPlanKept(), listFirst, tintaFirst]);
   state.me = me;
-  // Explore's home as last seen is this account's own (explore/home-data.js).
-  setExploreAccount(me.user.id);
   // Public packs (the starter first) from the open library, in the background: studying starts on what this device has.
   // On a first run, once it's known which language: a device learning Spanish has no use for Dutch's word bands (welcome.js).
   if (!needsWelcome()) syncLibraryPacks();

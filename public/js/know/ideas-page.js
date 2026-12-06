@@ -9,7 +9,6 @@ import { learning } from "../study/learning.js";
 import { LANGUAGES } from "../lang/index.js";
 import { ITEMS, sentence as itemSentence, sentenceUnits } from "../study/content.js";
 import { conceptSheet } from "../study/after-answer.js";
-import { suggestWay } from "../explore/suggest-way.js";
 import { ideaCards, ideasNotes, ideasNotesRead } from "./cards-more.js";
 
 /** A language's ideas in the order to learn them: each after the first idea it builds on (`after`), the rest as they come. */
@@ -48,7 +47,7 @@ function stillToCome(lang, met) {
       const unit = `p:${id}`;
       const open = () => {
         const item = ITEMS.find((it) => sentenceUnits(it).includes(unit)) ?? null;
-        conceptSheet(unit, { item: item ?? undefined, sentence: item ? itemSentence(item) : undefined, extra: suggestWay(unit) });
+        conceptSheet(unit, { item: item ?? undefined, sentence: item ? itemSentence(item) : undefined });
       };
       return ui.listRow({ title: patterns[id].name, sub: firstSentence(patterns[id].about) || undefined, onclick: open, opens: "sheet" });
     });

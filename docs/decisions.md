@@ -2,6 +2,10 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 6 Dec 2026 – Explore keeps the grammar and Add your own pack; the community is parked (Rafael)
+
+Item 16: everything in Explore that needs Lexicommons' community server is parked (`parked/community`). Explore stays as a tab with two rows, the grammar and Add your own pack (Rafael chose this plain version over one with a "more packs soon" note). The grammar's pages now read the grammar that ships with the app, with no suggestions. Reason: the grammar book and Add your own pack work without a server, and keeping them in Explore changes no other screen; our library's packs come to Explore in step 5.
+
 ## 5 Dec 2026 – The reader, Translate and the AI parked together; the theming list is version 4
 
 Items 14, 17 and 12 were parked in one step (Rafael approved doing them together), because their code is woven through the same files: one wiring patch for the three (`parked/wiring-ai-reader-translator.patch`). The 57 parts only they built left the theming list (`lx/parts.js`), so `THEMING_SURFACE_VERSION` went from 3 to 4, as that file's rule asks; nobody has a look of their own yet, so nothing breaks. The word bank (`read/bank.js`) and the text tools (`read/book-format.js`) stay, since the rest of the app uses them. `sync.js ACCOUNT_KINDS` keeps the reader's kinds until our backend (step 4) decides which kinds it accepts.

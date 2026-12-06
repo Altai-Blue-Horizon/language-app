@@ -16,7 +16,7 @@ Lexicommons features that the app doesn't use yet. Each one is kept here with it
 | 13 | Push reminders | `reminders/` | Phase 4, on our server | 4 Dec 2026 |
 | 14 | Book reader and library: books, woven texts, highlights | `reader/` | Phase 6 (stories) | 5 Dec 2026 |
 | 15 | Anki import | `anki/` | Phase 6 (own word lists) | 4 Dec 2026 |
-| 16 | Community and Explore | – | Not in the strategy; decided later | not yet |
+| 16 | Community and Explore | `community/` | Not in the strategy; decided later | 6 Dec 2026 |
 | 17 | On-device translator | `translator/` | Not in the strategy; decided later | 5 Dec 2026 |
 | 18 | Whisper (speech recognition on the device) | stays in place, inactive | When a Kazakh recognizer is tested (phase 3) | not parked (Rafael, 4 Dec 2026) |
 | 19 | Pricing page | `pricing/` | As "Support us", later | 4 Dec 2026 |
@@ -97,4 +97,16 @@ Home's Translate and its full on-device translator (`public/js/translate/`, `ven
 ### 12 – The AI (`ai/`)
 
 The AI tab, connecting an AI, requests, your own key, the in-app AI, Practice (`public/js/ai/`, `public/js/practice/`, `shell/layout.js`, `app/key/`, `practice.css`, the design pages), the "…" ask menus (`ask-menus.js`), Home's AI card (`home-cards-ai.js`), Settings' AI parts (`settings-ai.js`: Layout's switches, Ask your AI, deleting practices), "With your AI" on Add your own pack and "Made by your AI" in Explore → Yours. Tests in `scripts/`: practice, inapp-ai, requests, and the AI halves of own-patterns, placement, activity-names, retry and sample-learner. It needs a server (Lexicommons' was parked, item 23): it comes back with ours.
+
+## 16 – The community (`community/`)
+
+Everything in Explore that came from Lexicommons' community server (its server is parked too, item 23), parked on 6 Dec 2026 with Rafael's choice of the plain Explore (option A):
+
+- `public/js/explore/explore.js` as it was: Explore's home (topics, search, the starter pick, shelves, other learners), a pack's page (Add, Like, Copy, Report, versions, corrections), topics, browsing, sharing a pack, the sharing terms, Yours and counter-notices, following packs. Also `home-data.js`, `requests.js` (the request board), `terms.js`, `suggest-way.js` (Knowledge's "Suggest a better explanation"), `shell/sharing.js` (who may publish) and `study/starter-note.js` (the starter lessons' "Tell us" line, which opened a pack's page).
+- `public/js/explore/grammar.js` as it was: the shared grammar from the server, with suggestions, likes and reports.
+- `wiring.patch`: every change to the app's other files and the tests in this step; `wording-removed.txt`: the 123 English wording lines only these pages used; `scripts-cuts.txt`: the two tests' lines.
+
+What stays and what a learner sees: Explore's home is two rows, the language's grammar (when this device has one) and Add your own pack; the old addresses of the parked pages open it. The grammar's pages are new, small and read the grammar that ships with the app (`explore/grammar.js`, `explore/explore.js`); they keep the old pages' order, words and pattern page but have no suggestions. Study's "More lessons" page keeps what it showed with sharing off ("Find packs in Explore"); its row on the path lost its line "Ask for them, or share what you've made"; Settings' name sheet says "Only you see it, on your account."; Admin no longer has Share and Ask for it. Our library's packs come to Explore in step 5.
+
+Left in place on purpose: `study/packs.js` still fetches a followed pack's fixes from the community (`/api/community/items/<id>/fixes`) and `study/pack-inbox.js` still has `sharedFromHere`: both are the account's pack relay, decided with our backend (step 4). Knowledge's idea sheet keeps its `extra` option (a caller's own row at its foot), now unused. The browser checks of these pages (`community-check`, `explore-*-check`, `grammar-suggest-check`, `requests-check`, `sharing-check`) are reviewed with the others in step 5.
 

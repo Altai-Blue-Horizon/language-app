@@ -69,14 +69,9 @@
   .lx-pu-kicker { color: var(--u-lit); font: 700 var(--size-14) / 1.2 var(--type-ui); letter-spacing: 0.02em; }
   :root:is([data-theme="paper"], [data-theme="sepia"]) .lx-pu-kicker { color: var(--u-deep); }
   .lx-pu-title { margin: 0; color: var(--ink-1); font: 700 30px / 1.12 var(--type-head); letter-spacing: -0.015em; text-wrap: balance; overflow-wrap: anywhere; }
-  .lx-pu .lx-path-note, .lx-path-probe > .lx-path-note { margin: 0; color: var(--ink-2); font-size: var(--size-14); line-height: 1.35; text-align: center; text-wrap: pretty; }
-  .lx-pu .lx-path-note { position: absolute; left: var(--space-6); right: var(--space-6); }
-  .lx-pu .lx-path-note a { position: relative; color: var(--ink-1); }
-  .lx-pu .lx-path-note a::before { content: ""; position: absolute; inset: -12px -6px; }
   /* What a unit's header is measured in, before it's placed. */
   .lx-path-probe { position: absolute; left: 0; top: 0; visibility: hidden; pointer-events: none; }
   .lx-path-probe > .lx-pu-head { position: static; margin-inline: var(--space-5); }
-  .lx-path-probe > .lx-path-note { margin-inline: var(--space-6); }
 
   /* ---------- a lesson: its icon is the button, standing on a lip it presses down onto ---------- */
   .lx-ps {

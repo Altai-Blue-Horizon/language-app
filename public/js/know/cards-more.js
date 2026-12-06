@@ -18,7 +18,6 @@ import { rulePicture } from "../study/concept-picture.js";
 import { separatorOf } from "../study/pack-format.js";
 import { directionOf } from "../lang/index.js";
 import { conceptSheet } from "../study/after-answer.js";
-import { suggestWay } from "../explore/suggest-way.js";
 import { dayOf, everydayShare, grammarMap, overTime, sourceOf, wordStrip } from "./summary.js";
 import { isUnderstood, levelOf, wordEntries } from "./word-index.js";
 import { percent, wideButton } from "./ui.js";
@@ -546,7 +545,7 @@ export function* ideaSteps({ lang, now }) {
     if (picture?.play) plays.push(picture.play);
     const node = el(
       "button",
-      { type: "button", part: "idea-card", "aria-haspopup": "dialog", "data-state": row.state, onclick: () => conceptSheet(row.unit, { item: sentenceOf(row.unit), sentence: item ? itemSentence(item) : undefined, extra: suggestWay(row.unit) }) },
+      { type: "button", part: "idea-card", "aria-haspopup": "dialog", "data-state": row.state, onclick: () => conceptSheet(row.unit, { item: sentenceOf(row.unit), sentence: item ? itemSentence(item) : undefined }) },
       el(
         "span",
         { class: "lx-idea-foot" },

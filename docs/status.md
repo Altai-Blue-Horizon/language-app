@@ -1,6 +1,6 @@
 # Status
 
-Updated: 5 Dec 2026
+Updated: 6 Dec 2026
 
 ## Where we are
 
@@ -17,7 +17,7 @@ Phase 0 (Foundation), step 3 under way. Cloud storage is removed (approved). The
 
 ## Next
 
-Step 3: items 20, 19, 21, 15, 13, 23, 14, 17 and 12 are parked (see `parked/README.md`). Next: item 16 (Explore and community), proposed to Rafael first with a mockup: where the grammar book lives (Knowledge) and the new home for "Add your own pack".
+Step 3: items 20, 19, 21, 15, 13, 23, 14, 17, 12 and 16 are parked (see `parked/README.md`); Explore keeps the grammar and Add your own pack (Rafael chose the plain Explore, 6 Dec 2026). Next: check what is left of the approved list, then step 4 (our own backend).
 
 ## Open
 
@@ -27,7 +27,7 @@ Step 3: items 20, 19, 21, 15, 13, 23, 14, 17 and 12 are parked (see `parked/READ
   - 9 need an argument the test run doesn't pass yet (8 the Dutch word list in `library/lists/`, with which they pass; 1 a recordings list): `test-study`, `test-plan-speed`, `test-first-words`, `test-word-index`, `test-fill-speed`, `test-match-pairs`, `test-new-ideas`, `test-ai-pack-path`, `test-library-recordings`. Step 3 gives the test run a list of each test's arguments.
   - 4 fail on any machine but the author's: `test-inapp-ai` (AI, goes in step 3), `test-quiet-browser` (expects his Mac's Chrome), `test-sample-learner` and `test-readable` (books and the sample learner). Each is fixed or removed with its part in step 3.
   - Until then the test run shows red; that is expected, and no deploy exists yet that it could block.
-- Browser checks (`scripts/*-check.mjs`) that open Read, Translate or the AI (e.g. `reader-check`, `home-cards-check`, `knowledge-check`, `app-check`, `first-draw-check`, `local-copy-check`, `ai-check`, `translate-check`) are reviewed in step 5 with the others.
+- Browser checks (`scripts/*-check.mjs`) that open Read, Translate or the AI (e.g. `reader-check`, `home-cards-check`, `knowledge-check`, `app-check`, `first-draw-check`, `local-copy-check`, `ai-check`, `translate-check`) or the community (`community-check`, `explore-*-check`, `grammar-suggest-check`, `requests-check`, `sharing-check`) are reviewed in step 5 with the others.
 - `test-sample-learner`: two of its checks ("an idea answered 50 times or more, 85% right or better, is Strong or Solid") fail on the date and seed of the run, as they did before this step; Lexicommons' fragility, to be fixed as its own step.
 - `NOTICE`: the third-party parts (packages in `package.json`, `public/vendor/`, fonts) are listed once step 3 has decided what stays.
 

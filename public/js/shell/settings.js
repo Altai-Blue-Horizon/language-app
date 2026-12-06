@@ -50,7 +50,6 @@ import { downloadsPage } from "./settings-downloads.js";
 import { languageSettings, packSettings, packsSettings, packsSummary } from "./settings-packs.js";
 import { packEditSettings } from "./settings-pack-edit.js";
 import { picturesPage } from "./settings-pictures.js";
-import { learnerView, mayShare, sharingOpen } from "./sharing.js";
 import { learning, learningFromName, learningName } from "../study/learning.js";
 import * as sync from "/js/sync.js";
 import { api, del, forgetMe, post, whoAmI } from "./api.js";
@@ -335,7 +334,7 @@ function account(page, ctx, params = {}) {
         }
       },
     });
-    sheet.lxBody.append(el("div", { class: "lx-stack" }, el("h2", { class: "lx-sheet-title" }, "Your name"), field, el("p", { class: "lx-small lx-muted" }, mayShare() ? "Shown on anything you share." : "Only you see it, on your account."), said, save));
+    sheet.lxBody.append(el("div", { class: "lx-stack" }, el("h2", { class: "lx-sheet-title" }, "Your name"), field, el("p", { class: "lx-small lx-muted" }, "Only you see it, on your account."), said, save));
     sheet.lxOpen();
   };
 
@@ -1251,11 +1250,7 @@ function adminPage(page) {
       // One look for the four: a symbol as the root's, the value where there is one, and the end saying what a press does (the
       // sample learner's sheet with no chevron, the first run starting here, the two pages with theirs). No box on the sheet's row
       // here (shell.css .lx-admin), so the list reads as one.
-      // With the learner view off and sharing closed to learners, Share and Ask for it are reached from here (Explore's face leaves them
-      // out). The learner view's switch and Feature flags are parked (parked/admin-tools/); the learner view stays as it was set.
-      const sharingRows = learnerView() || sharingOpen() ? [] : [ui.listRow({ symbol: "hint-q", title: t("settings.admin.ask"), href: `#explore/requests?lang=${learning()}` }), ui.listRow({ symbol: "share-q", title: t("settings.admin.share"), href: "#explore/yours" })];
       body.replaceChildren(
-        ...(sharingRows.length ? [el("section", { class: "lx-group lx-admin" }, el("ul", { part: "list" }, ...sharingRows))] : []),
         el(
           "section",
           { class: "lx-group lx-admin" },

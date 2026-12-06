@@ -301,13 +301,6 @@
    * (rather than a box with the image showing either side). Every other page's header floats (above). */
   :root[data-translate] [data-part="app"] > [data-part="app-header"] { box-shadow: 0 0 0 100vmax var(--canvas); clip-path: inset(0 -100vmax); }
 
-  /* Explore's pages: the home's sections spaced as the page spaces them, a shelf's or the topics' heading over its
-   * row, a pack's sentences close together. */
-  .lx-explore-body { gap: var(--space-6); }
-  .lx-explore-shelf,
-  .lx-explore-topics { display: flex; flex-direction: column; gap: var(--space-3); }
-  .lx-explore-about { margin: 0; color: var(--ink-1); line-height: 1.5; }
-  .lx-explore-sentences { gap: var(--space-2); }
 
   /* The AI tab (and the sheet asking about something): a request's own fields are prose, not code; the question
    * asked, and its answer with the language's words marked (by weight, as well as their lang). */
