@@ -25,7 +25,7 @@ Replaces the list of 3 Dec 2026, which deleted features. Features not needed yet
 **Stays in the app:**
 1. Learning engine: lessons, path, FSRS timing, placement, the 18 games, typed answers, letters and scripts, the session summary.
 2. The tabs Home, Study and Knowledge: words, grammar points (ideas), days, streak, statistics.
-3. The grammar book: back, reading the app's own grammar files (where it goes, Knowledge proposed, still to be confirmed).
+3. The grammar book: back, reading the app's own grammar files; it stays in Explore (Rafael, 6 Dec 2026).
 4. Courses: Italian, Kazakh (starter), Dutch (as test data only).
 5. Your own packs: Add your own pack by hand and the pack editor (its server part in step 4).
 6. Settings: language, study settings, sound and speech (the phone's own recognizer), appearance and themes, downloads, sync, your data, account, about, install.
