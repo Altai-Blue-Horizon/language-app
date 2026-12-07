@@ -1,0 +1,639 @@
+{
+ "message": [
+  {
+   "input": "Cannot read properties of undefined (reading 'length')",
+   "output": "Cannot read properties of undefined (reading 'length')"
+  },
+  {
+   "input": "Failed to fetch dynamically imported module: https://app.example.org/js/know/today.js",
+   "output": "Failed to fetch dynamically imported module: /js/know/today.js"
+  },
+  {
+   "input": "Failed to fetch dynamically imported module: https://app.example.org/js/know/today.js.",
+   "output": "Failed to fetch dynamically imported module: /js/know/today.js."
+  },
+  {
+   "input": "Load failed https://evil.example/collect?email=a@b.co and more",
+   "output": "Load failed [link] and more"
+  },
+  {
+   "input": "data:text/html;base64,AAAA is not allowed",
+   "output": "[data] is not allowed"
+  },
+  {
+   "input": "Could not reach blob:https://x.org/1234-5678 or ws://host:80/socket!",
+   "output": "Could not reach [link] or [link]!"
+  },
+  {
+   "input": "User ana.maria@example.org not found",
+   "output": "User [email] not found"
+  },
+  {
+   "input": "Unexpected token \"secret value\" in JSON",
+   "output": "Unexpected token \"…\" in JSON"
+  },
+  {
+   "input": "Smart “quoted words” and «guillemets» and `backticks`",
+   "output": "Smart “…” and «…» and `…`"
+  },
+  {
+   "input": "It can't find 'my secret' but reads 'Object.keys'",
+   "output": "It can't find '…' but reads 'Object.keys'"
+  },
+  {
+   "input": "Token tok9f8e7d6c5b4a39281706f5e4d3c2b1a0 expired, user 1234567 and code 1234",
+   "output": "Token … expired, user # and code 1234"
+  },
+  {
+   "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa has no digits",
+   "output": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa has no digits"
+  },
+  {
+   "input": "  spaced\n\tout   words  ",
+   "output": "spaced out words"
+  },
+  {
+   "input": "non breaking spaces and ideographic　space",
+   "output": "non breaking spaces and ideographic space"
+  },
+  {
+   "input": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "output": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx…"
+  },
+  {
+   "input": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+   "output": "ééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé…"
+  },
+  {
+   "input": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀",
+   "output": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀…"
+  },
+  {
+   "input": "",
+   "output": ""
+  },
+  {
+   "input": null,
+   "output": ""
+  },
+  {
+   "input": 42,
+   "output": "42"
+  },
+  {
+   "input": true,
+   "output": "true"
+  },
+  {
+   "input": [
+    "a",
+    1,
+    null
+   ],
+   "output": "a,1,"
+  },
+  {
+   "input": {
+    "a": 1
+   },
+   "output": "[object Object]"
+  },
+  {
+   "input": "https://app.example.org/js/../css/x.css and https://app.example.org/fonts/a b",
+   "output": "/css/x.css and /fonts/a b"
+  },
+  {
+   "input": "HTTPS://APP.EXAMPLE.ORG/js/a.js",
+   "output": "/js/a.js"
+  },
+  {
+   "input": "ftp://files.example/js/a.js",
+   "output": "[link]"
+  }
+ ],
+ "stack": [
+  {
+   "input": "TypeError: Cannot read properties of undefined (reading 'length')\n    at drawCards (https://app.example.org/js/know/today.js:120:15)\n    at async Object.render [as draw] (https://app.example.org/js/shell/main.js:900:7)\n    at chrome-extension://abcdefgh/content.js:1:1\n    at https://cdn.example.com/lib.js:3:9\n    at new Promise (<anonymous>)\n    at file:///Users/someone/app/js/x.js:4:5",
+   "output": [
+    "drawCards (/js/know/today.js:120:15)",
+    "Object.render (/js/shell/main.js:900:7)"
+   ]
+  },
+  {
+   "input": "drawCards@https://app.example.org/js/know/today.js:120:15\nrender@https://app.example.org/js/shell/main.js?v=3#x:900:7\n@https://app.example.org/js/lx/ui.js:10:2\nglobal code@https://other.example/js/a.js:1:1",
+   "output": [
+    "drawCards (/js/know/today.js:120:15)",
+    "render (/js/shell/main.js:900:7)",
+    "? (/js/lx/ui.js:10:2)",
+    "global code (/js/a.js:1:1)"
+   ]
+  },
+  {
+   "input": "drawCards@https://app.example.org/js/know/today.js:120:15\npromise callback*render@https://app.example.org/js/shell/main.js:900:7",
+   "output": [
+    "drawCards (/js/know/today.js:120:15)",
+    "? (/js/shell/main.js:900:7)"
+   ]
+  },
+  {
+   "input": "drawCards (/js/know/today.js:120:15)\n? (/js/shell/main.js:900:7)",
+   "output": [
+    "drawCards (/js/know/today.js:120:15)",
+    "? (/js/shell/main.js:900:7)"
+   ]
+  },
+  {
+   "input": "    at f0 (https://a.org/js/m0.js:1:2)\n    at f1 (https://a.org/js/m1.js:2:3)\n    at f2 (https://a.org/js/m2.js:3:4)\n    at f3 (https://a.org/js/m3.js:4:5)\n    at f4 (https://a.org/js/m4.js:5:6)\n    at f5 (https://a.org/js/m5.js:6:7)\n    at f6 (https://a.org/js/m6.js:7:8)\n    at f7 (https://a.org/js/m7.js:8:9)\n    at f8 (https://a.org/js/m8.js:9:10)\n    at f9 (https://a.org/js/m9.js:10:11)\n    at f10 (https://a.org/js/m10.js:11:12)\n    at f11 (https://a.org/js/m11.js:12:13)\n    at f12 (https://a.org/js/m12.js:13:14)\n    at f13 (https://a.org/js/m13.js:14:15)",
+   "output": [
+    "f0 (/js/m0.js:1:2)",
+    "f1 (/js/m1.js:2:3)",
+    "f2 (/js/m2.js:3:4)",
+    "f3 (/js/m3.js:4:5)",
+    "f4 (/js/m4.js:5:6)",
+    "f5 (/js/m5.js:6:7)",
+    "f6 (/js/m6.js:7:8)",
+    "f7 (/js/m7.js:8:9)",
+    "f8 (/js/m8.js:9:10)",
+    "f9 (/js/m9.js:10:11)"
+   ]
+  },
+  {
+   "input": "",
+   "output": []
+  },
+  {
+   "input": "not a stack",
+   "output": []
+  },
+  {
+   "input": 42,
+   "output": []
+  },
+  {
+   "input": "    at /js/a.js:1",
+   "output": [
+    "? (/js/a.js:1)"
+   ]
+  },
+  {
+   "input": "    at x (webkit-masked-url://hidden/:12:3)",
+   "output": []
+  }
+ ],
+ "browser": [
+  {
+   "input": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1 Mobile/15E148 Safari/604.1",
+   "output": "Safari 18 · iOS"
+  },
+  {
+   "input": "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36",
+   "output": "Chrome 131 · Android"
+  },
+  {
+   "input": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 Edg/131.0.0.0",
+   "output": "Edge 131 · Windows"
+  },
+  {
+   "input": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14.6; rv:133.0) Gecko/20100101 Firefox/133.0",
+   "output": "Firefox 133 · macOS"
+  },
+  {
+   "input": "Mozilla/5.0 (Linux; Android 13; SM-S911B) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/26.0 Chrome/122.0.0.0 Mobile Safari/537.36",
+   "output": "Samsung Internet 26 · Android"
+  },
+  {
+   "input": "Mozilla/5.0 (iPad; CPU OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/131.0 Mobile/15E148 Safari/604.1",
+   "output": "Chrome 131 · iOS"
+  },
+  {
+   "input": "Mozilla/5.0 (X11; CrOS x86_64 14541.0.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 OPR/115.0",
+   "output": "Opera 115 · ChromeOS"
+  },
+  {
+   "input": "curl/8.5.0",
+   "output": "other · other"
+  },
+  {
+   "input": "",
+   "output": "unknown"
+  }
+ ],
+ "place": [
+  {
+   "input": "/app/#settings/study/x",
+   "output": "/app/#settings/study"
+  },
+  {
+   "input": "/app/#study/session/learn",
+   "output": "/app/#study/session"
+  },
+  {
+   "input": "/app/#Settings",
+   "output": "/app/"
+  },
+  {
+   "input": "/app/",
+   "output": "/app/"
+  },
+  {
+   "input": "/app/?q=secret#today",
+   "output": "?"
+  },
+  {
+   "input": "GET /api/me",
+   "output": "GET /api/me"
+  },
+  {
+   "input": "/app/#a1/b",
+   "output": "/app/"
+  },
+  {
+   "input": 7,
+   "output": ""
+  },
+  {
+   "input": "/app/#today/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "output": "/app/#today"
+  }
+ ],
+ "report": [
+  {
+   "input": {
+    "kind": "error",
+    "name": "TypeError",
+    "message": "x is undefined",
+    "stack": "TypeError: Cannot read properties of undefined (reading 'length')\n    at drawCards (https://app.example.org/js/know/today.js:120:15)\n    at async Object.render [as draw] (https://app.example.org/js/shell/main.js:900:7)\n    at chrome-extension://abcdefgh/content.js:1:1\n    at https://cdn.example.com/lib.js:3:9\n    at new Promise (<anonymous>)\n    at file:///Users/someone/app/js/x.js:4:5",
+    "place": "/app/#today",
+    "version": "1.2.3"
+   },
+   "output": {
+    "kind": "error",
+    "name": "TypeError",
+    "message": "x is undefined",
+    "stack": "drawCards (/js/know/today.js:120:15)\nObject.render (/js/shell/main.js:900:7)",
+    "place": "/app/#today",
+    "version": "1.2.3"
+   }
+  },
+  {
+   "input": {
+    "kind": "rejection",
+    "name": "Error",
+    "message": "nope",
+    "stack": "",
+    "place": "/app/#study"
+   },
+   "output": {
+    "kind": "rejection",
+    "name": "Error",
+    "message": "nope",
+    "stack": "",
+    "place": "/app/#study",
+    "version": ""
+   }
+  },
+  {
+   "input": {
+    "kind": "rejection",
+    "message": "string reason"
+   },
+   "output": {
+    "kind": "rejection",
+    "name": "Error",
+    "message": "string reason",
+    "stack": "",
+    "place": "",
+    "version": ""
+   }
+  },
+  {
+   "input": {
+    "kind": "error",
+    "message": "Script error.",
+    "file": "",
+    "line": 0
+   },
+   "output": null
+  },
+  {
+   "input": {
+    "kind": "error",
+    "message": "boom",
+    "file": "https://app.example.org/js/a.js",
+    "line": 3,
+    "col": 4
+   },
+   "output": {
+    "kind": "error",
+    "name": "Error",
+    "message": "boom",
+    "stack": "? (/js/a.js:3:4)",
+    "place": "",
+    "version": ""
+   }
+  },
+  {
+   "input": {
+    "kind": "error",
+    "message": "boom",
+    "file": "https://ext.example/inject.js",
+    "line": 3,
+    "col": 4
+   },
+   "output": null
+  },
+  {
+   "input": {
+    "kind": "error",
+    "message": "boom",
+    "file": "https://app.example.org/js/a.js",
+    "line": "7",
+    "col": null
+   },
+   "output": {
+    "kind": "error",
+    "name": "Error",
+    "message": "boom",
+    "stack": "? (/js/a.js:7:0)",
+    "place": "",
+    "version": ""
+   }
+  },
+  {
+   "input": {
+    "kind": "reload",
+    "name": "X",
+    "message": "anything",
+    "stack": "TypeError: Cannot read properties of undefined (reading 'length')\n    at drawCards (https://app.example.org/js/know/today.js:120:15)\n    at async Object.render [as draw] (https://app.example.org/js/shell/main.js:900:7)\n    at chrome-extension://abcdefgh/content.js:1:1\n    at https://cdn.example.com/lib.js:3:9\n    at new Promise (<anonymous>)\n    at file:///Users/someone/app/js/x.js:4:5",
+    "place": "/app/#settings/data",
+    "version": "9"
+   },
+   "output": {
+    "kind": "reload",
+    "name": "Reload",
+    "message": "The app started again by itself, on this screen.",
+    "stack": "",
+    "place": "/app/#settings/data",
+    "version": "9"
+   }
+  },
+  {
+   "input": {
+    "kind": "probe-crash",
+    "message": "webgpu-adapter",
+    "place": "/app/#today",
+    "version": "1"
+   },
+   "output": {
+    "kind": "probe-crash",
+    "name": "ProbeCrash",
+    "message": "The page ended while asking the GPU for an adapter (WebGPU): webgpu-adapter, never asked again on this device.",
+    "stack": "",
+    "place": "/app/#today",
+    "version": "1"
+   }
+  },
+  {
+   "input": {
+    "kind": "probe-crash",
+    "message": "something else"
+   },
+   "output": null
+  },
+  {
+   "input": {
+    "kind": "weird",
+    "name": "1bad",
+    "message": "m",
+    "stack": "drawCards@https://app.example.org/js/know/today.js:120:15\nrender@https://app.example.org/js/shell/main.js?v=3#x:900:7\n@https://app.example.org/js/lx/ui.js:10:2\nglobal code@https://other.example/js/a.js:1:1",
+    "version": "a version with spaces"
+   },
+   "output": {
+    "kind": "error",
+    "name": "Error",
+    "message": "m",
+    "stack": "drawCards (/js/know/today.js:120:15)\nrender (/js/shell/main.js:900:7)\n? (/js/lx/ui.js:10:2)\nglobal code (/js/a.js:1:1)",
+    "place": "",
+    "version": ""
+   }
+  },
+  {
+   "input": {
+    "kind": "error",
+    "stack": "drawCards (/js/know/today.js:120:15)\n? (/js/shell/main.js:900:7)"
+   },
+   "output": {
+    "kind": "error",
+    "name": "Error",
+    "message": "",
+    "stack": "drawCards (/js/know/today.js:120:15)\n? (/js/shell/main.js:900:7)",
+    "place": "",
+    "version": ""
+   }
+  },
+  {
+   "input": [],
+   "output": null
+  },
+  {
+   "input": null,
+   "output": null
+  },
+  {
+   "input": "text",
+   "output": null
+  }
+ ],
+ "groupKey": [
+  {
+   "input": {
+    "source": "client",
+    "kind": "error",
+    "name": "TypeError",
+    "message": "x 123 y",
+    "stack": "f (/js/a.js:1:2)\ng (/js/b.js:3:4)",
+    "place": "/app/#today"
+   },
+   "output": "client|error|TypeError|x 0 y|f (/js/a.js)|"
+  },
+  {
+   "input": {
+    "source": "client",
+    "kind": "rejection",
+    "name": "Error",
+    "message": "m",
+    "stack": "",
+    "place": "/app/#study"
+   },
+   "output": "client|rejection|Error|m||/app/#study"
+  }
+ ],
+ "text": [
+  {
+   "input": "  What happened\r\nnext\rline  ",
+   "output": {
+    "text": "What happened\nnext\nline",
+    "length": 23
+   }
+  },
+  {
+   "input": "ok",
+   "output": {
+    "text": "ok",
+    "length": 2
+   }
+  },
+  {
+   "input": "\u0000\u0007hi​﻿",
+   "output": {
+    "text": "hi",
+    "length": 2
+   }
+  },
+  {
+   "input": "😀😀",
+   "output": {
+    "text": "😀😀",
+    "length": 2
+   }
+  },
+  {
+   "input": "",
+   "output": {
+    "text": "",
+    "length": 0
+   }
+  },
+  {
+   "input": 5,
+   "output": {
+    "text": "",
+    "length": 0
+   }
+  },
+  {
+   "input": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "output": {
+    "text": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "length": 2001
+   }
+  }
+ ],
+ "context": [
+  {
+   "input": {
+    "screen": "/app/#settings/report/123",
+    "version": "1.0",
+    "device": "phone",
+    "installed": true,
+    "learning": "it",
+    "speaks": "en"
+   },
+   "output": {
+    "screen": "/app/#settings/report",
+    "version": "1.0",
+    "device": "phone",
+    "installed": true,
+    "learning": "it",
+    "speaks": "en"
+   }
+  },
+  {
+   "input": {
+    "screen": "?weird path",
+    "version": "bad version!",
+    "device": "fridge",
+    "installed": "yes",
+    "learning": "Italian",
+    "speaks": "kk-Cyrl"
+   },
+   "output": {
+    "screen": "",
+    "version": "",
+    "device": "",
+    "installed": false,
+    "learning": "",
+    "speaks": "kk-Cyrl"
+   }
+  },
+  {
+   "input": null,
+   "output": {
+    "screen": "",
+    "version": "",
+    "device": "",
+    "installed": false,
+    "learning": "",
+    "speaks": ""
+   }
+  },
+  {
+   "input": {
+    "screen": "/app/#aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+   },
+   "output": {
+    "screen": "/app/",
+    "version": "",
+    "device": "",
+    "installed": false,
+    "learning": "",
+    "speaks": ""
+   }
+  }
+ ],
+ "image": [
+  {
+   "input": [
+    137,
+    80,
+    78,
+    71,
+    13,
+    10,
+    26,
+    10,
+    0
+   ],
+   "output": "image/png"
+  },
+  {
+   "input": [
+    255,
+    216,
+    255,
+    224
+   ],
+   "output": "image/jpeg"
+  },
+  {
+   "input": [
+    82,
+    73,
+    70,
+    70,
+    1,
+    2,
+    3,
+    4,
+    87,
+    69,
+    66,
+    80
+   ],
+   "output": "image/webp"
+  },
+  {
+   "input": [
+    71,
+    73,
+    70,
+    56
+   ],
+   "output": null
+  },
+  {
+   "input": [],
+   "output": null
+  }
+ ]
+}

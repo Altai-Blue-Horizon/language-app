@@ -17,3 +17,6 @@ public/models/
 /08-lexicommons/
 .state-*/
 test-logs/
+
+# The local WordPress of scripts/wp-local.sh
+.wp-local/

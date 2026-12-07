@@ -105,7 +105,13 @@ At the top level: `AGENTS.md` (this rulebook), `CLAUDE.md` (a pointer to it), `R
 - `scripts/run-tests.sh`: all tests; ends with `passed=… failed=…`, exit 0 = all passed. GitHub Actions (`.github/workflows/tests.yml`) runs it on every push; the run's summary lists failures.
 - `node scripts/test-<name>.mjs [inputs]`: one test; exit 0 = pass. Tests that need inputs (e.g. the word list) have them in `scripts/test-inputs.txt`.
 
-Still to be written in phase 0: how to run the app locally (WordPress with SQLite and PHP's built-in server, as in the earlier beta), run all tests, and deploy. Each command is listed with what it does and how to tell it passed.
+- `scripts/wp-local.sh setup`: a WordPress on this computer (SQLite, downloaded into `.wp-local/`) with the `abh-learn` plugin from `plugin/abh-learn/`; ends with `ready`. `scripts/wp-local.sh reset` starts it empty.
+- `scripts/wp-local.sh serve [port]`: the app and its server at `http://localhost:8090/app/` until Ctrl-C.
+- `scripts/wp-local.sh php tests/php/test-<name>.php`: one of the server's tests; exit 0 = pass. `scripts/run-tests.sh` runs them all after the app's, when the local WordPress is set up (GitHub Actions sets it up first).
+- `python3 tests/e2e/two-devices.py` (with `serve` running): phase 0's check on this computer, a learner on two devices; ends with `all passed`.
+- `node scripts/clean-cases.mjs`: after a change to the app's report cleaning (`lx/error-clean.js`, `lx/bug-rules.js`), writes the cases the server's cleaning is checked against.
+
+Still to be written in phase 0: how to deploy (step 5).
 
 ## Definition of done
 
