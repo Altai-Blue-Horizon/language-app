@@ -21,7 +21,8 @@ if ( ! is_blog_installed() ) {
 	}
 }
 update_option( 'permalink_structure', '/%postname%/' );
-foreach ( array( 'sqlite-database-integration/load.php', 'abh-learn/abh-learn.php' ) as $plugin ) {
+// (The SQLite plugin works as the db.php drop-in; activating it adds only its admin page, so it isn't.)
+foreach ( array( 'abh-learn/abh-learn.php' ) as $plugin ) {
 	if ( ! is_plugin_active( $plugin ) ) {
 		$result = activate_plugin( $plugin );
 		if ( is_wp_error( $result ) ) {
@@ -30,6 +31,9 @@ foreach ( array( 'sqlite-database-integration/load.php', 'abh-learn/abh-learn.ph
 		}
 	}
 }
-$abhl_ready = is_blog_installed() && is_plugin_active( 'abh-learn/abh-learn.php' );
+// Read back from the database itself, not this process's memory: what the next run of WordPress will see.
+wp_cache_flush();
+$abhl_active = (array) maybe_unserialize( $wpdb->get_var( "SELECT option_value FROM {$wpdb->options} WHERE option_name = 'active_plugins'" ) );
+$abhl_ready  = is_blog_installed() && in_array( 'abh-learn/abh-learn.php', $abhl_active, true ) && function_exists( 'abhl_table' ) && $wpdb->get_var( "SHOW TABLES LIKE '" . abhl_table( 'sync' ) . "'" );
 echo $abhl_ready ? "ready\n" : "not ready\n";
 exit( $abhl_ready ? 0 : 1 );
