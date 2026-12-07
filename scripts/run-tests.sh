@@ -29,6 +29,8 @@ if [ -f .wp-local/wordpress/wp-load.php ]; then
       failed=$((failed+1)); failures="$failures $name"
       if [ -n "${GITHUB_ACTIONS:-}" ]; then echo "::group::FAILED $name"; else echo "FAILED $name"; fi
       tail -n 40 "$logs/$name.log"
+      # WordPress's own words for a failure that never reached the test (its "critical error" page says nothing).
+      [ -f .wp-local/debug.log ] && { echo "--- .wp-local/debug.log:"; tail -n 15 .wp-local/debug.log; }
       if [ -n "${GITHUB_ACTIONS:-}" ]; then echo "::endgroup::"; fi
     fi
   done
