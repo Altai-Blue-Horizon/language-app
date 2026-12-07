@@ -12,6 +12,11 @@ $_SERVER['HTTP_HOST']   = parse_url( getenv( 'WP_LOCAL_URL' ) ?: 'http://localho
 $_SERVER['REQUEST_URI'] = '/';
 require "$abhl_wp_dir/wp-load.php";
 require_once ABSPATH . 'wp-admin/includes/user.php';
+if ( ! function_exists( 'abhl_table' ) ) {
+	$plugin = WP_PLUGIN_DIR . '/abh-learn/abh-learn.php';
+	fwrite( STDERR, "The plugin isn't loaded in this WordPress. Active: " . wp_json_encode( get_option( 'active_plugins' ) ) . '; its file ' . ( is_file( $plugin ) ? 'is there' : 'is missing' ) . " ($plugin → " . realpath( $plugin ) . ")\n" );
+	exit( 2 );
+}
 
 $GLOBALS['abhl_passed'] = 0;
 $GLOBALS['abhl_failed'] = 0;
