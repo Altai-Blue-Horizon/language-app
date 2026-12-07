@@ -2,6 +2,16 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 6 Dec 2026 – The server answers Lexicommons' own calls (Claude, for Rafael's review)
+
+Taken by Claude alone, as Rafael asked on 6 Dec ("go as far as you can alone"); he reviews it afterwards. The `abh-learn` plugin
+answers the app's existing `/api/` calls with Lexicommons' own answers (`docs/backend-api.md`), so the app and its tests don't change;
+accounts are WordPress users with WordPress's passwords and login cookie; the progress files are kept whole in the plugin's own
+tables. Reasons: no app change means nothing a learner sees changes; WordPress's account handling is what the rulebook asks for;
+keeping the files whole keeps the raw answers as the truth. The plugin starts fresh in this repository (`plugin/abh-learn/`): the
+old beta's plugin (parked in the website repository) had its own sync and content editor for the old app, which this app doesn't use.
+Two questions stay Rafael's: where the app lives, and the sign-in screen (`docs/backend-api.md`, end).
+
 ## 6 Dec 2026 – Explore keeps the grammar and Add your own pack; the community is parked (Rafael)
 
 Item 16: everything in Explore that needs Lexicommons' community server is parked (`parked/community`). Explore stays as a tab with two rows, the grammar and Add your own pack (Rafael chose this plain version over one with a "more packs soon" note). The grammar's pages now read the grammar that ships with the app, with no suggestions. Reason: the grammar book and Add your own pack work without a server, and keeping them in Explore changes no other screen; our library's packs come to Explore in step 5.
