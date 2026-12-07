@@ -17,10 +17,17 @@ Phase 0 (Foundation), step 3 done (6 Dec 2026): every item of the approved list 
 
 ## Next
 
-Step 4: the server plan (`docs/backend-api.md`), a local WordPress to test against, then the `abh-learn` plugin in `plugin/abh-learn/` (it moved here from the website repository, where the old beta's copy is parked).
+Step 4, built so far (6 Dec 2026, Claude alone at Rafael's request): the server plan (`docs/backend-api.md`), a local WordPress
+(`scripts/wp-local.sh`), and the `abh-learn` plugin's sign-in and out, account, synced files, clears, error and bug reports, with 41
+tests and the two-device check passing. Waiting for Rafael: the three questions at the end of `docs/backend-api.md` (where the app
+lives, the sign-in screen, the look and the packs relay).
 
 ## Open
 
+- Editing your own pack while signed in fails ("There is no such address") and the look doesn't follow you to another device, until
+  question 3 of `docs/backend-api.md` is decided.
+- The server's tests empty the plugin's tables and remove every learner of the local WordPress (never the website's).
+- Found 6 Dec 2026 and fixed: Settings still had a row "AI" (to the parked AI tab) left from item 12.
 - `package.json` still lists the old server's packages (hono, wrangler, MCP, OAuth); removing them needs a fresh `package-lock.json` from the npm registry: step 4.
 
 - Test baseline (GitHub Actions, 6 Dec 2026): 97 of 99 tests pass. The two failures are Lexicommons' own and belong to step 5:

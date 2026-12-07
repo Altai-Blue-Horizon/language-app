@@ -36,8 +36,8 @@ own tests of it keep their meaning.
 | `GET /api/account/sync`, `GET` and `PUT /api/account/sync/file` | The account's copy of your progress, settings and own packs: list, read, write (a write over a version another device changed is refused, and the device merges first) | now | `account-sync.ts` |
 | `GET` and `POST /api/progress/clears`, `POST /api/progress/clears/<id>/undo` | "Clear progress" on every device, with 7 days to undo | now | `progress-clears.ts` |
 | `POST /api/errors`, `POST /api/bug-reports` | Error reports from the app (no account named) and Report a bug | now | `errors.ts`, `bug-reports.ts` |
-| `GET`/`PUT /api/look`, `/api/look/images/<hash>`, `/api/look/use`, `/api/look/applied`, `/api/themes…` | Your app's look and saved themes on all your devices | now | `looks.ts`, `theming.ts` |
-| `/api/packs/device`, `/api/packs/inbox`, `/api/packs/changes…`, `/api/packs/copies/<id>`, `/api/packs/audio` | Your own packs between your devices | now | `packs.ts` |
+| `GET`/`PUT /api/look`, `/api/look/images/<hash>`, `/api/look/use`, `/api/look/applied`, `/api/themes…` | Your app's look and saved themes on all your devices | question 3 | `looks.ts`, `theming.ts` |
+| `/api/packs/device`, `/api/packs/inbox`, `/api/packs/changes…`, `/api/packs/copies/<id>` | Your AI's changes to your packs, relayed to every device; with it, your own edits, Undo and deleting a pack | question 3 | `packs.ts` |
 | Sign-up with an invite code, password change and reset, an email on the account, nickname rules | The strategy's account jobs | phase 1 | `accounts.ts`, `account-email.ts` |
 | Passkeys, Google and GitHub sign-in | Not in the strategy for now (passkeys "later, as an option") | later | `signin.ts` |
 | Groups, leaders, class lists | Groups and children | phase 5 | – |
@@ -46,7 +46,12 @@ own tests of it keep their meaning.
 What `/api/me` says for things we don't have: no passkeys, no Google or GitHub, `mayShare: false`, `aiConnected: false`, no plan, no
 stores of your own (cloud storage is gone), `accountSync: true`.
 
-## Two questions for Rafael (the plugin works either way)
+## Built so far (6 Dec 2026)
+
+Sign in and out, `/api/me` (and rename, export, delete), the account's copy of the synced files, clears, error and bug reports: in
+`plugin/abh-learn/`, with 41 tests (`tests/php/`) and the two-device check (`tests/e2e/two-devices.py`), all passing.
+
+## Three questions for Rafael (the plugin works either way)
 
 1. **Where the app lives.** Lexicommons' app expects to own its site: its files and calls start at `/` (`/js/…`, `/api/…`, `/login`,
    `/library/…`), and its landing page is the site's home page. On our hosting WordPress owns `/`. Either the app gets its own
@@ -55,3 +60,12 @@ stores of your own (cloud storage is gone), `accountSync: true`.
 2. **The sign-in screen.** Lexicommons' sign-in page was drawn by its server and offered passkeys, Google and GitHub; it is parked
    with the server. The strategy wants a nickname or email and a password. So the app needs a new sign-in screen: a mockup for
    Rafael first. Until then, the local tests sign in through the call alone.
+3. **The look and the packs relay.** Both were built on Lexicommons' server around checks that live in the app's JavaScript: a look's
+   CSS is checked by `lx/look-rules.js` and `css-safety.js`, a change to a pack by the pack format's own rules. Doing the same in PHP
+   means writing those checks a second time, in another language, and keeping the two the same forever. The packs relay exists for
+   your AI (parked, phase 6): it carries the AI's changes to every device; the app sends your own edits through it only because the
+   relay is there. Recommendation: for now, your own pack edits, Undo and deleting a pack stay on the device and reach your other
+   devices through the account's copy (as they do on a device signed out), and the relay comes back with the AI; the look is kept by
+   the server as the account's own data, checked by each device before it uses it, as the synced files are. Both are changes to how
+   the app works inside (nothing a learner sees changes), so they wait for Rafael. Until then, editing your own pack while signed in
+   fails with "There is no such address", and the look doesn't follow you to another device.

@@ -192,7 +192,7 @@ function menu(page, ctx) {
     ui.pageTitle("Settings"),
     el("ul", { part: "list", class: "lx-settings-you" }, el("li", { class: "lx-row-item" }, el("a", { part: "list-row", href: "#settings/account", class: "lx-profile-row" }, ui.avatar(ctx.me.user.name), el("span", { class: "lx-row-text" }, el("span", { class: "lx-row-title" }, ctx.me.user.name)), icon("chevron")))),
     // The root (6 Nov audit): what you're learning; how you study; how it looks; what's on this phone and yours; About, and Admin for an
-    // admin. Grouped by space, no headings. Packs live on Study, Translate's download in Downloads, Add to Home Screen in About.
+    // admin. Grouped by space, no headings. Packs live on Study, Add to Home Screen in About. (The AI's row is parked with it: parked/ai.)
     ui.group(null, [ui.listRow({ symbol: "globe-q", icon: "globe", title: "Language", value: [ui.languageFlag(learning()), learningName()], href: "#settings/language" })]),
     ui.group(null, [
       ui.listRow({ symbol: "tabs2-study-a", icon: "cards", title: "Study", href: "#settings/study" }),
@@ -202,7 +202,6 @@ function menu(page, ctx) {
     ui.group(null, [
       ui.listRow({ symbol: "download-q", icon: "download", title: t("settings.downloads.title"), href: "#settings/downloads" }),
       syncRow(),
-      ui.listRow({ symbol: "ai-q", icon: "plug", title: "AI", href: "#ai" }),
       ui.listRow({ symbol: "data-q", icon: "download", title: "Your data", href: "#settings/data" }),
     ]),
     adminGroup,

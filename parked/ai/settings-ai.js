@@ -88,3 +88,6 @@ function askAi(page) {
   return { title: "Ask your AI", back: toEdit, dispose: stop };
 }
 
+
+// ---- Added on 6 Dec 2026 (missed when the AI was parked): Settings' main list, between Sync across devices and Your data: ----
+// ui.listRow({ symbol: "ai-q", icon: "plug", title: "AI", href: "#ai" }),
