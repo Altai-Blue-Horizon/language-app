@@ -30,4 +30,6 @@ foreach ( array( 'sqlite-database-integration/load.php', 'abh-learn/abh-learn.ph
 		}
 	}
 }
-echo is_blog_installed() && is_plugin_active( 'abh-learn/abh-learn.php' ) ? "ready\n" : "not ready\n";
+$abhl_ready = is_blog_installed() && is_plugin_active( 'abh-learn/abh-learn.php' );
+echo $abhl_ready ? "ready\n" : "not ready\n";
+exit( $abhl_ready ? 0 : 1 );
