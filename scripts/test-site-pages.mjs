@@ -1,10 +1,11 @@
 #!/usr/bin/env node
-// The public home page's words (public/index.html) against its catalog (public/js/i18n/en/site.js): the page is written in English for
-// search engines and the first paint, and public/js/site.js puts a shipped locale's words in by each piece's key. So every piece of text
-// on it carries its key (data-t, data-t-alt for an image's description, data-t-label for what a screen reader says for a video or a
-// button, data-t-content for a meta's), says exactly its key's English (a number in it as public/js/site-facts.js has it: written by
-// scripts/site-facts.mjs), and every key of the catalog is on the page; only the name Lexicommons stands as it is. Each rule refuses a
-// planted page.
+// The static pages' words against their catalogs: the public home page (public/index.html, public/js/i18n/en/site.js) and the sign-in
+// page (public/login/index.html, public/js/i18n/en/signin.js). Each is written in English for the first paint (and search engines), and
+// public/js/page-words.js puts a shipped locale's words in by each piece's key. So every piece of text on it carries its key (data-t,
+// data-t-alt for an image's description, data-t-label for what a screen reader says for a video or a button, data-t-content for a meta's,
+// data-t-placeholder for a field's example), says exactly its key's English (a number in it as public/js/site-facts.js has it: written by
+// scripts/site-facts.mjs), and every key of the catalog is on the page, or shown by the page's script through t() (the sign-in page's
+// messages); only the name Lexicommons stands as it is. Each rule refuses a planted page.
 // Usage: node scripts/test-site-pages.mjs (exit 0 = pass)
 import { readFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
@@ -24,7 +25,7 @@ const attr = (attrs, name) => {
   return m ? decode(m[1]) : null;
 };
 
-function problems(html, english, words = factWords(english, siteValues(SITE_FACTS))) {
+function problems(html, english, words = factWords(english, siteValues(SITE_FACTS)), { previews = true, scripted = new Set() } = {}) {
   const out = [];
   const says = (key) => words.get(key) ?? english[key][0];
   const used = new Set();
@@ -43,9 +44,9 @@ function problems(html, english, words = factWords(english, siteValues(SITE_FACT
     if (!(key in english)) out.push(`${key}: not in the catalog`);
     else if (says(key) !== text) out.push(`${key}: the page says “${text}”, the catalog “${says(key)}”`);
   }
-  // An image's description and a meta's content, by their keys.
-  for (const [name, keyAttr] of [["alt", "data-t-alt"], ["content", "data-t-content"]]) {
-    for (const m of html.matchAll(/<(img|meta)\b([^>]*)>/g)) {
+  // An image's description, a meta's content and a field's example, by their keys.
+  for (const [name, keyAttr] of [["alt", "data-t-alt"], ["content", "data-t-content"], ["placeholder", "data-t-placeholder"]]) {
+    for (const m of html.matchAll(/<(img|meta|input|textarea)\b([^>]*)>/g)) {
       const attrs = m[2];
       const value = attr(attrs, name);
       const key = attr(attrs, keyAttr);
@@ -54,10 +55,11 @@ function problems(html, english, words = factWords(english, siteValues(SITE_FACT
         if (!(key in english)) out.push(`${key}: not in the catalog`);
         else if (says(key) !== value) out.push(`${key}: the page's ${name} says “${value}”, the catalog “${says(key)}”`);
       } else if (name === "alt" && value) out.push(`an image's description with no key: “${value}”`);
+      else if (name === "placeholder" && value) out.push(`a field's example with no key: “${value}”`);
     }
   }
   // A link preview's title and description (og:…) carry no key of their own: they say what the page's title and description do.
-  for (const [property, key] of [["og:title", "site.title"], ["og:description", "site.description"]]) {
+  for (const [property, key] of previews ? [["og:title", "site.title"], ["og:description", "site.description"]] : []) {
     const m = new RegExp(`<meta\\s+property="${property}"([^>]*)>`).exec(html);
     const value = m ? attr(m[1], "content") : null;
     if (value !== says(key)) out.push(`${property}: the link preview says “${value}”, the catalog's ${key} “${says(key)}”`);
@@ -73,7 +75,7 @@ function problems(html, english, words = factWords(english, siteValues(SITE_FACT
       else if (says(key) !== value) out.push(`${key}: the page's label says “${value}”, the catalog “${says(key)}”`);
     } else if (value && !AS_IS.has(value)) out.push(`a label with no key: “${value}”`);
   }
-  for (const key of Object.keys(english)) if (!used.has(key)) out.push(`${key}: not on the page`);
+  for (const key of Object.keys(english)) if (!used.has(key) && !scripted.has(key)) out.push(`${key}: not on the page`);
   return out;
 }
 
@@ -110,5 +112,22 @@ const preview = page.replace(/(<meta\s+property="og:description"\s+content=")[^"
 check("PLANT the link preview's description left as it was: refused", preview !== page && problems(preview, catalog).some((p) => p.startsWith("og:description:")));
 const extra = { ...catalog, "site.unused": ["Never shown", "a key the page doesn't carry, planted"] };
 check("PLANT a key the page doesn't carry: refused", problems(page, extra).some((p) => p.startsWith("site.unused:")));
+
+// ---------- the sign-in page ----------
+
+const signin = (await import(pathToFileURL(join(APP, "public/js/i18n/en/signin.js")).href)).default;
+const signinPage = readFileSync(join(APP, "public/login/index.html"), "utf8");
+const plainWords = (english) => new Map(Object.entries(english).map(([key, [text]]) => [key, text]));
+// The messages the page's script shows (public/js/signin.js and its rules): every "signin.…" key named there.
+const scriptedKeys = (texts) => new Set(texts.flatMap((text) => [...text.matchAll(/"(signin\.[a-zA-Z]+)"/g)].map((m) => m[1])));
+const signinScripts = ["public/js/signin.js", "public/js/signin-rules.js"].map((file) => readFileSync(join(APP, file), "utf8"));
+const signinProblems = (html, english = signin, texts = signinScripts) => problems(html, english, plainWords(english), { previews: false, scripted: scriptedKeys(texts) });
+const realSignin = signinProblems(signinPage);
+check("the sign-in page: every piece of text has its key and says its English; every key is on it or shown by its script", realSignin.length === 0, realSignin.slice(0, 6).join("; "));
+check("every key is the sign-in page's (signin.…), described", Object.entries(signin).every(([key, [text, about]]) => key.startsWith("signin.") && typeof text === "string" && typeof about === "string" && about.length >= 20));
+check("PLANT the sign-in heading changed on the page only: refused", signinProblems(signinPage.replace(">Sign in</h1>", ">Log in</h1>")).some((p) => p.startsWith("signin.title:")));
+check("PLANT the field's example with no key: refused", signinProblems(signinPage.replace(' data-t-placeholder="signin.loginExample"', "")).some((p) => p.includes("field's example with no key")));
+check("PLANT the field's example changed on the page only: refused", signinProblems(signinPage.replace('placeholder="e.g. aigerim or you@mail.com"', 'placeholder="e.g. a name"')).some((p) => p.startsWith("signin.loginExample:")));
+check("PLANT a message the script no longer shows: refused", signinProblems(signinPage, signin, signinScripts.map((text) => text.replace('"signin.tooMany"', '"signin.wrong"'))).some((p) => p.startsWith("signin.tooMany:")));
 console.log(failed ? `${failed} failed` : "all passed");
 process.exit(failed ? 1 : 0);

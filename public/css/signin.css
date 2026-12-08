@@ -68,6 +68,10 @@
   @media (hover: hover) { .lx-signin-new > summary:hover .lx-icon { color: var(--ink-1); } }
 
   .lx-signin-form { display: flex; flex-direction: column; gap: var(--space-3); }
+  /* The password field with its Show button inside, at its end (login/index.html): the typed text stops short of the button. */
+  .lx-signin-password { position: relative; display: block; }
+  .lx-signin-password > input { width: 100%; padding-inline-end: 84px; }
+  .lx-signin-password > button { position: absolute; inset-block: 0; inset-inline-end: 6px; margin-block: auto; min-width: 64px; }
   .lx-signin-new .lx-signin-form { padding: var(--space-1) 0 var(--space-2); }
   .lx-signin-note { color: var(--ink-3); }
   .lx-signin-note a { color: var(--ink-2); text-underline-offset: 3px; }

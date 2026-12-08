@@ -14,7 +14,9 @@ if ( str_contains( $path, '..' ) ) {
 $file = $public . $path;
 if ( is_dir( $file ) && is_file( rtrim( $file, '/' ) . '/index.html' ) ) {
 	if ( ! str_ends_with( $path, '/' ) ) {
-		header( 'Location: ' . $path . '/', true, 301 );
+		// The query goes along, as Apache's own redirect keeps it (/login?next=… → /login/?next=…).
+		$query = parse_url( $_SERVER['REQUEST_URI'], PHP_URL_QUERY );
+		header( 'Location: ' . $path . '/' . ( null !== $query && '' !== $query ? '?' . $query : '' ), true, 301 );
 		return true;
 	}
 	$file = rtrim( $file, '/' ) . '/index.html';

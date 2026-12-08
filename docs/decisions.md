@@ -2,6 +2,17 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 7 Dec 2026 – The sign-in screen: nickname or email, password, Show, and who to ask (Rafael)
+
+Rafael chose option B of three mockups (plain; B with a Show button and a forgotten-password line; C adding a welcome line and an invite
+note), on Claude's recommendation: children typing a password on a phone make mistakes, Show lets them see them, and the line tells
+them who to ask. Built as a static page of the app (`public/login/index.html`, `public/js/signin.js`), not drawn by the server as
+Lexicommons' was, so the plugin stays an API only; its words are a catalog of their own (`i18n/en/signin.js`), put in by the same code
+as the home page's (`page-words.js`). Two lines of the mockup wait for what they name: "get a new one by email" comes with password
+reset (phase 1), and "Report a bug" in the page's foot comes back when a signed-out report has a page (Lexicommons' was its server's).
+Lexicommons' passkey pages' scripts (`public/js/login.js`, `login-recover.js`) are no longer loaded by anything; parking them is
+proposed to Rafael. Question 2 of `docs/backend-api.md`, closed.
+
 ## 7 Dec 2026 – The app gets its own address (Rafael)
 
 The app lives at its own address on the ABH hosting (`app.altai-blue-horizon.org`; staging at a test address set in step 5), not under

@@ -1,8 +1,8 @@
 # Phase 0's own check, on this computer: a learner signs in on two devices (two browsers that share nothing), answers on the first, and
 # finds the answer on the second, through our server (the abh-learn plugin in the local WordPress of scripts/wp-local.sh).
 #   scripts/wp-local.sh serve 8090 &   then   python3 tests/e2e/two-devices.py [base]   (exit 0 = pass)
-# Needs Python's Playwright and a Chrome (CHROME, default /usr/bin/google-chrome). Signs in through the call (POST /api/auth/password/login):
-# the sign-in screen comes once Rafael has approved its mockup.
+# Needs Python's Playwright and a Chrome (CHROME, default /usr/bin/google-chrome). Signs in on the sign-in page (public/login/), as a
+# learner does.
 import os, subprocess, sys
 from playwright.sync_api import sync_playwright
 
@@ -33,9 +33,12 @@ def device(browser, name):
     page = context.new_page()
     errors = []
     page.on("pageerror", lambda e: errors.append(str(e)))
-    answer = context.request.post(f"{BASE}/api/auth/password/login", data={"login": NICK, "password": PASSWORD}, headers={"Origin": BASE})
-    check(answer.status == 200, f"{name}: signs in ({answer.status})")
-    page.goto(f"{BASE}/app/#today")
+    page.goto(f"{BASE}/login?next=%2Fapp%2F%23today")
+    page.fill("#signin-login", NICK)
+    page.fill("#signin-password", PASSWORD)
+    with page.expect_navigation():
+        page.click("#signin-submit")
+    check(page.url == f"{BASE}/app/#today", f"{name}: signs in on the sign-in page ({page.url})")
     page.wait_for_function("document.querySelector('[data-part=\"tab-bar\"], nav') !== null", timeout=20000)
     return context, page, errors
 

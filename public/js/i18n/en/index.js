@@ -10,5 +10,6 @@ import study from "./study.js";
 import settings from "./settings.js";
 import explore from "./explore.js";
 import site from "./site.js";
+import signin from "./signin.js";
 
-export const AREAS = { core, welcome, home, know, study, settings, explore, site };
+export const AREAS = { core, welcome, home, know, study, settings, explore, site, signin };

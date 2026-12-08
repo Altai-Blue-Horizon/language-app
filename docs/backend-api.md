@@ -57,7 +57,7 @@ Sign in and out, `/api/me` (and rename, export, delete), the account's copy of t
    `/library/…`), and its landing page is the site's home page. On our hosting WordPress owns `/`. Either the app gets its own
    address (e.g. `app.altai-blue-horizon.org`, served from the same hosting and WordPress, nothing in the app changes), or it moves
    under `/app/` (every address in the app changes, a large change). Recommendation: its own address. Needed before step 5.
-2. **The sign-in screen.** Lexicommons' sign-in page was drawn by its server and offered passkeys, Google and GitHub; it is parked
+2. **The sign-in screen** (decided 7 Dec 2026: option B, built as `public/login/`; see `docs/decisions.md`). Lexicommons' sign-in page was drawn by its server and offered passkeys, Google and GitHub; it is parked
    with the server. The strategy wants a nickname or email and a password. So the app needs a new sign-in screen: a mockup for
    Rafael first. Until then, the local tests sign in through the call alone.
 3. **The look and the packs relay.** Both were built on Lexicommons' server around checks that live in the app's JavaScript: a look's

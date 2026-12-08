@@ -1,6 +1,6 @@
 # Status
 
-Updated: 6 Dec 2026
+Updated: 7 Dec 2026
 
 ## Where we are
 
@@ -22,10 +22,20 @@ Step 4, built so far (6 Dec 2026, Claude alone at Rafael's request): the server 
 tests and the two-device check passing. Waiting for Rafael: the three questions at the end of `docs/backend-api.md` (where the app
 lives, the sign-in screen, the look and the packs relay).
 
+7 Dec 2026: Rafael decided the app's own address (question 1) and the sign-in screen (question 2, option B). The sign-in page is built
+(`public/login/`), with `test-signin`, the sign-in page in `test-site-pages`, and the browser check `tests/e2e/signin.py`; the
+two-device check now signs in through it. Next: question 3 (the look and the packs relay), then step 5.
+
 ## Open
 
 - Editing your own pack while signed in fails ("There is no such address") and the look doesn't follow you to another device, until
   question 3 of `docs/backend-api.md` is decided.
+- The sign-in page's foot has Privacy and Terms only: "Report a bug" comes back when a signed-out report has a page (it was Lexicommons'
+  server's). Privacy and Terms are still Lexicommons' own pages (step 5, with the catalogue and the front page).
+- Lexicommons' passkey sign-in scripts (`public/js/login.js`, `login-recover.js`) and their tests' lines are loaded by nothing now:
+  parking them is waiting for Rafael's yes.
+- The front page (`public/index.html`, Lexicommons') still says "Start learning" to `/login?new=1`, which now opens the sign-in page:
+  the front page is reviewed in step 5.
 - The server's tests empty the plugin's tables and remove every learner of the local WordPress (never the website's).
 - Found 6 Dec 2026 and fixed: Settings still had a row "AI" (to the parked AI tab) left from item 12.
 - `package.json` still lists the old server's packages (hono, wrangler, MCP, OAuth); removing them needs a fresh `package-lock.json` from the npm registry: step 4.

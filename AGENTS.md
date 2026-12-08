@@ -109,6 +109,7 @@ At the top level: `AGENTS.md` (this rulebook), `CLAUDE.md` (a pointer to it), `R
 - `scripts/wp-local.sh serve [port]`: the app and its server at `http://localhost:8090/app/` until Ctrl-C.
 - `scripts/wp-local.sh php tests/php/test-<name>.php`: one of the server's tests; exit 0 = pass. `scripts/run-tests.sh` runs them all after the app's, when the local WordPress is set up (GitHub Actions sets it up first).
 - `python3 tests/e2e/two-devices.py` (with `serve` running): phase 0's check on this computer, a learner on two devices; ends with `all passed`.
+- `python3 tests/e2e/signin.py` (with `serve` running): the sign-in page in a phone-sized browser; ends with `all passed`, and saves light and dark screenshots to `/tmp/signin-*.png`. `PLANT=1` runs it on a planted mistake (it must fail).
 - `node scripts/clean-cases.mjs`: after a change to the app's report cleaning (`lx/error-clean.js`, `lx/bug-rules.js`), writes the cases the server's cleaning is checked against.
 
 Still to be written in phase 0: how to deploy (step 5).

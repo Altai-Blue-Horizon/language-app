@@ -72,6 +72,23 @@
       "states": [
         "settings-language"
       ]
+    },
+    "signin": {
+      "catalog": "public/js/i18n/en/signin.js",
+      "files": [
+        "public/js/signin.js",
+        "public/js/signin-rules.js"
+      ],
+      "allow": {
+        "public/js/signin.js": [
+          {
+            "text": "Content-Type",
+            "why": "An HTTP header's name sent to the server, never shown to a person."
+          }
+        ]
+      },
+      "complete": false,
+      "states": []
     }
   },
   "states": {
