@@ -987,6 +987,53 @@ await test("packs: a pack reaches the other device; deleted on one, it stays del
   eq(packOf(PA).edits, 2, "two edits since the relay's change");
 });
 
+// Your own changes with no relay (study/pack-changes.js, 7 Dec 2026: Rafael's option A): made on one device, they reach the other
+// through the account's copy alone, as progress does; so do Undo and deleting the pack. No call goes to the relay (/api/packs/…).
+globalThis.matchMedia ??= () => ({ matches: false });
+await test("your packs without the relay: an edit, its Undo and a delete made on one device reach the other through the account's copy", async () => {
+  // Two devices of their own, with an account copy of their own, so nothing here touches the packs tests' devices.
+  const [QA, QB] = [await device("qa"), await device("qb")];
+  for (const d of [QA, QB]) await d.packs.loadPacks();
+  const changesA = await import(moduleOf("study/pack-changes.js", "qa"));
+  const changesB = await import(moduleOf("study/pack-changes.js", "qb"));
+  await changesA.startYourPacks("acct-q");
+  await changesB.startYourPacks("acct-q");
+  const store = memoryStore();
+  const remembered = { a: {}, b: {} };
+  const syncPA = () => QA.sync.syncWith(store, TAG, DA, remembered.a, undefined);
+  const syncPB = () => QB.sync.syncWith(store, TAG, DB, remembered.b, undefined);
+  const relayCalls = [];
+  const realFetch = globalThis.fetch;
+  globalThis.fetch = (url, init) => (String(url).startsWith("/api/packs/") ? (relayCalls.push(String(url)), Promise.reject(new TypeError("no relay"))) : realFetch(url, init));
+  try {
+    const own = { ...NL, id: "own-nl", name: "My Dutch" };
+    ok((await QA.packs.savePack(own, { by: "You" })).ok, "made on A");
+    eq(changesA.packFollowsAccount("own-nl"), true, "the signed-in account's pack goes along with its copy");
+    await syncPA();
+    await syncPB();
+    ok(QB.packs.yourPack("own-nl"), "B has it");
+    const [first] = own.items;
+    const edit = await changesA.changePack("own-nl", { kind: "update", items: [{ ...first, means: "Changed on A." }] }, "changed a sentence");
+    ok(edit.ok, JSON.stringify(edit.errors));
+    await syncPA();
+    await syncPB();
+    eq(QB.packs.yourPack("own-nl").pack.items[0].means, "Changed on A.", "the edit reached B");
+    const undo = await changesA.undoPackChange(edit.changeId);
+    ok(undo.ok, undo.error);
+    await syncPA();
+    await syncPB();
+    eq(QB.packs.yourPack("own-nl").pack.items[0].means, first.means, "the Undo reached B");
+    eq((await changesA.packChanges("own-nl"))[0].state, "undone", "A's history says it's undone");
+    await changesA.deleteYourPack("own-nl");
+    await syncPA();
+    await syncPB();
+    ok(!QA.packs.yourPack("own-nl") && !QB.packs.yourPack("own-nl"), "deleted on both");
+    eq(relayCalls, [], "nothing went to the relay");
+  } finally {
+    globalThis.fetch = realFetch;
+  }
+});
+
 await test("a file past the read limit never replaces a readable one: the sync says so and sends nothing, and a fresh device still takes the last", async () => {
   const kind = thing({ small: at(1, "small") }, { id: "big-things" });
   const s = memoryStore();
@@ -1136,73 +1183,6 @@ await test("packs: a copy the device can't take yet (the relay's furthest change
   eq(PC.packs.yourPack("check-nl")?.pack.name, "Renamed", "taken after");
 });
 
-await test("pack inbox: a storage copy past 50 changes keeps its latest title when the backlog arrives", async () => {
-  const [A, B] = [await device("backlog-a"), await device("backlog-b")];
-  const { applyChange } = await import(moduleOf("study/pack-authoring.js", A.name));
-  for (const d of [A, B]) {
-    await d.packs.loadPacks();
-    d.packs.setPacksAccount("acct-1");
-    d.packs.setRelayLatest(60);
-  }
-  ok((await A.packs.savePack(NL)).ok, "A has the pack");
-  const changes = [];
-  for (let seq = 1; seq <= 60; seq++) {
-    const change = seq === 1 || seq === 60
-      ? { kind: "edit", name: seq === 1 ? "Old title" : "Latest title" }
-      : { kind: "add", items: [{ id: `backlog-${seq}`, text: `kaart ${seq}`, means: `card ${seq}` }] };
-    const id = `chg_backlog${seq}`;
-    const next = applyChange(A.packs.yourPack(NL.id).pack, change);
-    ok(next.pack, JSON.stringify(next.problems));
-    const saved = await A.packs.savePack(next.pack, { by: "test", change: id, through: seq, applied: id });
-    ok(saved.ok, JSON.stringify(saved.errors));
-    changes.push({ id, seq, packId: NL.id, kind: change.kind, change, source: "device:A", said: "changed the pack" });
-  }
-  // B gets A's latest copy through storage before taking any of the relay's backlog.
-  const store = memoryStore();
-  await A.sync.syncWith(store, TAG, DA, {}, undefined);
-  await B.sync.syncWith(store, TAG, DB, {}, undefined);
-  const copy = plain(B.packs.yourPack(NL.id));
-  eq(copy.changes.length, 50, "only the last 50 ids remain");
-  ok(!copy.changes.includes(changes[0].id), "the first change's id is gone");
-  eq([copy.pack.name, copy.through], ["Latest title", 60], "B has the latest copy");
-  const globals = Object.fromEntries(["fetch", "document", "addEventListener", "matchMedia", "lxThemeSheets", "CSSStyleSheet", "setTimeout", "clearTimeout"].map((key) => [key, Object.getOwnPropertyDescriptor(globalThis, key)]));
-  const reports = [];
-  let waiting = changes;
-  try {
-    globalThis.document = { hidden: true, documentElement: {}, addEventListener() {} };
-    globalThis.addEventListener = () => {};
-    globalThis.matchMedia = () => ({ matches: false });
-    globalThis.lxThemeSheets = {};
-    // theme.js makes its stylesheets when it loads; Node has none, and this test never draws one.
-    globalThis.CSSStyleSheet = class { replaceSync() {} };
-    globalThis.setTimeout = () => 0;
-    globalThis.clearTimeout = () => {};
-    globalThis.fetch = async (url, init = {}) => {
-      const path = String(url);
-      let body = {};
-      if (path === "/api/packs/device") body = { latest: 60 };
-      else if (path.startsWith("/api/packs/inbox?")) {
-        body = { changes: waiting };
-        waiting = [];
-      } else if (/^\/api\/packs\/changes\/[^/]+\/report$/.test(path)) reports.push(JSON.parse(init.body));
-      else if (!path.startsWith("/api/packs/copies/")) throw new Error(`not here: ${path}`);
-      return new Response(JSON.stringify(body), { status: 200 });
-    };
-    const inbox = await import(moduleOf("study/pack-inbox.js", B.name));
-    inbox.startPackInbox({ account: "acct-1" });
-    await inbox.checkPackInbox();
-    ok(inbox.packInboxStatus().ok, inbox.packInboxStatus().error);
-    eq(B.packs.yourPack(NL.id).pack.name, "Latest title", "the backlog must not overwrite the latest title");
-    eq(B.packs.yourPack(NL.id), copy, "the storage copy stays as it was");
-    eq(reports.map((r) => r.state), changes.map(() => "applied"), "every change already covered is reported applied");
-  } finally {
-    for (const [key, descriptor] of Object.entries(globals)) {
-      if (descriptor) Object.defineProperty(globalThis, key, descriptor);
-      else delete globalThis[key];
-    }
-  }
-});
-
 await test("packs: a relay change arriving during a storage read stays on the device and in its file", async () => {
   const [SA, SB] = [await device("slow-a"), await device("slow-b")];
   for (const d of [SA, SB]) {
@@ -1345,41 +1325,6 @@ await test("packs: a pack the relay deleted, made again by a later change that a
   ok((await MA.packs.restorePack("check-nl")).ok, "and restored");
 });
 
-await test("pack inbox: its next round isn't scheduled once the page is gone (no error from a timer after a test)", async () => {
-  const real = { fetch: globalThis.fetch, document: globalThis.document, addEventListener: globalThis.addEventListener, matchMedia: globalThis.matchMedia };
-  const errors = [];
-  const caught = (error) => errors.push(String(error?.message ?? error));
-  process.on("unhandledRejection", caught);
-  // Only the browser's device label is stood in, as in the inbox test below.
-  const label = registerHooks({
-    load(url, context, next) {
-      if (url === moduleOf("lx/look-sync.js", "inbox-page-gone")) return { format: "module", source: 'export const deviceLabel = () => "P, browser";', shortCircuit: true };
-      return next(url, context);
-    },
-  });
-  try {
-    globalThis.document = { hidden: true, documentElement: {}, addEventListener() {} };
-    globalThis.addEventListener = () => {};
-    globalThis.matchMedia = () => ({ matches: false, addEventListener() {}, removeEventListener() {} });
-    globalThis.fetch = async () => Response.json({ changes: [] });
-    const inbox = await import(moduleOf("study/pack-inbox.js", "inbox-page-gone"));
-    inbox.startPackInbox({ account: "acct-page-gone" });
-    // The page goes while its first round is still out.
-    delete globalThis.document;
-    await new Promise((resolve) => setTimeout(resolve, 200));
-    eq(errors.filter((message) => /document/.test(message)), [], "the round's end schedules nothing without a page");
-  } finally {
-    label.deregister();
-    process.off("unhandledRejection", caught);
-    for (const [key, value] of Object.entries(real)) {
-      if (value === undefined) delete globalThis[key];
-      else globalThis[key] = value;
-    }
-  }
-});
-
-
-
 await test("packs: a delete beats a copy of the same change from a device whose clock ran ahead", async () => {
   const [QA, QB] = [await device("qa"), await device("qb")];
   for (const d of [QA, QB]) {
@@ -1398,75 +1343,6 @@ await test("packs: a delete beats a copy of the same change from a device whose 
   await sb();
   await sa();
   ok(!QA.packs.yourPack("check-nl") && !QB.packs.yourPack("check-nl"), "gone on both");
-});
-
-await test("pack inbox: a grammar download's 503 leaves a valid update to retry after the grammar arrives", async () => {
-  const d = await device("inbox-grammar");
-  await d.packs.loadPacks();
-  d.packs.setPacksAccount("acct-inbox");
-  ok((await d.packs.savePack(NL, { by: "test" })).ok, "the pack is here");
-  const grammar = await import(moduleOf("lang/grammar.js", d.name));
-  const format = await import(moduleOf("study/pack-format.js", d.name));
-  const next = structuredClone(grammar.seedGrammar("nl"));
-  next.revision = 2;
-  next.patterns["test-added"] = { name: "A new pattern", about: "A pattern published after this device's grammar.", after: [], source: { by: "A test", at: "2026-11-06" } };
-  const checked = grammar.checkGrammar(next);
-  ok(checked.grammar, JSON.stringify(checked.errors));
-  const version = await grammar.grammarVersion(checked.grammar);
-  const entry = grammar.grammarEntry(checked.grammar, version);
-  const pack = d.packs.yourPack(NL.id).pack;
-  const item = { ...pack.items[0], concepts: ["test-added"] };
-  const updated = { ...pack, items: [item, ...pack.items.slice(1)] };
-  const installed = d.packs.allPacks();
-  ok(!format.checkPack(updated, { installed }).pack, "the old grammar doesn't know the pattern");
-  const relayed = { id: "chg_grammar", packId: NL.id, kind: "update", seq: 1, source: "oauth:Test", said: "updated a sentence", change: { kind: "update", items: [item] } };
-  const saved = Object.fromEntries(["fetch", "document", "addEventListener", "matchMedia", "setTimeout", "lxThemeSheets", "CSSStyleSheet"].map((key) => [key, Object.getOwnPropertyDescriptor(globalThis, key)]));
-  const keptGrammar = stored.get("lx.grammar.v1");
-  const reports = [];
-  let downloads = 0;
-  try {
-    // Only the inbox runs: no page is drawn and no background poll is scheduled.
-    globalThis.document = { hidden: true, documentElement: {}, addEventListener() {} };
-    globalThis.addEventListener = () => {};
-    globalThis.matchMedia = () => ({ matches: false, addEventListener() {} });
-    globalThis.setTimeout = () => 0;
-    globalThis.lxThemeSheets = {};
-    // theme.js makes its stylesheets when it loads; Node has none, and this test never draws one.
-    globalThis.CSSStyleSheet = class { replaceSync() {} };
-    globalThis.fetch = async (url, init = {}) => {
-      const path = String(url);
-      const json = (body) => Response.json(body);
-      if (path === "/library/catalogue.json") return json({ grammar: { nl: entry } });
-      if (path === entry.url) return downloads++, new Response(null, { status: 503 });
-      if (path === "/api/packs/device") return json({ latest: 1 });
-      if (path.startsWith("/api/packs/inbox?")) return json({ changes: [relayed] });
-      if (path === `/api/packs/copies/${NL.id}`) return json({ ok: true });
-      if (path === `/api/packs/changes/${relayed.id}/report`) return reports.push(JSON.parse(init.body)), json({ ok: true });
-      throw new Error(`not here: ${path}`);
-    };
-    const inbox = await import(moduleOf("study/pack-inbox.js", d.name));
-    inbox.startPackInbox({ account: "acct-inbox" });
-    await inbox.checkPackInbox();
-    const before = await d.packs.keptChange(relayed.id);
-    const reportsBefore = reports.length;
-    ok(downloads > 0, "the grammar download failed with 503");
-    ok(grammar.useGrammar(checked.grammar, version), "the grammar arrives later");
-    const valid = format.checkPack(updated, { installed });
-    ok(valid.pack, `the update now passes validation: ${JSON.stringify(valid.errors)}`);
-    await inbox.checkPackInbox();
-    eq(d.packs.yourPack(NL.id).pack.items[0].concepts, ["test-added"], "redelivery applies the update after the grammar arrives");
-    eq(before.outcome, null, "the failed download left no final receipt");
-    eq(reportsBefore, 0, "no refusal was reported to the relay");
-    eq((await d.packs.keptChange(relayed.id)).outcome, "applied", "the retry is kept as applied");
-    eq(reports.map((report) => report.state), ["applied"], "only the applied result is reported");
-  } finally {
-    for (const [key, descriptor] of Object.entries(saved)) {
-      if (descriptor) Object.defineProperty(globalThis, key, descriptor);
-      else delete globalThis[key];
-    }
-    if (keptGrammar === undefined) stored.delete("lx.grammar.v1");
-    else stored.set("lx.grammar.v1", keptGrammar);
-  }
 });
 
 // ---------- blobs: files of their own, named by their content ----------

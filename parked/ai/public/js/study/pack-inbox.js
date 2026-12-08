@@ -34,7 +34,7 @@ import { isOurLanguage } from "../lang/index.js";
 import { checkAudio, fitAudio, mergeAudio } from "./pack-audio.js";
 import { fetchClip } from "./clips.js";
 import { allPacks, changesOf, claimPack, deletePack, isPackOn, keepChange, keptChange, loadPacks, onPacksChange, packsBatch, savePack, setPacksAccount, setRelayAsk, setRelayLatest, yourPack, yourPacks } from "./packs.js";
-import { deviceLabel } from "../lx/look-sync.js";
+import { deviceLabel } from "../lx/device-label.js";
 import { fetchRetrying, jittered, onReconnect } from "../lx/retry.js";
 
 const KEY = "lx.pack-inbox.v1";

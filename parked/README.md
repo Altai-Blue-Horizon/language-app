@@ -90,7 +90,11 @@ Left in place on purpose:
 - The design system's builders for these parts (`lx/ui.js`: book tiles, the AI card, requests, chat) and the parts they build, still listed in `lx/parts.js`.
 - `sync.js ACCOUNT_KINDS` still names the reader's kinds (`highlights`, `reading-place`, `texts`): it mirrors what Lexicommons' server accepts, so it is decided with our own backend (step 4).
 - A few style selectors name a parked part inside `:is()` or `:not()` (e.g. `.lx-ai-body`, `.lx-today-translate`): taking an alternative out of those changes which rule wins, so they stay; they match nothing.
-- `look-sync.js` and `pack-inbox.js` keep their AI pace; the app now tells them no AI is connected, so they check at the quiet pace.
+- `look-sync.js` keeps its AI pace; the app now tells it no AI is connected, so it checks at the quiet pace. (`pack-inbox.js` went to `ai/` on 7 Dec 2026: see 12.)
+
+### 12, added 7 Dec 2026 – The pack relay (`ai/public/js/study/pack-inbox.js`)
+
+Parked with the AI on Rafael's choice of option A for question 3 (`docs/backend-api.md`): the relay carried your AI's changes to every device, and the app sent your own pack edits, Undo and deletes through it. Now your own changes are made on the device (`study/pack-changes.js`, new) and reach your other devices through the account's copy (sync kind `packs`), as progress does. With it: the three relay tests of `scripts/test-sync.mjs` (in `ai/scripts/test-sync.mjs`, the split's relay half), the relay's lines in `scripts/test-retry.mjs`, the app's start of the inbox and its toasts (`shell/main.js`), the "On your other device" group of Your packs (packs your AI made elsewhere), and the edit page's line on a shared pack's Explore version. `packs.js` keeps its relay hooks (`setRelayLatest`, `setRelayAsk`, `through`) for the relay's return. `deviceLabel` moved from `lx/look-sync.js` to `lx/device-label.js` (the parked inbox's import changed with it). Browser checks that start the inbox (`packs-check`, `pack-edit-check`, `sync-check`, `poll-pace-check`, ...) are reviewed in step 5 with the others.
 
 ### 14 – Book reader and library (`reader/`)
 

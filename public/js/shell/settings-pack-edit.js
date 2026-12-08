@@ -1,6 +1,6 @@
 // Settings → Study → Packs → a pack of yours → Edit its items: search and list them, change a word or sentence and what it means,
 // delete one, add a simple one. Everything else an item has stays as it is, and nobody is asked to fill it in. A change goes through
-// study/pack-inbox.js changePack, the same check and history as any other, and can be undone.
+// study/pack-changes.js changePack, the same check and history as any other, and can be undone.
 
 import * as ui from "../lx/ui.js";
 import { el } from "../lx/ui.js";
@@ -11,7 +11,7 @@ import { itemSentence } from "../study/pack-format.js";
 import { isSentence } from "../study/pack-items.js";
 import { allPacks, onPacksChange, packAudio, yourPack } from "../study/packs.js";
 import { entersTheDayNew } from "../study/deck.js";
-import { changePack, packOnAccount, packSharedHere, undoPackChange } from "../study/pack-inbox.js";
+import { changePack, packFollowsAccount, undoPackChange } from "../study/pack-changes.js";
 import { twoStepRow } from "./settings.js";
 import { lookToast } from "./look-watch.js";
 
@@ -28,7 +28,7 @@ const hasRecording = (id, itemId) => Object.values(packAudio(id)?.voices ?? {}).
 
 // What the page can promise about where a change goes, and no more.
 function reachLine(id) {
-  if (packOnAccount(id)) return `Changes reach your other devices.${packSharedHere(id) ? " Explore keeps the version you shared until you share this one." : ""}`;
+  if (packFollowsAccount(id)) return "Changes reach your other devices.";
   return "Changes stay on this device.";
 }
 
@@ -64,7 +64,7 @@ export function packEditSettings(page, id) {
     }
     status.textContent = "";
     done();
-    lookToast("right", result.onItsWay ? "Saved. It's on its way to this device." : said[0].toUpperCase() + said.slice(1), {
+    lookToast("right", said[0].toUpperCase() + said.slice(1), {
       undo: async () => {
         const undone = await undoPackChange(result.changeId);
         lookToast(undone.ok ? "right" : "wrong", undone.ok ? "Undone" : undone.error);

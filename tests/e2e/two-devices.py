@@ -59,6 +59,21 @@ with sync_playwright() as p:
       const [row] = progress.record([{ concept: 'w:e2e-marker', grade: 3, lang: 'it' }]);
       return row.uid;
     }""")
+    relay = []
+    page_a.on("request", lambda r: relay.append(r.url) if "/api/packs/" in r.url else None)
+    # A pack of the learner's own, made and then edited on the phone (study/pack-changes.js): no relay, the account's copy carries it.
+    edited = page_a.evaluate("""async () => {
+      const packs = await import('/js/study/packs.js');
+      const changes = await import('/js/study/pack-changes.js');
+      const [pack] = (await import('/js/packs/index.js')).BUILT_IN;
+      const own = { ...pack, id: 'e2e-own', name: 'My own pack' };
+      const made = await packs.savePack(own, { by: 'You' });
+      if (!made.ok) return { error: JSON.stringify(made.errors) };
+      const first = own.items[0];
+      const edit = await changes.changePack('e2e-own', { kind: 'update', items: [{ ...first, means: 'Edited on the phone' }] }, 'changed a sentence');
+      return edit.ok ? { ok: true } : { error: JSON.stringify(edit.errors) };
+    }""")
+    check(edited.get("ok"), f"phone: makes its own pack and edits it, signed in ({edited.get('error') or 'saved'})")
     status_a = page_a.evaluate(SYNC)
     check(not status_a.get("error"), f"phone: syncs with the account ({status_a.get('error') or 'no error'})")
     files = a.request.get(f"{BASE}/api/account/sync").json()["files"]
@@ -71,6 +86,9 @@ with sync_playwright() as p:
       return progress.allEvidence().some((row) => row.uid === {marker!r});
     }}""")
     check(found, "tablet: the phone's answer is here")
+    means = page_b.evaluate("async () => (await import('/js/study/packs.js')).yourPack('e2e-own')?.pack.items[0].means ?? null")
+    check(means == "Edited on the phone", f"tablet: the phone's own pack is here, with its edit ({means})")
+    check(not relay, f"nothing went to the pack relay ({relay[:2]})")
     check(not errors_a and not errors_b, f"no errors on either page ({(errors_a + errors_b)[:3]})")
     browser.close()
 

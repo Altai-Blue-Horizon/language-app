@@ -2,6 +2,14 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 7 Dec 2026 – Your packs and your look reach your devices through the account (Rafael, option A)
+
+Question 3 of `docs/backend-api.md`. Your own pack edits, Undo and deleting a pack are made on the device and travel in the account's
+copy (sync kind `packs`), as progress does; Lexicommons' pack relay (`pack-inbox.js`), built for the AI, is parked with it and comes
+back in phase 6. The look is kept by the server as the account's own data, which it stores without reading, and each device checks it
+before using it (to build next). Reason: the checks stay in one place, the app's JavaScript; rebuilding them in PHP (option B) would
+mean two copies to keep the same forever. Rejected: C, packs only (the look would stay on one device).
+
 ## 7 Dec 2026 – The sign-in screen: nickname or email, password, Show, and who to ask (Rafael)
 
 Rafael chose option B of three mockups (plain; B with a Show button and a forgotten-password line; C adding a welcome line and an invite

@@ -1,3 +1,5 @@
+// (7 Dec 2026: the relay, study/pack-inbox.js, is parked with the AI in parked/ai. Its hooks here stay for its return: with no relay,
+// through stays 0 and every copy is within its furthest change. Your own changes are study/pack-changes.js's.)
 // The packs on this device. IndexedDB (lexicommons-packs, store packs), one record per pack:
 //   yours         { id, pack, addedAt, changedAt, by, lastChange, through, account, audio? }: study material your AI made (by:
 //                 who made the last change; lastChange: the id of the last change from your AI it took, through: that
@@ -90,7 +92,7 @@ let followsSource = null; // () => Promise<[{ id, version }]>: the packs you fol
 let followAdder = null; // (id) => Promise: follows one of Lexicommons' packs for this account, as Explore's Add does
 const optInSeen = new Set(); // Lexicommons' opt-in packs the catalog listed, this visit (sync)
 let lastLoad = null; // { checked, trusted, hashedAway, hashedHere, at }: what the last loadPacks did with the public packs
-let signedIn = null; // the account signed in (pack-inbox.js): a pack of yours made here is that account's
+let signedIn = null; // the account signed in (pack-changes.js startYourPacks): a pack of yours made here is that account's
 let downloads = null; // { language, done, total }: public packs a sync is fetching that this device hasn't got yet
 const downloadListeners = new Set();
 
@@ -978,10 +980,13 @@ export async function restorePack(id) {
   return { ok: true, pack, warnings };
 }
 
-/** Which account is signed in (pack-inbox.js sets it at start): new packs of yours are its. */
+/** Which account is signed in (pack-changes.js startYourPacks sets it at start): new packs of yours are its. */
 export function setPacksAccount(id) {
   signedIn = id ?? null;
 }
+
+/** The account signed in, as your packs know it (null signed out). */
+export const packsAccount = () => signedIn;
 
 /** Gives a pack of yours made before packs had an account (or saved before sign-in was known) to an account. */
 export async function claimPack(id, account) {

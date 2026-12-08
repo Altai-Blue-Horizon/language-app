@@ -26,6 +26,7 @@
 import * as theme from "./theme.js";
 import { emptyLook, hasChanges, mergeLooks, sameContent, sameLook, themeContent } from "./look-rules.js";
 import { fetchRetrying, jittered, onReconnect } from "./retry.js";
+import { deviceLabel } from "./device-label.js";
 
 const SYNC_KEY = "lx.look-sync.v1";
 const ACTIVE_MS = 4000;
@@ -68,13 +69,6 @@ export function sourceLabel(source) {
   return "another device";
 }
 
-/** This device in a few words ("iPhone, installed app"), as the account shows it. */
-export function deviceLabel() {
-  const ua = navigator.userAgent;
-  const os = /iPhone/.test(ua) ? "iPhone" : /iPad/.test(ua) ? "iPad" : /Android/.test(ua) ? "Android" : /Macintosh/.test(ua) ? "Mac" : /Windows/.test(ua) ? "Windows" : /Linux/.test(ua) ? "Linux" : "A device";
-  const installed = matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
-  return `${os}, ${installed ? "installed app" : "browser"}`;
-}
 
 // localStorage["lx.debug.sync"] = "1" logs every round's decisions to the console (console.debug).
 const debug = (...args) => {

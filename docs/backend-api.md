@@ -60,7 +60,7 @@ Sign in and out, `/api/me` (and rename, export, delete), the account's copy of t
 2. **The sign-in screen** (decided 7 Dec 2026: option B, built as `public/login/`; see `docs/decisions.md`). Lexicommons' sign-in page was drawn by its server and offered passkeys, Google and GitHub; it is parked
    with the server. The strategy wants a nickname or email and a password. So the app needs a new sign-in screen: a mockup for
    Rafael first. Until then, the local tests sign in through the call alone.
-3. **The look and the packs relay.** Both were built on Lexicommons' server around checks that live in the app's JavaScript: a look's
+3. **The look and the packs relay** (decided 7 Dec 2026: option A, as recommended; packs done, the look next; see `docs/decisions.md`). Both were built on Lexicommons' server around checks that live in the app's JavaScript: a look's
    CSS is checked by `lx/look-rules.js` and `css-safety.js`, a change to a pack by the pack format's own rules. Doing the same in PHP
    means writing those checks a second time, in another language, and keeping the two the same forever. The packs relay exists for
    your AI (parked, phase 6): it carries the AI's changes to every device; the app sends your own edits through it only because the

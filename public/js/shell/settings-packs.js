@@ -3,7 +3,7 @@
 // what you learned from it stays), each opening its own page: where it's from, its sentences, its recorded voices
 // (keep one, or let them take turns), what the rest of the app offers for it (pack-actions.js), and for a pack of
 // yours, a way to edit its items (settings-pack-edit.js), the changes made to it (the latest can be undone) and delete
-// (study/pack-inbox.js).
+// (study/pack-changes.js).
 
 import { plainItems, sentencesOf } from "../study/pack-items.js";
 import * as ui from "../lx/ui.js";
@@ -13,7 +13,7 @@ import { setLang } from "../lx/bidi.js";
 import { languageName } from "../lang/index.js";
 import { ITEMS, PACK, PACKS, TOPICS, onContentChange, packLanguages, sentence } from "../study/content.js";
 import { allPacks, deletedElsewhere, isPackOn, keepingNow, libraryPacks, onKeeping, onKeptChange, onPacksChange, packProblems, restorePack, RESTORE_DAYS, setPackOn, yourPack, yourPacks } from "../study/packs.js";
-import { deletePackEverywhere, missingPacks, packChanges, packOnAccount, undoPackChange } from "../study/pack-inbox.js";
+import { deleteYourPack, packChanges, packFollowsAccount, undoPackChange } from "../study/pack-changes.js";
 import { fromFor, learning, learningFrom, learningName, setLearning } from "../study/learning.js";
 import { packActions } from "../study/pack-actions.js";
 import { deckLine, deckOverview } from "../study/deck.js";
@@ -209,7 +209,6 @@ function packsLine() {
 export function packsSettings(page, back) {
   const draw = () => {
     const problems = packProblems();
-    const missing = missingPacks();
     const deleted = deletedElsewhere();
     const day = (ms) => new Date(ms).toLocaleDateString(undefined, { month: "short", day: "numeric" });
     show(
@@ -249,13 +248,6 @@ export function packsSettings(page, back) {
             "Not used",
             problems.map((problem) => ui.listRow({ title: problem.id.replace(/^library:/, ""), sub: problem.errors[0]?.message ?? "It doesn't pass the check." })),
             "Packs on this device that don't pass the check right now, so studying leaves them out.",
-          )
-        : null,
-      missing.length
-        ? ui.namedGroup(
-            "On your other device",
-            missing.map((pack) => ui.listRow({ title: pack.name, sub: "Your AI changed this pack, but it isn't on this device" })),
-            "Packs from your AI are on your other device: your AI made them before this device first opened Lexicommons. What it changes from now on comes to both.",
           )
         : null,
       deleted.length
@@ -357,8 +349,8 @@ function keepingGroup(keep) {
   return ui.group(null, [ui.listRow({ icon: keep.kept ? "check" : "cloud", title: keep.title, sub: [keep.sub, keep.bar] })]);
 }
 
-// The changes a pack of yours took on this device, newest first. Undo takes back the latest: on this device for one made here alone,
-// here and on your other devices for one that went through the relay. It never says more than that.
+// The changes a pack of yours took on this device, newest first. Undo takes back the latest: here, and on your other devices too when
+// the pack goes along with the account's copy (study/pack-changes.js). It never says more than that.
 const CHANGE_STATE = { applied: null, undone: "Undone", refused: "Not applied: it didn't pass the check here", missing: "Not applied: the pack wasn't here" };
 function changesGroup(changes, onUndo, everywhere) {
   if (!changes.length) return null;
@@ -487,7 +479,7 @@ export function packSettings(page, id, back = toPacks) {
       keepingGroup(keep),
       actions.length ? ui.group(null, actions.map((action) => ui.listRow({ title: action.label, sub: action.sub, opens: action.opens, onclick: () => action.run() }))) : null,
       el("section", { class: "lx-group" }, el("details", { class: "lx-settings-fold" }, el("summary", { part: "list-row" }, el("span", { class: "lx-row-text" }, el("span", { class: "lx-row-title" }, "About it")), icon("chevron")), el("ul", { part: "list" }, aboutRows(info)))),
-      kind === "yours" ? changesGroup(changes, undo, packOnAccount(id)) : null,
+      kind === "yours" ? changesGroup(changes, undo, packFollowsAccount(id)) : null,
       sentencesOf(pack).length || !plainItems(pack).length ? sentencesGroup(pack) : null,
       cardsGroup(pack),
       kind === "yours"
@@ -498,8 +490,7 @@ export function packSettings(page, id, back = toPacks) {
               sub: "From every device. What you've learned from it stays.",
               confirm: "Press again to delete it",
               action: async () => {
-                const { everywhere } = await deletePackEverywhere(id);
-                if (!everywhere) lookToast("wrong", "Deleted here. Lexicommons couldn't be reached, so your other devices keep it.");
+                await deleteYourPack(id);
                 location.hash = "#study/packs";
               },
             }),

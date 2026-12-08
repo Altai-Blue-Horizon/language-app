@@ -21,7 +21,7 @@ import { loadPlanKept } from "../study/plan-kept.js";
 import { loadPacks, onPacksChange, syncLibraryPacks } from "../study/packs.js";
 import { LANGUAGES } from "../lang/index.js";
 import { loadClips } from "../study/clips.js";
-import { startPackInbox } from "../study/pack-inbox.js";
+import { startYourPacks } from "../study/pack-changes.js";
 import { startSync, syncNow } from "../sync.js";
 import { loadFrequency } from "../study/frequency.js";
 import { warmWhileIdle } from "../study/warm-idle.js";
@@ -34,7 +34,7 @@ import { renderSettings } from "./settings.js";
 import { mayNeedWelcome, needsWelcome, openWelcome } from "./welcome.js";
 import { applyInterface, onInterfaceShown, speaks } from "./interface-language.js";
 import { htmlDir, htmlLang, languageLabel } from "../lx/i18n.js";
-import { lookToast, watchLook } from "./look-watch.js";
+import { watchLook } from "./look-watch.js";
 import { renderTodo, TODO_TABS } from "./todo.js";
 import { renderToday } from "../know/today.js";
 import { renderKnow } from "../know/page.js";
@@ -1180,21 +1180,8 @@ async function start() {
   app.replaceChildren(...frameParts());
   // Undo toasts, safe mode, and undoing a look that would hide the app.
   watchLook(app);
-  // Your AI's changes to your packs, from the relay (study/pack-inbox.js), each shown with Undo.
-  startPackInbox({
-    account: state.me.user.id,
-    // No AI can connect while it's parked (parked/ai): the inbox keeps its quiet pace.
-    aiConnected: () => false,
-    notify: (meaning, text, undo) =>
-      lookToast(meaning, text, {
-        undo:
-          undo &&
-          (async () => {
-            const result = await undo();
-            if (!result.ok) throw new Error(result.error);
-          }),
-      }),
-  });
+  // Your packs are the account's (study/pack-changes.js): they sync with it, and a pack made before sign-in becomes its own.
+  startYourPacks(state.me.user.id);
   // Your account's own copy of your progress, where the site keeps one (sync.js ACCOUNT_STORE): on from sign-in, nothing to connect.
   const syncStarted = startSync({ account: state.me.user.id, store: state.me.accountSync === true });
   // Back or forward to an entry with the same address as this one (a page that put another's address in its place) fires no
