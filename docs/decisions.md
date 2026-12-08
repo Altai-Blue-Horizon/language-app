@@ -10,8 +10,8 @@ them who to ask. Built as a static page of the app (`public/login/index.html`, `
 Lexicommons' was, so the plugin stays an API only; its words are a catalog of their own (`i18n/en/signin.js`), put in by the same code
 as the home page's (`page-words.js`). Two lines of the mockup wait for what they name: "get a new one by email" comes with password
 reset (phase 1), and "Report a bug" in the page's foot comes back when a signed-out report has a page (Lexicommons' was its server's).
-Lexicommons' passkey pages' scripts (`public/js/login.js`, `login-recover.js`) are no longer loaded by anything; parking them is
-proposed to Rafael. Question 2 of `docs/backend-api.md`, closed.
+Lexicommons' passkey pages' scripts (`public/js/login.js`, `login-recover.js`) were loaded by nothing after that; Rafael approved
+parking them (with `refusal-words.js` and their tests) with the old server. Question 2 of `docs/backend-api.md`, closed.
 
 ## 7 Dec 2026 – The app gets its own address (Rafael)
 

@@ -36,7 +36,15 @@ const CASES = [
   [{ error: 42 }, SOMETHING_WRONG],
 ];
 
+test("the rule from before is caught (plant): it shows a bare code", () => {
+  const before = (body) => body?.error || SOMETHING_WRONG;
+  ok(CASES.some(([body]) => bare(before(body))), "the old rule showed no code");
+});
 
+test("each refusal's words, never its code", () => {
+  for (const [body, want] of CASES) ok(refusalWords(body) === want, `${JSON.stringify(body)} → ${JSON.stringify(refusalWords(body))}, not ${JSON.stringify(want)}`);
+  return `${CASES.length} shapes`;
+});
 
 test("every bare code the server sends in `error` reads as words", () => {
   const codes = new Set();
@@ -49,6 +57,14 @@ test("every bare code the server sends in `error` reads as words", () => {
   return `${codes.size} codes`;
 });
 
+test("both sign-in pages take their words from it, and build none from a body's error", () => {
+  for (const page of ["login.js", "login-recover.js"]) {
+    const source = readFileSync(join(ROOT, "public/js", page), "utf8");
+    ok(/import \{[^}]*refusalWords[^}]*\} from "\.\/refusal-words\.js"/.test(source), `${page} doesn't import refusalWords`);
+    ok(/throw new Error\(refusalWords\(data\)\)/.test(source), `${page} doesn't throw refusalWords(data)`);
+    ok(!/new Error\([^)]*data\.error/.test(source), `${page} builds an error from data.error`);
+  }
+});
 
 console.log(`\n${passed} passed, ${failed} failed`);
 process.exit(failed ? 1 : 0);

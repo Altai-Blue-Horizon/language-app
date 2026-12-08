@@ -32,8 +32,6 @@ two-device check now signs in through it. Next: question 3 (the look and the pac
   question 3 of `docs/backend-api.md` is decided.
 - The sign-in page's foot has Privacy and Terms only: "Report a bug" comes back when a signed-out report has a page (it was Lexicommons'
   server's). Privacy and Terms are still Lexicommons' own pages (step 5, with the catalogue and the front page).
-- Lexicommons' passkey sign-in scripts (`public/js/login.js`, `login-recover.js`) and their tests' lines are loaded by nothing now:
-  parking them is waiting for Rafael's yes.
 - The front page (`public/index.html`, Lexicommons') still says "Start learning" to `/login?new=1`, which now opens the sign-in page:
   the front page is reviewed in step 5.
 - The server's tests empty the plugin's tables and remove every learner of the local WordPress (never the website's).

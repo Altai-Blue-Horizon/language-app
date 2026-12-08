@@ -219,7 +219,6 @@ const THROUGH = [
   ["public/js/lx/look-sync.js", /async function call\(path, \{ idempotent = false, \.\.\.options \} = \{\}\) \{\n  const response = await fetchRetrying\(/],
   ["public/js/study/pack-inbox.js", /async function call\(path, \{ idempotent = false, \.\.\.options \} = \{\}\) \{\n  const response = await fetchRetrying\(/],
   ["public/js/study/pack-inbox.js", /send\("PUT", "\/api\/packs\/device", body, \{ idempotent: true \}\)/],
-  ["public/js/login.js", /async function post\(path, body\) \{\n  const response = await fetchRetrying\(/],
 ];
 const BACKGROUND = ["public/js/lx/look-sync.js", "public/js/study/pack-inbox.js", "public/js/sync.js", "public/js/study/packs.js"];
 const rawFetch = (text) => /(^|[^.\w])fetch\(/m.test(text.replace(/fetchRetrying\(/g, ""));
