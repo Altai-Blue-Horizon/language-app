@@ -2,6 +2,15 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 7 Dec 2026 – The app gets its own address (Rafael)
+
+The app lives at its own address on the ABH hosting (`app.altai-blue-horizon.org`; staging at a test address set in step 5), not under
+the website at `/app/`. Reason: Lexicommons' app uses addresses from the start of its site (`/js/…`, `/api/…`, `/login`, `/library/…`)
+and has its own front page; with its own address none of that changes and nothing collides with WordPress, while under `/app/` every
+address in the app would have to be rewritten. How it reaches the plugin: the address's own folder holds the app's files, and `/api/`
+there hands the request to the website's WordPress, where `abh-learn` answers it (built and checked in step 5). Question 1 of
+`docs/backend-api.md`, closed.
+
 ## 6 Dec 2026 – The server answers Lexicommons' own calls (Claude, for Rafael's review)
 
 Taken by Claude alone, as Rafael asked on 6 Dec ("go as far as you can alone"); he reviews it afterwards. The `abh-learn` plugin

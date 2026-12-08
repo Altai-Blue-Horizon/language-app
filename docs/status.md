@@ -12,7 +12,7 @@ Phase 0 (Foundation), step 3 done (6 Dec 2026): every item of the approved list 
 2. [x] Bring in Lexicommons: copy the code, record its version, set up GitHub Actions to run the tests.
 3. [x] Strip it down: park the approved list (decisions.md, 4 Dec 2026) in `parked/`, one item at a time; bring back the grammar book.
 4. [ ] Backend: extend the `abh-learn` plugin with the jobs the app needs (login, sync files, progress clears, error reports).
-5. [ ] Connect and deploy: the app talks to the plugin and runs on staging at `/app/`.
+5. [ ] Connect and deploy: the app talks to the plugin and runs on staging at its own test address.
 6. [ ] Check: Rafael logs in with a test account, does a lesson, and sees the progress on a second device.
 
 ## Next

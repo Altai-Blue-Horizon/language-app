@@ -53,7 +53,7 @@ Sign in and out, `/api/me` (and rename, export, delete), the account's copy of t
 
 ## Three questions for Rafael (the plugin works either way)
 
-1. **Where the app lives.** Lexicommons' app expects to own its site: its files and calls start at `/` (`/js/…`, `/api/…`, `/login`,
+1. **Where the app lives** (decided 7 Dec 2026: its own address, `app.altai-blue-horizon.org`). Lexicommons' app expects to own its site: its files and calls start at `/` (`/js/…`, `/api/…`, `/login`,
    `/library/…`), and its landing page is the site's home page. On our hosting WordPress owns `/`. Either the app gets its own
    address (e.g. `app.altai-blue-horizon.org`, served from the same hosting and WordPress, nothing in the app changes), or it moves
    under `/app/` (every address in the app changes, a large change). Recommendation: its own address. Needed before step 5.

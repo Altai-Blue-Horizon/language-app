@@ -207,7 +207,7 @@ A few anonymous numbers guide course revision and what to build next.
 
 ## Hosting
 
-- **ABH hosting (iTools).** The app's files are served from the hosting (e.g. `/app/`); the backend is the adapted WordPress plugin `abh-learn`; course packs, pictures and audio are plain files; deploy stays GitHub Actions → FTPS.
+- **ABH hosting (iTools).** The app's files are served from the hosting at the app's own address (`app.altai-blue-horizon.org`; decided by Rafael on 7 Dec 2026); the backend is the adapted WordPress plugin `abh-learn`; course packs, pictures and audio are plain files; deploy stays GitHub Actions → FTPS.
 - **The backend's jobs (about 15):** sign-up, login, logout, password change and reset (on WordPress user accounts), account info, export and deletion, storing progress files for sync, clearing progress with undo, error reports. Learning itself runs on the phone.
 - **Limits:** fine for hundreds to a few thousand active learners; WordPress updates are checked before going live; regular backups. Because the backend only stores accounts and files, it can move to a bigger server later without changing the app.
 - **Later:** connecting learners' own AI needs extra work in PHP (phase 6).
@@ -222,7 +222,7 @@ Each phase ends with a usable, tested app; nothing from a later phase is started
 
 | Phase | Goal | Contains | Done when |
 | --- | --- | --- | --- |
-| 0. Foundation | Base runs | Lexicommons stripped down, rulebook, backend jobs added to the abh-learn plugin | The stripped app runs at /app/ on the ABH hosting; a test account logs in, learns and syncs between two devices |
+| 0. Foundation | Base runs | Lexicommons stripped down, rulebook, backend jobs added to the abh-learn plugin | The stripped app runs at its own address on the ABH hosting; a test account logs in, learns and syncs between two devices |
 | 1. Core (MVP) | Learning works | Learn/Repeat, three memories, tiers, session sizes, Repeat paths, nickname/email login, offline, sounds and reactions, first-5-minutes flow, anonymous measuring | The builder and 5 testers use it daily for 2 weeks |
 | 2. Italian | First real course (test language) | A1 curriculum with output tasks, editor and import, building forms, transform, find the mistake | A tester finishes A1 |
 | 3. Kazakh | Main language | Script course and switch, ending builder, letter row, audio, Ulgii variants, Kazakh A1 checked by the ABH team | First Kazakh learners from ABH |
