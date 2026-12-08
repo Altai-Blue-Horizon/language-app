@@ -74,6 +74,16 @@ Notes for bringing parts back:
 - `package.json`: its commands for the server (`local`, `dev`, `deploy`, `typecheck`, `db:migrate`) are gone; its packages for the server (hono, wrangler, the MCP and OAuth libraries) stay listed until a fresh `package-lock.json` can be made (it needs the npm registry, which Claude's workspace can't reach): step 4, when our own build is set up.
 - The browser checks (`scripts/*-check.mjs`) still start this server; they are reviewed in step 5 (see `docs/decisions.md`).
 
+## Look editor – Make it yours (`look-editor/`, 7 Dec 2026)
+
+Rafael, 7 Dec 2026: learners choose from ready-made themes; the free editor is parked "for now", and may come back for admins to design our own themes. It was Settings → Appearance → Make it yours and the pages behind it: Colors (every color, fonts and corners), Images (the background and each section's own), Custom CSS (with any token and the parts reference), Your themes (the list, importing a theme file, recent looks) and each theme's own page (name, base, duplicate, share, delete). Nothing moves whole: the pages were in `shell/settings.js` and their parts in `lx/appearance.js`, so `look-editor/wiring.patch` holds every line cut (applied in reverse it puts them back; it also holds the line that puts the NGO's themes first in the picker, to keep). Their old addresses now open Appearance.
+
+Left in place on purpose:
+
+- The admin's design system page (`/design/`, Settings → Admin) keeps its editor panel (`buildAppearance`: colors, custom CSS, images, share, recent looks, start over), and with it the parts of `lx/appearance.js` it uses.
+- The theme engine (`lx/theme.js`) can still hold themes of yours, and Appearance still shows a "Yours" row when there are any (made on the design page, or synced from another device): your look travels with the account (`lx/look-account.js`).
+- The editor pages' styles in the CSS, which match nothing now.
+
 ## 14, 17 and 12 – The reader, Translate and the AI (parked together)
 
 The three lean on each other (the reader's books feed Translate and the AI; the AI practices from the reader), so they were parked in one step. Shared by the three, at the top of `parked/`:

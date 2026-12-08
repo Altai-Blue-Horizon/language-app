@@ -23,7 +23,7 @@ import { el } from "../lx/ui.js";
 import { icon } from "../lx/icons.js";
 import { SIGN_IN_WAYS } from "../lx/brands.js";
 import * as theme from "../lx/theme.js";
-import { anyTokenEditor, colourEditor, cssEditor, flagPicker, imageEditor, importTheme, partsReference, recentLooks, sectionImageEditor, statusLine, themeDetails, themeList, themePicker, typeAndShapeEditor } from "../lx/appearance.js";
+import { flagPicker, statusLine, themePicker } from "../lx/appearance.js";
 import { lookToast } from "./look-watch.js";
 import { ITEMS, contentLanguage } from "../study/content.js";
 import { placementOn } from "../study/path-place.js";
@@ -155,9 +155,6 @@ export function drawnEmpty(id, words, pose) {
     .catch(() => {});
   return state;
 }
-
-/** The same as a list of its own, on a page with no list there. */
-const wordsList = (title, ...words) => el("ul", { part: "list" }, wordsRow(title, ...words));
 
 export const emptyRow = (text) => el("li", { part: "list-row", class: "lx-row-empty" }, el("span", { class: "lx-row-text lx-muted" }, text));
 // A group named as a choice is (its words over what's in it, no heading): see ui.namedGroup.
@@ -449,10 +446,11 @@ function appearance(page) {
     ui.pageTitle("Appearance"),
     el("section", { class: "lx-group lx-theme-group" }, el("div", { class: "lx-theme-head" }, el("h2", { part: "group-label" }, "Theme"), tinta), picker.node),
     status,
-    // Text size, drawings and animations right under the built-in themes, in reach; then the ready-made themes; Make it yours and Layout at the foot.
+    // Text size, drawings and animations right under the built-in themes, in reach; then the ready-made themes; Layout at the foot. (Make
+    // it yours, the free look editor, is parked: parked/look-editor, Rafael 7 Dec 2026.)
     ui.group(null, [choice("text"), choice("art"), choice("motion")]),
     picker.more,
-    ui.group(null, [ui.listRow({ title: "Make it yours", href: "#settings/appearance/edit" }), ui.listRow({ title: "Layout", href: "#settings/appearance/layout" })]),
+    ui.group(null, [ui.listRow({ title: "Layout", href: "#settings/appearance/layout" })]),
   );
   return { title: "Appearance", dispose: () => picker.dispose() };
 }
@@ -479,142 +477,7 @@ function layoutPage(page) {
   return { title: "Layout", back: toAppearance };
 }
 
-// Making a look your own: what you can change in the theme in use, and every look you've kept.
-function editPage(page) {
-  const inUse = el("section", { class: "lx-group" });
-  const renderInUse = (now) => {
-    const current = theme.themeInUse();
-    const colours = Object.keys(now.look.tokens).filter((name) => !/^--m-(right|wrong|slipping)-(bg|edge)$/.test(name)).length;
-    // The sections' own backgrounds count as one entry: "Background, Logo, 6 sections".
-    const isSection = (slot) => slot.startsWith("background-") && slot.slice("background-".length) in theme.SECTIONS;
-    const named = (slot) => (slot === "background" ? "Background" : slot === "mark" ? "Logo" : slot);
-    const slots = Object.keys(now.look.images);
-    const sectionCount = slots.filter(isSection).length;
-    const images = [...slots.filter((slot) => !isSection(slot)).map(named), ...(sectionCount ? [`${sectionCount} section${sectionCount === 1 ? "" : "s"}`] : [])];
-    const yours = current.kind === "yours";
-    const count = theme.themes().length;
-    inUse.replaceChildren(
-      el(
-        "ul",
-        { part: "list" },
-        ui.listRow({ title: "Colors", value: colours ? `${colours} changed` : "Theme's own", href: "#settings/appearance/colors" }),
-        ui.listRow({ title: "Images", value: images.length ? images.join(", ") : "None", href: "#settings/appearance/images" }),
-        ui.listRow({ title: "Custom CSS", value: now.look.css ? bytes(new TextEncoder().encode(now.look.css).length) : "None", href: "#settings/appearance/css" }),
-        ...(yours ? [ui.listRow({ title: "Name, duplicate, share", href: `#settings/appearance/themes/${current.id}` })] : []),
-      ),
-      el("p", { part: "group-note" }, yours ? `Changes save to ${current.name}, and your other devices follow.` : `Changing anything starts a new theme of yours from ${current.name}.`),
-      el(
-        "ul",
-        { part: "list", class: "lx-edit-more" },
-        ui.listRow({ title: "Your themes", value: count ? String(count) : "None yet", href: "#settings/appearance/themes" }),
-        // The way out of a broken look, behind its row (an explanation, not a note: docs/design-bible.md).
-        wordsRow("If a look breaks the app", `Open ${location.host}/app/?safe to turn the look off while you fix it.`),
-      ),
-    );
-  };
-  renderInUse(theme.getSettings());
-  page.replaceChildren(ui.pageTitle("Make it yours"), inUse);
-  return { title: "Make it yours", back: toAppearance, dispose: theme.onChange((next) => renderInUse(next)) };
-}
-
-// Your themes: each one's page, importing a theme file, and recent looks on this device.
-function themesPage(page) {
-  const status = statusLine();
-  const list = themeList({ href: (id) => `#settings/appearance/themes/${id}` });
-  const importer = importTheme({ say: status.say });
-  const recent = recentLooks({ say: status.say });
-  page.replaceChildren(
-    ui.pageTitle("Your themes"),
-    status,
-    el("section", { class: "lx-group" }, list.node),
-    // Its one button says what it does: no name over it.
-    el("section", { class: "lx-group" }, importer.node),
-    labelled("Recent looks", recent.node),
-  );
-  return { title: "Your themes", back: toEdit, dispose: disposeAll(list, recent) };
-}
-
-// One of your themes.
-function themePage(page, id) {
-  const status = statusLine();
-  const toThemes = { href: "#settings/appearance/themes", label: "Your themes" };
-  const details = themeDetails({
-    id,
-    say: status.say,
-    href: (sub) => `#settings/appearance/${sub}`,
-    onDuplicated: (copy) => {
-      location.hash = `#settings/appearance/themes/${copy}`;
-      lookToast("right", `Made ${theme.savedTheme(copy)?.name ?? "a copy"}`);
-    },
-    onDeleted: ({ name, undo }) => {
-      location.hash = "#settings/appearance/themes";
-      lookToast("right", `Deleted ${name}`, { undo });
-    },
-  });
-  if (!details) {
-    page.replaceChildren(ui.pageTitle("Not here"), el("p", { class: "lx-muted" }, "That theme isn't on this device. It may have been deleted, or not arrived yet."));
-    return { title: "Theme", back: toThemes };
-  }
-  page.replaceChildren(ui.pageTitle(details.title), status, details.node);
-  const title = page.querySelector('[data-part="page-title"]');
-  const stop = theme.onChange(() => {
-    const entry = theme.savedTheme(id);
-    if (entry) title.textContent = entry.name;
-  });
-  return { title: details.title, back: toThemes, dispose: disposeAll(details, { dispose: stop }) };
-}
-
 const toAppearance = { href: "#settings/appearance", label: "Appearance" };
-const toEdit = { href: "#settings/appearance/edit", label: "Make it yours" };
-// Spread into a page's children: nothing outside safe mode.
-const safeNote = () => (theme.SAFE_MODE ? [ui.feedback("slipping", "Safe mode", "Your look is saved but not shown here. Leave safe mode to see it.")] : []);
-const disposeAll = (...editors) => () => editors.forEach((e) => e.dispose());
-/** Where an editor's changes go: the theme in use, or a new theme of yours if it's a built-in one. */
-const savesTo = () => {
-  const current = theme.themeInUse();
-  return current.kind === "yours" ? `Saves to ${current.name}.` : `Starts a new theme of yours from ${themeLabel(current.id, current.name)}.`;
-};
-
-function colours(page) {
-  const status = statusLine();
-  const editor = colourEditor({ say: status.say });
-  const type = typeAndShapeEditor({ say: status.say });
-  page.replaceChildren(ui.pageTitle("Colors", savesTo()), ...safeNote(), status, editor.node, type.node);
-  return { title: "Colors", back: toEdit, dispose: disposeAll(editor, type) };
-}
-
-function customCss(page) {
-  const status = statusLine();
-  const editor = cssEditor({ say: status.say });
-  const tokens = anyTokenEditor({ say: status.say });
-  page.replaceChildren(
-    ui.pageTitle("Custom CSS", savesTo()),
-    ...safeNote(),
-    editor.node,
-    status,
-    partsReference(editor),
-    wordsList("How your CSS works", "Your CSS always wins over the app's, so plain selectors work.", "Outside links and @import are removed, so a look can't reach another server. Use your images from Images as var(--image-name). CSS that hides the app is undone at once."),
-    tokens.node,
-  );
-  return { title: "Custom CSS", back: toEdit, dispose: disposeAll(editor, tokens) };
-}
-
-function images(page) {
-  const status = statusLine();
-  const editor = imageEditor({ say: status.say, sectionHref: (id) => `#settings/appearance/images/${id}` });
-  page.replaceChildren(ui.pageTitle("Images", savesTo()), ...safeNote(), status, editor.node);
-  return { title: "Images", back: toEdit, dispose: editor.dispose };
-}
-
-// One section's own background. Its background shows behind the page while it's open (main.js puts the page's own
-// back when you leave).
-function sectionImages(page, id) {
-  const status = statusLine();
-  const editor = sectionImageEditor({ say: status.say, section: id });
-  page.replaceChildren(ui.pageTitle(editor.title), ...safeNote(), status, editor.node);
-  return { title: editor.title, back: { href: "#settings/appearance/images", label: "Images" }, dispose: editor.dispose };
-}
-
 // ---------- Study ----------
 
 function describeQuick(s) {
@@ -1331,21 +1194,11 @@ export function renderSettings(page, rest, ctx, params = {}) {
   let view;
   if (section === "account" && sub === "email") view = emailPage(page);
   else if (section === "account") view = account(page, ctx, params);
-  else if (section === "appearance" && sub === "edit") view = editPage(page);
   else if (section === "appearance" && sub === "layout") view = layoutPage(page);
-  else if (section === "appearance" && sub === "colors") view = colours(page);
-  else if (section === "appearance" && sub === "css") view = customCss(page);
-  else if (section === "appearance" && sub === "images" && part in theme.SECTIONS) view = sectionImages(page, part);
-  else if (section === "appearance" && sub === "images") view = images(page);
-  else if (section === "appearance" && sub === "themes" && part) view = themePage(page, part);
-  else if (section === "appearance" && (sub === "themes" || sub === "share")) {
-    // Share and recent looks (26 Oct) became Your themes.
-    if (sub === "share") history.replaceState(history.state, "", "#settings/appearance/themes");
-    view = themesPage(page);
-  }
   else if (section === "appearance" && sub === "flags") view = flagsPage(page);
   else if (section === "appearance") {
-    // The old single page's address opens the menu that replaced it.
+    // The old single page's address opens the menu that replaced it; so do the free look editor's pages (Make it yours, Colors, Images,
+    // Custom CSS, Your themes: parked in parked/look-editor).
     if (sub) history.replaceState(history.state, "", "#settings/appearance");
     view = appearance(page);
   }

@@ -41,7 +41,7 @@ const ok = (cond, what) => {
 // The flag themes as the app offers them: one per flag (India's stands for four languages), each palette worked out from its flag.
 const flagThemes = P.READY_THEMES.filter((t) => t.group === "flag").map((t) => ({ ...P.readyPalette(t.id), id: t.id, name: t.name, langs: t.langs }));
 const motifThemes = Object.entries(P.MOTIFS).map(([lang, t]) => ({ lang, ...t }));
-const ALL = [...P.GENERAL, ...motifThemes, ...flagThemes];
+const ALL = [...P.OURS, ...P.GENERAL, ...motifThemes, ...flagThemes];
 const unreadable = (theme) => P.contrastPairs(P.themeTokens(theme), theme).filter(([, a, b, ratio]) => P.contrast(a, b) < ratio - 1e-9);
 const MIN_APART = 0.12;
 
@@ -54,7 +54,7 @@ test("a theme that doesn't read is caught (plants)", () => {
   ok(P.apartFor("#5ab0f0", "#62b4f0") < MIN_APART, "two blues counted apart");
 });
 
-test(`every theme reads (${ALL.length}: ${P.GENERAL.length} general, ${motifThemes.length} motif, ${flagThemes.length} flag)`, () => {
+test(`every theme reads (${ALL.length}: ${P.OURS.length} ours, ${P.GENERAL.length} general, ${motifThemes.length} motif, ${flagThemes.length} flag)`, () => {
   const bad = ALL.map((t) => [t.id, unreadable(t)]).filter(([, f]) => f.length);
   ok(!bad.length, bad.map(([id, f]) => `${id}: ${f.map(([w, a, b, r]) => `${w} ${P.contrast(a, b).toFixed(2)} < ${r}`).join(", ")}`).join("; "));
 });
@@ -252,21 +252,39 @@ test("every motif theme's scene: its picture (public/themes/motifs/<id>.webp) at
   return `${motifThemes.length} scenes`;
 });
 
+// The theme a new learner starts with (Rafael, 7 Dec 2026): the NGO's own, first among ours, and theme-boot.js's first paint on a device with
+// nothing saved puts on exactly its tokens (it can't work them out, so it keeps a copy; a planted difference is caught first).
+const bootDefault = (text) => {
+  const m = /var DEFAULT_READY = (\{[\s\S]*?\n  \});/.exec(text);
+  return m ? new Function(`return (${m[1]});`)() : null;
+};
+test("a new learner starts in the NGO's theme: the first of ours, and theme-boot.js paints its tokens exactly", () => {
+  ok(P.OURS[0]?.id === P.DEFAULT_THEME && P.READY_THEMES[0]?.id === P.DEFAULT_THEME, `the default is ${P.DEFAULT_THEME}, ours begin with ${P.OURS[0]?.id}`);
+  const boot = readFileSync(join(APP, "public/js/lx/theme-boot.js"), "utf8");
+  const want = { id: P.DEFAULT_THEME, base: P.readyTheme(P.DEFAULT_THEME).base, tokens: P.readyTokens(P.DEFAULT_THEME) };
+  const same = (got) => JSON.stringify(got) === JSON.stringify(want);
+  ok(same(bootDefault(boot)), "theme-boot.js's DEFAULT_READY isn't the default theme's tokens: write it again from readyTokens");
+  ok(!same(bootDefault(boot.replace('"--canvas": "#ffffff"', '"--canvas": "#fffffe"'))), "a planted difference passed");
+  ok(boot.includes(`saved = { version: 1, theme: "${P.DEFAULT_THEME}", ready: DEFAULT_READY }`), "theme-boot.js puts the default on when nothing is saved");
+  const engine = readFileSync(join(APP, "public/js/lx/theme.js"), "utf8");
+  ok(/theme: DEFAULT_THEME,/.test(engine), "theme.js's defaults start from DEFAULT_THEME");
+});
+
 test("ids and names: unique, well formed; every motif's language the app's", () => {
   const ids = ALL.map((t) => t.id);
   ok(new Set(ids).size === ids.length, `an id twice: ${ids.filter((id, i) => ids.indexOf(id) !== i).join(", ")}`);
   ok(ids.every((id) => /^[a-z][a-z0-9-]{1,40}$/.test(id)), "an id badly formed");
-  const names = [...P.GENERAL, ...motifThemes].map((t) => t.name);
+  const names = [...P.OURS, ...P.GENERAL, ...motifThemes].map((t) => t.name);
   ok(new Set(names).size === names.length, "a name twice");
   const offered = P.READY_THEMES.map((t) => t.name);
   ok(new Set(offered).size === offered.length && offered.every((n) => n && n.length <= 16 && !/^[A-Z]{2}$/.test(n)), `an offered theme's name twice, missing, a code or long: ${offered.filter((n, i) => !n || n.length > 16 || offered.indexOf(n) !== i)}`);
   ok(motifThemes.every((t) => LANGUAGES[t.lang]), `a motif for a language the app hasn't: ${motifThemes.filter((t) => !LANGUAGES[t.lang]).map((t) => t.lang)}`);
-  ok(P.GENERAL.every((t) => t.about && t.about.length <= 80), "a general theme without its idea in a line");
+  ok([...P.OURS, ...P.GENERAL].every((t) => t.about && t.about.length <= 80), "a general theme or one of ours without its idea in a line");
   // American spelling, the app's, in every theme's name and line (7 Nov: Cantonese's motif shipped as "Harbour lights"); the rule catches a plant first.
   const BRITISH = /\b(harbour|colour|grey|centre|favour|flavour|honour|neighbour|theatre|metre|litre|jewellery|catalogue)\w*/i;
   const british = (text) => BRITISH.exec(text ?? "")?.[0] ?? null;
   ok(british("Harbour lights") === "Harbour" && british("Tiles coloured blue") === "coloured" && !british("Harbor lights, in color"), "the spelling rule catches a planted British spelling");
-  const spelled = [...P.GENERAL, ...motifThemes].flatMap((t) => [t.name, t.about]).filter((text) => british(text));
+  const spelled = [...P.OURS, ...P.GENERAL, ...motifThemes].flatMap((t) => [t.name, t.about]).filter((text) => british(text));
   ok(!spelled.length, `a theme's words not in American spelling: ${spelled.join(" | ")}`);
 });
 

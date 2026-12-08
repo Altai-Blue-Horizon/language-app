@@ -23,7 +23,7 @@
 import { THEMING_SURFACE_VERSION } from "./parts.js";
 import * as rules from "./look-rules.js";
 import * as motion from "./motion.js";
-import { readyTheme, readyTokens } from "./theme-presets.js";
+import { DEFAULT_THEME, readyTheme, readyTokens } from "./theme-presets.js";
 import { themeLabel } from "./theme-names.js";
 
 export { meaningTokens, IMAGE_SLOTS, SECTIONS, SECTION_FALLBACK, BACKGROUND_SETTINGS, TOKEN_GUIDE, COLOUR_GROUPS, describeLook, BUILT_IN_THEMES, builtInName, hasChanges } from "./look-rules.js";
@@ -70,7 +70,8 @@ let movesPending = false;
 function defaults() {
   return {
     version: 1,
-    theme: "graphite",
+    // Blue Horizon, the NGO's own (Rafael, 7 Dec 2026); theme-boot.js paints it first on a device with nothing saved.
+    theme: DEFAULT_THEME,
     presets: Object.fromEntries(Object.entries(PRESETS).map(([name, preset]) => [name, preset.default ?? preset.options[0][0]])),
     look: { theme: null, name: "", tokens: {}, css: "", images: {} },
     moves: [...MOVES],

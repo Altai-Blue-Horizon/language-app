@@ -2,6 +2,23 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 7 Dec 2026 – Learners choose from ready-made themes; the free look editor is parked (Rafael, option A "for now")
+
+Lexicommons' Settings → Appearance lets anyone change any colour (tokens), write their own CSS and put pictures in their look. It stayed
+in on 4 Dec under "appearance and themes" without Claude saying it held a free editor; the strategy wants one design system with a few
+ready-made themes (NGO, Kazakh, Mongolian, School). Rafael found the gap on 7 Dec. Decided: learners pick a ready-made theme (and keep
+light/dark and text size); the editor is parked (`parked/look-editor`), and may come back for admins to design our own themes (the
+admin's design page keeps its panel). The look's sync (decided earlier the same day) stays: the theme chosen follows the learner; its
+pictures have nothing to carry until the editor is back.
+
+With it (Rafael chose mockup B the same evening, and said to use the NGO's palette): two themes of the NGO's own, from the website's
+audited palette, come first in Appearance: "Blue Horizon" (light: white, night blue text, Altai blue buttons, deep gold) and "Altai
+night" (dark: night blue, eagle gold buttons, sky blue). Blue Horizon is the theme a new learner starts with, from the first paint
+(`theme-boot.js` keeps a copy of its tokens, held to the real ones by `test-themes`). Two changes from the mockup, both from the app's
+own theme checks: the name "Altai Blue Horizon" became "Blue Horizon" (a theme's name fits its tile: 16 characters), and its page is
+white, not Steppe sand (on sand its focus ring read 2.99:1, short of 3:1). The installed app's launch pictures, its icon and the
+splash stay Lexicommons' (black Graphite) until the app's own identity.
+
 ## 7 Dec 2026 – Your packs and your look reach your devices through the account (Rafael, option A)
 
 Question 3 of `docs/backend-api.md`. Your own pack edits, Undo and deleting a pack are made on the device and travel in the account's

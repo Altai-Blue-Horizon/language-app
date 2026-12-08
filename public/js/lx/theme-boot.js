@@ -22,13 +22,73 @@ if (window.performance && performance.setResourceTimingBufferSize) performance.s
 })();
 
 (function () {
+  // The default theme's tokens (theme-presets.js DEFAULT_THEME), for the first paint of a device with nothing saved. Written from readyTokens;
+  // scripts/test-themes.mjs refuses any difference.
+  var DEFAULT_READY = {
+    id: "abh",
+    base: "paper",
+    tokens: {
+      "--canvas": "#ffffff",
+      "--chrome": "#f8f9fa",
+      "--well": "#f4f5f7",
+      "--fill": "rgba(250, 251, 251, 0.94)",
+      "--fill-hover": "rgba(238, 240, 243, 0.96)",
+      "--fill-active": "rgba(228, 232, 236, 0.96)",
+      "--hair": "rgba(51, 78, 104, 0.08)",
+      "--edge": "rgba(51, 78, 104, 0.14)",
+      "--edge-strong": "rgba(51, 78, 104, 0.26)",
+      "--ink-1": "#1e3d58",
+      "--ink-2": "#5b6f82",
+      "--ink-3": "#627281",
+      "--ink-4": "#adb9c4",
+      "--solid": "#132b3f",
+      "--solid-hover": "#304557",
+      "--on-solid": "#ffffff",
+      "--ring": "rgba(19, 43, 63, 0.5)",
+      "--selection": "rgba(19, 43, 63, 0.12)",
+      "--highlight": "rgba(184, 130, 42, 0.16)",
+      "--highlight-edge": "rgba(184, 130, 42, 0.45)",
+      "--highlight-mark": "#b8822a",
+      "--backdrop": "rgba(9, 26, 40, 0.32)",
+      "--go": "#2c5a80",
+      "--go-deep": "#013456",
+      "--on-go": "#ffffff",
+      "--bar-edge": "rgba(255, 255, 255, 0.7)",
+      "--tab-on": "#936200",
+      "--tab-bubble-edge": "rgba(147, 98, 0, 0.2)",
+      "--m-right": "#0b6fb3",
+      "--m-right-bg": "rgba(11, 111, 179, 0.09)",
+      "--m-right-edge": "rgba(11, 111, 179, 0.36)",
+      "--m-wrong": "#c2410c",
+      "--m-wrong-bg": "rgba(194, 65, 12, 0.08)",
+      "--m-wrong-edge": "rgba(194, 65, 12, 0.36)",
+      "--m-slipping": "#7a5a00",
+      "--m-slipping-bg": "rgba(122, 90, 0, 0.16)",
+      "--m-slipping-edge": "rgba(122, 90, 0, 0.45)",
+      "--m-new-bg": "rgba(30, 61, 88, 0.06)",
+      "--m-new-edge": "rgba(30, 61, 88, 0.34)",
+      "--m-hint-edge": "rgba(51, 78, 104, 0.34)",
+      "--m-moved-mark": "rgba(232, 206, 222, 0.85)",
+      "--m-moved-line": "#9a3f80",
+      "--strength-0": "rgba(51, 78, 104, 0.08)",
+      "--strength-1": "rgba(51, 78, 104, 0.22)",
+      "--strength-2": "rgba(51, 78, 104, 0.42)",
+      "--strength-3": "rgba(51, 78, 104, 0.66)",
+      "--strength-4": "#1e3d58",
+      "--tinta-ink": "#2c5a80",
+      "--progress-ink": "#2c5a80"
+    },
+  };
+
   // The site's own pages (src/pages.ts lxLayout: signing in) follow the phone's light or dark, never a saved look.
   if (document.documentElement.hasAttribute("data-site-look")) return;
   var saved = null;
   try {
     saved = JSON.parse(localStorage.getItem("lx.appearance.v1") || "null");
   } catch (e) {}
-  if (!saved || saved.version !== 1) return;
+  // Nothing saved yet: the theme a new learner starts with (theme-presets.js DEFAULT_THEME, Blue Horizon: Rafael, 7 Dec 2026), its tokens
+  // as readyTokens works them out (this script can't: scripts/test-themes.mjs holds the two the same).
+  if (!saved || saved.version !== 1) saved = { version: 1, theme: "abh", ready: DEFAULT_READY };
 
   // Absent attributes mean the defaults, so only saved values need setting here.
   var root = document.documentElement;

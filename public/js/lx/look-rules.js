@@ -21,7 +21,7 @@ export const LOOK_LIMITS = {
  * name, and starts from one of these (its base).
  */
 export const BUILT_IN_THEMES = [
-  { id: "graphite", name: "Graphite", about: "Graphite on black: NeedWright's dark register, the default" },
+  { id: "graphite", name: "Graphite", about: "Graphite on black: NeedWright's dark register" },
   { id: "paper", name: "Paper", about: "Ink on warm paper: NeedWright's light register" },
   { id: "auto", name: "Match device", about: "Graphite or Paper, following the device's dark or light setting" },
   { id: "contrast", name: "High contrast", about: "Pure black and white with strong edges" },

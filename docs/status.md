@@ -27,10 +27,20 @@ lives, the sign-in screen, the look and the packs relay).
 two-device check now signs in through it. Question 3 decided the same evening (option A): your own pack edits, Undo and deletes now travel in the account's copy
 (`study/pack-changes.js`; the relay parked with the AI), checked by a new `test-sync` case and the two-device check. Your look (themes,
 the one in use, and their pictures) travels the same way (`lx/look-account.js`; Lexicommons' look relay parked with the AI), checked by
-`test-look-account`, the server's `test-sync` and the two-device check. Step 4 is built; next: step 5 (staging, deploy, our catalogue).
+`test-look-account`, the server's `test-sync` and the two-device check. Step 4 is built.
+
+Later the same evening Rafael found that the free look editor had stayed in by mistake: parked (`parked/look-editor`), and the NGO's
+two themes (Blue Horizon, the new default, and Altai night) come first in Appearance (`tests/e2e/appearance.py`). Next: step 5
+(staging, deploy, our catalogue).
 
 ## Open
 
+- The installed app's launch pictures, icon, splash colors and `<meta name="theme-color">` are still Lexicommons' black Graphite: they
+  change with the app's own identity (icon, mascot), later.
+- `scripts/build-theme-tiles.mjs` signs up through Lexicommons' old sign-in, so it can't run now: the two NGO tiles were made the same
+  way by hand (Home's top in each theme, 240 × 258). Reviewed with the other browser checks in step 5.
+- Lexicommons' ready-made themes (20 general, the motifs and 70 flags) are all still offered after the NGO's two; which stay is decided
+  with our own themes.
 - Pictures of a look no theme uses any more stay in the account's copy (nothing deletes them yet); they count toward its 400 MB.
 - The sign-in page's foot has Privacy and Terms only: "Report a bug" comes back when a signed-out report has a page (it was Lexicommons'
   server's). Privacy and Terms are still Lexicommons' own pages (step 5, with the catalogue and the front page).

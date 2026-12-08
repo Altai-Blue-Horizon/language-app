@@ -1,14 +1,14 @@
-// The Appearance editors: picking a theme (a built-in one or one of yours), your themes and each one's page, colors,
-// fonts and corners, custom CSS, images, sharing, recent looks, and the layout controls, all driving the theme engine
-// (theme.js). Settings gives each editor its own page (shell/settings.js); buildAppearance() lays them all out as the
-// /design page's panel. Each editor keeps itself in step with the appearance (another tab, an undo, a restored look,
+// The Appearance editors: picking a theme (one of the NGO's, a built-in or ready-made one, or one of yours), colors, custom CSS, images,
+// sharing, recent looks, and the layout controls, all driving the theme engine (theme.js). Settings shows only the picking and the layout
+// (shell/settings.js): learners choose from ready-made themes (Rafael, 7 Dec 2026). The free editor's own pages and parts (your themes and
+// each one's page, fonts and corners, any token, the parts reference, a section's own background) are parked in parked/look-editor;
+// buildAppearance() lays the rest out as the admin's /design page's panel. Each editor keeps itself in step with the appearance (another tab, an undo, a restored look,
 // your AI) and stops when its page goes (dispose).
 
 import * as ui from "./ui.js";
 import { el } from "./ui.js";
 import { icon, MEANING_ICON } from "./icons.js";
 import * as theme from "./theme.js";
-import { PARTS } from "./parts.js";
 import { READY_THEMES, flagThemeOf, motifThemeOf, readyStandIn, readyTheme, readyTokens } from "./theme-presets.js";
 import { themeLabel, tileName } from "./theme-names.js";
 import { formatList, t } from "./i18n.js";
@@ -245,59 +245,6 @@ function colourPreview() {
   );
 }
 
-// ---------- fonts and corners ----------
-
-const FONTS = {
-  system: 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif',
-  rounded: 'ui-rounded, "SF Pro Rounded", "Nunito", system-ui, sans-serif',
-  serif: '"Iowan Old Style", "Palatino Linotype", Palatino, Georgia, ui-serif, serif',
-  mono: "var(--type-mono)",
-  text: "var(--type-ui)",
-};
-const CORNERS = {
-  square: { "--radius-8": "2px", "--radius-12": "3px", "--radius-16": "4px", "--radius-24": "6px" },
-  round: { "--radius-8": "12px", "--radius-12": "16px", "--radius-16": "22px", "--radius-24": "32px" },
-};
-const TYPE_CHOICES = [
-  ["--type-ui", "Text font", [["", "Default"], ["system", "System"], ["rounded", "Rounded"], ["serif", "Serif"]]],
-  ["--type-head", "Headings", [["", "Default"], ["text", "Same as text"], ["serif", "Serif"], ["rounded", "Rounded"]]],
-  ["--type-read", "Reading font", [["", "Default"], ["serif", "Serif"], ["rounded", "Rounded"], ["system", "System"], ["mono", "Mono"]], "Long texts and the sentence you study"],
-];
-
-/** Fonts and corners as plain choices (each one sets tokens). Returns { node, dispose }. */
-export function typeAndShapeEditor({ say } = {}) {
-  // The option a token's value matches: "" for no override, null for a value of their own.
-  const fontOf = (s, token) => (s.look.tokens[token] ? Object.entries(FONTS).find(([, stack]) => stack === s.look.tokens[token])?.[0] ?? null : "");
-  const cornersOf = (s) => {
-    const t = s.look.tokens;
-    if (!Object.keys(CORNERS.round).some((n) => n in t)) return "";
-    return Object.entries(CORNERS).find(([, set]) => Object.entries(set).every(([n, v]) => t[n] === v))?.[0] ?? null;
-  };
-  const s0 = theme.getSettings();
-  // Each font's choices listed, as Headings' longer ones already are: four or five across wrap on a phone, and a wrapped line's taps reach over
-  // the line above's (a segment answers 44 px by reaching past its 38; 2 px apart, the lines' reaches crossed: component-check, 7 Nov).
-  const fonts = TYPE_CHOICES.map(([token, title, options, sub]) => {
-    const row = choice({ title, sub, options, value: fontOf(s0, token), onchange: guarded(say, (value) => sayRemoved(say, theme.setToken(token, value ? FONTS[value] : null))) });
-    row.lxGroup.classList.add("lx-segmented-stack");
-    return row;
-  });
-  const corners = choice({
-    title: "Corners",
-    options: [["square", "Square"], ["", "Default"], ["round", "Round"]],
-    value: cornersOf(s0),
-    onchange: guarded(say, (value) => {
-      const tokens = { ...theme.getSettings().look.tokens };
-      for (const name of Object.keys(CORNERS.round)) delete tokens[name];
-      sayRemoved(say, theme.setTokens(value ? { ...tokens, ...CORNERS[value] } : tokens));
-    }),
-  });
-  const stop = theme.onChange((s) => {
-    fonts.forEach((row, i) => row.sync(fontOf(s, TYPE_CHOICES[i][0])));
-    corners.sync(cornersOf(s));
-  });
-  return { node: ui.namedGroup("Fonts and corners", [...fonts, corners], "Fonts come from your device, so they work offline. Any other font or size: Custom CSS."), dispose: stop };
-}
-
 // ---------- custom CSS ----------
 
 const EXAMPLE_CSS = `/* Your CSS always wins over the app's, so plain selectors work. */
@@ -402,79 +349,6 @@ export function visible(node) {
   if (rect.width < 2 || rect.height < 2) return false;
   const pageHeight = Math.max(innerHeight, document.documentElement.scrollHeight);
   return rect.right > 0 && rect.left < innerWidth && rect.bottom + scrollY > 0 && rect.top + scrollY < pageHeight;
-}
-
-/** Every part a theme can style, filterable, each one inserting its selector into the editor. */
-export function partsReference(editor) {
-  const filter = el("input", { part: "text-field", type: "search", placeholder: "Filter: card, tile, wrong…", "aria-label": "Filter parts", autocapitalize: "off", autocorrect: "off", spellcheck: "false" });
-  const list = el("ul", { part: "list", class: "lx-parts-list" });
-  const describe = (p) =>
-    [p.about, p.states?.length ? `states: ${p.states.join(", ")}` : null, p.variants?.length ? `variants: ${p.variants.join(", ")}` : null, p.meanings ? "takes data-meaning" : null, p.levels ? "takes data-level 0–4" : null]
-      .filter(Boolean)
-      .join(" · ");
-  const rows = PARTS.map((p) => {
-    const row = ui.listRow({
-      title: p.name,
-      sub: describe(p),
-      trailing: icon("pencil"),
-      onclick: () => {
-        const snippet = `\n[data-part="${p.name}"] {\n  \n}\n`;
-        editor.insert(snippet, 3);
-      },
-    });
-    row.dataset.search = `${p.name} ${p.group} ${describe(p)}`.toLowerCase();
-    return row;
-  });
-  list.append(...rows);
-  filter.addEventListener("input", () => {
-    const q = filter.value.trim().toLowerCase();
-    for (const row of rows) row.hidden = Boolean(q) && !row.dataset.search.includes(q);
-  });
-  return el(
-    "details",
-    { class: "lx-details lx-parts" },
-    el("summary", {}, `Parts you can style (${PARTS.length})`),
-    el("p", { class: "lx-small lx-muted" }, "Tap one to add its selector. Target data-part names, never classes: they're the parts that stay the same from version to version."),
-    filter,
-    list,
-  );
-}
-
-/** Any token by name, plus the ones you've changed that aren't on the Colors page. Returns { node, dispose }. */
-export function anyTokenEditor({ say }) {
-  const changed = el("ul", { part: "list" });
-  const name = el("input", { part: "text-field", class: "ds-token-input", placeholder: "--size-read", spellcheck: "false", autocapitalize: "off", "aria-label": "Any CSS token: name" });
-  const value = el("input", { part: "text-field", class: "ds-token-input", placeholder: "21px", spellcheck: "false", autocapitalize: "off", "aria-label": "Any CSS token: value" });
-  const form = el(
-    "form",
-    {
-      class: "ds-token-any",
-      onsubmit: guarded(say, (event) => {
-        event.preventDefault();
-        const removed = setTokenValue(name.value.trim(), value.value.trim() || null);
-        if (removed.length) sayRemoved(say, removed);
-        else say(`${name.value.trim()} set`, "right");
-      }),
-    },
-    name,
-    value,
-    el("button", { part: "button", variant: "gray", "data-size": "sm", type: "submit" }, "Set"),
-  );
-  const listed = new Set(theme.TOKEN_GUIDE.filter((t) => theme.COLOUR_GROUPS.includes(t.group)).map((t) => t.name));
-  const fonts = new Set(["--type-ui", "--type-head", "--type-read", "--radius-8", "--radius-12", "--radius-16", "--radius-24"]);
-  const stop = followAppearance((s) => {
-    const others = Object.entries(s.look.tokens).filter(([n]) => !listed.has(n) && !fonts.has(n) && !/^--m-(right|wrong|slipping)-(bg|edge)$/.test(n) && !n.startsWith("--image-background-"));
-    changed.replaceChildren(
-      ...others.map(([n, v]) =>
-        ui.listRow({ title: n, sub: v, trailing: ui.iconButton("refresh", `Back to the theme's ${n}`, { onclick: guarded(say, () => setTokenValue(n, null)) }) }),
-      ),
-    );
-    changed.hidden = !others.length;
-  });
-  return {
-    node: el("section", { class: "lx-group", "aria-label": "Any token" }, el("p", { class: "lx-choice-title" }, "Any token"), changed, form, el("p", { part: "group-note" }, "Every token is listed on the design system page, with its value under each theme.")),
-    dispose: stop,
-  };
 }
 
 // ---------- images ----------
@@ -617,9 +491,6 @@ function shownSlot(s, section) {
   return s.look.images.background ? "background" : null;
 }
 
-const sectionTitle = (section) => `Background for ${section === "session" ? "study sessions" : theme.SECTIONS[section]}`;
-const fallbackPhrase = (section) => (theme.SECTION_FALLBACK[section] ? `${theme.SECTIONS[theme.SECTION_FALLBACK[section]]}'s background, or the main one` : "the main background");
-
 /** Every section, each with what shows behind it and a link to its own page (href(section)). */
 function sectionList(href) {
   const list = el("ul", { part: "list" });
@@ -691,38 +562,6 @@ export function imageEditor({ say, compact = false, sectionHref = null }) {
         ),
   );
   return { node, dispose: stop };
-}
-
-/**
- * One section's background (theme.SECTIONS): its own image, and how it sits. Shows that section's background behind
- * the page while it's open, so you see what you're changing. Returns { node, title, dispose }.
- */
-export function sectionImageEditor({ say, section }) {
-  const slot = `background-${section}`;
-  const image = imageRow(say, slot, { title: "Image", sub: `None of its own: it shows ${fallbackPhrase(section)}` });
-  const placement = backgroundSettings(say, `--image-${slot}`, { section: true });
-  const seeing = el("p", { part: "group-note" });
-  // What Same means, beside the settings that offer it (they show once the section has an image of its own).
-  const aboutSame = el("ul", { part: "list" }, aboutRow("About Same", "Same follows the background this section shows without one of its own.", "Removing the image puts its settings back to Same."));
-  theme.setSection(section);
-  const stop = followAppearance((s) => {
-    image.update(s);
-    const own = Boolean(s.look.images[slot]) || theme.BACKGROUND_SETTINGS.some((name) => `--image-${slot}-${name}` in s.look.tokens);
-    for (const row of placement.rows) row.hidden = !own;
-    aboutSame.hidden = !own;
-    placement.sync(s);
-    const shown = shownSlot(s, section);
-    seeing.textContent = shown
-      ? `Behind this page now: ${shown === slot ? "this background" : shown === "background" ? "the main background" : "Study's background"}, the way ${section === "session" ? "study sessions" : theme.SECTIONS[section]} will show it.`
-      : "There's no background image yet: choose one here, or a main one on Images.";
-  });
-  const node = el(
-    "div",
-    { class: "lx-stack" },
-    el("section", { class: "lx-group" }, el("ul", { part: "list" }, image, ...placement.rows), seeing),
-    aboutSame,
-  );
-  return { node, title: sectionTitle(section), dispose: stop };
 }
 
 // ---------- themes ----------
@@ -866,7 +705,8 @@ export function themePicker({ say, tinta = null }) {
       el(
         "div",
         { class: "lx-swatches", role: "group", "aria-label": "Built-in themes" },
-        theme.BUILT_IN_THEMES.map((one) => homeSwatch(one, { selected: inUse.kind === "built-in" && inUse.id === one.id, onclick: pick(one.id) })),
+        // The NGO's own themes first (theme-presets.js OURS: Rafael, 7 Dec 2026), then the built-in ones.
+        [...READY_THEMES.filter((one) => one.group === "ours"), ...theme.BUILT_IN_THEMES].map((one) => homeSwatch(one, { selected: inUse.kind === "built-in" && inUse.id === one.id, onclick: pick(one.id) })),
       ),
       ...(yours.length
         ? [
@@ -930,175 +770,8 @@ export function flagPicker({ say }) {
   return { node, dispose: stop };
 }
 
-/** Your themes as a list, each a link to its own page (href(id)). Returns { node, dispose }. */
-export function themeList({ href }) {
-  const list = el("ul", { part: "list", class: "lx-theme-list" });
-  const render = () => {
-    const yours = theme.themes();
-    list.replaceChildren(
-      ...(yours.length
-        ? yours.map((entry) => {
-            const item = ui.listRow({
-              title: entry.name,
-              sub: `Made by ${madeBy(entry.createdBy)}, ${day(entry.createdAt)} · starts from ${themeLabel(entry.base, theme.builtInName(entry.base))} · ${theme.describeLook(entry.look)}`,
-              value: entry.inUse ? "In use" : undefined,
-              href: href(entry.id),
-            });
-            // A small preview of it, where a row's icon goes.
-            const preview = el("span", { class: "lx-row-icon lx-row-swatch", "aria-hidden": "true" });
-            const draw = (url) => preview.replaceChildren(ui.themeSwatch({ id: entry.id, name: "", look: entry.look, imageUrl: url }).querySelector(".lx-swatch-screen"));
-            draw(null);
-            const hash = entry.look.images?.background?.hash;
-            if (hash) theme.imageUrl(hash).then((url) => url && draw(url));
-            item.querySelector('[data-part="list-row"]').prepend(preview);
-            return item;
-          })
-        : [
-            // None yet: an empty state, Tinta in its pose beside the words (every empty state has it; the page's only one).
-            el("li", { class: "lx-row-item lx-themes-empty" }, ui.emptyState("None yet. Change any color, CSS or image, and it's kept here as a theme of yours.", { pose: "page" })),
-          ]),
-    );
-  };
-  render();
-  const stop = theme.onChange((_, change) => ["switch", "library", "library-sync", "remote", "name", "theme", "import", "restore", "other-tab"].includes(change?.kind) && render());
-  return { node: list, dispose: stop };
-}
-
-/**
- * One of your themes: use it, its name, the built-in theme it starts from, what to edit, duplicate, export, clear and
- * delete. href(page) makes a link to an editor ("colors", "css", "images"); onDuplicated(id) and onDeleted(result)
- * say what to do after. Returns { node, title, dispose }, or null if it isn't on this device.
- */
-export function themeDetails({ id, say, href, onDuplicated, onDeleted }) {
-  if (!theme.savedTheme(id)) return null;
-  const node = el("div", { class: "lx-stack" });
-  const nameField = el("input", { part: "text-field", "aria-label": "Theme name", maxlength: "80" });
-  nameField.addEventListener("change", guarded(say, () => theme.renameTheme(id, nameField.value)));
-  const base = choice({
-    title: "Starts from",
-    sub: "The built-in theme under its colors, CSS and images",
-    options: theme.BUILT_IN_THEMES.map((t) => [t.id, t.name]),
-    value: theme.savedTheme(id).base,
-    onchange: guarded(say, (value) => theme.setThemeBase(id, value)),
-  });
-  const preview = el("div", { class: "lx-theme-preview" });
-  const use = el("div", { class: "ds-states" });
-  const sub = el("p", { class: "lx-small lx-muted" });
-  // Editing switches to it first, so you see what you change.
-  const edit = (page) => async (event) => {
-    event.preventDefault();
-    try {
-      if (!theme.savedTheme(id)?.inUse) await theme.useTheme(id);
-      location.hash = href(page);
-    } catch (error) {
-      say(error.message, "wrong");
-    }
-  };
-  const editRows = ui.group(null, [
-    ui.listRow({ icon: "palette", title: "Colors", onclick: edit("colors") }),
-    ui.listRow({ icon: "pencil", title: "Custom CSS", onclick: edit("css") }),
-    ui.listRow({ icon: "upload", title: "Images", onclick: edit("images") }),
-  ]);
-  const editNote = el("p", { part: "group-note" });
-  editRows.append(editNote);
-  const exportRow = ui.listRow({
-    icon: "download",
-    title: "Export a theme file",
-    sub: "One file with its colors, CSS and images, to share or keep",
-    onclick: guarded(say, async () => {
-      const entry = theme.savedTheme(id);
-      const blob = await theme.exportSavedTheme(id);
-      const slug = entry.name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "my-theme";
-      const url = URL.createObjectURL(blob);
-      const link = el("a", { href: url, download: `${slug}.lexicommons-theme.json` });
-      document.body.append(link);
-      link.click();
-      link.remove();
-      setTimeout(() => URL.revokeObjectURL(url), 2000);
-      say(`Exported ${slug}.lexicommons-theme.json (${kb(blob.size)})`, "right");
-    }),
-  });
-  const actions = ui.group(null, [
-    ui.listRow({
-      icon: "copy",
-      title: "Duplicate",
-      sub: "A copy to change, leaving this one as it is",
-      onclick: guarded(say, () => onDuplicated?.(theme.duplicateTheme(id))),
-    }),
-    exportRow,
-  ]);
-  const clearRow = twoStep({
-    icon: "refresh",
-    title: "Clear its colors, CSS and images",
-    sub: "It stays a theme of yours, as its built-in theme comes; Undo brings them back",
-    confirm: "Press again to clear them",
-    action: guarded(say, async () => {
-      if (!theme.savedTheme(id)?.inUse) await theme.useTheme(id);
-      await theme.resetLook();
-      say("Cleared. Undo it from the message at the bottom, or from Recent looks.", "right");
-    }),
-  });
-  const deleteRow = twoStep({
-    icon: "trash",
-    title: "Delete this theme",
-    sub: "If it's in use, the built-in theme it starts from takes its place",
-    confirm: "Press again to delete it",
-    action: guarded(say, async () => onDeleted?.(await theme.deleteTheme(id))),
-  });
-  node.append(preview, sub, use, el("label", { part: "field" }, el("span", {}, "Name"), nameField), el("section", { class: "lx-group" }, el("ul", { part: "list" }, base)), editRows, actions, ui.group(null, [clearRow, deleteRow]));
-  const render = () => {
-    const entry = theme.savedTheme(id);
-    if (!entry) return;
-    if (document.activeElement !== nameField) nameField.value = entry.name;
-    base.sync(entry.base);
-    sub.textContent = aboutTheme(id);
-    preview.replaceChildren(savedSwatch(entry, { selected: entry.inUse, onclick: guarded(say, () => theme.useTheme(id)) }));
-    use.replaceChildren(
-      entry.inUse
-        ? el("p", { class: "lx-row lx-small lx-muted" }, icon("check"), "In use")
-        : ui.button("Use this theme", { variant: "white", size: "sm", onclick: guarded(say, () => theme.useTheme(id)) }),
-    );
-    editNote.textContent = entry.inUse ? "Changes save to this theme." : "Editing switches to it first.";
-  };
-  render();
-  const stop = theme.onChange(() => render());
-  return { node, title: theme.savedTheme(id).name, dispose: stop };
-}
-
-/** A row that does something destructive: the first press asks, a second within a few seconds does it. */
-function twoStep({ icon: iconName, title, sub, confirm, action }) {
-  let armed = null;
-  const item = ui.listRow({
-    icon: iconName,
-    title,
-    sub,
-    variant: "danger",
-    trailing: el("span"),
-    onclick: async () => {
-      const row = item.querySelector('[data-part="list-row"]');
-      const titleNode = row.querySelector(".lx-row-title");
-      if (!armed) {
-        titleNode.textContent = confirm;
-        row.setAttribute("data-armed", "");
-        armed = setTimeout(() => {
-          armed = null;
-          titleNode.textContent = title;
-          row.removeAttribute("data-armed");
-        }, 5000);
-        return;
-      }
-      clearTimeout(armed);
-      armed = null;
-      titleNode.textContent = title;
-      row.removeAttribute("data-armed");
-      await action();
-    },
-  });
-  return item;
-}
-
 /** Importing a theme file: it's checked and shown first, then added to your themes and put in use. Returns { node }. */
-export function importTheme({ say, onAdded }) {
+function importTheme({ say, onAdded }) {
   const preview = el("div");
   const input = el("input", { type: "file", accept: "application/json,.json", hidden: true });
   input.addEventListener(

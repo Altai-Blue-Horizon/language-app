@@ -464,6 +464,19 @@ export function backdropGrounds(layers = [], canvas, { points = true } = {}) {
 
 // ---------- the themes ----------
 
+/**
+ * Altai Blue Horizon's own themes (group "ours"), from the NGO's audited palette (the website's docs/brand-notes.md: Night blue #1E3D58,
+ * Altai blue #2C5A80, Sky blue #7AA3C2, Light blue #A9C6DB, Eagle gold #F6CA71, Deep gold #B8822A, Steppe sand #F7F5F0, White). First in
+ * Settings → Appearance, and the first one is the theme a new learner starts with (DEFAULT_THEME; Rafael, 7 Dec 2026). Blue Horizon's page
+ * is white, the website's own: on Steppe sand its focus ring read 2.99:1, short of the 3:1 every theme keeps (test-themes).
+ */
+export const OURS = [
+  { id: "abh", name: "Blue Horizon", about: "White, night blue and Altai blue, with eagle gold: the NGO's colors", scheme: "light", canvas: "#ffffff", ink: "#1e3d58", accent: "#2c5a80", accent2: "#b8822a" },
+  { id: "abh-night", name: "Altai night", about: "Night blue, eagle gold and sky blue: the NGO's colors after dark", scheme: "dark", canvas: "#1e3d58", ink: "#f7f5f0", accent: "#f6ca71", accent2: "#a9c6db" },
+];
+/** The theme a device starts with, until its learner picks another (theme.js defaults; theme-boot.js's first paint). */
+export const DEFAULT_THEME = "abh";
+
 /** The general themes: each its own idea. */
 export const GENERAL = [
   { id: "night-forest", name: "Night forest", about: "Pine dark, pale lichen, a firefly's glow under the moon", scheme: "dark", canvas: "#0e1f15", ink: "#e3ecdf", accent: "#c9e05a", accent2: "#8fd19e",
@@ -669,15 +682,16 @@ const FLAG_SETS = (() => {
 const FLAG_BY_ID = new Map(FLAG_SETS.map((f) => [f.id, f]));
 
 /**
- * Every ready-made theme the app offers: [{ id, name, about, group ("general" | "motif" | "flag"), base }; a flag's also its flag and the
+ * Every ready-made theme the app offers: [{ id, name, about, group ("ours" | "general" | "motif" | "flag"), base }; a flag's also its flag and the
  * languages it marks (langs)]. Their tokens are worked out only when one is used (readyTokens). The motif themes come in with their pictures.
  */
 export const READY_THEMES = [
+  ...OURS.map((t) => ({ id: t.id, name: t.name, about: t.about, group: "ours", base: baseOf(t) })),
   ...GENERAL.map((t) => ({ id: t.id, name: t.name, about: t.about, group: "general", base: baseOf(t) })),
   ...Object.entries(MOTIFS).map(([lang, m]) => ({ id: m.id, name: m.name, about: m.about, group: "motif", lang, base: baseOf(m) })),
   ...FLAG_SETS.map((f) => ({ id: f.id, name: f.name, about: "", group: "flag", flag: f.flag, langs: f.langs, base: flagIsLight(f.colors) ? "paper" : "graphite" })),
 ];
-const PALETTES = new Map([...GENERAL, ...Object.values(MOTIFS)].map((t) => [t.id, t]));
+const PALETTES = new Map([...OURS, ...GENERAL, ...Object.values(MOTIFS)].map((t) => [t.id, t]));
 const BY_ID = new Map(READY_THEMES.map((t) => [t.id, t]));
 export const READY_IDS = READY_THEMES.map((t) => t.id);
 /** A language's motif theme, or null. */
