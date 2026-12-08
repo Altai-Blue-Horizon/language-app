@@ -216,18 +216,17 @@ globalThis.setTimeout = realSetTimeout;
 // The start's calls and the polls go through fetchRetrying; the background's online listeners through onReconnect.
 const THROUGH = [
   ["public/js/shell/api.js", /await fetchRetrying\(path, \{ credentials: "same-origin", \.\.\.options \}, \{ idempotent \}\)/],
-  ["public/js/lx/look-sync.js", /async function call\(path, \{ idempotent = false, \.\.\.options \} = \{\}\) \{\n  const response = await fetchRetrying\(/],
 ];
-const BACKGROUND = ["public/js/lx/look-sync.js", "public/js/sync.js", "public/js/study/packs.js"];
+const BACKGROUND = ["public/js/sync.js", "public/js/study/packs.js"];
 const rawFetch = (text) => /(^|[^.\w])fetch\(/m.test(text.replace(/fetchRetrying\(/g, ""));
 const rawOnline = (text) => /addEventListener\(\s*["']online["']/.test(text);
 check(rawFetch('x = await fetch("/api/look")') && rawOnline('addEventListener("online", tick)'), "PLANT: a raw fetch and a raw online listener are caught");
 check(!rawFetch("await fetchRetrying(path)") && !rawFetch("worker.fetch(x)"), "PLANT: fetchRetrying and another object's fetch aren't");
 for (const [file, pattern] of THROUGH) check(pattern.test(readFileSync(join(ROOT, file), "utf8")), `${file}: ${pattern.source.slice(0, 60)}…`);
-for (const file of ["public/js/lx/look-sync.js"]) check(!rawFetch(readFileSync(join(ROOT, file), "utf8")), `${file}: no request but through fetchRetrying`);
 for (const file of BACKGROUND) check(!rawOnline(readFileSync(join(ROOT, file), "utf8")), `${file}: back online only through onReconnect`);
-// Each poll's next round waits jittered(…), never a bare pace.
-const POLLS = ["public/js/lx/look-sync.js"];
+// Each poll's next round waits jittered(…), never a bare pace. The app's two polls (lx/look-sync.js, study/pack-inbox.js) are parked
+// with the AI (7 Dec 2026): none polls now, and the rule is kept for when they come back.
+const POLLS = [];
 const steady = (text) => /timer = setTimeout\(tick, (?!jittered\()[^;]*(QUIET_MS|ACTIVE_MS|IDLE_MS)/.test(text);
 check(steady("    timer = setTimeout(tick, !hasAi() ? QUIET_MS : ACTIVE_MS);") && !steady("    timer = setTimeout(tick, jittered(QUIET_MS));"), "PLANT: a poll's bare pace is caught, a jittered one isn't");
 for (const file of POLLS) {

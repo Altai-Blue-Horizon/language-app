@@ -3,7 +3,7 @@
 // with a name in their library of themes, so switching to a built-in theme or another of theirs never loses one: every
 // change to the look in use is written to its theme, and changing a built-in theme starts a new theme of theirs (the
 // built-in ones never change). All of it stays on the device: settings in localStorage, images, recent looks and the
-// library in IndexedDB (look-sync.js keeps the library and the look in use in step with the account). A theme shares as
+// library in IndexedDB (look-account.js keeps the library and the look in use in step with the account). A theme shares as
 // one JSON file (format "lexicommons-theme"); a shared file never carries anyone's presets, because text size and
 // density are personal.
 //
@@ -167,7 +167,7 @@ export function isPersisted() {
 /**
  * listener(settings, change): change = { kind, undo?, reason?, label?, started? }. kind is theme · preset · tokens · css
  * · image · name · reset · import · restore · switch · remote · reverted · other-tab, or library (a theme was added,
- * renamed, deleted or brought back on this device) · library-sync (look-sync took in the account's themes). undo is the
+ * renamed, deleted or brought back on this device) · library-sync (look-account.js took in the account's themes). undo is the
  * recent look to go back to (restoreLook(undo)); a remote change's label says where it came from, a switch's which
  * theme. started is the name of a theme of yours that a change to a built-in theme started.
  */
@@ -274,7 +274,7 @@ function apply() {
 
 /**
  * Makes sure every image the look uses has a blob: URL. One this device doesn't have yet (a theme whose images
- * look-sync is still fetching) stays in the look and shows once it's here: dropping it would drop it from the theme.
+ * are still coming from the account: look-account.js) stays in the look and shows once it's here: dropping it would drop it from the theme.
  */
 async function loadImages() {
   const wanted = new Set(Object.values(settings.look.images).map((meta) => meta.hash).filter(Boolean));
@@ -289,6 +289,12 @@ async function loadImages() {
     const blob = await store.getBlob(meta.hash);
     if (blob) blobUrls.set(meta.hash, URL.createObjectURL(blob));
   }
+}
+
+/** Shows the look's images that arrived since it was applied (a theme's pictures come after it: lx/look-account.js). */
+export async function refreshImages() {
+  await loadImages().catch(() => {});
+  apply();
 }
 
 /** A blob: URL for any image this device has, by hash (theme previews use it), or null. */
@@ -483,7 +489,7 @@ async function replaceLook(look, { kind, label, started }) {
 }
 
 /**
- * A look from elsewhere (your AI, or another of your devices, through look-sync.js) replaces the current one. Its
+ * A look from elsewhere (another of your devices, through look-account.js) replaces the current one. Its
  * images must be stored first (storeImage); any that aren't are left out. Guarded like any whole-look change, so a
  * look that breaks the page is undone and this throws. label says where it came from ("Claude Code").
  */
@@ -514,8 +520,8 @@ export async function storeImage(hash, blob) {
 // synchronous. An entry is { id, look, rev, synced, deleted, syncedDeleted, account, createdBy, createdAt, updatedAt }:
 // look is the theme's content on this device ({ name, base, tokens, css, images }); rev is the account's revision of it
 // that this device last agreed with (0: never sent) and synced its content then; deleted and syncedDeleted the same
-// for deleting it; account the account it was synced with. look-sync.js sends what changed here and takes in what
-// changed elsewhere. The theme in use is written through to its entry on every change (write()).
+// for deleting it; account the account it was synced with (rev, synced, syncedDeleted and account are Lexicommons'
+// look relay's, parked with the AI). look-account.js syncs the library through the account's copy. The theme in use is written through to its entry on every change (write()).
 const library = new Map();
 const channel = typeof BroadcastChannel === "undefined" ? null : new BroadcastChannel("lx-themes");
 
@@ -603,18 +609,9 @@ function startOwnTheme(name = "") {
   return { started: label };
 }
 
-/**
- * A look from before saved themes changes things but belongs to no theme. On a device that has never synced with an
- * account it becomes a theme of yours now. On one that has, look-sync gives it the account's theme (the account made
- * its look a theme), so it waits for that (reading look-sync's record, so this module needn't import it).
- */
+/** A look from before saved themes changes things but belongs to no theme: it becomes a theme of yours now. */
 function adoptOrphanLook() {
   if (settings.look.theme || !rules.hasChanges(settings.look)) return;
-  let syncedRev = 0;
-  try {
-    syncedRev = JSON.parse(localStorage.getItem("lx.look-sync.v1") ?? "null")?.rev ?? 0;
-  } catch {}
-  if (syncedRev > 0) return;
   const id = rules.newThemeId();
   settings.look.theme = id;
   settings.look.name = uniqueThemeName(settings.look.name || "My theme");
@@ -726,14 +723,14 @@ export function restoreDeletedTheme(id) {
   notify({ kind: "library" });
 }
 
-// For look-sync.js:
+// For look-account.js:
 
 /** Every library entry, deleted ones too, as stored. */
 export function libraryEntries() {
   return [...library.values()].map((entry) => structuredClone(entry));
 }
 
-/** Stores an entry as look-sync left it (no change event: call librarySynced() after a batch). */
+/** Stores an entry as the account's copy has it (no change event: call librarySynced() after a batch). */
 export function putLibraryEntry(entry) {
   library.set(entry.id, entry);
   persistEntry(entry);

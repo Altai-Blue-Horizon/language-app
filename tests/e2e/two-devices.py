@@ -1,5 +1,5 @@
 # Phase 0's own check, on this computer: a learner signs in on two devices (two browsers that share nothing), answers on the first, and
-# finds the answer on the second, through our server (the abh-learn plugin in the local WordPress of scripts/wp-local.sh).
+# finds the answer on the second, with a pack of its own edited and its look (a colour and a picture), through our server (the abh-learn plugin in the local WordPress of scripts/wp-local.sh).
 #   scripts/wp-local.sh serve 8090 &   then   python3 tests/e2e/two-devices.py [base]   (exit 0 = pass)
 # Needs Python's Playwright and a Chrome (CHROME, default /usr/bin/google-chrome). Signs in on the sign-in page (public/login/), as a
 # learner does.
@@ -74,6 +74,21 @@ with sync_playwright() as p:
       return edit.ok ? { ok: true } : { error: JSON.stringify(edit.errors) };
     }""")
     check(edited.get("ok"), f"phone: makes its own pack and edits it, signed in ({edited.get('error') or 'saved'})")
+    # The learner's look on the phone: a colour and a picture (a theme of their own), which the tablet should show too (lx/look-account.js).
+    look_a = page_a.evaluate("""async () => {
+      const theme = await import('/js/lx/theme.js');
+      theme.setToken('--accent', '#2563eb');
+      const canvas = new OffscreenCanvas(40, 40);
+      const g = canvas.getContext('2d');
+      g.fillStyle = '#2563eb';
+      g.fillRect(0, 0, 40, 40);
+      const blob = await canvas.convertToBlob({ type: 'image/png' });
+      await theme.setImage('background', new File([blob], 'horse.png', { type: 'image/png' }));
+      await theme.flushLibrary();
+      const now = theme.themeInUse();
+      return { id: now.id, kind: now.kind, hash: theme.currentLook().images.background?.hash ?? null };
+    }""")
+    check(look_a["kind"] == "yours" and look_a["hash"], f"phone: a look of its own, with a picture ({look_a})")
     status_a = page_a.evaluate(SYNC)
     check(not status_a.get("error"), f"phone: syncs with the account ({status_a.get('error') or 'no error'})")
     files = a.request.get(f"{BASE}/api/account/sync").json()["files"]
@@ -89,6 +104,17 @@ with sync_playwright() as p:
     means = page_b.evaluate("async () => (await import('/js/study/packs.js')).yourPack('e2e-own')?.pack.items[0].means ?? null")
     check(means == "Edited on the phone", f"tablet: the phone's own pack is here, with its edit ({means})")
     check(not relay, f"nothing went to the pack relay ({relay[:2]})")
+    page_b.evaluate(SYNC)
+    look_b = page_b.evaluate("""async () => {
+      const theme = await import('/js/lx/theme.js');
+      const now = theme.themeInUse();
+      const look = theme.currentLook();
+      return { id: now.id, accent: look.tokens['--accent'] ?? null, hash: look.images.background?.hash ?? null, has: look.images.background ? await theme.hasImage(look.images.background.hash) : false,
+               shown: getComputedStyle(document.documentElement).getPropertyValue('--image-background').includes('blob:') };
+    }""")
+    check(look_b["id"] == look_a["id"] and look_b["accent"] == "#2563eb", f"tablet: the phone's look is in use here ({look_b})")
+    check(look_b["hash"] == look_a["hash"] and look_b["has"] and look_b["shown"], "tablet: with its picture, the same bytes, shown")
+    page_b.screenshot(path="/tmp/look-tablet.png")
     check(not errors_a and not errors_b, f"no errors on either page ({(errors_a + errors_b)[:3]})")
     browser.close()
 

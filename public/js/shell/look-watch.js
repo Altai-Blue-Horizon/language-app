@@ -4,14 +4,14 @@
 // - a toast with Undo after the look changes in one go (switching theme, an import, a restore, starting over), when a
 //   change to a built-in theme starts a theme of yours, or after a look was undone because it broke the page;
 // - safe mode's banner (/app/?safe: the look is kept but not applied, so a broken one can be fixed);
-// - syncing the look with the account (lx/look-sync.js), so the person's AI can change it and their devices follow.
+// - your look on every device, through the account's copy (lx/look-account.js).
 
 import * as theme from "../lx/theme.js";
 import * as motion from "../lx/motion.js";
 import * as ui from "../lx/ui.js";
 import { el } from "../lx/ui.js";
 import { contrast, visible } from "../lx/appearance.js";
-import { startLookSync } from "../lx/look-sync.js";
+import { startLookAccount } from "../lx/look-account.js";
 
 const TOAST_MS = 8000;
 
@@ -99,8 +99,8 @@ export function watchLook(app) {
     } else if (SAID[change?.kind]) show("right", SAID[change.kind](change), change.undo);
   });
 
-  // No AI can connect while it is parked (parked/ai), so the look syncs at the quiet pace.
-  startLookSync({ aiConnected: () => false });
+  // Your look on every device, through the account's copy (lx/look-account.js).
+  startLookAccount().catch(() => {});
 
   if (theme.SAFE_MODE) {
     const leave = new URL(location.href);

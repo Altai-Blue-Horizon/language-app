@@ -25,12 +25,13 @@ lives, the sign-in screen, the look and the packs relay).
 7 Dec 2026: Rafael decided the app's own address (question 1) and the sign-in screen (question 2, option B). The sign-in page is built
 (`public/login/`), with `test-signin`, the sign-in page in `test-site-pages`, and the browser check `tests/e2e/signin.py`; the
 two-device check now signs in through it. Question 3 decided the same evening (option A): your own pack edits, Undo and deletes now travel in the account's copy
-(`study/pack-changes.js`; the relay parked with the AI), checked by a new `test-sync` case and the two-device check. Next: the look
-kept with the account, then step 5.
+(`study/pack-changes.js`; the relay parked with the AI), checked by a new `test-sync` case and the two-device check. Your look (themes,
+the one in use, and their pictures) travels the same way (`lx/look-account.js`; Lexicommons' look relay parked with the AI), checked by
+`test-look-account`, the server's `test-sync` and the two-device check. Step 4 is built; next: step 5 (staging, deploy, our catalogue).
 
 ## Open
 
-- The look doesn't follow you to another device yet (question 3's second half, next).
+- Pictures of a look no theme uses any more stay in the account's copy (nothing deletes them yet); they count toward its 400 MB.
 - The sign-in page's foot has Privacy and Terms only: "Report a bug" comes back when a signed-out report has a page (it was Lexicommons'
   server's). Privacy and Terms are still Lexicommons' own pages (step 5, with the catalogue and the front page).
 - The front page (`public/index.html`, Lexicommons') still says "Start learning" to `/login?new=1`, which now opens the sign-in page:

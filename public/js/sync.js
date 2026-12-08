@@ -651,10 +651,12 @@ export function registerBlobs(kind) {
 // accountSync). Its kinds (ACCOUNT_KINDS: the server refuses any other kind's file): answers, the done log and streak, the place on the path,
 // the word bank, reading places, highlights, sound settings, your packs (12 Nov 2026: one your AI made reached only the devices signed in
 // while the relay held it), your texts (a shelf or Explore book as its entry alone) and how you like to study (study/settings.js, less
-// what belongs to one device). Never the packs' recordings (blobs): those stay on the device for now.
+// what belongs to one device), and your look: your themes and the one in use (lx/look-account.js, 7 Dec 2026), with their pictures as
+// blobs (ACCOUNT_BLOBS). Never the packs' recordings (blobs): those stay on the device for now.
 // Nothing is sent before sign-in (sync starts with the account), and signing out leaves this device's copy as it is.
 export const ACCOUNT_STORE = "account";
-export const ACCOUNT_KINDS = ["progress", "streak", "path", "word-bank", "highlights", "reading-place", "sound", "packs", "texts", "study-settings"];
+export const ACCOUNT_KINDS = ["progress", "streak", "path", "word-bank", "highlights", "reading-place", "sound", "packs", "texts", "study-settings", "look"];
+export const ACCOUNT_BLOBS = ["look-image"];
 let accountStore = false;
 const accountFile = (name, seen) => `/api/account/sync/file?name=${encodeURIComponent(name)}${seen ? `&seen=${encodeURIComponent(seen)}` : ""}`;
 const accountAsk = async (url, options) => {
@@ -676,6 +678,8 @@ const accountAdapter = {
   list: async () => (await (await accountAsk("/api/account/sync")).json()).files,
   read: async (name) => (await accountAsk(accountFile(name))).text(),
   write: async (name, text, { version = null } = {}) => (await accountAsk(accountFile(name, version), { method: "PUT", headers: { "Content-Type": "application/json" }, body: text })).json(),
+  readBlob: async (name) => (await accountAsk(accountFile(name))).blob(),
+  writeBlob: async (name, blob, { version = null } = {}) => (await accountAsk(accountFile(name, version), { method: "PUT", headers: { "Content-Type": blob.type || "application/octet-stream" }, body: blob })).json(),
 };
 
 // Whose progress this device holds. A browser has one set of progress stores, whoever is signed in; with an account's copy on the server,
@@ -868,11 +872,11 @@ async function syncAll({ quietly = false } = {}) {
   for (const { id, name } of syncTargets()) {
     let targetError = null;
     try {
-      // Your account's copy takes its kinds alone, as the server keeps them, and no blobs (recordings).
+      // Your account's copy takes its kinds alone, as the server keeps them, and of blobs only the look's pictures (no recordings).
       // A quiet sync passes by a kind with nothing new either way (syncWith's clean); Sync now, and Settings opening, go through all.
       const clean = cleanWith.get(id) ?? cleanWith.set(id, new Map()).get(id);
       if (!quietly) clean.clear();
-      const report = await syncWith(accountAdapter, accountTag, device, (remembered[id] ??= {}), [...kinds.values()].filter((kind) => ACCOUNT_KINDS.includes(kind.id)), Date.now(), [], { clean });
+      const report = await syncWith(accountAdapter, accountTag, device, (remembered[id] ??= {}), [...kinds.values()].filter((kind) => ACCOUNT_KINDS.includes(kind.id)), Date.now(), [...blobKinds.values()].filter((kind) => ACCOUNT_BLOBS.includes(kind.id)), { clean });
       for (const [kindId, r] of Object.entries(report)) {
         if (kindId.startsWith("blobs:")) {
           targetError ??= r.error;

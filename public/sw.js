@@ -171,7 +171,7 @@ const SHELL = [
   "/js/lx/parts.js",
   "/js/lx/css-safety.js",
   "/js/lx/look-rules.js",
-  "/js/lx/look-sync.js",
+  "/js/lx/look-account.js",
   "/js/lx/retry.js",
   "/js/lx/appearance.js",
   "/js/shell/look-watch.js",

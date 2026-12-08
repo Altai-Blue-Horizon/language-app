@@ -99,6 +99,58 @@ test( "an account reads and lists only its own files", function () {
 	eq( call( 'GET', 'account/sync/file', null, array( 'name' => NAME ) )[1], array( 'ana' => true ) );
 } );
 
+// Your look (7 Dec 2026): its records as any kind's file, and its pictures as files of their own, by hash and type.
+test( "the look's file is kept like any kind's", function () {
+	as_learner( learner( 'ana' ) );
+	eq( call( 'PUT', 'account/sync/file', '{"records":{}}', array( 'name' => 'lexicommons-look.0123abcd.89abcdef.json' ) )[0], 200 );
+} );
+
+test( 'a picture: kept byte for byte when its bytes hash to its name, listed with its own size, served as a file that never runs', function () {
+	as_learner( learner( 'ana' ) );
+	$bytes = "\x89PNG\r\n\x1a\n" . random_bytes( 3000 ) . "\x00\xff";
+	$name  = 'lexicommons-look-image.0123abcd.' . hash( 'sha256', $bytes ) . '.png';
+	list( $status, $body ) = call( 'PUT', 'account/sync/file', $bytes, array( 'name' => $name ), array( 'Content-Type' => 'image/png' ) );
+	eq( $status, 200, wp_json_encode( $body ) );
+	$listed = call( 'GET', 'account/sync' )[1]['files'];
+	eq( $listed[0]['size'], strlen( $bytes ), 'its size is its bytes' );
+	list( $status, $read, $headers ) = call( 'GET', 'account/sync/file', null, array( 'name' => $name ) );
+	eq( $status, 200 );
+	ok( $read === $bytes, 'the same bytes' );
+	eq( $headers['Content-Type'], 'image/png' );
+	ok( false !== strpos( $headers['Content-Security-Policy'], 'sandbox' ) && 'attachment' === $headers['Content-Disposition'], 'never runs, a download when opened' );
+	// An SVG the same way: its scripts can never run from here.
+	$svg     = '<svg xmlns="http://www.w3.org/2000/svg"><script>alert(1)</script></svg>';
+	$svgname = 'lexicommons-look-image.0123abcd.' . hash( 'sha256', $svg ) . '.svg';
+	eq( call( 'PUT', 'account/sync/file', $svg, array( 'name' => $svgname ), array( 'Content-Type' => 'image/svg+xml' ) )[0], 200 );
+	$headers = call( 'GET', 'account/sync/file', null, array( 'name' => $svgname ) )[2];
+	ok( false !== strpos( $headers['Content-Security-Policy'], "default-src 'none'" ) && false !== strpos( $headers['Content-Security-Policy'], 'sandbox' ), 'an SVG is sandboxed' );
+} );
+
+test( "a picture whose bytes aren't its name, one past 4 MB, or one of another type: refused, nothing kept", function () {
+	as_learner( learner( 'ana' ) );
+	$bytes = random_bytes( 500 );
+	$wrong = 'lexicommons-look-image.0123abcd.' . hash( 'sha256', 'something else' ) . '.png';
+	eq( call( 'PUT', 'account/sync/file', $bytes, array( 'name' => $wrong ), array( 'Content-Type' => 'image/png' ) )[0], 400, 'bytes not its name' );
+	$big     = str_repeat( 'x', 4000001 );
+	$bigname = 'lexicommons-look-image.0123abcd.' . hash( 'sha256', $big ) . '.png';
+	eq( call( 'PUT', 'account/sync/file', $big, array( 'name' => $bigname ), array( 'Content-Type' => 'image/png' ) )[0], 413, 'past 4 MB' );
+	foreach ( array( '.exe', '.html', '.PNG', '' ) as $ext ) {
+		eq( call( 'PUT', 'account/sync/file', $bytes, array( 'name' => 'lexicommons-look-image.0123abcd.' . hash( 'sha256', $bytes ) . $ext ) )[0], 400, "type $ext" );
+	}
+	eq( call( 'GET', 'account/sync' )[1]['files'], array() );
+} );
+
+test( "the kinds kept here are the app's own list (public/js/sync.js ACCOUNT_KINDS, ACCOUNT_BLOBS): a kind the app syncs is never refused", function () {
+	$js = file_get_contents( dirname( __DIR__, 2 ) . '/public/js/sync.js' );
+	ok( preg_match( '/export const ACCOUNT_KINDS = \[([^\]]*)\]/', $js, $kinds ) && preg_match( '/export const ACCOUNT_BLOBS = \[([^\]]*)\]/', $js, $blobs ), 'the lists are in sync.js' );
+	$list = function ( $text ) {
+		preg_match_all( '/"([a-z0-9-]+)"/', $text, $m );
+		return $m[1];
+	};
+	eq( ABHL_SYNC_KINDS, $list( $kinds[1] ), 'the same kinds, in the same order' );
+	eq( array( 'look-image' ), $list( $blobs[1] ), 'the blobs kept: the look\'s pictures' );
+} );
+
 test( 'signed out: every call 401', function () {
 	eq( call( 'GET', 'account/sync' )[0], 401 );
 	eq( call( 'GET', 'account/sync/file', null, array( 'name' => NAME ) )[0], 401 );

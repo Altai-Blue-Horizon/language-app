@@ -6,8 +6,11 @@ Newest first. Each entry: date, decision, reason.
 
 Question 3 of `docs/backend-api.md`. Your own pack edits, Undo and deleting a pack are made on the device and travel in the account's
 copy (sync kind `packs`), as progress does; Lexicommons' pack relay (`pack-inbox.js`), built for the AI, is parked with it and comes
-back in phase 6. The look is kept by the server as the account's own data, which it stores without reading, and each device checks it
-before using it (to build next). Reason: the checks stay in one place, the app's JavaScript; rebuilding them in PHP (option B) would
+back in phase 6. The look travels the same way (sync kind `look`: your themes and the one in use, newer wins key by key), checked on each
+device by the app's own rules before it's used, and the server stores it without reading it; its pictures go too (Rafael: yes), as files
+of their own named by their SHA-256, which the server checks against their bytes and serves back as files that can't run. A look that
+breaks another device's page is undone there and stays there: it doesn't reach your other devices. Lexicommons' look relay
+(`look-sync.js`) is parked with the AI. Reason: the checks stay in one place, the app's JavaScript; rebuilding them in PHP (option B) would
 mean two copies to keep the same forever. Rejected: C, packs only (the look would stay on one device).
 
 ## 7 Dec 2026 – The sign-in screen: nickname or email, password, Show, and who to ask (Rafael)
