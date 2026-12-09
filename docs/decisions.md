@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 9 Dec 2026 – Staging lives at app-test.altai-blue-horizon.org (Rafael)
+
+The app's test version gets its own address beside the live one's: `app-test.altai-blue-horizon.org` (rejected: `app.new.altai-blue-horizon.org`,
+the website's pattern, longer to type on a phone). It talks to the test site's WordPress (`new.altai-blue-horizon.org`), as the live
+app will to the live site's. The website's deploy leaves `/app/` and `abh-learn` to this repository since its go-live (7 Dec 2026).
+
 ## 7 Dec 2026 – Learners choose from ready-made themes; the free look editor is parked (Rafael, option A "for now")
 
 Lexicommons' Settings → Appearance lets anyone change any colour (tokens), write their own CSS and put pictures in their look. It stayed

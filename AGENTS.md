@@ -25,7 +25,7 @@ Every Claude session reads this file fully before touching the code.
 
 - **What:** a language-learning app by Altai Blue Horizon (ABH), a nonprofit. Mission: make languages accessible to everyone, especially underserved ones (Kazakh first), fun and effective; a learning tool for the children in Ulgii.
 - **Base:** a one-time copy of Lexicommons (AGPL-3.0 code, CC BY-SA 4.0 content), from the copy of its public repository `Imaginative-Prompting/lexicommons` at commit `2130fd2` (12 Nov 2026), brought in unchanged on 3 Dec 2026 (see `docs/decisions.md`). Lexicommons is credited in the README, in `NOTICE`, and wherever its content is used. Its later changes are not merged; useful fixes may be picked up by hand.
-- **Hosting:** the ABH hosting (iTools, WordPress). The app has its own address on it (live: `app.altai-blue-horizon.org`; staging: a test address set in step 5), served from its own folder (Rafael, 7 Dec 2026: the app keeps its addresses as they are, apart from the website); backend = the WordPress plugin `abh-learn`; deploy = GitHub Actions → FTPS.
+- **Hosting:** the ABH hosting (iTools, WordPress). The app has its own address on it (live: `app.altai-blue-horizon.org`; staging: `app-test.altai-blue-horizon.org`, which talks to the test site's WordPress, `new.altai-blue-horizon.org`), served from its own folder (Rafael, 7 Dec 2026: the app keeps its addresses as they are, apart from the website); backend = the WordPress plugin `abh-learn`; deploy = GitHub Actions → FTPS.
 - **Repository:** public, in the ABH GitHub organisation (`altai-blue-horizon/language-app`). The ABH website repository stays separate and private.
 - **Languages:** Italian (test language), then Kazakh; interface in English at launch.
 - **Current phase: 0 (Foundation).** Goal: the stripped app runs at its own address on the ABH hosting; a test account logs in, learns and syncs between two devices. Nothing from a later phase is started early.
@@ -39,7 +39,7 @@ Rafael is the director: he decides what the app does and how it looks. Claude bu
 - **Small steps.** One change at a time, finished and tested before the next. Changes are small, visible and reversible.
 - **Bigger changes are proposed first,** even internal ones: anything larger than one step is described and approved before work starts.
 - **Screens:** no new or changed screen is built before Rafael has seen a mockup, with options beside the plain version. A passing test never replaces his look at it on a phone-sized screen.
-- **Staging before live:** every change goes to the staging app first (its test address on the ABH hosting, set in step 5). Rafael reviews it on his phone there; only after his approval does it reach the live app.
+- **Staging before live:** every change goes to the staging app first (`app-test.altai-blue-horizon.org`). Rafael reviews it on his phone there; only after his approval does it reach the live app.
 - **Approval needed for:** anything that changes learning rules, anything learners see, deleting or migrating learner data, deploying to the live site, adding a paid service or a third-party dependency.
 - **No approval needed for:** internal refactoring within one step with all tests passing, new tests, fixing a bug whose correct behaviour is already written in the strategy.
 - **Feedback:** Rafael tests and gives feedback; Claude records it in `docs/feedback.md`. Changes are planned from there in small batches.
