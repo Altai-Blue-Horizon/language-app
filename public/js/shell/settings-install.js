@@ -7,6 +7,7 @@ import * as ui from "../lx/ui.js";
 import { el } from "../lx/ui.js";
 import { icon } from "../lx/icons.js";
 import { BUTTONS, PLATFORMS, detect, platformById } from "./install-guide.js";
+import { t } from "../lx/i18n.js";
 
 const DISMISSED = "lx.install.dismissed";
 
@@ -74,7 +75,7 @@ export function installOffer({ finishedSomething }) {
 export function installRowNode({ inApp = false, onDismiss, href = "#settings/install?from=today" } = {}) {
   const row = ui.listRow({
     icon: "plus-square",
-    title: inApp ? "Open Lexicommons in your browser" : "Add Lexicommons to your Home Screen",
+    title: inApp ? `Open ${t("core.appName")} in your browser` : `Add ${t("core.appName")} to your Home Screen`,
     sub: inApp ? "Then add it to your Home Screen" : "It opens full screen, like an app",
     href,
   });
@@ -105,11 +106,11 @@ export function installSettings(page, id, ctx, params = {}) {
   const prompt = ctx.installPrompt?.();
   const top = [];
   if (device.installed) {
-    top.push(ui.emptyState([icon("check"), "You're using Lexicommons as an app on this device."], { react: "right", class: "lx-install-done" }));
+    top.push(ui.emptyState([icon("check"), `You're using ${t("core.appName")} as an app on this device.`], { react: "right", class: "lx-install-done" }));
   } else {
     if (prompt) {
       top.push(
-        ui.button("Install Lexicommons", {
+        ui.button(`Install ${t("core.appName")}`, {
           variant: "go",
           block: true,
           onclick: async () => {

@@ -129,7 +129,7 @@ await test("a grammar that isn't one is refused in words, every problem at once"
     [{ ...base, format: "lexicommons-pack" }, `format must be "${GRAMMAR_FORMAT}"`],
     [{ ...base, version: 2 }, "version must be 1"],
     [{ ...base, language: "xx" }, 'language "xx" isn\'t one'],
-    [{ ...base, language: "__proto__" }, "isn't one Lexicommons knows"],
+    [{ ...base, language: "__proto__" }, "isn't one the app knows"],
     [{ ...base, revision: 0 }, "revision must be a whole number"],
     [{ ...base, revision: 2.5 }, "revision must be a whole number"],
     [{ ...base, patterns: [] }, "patterns must be"],

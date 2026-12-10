@@ -8,6 +8,7 @@
 import { SpeechError } from "./errors.js";
 import { LANGUAGES } from "../lang/index.js";
 import { guarded, probeCrashed, probesOff } from "./probe-guard.js";
+import { t } from "../lx/i18n.js";
 
 const Recognition = () => globalThis.SpeechRecognition ?? globalThis.webkitSpeechRecognition ?? null;
 
@@ -224,7 +225,7 @@ export function browserListen({ lang = "nl-NL", onState, onHeard, signal, local 
   rec.onerror = (event) => {
     const code = ERRORS[event.error] ?? "failed";
     if (code === "unsupported" && event.error === "service-not-allowed" && isApple() && standalone()) {
-      return fail(new SpeechError("unsupported", "The browser's recognizer wouldn't start in the app added to the home screen. Try Lexicommons in Safari, or see Settings, Study, Speaking."));
+      return fail(new SpeechError("unsupported", `The browser's recognizer wouldn't start in the app added to the home screen. Try ${t("core.appName")} in Safari, or see Settings, Study, Speaking.`));
     }
     fail(new SpeechError(code));
   };

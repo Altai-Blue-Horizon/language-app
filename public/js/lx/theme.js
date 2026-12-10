@@ -1036,11 +1036,11 @@ export async function readThemeFile(file) {
   try {
     data = JSON.parse(await file.text());
   } catch {
-    throw new ThemeError("This isn't a Lexicommons theme file (it isn't JSON)");
+    throw new ThemeError("This isn't a theme file (it isn't JSON)");
   }
-  if (data?.format !== THEME_FILE_FORMAT) throw new ThemeError("This isn't a Lexicommons theme file");
+  if (data?.format !== THEME_FILE_FORMAT) throw new ThemeError("This isn't a theme file");
   if (typeof data.version !== "number" || data.version > THEME_FILE_VERSION) {
-    throw new ThemeError("This theme was made by a newer version of Lexicommons");
+    throw new ThemeError("This theme was made by a newer version of the app");
   }
   const notes = [];
   if (Number(data.surface) > THEMING_SURFACE_VERSION) {
@@ -1151,7 +1151,7 @@ const store = (() => {
           if (settled) return;
           settled = true;
           opening = null;
-          reject(new ThemeError("Another Lexicommons tab is using an older version: reload it"));
+          reject(new ThemeError("Another tab of the app is using an older version: reload it"));
         }, 2000);
     }));
   const run = async (name, mode, action) => {

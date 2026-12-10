@@ -32,8 +32,8 @@ const SHOWN_SENTENCES = 200;
 const toPacks = { href: "#study/packs", label: "Your packs" };
 
 // Where a pack is from, in a few words.
-const FROM = { app: "Lexicommons", default: "Lexicommons", follow: "Following", yours: "Yours" };
-const fromOf = (pack) => FROM[pack.origin?.kind] ?? "Lexicommons";
+const FROM = { app: t("core.appName"), default: t("core.appName"), follow: "Following", yours: "Yours" };
+const fromOf = (pack) => FROM[pack.origin?.kind] ?? FROM.app;
 const sentencesText = (n) => `${n.toLocaleString("en")} ${n === 1 ? "sentence" : "sentences"}`;
 const sizeText = (pack) => [pack.items ? sentencesText(pack.items) : null, pack.cards ? `${pack.cards.toLocaleString()} ${pack.cards === 1 ? "card" : "cards"}` : null].filter(Boolean).join(" · ") || sentencesText(0);
 const day = (ms) => new Date(ms).toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" });
@@ -218,7 +218,7 @@ export function packsSettings(page, back) {
       // you added from Explore), by space.
       ...(PACKS.length
         ? [true, false].map((own) => {
-            const these = PACKS.filter((pack) => (fromOf(pack) === "Lexicommons") === own);
+            const these = PACKS.filter((pack) => (fromOf(pack) === FROM.app) === own);
             return these.length
               ? ui.group(
                   null,
@@ -295,8 +295,8 @@ function aboutRows({ pack, kind, record, copy }) {
   if (pack.about && firstSentence(pack.about) !== pack.about.trim()) rows.push(el("li", { class: "lx-row-item lx-pack-about" }, el("p", {}, pack.about)));
   if (kind === "yours") rows.push((record?.by === "An Anki deck" ? staticRow("From", record.by) : staticRow("Made by", record?.by && record.by !== "you" ? record.by : "You")), staticRow("Changed", day(record?.changedAt ?? Date.now())));
   else if (kind === "follow") rows.push(staticRow("From", "The community, followed"), staticRow("Version", copy?.version ?? ""));
-  else if (kind === "default") rows.push(staticRow("From", "Lexicommons"), staticRow("Version", `${copy?.version ?? ""} · updates by itself`));
-  else rows.push(staticRow("From", "Lexicommons"), staticRow("Version", "The copy inside the app, until the library's arrives"));
+  else if (kind === "default") rows.push(staticRow("From", FROM.app), staticRow("Version", `${copy?.version ?? ""} · updates by itself`));
+  else rows.push(staticRow("From", FROM.app), staticRow("Version", "The copy inside the app, until the library's arrives"));
   rows.push(staticRow("Language", fromLine(pack.language, pack.from)), ...(sentencesOf(pack).length || !plainItems(pack).length ? [staticRow("Sentences", String(sentencesOf(pack).length))] : []), ...(plainItems(pack).length ? [staticRow("Cards", plainItems(pack).length.toLocaleString())] : []));
   const topics = [...new Set(sentencesOf(pack).map((item) => item.topic).filter(Boolean))].map((id) => pack.topics?.[id] ?? TOPICS[id] ?? id);
   if (topics.length) rows.push(staticRow("Topics", topics.join(", ")));

@@ -3,8 +3,8 @@
 // these entries word for word. Each entry is [English, about]: what it is, where it shows and how much room it has.
 
 export default {
-  "signin.pageTitle": ["Sign in · Language app", "The sign-in page's title, in the browser's tab (login/index.html <title>). Keep the app's name as the app name entry has it."],
-  "signin.appName": ["Language app", "The app's name beside its drawing at the top of the sign-in page. A placeholder until the app has its own name; one or two words."],
+  "signin.pageTitle": ["Sign in · Blue Horizon", "The sign-in page's title, in the browser's tab (login/index.html <title>). Keep the app's name as the app name entry has it."],
+  "signin.appName": ["Blue Horizon", "The app's name beside its logo at the top of the sign-in page (Rafael, 10 Dec 2026). A name: kept as it is in every language."],
   "signin.title": ["Sign in", "The sign-in page's heading, very large. One or two words."],
   "signin.login": ["Nickname or email", "The sign-in page: the label over the first field, where a learner types the nickname or email of their account. A few words."],
   "signin.loginExample": ["e.g. aigerim or you@mail.com", "The sign-in page: the grey example inside the nickname or email field before anything is typed. Keep aigerim (a nickname) and you@mail.com (an email) as they are, or use a nickname usual in your language."],

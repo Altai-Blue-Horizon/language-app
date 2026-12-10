@@ -194,16 +194,16 @@ export function ownLanguageProblem(code, def) {
   if (code === "en" || code.startsWith("en-")) return problem("language", "A pack teaches a language other than English.");
   if (/^x-/i.test(code)) return problem("language", `"${code.slice(0, 32)}" is private use alone, which no browser takes as a language: write it und-${code.slice(0, 26).toLowerCase()} ("undetermined", then yours).`);
   if (code === "und") return problem("language", '"und" names no language: give yours after it, und-x-<its name> ("und-x-sindarin").');
-  if (ours(code)) return problem("languageDef", `${LANGUAGES[code].name} is one Lexicommons knows: its pack takes no languageDef.`);
+  if (ours(code)) return problem("languageDef", `${LANGUAGES[code].name} is one the app knows: its pack takes no languageDef.`);
   if (/^[a-z]{2,3}-[A-Z]{2}$|^[a-z]{2,3}-\d{3}$|-[A-Z]{2}(?:-|$)/.test(code))
     return problem("language", `"${code}" names a region. A dialect is its language's code with private use after it (${code.split("-")[0]}-x-…), or its own ISO 639 code where it has one (Swiss German: gsw).`);
   if (!OWN_LANGUAGE_CODE.test(code))
     return problem("language", `"${code.slice(0, 32)}" isn't a language code: an ISO 639 code we don't list ("kw"), one with none ("und-x-sindarin"), or a dialect of one of ours ("nl-x-gronings"), in small letters.`);
   const base = code.split("-")[0];
   if (base !== "x" && ours(base) && !code.includes("-x-"))
-    return problem("language", `${LANGUAGES[base].name} is one Lexicommons knows: a dialect of it is ${base}-x-… ("${base}-x-${code.slice(base.length + 1).toLowerCase() || "name"}").`);
+    return problem("language", `${LANGUAGES[base].name} is one the app knows: a dialect of it is ${base}-x-… ("${base}-x-${code.slice(base.length + 1).toLowerCase() || "name"}").`);
   if (!def || typeof def !== "object" || Array.isArray(def))
-    return problem("languageDef", `language "${code.slice(0, 32)}" isn't one Lexicommons knows: a pack in a language of its own carries languageDef: { name, direction, written, case, ends }.`);
+    return problem("languageDef", `language "${code.slice(0, 32)}" isn't one the app knows: a pack in a language of its own carries languageDef: { name, direction, written, case, ends }.`);
   const other = Object.keys(def).find((key) => !OWN_DEF_FIELDS.has(key));
   if (other !== undefined) return problem(`languageDef.${String(other).slice(0, 20)}`, `languageDef has name, direction, written, case and ends only (not "${String(other).slice(0, 20)}").`);
   const name = typeof def.name === "string" ? def.name.trim() : "";

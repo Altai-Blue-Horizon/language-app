@@ -58,7 +58,7 @@ export default {
   "core.tinta": ["Tinta", "The name of the app's character, an ink drop, read by screen readers. A name: keep it Tinta, written in your script if it isn't Latin."],
   "core.downloading": ["Downloading", "The label for screen readers of a download's progress bar, when the screen doesn't name what's downloading."],
   "core.retry": ["Retry", "A small button beside a line saying something didn't work: try again. One short word."],
-  "core.appName": ["Lexicommons", "The app's name, at the top of the sidebar on a computer, beside its drop. A name: kept as it is in every language."],
+  "core.appName": ["Blue Horizon", "The app's name (Rafael, 10 Dec 2026): at the top of the sidebar on a computer, beside its logo, and wherever the app names itself. A name: kept as it is in every language."],
   "core.loading": ["Loading…", "Words beside the character while a page loads. Short."],
   "core.loadFailed.offline": ["This needs a connection. It'll come back by itself once you're online.", "A page or part of one that couldn't load because the device is offline, under the character dozing. It loads again by itself once the device is online."],
   "core.loadFailed.generic": ["Something went wrong. Try again in a moment.", "A page or part of one that couldn't load, when the reason has no words of its own; a Retry button is under it."],

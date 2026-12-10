@@ -33,7 +33,7 @@ import { watchForUpdates } from "./new-version.js";
 import { renderSettings } from "./settings.js";
 import { mayNeedWelcome, needsWelcome, openWelcome } from "./welcome.js";
 import { applyInterface, onInterfaceShown, speaks } from "./interface-language.js";
-import { htmlDir, htmlLang, languageLabel } from "../lx/i18n.js";
+import { htmlDir, htmlLang, languageLabel, t } from "../lx/i18n.js";
 import { watchLook } from "./look-watch.js";
 import { renderTodo, TODO_TABS } from "./todo.js";
 import { renderToday } from "../know/today.js";
@@ -844,7 +844,7 @@ function render(force = false, { kind = null, from = nav.i, replaced = false, sy
     placeAside(tab === "settings" && SPLIT.matches, rest);
     setHeader(entry.view.title, entry.view.back);
     setTabs(litTab({ tab, rest, params }));
-    document.title = `${entry.view.title} · Lexicommons`;
+    document.title = `${entry.view.title} · ${t("core.appName")}`;
     if (changed && !inSession) {
       // The page scrolls in its own area (shell.css): a page kept goes back to where it was, a new one to the top, and
       // one gone back to where it was left (this entry's scroll).
@@ -1362,6 +1362,6 @@ if ("serviceWorker" in navigator) {
 }
 start().catch((error) => {
   if (error instanceof SignedOut) return;
-  console.error("[lexicommons] app start failed:", error);
-  document.getElementById("root").replaceChildren(el("p", { class: "lx-start-error" }, `Lexicommons couldn't start: ${error.message}`));
+  console.error("app start failed:", error);
+  document.getElementById("root").replaceChildren(el("p", { class: "lx-start-error" }, `${t("core.appName")} couldn't start: ${error.message}`));
 });

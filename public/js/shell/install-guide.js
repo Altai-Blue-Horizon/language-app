@@ -12,8 +12,11 @@
 //   Samsung Internet: samsunginternet.github.io/docs/homescreen (Add page to → Home screen; the install icon)
 //   Firefox for Android: support.mozilla.org/questions/1362939 (Install, for sites that are web apps)
 
+import { t } from "../lx/i18n.js";
+import { APP_ADDRESS } from "../site-facts.js";
+
 // This site's address, as a person types it (a test has no location).
-const HOST = globalThis.location?.host ?? "lexicommons.com";
+const HOST = globalThis.location?.host ?? APP_ADDRESS;
 /** The glyphs a step can point at: an icon name (lx/icons.js) for each. */
 export const BUTTONS = {
   share: "share", // Safari's and Chrome's Share on iPhone: a square with an arrow up
@@ -42,7 +45,7 @@ export const PLATFORMS = [
       ["Tap ", tap("pageMenu", "Page Menu"), " beside the address, then ", tap("share", "Share"), ". With your tabs at the bottom or top, tap ", tap("share", "Share"), " right away."],
       ["Scroll down and tap ", tap("addHome", "Add to Home Screen"), ". Not there? Tap Edit Actions at the bottom of the list and add it."],
       ["Turn on Open as Web App, then tap Add."],
-      ["Open Lexicommons from your Home Screen."],
+      [`Open ${t("core.appName")} from your Home Screen.`],
     ],
   },
   {
@@ -55,7 +58,7 @@ export const PLATFORMS = [
       ["Tap ", tap("share", "Share"), " in Safari's toolbar."],
       ["Scroll down and tap ", tap("addHome", "Add to Home Screen"), ". Not there? Tap Edit Actions at the bottom of the list and add it."],
       ["Tap Add."],
-      ["Open Lexicommons from your Home Screen."],
+      [`Open ${t("core.appName")} from your Home Screen.`],
     ],
   },
   {
@@ -68,7 +71,7 @@ export const PLATFORMS = [
       ["Tap ", tap("share", "Share"), " on the right of the address bar."],
       ["Tap ", tap("addHome", "Add to Home Screen"), "."],
       ["Check the name and tap Add."],
-      ["Open Lexicommons from your Home Screen."],
+      [`Open ${t("core.appName")} from your Home Screen.`],
     ],
   },
   {
@@ -92,7 +95,7 @@ export const PLATFORMS = [
     steps: [
       ["Tap ", tap("dotsMenu", "More"), " on the right of the address bar."],
       ["Tap ", tap("addHome", "Add to home screen"), ", then ", tap("install", "Install"), "."],
-      ["Open Lexicommons from your home screen or your apps."],
+      [`Open ${t("core.appName")} from your home screen or your apps.`],
     ],
   },
   {
@@ -104,7 +107,7 @@ export const PLATFORMS = [
     steps: [
       ["Tap ", tap("install", "Install"), " in the address bar if it's there. If not, tap ", tap("lineMenu", "Menu"), " at the bottom."],
       ["Tap Add page to, then Home screen."],
-      ["Open Lexicommons from your home screen."],
+      [`Open ${t("core.appName")} from your home screen.`],
     ],
   },
   {
@@ -116,7 +119,7 @@ export const PLATFORMS = [
     steps: [
       ["Tap ", tap("dotsMenu", "More"), " beside the address bar."],
       ["Tap ", tap("install", "Install"), " (or Add to Home screen), then confirm."],
-      ["Open Lexicommons from your home screen."],
+      [`Open ${t("core.appName")} from your home screen.`],
     ],
   },
   {
@@ -140,7 +143,7 @@ export const PLATFORMS = [
     steps: [
       ["In the menu bar, choose File, then Add to Dock. Or click ", tap("share", "Share"), " and choose Add to Dock."],
       ["Click Add."],
-      ["Open Lexicommons from your Dock, or Spotlight."],
+      [`Open ${t("core.appName")} from your Dock, or Spotlight.`],
     ],
     note: "Needs macOS Sonoma or later.",
   },

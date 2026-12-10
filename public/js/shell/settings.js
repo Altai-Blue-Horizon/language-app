@@ -249,7 +249,7 @@ const PROVIDER_NAMES = { google: "Google", github: "GitHub", apple: "Apple" };
 const SIGNIN_RESULTS = {
   added: [(n) => `${n} added. You can sign in with it now.`, "right"],
   already: [(n) => `That ${n} account is already one of your ways to sign in.`, "right"],
-  taken: [(n) => `That ${n} account signs in to another Lexicommons account, so it can't be added here. Remove it there first.`, "wrong"],
+  taken: [(n) => `That ${n} account signs in to another ${t("core.appName")} account, so it can't be added here. Remove it there first.`, "wrong"],
   cancelled: [(n) => `You canceled adding ${n}.`, "wrong"],
   expired: [() => "That took too long, or was started in another tab. Try again.", "wrong"],
   provider: [(n) => `${n} didn't answer as expected. Try again.`, "wrong"],
@@ -1060,7 +1060,7 @@ function deleteAccountGroup(msg) {
       }),
       wordsRow(
         "What deleting takes",
-        "It removes your account from Lexicommons for good: your passkeys and other ways to sign in, tokens, connected apps, notes and files, and this device's progress, packs, texts, settings.",
+        `It removes your account from ${t("core.appName")} for good: your passkeys and other ways to sign in, tokens, connected apps, notes and files, and this device's progress, packs, texts, settings.`,
         "Download everything first if you want a copy.",
       ),
     ],

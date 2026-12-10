@@ -1,6 +1,9 @@
 // The numbers the public home page says (index.html), as they stand at a release: here and nowhere else. The page's words are written
 // from them by `node scripts/site-facts.mjs`, js/site.js puts them into a shipped locale's words, and scripts/test-site-pages.mjs fails
 // while the page says anything else. `node scripts/site-facts.mjs --compare` prints this repo's own counts beside them.
+// The app's own address, where a page or a shared picture names it (Rafael, 7 Dec 2026).
+export const APP_ADDRESS = "app.altai-blue-horizon.org";
+
 export const SITE_FACTS = {
   // Languages with something to learn: every starter pack, and every language's lessons.
   languages: 75,

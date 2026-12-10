@@ -376,7 +376,7 @@ export async function packsBatch(fn) {
 
 const refuse = (id, errors) => {
   refused = [...refused.filter((entry) => entry.id !== id), { id, errors }];
-  console.warn(`Lexicommons: the pack "${id}" didn't pass the check, so it isn't used:`, errors);
+  console.warn(`The pack "${id}" didn't pass the check, so it isn't used:`, errors);
 };
 
 // A followed pack with community corrections, as studying sees it: worked out when its fixes arrive (sync) and at load,
@@ -397,7 +397,7 @@ function viewOf(record) {
     views.set(record.id, { pack, applied });
   } catch (error) {
     views.delete(record.id);
-    console.warn(`Lexicommons: the community corrections for "${record.id}" couldn't be worked in, so the pack as published is used:`, error);
+    console.warn(`The community corrections for "${record.id}" couldn't be worked in, so the pack as published is used:`, error);
   }
 }
 
@@ -678,7 +678,7 @@ async function readAndCheck() {
   const failed = [];
   const fail = (record, errors) => {
     failed.push({ id: record.id, errors });
-    console.warn(`Lexicommons: the pack "${record.id}" on this device didn't pass the check, so it isn't used:`, errors);
+    console.warn(`The pack "${record.id}" on this device didn't pass the check, so it isn't used:`, errors);
   };
   // Public packs first (the defaults before what you follow), then yours, each checked against what came before it.
   const publicRecords = stored.filter((r) => r.id.startsWith(LIBRARY)).sort((a, b) => Number(b.source?.kind === "default") - Number(a.source?.kind === "default"));
@@ -1682,7 +1682,7 @@ async function applySynced(newer) {
     if (value && !publicId) keepOwnLanguage(value.pack);
     const { pack, errors } = value && !publicId ? checkPack(value.pack, { installed: allPacks().filter((p) => p.id !== id) }) : { pack: null, errors: [] };
     if (!pack) {
-      if (errors.length) console.warn(`Lexicommons: the pack "${id}" from your storage didn't pass the check, so it isn't used:`, errors);
+      if (errors.length) console.warn(`The pack "${id}" from your storage didn't pass the check, so it isn't used:`, errors);
       turnedDown.push(id);
       continue;
     }

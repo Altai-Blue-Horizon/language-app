@@ -17,6 +17,7 @@ import { play } from "../lx/sound.js";
 import { drawShareCard, shareCard, tintaForCard } from "./share-card.js";
 import { wordsKnownNow } from "./summary.js";
 import { learningName } from "../study/learning.js";
+import { t } from "../lx/i18n.js";
 
 /** Words you'd recall now, in the language you're learning (what Today's tile counts). */
 export const wordsKnown = () => {
@@ -58,8 +59,8 @@ export function celebration(m, { sound = true, unit = false } = {}) {
       ? ui.button("Share", {
           icon: "share",
           onclick: async () => {
-            const blob = await drawShareCard({ big: m.milestone.n.toLocaleString(), title: m.milestone.kind === "days" ? "days in a row" : `${learningName()} words`, line: `Learning ${learningName()} on Lexicommons`, character: await tintaForCard() });
-            await shareCard(blob, `lexicommons-${m.milestone.kind}-${m.milestone.n}.png`);
+            const blob = await drawShareCard({ big: m.milestone.n.toLocaleString(), title: m.milestone.kind === "days" ? "days in a row" : `${learningName()} words`, line: `Learning ${learningName()} on ${t("core.appName")}`, character: await tintaForCard() });
+            await shareCard(blob, `blue-horizon-${m.milestone.kind}-${m.milestone.n}.png`);
           },
         })
       : null,

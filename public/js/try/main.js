@@ -24,7 +24,7 @@ root.replaceChildren(app);
 const band = el(
   "header",
   { class: "lx-try-band" },
-  el("p", {}, el("strong", {}, "Trying Lexicommons."), " Nothing here is kept."),
+  el("p", {}, el("strong", {}, `Trying ${t("core.appName")}.`), " Nothing here is kept."),
   // Quiet: the way on is there, never pressed on anyone (the end card has the one strong button).
   signedIn ? ui.button("Go to your app", { size: "sm", onclick: () => location.assign("/app/") }) : ui.button("Make an account", { size: "sm", onclick: () => location.assign(ACCOUNT) }),
 );
@@ -92,7 +92,7 @@ function end({ partway = false } = {}) {
       "section",
       { class: "lx-try-end" },
       tinta,
-      el("h1", { part: "page-title" }, tried ? "That's the try-out" : "Trying Lexicommons"),
+      el("h1", { part: "page-title" }, tried ? "That's the try-out" : `Trying ${t("core.appName")}`),
       el(
         "p",
         {},

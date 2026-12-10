@@ -6,15 +6,17 @@
 // monochrome, in the app's own ink and canvas, so a theme's colors don't reach it (a shared picture should read
 // anywhere).
 
+import { APP_ADDRESS } from "../site-facts.js";
+
 export const SIZE = { width: 1080, height: 1350 };
 export const CHARACTER_BOX = { x: 340, y: 170, width: 400, height: 400 };
 const FRAME = 48; // the quiet frame's line, 4 px wide on it: its inside edge is at 50
-const FOOT = SIZE.height - 120; // lexicommons.com's baseline
+const FOOT = SIZE.height - 120; // the address's baseline
 const UNDER_CHARACTER = 860; // the number's baseline under the character
 const INK = "#f3f1ec";
 const DIM = "#a7a39a";
 
-/** The card as a PNG Blob: { big ("30"), title ("days in a row"), line ("Learning Dutch on Lexicommons"), character }.
+/** The card as a PNG Blob: { big ("30"), title ("days in a row"), line ("Learning Italian on Blue Horizon"), character }.
  *  character, once there is one, is a picture (an image, a canvas or a bitmap) drawn in CHARACTER_BOX. */
 export async function drawShareCard({ big, title, line, character = null }) {
   const canvas = document.createElement("canvas");
@@ -36,7 +38,7 @@ export async function drawShareCard({ big, title, line, character = null }) {
     { text: title, font: face(500, 76, '"Onest", "Instrument Sans", system-ui, sans-serif'), fill: INK, after: 120 },
     { text: line, font: face(400, 44, '"Instrument Sans", system-ui, sans-serif'), fill: DIM, after: 90 },
   ];
-  const foot = { text: "lexicommons.com", font: face(500, 40, '"Instrument Sans", system-ui, sans-serif'), fill: DIM };
+  const foot = { text: APP_ADDRESS, font: face(500, 40, '"Instrument Sans", system-ui, sans-serif'), fill: DIM };
   g.textAlign = "center";
   let baseline = UNDER_CHARACTER;
   if (character) {
@@ -92,11 +94,11 @@ export async function tintaForCard() {
 }
 
 /** Shares the card through the system's sheet, or saves it where there's none. Returns "shared" · "saved" · "canceled". */
-export async function shareCard(blob, name = "lexicommons-milestone.png") {
+export async function shareCard(blob, name = "blue-horizon-milestone.png") {
   const file = new File([blob], name, { type: "image/png" });
   if (navigator.canShare?.({ files: [file] })) {
     try {
-      await navigator.share({ files: [file], text: "lexicommons.com" });
+      await navigator.share({ files: [file], text: APP_ADDRESS });
       return "shared";
     } catch (error) {
       if (error?.name === "AbortError") return "canceled";

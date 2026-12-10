@@ -700,9 +700,9 @@ const REFUSED = [
   ["an id with capitals and spaces", (p) => (p.id = "My Pack"), "id must be 2 to 48 lowercase letters"],
   ["no name", (p) => delete p.name, "name is missing."],
   ["a name too long", (p) => (p.name = "x".repeat(81)), "name is 81 characters; keep it to 80."],
-  ["a language Lexicommons doesn't know", (p) => (p.language = "xx"), 'language "xx" isn\'t one Lexicommons knows'],
+  ["a language Lexicommons doesn't know", (p) => (p.language = "xx"), 'language "xx" isn\'t one the app knows'],
   ["from the same language", (p) => (p.from = "nl"), "from must be a different language from language."],
-  ["from a language Lexicommons doesn't know", (p) => (p.from = "klingon"), 'from "klingon" isn\'t a language Lexicommons knows'],
+  ["from a language Lexicommons doesn't know", (p) => (p.from = "klingon"), 'from "klingon" isn\'t a language the app knows'],
   ["a topic id with punctuation", (p) => (p.topics["food!"] = "Food"), 'topics: "food!" isn\'t a topic id'],
   ["a Dutch gloss on a capitalized lemma", (p) => (p.words.Meisje = "girl"), 'words["Meisje"] "Meisje" isn\'t a dictionary form'],
   ["a gloss that isn't text", (p) => (p.words.bal = 5), 'words["bal"] must be text.'],
@@ -1483,8 +1483,8 @@ test("own languages: the code and languageDef refused each way they're wrong, ea
     const { pack, errors } = checkPack(ownPack(over));
     ok(!pack && errors.some((e) => e.at === at && e.message.includes(words)), `${JSON.stringify(over)}: ${JSON.stringify(errors)}`);
   };
-  refused({ language: "nl", languageDef: { name: "Dutch" } }, "languageDef", "Dutch is one Lexicommons knows");
-  refused({ language: "en", from: "nl" }, "languageDef", "English is one Lexicommons knows");
+  refused({ language: "nl", languageDef: { name: "Dutch" } }, "languageDef", "Dutch is one the app knows");
+  refused({ language: "en", from: "nl" }, "languageDef", "English is one the app knows");
   refused({ language: "en-x-pirate" }, "language", "other than English");
   refused({ language: "de-CH" }, "language", "names a region");
   refused({ language: "nl-BE" }, "language", "names a region");
@@ -1508,7 +1508,7 @@ test("own languages: the code and languageDef refused each way they're wrong, ea
   refused({ languageDef: { name: "Testish", ends: [";", ";"] } }, "languageDef.ends", "up to 4");
   refused({ languageDef: { name: "Testish", ends: ["።", "፧", "፨", ";", "؟"] } }, "languageDef.ends", "up to 4");
   refused({ languageDef: { name: "Testish", voice: "x" } }, "languageDef.voice", "name, direction, written, case and ends only");
-  refused({ from: "und-x-testish" }, "from", "isn't a language Lexicommons knows");
+  refused({ from: "und-x-testish" }, "from", "isn't a language the app knows");
   eq(registry(), before);
   // Real ISO codes we don't list, and a dialect of ours, are codes of their own.
   for (const language of ["kw", "nap", "gsw", "tlh", "nl-x-gronings", "und-x-my-family-dialect"]) eq([language, ownLanguageProblem(language, { name: "A language" })], [language, null]);

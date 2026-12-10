@@ -39,9 +39,9 @@ export default {
   "home.wordsStarted": ["{count, plural, one {word started} other {words started}}", "Home (know/today.js): under a big number on a tile, before you know any word well: the words and phrases you've started (word-index.js startedWords), the number Knowledge's Your words card shows then; from the first word known well the tile says home.wordsYoudRecall. A few words."],
   "home.wordsYoudRecall": ["{count, plural, other {words you know well}}", "Home (know/today.js): under a big number on a tile, what it counts: the words and phrases you know well (summary.js understood: read well, or said you know). The number is shown above."],
   "home.thingsDoneThisWeek": ["{count, plural, other {things done this week}}", "Home (know/today.js): under a big number on a tile, what it counts: the lessons, practices and readings finished this week. The number is shown above."],
-  "home.cardAddToHomeScreen": ["Add Lexicommons to your Home Screen", "Home (know/home-cards.js, installCard): the title of the card for adding the app to a phone's Home Screen. Two lines at most."],
+  "home.cardAddToHomeScreen": ["Add Blue Horizon to your Home Screen", "Home (know/home-cards.js, installCard): the title of the card for adding the app to a phone's Home Screen. Two lines at most."],
   "home.cardItOpensFullScreen": ["It opens full screen, like an app", "Home (know/home-cards.js, installCard): the line under that card's title."],
-  "home.cardOpenInYourBrowser": ["Open Lexicommons in your browser", "Home (know/home-cards.js, installCard): that card's title inside another app's browser, which can't add it to the Home Screen."],
-  "home.cardThenAddIt": ["Then add it to your Home Screen", "Home (know/home-cards.js, installCard): the line under “Open Lexicommons in your browser”."],
+  "home.cardOpenInYourBrowser": ["Open Blue Horizon in your browser", "Home (know/home-cards.js, installCard): that card's title inside another app's browser, which can't add it to the Home Screen."],
+  "home.cardThenAddIt": ["Then add it to your Home Screen", "Home (know/home-cards.js, installCard): the line under “Open Blue Horizon in your browser”."],
   "home.cardNotNow": ["Not now", "Home (know/home-cards.js, installCard): a button at the foot of the card; it takes the card away for good. About 12 characters."],
 };

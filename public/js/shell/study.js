@@ -42,7 +42,7 @@ const MEANING_LABEL = { new: "new", slipping: "slipping", review: "to review" };
 // What the page is running on: the packs that are on, and how many sentences they hold.
 
 // Where a pack is from, in a few words (as Settings → Study → Packs says it).
-const FROM = { app: "Lexicommons", default: "Lexicommons", follow: "Added from Explore", yours: "Yours" };
+const FROM = { app: t("core.appName"), default: t("core.appName"), follow: "Added from Explore", yours: "Yours" };
 const sentences = (n) => `${n} ${n === 1 ? "sentence" : "sentences"}`;
 const cardsText = (n) => `${n.toLocaleString()} ${n === 1 ? "card" : "cards"}`;
 
@@ -62,7 +62,7 @@ function packsSection() {
             ui.switchLinkRow({
               icon: "cards",
               title: pack.name,
-              sub: `${pack.cards && !pack.items ? cardsText(pack.cards) : sentences(pack.items)} · ${FROM[pack.origin?.kind] ?? "Lexicommons"}`,
+              sub: `${pack.cards && !pack.items ? cardsText(pack.cards) : sentences(pack.items)} · ${FROM[pack.origin?.kind] ?? t("core.appName")}`,
               href: `#settings/study/packs/${encodeURIComponent(pack.id)}`,
               checked: pack.on,
               label: `Study with ${pack.name}`,

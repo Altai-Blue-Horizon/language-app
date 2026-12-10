@@ -152,7 +152,7 @@ export function checkGrammar(value, { previous } = {}) {
   if (value.version !== GRAMMAR_VERSION) error("version", `version must be ${GRAMMAR_VERSION} (the format's version; a revision is counted in revision).`);
   for (const key of Object.keys(value)) if (!FIELDS.has(key)) warnings.push({ at: key, message: `${key.slice(0, 40)} isn't part of a grammar; it's left out.` });
   const language = plain(value.language);
-  if (!LANGUAGE_CODE.test(language) || !Object.hasOwn(LANGUAGES, language)) return error("language", `language "${language.slice(0, 20)}" isn't one Lexicommons knows.`), done(null);
+  if (!LANGUAGE_CODE.test(language) || !Object.hasOwn(LANGUAGES, language)) return error("language", `language "${language.slice(0, 20)}" isn't one the app knows.`), done(null);
   const revision = value.revision;
   if (!Number.isInteger(revision) || revision < 1) error("revision", "revision must be a whole number, 1 or more.");
   if (!isObject(value.patterns)) return error("patterns", "patterns must be { id: { name, about, after, source } }."), done(null);
@@ -453,7 +453,7 @@ export function grammarCatalogueProblems(catalogue) {
   if (!isObject(catalogue.grammar)) return ["grammar must be an object: { <lang>: { revision, version, url, patterns } }."];
   return Object.keys(catalogue.grammar)
     .filter((lang) => !grammarRef(catalogue, lang) || !Object.hasOwn(LANGUAGES, lang))
-    .map((lang) => `grammar.${lang.slice(0, 20)} must be { revision (2 or more), version, url: ${grammarUrl("<lang>", "<version>")}, patterns } for a language Lexicommons knows.`);
+    .map((lang) => `grammar.${lang.slice(0, 20)} must be { revision (2 or more), version, url: ${grammarUrl("<lang>", "<version>")}, patterns } for a language the app knows.`);
 }
 
 // ---------- suggestions (Explore, and your AI's suggest_pattern) ----------
@@ -570,7 +570,7 @@ export function suggestedSource({ knows, via, kind, before, at }) {
   return {
     by: `${who[0].toUpperCase()}${who.slice(1)}, in Explore`,
     ...(via === "ai" ? { drafted: "with their AI" } : {}),
-    accepted: "an admin of Lexicommons",
+    accepted: "an admin",
     at,
     ...(kind === "fix" && before?.source?.by ? { note: `A fix to what ${before.source.by} wrote.` } : {}),
   };

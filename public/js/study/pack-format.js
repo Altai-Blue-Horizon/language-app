@@ -707,11 +707,11 @@ export function* checkPackSteps(given, { installed: others_ = [] } = {}) {
   // definition the device holds for it (a device keeps one: its other packs in the language were made with it).
   let languageDef;
   if (isOurLanguage(language)) {
-    if (value.languageDef !== undefined) r.error("languageDef", `${LANGUAGES[language].name} is one Lexicommons knows: its pack takes no languageDef.`);
+    if (value.languageDef !== undefined) r.error("languageDef", `${LANGUAGES[language].name} is one the app knows: its pack takes no languageDef.`);
   } else {
     const problem = ownLanguageProblem(language, value.languageDef);
     if (problem) {
-      r.error(problem.at, problem.at === "language" ? `${problem.message} (Lexicommons' own: ${ourLanguages().join(", ")}.)` : problem.message);
+      r.error(problem.at, problem.at === "language" ? `${problem.message} (the app's own: ${ourLanguages().join(", ")}.)` : problem.message);
       return done(null);
     }
     if (!sameOwnLanguage(language, value.languageDef)) {
@@ -722,7 +722,7 @@ export function* checkPackSteps(given, { installed: others_ = [] } = {}) {
     }
     languageDef = ownLanguageDef(value.languageDef);
   }
-  if (!isOurLanguage(from)) r.error("from", `from "${from.slice(0, 20)}" isn't a language Lexicommons knows (${ourLanguages().join(", ")}).`);
+  if (!isOurLanguage(from)) r.error("from", `from "${from.slice(0, 20)}" isn't a language the app knows (${ourLanguages().join(", ")}).`);
   else if (from === language) r.error("from", "from must be a different language from language.");
   let copiedFrom;
   if (value.copiedFrom !== undefined) {

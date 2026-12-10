@@ -55,7 +55,7 @@ export function fromFor(lang, speak) {
  * language to learn it from, nothing changes (false).
  */
 export function setLearning(lang, from = fromFor(lang, null)) {
-  if (!LANGUAGES[lang]) throw new Error(`Lexicommons doesn't know the language "${lang}".`);
+  if (!LANGUAGES[lang]) throw new Error(`The app doesn't know the language "${lang}".`);
   const next = { lang, from };
   if (!valid(next)) return false;
   if (next.lang === current.lang && next.from === current.from) return true;
