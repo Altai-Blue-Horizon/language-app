@@ -14,7 +14,7 @@ import { icon } from "../lx/icons.js";
 import * as motion from "../lx/motion.js";
 import { momentWords } from "./celebrate.js";
 import { play } from "../lx/sound.js";
-import { drawShareCard, shareCard, tintaForCard } from "./share-card.js";
+import { drawShareCard, markForCard, shareCard } from "./share-card.js";
 import { wordsKnownNow } from "./summary.js";
 import { learningName } from "../study/learning.js";
 import { t } from "../lx/i18n.js";
@@ -59,7 +59,7 @@ export function celebration(m, { sound = true, unit = false } = {}) {
       ? ui.button("Share", {
           icon: "share",
           onclick: async () => {
-            const blob = await drawShareCard({ big: m.milestone.n.toLocaleString(), title: m.milestone.kind === "days" ? "days in a row" : `${learningName()} words`, line: `Learning ${learningName()} on ${t("core.appName")}`, character: await tintaForCard() });
+            const blob = await drawShareCard({ big: m.milestone.n.toLocaleString(), title: m.milestone.kind === "days" ? "days in a row" : `${learningName()} words`, line: `Learning ${learningName()} on ${t("core.appName")}`, character: await markForCard() });
             await shareCard(blob, `blue-horizon-${m.milestone.kind}-${m.milestone.n}.png`);
           },
         })

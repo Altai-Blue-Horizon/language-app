@@ -1,9 +1,8 @@
 // A milestone's share card: a picture drawn on the device (1080 × 1350, the shape every feed
-// shows whole) with the milestone, the language and lexicommons.com, shared through the system's share sheet (Web Share
-// with a file) or, where there's none, saved. Tinta stands in CHARACTER_BOX, the upper half, delighted (its `right`
-// still, from lex-character's rig: tintaForCard), in its own ink, with the words under it; when its still can't be
-// had, the words stand centered between the frame and lexicommons.com, never low under an empty half. The rest is
-// monochrome, in the app's own ink and canvas, so a theme's colors don't reach it (a shared picture should read
+// shows whole) with the milestone, the language and the app's address, shared through the system's share sheet (Web Share
+// with a file) or, where there's none, saved. The NGO's mark stands in CHARACTER_BOX, the upper half (markForCard), with the
+// words under it; when it can't be had, the words stand centered between the frame and the address, never low under an empty
+// half. The rest is monochrome, in the app's own ink and canvas, so a theme's colors don't reach it (a shared picture should read
 // anywhere).
 
 import { APP_ADDRESS } from "../site-facts.js";
@@ -72,22 +71,13 @@ function centeredBaseline(g, words, foot) {
   return Math.round((top + bottom - height) / 2 + up);
 }
 
-/**
- * Tinta for the card: its delighted still (lex-character's stillSvg, `right`, in the dark card's ink) as a picture to
- * draw, or null when it can't be had (the card then centers its words).
- */
-export async function tintaForCard() {
+/** The NGO's mark for the card (public/icons/mark.svg), as a picture to draw, or null when it can't be had (the card then centers its words). */
+export async function markForCard() {
   try {
-    const { stillSvg } = await import("../character/rig/inkdrop/tinta.js");
-    const url = URL.createObjectURL(new Blob([stillSvg("right", { palette: "dark", size: CHARACTER_BOX.height })], { type: "image/svg+xml" }));
-    try {
-      const picture = new Image();
-      picture.src = url;
-      await picture.decode();
-      return picture;
-    } finally {
-      URL.revokeObjectURL(url);
-    }
+    const picture = new Image();
+    picture.src = "/icons/mark.svg";
+    await picture.decode();
+    return picture;
   } catch {
     return null;
   }

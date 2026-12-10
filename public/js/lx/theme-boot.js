@@ -164,8 +164,10 @@ if (window.performance && performance.setResourceTimingBufferSize) performance.s
 // of them waits for the app's code to arrive: a press or a key ends it, and that press never reaches the app under it
 // (the overlay stays, invisible, until the press is over); the still goes half a second after the first paint (it
 // never needs splash-run.js); and one the app's code hasn't ended or started within 6 s steps aside, since the app is
-// what matters (its "Loading Lexicommons…" is underneath).
+// what matters (its "Loading…" is underneath).
 (function () {
+  // The drop's splash, played on the day's first open: off while the app has no character (lx/ui.js CHARACTER_SHOWN).
+  var CHARACTER_SPLASH = false;
   try {
     if (location.pathname.indexOf("/app") !== 0) return;
     var installed = (window.matchMedia && matchMedia("(display-mode: standalone)").matches) || window.navigator.standalone === true;
@@ -185,7 +187,9 @@ if (window.performance && performance.setResourceTimingBufferSize) performance.s
       mode = "hold";
     } else {
       localStorage.setItem("lx.splash.day", day);
-      mode = still ? "still" : "play";
+      // No splash for now (Rafael, 10 Dec 2026): it was the drop's, and the drop is off every screen until our own mascot comes
+      // (parked/README.md, item 24). The day's first open holds the first frame, the NGO's mark, like every other.
+      mode = CHARACTER_SPLASH ? (still ? "still" : "play") : "hold";
     }
     root.setAttribute("data-splash", mode);
     // iOS starts the page a screen tall and takes the status bar off it about 90 ms later, so the first paint would draw the

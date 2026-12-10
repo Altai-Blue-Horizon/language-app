@@ -78,12 +78,8 @@ async function bringProgress(started) {
     document.querySelector(".lx-splash")?.remove();
     document.documentElement.removeAttribute("data-splash");
   };
-  if (splash === "play")
-    import("../character/splash-run.js").catch((error) => {
-      drop();
-      console.error(error);
-    });
-  else if (!splash) drop();
+  // (A playing splash ran character/splash-run.js here; none plays while the app has no character: lx/theme-boot.js.)
+  if (!splash) drop();
 }
 
 const PAGES = { today: "Home", study: "Study", know: "Knowledge", explore: "Explore" };

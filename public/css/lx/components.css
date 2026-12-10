@@ -1195,6 +1195,8 @@
   }
   [data-part="character"][data-state="loading"] { width: calc(var(--character-size, 72px) * 164 / 130); }
   [data-part="character"] > svg { display: block; width: 100%; height: 100%; overflow: visible; }
+  /* No character for now (ui.js CHARACTER_SHOWN): its place is out of the layout, whatever puts it there. */
+  [data-part="character"][data-off] { display: none !important; }
   /* Idle on the compositor (character.js startMotion): its breath and sway a transform about its ground point, VIEW's (0, 0) in
      [-64, -124, 128, 130]: 64 / 128 across, 124 / 130 down. */
   [data-part="character"][data-breathing] > svg { transform-origin: 50% 95.3846%; }

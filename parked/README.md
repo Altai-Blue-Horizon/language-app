@@ -24,6 +24,18 @@ Lexicommons features that the app doesn't use yet. Each one is kept here with it
 | 21 | Admin feature flags and "see as learner" | `admin-tools/` | With our server | 4 Dec 2026 |
 | 22 | The other ~115 languages' course files | stay in place, not published | One language at a time, when Rafael wants it | moved to step 5 (Rafael, 4 Dec 2026) |
 | 23 | Lexicommons' old server (`src/`) | `server/` | Model for our server in step 4 | 4 Dec 2026 |
+| 24 | Tinta, Lexicommons' character (the ink drop), and its splash | stays in place, inactive (`lx/ui.js` CHARACTER_SHOWN, `lx/theme-boot.js` CHARACTER_SPLASH) | When our own mascot comes (phase 4), in the same place | 10 Dec 2026 (Rafael: the drop off every screen, the NGO's mark at loading and sign-in) |
+
+## 24 – Tinta, the ink drop
+
+Lexicommons' character: an ink drop drawn live on Home, on the path, in sessions (reactions), in celebrations and on the share card, and
+the splash that played on the installed app's first open of the day. Rafael (10 Dec 2026) took it off every screen: the app is Blue
+Horizon, with the NGO's mark at loading, at sign-in and on the share card, and the drop's other places stay empty until our own mascot
+comes. Its code stays where it is (`public/js/character/`, and every caller of `ui.character()`), as Whisper does (item 18), because
+much of the app is laid out around its place and our own mascot will take that same place: `ui.character()` gives an empty, hidden
+placeholder while `CHARACTER_SHOWN` is false, nothing of its drawing is loaded, and no splash plays (`CHARACTER_SPLASH`). The splash's
+first frame (app/index.html, the iOS launch images) is the NGO's mark. Its browser checks (`tinta-*-check.mjs`, `splash-check.mjs`) still
+expect the drop; they are reviewed with the mascot.
 
 ## 20 – Cloud storage
 

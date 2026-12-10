@@ -110,6 +110,7 @@ At the top level: `AGENTS.md` (this rulebook), `CLAUDE.md` (a pointer to it), `R
 - `scripts/wp-local.sh php tests/php/test-<name>.php`: one of the server's tests; exit 0 = pass. `scripts/run-tests.sh` runs them all after the app's, when the local WordPress is set up (GitHub Actions sets it up first).
 - `python3 tests/e2e/two-devices.py` (with `serve` running): phase 0's check on this computer, a learner on two devices; ends with `all passed`.
 - `python3 tests/e2e/signin.py` (with `serve` running): the sign-in page in a phone-sized browser; ends with `all passed`, and saves light and dark screenshots to `/tmp/signin-*.png`. `PLANT=1` runs it on a planted mistake (it must fail).
+- `python3 tests/e2e/first-run.py` (with `serve` running): a newcomer's first run in a phone-sized browser: only our languages offered, no character drawn, then Home; ends with `all passed`.
 - `python3 tests/e2e/appearance.py`: Settings → Appearance and the theme a new device starts with, in a phone-sized browser (serves `public/` itself); ends with `all passed`. `PLANT=1` must fail.
 - `node scripts/build-library.mjs <out> [--live]`: the courses the app offers (`library/ours.json`: languages and packs) as the `/library/` the server holds, checked as a device checks them; the deploy and `wp-local.sh serve` build it themselves. `--live` refuses a pack still waiting for its native-speaker check.
 - `node scripts/clean-cases.mjs`: after a change to the app's report cleaning (`lx/error-clean.js`, `lx/bug-rules.js`), writes the cases the server's cleaning is checked against.

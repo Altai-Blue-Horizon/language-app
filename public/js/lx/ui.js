@@ -1652,6 +1652,9 @@ export function arriveIn(place, ...nodes) {
  * link or card around him doesn't take it) and pokes him (character/character.js poke()).
  */
 export function character({ state = "idle", size = 72, still = false, hidden = false, speaks = false, ground = true, pokeable = false } = {}) {
+  // No character for now (Rafael, 10 Dec 2026): the drop is off every screen until our own mascot comes (phase 4). Its place is kept,
+  // empty and out of the layout, so every caller stays as it is; nothing of the drop's drawing is loaded (parked/README.md, item 24).
+  if (!CHARACTER_SHOWN) return el("lx-tinta", { part: "character", hidden: true, "aria-hidden": "true", "data-off": "" });
   const node = el("lx-tinta", {
     part: "character",
     state,
@@ -1671,16 +1674,20 @@ export function character({ state = "idle", size = 72, still = false, hidden = f
   return node;
 }
 
+/** Whether the app shows a character: none until our own mascot comes (the drop, Tinta, is kept in place for it, unused). */
+export const CHARACTER_SHOWN = false;
+
 let rig = null;
-/** Tinta's drawing (character/character.js and its rig), loading: the start waits for it (shell/main.js), so every page has it. */
-export const characterReady = () => (rig ??= import("../character/character.js"));
+/** Tinta's drawing (character/character.js and its rig), loading: the start waits for it (shell/main.js), so every page has it. None while
+ * no character is shown. */
+export const characterReady = () => (CHARACTER_SHOWN ? (rig ??= import("../character/character.js")) : Promise.resolve(null));
 
 /**
  * Null when every Tinta in `host` is drawn, else a promise for when they will be: a page's slide waits for it, as for its view's ready
  * (shell/main.js, READY_WAIT at most). Only before Tinta's drawing has come; from then on a Tinta is drawn in the frame it's put in.
  */
 export function charactersReady(host) {
-  if (customElements.get("lx-tinta") || !host?.querySelector?.("lx-tinta")) return null;
+  if (!CHARACTER_SHOWN || customElements.get("lx-tinta") || !host?.querySelector?.("lx-tinta")) return null;
   return characterReady().then(
     () => {},
     () => {},

@@ -172,7 +172,8 @@ export function languageChoices(onPick) {
   const take = (set) => {
     arrange();
     if (!set) return show();
-    const next = new Set([...set, learning()]);
+    // The language this device learns stays in the list, offered or not; a newcomer's (nothing picked yet: learning()'s default) doesn't.
+    const next = new Set([...set, ...(saved(LEARNING) ? [learning()] : [])]);
     if (offered && next.size === offered.size && [...next].every((code) => offered.has(code))) return show();
     offered = next;
     show();

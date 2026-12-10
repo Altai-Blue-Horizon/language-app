@@ -39,9 +39,9 @@ execFileSync(MAGICK, [join(icons, "favicon-16.png"), join(icons, "favicon-32.png
 // Android's notification badge: white on transparent; Android keeps only its alpha.
 render(svg("badge.svg"), 96, 96, join(icons, "badge-96.png"));
 
-// iOS launch images: startup.svg (the first frame, drawn by the character's rig, splash/app-frames.mjs) meet-fitted into
-// what's below each device's status bar, exactly as the app's first paint meet-fits the same frame in the page, so the
-// launch image and the first draw match (rsvg alone would stretch it); the rest black.
+// iOS launch images: startup.svg (the first frame: the NGO's mark since 10 Dec 2026) meet-fitted into what's below each device's
+// status bar, exactly as the app's first paint meet-fits the same frame in the page, so the launch image and the first draw
+// match (rsvg alone would stretch it); the rest white, as the app's canvas.
 const dir = join(icons, "startup");
 rmSync(dir, { recursive: true, force: true });
 mkdirSync(dir, { recursive: true });
@@ -53,7 +53,7 @@ for (const s of startupImages()) {
   const k = Math.min(w / bw, (h - s.statusBarPx) / bh), vw = w / k, vh = h / k;
   // The frame's center lands in the middle of the page, statusBarPx / 2 below the screen's.
   const vx = bx + (bw - vw) / 2, vy = by + (bh - vh) / 2 - s.statusBarPx / 2 / k;
-  const doc = `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="${vx} ${vy} ${vw} ${vh}"><rect x="${vx}" y="${vy}" width="${vw}" height="${vh}" fill="#000000"/>${inner}</svg>`;
+  const doc = `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="${w}" height="${h}" viewBox="${vx} ${vy} ${vw} ${vh}"><rect x="${vx}" y="${vy}" width="${vw}" height="${vh}" fill="#FFFFFF"/>${inner}</svg>`;
   execFileSync("rsvg-convert", ["-o", join(APP, "public", s.file)], { input: doc });
 }
 
