@@ -56,7 +56,7 @@ if (!FTP_USER || !FTP_PASSWORD) {
 const temp = mkdtempSync(join(tmpdir(), "deploy-"));
 const netrc = join(temp, "netrc");
 writeFileSync(netrc, `machine ${HOST} login ${FTP_USER} password ${FTP_PASSWORD}\n`, { mode: 0o600 });
-const CURL = ["--ipv4", "--connect-timeout", "30", "--ssl-reqd", "--netrc-file", netrc, "--silent", "--show-error"];
+const CURL = ["--ipv4", "--connect-timeout", "30", "--retry", "3", "--retry-delay", "10", "--retry-all-errors", "--ssl-reqd", "--netrc-file", netrc, "--silent", "--show-error"];
 const url = (path) => `ftp://${HOST}/${path.split("/").map(encodeURIComponent).join("/")}`;
 const curl = (args) => execFileSync("curl", [...CURL, ...args], { encoding: "utf8", stdio: ["ignore", "pipe", "inherit"], maxBuffer: 64 << 20 });
 
