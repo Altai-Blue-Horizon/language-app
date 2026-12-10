@@ -9,10 +9,13 @@ import { dirname, join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
-const NAME = /Lexicommons|lexicommons\.com/;
+const NAME = /Lexicommons|lexicommons\.com|github\.com\/Imaginative-Prompting\/lexicommons/;
 
 // file → the words of each string or line there that may still name it, and why.
 const LEFT = {
+  // The credit the licences ask for: Settings → About, "Based on Lexicommons", its licences, and a link to it.
+  "public/js/i18n/en/settings.js": ["Based on Lexicommons", "the line under “Based on Lexicommons”", "Lexicommons is a name"],
+  "public/js/shell/settings.js": ["https://github.com/Imaginative-Prompting/lexicommons"],
   // The content's own credit (CC BY-SA): who wrote Lexicommons' grammar notes, Dutch series and book layers, kept with that content.
   "public/js/lang/grammar.js": ["Lexicommons", "First drafted by Lexicommons, open to correction."],
   "public/js/lang/nl.js": ["Lexicommons' Dutch word series"],
@@ -109,6 +112,8 @@ for (const [file, words] of Object.entries(LEFT)) {
     check(`a place left still names it (else take it off the list): ${file} ${w === "*" ? "" : w.slice(0, 40)}`, still, "it doesn't any more");
   }
 }
+check("Settings → About credits Lexicommons and its licences", /"settings\.about\.basedOn": \["Based on Lexicommons"/.test(readFileSync(join(ROOT, "public/js/i18n/en/settings.js"), "utf8")) && /basedOnRow\(\)/.test(readFileSync(join(ROOT, "public/js/shell/settings.js"), "utf8")));
+check("the app's source code is ours (the AGPL offers it to everyone who uses the app)", /const SOURCE_URL = "https:\/\/github\.com\/Altai-Blue-Horizon\/language-app";/.test(readFileSync(join(ROOT, "public/js/shell/settings.js"), "utf8")));
 check("the app's name is Blue Horizon", /"core\.appName": \["Blue Horizon"/.test(readFileSync(join(ROOT, "public/js/i18n/en/core.js"), "utf8")));
 const manifest = JSON.parse(readFileSync(join(ROOT, "public/manifest.webmanifest"), "utf8"));
 check("the installed app is called Blue Horizon", manifest.name === "Blue Horizon" && manifest.short_name === "Blue Horizon", `${manifest.name} / ${manifest.short_name}`);

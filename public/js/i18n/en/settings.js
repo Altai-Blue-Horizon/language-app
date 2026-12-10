@@ -82,4 +82,7 @@ export default {
   "settings.report.offline": ["You're offline. Send it once you're back online.", "Report a bug: said when the report couldn't leave the device (no connection); what's written stays in the box. One or two short sentences."],
   "settings.report.failed": ["That didn't send. Try again.", "Report a bug: said when the report failed and the server gave no words of its own. Two short sentences."],
   "settings.games.literalRight": ["Word for word on right answers", "Settings → Study → Games: a switch over the list of games. On (the default), a right answer also shows the sentence's English word for word, in the order of the language being learned, as a wrong one does, where it says something the English doesn't (the order changes, or the English rewords it). Each game's own word-for-word switch still turns it off for that game. Short, one line."],
+  "settings.about.basedOn": ["Based on Lexicommons", "Settings → About: a row crediting the app this one is built from (its code and its content); its licences under it. Lexicommons is a name: kept as it is in every language. A few words."],
+  "settings.about.basedOnSub": ["Code under the AGPL-3.0, content under CC BY-SA 4.0", "Settings → About: the line under “Based on Lexicommons”, naming the two licences. Keep the licences' names as they are."],
+  "settings.about.source": ["On GitHub, under the AGPL", "Settings → About: the line under Source code, saying where the app's code is and under which licence."],
 };

@@ -1081,7 +1081,7 @@ function about(page, ctx) {
       : []),
   ];
   const first = ui.group(null, rows());
-  page.replaceChildren(ui.pageTitle("About", "Free and open source."), first, ui.group(null, [sourceRow()]), ui.group(null, [installAboutRow()]));
+  page.replaceChildren(ui.pageTitle("About", "Free and open source."), first, ui.group(null, [sourceRow(), basedOnRow()]), ui.group(null, [installAboutRow()]));
   // Ready while the page is open: the row comes in its place.
   const dispose = onNewVersionReady(() => first.isConnected && first.replaceWith(ui.group(null, rows())));
   return { title: "About", dispose };
@@ -1089,11 +1089,21 @@ function about(page, ctx) {
 
 /** The code the app runs, on GitHub: the AGPL offers it to everyone who uses the app. Opened in the browser, beside the app, with GitHub's
  * own mark as the sign-in button draws it (lx/brands.js). */
-const SOURCE_URL = "https://github.com/Imaginative-Prompting/lexicommons";
+const SOURCE_URL = "https://github.com/Altai-Blue-Horizon/language-app";
 function sourceRow() {
   const holder = document.createElement("span");
   holder.innerHTML = SIGN_IN_WAYS.github.mark;
-  const item = ui.listRow({ art: holder.firstElementChild, title: "Source code", sub: "On GitHub, under the AGPL", href: SOURCE_URL });
+  const item = ui.listRow({ art: holder.firstElementChild, title: "Source code", sub: t("settings.about.source"), href: SOURCE_URL });
+  const link = item.querySelector("a");
+  if (link) Object.assign(link, { target: "_blank", rel: "noopener" });
+  return item;
+}
+
+/** The credit the licences ask for (Rafael, 10 Dec 2026: the one place in the app that names Lexicommons): the app it's built from, and
+ * its licences, opened in the browser beside the app. */
+const BASED_ON_URL = "https://github.com/Imaginative-Prompting/lexicommons";
+function basedOnRow() {
+  const item = ui.listRow({ title: t("settings.about.basedOn"), sub: t("settings.about.basedOnSub"), href: BASED_ON_URL });
   const link = item.querySelector("a");
   if (link) Object.assign(link, { target: "_blank", rel: "noopener" });
   return item;
