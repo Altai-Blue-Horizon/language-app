@@ -1,0 +1,31 @@
+# The staging app's server rules (app-test.altai-blue-horizon.org), uploaded as its .htaccess by scripts/deploy-app.mjs.
+# The same headers Lexicommons' server gave every page (parked/server/src/app.ts secureHtml), with the connections the parked
+# features made (cloud storage, in-app AI) left out: the app reaches only its own address.
+
+# The deploy's own list of files is not for the web.
+<Files ".deploy-manifest.json">
+  Require all denied
+</Files>
+
+# A folder serves its index.html (/app/ → app/index.html); no folder listings.
+DirectoryIndex index.html
+Options -Indexes
+
+AddType text/javascript .js .mjs
+AddType application/manifest+json .webmanifest
+AddType application/wasm .wasm
+AddType font/woff2 .woff2
+
+<IfModule mod_headers.c>
+  # Pages: only this address's own scripts, styles and data; never inside a frame; staging is never indexed.
+  <FilesMatch "\.html$">
+    Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self' data:; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; object-src 'none'"
+    Header always set Referrer-Policy "same-origin"
+    Header always set Permissions-Policy "microphone=(self)"
+  </FilesMatch>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Robots-Tag "noindex, nofollow"
+  # File names don't change when their content does, so the browser asks each time whether its copy is still current
+  # (an unchanged file answers "304", without sending it again). The service worker keeps the app offline.
+  Header set Cache-Control "no-cache"
+</IfModule>

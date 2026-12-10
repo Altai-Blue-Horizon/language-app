@@ -48,3 +48,27 @@ jobs:
           name: test-logs
           path: test-logs/
           retention-days: 14
+
+  # Step 5.2 (10 Dec 2026): when every test passed on main, the app goes to the staging app, app-test.altai-blue-horizon.org
+  # (scripts/deploy-app.mjs, with the account deploy-app-test and the secret APP_TEST_FTP_PASSWORD). A red test means no deploy.
+  # Only one deploy at a time; a newer one waits for the one running. Never the live app: that needs Rafael's approval each time.
+  deploy-staging:
+    needs: tests
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    concurrency:
+      group: deploy-staging
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Put the app on app-test
+        env:
+          FTP_USER: deploy-app-test@altai-blue-horizon.org
+          FTP_PASSWORD: ${{ secrets.APP_TEST_FTP_PASSWORD }}
+        run: node scripts/deploy-app.mjs app-test

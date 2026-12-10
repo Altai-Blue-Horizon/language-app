@@ -2,6 +2,18 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 10 Dec 2026 – How the app reaches staging
+
+After every push to main whose tests all pass, GitHub Actions uploads `public/` to app-test (`scripts/deploy-app.mjs`, a second job in
+`tests.yml` that needs the tests job; red tests mean no deploy). Only files that changed since the last deploy go up, compared by hash with
+the list the last deploy left on the server (`.deploy-manifest.json`, not served); the service worker and the pages that load it go last,
+so a phone that updates finds every new file already there; files the app no longer has are removed; the list goes up at the very end, so
+a deploy that stops halfway is completed by the next. curl over FTPS, IPv4, no third-party action. The server's rules
+(`scripts/deploy/app-test.htaccess`) give pages the headers Lexicommons' server gave them (content security policy, no frames, no
+indexing on staging) and make the browser check each file for a newer copy (file names don't change with content). Reason: a full
+upload of 2,000 files on every push is slow and leaves a half-old app while it runs; one connection and a fixed order keep it short and
+safe.
+
 ## 9 Dec 2026 – Staging lives at app-test.altai-blue-horizon.org (Rafael)
 
 The app's test version gets its own address beside the live one's: `app-test.altai-blue-horizon.org` (rejected: `app.new.altai-blue-horizon.org`,
