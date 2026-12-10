@@ -30,6 +30,8 @@ jobs:
       - name: The test address serves it
         run: |
           echo "DNS: $(getent ahostsv4 app-test.altai-blue-horizon.org | head -1)  (host: $(getent ahostsv4 wphost1.itools.mn | head -1))"
+          echo "nameservers: $(dig +short NS altai-blue-horizon.org | tr '\n' ' ')"
+          for ns in $(dig +short NS altai-blue-horizon.org); do echo "  $ns says app-test = $(dig +short @$ns app-test.altai-blue-horizon.org A | tr '\n' ' '), new = $(dig +short @$ns new.altai-blue-horizon.org A | tr '\n' ' ')"; done
           for scheme in https http; do
             curl --silent --max-time 20 -o /dev/null -w "$scheme status %{http_code}, server %{remote_ip}, ssl verify %{ssl_verify_result}\n" "$scheme://app-test.altai-blue-horizon.org/deploy-check.txt" || echo "$scheme: no answer (curl $?)"
           done
