@@ -430,24 +430,18 @@
   /* A plain day (nothing that day) is a quiet ring in the theme's strong edge: seen as a day, never as missed, quieter than a pause. */
   [data-part="streak-day"] { display: inline-block; width: 14px; height: 14px; border: 1.5px solid var(--edge-strong); border-radius: 50%; box-sizing: border-box; }
   [data-part="streak-day"][data-state="studied"] { border-color: var(--art-violet); background: var(--art-violet); }
-  /* Tinta's ink where it's his in spirit: the streak's drop, the week's splats (the drip he throws into today's square), a studied day here and
-     the trail he leaves on Study's path strip (its line, a blot for each lesson done, the ring he stands on) are his ink while a theme colors
-     him (character/ink.js publishInk: data-tinta-themed and --tinta-now-*), the art's violet otherwise. */
-  :root[data-tinta-themed] :is([data-part="streak"] > svg, [data-part="week-day"] .lx-week-mark > svg, [data-part="streak-day"], [data-part="path-strip"] svg.lx-strip) {
-    --art-violet: var(--tinta-now-body);
-    --art-violet-deep: var(--tinta-now-shade);
-    --art-violet-lit: var(--tinta-now-light);
+  /* The NGO's way-forward color where the art's violet stood for progress (10 Dec 2026: the app has no character, so no ink of his to
+     follow): the streak's drop, the week's marks, a studied day, the trail on Study's path strip, and progress in the interface (the week's
+     bars of things done, Knowledge's hundreds, Home's days of growth, a session's steps), in the theme's progress ink (--progress-ink:
+     theme-presets.js progressInk, 3:1 on the canvas), else its way forward (--go). The step you're on is that ink part way to the page's
+     ink, and part way to the canvas on a light theme: about midway in lightness between a step done and one to come. Drawings keep the
+     art's palette: a word's tile, Home's book, an icon. */
+  :is([data-part="streak"] > svg, [data-part="week-day"] .lx-week-mark > svg, [data-part="streak-day"], [data-part="path-strip"] svg.lx-strip, .lx-tile-bar, .lx-hundred-bar > i, [data-part="know-link-card"] [data-part="growth-day"], [data-part="progress-step"]) {
+    --art-violet: var(--progress-ink, var(--go));
+    --art-violet-deep: var(--go-deep);
+    --art-violet-lit: color-mix(in oklab, var(--progress-ink, var(--go)) 45%, var(--ink-1));
   }
-  /* Progress in the interface follows his ink as well, in its hue (--progress-ink: theme-presets.js progressInk, 3:1 on the canvas, a step to come
-     and a bar's line; his ink itself for a look that sets only that): the week's bars of things done (Home), Knowledge's hundreds and Home's days
-     of growth, a session's steps. The step you're on is that ink part way to the page's ink, lighter on a dark theme as Graphite's is, and part
-     way to the canvas on a light one: about midway in lightness between a step done and one to come, as Graphite's and Paper's are. Drawings keep
-     the art's palette: a word's tile, Home's book, an icon. */
-  :root[data-tinta-themed] :is(.lx-tile-bar, .lx-hundred-bar > i, [data-part="know-link-card"] [data-part="growth-day"], [data-part="progress-step"]) {
-    --art-violet: var(--progress-ink, var(--tinta-now-body));
-    --art-violet-lit: color-mix(in oklab, var(--progress-ink, var(--tinta-now-body)) 45%, var(--ink-1));
-  }
-  :root[data-tinta-themed][data-theme="paper"] [data-part="progress-step"] { --art-violet-lit: color-mix(in oklab, var(--progress-ink, var(--tinta-now-body)) 60%, var(--canvas)); }
+  :root[data-theme="paper"] [data-part="progress-step"] { --art-violet-lit: color-mix(in oklab, var(--progress-ink, var(--go)) 60%, var(--canvas)); }
   [data-part="streak-day"][data-state="rested"] { border-color: var(--art-sky-deep); }
   [data-part="streak-day"][data-state="paused"] { border-style: dashed; border-color: var(--ink-3); }
   [data-part="streak-day"][data-state="future"] { border-color: transparent; }

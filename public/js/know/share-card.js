@@ -35,9 +35,9 @@ export async function drawShareCard({ big, title, line, character = null }) {
   const words = [
     { text: String(big), font: face(600, 300, '"Geist Mono", ui-monospace, monospace'), fill: INK, after: 0 },
     { text: title, font: face(500, 76, '"Onest", "Instrument Sans", system-ui, sans-serif'), fill: INK, after: 120 },
-    { text: line, font: face(400, 44, '"Instrument Sans", system-ui, sans-serif'), fill: DIM, after: 90 },
+    { text: line, font: face(400, 44, '"Onest", "Instrument Sans", system-ui, sans-serif'), fill: DIM, after: 90 },
   ];
-  const foot = { text: APP_ADDRESS, font: face(500, 40, '"Instrument Sans", system-ui, sans-serif'), fill: DIM };
+  const foot = { text: APP_ADDRESS, font: face(500, 40, '"Onest", "Instrument Sans", system-ui, sans-serif'), fill: DIM };
   g.textAlign = "center";
   let baseline = UNDER_CHARACTER;
   if (character) {

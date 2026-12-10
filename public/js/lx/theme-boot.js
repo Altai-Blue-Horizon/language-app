@@ -80,12 +80,75 @@ if (window.performance && performance.setResourceTimingBufferSize) performance.s
     },
   };
 
-  // The site's own pages (src/pages.ts lxLayout: signing in) follow the phone's light or dark, never a saved look.
-  if (document.documentElement.hasAttribute("data-site-look")) return;
+  // The NGO's after-dark theme (theme-presets.js abh-night), the same way: the site's own pages put it on when the phone is dark.
+  var NIGHT_READY = {
+    id: "abh-night",
+    base: "graphite",
+    tokens: {
+      "--canvas": "#1e3d58",
+      "--chrome": "#27445e",
+      "--well": "#2d4963",
+      "--fill": "rgba(54, 81, 105, 0.88)",
+      "--fill-hover": "rgba(66, 91, 114, 0.92)",
+      "--fill-active": "rgba(78, 102, 123, 0.92)",
+      "--hair": "rgba(228, 229, 227, 0.09)",
+      "--edge": "rgba(228, 229, 227, 0.14)",
+      "--edge-strong": "rgba(228, 229, 227, 0.26)",
+      "--ink-1": "#f7f5f0",
+      "--ink-2": "#b7c2ca",
+      "--ink-3": "#a3b3c1",
+      "--ink-4": "#63778a",
+      "--solid": "#faf8f5",
+      "--solid-hover": "#d8dcde",
+      "--on-solid": "#091a28",
+      "--ring": "rgba(250, 248, 245, 0.6)",
+      "--selection": "rgba(250, 248, 245, 0.18)",
+      "--highlight": "rgba(169, 198, 219, 0.18)",
+      "--highlight-edge": "rgba(169, 198, 219, 0.5)",
+      "--highlight-mark": "#a9c6db",
+      "--backdrop": "rgba(0, 0, 0, 0.62)",
+      "--go": "#f6ca71",
+      "--go-deep": "#c89d43",
+      "--on-go": "#030a12",
+      "--bar-edge": "rgba(255, 255, 255, 0.13)",
+      "--tab-on": "#b6d3e8",
+      "--tab-bubble-edge": "rgba(182, 211, 232, 0.28)",
+      "--m-right": "#84c9ff",
+      "--m-right-bg": "rgba(132, 201, 255, 0.14)",
+      "--m-right-edge": "rgba(132, 201, 255, 0.42)",
+      "--m-wrong": "#fead9b",
+      "--m-wrong-bg": "rgba(254, 173, 155, 0.14)",
+      "--m-wrong-edge": "rgba(254, 173, 155, 0.45)",
+      "--m-slipping": "#f2d25c",
+      "--m-slipping-bg": "rgba(242, 210, 92, 0.13)",
+      "--m-slipping-edge": "rgba(242, 210, 92, 0.4)",
+      "--m-new-bg": "rgba(247, 245, 240, 0.08)",
+      "--m-new-edge": "rgba(247, 245, 240, 0.34)",
+      "--m-hint-edge": "rgba(228, 229, 227, 0.34)",
+      "--m-moved-mark": "rgba(114, 97, 133, 0.85)",
+      "--m-moved-line": "#d98cc0",
+      "--strength-0": "rgba(228, 229, 227, 0.08)",
+      "--strength-1": "rgba(228, 229, 227, 0.22)",
+      "--strength-2": "rgba(228, 229, 227, 0.42)",
+      "--strength-3": "rgba(228, 229, 227, 0.66)",
+      "--strength-4": "#f7f5f0",
+      "--tinta-ink": "#7b97ab",
+      "--progress-ink": "#8daabe"
+    },
+  };
+
+  // The site's own pages (signing in) follow the phone's light or dark, never a saved look: the NGO's two themes (Rafael, 10 Dec 2026),
+  // Blue Horizon by day and Altai night after dark.
+  var siteLook = document.documentElement.hasAttribute("data-site-look");
   var saved = null;
-  try {
-    saved = JSON.parse(localStorage.getItem("lx.appearance.v1") || "null");
-  } catch (e) {}
+  if (siteLook) {
+    var dark = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches;
+    saved = dark ? { version: 1, theme: "abh-night", ready: NIGHT_READY } : { version: 1, theme: "abh", ready: DEFAULT_READY };
+  } else {
+    try {
+      saved = JSON.parse(localStorage.getItem("lx.appearance.v1") || "null");
+    } catch (e) {}
+  }
   // Nothing saved yet: the theme a new learner starts with (theme-presets.js DEFAULT_THEME, Blue Horizon: Rafael, 7 Dec 2026), its tokens
   // as readyTokens works them out (this script can't: scripts/test-themes.mjs holds the two the same).
   if (!saved || saved.version !== 1) saved = { version: 1, theme: "abh", ready: DEFAULT_READY };
@@ -107,7 +170,7 @@ if (window.performance && performance.setResourceTimingBufferSize) performance.s
     root.setAttribute("data-safe-mode", "");
     return;
   }
-  var look = saved.look || {};
+  var look = (!siteLook && saved.look) || {};
   if (!("adoptedStyleSheets" in document)) return;
   try {
     var sheets = (window.lxThemeSheets = { ready: new CSSStyleSheet(), tokens: new CSSStyleSheet(), css: new CSSStyleSheet() });
