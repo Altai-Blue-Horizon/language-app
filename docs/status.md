@@ -33,6 +33,12 @@ Later the same evening Rafael found that the free look editor had stayed in by m
 two themes (Blue Horizon, the new default, and Altai night) come first in Appearance (`tests/e2e/appearance.py`). Next: step 5
 (staging, deploy, our catalogue).
 
+10 Dec 2026, step 5.1 done: `app-test.altai-blue-horizon.org` exists (cPanel, DNS at the registrar), with its two upload accounts and
+GitHub secrets (`docs/decisions.md`, 9 Dec); `staging-access-check` passes (a file uploaded is served over http; the plugin account
+lists the old beta plugin: `abh-learn.php`, `admin.php`, `content.php`, …). Open: https for app-test (cPanel's AutoSSL hasn't issued a
+certificate yet). Next: 5.2, the upload pipeline (tests green → app to app-test; the plugin waits for Rafael's decision on the old
+beta plugin and its data).
+
 ## Open
 
 - The installed app's launch pictures, icon, splash colors and `<meta name="theme-color">` are still Lexicommons' black Graphite: they

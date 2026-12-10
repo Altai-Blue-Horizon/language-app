@@ -8,6 +8,16 @@ The app's test version gets its own address beside the live one's: `app-test.alt
 the website's pattern, longer to type on a phone). It talks to the test site's WordPress (`new.altai-blue-horizon.org`), as the live
 app will to the live site's. The website's deploy leaves `/app/` and `abh-learn` to this repository since its go-live (7 Dec 2026).
 
+Set up on 10 Dec 2026 (Rafael in cPanel, Claude in the browser): two FTP accounts, each reaching one folder only, so neither can touch
+the website: `deploy-app-test@altai-blue-horizon.org` (secret `APP_TEST_FTP_PASSWORD`; folder
+`/home/altaiblue/altai-blue-horizon.org/deploy-app-test`, which is app-test's document root, served by nothing else) and
+`deploy-learn-test@altai-blue-horizon.org` (secret `LEARN_TEST_FTP_PASSWORD`; folder
+`/home/altaiblue/new.altai-blue-horizon.org/wp-content/plugins/abh-learn`, where the old beta plugin still is). The domain's public DNS
+is at the registrar (iTools client area → Domains → altai-blue-horizon.org → DNS Management, nameservers `dns21–24.isafespace.com`), not
+cPanel's Zone Editor: each new address needs its A record there (app-test → 43.231.112.67, added 10 Dec). Passwords in 1Password and
+as GitHub secrets only. `.github/workflows/staging-access-check.yml` proves both accounts (FTPS with curl, IPv4: the host doesn't
+answer over IPv6) and that the address serves the app's folder.
+
 ## 7 Dec 2026 – Learners choose from ready-made themes; the free look editor is parked (Rafael, option A "for now")
 
 Lexicommons' Settings → Appearance lets anyone change any colour (tokens), write their own CSS and put pictures in their look. It stayed
