@@ -24,7 +24,7 @@ jobs:
         run: |
           test -n "$FTP_PASSWORD" || { echo "The secret APP_TEST_FTP_PASSWORD is missing"; exit 1; }
           echo "language-app staging check ${GITHUB_SHA}" > deploy-check.txt
-          curl --fail --silent --show-error --ssl-reqd --netrc-file <(printf 'machine wphost1.itools.mn login deploy-app-test@altai-blue-horizon.org password %s\n' "$FTP_PASSWORD") \
+          curl --ipv4 --connect-timeout 30 --fail --silent --show-error --ssl-reqd --netrc-file <(printf 'machine wphost1.itools.mn login deploy-app-test@altai-blue-horizon.org password %s\n' "$FTP_PASSWORD") \
             -T deploy-check.txt ftp://wphost1.itools.mn/deploy-check.txt
           echo "uploaded"
       - name: The test address serves it
@@ -40,5 +40,5 @@ jobs:
           FTP_PASSWORD: ${{ secrets.LEARN_TEST_FTP_PASSWORD }}
         run: |
           test -n "$FTP_PASSWORD" || { echo "The secret LEARN_TEST_FTP_PASSWORD is missing"; exit 1; }
-          curl --fail --silent --show-error --ssl-reqd --list-only --netrc-file <(printf 'machine wphost1.itools.mn login deploy-learn-test@altai-blue-horizon.org password %s\n' "$FTP_PASSWORD") \
+          curl --ipv4 --connect-timeout 30 --fail --silent --show-error --ssl-reqd --list-only --netrc-file <(printf 'machine wphost1.itools.mn login deploy-learn-test@altai-blue-horizon.org password %s\n' "$FTP_PASSWORD") \
             ftp://wphost1.itools.mn/
