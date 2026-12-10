@@ -24,5 +24,13 @@ check("progress follows the theme's way forward, not the character's ink", /--ar
 const manifest = JSON.parse(read("public/manifest.webmanifest"));
 check("the installed app's colors are the NGO's white", manifest.background_color === "#ffffff" && manifest.theme_color === "#ffffff", `${manifest.background_color} ${manifest.theme_color}`);
 check("the app's page asks for a white bar", /<meta name="theme-color" content="#ffffff">/.test(read("public/app/index.html")));
+// Privacy and Terms (Rafael, 10 Dec 2026): our own drafts, said to be drafts until the board approves them, in the NGO's colors, at the
+// addresses the app links.
+for (const page of ["privacy", "terms"]) {
+  const html = read(`public/${page}.html`);
+  check(`/${page}: ours, marked as a draft for the board`, /· Blue Horizon<\/title>/.test(html) && /not yet approved by the board of Altai Blue Horizon/.test(html));
+}
+check("the public pages wear the NGO's colors", /--canvas: #1e3d58;/.test(read("public/css/site.css")) && /--canvas: #ffffff;/.test(read("public/css/site.css")) && !/#7c5ce6/i.test(read("public/css/site.css")));
+check("/privacy and /terms are served at the addresses the app links", /RewriteRule \^\(privacy\|terms\)\/\?\$ \$1\.html \[L\]/.test(read("scripts/deploy/app-test.htaccess")));
 console.log(failed ? `${failed} failed` : "all passed");
 process.exit(failed ? 1 : 0);

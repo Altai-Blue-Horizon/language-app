@@ -16,6 +16,13 @@ if ( '/' === $path ) {
 	return true;
 }
 
+// The legal pages at the addresses the app links, as the hosting's rules have them.
+if ( preg_match( '#^/(privacy|terms)/?$#', $path, $page ) ) {
+	header( 'Content-Type: text/html; charset=utf-8' );
+	readfile( $public . '/' . $page[1] . '.html' );
+	return true;
+}
+
 // The courses (scripts/build-library.mjs, built by serve), at /library/ as on the server.
 $library = getenv( 'WP_LOCAL_LIBRARY' );
 if ( $library && str_starts_with( $path, '/library/' ) ) {

@@ -16,6 +16,8 @@ const LEFT = {
   // The credit the licences ask for: Settings → About, "Based on Lexicommons", its licences, and a link to it.
   "public/js/i18n/en/settings.js": ["Based on Lexicommons", "the line under “Based on Lexicommons”", "Lexicommons is a name"],
   "public/js/shell/settings.js": ["https://github.com/Imaginative-Prompting/lexicommons"],
+  // The terms say where the courses and the code come from, under which licences (the same credit, in the legal text).
+  "public/terms.html": ["based on the open content of Lexicommons", "based on Lexicommons' code"],
   // The content's own credit (CC BY-SA): who wrote Lexicommons' grammar notes, Dutch series and book layers, kept with that content.
   "public/js/lang/grammar.js": ["Lexicommons", "First drafted by Lexicommons, open to correction."],
   "public/js/lang/nl.js": ["Lexicommons' Dutch word series"],
@@ -24,9 +26,7 @@ const LEFT = {
   "public/js/study/clips.js": ["X-Lexicommons-Kept-At"],
   // Step "pictures" (10 Dec 2026): the drop and its loading drawing go.
   "public/js/lx/parts.js": ["Tinta, Lexicommons' character"],
-  // Step "Privacy, Terms and the demo pages": Rafael decides what each becomes. (The front page went: parked/front-page/.)
-  "public/privacy.html": ["*"],
-  "public/terms.html": ["*"],
+  // Step "the demo pages": Rafael decides what each becomes. (The front page went: parked/front-page/; Privacy and Terms are ours.)
   "public/design/index.html": ["*"],
   "public/try/index.html": ["*"],
   "public/js/design.js": ["*"],
