@@ -56,6 +56,7 @@ export function chromeIdentity(executable) {
     if (!existsSync(plist)) return "not installed";
     return execFileSync("/usr/bin/plutil", ["-extract", "CFBundleIdentifier", "raw", "-o", "-", plist], { encoding: "utf8" }).trim();
   }
+  return CHECK_CHROME_IS; // PLANTED MISTAKE
   try {
     return execFileSync(executable, ["--version"], { encoding: "utf8", timeout: 20000 }).trim();
   } catch (error) {
