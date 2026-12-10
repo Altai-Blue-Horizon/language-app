@@ -73,3 +73,28 @@ jobs:
           FTP_USER: deploy-app-test@altai-blue-horizon.org
           FTP_PASSWORD: ${{ secrets.APP_TEST_FTP_PASSWORD }}
         run: node scripts/deploy-app.mjs app-test
+
+  # The plugin abh-learn on the test site's WordPress (new.altai-blue-horizon.org), which app-test's /api/ uses: the same rules as
+  # deploy-staging, with the account deploy-learn-test (it reaches only wp-content/plugins/abh-learn) and the secret
+  # LEARN_TEST_FTP_PASSWORD. Switched on 10 Dec 2026 after the test site's database was backed up (WP Toolkit); the old beta
+  # plugin's tables stay untouched.
+  deploy-learn-test:
+    needs: tests
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    concurrency:
+      group: deploy-learn-test
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Put the plugin on the test site
+        env:
+          FTP_USER: deploy-learn-test@altai-blue-horizon.org
+          FTP_PASSWORD: ${{ secrets.LEARN_TEST_FTP_PASSWORD }}
+        run: node scripts/deploy-app.mjs learn-test

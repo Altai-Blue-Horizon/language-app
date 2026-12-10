@@ -39,6 +39,12 @@ lists the old beta plugin: `abh-learn.php`, `admin.php`, `content.php`, …). Op
 certificate yet). Next: 5.2, the upload pipeline (tests green → app to app-test; the plugin waits for Rafael's decision on the old
 beta plugin and its data).
 
+10 Dec 2026, step 5.2: all tests pass (106; the two Lexicommons ones fixed). After every green run on main, GitHub uploads the app to
+app-test (`deploy-staging`; first full upload 9 minutes) and the plugin to the test site (`deploy-learn-test`). app-test's `/api/` reaches
+the test site's WordPress. **Backup** before our plugin replaced the old beta plugin: WP Toolkit, `home/wordpress-backups/
+new.altai-blue-horizon.org__2026-12-10T23_14_12+0800.tar.gz` (50 MB, files and database). The old beta's tables stay untouched.
+Open: Rafael deletes the branch `plant-quiet-browser` and the empty repository `APP_TEST_FTP_PASSWORD` (Claude can't delete on GitHub).
+
 ## Open
 
 - The installed app's launch pictures, icon, splash colors and `<meta name="theme-color">` are still Lexicommons' black Graphite: they
