@@ -49,7 +49,7 @@ The phone test of sign-in and sync with a test account (5.4) was put off by Rafa
 Step 5.5, the app becomes Blue Horizon (Rafael, 10 Dec 2026: no visible trace of Lexicommons; the plain look, A, for loading, sign-in
 and Home; the NGO logo where the drop was; the credit line the licences need stays). 5.5.1 the name: every word the app shows says
 Blue Horizon or "the app"; `scripts/test-app-name.mjs` fails on any other place naming Lexicommons, its list of places left only
-shrinks (content credits, the drop until 5.5.2, the front and demo pages until Rafael decides). Next: 5.5.2 pictures, 5.5.3 look, 5.5.4 credit.
+shrinks (content credits, the drop until 5.5.2, the front and demo pages until Rafael decides). 5.5.2a pictures: the NGO's mark (from the website's logo, lettering left out) is the app icon, the tab icon, the badge, and the picture on the loading screen and at sign-in (`scripts/test-app-pictures.mjs`). Next: 5.5.2b the drop (Tinta) off every screen and the splash, 5.5.3 look, 5.5.4 credit.
 Open: Rafael deletes the branch `plant-quiet-browser` and the empty repository `APP_TEST_FTP_PASSWORD` (Claude can't delete on GitHub).
 
 ## Open

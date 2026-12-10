@@ -13,6 +13,11 @@
   /* Said only when starting takes more than a second (a quick start shows nothing before the app's frame). */
   .lx-loading { animation: lx-loading-late 0s 1s both; }
   @keyframes lx-loading-late { from { visibility: hidden; } to { visibility: visible; } }
+  /* The NGO's mark over the app's name, then "Loading…" (Rafael's plain look, A, 10 Dec 2026). */
+  .lx-loading { display: flex; flex-direction: column; align-items: center; gap: var(--space-3); padding-top: 30vh; }
+  .lx-loading-mark { display: block; width: 112px; height: 112px; }
+  .lx-loading p { margin: 0; }
+  .lx-loading .lx-loading-name { font-size: 1.6rem; font-weight: 700; color: var(--ink); }
 
   /* The page scrolls in its own area between the header and the tab bar, so only the content bounces at its ends:
    * the header and the tabs never move with it. The document itself neither scrolls nor bounces. The scroller is the

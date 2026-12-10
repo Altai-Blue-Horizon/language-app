@@ -1,5 +1,5 @@
-// Renders the app's icons from their SVG sources in public/icons/ (drawn from the ink drop's rig: app-icon.svg, the
-// maskable icon, icon.svg the tab icon, badge.svg, startup.svg the splash's first frame), and writes the iOS launch images' <link> tags into
+// Renders the app's icons from their SVG sources in public/icons/ (the NGO's mark since 10 Dec 2026: app-icon.svg, the
+// maskable icon, icon.svg the tab icon, badge.svg; startup.svg the splash's first frame), and writes the iOS launch images' <link> tags into
 // public/index.html and public/app/index.html between their markers. Run by scripts/build-static.sh; safe to re-run.
 //
 //   node scripts/build-icons.mjs
@@ -12,6 +12,15 @@ import { fileURLToPath } from "node:url";
 import { startupImages, startupLinks } from "./startup-images.ts";
 
 const APP = join(dirname(fileURLToPath(import.meta.url)), "..");
+// ImageMagick 7's magick, or 6's convert where that's what's installed (10 Dec 2026: Claude's workspace has only convert).
+const MAGICK = (() => {
+  try {
+    execFileSync("magick", ["-version"], { stdio: "ignore" });
+    return "magick";
+  } catch {
+    return "convert";
+  }
+})();
 const icons = join(APP, "public", "icons");
 const svg = (name) => join(icons, name);
 const render = (src, w, h, out, extra = []) => execFileSync("rsvg-convert", ["-w", String(w), "-h", String(h), ...extra, src, "-o", out]);
@@ -26,7 +35,7 @@ render(svg("icon-maskable.svg"), 180, 180, join(icons, "apple-touch-icon.png"));
 render(svg("icon.svg"), 16, 16, join(icons, "favicon-16.png"));
 render(svg("icon.svg"), 32, 32, join(icons, "favicon-32.png"));
 render(svg("icon.svg"), 32, 32, join(APP, "public", "favicon.png"));
-execFileSync("magick", [join(icons, "favicon-16.png"), join(icons, "favicon-32.png"), join(APP, "public", "favicon.ico")]);
+execFileSync(MAGICK, [join(icons, "favicon-16.png"), join(icons, "favicon-32.png"), join(APP, "public", "favicon.ico")]);
 // Android's notification badge: white on transparent; Android keeps only its alpha.
 render(svg("badge.svg"), 96, 96, join(icons, "badge-96.png"));
 

@@ -25,8 +25,8 @@
     letter-spacing: var(--track-head);
     text-decoration: none;
   }
-  .lx-signin-mark { width: 136px; height: 136px; margin-inline-start: -14px; }
-  @media (max-height: 640px) { .lx-signin-mark { width: 72px; height: 72px; margin-inline-start: -8px; } }
+  .lx-signin-mark { width: 88px; height: 88px; } /* the NGO's mark (10 Dec 2026), as large as Rafael's plain look (A) has it */
+  @media (max-height: 640px) { .lx-signin-mark { width: 64px; height: 64px; } }
 
   .lx-signin-card { display: flex; flex: 1; flex-direction: column; gap: var(--space-5); }
   .lx-signin-lead { display: flex; flex-direction: column; gap: var(--space-2); }
@@ -138,7 +138,7 @@
   .lx-signin-ways[data-mode="new"],
   .lx-signin-ways[data-mode="paused"] { margin-block-start: var(--space-2); }
   /* Its heading is the page's (the public page said what Lexicommons is), under a smaller drop: the name field and Create account sit high. */
-  .lx-signin[data-mode="new"] .lx-signin-mark { width: 72px; height: 72px; margin-inline-start: -8px; }
+  .lx-signin[data-mode="new"] .lx-signin-mark { width: 64px; height: 64px; }
   .lx-signin-ways[data-mode="new"] { margin-block-start: 0; }
   .lx-signin-ways[data-mode="new"] > [data-part="page-title"] { margin: 0; overflow-wrap: anywhere; color: var(--ink-1); font: 700 var(--size-34, 34px) / 1.1 var(--type-head); letter-spacing: -0.02em; }
 
