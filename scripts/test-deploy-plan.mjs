@@ -16,11 +16,11 @@ const check = (name, ok, detail = "") => {
 };
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 
-const local = { "app/index.html": "a1", "css/x.css": "c1", "index.html": "i1", "js/a.js": "j1", "js/b.js": "b1", "sw.js": "s1" };
+const local = { "app/index.html": "a1", "css/x.css": "c1", "login/index.html": "i1", "js/a.js": "j1", "js/b.js": "b1", "sw.js": "s1" };
 
 const first = planDeploy(local, null);
 check("the first deploy uploads every file", same([...first.upload].sort(), Object.keys(local).sort()), JSON.stringify(first.upload));
-check("…the service worker last, after the pages that load it", same(first.upload.slice(-3), ["app/index.html", "index.html", "sw.js"]), JSON.stringify(first.upload));
+check("…the service worker last, after the page that loads it", same(first.upload.slice(-2), ["app/index.html", "sw.js"]), JSON.stringify(first.upload));
 check("…and removes nothing", first.remove.length === 0, JSON.stringify(first.remove));
 
 const same_again = planDeploy(local, { ...local });
@@ -50,7 +50,7 @@ try {
 }
 
 const app = manifestOf(join(dirname(fileURLToPath(import.meta.url)), "../public"));
-check("the real app has the files uploaded last", ["app/index.html", "index.html", "sw.js"].every((path) => path in app), "missing");
+check("the real app has the files uploaded last", ["app/index.html", "sw.js"].every((path) => path in app), "missing");
 
 console.log(failed ? `${failed} failed` : "all passed");
 process.exit(failed ? 1 : 0);

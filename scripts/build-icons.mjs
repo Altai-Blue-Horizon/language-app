@@ -1,6 +1,6 @@
 // Renders the app's icons from their SVG sources in public/icons/ (the NGO's mark since 10 Dec 2026: app-icon.svg, the
 // maskable icon, icon.svg the tab icon, badge.svg; startup.svg the splash's first frame), and writes the iOS launch images' <link> tags into
-// public/index.html and public/app/index.html between their markers. Run by scripts/build-static.sh; safe to re-run.
+// public/app/index.html between its markers (the front page, public/index.html, is parked: parked/front-page/). Run by scripts/build-static.sh; safe to re-run.
 //
 //   node scripts/build-icons.mjs
 //
@@ -60,7 +60,7 @@ for (const s of startupImages()) {
 // The tags, between the markers in each page that can be added to the Home Screen.
 const START = "<!-- launch images: written by scripts/build-icons.mjs from scripts/startup-images.ts -->";
 const END = "<!-- /launch images -->";
-for (const page of ["public/index.html", "public/app/index.html"]) {
+for (const page of ["public/app/index.html"]) {
   const path = join(APP, page);
   const html = readFileSync(path, "utf8");
   const a = html.indexOf(START), b = html.indexOf(END);

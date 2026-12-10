@@ -10,6 +10,12 @@ if ( str_contains( $path, '..' ) ) {
 	return true;
 }
 
+// The address itself opens the app, as the hosting's rules have it (scripts/deploy/app-test.htaccess).
+if ( '/' === $path ) {
+	header( 'Location: /app/', true, 302 );
+	return true;
+}
+
 // The courses (scripts/build-library.mjs, built by serve), at /library/ as on the server.
 $library = getenv( 'WP_LOCAL_LIBRARY' );
 if ( $library && str_starts_with( $path, '/library/' ) ) {

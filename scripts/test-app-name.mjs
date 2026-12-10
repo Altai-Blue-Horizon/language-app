@@ -24,9 +24,7 @@ const LEFT = {
   "public/js/study/clips.js": ["X-Lexicommons-Kept-At"],
   // Step "pictures" (10 Dec 2026): the drop and its loading drawing go.
   "public/js/lx/parts.js": ["Tinta, Lexicommons' character"],
-  // Step "front page and demo pages": Rafael decides what each becomes.
-  "public/js/i18n/en/site.js": ["*"],
-  "public/index.html": ["*"],
+  // Step "Privacy, Terms and the demo pages": Rafael decides what each becomes. (The front page went: parked/front-page/.)
   "public/privacy.html": ["*"],
   "public/terms.html": ["*"],
   "public/design/index.html": ["*"],

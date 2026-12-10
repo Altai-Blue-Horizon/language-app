@@ -24,7 +24,18 @@ Lexicommons features that the app doesn't use yet. Each one is kept here with it
 | 21 | Admin feature flags and "see as learner" | `admin-tools/` | With our server | 4 Dec 2026 |
 | 22 | The other ~115 languages' course files | stay in place, not published | One language at a time, when Rafael wants it | moved to step 5 (Rafael, 4 Dec 2026) |
 | 23 | Lexicommons' old server (`src/`) | `server/` | Model for our server in step 4 | 4 Dec 2026 |
+| 25 | The public front page (Lexicommons' home page: its videos, facts and claims) | `front-page/` | Not planned: the NGO's website presents the app | 10 Dec 2026 (Rafael: the address opens the app) |
 | 24 | Tinta, Lexicommons' character (the ink drop), and its splash | stays in place, inactive (`lx/ui.js` CHARACTER_SHOWN, `lx/theme-boot.js` CHARACTER_SPLASH) | When our own mascot comes (phase 4), in the same place | 10 Dec 2026 (Rafael: the drop off every screen, the NGO's mark at loading and sign-in) |
+
+## 25 – The front page
+
+Lexicommons' public home page at the address's start (`public/index.html`), its script (`js/site.js`), its words (`js/i18n/en/site.js`, the
+"site" area), its videos and drawings (`icons/site/`), the script that wrote its facts into it (`scripts/site-facts.mjs`) and its check
+(`scripts/site-clips-check.mjs`). Rafael (10 Dec 2026): the address opens the app (`scripts/deploy/app-test.htaccess`, and
+`scripts/wp-local-router.php` on this computer); the NGO's website is what presents it. `scripts/test-site-pages.mjs` as it was (the home
+page's half included) is kept here; the app's copy now checks the sign-in page alone. `wiring.patch`: the "site" area taken out of
+`i18n/en/index.js` and the service worker's shell, and the launch-image tags written into `app/index.html` only. `css/site.css` stays
+for Privacy and Terms, and `js/site-facts.js` for the first run's lesson counts.
 
 ## 24 – Tinta, the ink drop
 

@@ -6,7 +6,7 @@ import { join, relative, sep } from "node:path";
 
 // The app's files uploaded last, after every file they point to is in place: the pages, then the service worker (a phone
 // that updates finds the new files already there).
-export const APP_LAST = ["app/index.html", "index.html", "sw.js"];
+export const APP_LAST = ["app/index.html", "sw.js"];
 
 // The deploy's own file on the server: the list of what it uploaded, with each file's hash.
 export const MANIFEST_NAME = ".deploy-manifest.json";

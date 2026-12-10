@@ -13,6 +13,8 @@ RewriteEngine On
 RewriteCond %{HTTPS} !=on
 RewriteRule ^ https://app-test.altai-blue-horizon.org%{REQUEST_URI} [R=301,L]
 RewriteRule ^api/ api.php [L]
+# The address itself opens the app (Rafael, 10 Dec 2026: no front page; the NGO's website presents the app).
+RewriteRule ^$ /app/ [R=302,L]
 
 # A folder serves its index.html (/app/ → app/index.html); no folder listings.
 DirectoryIndex index.html

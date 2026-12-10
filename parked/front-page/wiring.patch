@@ -1,0 +1,55 @@
+diff --git a/public/js/i18n/en/index.js b/public/js/i18n/en/index.js
+index 4f1406d..e215ac6 100644
+--- a/public/js/i18n/en/index.js
++++ b/public/js/i18n/en/index.js
+@@ -9,7 +9,6 @@ import know from "./know.js";
+ import study from "./study.js";
+ import settings from "./settings.js";
+ import explore from "./explore.js";
+-import site from "./site.js";
+ import signin from "./signin.js";
+ 
+-export const AREAS = { core, welcome, home, know, study, settings, explore, site, signin };
++export const AREAS = { core, welcome, home, know, study, settings, explore, signin };
+diff --git a/public/sw.js b/public/sw.js
+index e8f73c0..b6f0747 100644
+--- a/public/sw.js
++++ b/public/sw.js
+@@ -1,7 +1,7 @@
+ // Service worker: keeps the app shell available offline. Pages that change who you are or what you can reach
+ // (sign-in, consent, the gate, every API, MCP, uploads) always go to the network and are never cached.
+ 
+-const VERSION = "shell-756";
++const VERSION = "shell-757";
+ // The whole app shell, so it works offline straight after install. Bump VERSION (and the ?v= in app/index.html)
+ // whenever these change.
+ const SHELL = [
+@@ -30,7 +30,6 @@ const SHELL = [
+   "/js/i18n/en/study.js",
+   "/js/i18n/en/settings.js",
+   "/js/i18n/en/explore.js",
+-  "/js/i18n/en/site.js",
+   "/js/i18n/en/signin.js",
+   "/js/shell/interface-language.js",
+   "/js/shell/interface-rules.js",
+diff --git a/scripts/build-icons.mjs b/scripts/build-icons.mjs
+index 2843d24..069a17a 100644
+--- a/scripts/build-icons.mjs
++++ b/scripts/build-icons.mjs
+@@ -1,6 +1,6 @@
+ // Renders the app's icons from their SVG sources in public/icons/ (the NGO's mark since 10 Dec 2026: app-icon.svg, the
+ // maskable icon, icon.svg the tab icon, badge.svg; startup.svg the splash's first frame), and writes the iOS launch images' <link> tags into
+-// public/index.html and public/app/index.html between their markers. Run by scripts/build-static.sh; safe to re-run.
++// public/app/index.html between its markers (the front page, public/index.html, is parked: parked/front-page/). Run by scripts/build-static.sh; safe to re-run.
+ //
+ //   node scripts/build-icons.mjs
+ //
+@@ -60,7 +60,7 @@ for (const s of startupImages()) {
+ // The tags, between the markers in each page that can be added to the Home Screen.
+ const START = "<!-- launch images: written by scripts/build-icons.mjs from scripts/startup-images.ts -->";
+ const END = "<!-- /launch images -->";
+-for (const page of ["public/index.html", "public/app/index.html"]) {
++for (const page of ["public/app/index.html"]) {
+   const path = join(APP, page);
+   const html = readFileSync(path, "utf8");
+   const a = html.indexOf(START), b = html.indexOf(END);
