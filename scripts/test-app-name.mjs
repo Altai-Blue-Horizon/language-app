@@ -24,14 +24,6 @@ const LEFT = {
   "public/js/read/book-format.js": ["Made for Lexicommons with an AI model and checked sentence by sentence"],
   // A header name the app and its service worker read back: invisible, and kept so stored copies still match.
   "public/js/study/clips.js": ["X-Lexicommons-Kept-At"],
-  // Step "pictures" (10 Dec 2026): the drop and its loading drawing go.
-  "public/js/lx/parts.js": ["Tinta, Lexicommons' character"],
-  // Step "the demo pages": Rafael decides what each becomes. (The front page went: parked/front-page/; Privacy and Terms are ours.)
-  "public/design/index.html": ["*"],
-  "public/try/index.html": ["*"],
-  "public/js/design.js": ["*"],
-  "public/js/design-explore.js": ["*"],
-  "public/edge-test/run.js": ["*"],
 };
 
 /** The strings in a script, comments left out: [line, text]. Good enough for this app's code (a regex literal with a quote is rare). */

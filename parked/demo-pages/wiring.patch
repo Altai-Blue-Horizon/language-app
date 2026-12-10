@@ -1,0 +1,87 @@
+diff --git a/public/js/shell/settings.js b/public/js/shell/settings.js
+index 982c571..d5ae541 100644
+--- a/public/js/shell/settings.js
++++ b/public/js/shell/settings.js
+@@ -1111,7 +1111,8 @@ function basedOnRow() {
+ 
+ // ---------- Admin ----------
+ 
+-/** Admin: what only an admin uses, in one place (the 6 Nov audit): the sample learner, the first run, the sound test, the design system. */
++/** Admin: what only an admin uses, in one place (the 6 Nov audit): the sample learner, the pictures, the first run, the sound test (the
++ * design system and the edge test are parked: parked/demo-pages/). */
+ function adminPage(page) {
+   const body = el("div", { class: "lx-stack" }, ui.loadingState());
+   page.replaceChildren(ui.pageTitle("Admin"), body);
+@@ -1134,9 +1135,6 @@ function adminPage(page) {
+             ui.listRow({ symbol: "path-q", title: "See the first run", trailing: el("span"), onclick: () => openWelcome() }),
+             // Temporary: a link from elsewhere would open the browser, and it's the Home Screen app this measures (public/sound-test/).
+             ui.listRow({ symbol: "speaker", title: "Sound test", href: "/sound-test/" }),
+-            // Temporary too: what an iPhone does with a swipe from the left edge, in the Home Screen app and in Safari (public/edge-test/).
+-            ui.listRow({ symbol: "ways-q", title: "Edge swipe test", href: "/edge-test/" }),
+-            ui.listRow({ symbol: "palette-q", title: "Design system", href: "/design/" }),
+           ),
+         ),
+       );
+diff --git a/scripts/fixtures/i18n-areas.json b/scripts/fixtures/i18n-areas.json
+index dc6927a..164331c 100644
+--- a/scripts/fixtures/i18n-areas.json
++++ b/scripts/fixtures/i18n-areas.json
+@@ -8,9 +8,7 @@
+       ],
+       "allow": {},
+       "complete": false,
+-      "states": [
+-        "design"
+-      ]
++      "states": []
+     },
+     "welcome": {
+       "catalog": "public/js/i18n/en/welcome.js",
+@@ -48,8 +46,7 @@
+       "complete": false,
+       "states": [
+         "today",
+-        "know",
+-        "design"
++        "know"
+       ]
+     },
+     "study": {
+@@ -60,9 +57,7 @@
+       ],
+       "allow": {},
+       "complete": false,
+-      "states": [
+-        "design"
+-      ]
++      "states": []
+     },
+     "settings": {
+       "catalog": "public/js/i18n/en/settings.js",
+@@ -139,16 +134,6 @@
+       "root": ".lx-sheet-layer:not([hidden]) [data-part=\"sheet\"]",
+       "settle": 900
+     },
+-    "design": {
+-      "url": "/design/",
+-      "ready": "html[data-surface-check]",
+-      "settle": 1500,
+-      "unmoved": [
+-        "public/js/design"
+-      ],
+-      "pseudo": false,
+-      "why": "/design prints code ids as its demos' captions (a state's name, a symbol's), a developer's page; its words are checked by test-i18n and on the app's own screens"
+-    },
+     "today": {
+       "url": "/app/#today",
+       "settle": 800
+@@ -183,8 +168,7 @@
+     "know",
+     "settings",
+     "settings-language",
+-    "explore",
+-    "design"
++    "explore"
+   ],
+   "fit": {
+     "oneLine": [

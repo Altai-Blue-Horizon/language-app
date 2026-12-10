@@ -24,8 +24,18 @@ Lexicommons features that the app doesn't use yet. Each one is kept here with it
 | 21 | Admin feature flags and "see as learner" | `admin-tools/` | With our server | 4 Dec 2026 |
 | 22 | The other ~115 languages' course files | stay in place, not published | One language at a time, when Rafael wants it | moved to step 5 (Rafael, 4 Dec 2026) |
 | 23 | Lexicommons' old server (`src/`) | `server/` | Model for our server in step 4 | 4 Dec 2026 |
+| 26 | Lexicommons' extra pages: the try-out without an account (/try/), the design-system gallery (/design/), the edge swipe test (/edge-test/) | `demo-pages/` | Not planned | 10 Dec 2026 (Rafael) |
 | 25 | The public front page (Lexicommons' home page: its videos, facts and claims) | `front-page/` | Not planned: the NGO's website presents the app | 10 Dec 2026 (Rafael: the address opens the app) |
 | 24 | Tinta, Lexicommons' character (the ink drop), and its splash | stays in place, inactive (`lx/ui.js` CHARACTER_SHOWN, `lx/theme-boot.js` CHARACTER_SPLASH) | When our own mascot comes (phase 4), in the same place | 10 Dec 2026 (Rafael: the drop off every screen, the NGO's mark at loading and sign-in) |
+
+## 26 – The extra pages
+
+Three of Lexicommons' pages on the app's address, which still showed its name and the drop: the try-out without an account (`try/`,
+`js/try/`, `css/try.css`), the design-system gallery (`design/`, `js/design*.js`, `css/design.css`, opened from Settings → Admin) and the
+edge swipe test (`edge-test/`, also in Admin). Rafael (10 Dec 2026) parked all three; the admin sound test stays. With them, their browser
+checks (`try-check.mjs`, `design-check.mjs`). `wiring.patch`: the two Admin rows, and the gallery's state in
+`scripts/fixtures/i18n-areas.json` (i18n-walk's walk of /design/). The try-out's own storage rule (`study/sample-mode.js`) stays in the
+app with its test, `test-try-stores.mjs`, for when a try-out comes back.
 
 ## 25 – The front page
 

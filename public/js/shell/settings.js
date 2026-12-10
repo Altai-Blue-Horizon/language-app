@@ -1111,7 +1111,8 @@ function basedOnRow() {
 
 // ---------- Admin ----------
 
-/** Admin: what only an admin uses, in one place (the 6 Nov audit): the sample learner, the first run, the sound test, the design system. */
+/** Admin: what only an admin uses, in one place (the 6 Nov audit): the sample learner, the pictures, the first run, the sound test (the
+ * design system and the edge test are parked: parked/demo-pages/). */
 function adminPage(page) {
   const body = el("div", { class: "lx-stack" }, ui.loadingState());
   page.replaceChildren(ui.pageTitle("Admin"), body);
@@ -1134,9 +1135,6 @@ function adminPage(page) {
             ui.listRow({ symbol: "path-q", title: "See the first run", trailing: el("span"), onclick: () => openWelcome() }),
             // Temporary: a link from elsewhere would open the browser, and it's the Home Screen app this measures (public/sound-test/).
             ui.listRow({ symbol: "speaker", title: "Sound test", href: "/sound-test/" }),
-            // Temporary too: what an iPhone does with a swipe from the left edge, in the Home Screen app and in Safari (public/edge-test/).
-            ui.listRow({ symbol: "ways-q", title: "Edge swipe test", href: "/edge-test/" }),
-            ui.listRow({ symbol: "palette-q", title: "Design system", href: "/design/" }),
           ),
         ),
       );
