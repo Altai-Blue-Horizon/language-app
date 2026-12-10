@@ -1,6 +1,6 @@
 name: Staging access check
 
-# Step 5.1 (Rafael, 10 Dec 2026): checks the two upload accounts for staging, touching nothing that matters.
+# Step 5.1 (Rafael, 10 Dec 2026, DNS entry added at the registrar): checks the two upload accounts for staging, touching nothing that matters.
 # - deploy-app-test (secret APP_TEST_FTP_PASSWORD) uploads one small file, deploy-check.txt, into the test app's folder;
 #   the check then reads it back from app-test.altai-blue-horizon.org.
 # - deploy-learn-test (secret LEARN_TEST_FTP_PASSWORD) only lists its folder (the test site's wp-content/plugins/abh-learn):
