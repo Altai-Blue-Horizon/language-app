@@ -23,7 +23,7 @@ import { CHECK_CHROME_APP, CHECK_CHROME_BUNDLE, CHECK_CHROME_HOME, CHECK_CHROME_
 // The zip each platform's build comes in, and its pinned hash (empty: print it on the first install, then pin it here).
 const BUILDS = {
   "darwin-arm64": { folder: "mac-arm64", sha256: "8bc590d1b1acac042a000234c768f31830f25a3983a83ed5e067114c87c4cad1" },
-  "linux-x64": { folder: "linux64", sha256: "" },
+  "linux-x64": { folder: "linux64", sha256: "b711c720f774be355197f32edf37e0651418ba036d92446ee2da19ac017540a7" },
 };
 const BUILD = BUILDS[`${process.platform}-${process.arch}`];
 if (!BUILD) throw new Error("Only Apple Silicon Macs and Linux on x64 have a pinned build here.");
