@@ -29,6 +29,10 @@ jobs:
           echo "uploaded"
       - name: The test address serves it
         run: |
+          echo "DNS: $(getent ahostsv4 app-test.altai-blue-horizon.org | head -1)  (host: $(getent ahostsv4 wphost1.itools.mn | head -1))"
+          for scheme in https http; do
+            curl --silent --max-time 20 -o /dev/null -w "$scheme status %{http_code}, server %{remote_ip}, ssl verify %{ssl_verify_result}\n" "$scheme://app-test.altai-blue-horizon.org/deploy-check.txt" || echo "$scheme: no answer (curl $?)"
+          done
           for scheme in https http; do
             got=$(curl --silent --max-time 20 "$scheme://app-test.altai-blue-horizon.org/deploy-check.txt" || true)
             echo "$scheme: $got"
