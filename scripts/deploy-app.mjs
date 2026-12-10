@@ -80,13 +80,31 @@ try {
   const order = upload.includes(".htaccess") ? [".htaccess", ...upload.filter((path) => path !== ".htaccess")] : upload;
   console.log(`To upload: ${order.length}; to remove: ${remove.length}.`);
 
-  if (order.length) {
-    // One curl for all of them: one connection, in this order, stopping at the first failure.
+  // In batches of 200, six at a time; after each batch the list on the server says what is there, so a deploy that is
+  // stopped (time limit, lost connection) picks up where it stopped. The files that load the rest go up at the end, one by
+  // one, in their order.
+  const list = join(temp, "manifest.json");
+  const there = { ...(remote ?? {}) };
+  const writeList = (files) => {
+    writeFileSync(list, JSON.stringify({ commit: process.env.GITHUB_SHA ?? null, files }, null, 1));
+    curl(["--fail", "-T", list, url(MANIFEST_NAME)]);
+  };
+  const send = (paths, parallel) => {
     const config = join(temp, "uploads.conf");
-    writeFileSync(config, order.map((path) => `upload-file = "${sources[path]}"\nurl = "${url(path)}"\n`).join(""));
-    curl(["--fail", "--fail-early", "--ftp-create-dirs", "--config", config]);
-    console.log(`Uploaded ${order.length} files${order.length <= 20 ? `: ${order.join(", ")}` : ""}.`);
+    writeFileSync(config, paths.map((path) => `upload-file = "${sources[path]}"\nurl = "${url(path)}"\n`).join(""));
+    curl(["--fail", "--fail-early", "--ftp-create-dirs", ...(parallel ? ["--parallel", "--parallel-max", "6"] : []), "--config", config]);
+    for (const path of paths) there[path] = local[path];
+  };
+  const early = order.filter((path) => !target.last.includes(path));
+  const late = order.filter((path) => target.last.includes(path));
+  const started = Date.now();
+  for (let i = 0; i < early.length; i += 200) {
+    send(early.slice(i, i + 200), true);
+    writeList(there);
+    console.log(`Uploaded ${Math.min(i + 200, early.length)} of ${order.length} (${Math.round((Date.now() - started) / 1000)} s).`);
   }
+  if (late.length) send(late, false);
+  if (order.length) console.log(`Uploaded ${order.length} files${order.length <= 20 ? `: ${order.join(", ")}` : ""}.`);
   // Removed after the uploads, in batches; a file already gone is fine ("*").
   for (let i = 0; i < remove.length; i += 100) {
     const commands = remove.slice(i, i + 100).flatMap((path) => ["-Q", `*DELE ${path}`]);
@@ -95,9 +113,7 @@ try {
   if (remove.length) console.log(`Removed: ${remove.join(", ")}.`);
 
   // The list of what is there now, last.
-  const list = join(temp, "manifest.json");
-  writeFileSync(list, JSON.stringify({ commit: process.env.GITHUB_SHA ?? null, files: local }, null, 1));
-  curl(["--fail", "-T", list, url(MANIFEST_NAME)]);
+  writeList(local);
 
   // The address serves what was just uploaded.
   if (target.check) {

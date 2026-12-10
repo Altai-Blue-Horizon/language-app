@@ -56,7 +56,8 @@ jobs:
     needs: tests
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    # The first upload of all ~2,000 files is the long one; later ones send only what changed. A stopped deploy resumes.
+    timeout-minutes: 45
     concurrency:
       group: deploy-staging
       cancel-in-progress: false
