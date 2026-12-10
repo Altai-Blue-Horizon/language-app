@@ -4,9 +4,9 @@ import { createHash } from "node:crypto";
 import { readdirSync, readFileSync, statSync } from "node:fs";
 import { join, relative, sep } from "node:path";
 
-// Uploaded last, after every file they point to is in place: the service worker (a phone that updates finds the new
-// files already there), then the pages that load it.
-const LAST = ["app/index.html", "index.html", "sw.js"];
+// The app's files uploaded last, after every file they point to is in place: the pages, then the service worker (a phone
+// that updates finds the new files already there).
+export const APP_LAST = ["app/index.html", "index.html", "sw.js"];
 
 // The deploy's own file on the server: the list of what it uploaded, with each file's hash.
 export const MANIFEST_NAME = ".deploy-manifest.json";
@@ -29,12 +29,13 @@ export function manifestOf(dir) {
 /**
  * What to do so the server holds `local`, given the list the last deploy left (`remote`, or null when there is none:
  * then everything is uploaded). upload: new or changed files, the LAST ones at the end in that order; remove: files the
- * last deploy put there that the app no longer has (removed after the uploads).
+ * last deploy put there that the app no longer has (removed after the uploads). `last`: the files that go up last, in
+ * that order (the app's by default).
  */
-export function planDeploy(local, remote) {
+export function planDeploy(local, remote, last = APP_LAST) {
   const before = remote ?? {};
   const changed = Object.keys(local).filter((path) => before[path] !== local[path]);
-  const upload = [...changed.filter((path) => !LAST.includes(path)).sort(), ...LAST.filter((path) => changed.includes(path))];
+  const upload = [...changed.filter((path) => !last.includes(path)).sort(), ...last.filter((path) => changed.includes(path))];
   const remove = Object.keys(before).filter((path) => !(path in local)).sort();
   return { upload, remove };
 }

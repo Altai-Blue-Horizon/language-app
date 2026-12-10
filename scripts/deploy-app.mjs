@@ -1,23 +1,41 @@
-// Puts the app (public/) on a server by FTPS, as GitHub Actions does after every test passed (.github/workflows/tests.yml).
-// Only what changed since the last deploy goes up (scripts/deploy-plan.mjs), with the service worker last; files the app no
-// longer has are removed; the server's rules for the app (scripts/deploy/<target>.htaccess) go up as its .htaccess. The list
-// of what is there now (.deploy-manifest.json) goes up at the very end, so a deploy that stops halfway is finished by the next.
-// curl only (on every runner; no third-party action). The password comes from the environment and is never printed.
+// Puts the app (public/) or its server part (plugin/abh-learn/) on a server by FTPS, as GitHub Actions does after every test
+// passed (.github/workflows/tests.yml). Each FTP account reaches one folder only. Only what changed since the last deploy goes
+// up (scripts/deploy-plan.mjs), with the files that load the rest last; files no longer there are removed; a target's own
+// server files (scripts/deploy/) go up beside them. The list of what is there now (.deploy-manifest.json) goes up at the very
+// end, so a deploy that stops halfway is finished by the next. curl only (on every runner; no third-party action). The
+// password comes from the environment and is never printed.
 //
-//   FTP_USER=… FTP_PASSWORD=… node scripts/deploy-app.mjs <target>      target: app-test (the staging app)
+//   FTP_USER=… FTP_PASSWORD=… node scripts/deploy-app.mjs <target>
+//   targets: app-test (the staging app, at app-test.altai-blue-horizon.org)
+//            learn-test (the plugin on the test site's WordPress, new.altai-blue-horizon.org, which app-test's /api/ uses)
 import { execFileSync, spawnSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { MANIFEST_NAME, manifestOf, planDeploy } from "./deploy-plan.mjs";
+import { APP_LAST, MANIFEST_NAME, manifestOf, planDeploy } from "./deploy-plan.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const HOST = "wphost1.itools.mn";
-// Each target: its address (the check at the end reads the app back from it) and its server rules.
+// Each target: what goes up (source), its own server files (extra: name on the server → file here), what goes last, files an
+// earlier version left that must go (leftovers), and an address that must then serve a file just uploaded.
 const TARGETS = {
-  "app-test": { address: "http://app-test.altai-blue-horizon.org", htaccess: "scripts/deploy/app-test.htaccess" },
+  "app-test": {
+    source: "public",
+    extra: { ".htaccess": "scripts/deploy/app-test.htaccess", "api.php": "scripts/deploy/app-test-api.php" },
+    last: APP_LAST,
+    leftovers: ["deploy-check.txt"],
+    check: { url: "http://app-test.altai-blue-horizon.org/sw.js", file: "sw.js" },
+  },
+  "learn-test": {
+    source: "plugin/abh-learn",
+    extra: {},
+    // The plugin's main file last: until it changes, the old one runs with its own files.
+    last: ["abh-learn.php"],
+    // The old beta plugin's (website repository, parked/old-app/abh-learn/); its tables stay in the database untouched.
+    leftovers: ["admin.php", "content.php", "seed-content.json"],
+  },
 };
 
 const target = TARGETS[process.argv[2]];
@@ -39,13 +57,14 @@ const url = (path) => `ftp://${HOST}/${path.split("/").map(encodeURIComponent).j
 const curl = (args) => execFileSync("curl", [...CURL, ...args], { encoding: "utf8", stdio: ["ignore", "pipe", "inherit"], maxBuffer: 64 << 20 });
 
 try {
-  // What should be there: the app's files, and its server rules as .htaccess.
+  // What should be there: the target's files, and its own server files.
   const sources = {};
-  const local = manifestOf(join(ROOT, "public"));
-  for (const path of Object.keys(local)) sources[path] = join(ROOT, "public", path);
-  const rules = readFileSync(join(ROOT, target.htaccess));
-  local[".htaccess"] = createHash("sha256").update(rules).digest("hex");
-  sources[".htaccess"] = join(ROOT, target.htaccess);
+  const local = manifestOf(join(ROOT, target.source));
+  for (const path of Object.keys(local)) sources[path] = join(ROOT, target.source, path);
+  for (const [path, file] of Object.entries(target.extra)) {
+    local[path] = createHash("sha256").update(readFileSync(join(ROOT, file))).digest("hex");
+    sources[path] = join(ROOT, file);
+  }
 
   // What the last deploy left (none the first time: curl's 78 is "no such file").
   const got = spawnSync("curl", [...CURL, "--fail", url(MANIFEST_NAME)], { encoding: "utf8", maxBuffer: 64 << 20 });
@@ -54,7 +73,9 @@ try {
   else if (got.status !== 78) throw new Error(`Couldn't read the last deploy's list (curl ${got.status}): ${got.stderr.trim()}`);
   console.log(remote ? `The server has ${Object.keys(remote).length} files from the last deploy.` : "No earlier deploy here: everything goes up.");
 
-  const { upload, remove } = planDeploy(local, remote);
+  const { upload, remove } = planDeploy(local, remote, target.last);
+  // Leftovers are asked to go every time (a file already gone is fine), so one missed once still goes.
+  for (const path of target.leftovers) if (!(path in local) && !remove.includes(path)) remove.push(path);
   // The server rules first, so every file is served by them from the start.
   const order = upload.includes(".htaccess") ? [".htaccess", ...upload.filter((path) => path !== ".htaccess")] : upload;
   console.log(`To upload: ${order.length}; to remove: ${remove.length}.`);
@@ -78,11 +99,12 @@ try {
   writeFileSync(list, JSON.stringify({ commit: process.env.GITHUB_SHA ?? null, files: local }, null, 1));
   curl(["--fail", "-T", list, url(MANIFEST_NAME)]);
 
-  // The address serves this deploy's service worker.
-  const served = execFileSync("curl", ["--silent", "--fail", "--max-time", "30", `${target.address}/sw.js`]);
-  const servedHash = createHash("sha256").update(served).digest("hex");
-  if (servedHash !== local["sw.js"]) throw new Error(`${target.address}/sw.js isn't the one just uploaded.`);
-  console.log(`Deployed: ${target.address}/app/`);
+  // The address serves what was just uploaded.
+  if (target.check) {
+    const served = execFileSync("curl", ["--silent", "--fail", "--max-time", "30", target.check.url]);
+    if (createHash("sha256").update(served).digest("hex") !== local[target.check.file]) throw new Error(`${target.check.url} isn't the one just uploaded.`);
+  }
+  console.log(`Deployed: ${process.argv[2]}${remote ? "" : " (first deploy)"}.`);
 } finally {
   rmSync(temp, { recursive: true, force: true });
 }

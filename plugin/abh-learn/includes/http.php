@@ -93,8 +93,15 @@ function abhl_input_stream() {
 	return isset( $GLOBALS['abhl_test_input'] ) ? $GLOBALS['abhl_test_input'] : 'php://input';
 }
 
-/** This site's own origin, as a browser writes it in Origin: scheme://host[:port]. */
+/**
+ * The app's own origin, as a browser writes it in Origin: scheme://host[:port]. The site's own address, unless the app has an address of
+ * its own that hands its /api/ calls to this WordPress (scripts/deploy/api.php sets ABH_LEARN_APP_ORIGIN before loading it): then only
+ * the app's pages may make changes.
+ */
 function abhl_origin() {
+	if ( defined( 'ABH_LEARN_APP_ORIGIN' ) ) {
+		return rtrim( ABH_LEARN_APP_ORIGIN, '/' );
+	}
 	$home = wp_parse_url( home_url() );
 	$port = isset( $home['port'] ) ? ':' . $home['port'] : '';
 	return $home['scheme'] . '://' . $home['host'] . $port;

@@ -113,7 +113,7 @@ At the top level: `AGENTS.md` (this rulebook), `CLAUDE.md` (a pointer to it), `R
 - `python3 tests/e2e/appearance.py`: Settings → Appearance and the theme a new device starts with, in a phone-sized browser (serves `public/` itself); ends with `all passed`. `PLANT=1` must fail.
 - `node scripts/clean-cases.mjs`: after a change to the app's report cleaning (`lx/error-clean.js`, `lx/bug-rules.js`), writes the cases the server's cleaning is checked against.
 
-- **Deploy to staging:** automatic. After a push to main, when every test passed, GitHub Actions (`tests.yml`, job `deploy-staging`) runs `node scripts/deploy-app.mjs app-test` with the secret `APP_TEST_FTP_PASSWORD`: only changed files go up, the service worker last; it ends with `Deployed: …`. The server's rules are `scripts/deploy/app-test.htaccess`.
+- **Deploy to staging:** automatic. After a push to main, when every test passed, GitHub Actions (`tests.yml`, job `deploy-staging`) runs `node scripts/deploy-app.mjs app-test` with the secret `APP_TEST_FTP_PASSWORD`: only changed files go up, the service worker last; it ends with `Deployed: …`. The server's rules are `scripts/deploy/app-test.htaccess`; `/api/` goes through `scripts/deploy/app-test-api.php` to the test site's WordPress, where the plugin answers. `node scripts/deploy-app.mjs learn-test` (secret `LEARN_TEST_FTP_PASSWORD`) puts the plugin on the test site.
 - **Deploy to live:** not set up yet; it will only ever run after Rafael approved the change on staging.
 
 ## Definition of done
