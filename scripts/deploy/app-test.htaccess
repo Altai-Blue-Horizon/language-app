@@ -9,6 +9,9 @@
 
 # The server part: /api/… goes to the test site's WordPress (api.php, scripts/deploy/app-test-api.php).
 RewriteEngine On
+# Only over https (the certificate came on 10 Dec 2026): passwords never cross the network readable.
+RewriteCond %{HTTPS} !=on
+RewriteRule ^ https://app-test.altai-blue-horizon.org%{REQUEST_URI} [R=301,L]
 RewriteRule ^api/ api.php [L]
 
 # A folder serves its index.html (/app/ → app/index.html); no folder listings.

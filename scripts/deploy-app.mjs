@@ -26,7 +26,7 @@ const TARGETS = {
     extra: { ".htaccess": "scripts/deploy/app-test.htaccess", "api.php": "scripts/deploy/app-test-api.php" },
     last: APP_LAST,
     leftovers: ["deploy-check.txt"],
-    check: { url: "http://app-test.altai-blue-horizon.org/sw.js", file: "sw.js" },
+    check: { url: "https://app-test.altai-blue-horizon.org/sw.js", file: "sw.js" },
   },
   "learn-test": {
     source: "plugin/abh-learn",

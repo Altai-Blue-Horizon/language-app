@@ -35,7 +35,7 @@ two themes (Blue Horizon, the new default, and Altai night) come first in Appear
 
 10 Dec 2026, step 5.1 done: `app-test.altai-blue-horizon.org` exists (cPanel, DNS at the registrar), with its two upload accounts and
 GitHub secrets (`docs/decisions.md`, 9 Dec); `staging-access-check` passes (a file uploaded is served over http; the plugin account
-lists the old beta plugin: `abh-learn.php`, `admin.php`, `content.php`, …). Open: https for app-test (cPanel's AutoSSL hasn't issued a
+lists the old beta plugin: `abh-learn.php`, `admin.php`, `content.php`, …). Done 10 Dec: https for app-test (http now redirects to it); before: cPanel's AutoSSL hadn't issued a
 certificate yet). Next: 5.2, the upload pipeline (tests green → app to app-test; the plugin waits for Rafael's decision on the old
 beta plugin and its data).
 
