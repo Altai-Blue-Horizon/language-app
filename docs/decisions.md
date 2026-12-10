@@ -2,6 +2,15 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 10 Dec 2026 – Our course list: Italian and Kazakh's starter (Rafael)
+
+The app's `/library/` (the catalog that decides which languages the picker offers, and the packs, grammar and notes it names) is built
+from this repository on every deploy (`scripts/build-library.mjs`, adapted from Lexicommons' local seed), with only the courses
+`library/ours.json` lists: Italian (`starter-it`, `path-it`) and Kazakh (`starter-kk`). The other languages' packs stay in `packs/`,
+unpublished (parked item 22). `starter-kk` is listed under `needsNativeCheck`: the build for the live app refuses it until the check is
+done. Reason: Lexicommons' library lived on its own server; built from the repository, the course list is reviewed like code and every
+pack passes a device's checks before it goes up.
+
 ## 10 Dec 2026 – How the app reaches staging
 
 After every push to main whose tests all pass, GitHub Actions uploads `public/` to app-test (`scripts/deploy-app.mjs`, a second job in

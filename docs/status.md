@@ -43,6 +43,9 @@ beta plugin and its data).
 app-test (`deploy-staging`; first full upload 9 minutes) and the plugin to the test site (`deploy-learn-test`). app-test's `/api/` reaches
 the test site's WordPress. **Backup** before our plugin replaced the old beta plugin: WP Toolkit, `home/wordpress-backups/
 new.altai-blue-horizon.org__2026-12-10T23_14_12+0800.tar.gz` (50 MB, files and database). The old beta's tables stay untouched.
+Step 5.3 (same day): the course list. app-test offers Italian (full course and starter) and Kazakh's starter only
+(`library/ours.json`); checked on this computer in a phone-sized browser (Settings → Language → Add a language shows exactly those two).
+The phone test of sign-in and sync with a test account (5.4) was put off by Rafael.
 Open: Rafael deletes the branch `plant-quiet-browser` and the empty repository `APP_TEST_FTP_PASSWORD` (Claude can't delete on GitHub).
 
 ## Open

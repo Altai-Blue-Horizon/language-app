@@ -1,0 +1,8 @@
+{
+  "about": "Which courses the app offers (scripts/build-library.mjs). Rafael chose them on 10 Dec 2026: Italian (the test language) and Kazakh's starter. A pack listed in needsNativeCheck may go to staging only: the live build refuses it until a native speaker has checked it and it is taken off that list.",
+  "languages": {
+    "it": ["starter-it", "path-it"],
+    "kk": ["starter-kk"]
+  },
+  "needsNativeCheck": ["starter-kk"]
+}

@@ -15,6 +15,7 @@ import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { APP_LAST, MANIFEST_NAME, manifestOf, planDeploy } from "./deploy-plan.mjs";
+import { writeLibrary } from "./build-library.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const HOST = "wphost1.itools.mn";
@@ -24,7 +25,10 @@ const TARGETS = {
   "app-test": {
     source: "public",
     extra: { ".htaccess": "scripts/deploy/app-test.htaccess", "api.php": "scripts/deploy/app-test-api.php" },
-    last: APP_LAST,
+    // The courses (scripts/build-library.mjs) at /library/: staging may hold packs still waiting for their native-speaker check.
+    library: { live: false },
+    // The catalog after the packs it names, then the app.
+    last: ["library/catalogue.json", ...APP_LAST],
     leftovers: ["deploy-check.txt"],
     check: { url: "https://app-test.altai-blue-horizon.org/sw.js", file: "sw.js" },
   },
@@ -61,6 +65,16 @@ try {
   const sources = {};
   const local = manifestOf(join(ROOT, target.source));
   for (const path of Object.keys(local)) sources[path] = join(ROOT, target.source, path);
+  if (target.library) {
+    const built = join(temp, "library");
+    await writeLibrary(built, target.library);
+    const files = manifestOf(built);
+    for (const [path, hash] of Object.entries(files)) {
+      local[`library/${path}`] = hash;
+      sources[`library/${path}`] = join(built, path);
+    }
+    console.log(`The library: ${Object.keys(files).length} files.`);
+  }
   for (const [path, file] of Object.entries(target.extra)) {
     local[path] = createHash("sha256").update(readFileSync(join(ROOT, file))).digest("hex");
     sources[path] = join(ROOT, file);

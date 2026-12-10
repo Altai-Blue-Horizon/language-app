@@ -4,7 +4,7 @@
 # one SQLite file there. The plugin is used straight from plugin/abh-learn/, so a change to it is live at once.
 #
 #   scripts/wp-local.sh setup          download (once), install WordPress, activate abh-learn; ends with "ready"
-#   scripts/wp-local.sh serve [port]   the app (public/) and the plugin's /api/ on http://localhost:<port> (default 8090), until Ctrl-C
+#   scripts/wp-local.sh serve [port]   the app (public/), its courses (/library/) and the plugin's /api/ on http://localhost:<port> (default 8090), until Ctrl-C
 #   scripts/wp-local.sh reset          an empty database, then setup again
 #   scripts/wp-local.sh php <file>     runs a PHP file inside this WordPress (the plugin's tests: tests/php/)
 #
@@ -92,8 +92,10 @@ case "${1:-}" in
     ;;
   serve)
     [ -f "$WP/wp-load.php" ] || { echo "Run scripts/wp-local.sh setup first." >&2; exit 1; }
+    # The courses at /library/, as the deploy puts them beside the app (scripts/build-library.mjs).
+    rm -rf "$DIR/library" && node "$ROOT/scripts/build-library.mjs" "$DIR/library"
     echo "The app and its server: $WP_LOCAL_URL/app/ (Ctrl-C stops it)"
-    WP_LOCAL_PUBLIC="$ROOT/public" WP_LOCAL_WP="$WP" php -S "localhost:$PORT" "$ROOT/scripts/wp-local-router.php"
+    WP_LOCAL_PUBLIC="$ROOT/public" WP_LOCAL_LIBRARY="$DIR/library" WP_LOCAL_WP="$WP" php -S "localhost:$PORT" "$ROOT/scripts/wp-local-router.php"
     ;;
   php)
     [ -f "$WP/wp-load.php" ] || { echo "Run scripts/wp-local.sh setup first." >&2; exit 1; }

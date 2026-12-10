@@ -10,6 +10,19 @@ if ( str_contains( $path, '..' ) ) {
 	return true;
 }
 
+// The courses (scripts/build-library.mjs, built by serve), at /library/ as on the server.
+$library = getenv( 'WP_LOCAL_LIBRARY' );
+if ( $library && str_starts_with( $path, '/library/' ) ) {
+	$file = $library . substr( $path, strlen( '/library' ) );
+	if ( is_file( $file ) ) {
+		header( 'Content-Type: application/json' );
+		readfile( $file );
+		return true;
+	}
+	http_response_code( 404 );
+	return true;
+}
+
 // The app's own files: a folder's index.html for a folder (/app/ → app/index.html), as the hosting does.
 $file = $public . $path;
 if ( is_dir( $file ) && is_file( rtrim( $file, '/' ) . '/index.html' ) ) {
