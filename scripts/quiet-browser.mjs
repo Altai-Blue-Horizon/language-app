@@ -17,6 +17,10 @@
 //
 // scripts/test-quiet-browser.mjs fails if a script imports a browser from playwright directly, if a launch would reach his
 // Chrome, or if speak() reaches the real synthesizer.
+//
+// Linux too (10 Dec 2026: GitHub Actions runs the tests on Ubuntu): there Chrome for Testing is the chrome-linux64 folder, and
+// it is told apart by what it says it is (`chrome --version`: "Google Chrome for Testing <version>"), as the Mac's is by its
+// bundle id. The owner's Chrome there is /opt/google/chrome.
 
 import { execFileSync } from "node:child_process";
 import { existsSync } from "node:fs";
@@ -27,21 +31,48 @@ import playwright from "playwright";
 export const CHECK_CHROME_VERSION = "156.0.8078.80";
 export const CHECK_CHROME_BUNDLE = "com.google.chrome.for.testing";
 export const CHECK_CHROME_HOME = join(homedir(), ".local/share/chrome-for-testing");
-export const CHECK_CHROME_APP = join(CHECK_CHROME_HOME, CHECK_CHROME_VERSION, "chrome-mac-arm64/Google Chrome for Testing.app");
+export const ON_MAC = process.platform === "darwin";
+export const CHECK_CHROME_APP = ON_MAC
+  ? join(CHECK_CHROME_HOME, CHECK_CHROME_VERSION, "chrome-mac-arm64/Google Chrome for Testing.app")
+  : join(CHECK_CHROME_HOME, CHECK_CHROME_VERSION, "chrome-linux64");
+/** What Chrome for Testing says it is: its bundle id on a Mac, its version line on Linux. */
+export const CHECK_CHROME_IS = ON_MAC ? CHECK_CHROME_BUNDLE : `Google Chrome for Testing ${CHECK_CHROME_VERSION}`;
 
-const INSTALL = "node 08-lexicommons/app/scripts/install-check-chrome.mjs";
+const INSTALL = "node scripts/install-check-chrome.mjs";
 const confirmed = new Set();
+
+/** The browser program inside `app` (a Mac's .app, or Linux's chrome-linux64 folder). */
+export const chromeExecutable = (app) => (ON_MAC ? join(app, "Contents/MacOS/Google Chrome for Testing") : join(app, "chrome"));
+
+/**
+ * What the browser at `executable` says it is: on a Mac its app's bundle id (read from its Info.plist, nothing runs), on
+ * Linux its version line ("Google Chrome for Testing 156.0.8078.80"; it only prints that and exits). "not installed" when
+ * it isn't there.
+ */
+export function chromeIdentity(executable) {
+  if (!existsSync(executable)) return "not installed";
+  if (ON_MAC) {
+    const plist = join(executable.slice(0, executable.indexOf(".app/") + 4), "Contents/Info.plist");
+    if (!existsSync(plist)) return "not installed";
+    return execFileSync("/usr/bin/plutil", ["-extract", "CFBundleIdentifier", "raw", "-o", "-", plist], { encoding: "utf8" }).trim();
+  }
+  try {
+    return execFileSync(executable, ["--version"], { encoding: "utf8", timeout: 20000 }).trim();
+  } catch (error) {
+    return `something that doesn't say what it is (${String(error.message).split("\n")[0]})`;
+  }
+}
 
 /** The executable inside `app`, once it's shown to be Chrome for Testing. Anything else throws, so nothing launches. */
 export function checkChromeAt(app) {
-  const executable = join(app, "Contents/MacOS/Google Chrome for Testing");
+  const executable = chromeExecutable(app);
   if (confirmed.has(app)) return executable;
   if (!existsSync(executable)) {
-    throw new Error(`Chrome for Testing ${CHECK_CHROME_VERSION} isn't installed at ${app}. Checks never use the owner's Chrome. Install it from the channel repo root: ${INSTALL}`);
+    throw new Error(`Chrome for Testing ${CHECK_CHROME_VERSION} isn't installed at ${app}. Checks never use the owner's Chrome. Install it: ${INSTALL}`);
   }
-  const bundle = execFileSync("/usr/bin/plutil", ["-extract", "CFBundleIdentifier", "raw", "-o", "-", join(app, "Contents/Info.plist")], { encoding: "utf8" }).trim();
-  if (bundle !== CHECK_CHROME_BUNDLE) {
-    throw new Error(`${app} is ${bundle}, not ${CHECK_CHROME_BUNDLE}. Checks only run on Chrome for Testing. Install it from the channel repo root: ${INSTALL}`);
+  const identity = chromeIdentity(executable);
+  if (identity !== CHECK_CHROME_IS) {
+    throw new Error(`${app} is ${identity}, not ${CHECK_CHROME_IS}. Checks only run on Chrome for Testing. Install it: ${INSTALL}`);
   }
   confirmed.add(app);
   return executable;

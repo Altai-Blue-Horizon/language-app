@@ -2,11 +2,14 @@
 // library's files served from memory: the recordings of the sentences a new version still says word for word stay
 // with it until its own are published (a version is published before its recordings, so the catalog lists it without
 // them for a while), and stay when its own can't be fetched; its own replace them when they come; recordings taken off
-// a version on purpose go. Built from a slice of packs/path-nl.json and its real recordings manifest.
-//   node scripts/test-library-recordings.mjs <path-nl's recordings manifest.json>   (exit 0 = pass)
+// a version on purpose go. Built from a slice of packs/path-nl.json and a recordings manifest made here for it (10 Dec
+// 2026: Lexicommons' run read path-nl's real manifest from its library, which our repository doesn't have; this one has the
+// same shape: one voice, emma, reading every sentence of the slice, each word timed in order).
+//   node scripts/test-library-recordings.mjs   (exit 0 = pass)
 
 // Dutch's grammar as the library has it, first: packs/path-nl.json uses its later patterns (scripts/fixtures/library-grammar.mjs).
 import "./fixtures/library-grammar.mjs";
+import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -15,14 +18,8 @@ import { packAudio, syncLibraryPacks } from "../public/js/study/packs.js";
 import { checkPack, packUrl, packVersion } from "../public/js/study/pack-format.js";
 import { audioUrl, audioVersion, fitAudio } from "../public/js/study/pack-audio.js";
 
-const manifestAt = process.argv[2];
-if (!manifestAt) {
-  console.error("Usage: node scripts/test-library-recordings.mjs <path-nl's recordings manifest.json>");
-  process.exit(2);
-}
 const APP = join(dirname(fileURLToPath(import.meta.url)), "..");
 const full = JSON.parse(readFileSync(join(APP, "packs/path-nl.json"), "utf8"));
-const MANIFEST = JSON.parse(readFileSync(manifestAt, "utf8"));
 
 // The first two lessons' sentences, as a pack of their own (no lessons): every one of them recorded.
 const slice = (pack) => {
@@ -39,6 +36,30 @@ delete changed.text;
 const checked1 = checkPack(V1).pack;
 const checked2 = checkPack(V2).pack;
 if (!checked1 || !checked2) throw new Error(`the slice doesn't pass: ${JSON.stringify((checked1 ? checkPack(V2) : checkPack(V1)).errors.slice(0, 2))}`);
+// The slice's recordings: a clip per sentence (its name, 16 hex of a sha256, as the library names them), each word timed
+// 0.4 s after the one before, the clip 0.3 s longer than its last word.
+const MANIFEST = {
+  format: "lexicommons-audio",
+  version: 2,
+  pack: checked1.id,
+  language: checked1.language,
+  voices: {
+    emma: {
+      name: "Emma",
+      locale: "nl-NL",
+      license: "CC BY-SA 4.0",
+      credit: "A stand-in voice for this test",
+      items: Object.fromEntries(
+        checked1.items.filter((item) => item.words?.length).map((item) => {
+          const words = item.words.map((_, i) => [Math.round(i * 4) / 10, Math.round(i * 4 + 3) / 10]);
+          const clip = `${createHash("sha256").update(item.id).digest("hex").slice(0, 16)}.mp3`;
+          return [item.id, { clip, seconds: words.at(-1)[1] + 0.3, words }];
+        }),
+      ),
+      words: {},
+    },
+  },
+};
 const v1 = await packVersion(checked1);
 const v2 = await packVersion(checked2);
 const A1 = fitAudio(MANIFEST, checked1, { forLibrary: true });

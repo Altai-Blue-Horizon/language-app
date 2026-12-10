@@ -3,7 +3,9 @@
 //      quiet-browser.mjs, never from playwright directly, and no script under scripts/ names his Chrome;
 //   2. nothing starts here: with Playwright's launch replaced by a recorder, every way a script can ask for a browser must
 //      arrive as Chrome for Testing, and a missing or wrong install must refuse. If this fails, part 3 doesn't launch;
-//   3. with --browser: the launched process is Chrome for Testing, and macOS lists no com.google.Chrome from it. A page in
+//      On Linux (GitHub Actions, since 10 Dec 2026) Chrome for Testing is told apart by its version line, the owner's Chrome
+//      is /opt/google/chrome, and a fake that calls itself Google Chrome must be refused the same way.
+//   3. with --browser (a Mac only): the launched process is Chrome for Testing, and macOS lists no com.google.Chrome from it. A page in
 //      it speaks (volume 0, so even a failure is silent) and the real synthesizer never starts, while the utterance still
 //      gets its start and end events, the voices stay the real list, a media element that plays is muted, and Web Audio
 //      plays into zero volume. Run it through the GPU queue's parallel lane, from the channel repo root:
@@ -23,8 +25,9 @@ const HERE = dirname(fileURLToPath(import.meta.url));
 const results = [];
 const check = (name, ok, detail = "") => results.push({ name, ok, detail });
 
-const HIS_CHROME_APP = "/Applications/Google Chrome.app";
-const HIS_CHROME = `${HIS_CHROME_APP}/Contents/MacOS/Google Chrome`;
+const ON_MAC = process.platform === "darwin";
+const HIS_CHROME_APP = ON_MAC ? "/Applications/Google Chrome.app" : "/opt/google/chrome";
+const HIS_CHROME = ON_MAC ? `${HIS_CHROME_APP}/Contents/MacOS/Google Chrome` : `${HIS_CHROME_APP}/chrome`;
 const FOR_TESTING = "com.google.chrome.for.testing";
 const HERE_SKIPS = new Set([join(HERE, "quiet-browser.mjs"), join(HERE, "test-quiet-browser.mjs")]);
 
@@ -46,12 +49,12 @@ const direct = [...scripts, ...beside]
   .filter((path) => !HERE_SKIPS.has(path) && PLAYWRIGHT.test(readFileSync(path, "utf8")))
   .map((path) => relative(HERE, path));
 check("every script's browser comes from quiet-browser.mjs", direct.length === 0, direct.length ? `straight from playwright: ${direct.join(", ")}` : "");
-const NAMES_HIS_CHROME = /Google Chrome\.app|-a\s+["']?Google Chrome\b|com\.google\.Chrome\b/;
+const NAMES_HIS_CHROME = /Google Chrome\.app|-a\s+["']?Google Chrome\b|com\.google\.Chrome\b|\/opt\/google\/chrome|\/usr\/bin\/google-chrome/;
 const naming = scripts.filter((path) => !HERE_SKIPS.has(path) && NAMES_HIS_CHROME.test(readFileSync(path, "utf8"))).map((path) => relative(HERE, path));
 check("no script names the owner's Chrome", naming.length === 0, naming.join(", "));
 
 // Nothing starts in this part: Playwright's own launch is a recorder, so even a wrapper that gets this wrong reaches nothing.
-const { chromium, chromiumAt } = await import("./quiet-browser.mjs");
+const { chromium, chromiumAt, chromeIdentity, CHECK_CHROME_IS } = await import("./quiet-browser.mjs");
 const realLaunch = playwright.chromium.launch;
 const realPersistent = playwright.chromium.launchPersistentContext;
 const recorded = [];
@@ -63,18 +66,15 @@ playwright.chromium.launchPersistentContext = async (dir, options) => {
   recorded.push(options ?? {});
   return { addInitScript: async () => {} };
 };
-const bundleOf = (executable) => {
-  const plist = join(executable.slice(0, executable.indexOf(".app/") + 4), "Contents/Info.plist");
-  if (!existsSync(plist)) return "not installed";
-  return execFileSync("/usr/bin/plutil", ["-extract", "CFBundleIdentifier", "raw", "-o", "-", plist], { encoding: "utf8" }).trim();
-};
+// What a browser program says it is (its bundle id on a Mac, its version line on Linux): quiet-browser.mjs's own reading.
+const bundleOf = (executable) => chromeIdentity(executable);
 /** Where Playwright would take these options; "" when it's Chrome for Testing. */
 const wrongTarget = (options) => {
   if (options.channel) return `channel "${options.channel}" (for "chrome": ${HIS_CHROME})`;
   if (!options.executablePath) return "Playwright's own Chromium";
   if (!existsSync(options.executablePath)) return `${options.executablePath}, which isn't there`;
   const bundle = bundleOf(options.executablePath);
-  return bundle === FOR_TESTING ? "" : `${options.executablePath} (${bundle})`;
+  return bundle === CHECK_CHROME_IS ? "" : `${options.executablePath} (${bundle})`;
 };
 const attempts = [
   ['channel "chrome"', { headless: true, channel: "chrome" }],
@@ -102,17 +102,24 @@ for (const [what, options] of attempts) {
   aimedWell = (await aimed(`persistent profile, ${what}`, () => chromium.launchPersistentContext("unused-profile", options))) && aimedWell;
 }
 const named = chromium.executablePath();
-check("executablePath() isn't the owner's Chrome", !named.startsWith(HIS_CHROME_APP) && bundleOf(named) === FOR_TESTING, named);
+check("executablePath() isn't the owner's Chrome", !named.startsWith(HIS_CHROME_APP) && bundleOf(named) === CHECK_CHROME_IS, named);
 
 const fake = mkdtempSync(join(tmpdir(), "quiet-browser-"));
-const fakeApp = join(fake, "Google Chrome for Testing.app");
-mkdirSync(join(fakeApp, "Contents/MacOS"), { recursive: true });
-writeFileSync(join(fakeApp, "Contents/MacOS/Google Chrome for Testing"), "");
-writeFileSync(join(fakeApp, "Contents/Info.plist"), '<?xml version="1.0" encoding="UTF-8"?><plist version="1.0"><dict><key>CFBundleIdentifier</key><string>com.google.Chrome</string></dict></plist>');
+// A fake Chrome for Testing that is really the owner's Chrome: on a Mac an app whose bundle id is his; on Linux a
+// chrome-linux64 folder whose chrome says it's Google Chrome.
+const fakeApp = ON_MAC ? join(fake, "Google Chrome for Testing.app") : join(fake, "chrome-linux64");
+if (ON_MAC) {
+  mkdirSync(join(fakeApp, "Contents/MacOS"), { recursive: true });
+  writeFileSync(join(fakeApp, "Contents/MacOS/Google Chrome for Testing"), "");
+  writeFileSync(join(fakeApp, "Contents/Info.plist"), '<?xml version="1.0" encoding="UTF-8"?><plist version="1.0"><dict><key>CFBundleIdentifier</key><string>com.google.Chrome</string></dict></plist>');
+} else {
+  mkdirSync(fakeApp, { recursive: true });
+  writeFileSync(join(fakeApp, "chrome"), "#!/bin/sh\necho 'Google Chrome 156.0.8078.80'\n", { mode: 0o755 });
+}
 for (const [what, app, says] of [
-  ["not installed", join(fake, "missing.app"), /isn't installed/],
-  ["the owner's Chrome as the app", HIS_CHROME_APP, /isn't installed/],
-  ["an app that's really com.google.Chrome", fakeApp, /is com\.google\.Chrome/],
+  ["not installed", join(fake, ON_MAC ? "missing.app" : "missing"), /isn't installed/],
+  ["the owner's Chrome as the app", HIS_CHROME_APP, ON_MAC ? /isn't installed/ : /isn't installed|is Google Chrome \d/],
+  [ON_MAC ? "an app that's really com.google.Chrome" : "a chrome that says it's Google Chrome", fakeApp, ON_MAC ? /is com\.google\.Chrome/ : /is Google Chrome \d/],
 ]) {
   recorded.length = 0;
   let refused = "";
@@ -128,6 +135,10 @@ for (const [what, app, says] of [
 rmSync(fake, { recursive: true, force: true });
 playwright.chromium.launch = realLaunch;
 playwright.chromium.launchPersistentContext = realPersistent;
+if (!ON_MAC && process.argv.includes("--browser")) {
+  check("the browser part ran", false, "it reads what macOS lists (lsappinfo): on a Mac only");
+  process.argv.splice(process.argv.indexOf("--browser"), 1);
+}
 if (!aimedWell && process.argv.includes("--browser")) {
   check("the browser part ran", false, "not launching anything: a launch here could reach the owner's Chrome");
   process.argv.splice(process.argv.indexOf("--browser"), 1);

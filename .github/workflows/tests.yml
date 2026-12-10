@@ -24,6 +24,17 @@ jobs:
       - name: Install packages
         run: npm ci
 
+      # The one browser checks may launch (scripts/quiet-browser.mjs): Chrome for Testing at its pinned version, from Google's
+      # bucket, checked by hash (scripts/install-check-chrome.mjs). Kept between runs.
+      - name: Keep Chrome for Testing between runs
+        uses: actions/cache@v4
+        with:
+          path: ~/.local/share/chrome-for-testing
+          key: chrome-for-testing-${{ runner.os }}-${{ hashFiles('scripts/quiet-browser.mjs', 'scripts/install-check-chrome.mjs') }}
+
+      - name: Install Chrome for Testing for the checks
+        run: node scripts/install-check-chrome.mjs
+
       - name: Set up the local WordPress for the server's tests
         run: php -v && scripts/wp-local.sh setup
 
