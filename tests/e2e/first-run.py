@@ -38,7 +38,8 @@ with sync_playwright() as p:
     page.fill("#signin-password", PASSWORD)
     with page.expect_navigation():
         page.click("#signin-submit")
-    page.wait_for_selector("[data-language]", timeout=20000)
+    # The list holds every language, the ones not offered hidden; wait for an offered one (the first may be hidden).
+    page.wait_for_selector(f"[data-language='{sorted(OURS)[0]}']", timeout=20000)
     page.wait_for_timeout(2500)
     shown = page.evaluate("[...document.querySelectorAll('[data-language]')].filter((b) => b.offsetParent).map((b) => b.dataset.language).sort()")
     check(shown == sorted(OURS), f"the first run offers exactly our languages ({shown})")
@@ -46,7 +47,10 @@ with sync_playwright() as p:
     check(drawn == 0, f"no character drawn ({drawn})")
     page.click("[data-language='it']")
     page.wait_for_timeout(2000)
-    page.get_by_text("No, I'm new to it").click()
+    # "Do you know some already?" comes only for a full course (a placement needs a path to place you on); our Italian is one unit yet.
+    new = page.get_by_text("No, I'm new to it")
+    if new.count():
+        new.click()
     page.wait_for_timeout(4000)
     check("#today" in page.url or page.locator("[data-part='page']").count() > 0, f"then Home ({page.url})")
     drawn = page.evaluate("[...document.querySelectorAll('[data-part=\"character\"]')].filter((c) => c.offsetParent || c.querySelector('svg')).length")

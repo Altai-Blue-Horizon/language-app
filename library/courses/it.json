@@ -1,0 +1,10 @@
+{
+  "format": "abh-course",
+  "version": 1,
+  "language": "it",
+  "map": "italy",
+  "units": [
+    { "id": "ciao", "title": "Ciao!", "place": "roma", "needs": [], "lessons": ["it-a1/greetings", "it-a1/who-are-you", "it-a1/how-are-you"] }
+  ],
+  "removed": []
+}

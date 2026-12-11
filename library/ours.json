@@ -1,8 +1,15 @@
 {
-  "about": "Which courses the app offers (scripts/build-library.mjs). Rafael chose them on 10 Dec 2026: Italian (the test language) and Kazakh's starter. A pack listed in needsNativeCheck may go to staging only: the live build refuses it until a native speaker has checked it and it is taken off that list.",
-  "languages": {
-    "it": ["starter-it", "path-it"],
-    "kk": ["starter-kk"]
-  },
-  "needsNativeCheck": ["starter-kk"]
+ "about": "Which courses the app offers (scripts/build-library.mjs). Rafael chose them on 10 Dec 2026: Italian (the test language) and Kazakh's starter; the same day Italian became our own course only (it-a1, Rafael), Lexicommons' Italian packs (starter-it, path-it) staying in packs/ unoffered. A pack listed in needsNativeCheck may go to staging only: the live build refuses it until a native speaker has checked it and it is taken off that list.",
+ "languages": {
+  "it": [
+   "it-a1"
+  ],
+  "kk": [
+   "starter-kk"
+  ]
+ },
+ "needsNativeCheck": [
+  "starter-kk",
+  "it-a1"
+ ]
 }

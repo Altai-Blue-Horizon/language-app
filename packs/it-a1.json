@@ -1,0 +1,1269 @@
+{
+ "format": "lexicommons-pack",
+ "version": 2,
+ "id": "it-a1",
+ "name": "Italian A1",
+ "about": "Blue Horizon's own Italian course, A1, written for the Learn map: unit by unit, each word taught before a sentence uses it.",
+ "language": "it",
+ "from": "en",
+ "topics": {
+  "talk": "Everyday talk"
+ },
+ "words": {
+  "io": "I",
+  "essere": "to be",
+  "bene": "well, fine",
+  "sì": "yes",
+  "no": "no"
+ },
+ "chunks": {
+  "ciao": {
+   "text": "Ciao",
+   "en": "Hi / Bye",
+   "about": "To anyone you say tu to: friends, family, children. It means hello and goodbye."
+  },
+  "buongiorno": {
+   "text": "Buongiorno",
+   "en": "Good morning",
+   "about": "Hello from morning to early afternoon, to anyone."
+  },
+  "buonasera": {
+   "text": "Buonasera",
+   "en": "Good evening",
+   "about": "Hello from late afternoon on."
+  },
+  "arrivederci": {
+   "text": "Arrivederci",
+   "en": "Goodbye",
+   "about": "Literally until we see again."
+  },
+  "grazie": {
+   "text": "grazie",
+   "en": "thank you",
+   "about": "Also just thanks."
+  },
+  "mi-chiamo": {
+   "text": "mi chiamo",
+   "en": "my name is",
+   "about": "Literally I call myself."
+  },
+  "piacere": {
+   "text": "piacere",
+   "en": "nice to meet you",
+   "about": "Literally pleasure."
+  },
+  "e-tu": {
+   "text": "e tu?",
+   "en": "and you?",
+   "about": "tu is you, to someone you say tu to."
+  },
+  "come-stai": {
+   "text": "Come stai?",
+   "en": "How are you?",
+   "about": "To someone you say tu to; literally how stay you."
+  },
+  "prego": {
+   "text": "prego",
+   "en": "you're welcome",
+   "about": "The answer to grazie."
+  }
+ },
+ "patterns": {},
+ "items": [
+  {
+   "id": "ciao-1",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "ciao"
+   ],
+   "text": "Ciao!",
+   "means": "Hi!",
+   "words": [
+    [
+     "Ciao"
+    ]
+   ],
+   "punct": "!",
+   "literal": [
+    [
+     "Hi"
+    ]
+   ],
+   "english": [
+    0
+   ],
+   "moved": [],
+   "wrong": [
+    "Chao!"
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Ciao",
+     "Grazie",
+     "Arrivederci"
+    ]
+   }
+  },
+  {
+   "id": "ciao-2",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "buongiorno"
+   ],
+   "text": "Buongiorno!",
+   "means": "Good morning!",
+   "words": [
+    [
+     "Buongiorno"
+    ]
+   ],
+   "punct": "!",
+   "literal": [
+    [
+     "Good morning"
+    ]
+   ],
+   "english": [
+    0
+   ],
+   "moved": [],
+   "wrong": [
+    "Buongiorna!"
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Buongiorno",
+     "Buonasera",
+     "Ciao"
+    ]
+   }
+  },
+  {
+   "id": "ciao-3",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "buonasera"
+   ],
+   "text": "Buonasera!",
+   "means": "Good evening!",
+   "words": [
+    [
+     "Buonasera"
+    ]
+   ],
+   "punct": "!",
+   "literal": [
+    [
+     "Good evening"
+    ]
+   ],
+   "english": [
+    0
+   ],
+   "moved": [],
+   "wrong": [
+    "Buonasero!"
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Buonasera",
+     "Buongiorno",
+     "Grazie"
+    ]
+   }
+  },
+  {
+   "id": "ciao-4",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "arrivederci"
+   ],
+   "text": "Arrivederci!",
+   "means": "Goodbye!",
+   "words": [
+    [
+     "Arrivederci"
+    ]
+   ],
+   "punct": "!",
+   "literal": [
+    [
+     "Goodbye"
+    ]
+   ],
+   "english": [
+    0
+   ],
+   "moved": [],
+   "wrong": [
+    "Arrividerci!"
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Arrivederci",
+     "Ciao",
+     "Buonasera"
+    ]
+   }
+  },
+  {
+   "id": "ciao-5",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "grazie",
+    "ciao"
+   ],
+   "text": "Grazie, ciao!",
+   "means": "Thanks, bye!",
+   "words": [
+    [
+     "Grazie,"
+    ],
+    [
+     "ciao"
+    ]
+   ],
+   "punct": "!",
+   "literal": [
+    [
+     "Thanks,"
+    ],
+    [
+     "bye"
+    ]
+   ],
+   "english": [
+    0,
+    1
+   ],
+   "moved": [],
+   "wrong": [
+    "Grazia, ciao!"
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Grazie,",
+     "Ciao,",
+     "Buongiorno,"
+    ]
+   }
+  },
+  {
+   "id": "ciao-6",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "grazie",
+    "arrivederci"
+   ],
+   "text": "Grazie, arrivederci!",
+   "means": "Thank you, goodbye!",
+   "words": [
+    [
+     "Grazie,"
+    ],
+    [
+     "arrivederci"
+    ]
+   ],
+   "punct": "!",
+   "literal": [
+    [
+     "Thank you,"
+    ],
+    [
+     "goodbye"
+    ]
+   ],
+   "english": [
+    0,
+    1
+   ],
+   "moved": [],
+   "wrong": [
+    "Grazie, arrividerci!"
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "arrivederci",
+     "buongiorno",
+     "ciao"
+    ]
+   }
+  },
+  {
+   "id": "ciao-7",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "buonasera",
+    "grazie"
+   ],
+   "text": "Buonasera, grazie!",
+   "means": "Good evening, thank you!",
+   "words": [
+    [
+     "Buonasera,"
+    ],
+    [
+     "grazie"
+    ]
+   ],
+   "punct": "!",
+   "literal": [
+    [
+     "Good evening,"
+    ],
+    [
+     "thank you"
+    ]
+   ],
+   "english": [
+    0,
+    1
+   ],
+   "moved": [],
+   "wrong": [
+    "Buonasera, grazia!"
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Buonasera,",
+     "Arrivederci,",
+     "Ciao,"
+    ]
+   }
+  },
+  {
+   "id": "chi-1",
+   "topic": "talk",
+   "concepts": [
+    "present"
+   ],
+   "text": "Io sono Marco.",
+   "means": "I am Marco.",
+   "words": [
+    [
+     "Io",
+     "io"
+    ],
+    [
+     "sono",
+     "essere"
+    ],
+    [
+     "Marco"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "I"
+    ],
+    [
+     "am"
+    ],
+    [
+     "Marco"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2
+   ],
+   "moved": [],
+   "wrong": [
+    "Io sei Marco.",
+    "Io è Marco."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "sono",
+     "io",
+     "ciao"
+    ]
+   }
+  },
+  {
+   "id": "chi-2",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "mi-chiamo"
+   ],
+   "text": "Mi chiamo Giulia.",
+   "means": "My name is Giulia.",
+   "words": [
+    [
+     "Mi"
+    ],
+    [
+     "chiamo"
+    ],
+    [
+     "Giulia"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "Myself"
+    ],
+    [
+     "I call"
+    ],
+    [
+     "Giulia"
+    ]
+   ],
+   "english": [
+    1,
+    0,
+    2
+   ],
+   "moved": [
+    "Mi"
+   ],
+   "wrong": [
+    "Mi chiama Giulia.",
+    "Ti chiamo Giulia."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "chiamo",
+     "sono",
+     "grazie"
+    ]
+   }
+  },
+  {
+   "id": "chi-3",
+   "topic": "talk",
+   "concepts": [
+    "present"
+   ],
+   "chunks": [
+    "piacere"
+   ],
+   "text": "Piacere, io sono Rafael.",
+   "means": "Nice to meet you, I'm Rafael.",
+   "words": [
+    [
+     "Piacere,"
+    ],
+    [
+     "io",
+     "io"
+    ],
+    [
+     "sono",
+     "essere"
+    ],
+    [
+     "Rafael"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "Pleasure,"
+    ],
+    [
+     "I"
+    ],
+    [
+     "am"
+    ],
+    [
+     "Rafael"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "moved": [],
+   "wrong": [
+    "Piacere, io è Rafael.",
+    "Piacere, io sei Rafael."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "sono",
+     "io",
+     "piacere"
+    ]
+   }
+  },
+  {
+   "id": "chi-4",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "mi-chiamo",
+    "e-tu"
+   ],
+   "text": "Mi chiamo Marco, e tu?",
+   "means": "My name is Marco, and you?",
+   "words": [
+    [
+     "Mi"
+    ],
+    [
+     "chiamo"
+    ],
+    [
+     "Marco,"
+    ],
+    [
+     "e"
+    ],
+    [
+     "tu"
+    ]
+   ],
+   "punct": "?",
+   "literal": [
+    [
+     "Myself"
+    ],
+    [
+     "I call"
+    ],
+    [
+     "Marco,"
+    ],
+    [
+     "and"
+    ],
+    [
+     "you"
+    ]
+   ],
+   "english": [
+    1,
+    0,
+    2,
+    3,
+    4
+   ],
+   "moved": [
+    "Mi"
+   ],
+   "wrong": [
+    "Mi chiamo Marco, e ti?",
+    "Mi chiama Marco, e tu?"
+   ],
+   "gap": {
+    "index": 4,
+    "options": [
+     "tu",
+     "io",
+     "sono"
+    ]
+   }
+  },
+  {
+   "id": "chi-5",
+   "topic": "talk",
+   "concepts": [
+    "present"
+   ],
+   "chunks": [
+    "piacere"
+   ],
+   "text": "Io sono Giulia, piacere!",
+   "means": "I'm Giulia, nice to meet you!",
+   "words": [
+    [
+     "Io",
+     "io"
+    ],
+    [
+     "sono",
+     "essere"
+    ],
+    [
+     "Giulia,"
+    ],
+    [
+     "piacere"
+    ]
+   ],
+   "punct": "!",
+   "literal": [
+    [
+     "I"
+    ],
+    [
+     "am"
+    ],
+    [
+     "Giulia,"
+    ],
+    [
+     "pleasure"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "moved": [],
+   "wrong": [
+    "Io sei Giulia, piacere!",
+    "Io è Giulia, piacere!"
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "sono",
+     "io",
+     "grazie"
+    ]
+   }
+  },
+  {
+   "id": "chi-6",
+   "topic": "talk",
+   "concepts": [
+    "present"
+   ],
+   "chunks": [
+    "ciao"
+   ],
+   "text": "Ciao, io sono Rafael.",
+   "means": "Hi, I'm Rafael.",
+   "words": [
+    [
+     "Ciao,"
+    ],
+    [
+     "io",
+     "io"
+    ],
+    [
+     "sono",
+     "essere"
+    ],
+    [
+     "Rafael"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "Hi,"
+    ],
+    [
+     "I"
+    ],
+    [
+     "am"
+    ],
+    [
+     "Rafael"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "moved": [],
+   "wrong": [
+    "Ciao, io sei Rafael.",
+    "Ciao, io è Rafael."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "io",
+     "tu",
+     "grazie"
+    ]
+   }
+  },
+  {
+   "id": "chi-7",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "buongiorno",
+    "mi-chiamo"
+   ],
+   "text": "Buongiorno, mi chiamo Giulia.",
+   "means": "Good morning, my name is Giulia.",
+   "words": [
+    [
+     "Buongiorno,"
+    ],
+    [
+     "mi"
+    ],
+    [
+     "chiamo"
+    ],
+    [
+     "Giulia"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "Good morning,"
+    ],
+    [
+     "myself"
+    ],
+    [
+     "I call"
+    ],
+    [
+     "Giulia"
+    ]
+   ],
+   "english": [
+    0,
+    2,
+    1,
+    3
+   ],
+   "moved": [
+    "mi"
+   ],
+   "wrong": [
+    "Buongiorno, mi chiama Giulia.",
+    "Buongiorno, ti chiamo Giulia."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Buongiorno,",
+     "Arrivederci,",
+     "Grazie,"
+    ]
+   }
+  },
+  {
+   "id": "come-1",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "come-stai"
+   ],
+   "text": "Come stai?",
+   "means": "How are you?",
+   "words": [
+    [
+     "Come"
+    ],
+    [
+     "stai"
+    ]
+   ],
+   "punct": "?",
+   "literal": [
+    [
+     "How"
+    ],
+    [
+     "are you"
+    ]
+   ],
+   "english": [
+    0,
+    1
+   ],
+   "moved": [],
+   "wrong": [
+    "Come stei?",
+    "Come stato?"
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Come",
+     "Ciao",
+     "Grazie"
+    ]
+   }
+  },
+  {
+   "id": "come-2",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "grazie"
+   ],
+   "text": "Bene, grazie.",
+   "means": "Fine, thanks.",
+   "words": [
+    [
+     "Bene,",
+     "bene"
+    ],
+    [
+     "grazie"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "Fine,"
+    ],
+    [
+     "thanks"
+    ]
+   ],
+   "english": [
+    0,
+    1
+   ],
+   "moved": [],
+   "wrong": [
+    "Buono, grazie.",
+    "Bena, grazie."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Bene,",
+     "No,",
+     "Ciao,"
+    ]
+   }
+  },
+  {
+   "id": "come-3",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "grazie",
+    "e-tu"
+   ],
+   "text": "Bene, grazie, e tu?",
+   "means": "Fine, thanks, and you?",
+   "words": [
+    [
+     "Bene,",
+     "bene"
+    ],
+    [
+     "grazie,"
+    ],
+    [
+     "e"
+    ],
+    [
+     "tu"
+    ]
+   ],
+   "punct": "?",
+   "literal": [
+    [
+     "Fine,"
+    ],
+    [
+     "thanks,"
+    ],
+    [
+     "and"
+    ],
+    [
+     "you"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "moved": [],
+   "wrong": [
+    "Buono, grazie, e tu?",
+    "Bene, grazie, e ti?"
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Bene,",
+     "Sì,",
+     "Piacere,"
+    ]
+   }
+  },
+  {
+   "id": "come-4",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "ciao",
+    "come-stai"
+   ],
+   "text": "Ciao Marco, come stai?",
+   "means": "Hi Marco, how are you?",
+   "words": [
+    [
+     "Ciao"
+    ],
+    [
+     "Marco,"
+    ],
+    [
+     "come"
+    ],
+    [
+     "stai"
+    ]
+   ],
+   "punct": "?",
+   "literal": [
+    [
+     "Hi"
+    ],
+    [
+     "Marco,"
+    ],
+    [
+     "how"
+    ],
+    [
+     "are you"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "moved": [],
+   "wrong": [
+    "Ciao Marco, come stei?"
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Ciao",
+     "Grazie",
+     "Prego"
+    ]
+   }
+  },
+  {
+   "id": "come-5",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "grazie"
+   ],
+   "text": "Sì, grazie.",
+   "means": "Yes, thanks.",
+   "words": [
+    [
+     "Sì,",
+     "sì"
+    ],
+    [
+     "grazie"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "Yes,"
+    ],
+    [
+     "thanks"
+    ]
+   ],
+   "english": [
+    0,
+    1
+   ],
+   "moved": [],
+   "wrong": [
+    "Si, grazie.",
+    "Sì, grazia."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Sì,",
+     "Bene,",
+     "Ciao,"
+    ]
+   }
+  },
+  {
+   "id": "come-6",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "grazie"
+   ],
+   "text": "No, grazie.",
+   "means": "No, thanks.",
+   "words": [
+    [
+     "No,",
+     "no"
+    ],
+    [
+     "grazie"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "No,"
+    ],
+    [
+     "thanks"
+    ]
+   ],
+   "english": [
+    0,
+    1
+   ],
+   "moved": [],
+   "wrong": [
+    "Non, grazie.",
+    "No, grazia."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "No,",
+     "Sì,",
+     "Prego,"
+    ]
+   }
+  },
+  {
+   "id": "come-7",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "prego"
+   ],
+   "text": "Prego!",
+   "means": "You're welcome!",
+   "words": [
+    [
+     "Prego"
+    ]
+   ],
+   "punct": "!",
+   "literal": [
+    [
+     "You're welcome"
+    ]
+   ],
+   "english": [
+    0
+   ],
+   "moved": [],
+   "wrong": [
+    "Prega!"
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Prego",
+     "Grazie",
+     "Piacere"
+    ]
+   }
+  },
+  {
+   "id": "come-8",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "buongiorno",
+    "come-stai"
+   ],
+   "text": "Buongiorno, come stai?",
+   "means": "Good morning, how are you?",
+   "words": [
+    [
+     "Buongiorno,"
+    ],
+    [
+     "come"
+    ],
+    [
+     "stai"
+    ]
+   ],
+   "punct": "?",
+   "literal": [
+    [
+     "Good morning,"
+    ],
+    [
+     "how"
+    ],
+    [
+     "are you"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2
+   ],
+   "moved": [],
+   "wrong": [
+    "Buongiorno, come stei?"
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Buongiorno,",
+     "Arrivederci,",
+     "Prego,"
+    ]
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "ciao",
+   "title": "Ciao!"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "greetings",
+   "title": "Greetings",
+   "unit": "ciao",
+   "theme": "talk",
+   "words": [],
+   "phrases": [
+    "ciao",
+    "buongiorno",
+    "buonasera",
+    "arrivederci",
+    "grazie"
+   ],
+   "concept": null,
+   "items": [
+    "ciao-1",
+    "ciao-2",
+    "ciao-3",
+    "ciao-4",
+    "ciao-5",
+    "ciao-6",
+    "ciao-7"
+   ]
+  },
+  {
+   "id": "who-are-you",
+   "title": "Who are you?",
+   "unit": "ciao",
+   "theme": "talk",
+   "words": [
+    {
+     "lemma": "io",
+     "forms": [
+      "io"
+     ],
+     "means": "I"
+    },
+    {
+     "lemma": "essere",
+     "forms": [
+      "sono"
+     ],
+     "means": "sono = am (with io)"
+    }
+   ],
+   "phrases": [
+    "mi-chiamo",
+    "piacere",
+    "e-tu"
+   ],
+   "concept": null,
+   "items": [
+    "chi-1",
+    "chi-2",
+    "chi-3",
+    "chi-4",
+    "chi-5",
+    "chi-6",
+    "chi-7"
+   ]
+  },
+  {
+   "id": "how-are-you",
+   "title": "How are you?",
+   "unit": "ciao",
+   "theme": "talk",
+   "words": [
+    {
+     "lemma": "bene",
+     "forms": [
+      "bene"
+     ],
+     "means": "well, fine"
+    },
+    {
+     "lemma": "sì",
+     "forms": [
+      "sì"
+     ],
+     "picture": "yes",
+     "means": "yes"
+    },
+    {
+     "lemma": "no",
+     "forms": [
+      "no"
+     ],
+     "picture": "no",
+     "means": "no"
+    }
+   ],
+   "phrases": [
+    "come-stai",
+    "prego"
+   ],
+   "concept": null,
+   "items": [
+    "come-1",
+    "come-2",
+    "come-3",
+    "come-4",
+    "come-5",
+    "come-6",
+    "come-7",
+    "come-8"
+   ]
+  }
+ ]
+}

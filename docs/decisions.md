@@ -2,6 +2,10 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 10 Dec 2026 – Italian is our own course only
+
+Italian offers only our course (`packs/it-a1.json`, unit 1 "Ciao!" on the course plan `library/courses/it.json`); Lexicommons' Italian packs (starter-it, path-it) stay in `packs/` but are not offered. Rafael chose this over our unit followed by Lexicommons' lessons: he learns on his own account from our content only. it-a1 is listed as needing a native-speaker check, so it reaches staging but not live. Learners' answers on the old packs are kept (evidence is never deleted), just not shown. Seen on the way: with three lessons Italian is no longer a "full course" in the app's eyes, so a newcomer isn't asked "Do you know some already?" (there is nothing to place them on yet).
+
 ## 10 Dec 2026 – A course plan per language, apart from the packs
 
 The Learn map's data is one plan file per language (`library/courses/<lang>.json`) listing each unit's fixed id, title, place, needs, optional flag and its lessons in the packs; places are a separate list per map (`library/places/<map>.json`, names and coordinates). The checks (`public/js/study/course-plan.js`) run in the build, so a broken plan never reaches a server; unit ids are checked against git's whole history. Reason (Rafael chose this over putting the network inside the packs): a course spans several packs, reshaping it means editing one short file, links between packs are easy to check, and the content packs stay untouched. Rejected: needs and places inside each pack's units.

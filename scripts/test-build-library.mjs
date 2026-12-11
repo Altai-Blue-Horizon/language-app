@@ -55,9 +55,11 @@ try {
   refused = error.message;
 }
 check("live: a pack still waiting for its native-speaker check is refused", /native-speaker check/.test(refused ?? ""), refused ?? "built");
-const checkedLive = await buildLibrary({ live: true, ours: { languages: { it: ["starter-it"] }, needsNativeCheck: ["starter-kk"] } }).catch((error) => error);
+// (No course plans for these made-up lists: a plan names the packs it uses, so it belongs to the real list.)
+const noPlans = mkdtempSync(join(tmpdir(), "no-plans-"));
+const checkedLive = await buildLibrary({ live: true, ours: { languages: { it: ["starter-it"] }, needsNativeCheck: ["starter-kk"] }, coursesDir: noPlans }).catch((error) => error);
 check("live: checked packs go", !(checkedLive instanceof Error) && checkedLive.packs["starter-it"], String(checkedLive?.message ?? ""));
-const wrong = await buildLibrary({ ours: { languages: { kk: ["starter-it"] } } }).catch((error) => error.message);
+const wrong = await buildLibrary({ ours: { languages: { kk: ["starter-it"] } }, coursesDir: noPlans }).catch((error) => error.message);
 check("a pack listed under another language is refused", /not starter-it in kk/.test(wrong ?? ""), String(wrong));
 
 console.log(failed ? `${failed} failed` : "all passed");
