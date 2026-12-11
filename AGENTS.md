@@ -97,7 +97,7 @@ Planned layout (confirmed and completed in phase 0):
 | `plugin/abh-learn/` | The backend: WordPress plugin (PHP) with the API the app calls |
 | `packs/` | Course content as pack files |
 | `tests/` | Automated tests: engine (Node), backend (PHP), app in a browser (Playwright) |
-| `docs/` | `strategy.md`, `status.md`, `decisions.md`, `feedback.md`, `lexicommons-rules.md`, the backend API, the pack format, the test setup |
+| `docs/` | `strategy.md`, `status.md`, `decisions.md`, `feedback.md`, `lexicommons-rules.md`, the backend API, the pack format, the course plan format (`course-format.md`), the test setup |
 
 At the top level: `AGENTS.md` (this rulebook), `CLAUDE.md` (a pointer to it), `README.md` (with credits to Lexicommons), `NOTICE` (licences), `LICENSE` (AGPL-3.0).
 
@@ -114,6 +114,7 @@ At the top level: `AGENTS.md` (this rulebook), `CLAUDE.md` (a pointer to it), `R
 - `python3 tests/e2e/first-run.py` (with `serve` running): a newcomer's first run in a phone-sized browser: only our languages offered, no character drawn, then Home; ends with `all passed`.
 - `python3 tests/e2e/appearance.py`: Settings → Appearance and the theme a new device starts with, in a phone-sized browser (serves `public/` itself); ends with `all passed`. `PLANT=1` must fail.
 - `node scripts/build-library.mjs <out> [--live]`: the courses the app offers (`library/ours.json`: languages and packs) as the `/library/` the server holds, checked as a device checks them; the deploy and `wp-local.sh serve` build it themselves. `--live` refuses a pack still waiting for its native-speaker check.
+- `node scripts/test-course-plan.mjs`: the course plan checks (`public/js/study/course-plan.js`, `docs/course-format.md`), each refusing the plan that breaks it, and the build stopping on a broken plan. `node scripts/test-course-ids.mjs`: no unit id of a course plan is ever lost (reads git's history; GitHub Actions checks out the full history for it).
 - `node scripts/clean-cases.mjs`: after a change to the app's report cleaning (`lx/error-clean.js`, `lx/bug-rules.js`), writes the cases the server's cleaning is checked against.
 
 - **Deploy to staging:** automatic. After a push to main, when every test passed, GitHub Actions (`tests.yml`, job `deploy-staging`) runs `node scripts/deploy-app.mjs app-test` with the secret `APP_TEST_FTP_PASSWORD`: only changed files go up, the service worker last; it ends with `Deployed: …`. The server's rules are `scripts/deploy/app-test.htaccess`; `/api/` goes through `scripts/deploy/app-test-api.php` to the test site's WordPress, where the plugin answers. `node scripts/deploy-app.mjs learn-test` (secret `LEARN_TEST_FTP_PASSWORD`) puts the plugin on the test site.

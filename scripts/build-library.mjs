@@ -5,12 +5,15 @@
 //
 //   node scripts/build-library.mjs <out dir> [--live]   writes the files at their keys and catalogue.json; exit 0 = done
 // --live refuses a pack that still needs its native-speaker check (ours.json needsNativeCheck): those go to staging only.
+// A language's course plan (library/courses/<lang>.json, study/course-plan.js) is checked against its packs and its map's places
+// (library/places/<map>.json); a plan with an error stops the build, so it never reaches a server.
 import { createHash } from "node:crypto";
 import { mkdirSync, readFileSync, writeFileSync, copyFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { catalogueEntry, checkPack, defaultInstalled, packKey, packText, packVersion, withPackEntry } from "../public/js/study/pack-format.js";
 import { checkNotes, notesCatalogueProblems, notesVersion, notesUrl, withNotesEntry, formsCatalogueProblems } from "../public/js/study/pack-notes.js";
+import { checkCourse, checkPlaces } from "../public/js/study/course-plan.js";
 import { checkGrammar, checkGrammarMore, grammarCatalogueProblems, grammarEntry, grammarKey, grammarVersion, keepsEveryId, moreRef, seedGrammar, useGrammar, withGrammarEntry } from "../public/js/lang/grammar.js";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -18,10 +21,11 @@ const sha256 = (bytes) => createHash("sha256").update(bytes).digest("hex");
 
 /**
  * { files: [{ key, path } | { key, text }], catalogue, packs: { id: version } } for the courses `ours` lists (default: library/ours.json).
- * Throws on anything a device would refuse, on a pack or language ours.json names that isn't there, and (live) on a pack that still
+ * Also courses: { lang: plan } for the languages with a course plan (not served yet: the app reads them from phase 1's step 2).
+ * Throws on anything a device would refuse, on a course plan that fails its checks, on a pack or language ours.json names that isn't there, and (live) on a pack that still
  * needs its native-speaker check.
  */
-export async function buildLibrary({ live = false, ours = JSON.parse(readFileSync(join(ROOT, "library/ours.json"), "utf8")) } = {}) {
+export async function buildLibrary({ live = false, ours = JSON.parse(readFileSync(join(ROOT, "library/ours.json"), "utf8")), coursesDir = join(ROOT, "library/courses") } = {}) {
   const seed = JSON.parse(readFileSync(join(ROOT, "library/catalogue-seed.json"), "utf8"));
   const files = [];
   const fromLibrary = (url) => {
@@ -83,10 +87,35 @@ export async function buildLibrary({ live = false, ours = JSON.parse(readFileSyn
     }
   }
 
+  // Each language's course plan, when it has one, against its packs and its map.
+  const courses = {};
+  for (const lang of languages) {
+    let raw;
+    try {
+      raw = JSON.parse(readFileSync(join(coursesDir, `${lang}.json`), "utf8"));
+    } catch (error) {
+      if (error.code === "ENOENT") continue;
+      throw new Error(`library/courses/${lang}.json can't be read: ${error.message}`);
+    }
+    const placesFile = join(ROOT, "library/places", `${raw.map}.json`);
+    let placesRaw;
+    try {
+      placesRaw = JSON.parse(readFileSync(placesFile, "utf8"));
+    } catch {
+      throw new Error(`${lang}'s course plan uses the map ${raw.map}, but library/places/${raw.map}.json isn't there.`);
+    }
+    const checkedPlaces = checkPlaces(placesRaw);
+    if (!checkedPlaces.places) throw new Error(`library/places/${raw.map}.json is refused: ${checkedPlaces.errors.map((e) => `${e.at}: ${e.message}`).join("; ")}`);
+    const packsHere = Object.fromEntries(ours.languages[lang].map((id) => [id, parsed.get(`${id}@${packs[id]}`)]));
+    const { plan, errors } = checkCourse(raw, { places: checkedPlaces.places, packs: packsHere });
+    if (!plan || raw.language !== lang) throw new Error(`${lang}'s course plan is refused: ${errors.slice(0, 5).map((e) => `${e.at}: ${e.message}`).join("; ") || `it is for ${raw.language}`}`);
+    courses[lang] = plan;
+  }
+
   const problems = [...grammarCatalogueProblems(catalogue), ...notesCatalogueProblems(catalogue), ...formsCatalogueProblems(catalogue)];
   if (problems.length) throw new Error(`The catalog isn't valid:\n  ${problems.join("\n  ")}`);
   files.push({ key: "catalogue.json", text: JSON.stringify(catalogue) });
-  return { files: [...new Map(files.map((file) => [file.key, file])).values()], catalogue, packs };
+  return { files: [...new Map(files.map((file) => [file.key, file])).values()], catalogue, packs, courses };
 }
 
 /** Writes the library into `out`, each file at its key. */

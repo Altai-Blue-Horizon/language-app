@@ -2,6 +2,10 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 10 Dec 2026 – A course plan per language, apart from the packs
+
+The Learn map's data is one plan file per language (`library/courses/<lang>.json`) listing each unit's fixed id, title, place, needs, optional flag and its lessons in the packs; places are a separate list per map (`library/places/<map>.json`, names and coordinates). The checks (`public/js/study/course-plan.js`) run in the build, so a broken plan never reaches a server; unit ids are checked against git's whole history. Reason (Rafael chose this over putting the network inside the packs): a course spans several packs, reshaping it means editing one short file, links between packs are easy to check, and the content packs stay untouched. Rejected: needs and places inside each pack's units.
+
 ## 10 Dec 2026 – Three tabs: Practice, Learn, Me
 
 Repeat is renamed Practice. The app has three tabs: Practice (home, always opened first; when nothing is due its top card leads to Learn), Learn (the map only) and Me (words, statistics, "My grammar"); Explore returns once it has real content, and "Add your own pack" moves to Settings → Courses. Reason: a clear split between keeping and adding, one big button where the app opens, the map kept for momentum (Rafael did not want reference material on it), and no thin tab in phase 1. Rafael asked to try it and change it quickly if needed: the tab list lives in one place in the code.

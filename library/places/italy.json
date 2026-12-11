@@ -1,0 +1,27 @@
+{
+  "format": "abh-places",
+  "version": 1,
+  "map": "italy",
+  "about": "Places on the Italian course's map: names as Italian writes them, coordinates of the town centre in degrees (approximate, enough for a dot on the map).",
+  "places": {
+    "roma": { "name": "Roma", "lat": 41.90, "lon": 12.50 },
+    "milano": { "name": "Milano", "lat": 45.46, "lon": 9.19 },
+    "torino": { "name": "Torino", "lat": 45.07, "lon": 7.69 },
+    "genova": { "name": "Genova", "lat": 44.41, "lon": 8.93 },
+    "venezia": { "name": "Venezia", "lat": 45.44, "lon": 12.32 },
+    "verona": { "name": "Verona", "lat": 45.44, "lon": 10.99 },
+    "trieste": { "name": "Trieste", "lat": 45.65, "lon": 13.78 },
+    "bologna": { "name": "Bologna", "lat": 44.49, "lon": 11.34 },
+    "firenze": { "name": "Firenze", "lat": 43.77, "lon": 11.26 },
+    "pisa": { "name": "Pisa", "lat": 43.72, "lon": 10.40 },
+    "siena": { "name": "Siena", "lat": 43.32, "lon": 11.33 },
+    "perugia": { "name": "Perugia", "lat": 43.11, "lon": 12.39 },
+    "napoli": { "name": "Napoli", "lat": 40.85, "lon": 14.27 },
+    "bari": { "name": "Bari", "lat": 41.12, "lon": 16.87 },
+    "palermo": { "name": "Palermo", "lat": 38.12, "lon": 13.36 },
+    "catania": { "name": "Catania", "lat": 37.50, "lon": 15.09 },
+    "cagliari": { "name": "Cagliari", "lat": 39.22, "lon": 9.12 },
+    "lugano": { "name": "Lugano", "lat": 46.00, "lon": 8.95 },
+    "bellinzona": { "name": "Bellinzona", "lat": 46.19, "lon": 9.02 }
+  }
+}
