@@ -70,7 +70,7 @@ export const modelStamp = () =>
 // review, graded by the pool's share right: POOL_GOOD or more good (Hard when it's one or two answers that were all Hard, a pick that may be
 // a guess; three right of different sentences aren't), POOL_HARD or more hard, else again. A run of misses meanwhile (SLIP_MISSES of its
 // last SLIP_RUN answers: at 85% right that's chance about once in 40 days of 17 answers, at half right within a few) counts a miss at once,
-// so an idea you've stopped getting comes back without waiting. The day an idea is first answered (a UTC day, as lapses are counted) is
+// so an idea you've stopped getting comes back without waiting. The day an idea is first answered (the learner's day, dayNumber, as lapses are counted) is
 // its learning: every answer counts, as any unit's do, so a new idea missed 3 times of 7 in its lesson is weak and due tomorrow. A pool of
 // one answer is that answer's grade, so an idea answered only when it's due is scheduled as any unit is. Due here is at FSRS's own target
 // (0.9), whatever recall Settings → Remembering asks for.
@@ -83,7 +83,7 @@ export const SLIP_RUN = 10;
 export const SLIP_MISSES = 6;
 // An idea is never Strong or Solid on a handful of answers (7 Nov 2026). Answered only when it's due, a pool of one answer is that answer's
 // grade, so two right answers two days apart gave an idea 11 days' stability: Strong on two answers, Solid on three. So an idea's level stays
-// at Getting there (2) until it has IDEA_FIRM.answers graded answers on IDEA_FIRM.days different days (UTC days, as lapses are counted).
+// at Getting there (2) until it has IDEA_FIRM.answers graded answers on IDEA_FIRM.days different days (the learner's days, dayNumber, as lapses are counted).
 // Only its level waits: when it's due, and whether it's known, are FSRS's as before.
 export const IDEA_FIRM = { answers: 15, days: 5 };
 
@@ -93,17 +93,26 @@ const poolGrade = ({ n, right, hard }) => {
   return rate >= POOL_HARD ? "hard" : "again";
 };
 
-// One review that moves the card: grade is what it counts as, answer the grade of the answer that brought it.
-function counted(kind, memory, at, grade, answer) {
+/**
+ * The learner's day an answer belongs to, as a whole number: its own day (the row's day, "YYYY-MM-DD": the day where it was answered,
+ * turning at 4 am, as the streak counts days; Rafael, 10 Dec 2026), or, for an answer recorded before rows kept one, its UTC day. Either way
+ * it's fixed in the evidence, so replaying it in another time zone counts the same days. A day key's number is its date at UTC midnight.
+ */
+export function dayNumber(at, day) {
+  if (typeof day === "string" && /^\d{4}-\d{2}-\d{2}$/.test(day)) return Math.floor(Date.UTC(+day.slice(0, 4), +day.slice(5, 7) - 1, +day.slice(8, 10)) / DAY);
+  return Math.floor(at / DAY);
+}
+
+// One review that moves the card: grade is what it counts as, answer the grade of the answer that brought it; day its dayNumber.
+function counted(kind, memory, at, grade, answer, day) {
   const when = new Date(at);
   const card = engine(kind).next(memory?.card ?? createEmptyCard(when), when, RATING[grade]).card;
-  // A lapse: a miss after it had been recalled at least once; one a day at most, as Anki counts them.
-  // Use UTC days so replaying the same evidence in another time zone keeps the same lapse count.
-  const day = Math.floor(at / DAY);
+  // A lapse: a miss after it had been recalled at least once; one a day at most, as Anki counts them (the learner's day, dayNumber).
   const lapsed = grade === "again" && Boolean(memory?.recalled) && day !== memory.lastLapse;
   return {
     card,
     firstAt: memory?.firstAt ?? at,
+    firstDay: memory?.firstDay ?? day,
     lastAt: at,
     lastGrade: answer,
     recalled: Boolean(memory?.recalled) || answer !== "again",
@@ -118,9 +127,10 @@ function counted(kind, memory, at, grade, answer) {
 }
 
 // One answer on a strength's memory: { memory, counted } (counted: the grade the card moved by, or null while an idea's pool holds it).
-function step(kind, memory, at, grade) {
-  const learning = !memory || Math.floor(at / DAY) === Math.floor(memory.firstAt / DAY);
-  if (learning || !POOLED_KINDS.includes(kind)) return { memory: counted(kind, memory, at, grade, grade), counted: grade };
+// day: the answer's dayNumber.
+function step(kind, memory, at, grade, day = dayNumber(at)) {
+  const learning = !memory || day === (memory.firstDay ?? dayNumber(memory.firstAt));
+  if (learning || !POOLED_KINDS.includes(kind)) return { memory: counted(kind, memory, at, grade, grade, day), counted: grade };
   const right = grade !== "again";
   const before = memory.pool ?? { n: 0, right: 0, hard: 0, run: [] };
   const pool = { n: before.n + 1, right: before.right + (right ? 1 : 0), hard: before.hard + (grade === "hard" ? 1 : 0), run: [...before.run, right].slice(-SLIP_RUN) };
@@ -128,9 +138,8 @@ function step(kind, memory, at, grade) {
   const due = at >= +memory.card.last_review + engine(kind).next_interval(memory.card.stability, 0) * DAY;
   if (slipping || due) {
     const as = slipping ? "again" : poolGrade(pool);
-    return { memory: counted(kind, memory, at, as, grade), counted: as };
+    return { memory: counted(kind, memory, at, as, grade, day), counted: as };
   }
-  const day = Math.floor(at / DAY);
   const days = memory.days + (memory.lastDay === day ? 0 : 1);
   return { memory: { ...memory, lastAt: at, lastGrade: grade, recalled: memory.recalled || right, reviews: memory.reviews + 1, days, lastDay: day, pool }, counted: null };
 }
@@ -139,7 +148,7 @@ function step(kind, memory, at, grade) {
  * One answer on a strength's memory (none yet: its first), by the rules replay() uses: the memory after it. The sample learner
  * (study/sample-learner.js) studies by it, so what it's asked and gets right is what this scheduler would have asked.
  */
-export const nextMemory = (kind, memory, at, grade) => step(kind, memory, at, grade).memory;
+export const nextMemory = (kind, memory, at, grade, day) => step(kind, memory, at, grade, dayNumber(at, day)).memory;
 
 /** Predicted recall (0–1) of a memory at a moment (ms): FSRS's forgetting curve over the time since its last review. */
 export function recallAt(kind, card, at) {
@@ -203,11 +212,11 @@ export function seededMemory(kind, at, stability, memory = null) {
 export const seedTakes = (memory, stability) => !memory || (memory.lastGrade !== "again" && memory.card.stability < stability);
 
 /**
- * One unit's memory, replayed from its reviews: [{ at, skill, grade, spoken }] in any order (skill read · hear · say,
+ * One unit's memory, replayed from its reviews: [{ at, skill, grade, spoken, day? }] in any order (day: the row's own day, dayNumber) (skill read · hear · say,
  * grade again · hard · good; or "placed" with its stability: a placement's seed, applied where seedTakes says, never counted as a
  * review). Returns { kind, strengths, reviews }: strengths has a memory for each strength that has
- * been tested, { card, firstAt, lastAt, lastGrade, recalled, lapseDays, reviews, days, lastDay, pool } (days: how
- * many different UTC days it was answered on, the last of them lastDay); reviews is every review applied, in order, with p
+ * been tested, { card, firstAt, firstDay, lastAt, lastGrade, recalled, lapseDays, reviews, days, lastDay, pool } (days: how
+ * many different days (dayNumber) it was answered on, the last of them lastDay); reviews is every review applied, in order, with p
  * (the predicted recall just before it, null for the first), carried (it came from another strength's answer) and counted (the grade the
  * card moved by: an idea's answer held in its pool has null).
  * after(at, strengths): called after each moment's answers are applied, with the strengths as they stand then (each a new object when it
@@ -223,6 +232,7 @@ export function replay(unit, reviews, { after = null } = {}) {
     // One moment's answers: the worst grade per strength, and whether saying it was spoken.
     const direct = {};
     let spoken = false;
+    const day = dayNumber(at, sorted[i].day);
     for (; i < sorted.length && sorted[i].at === at; i++) {
       const { skill, grade } = sorted[i];
       // A placement's seed: the strength as placed, where nothing was answered before it (an answer is truer than a placement).
@@ -240,7 +250,7 @@ export function replay(unit, reviews, { after = null } = {}) {
     for (const [skill, grade, isCarried] of [...Object.entries(direct).map(([s, g]) => [s, g, false]), ...Object.entries(carried).map(([s, g]) => [s, g, true])]) {
       const memory = strengths[skill];
       const p = memory ? recallAt(kind, memory.card, at) : null;
-      const next = step(kind, memory, at, grade);
+      const next = step(kind, memory, at, grade, day);
       strengths[skill] = next.memory;
       applied.push({ at, skill, grade, p, carried: isCarried, counted: next.counted });
     }

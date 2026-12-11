@@ -292,6 +292,9 @@ await test("leech: missed on 8 different days after it was recalled", () => {
   eq(unitState("w:not-leech", { now: T0 + DAY }).strengths.read.lapses, 0, "misses before it was ever recalled");
 });
 
+// Days are the learner's own, turning at 4 am where they answered (rows keep their day: Rafael, 10 Dec 2026): two misses two minutes apart
+// across midnight are one day's slip wherever they're answered, and the count is the same in any time zone. (Under UTC days they were
+// two; this test asked for 8 lapses from these 4 pairs until then.)
 await test("leech: replaying the same evidence in another time zone keeps lapses and leech status", async () => {
   const evidence = [row("w:leech-zone", T0)];
   for (let i = 0; i < 4; i++) {
@@ -312,7 +315,7 @@ await test("leech: replaying the same evidence in another time zone keeps lapses
     if (zone === undefined) delete process.env.TZ;
     else process.env.TZ = zone;
   }
-  eq(states, [[8, true], [8, true]], "UTC and New York");
+  eq(states, [[4, false], [4, false]], "UTC and New York: misses minutes apart over midnight are one day's");
 });
 
 await test("languages: the same id in two languages is two units; a row without one is Dutch", () => {

@@ -161,7 +161,7 @@ export function sampleLearner(presetId, course, { now = Date.now() } = {}) {
   const review = (unit, skill, at, grade) => {
     const m = stateOf(unit);
     const kind = kindOf(unit);
-    m.memories[skill] = nextMemory(kind, m.memories[skill] ?? null, at, grade);
+    m.memories[skill] = nextMemory(kind, m.memories[skill] ?? null, at, grade, dayKey(at));
     m.cards[skill] = m.memories[skill].card;
     m.due[skill] = strengthAt(kind, m.memories[skill], at).dueAt;
   };
@@ -191,7 +191,7 @@ export function sampleLearner(presetId, course, { now = Date.now() } = {}) {
   let clock = 0;
   const rows = (at, list) => {
     const start = rng.hex(12);
-    list.forEach((row, i) => evidence.push({ at, v: 2, help: "none", lang, ...row, uid: `${start}${i.toString(16).padStart(4, "0")}` }));
+    list.forEach((row, i) => evidence.push({ at, v: 2, help: "none", lang, ...row, uid: `${start}${i.toString(16).padStart(4, "0")}`, day: dayKey(at) }));
   };
   const finished = (kind, id, at) => {
     const key = `${kind}:${id}`;
