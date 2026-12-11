@@ -80,6 +80,28 @@ function climb(unit, answers, skill = "say") {
   check("a strength's state has its tier", state.tier === tierOfMemory("w", memory) && typeof state.level === "number", JSON.stringify({ tier: state.tier, level: state.level }));
 }
 
+// The learner's day (Rafael, 10 Dec 2026): a Bogotá evening session that runs past 7 pm (midnight UTC) is one day, as an afternoon one is.
+{
+  const session = (h, m) => [0, 20, 40].map((k, i) => ({ at: Date.UTC(2026, 0, 5, h, m) + k * 60_000, skill: "say", grade: i === 1 ? "again" : "good", day: "2026-01-05" }));
+  const later = (day) => ({ at: Date.UTC(2026, 0, 9, 15), skill: "say", grade: "good", day });
+  const evening = replay("w:sera", [...session(23, 40), later("2026-01-09")]).strengths.say;
+  const afternoon = replay("w:sera", [...session(14, 0), later("2026-01-09")]).strengths.say;
+  check("a session across midnight UTC counts as one learner's day, as an afternoon's does", Math.abs(evening.card.stability - afternoon.card.stability) < 1e-9 && evening.days === afternoon.days, `${evening.card.stability} vs ${afternoon.card.stability}; days ${evening.days} vs ${afternoon.days}`);
+  const old = replay("w:sera", [{ at: Date.UTC(2026, 0, 5, 14), skill: "say", grade: "good" }, { at: Date.UTC(2026, 0, 6, 14), skill: "say", grade: "good" }]).strengths.say;
+  check("an answer from before days were kept counts by its UTC day", old.days === 2, String(old.days));
+}
+
+{
+  // A placement counts by its UTC day; a Bogotá evening answer an hour later belongs to the day before: still a sound review.
+  let thrown = "";
+  try {
+    replay("w:posto", [{ at: Date.UTC(2026, 0, 6, 2), skill: "read", grade: "placed", stability: 10 }, { at: Date.UTC(2026, 0, 6, 3), skill: "read", grade: "good", day: "2026-01-05" }]);
+  } catch (error) {
+    thrown = error.message;
+  }
+  check("an answer whose day is before its card's (a placement's UTC day) counts as the same day", !thrown, thrown);
+}
+
 // The same answers give the same tiers in Bogotá, Ulgii (Khovd time) and Zurich.
 if (!process.env.TIERS_CHILD) {
   const here = fileURLToPath(import.meta.url);

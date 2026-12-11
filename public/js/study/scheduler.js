@@ -106,13 +106,21 @@ export function dayNumber(at, day) {
 // One review that moves the card: grade is what it counts as, answer the grade of the answer that brought it; day its dayNumber.
 function counted(kind, memory, at, grade, answer, day) {
   const when = new Date(at);
-  const card = engine(kind).next(memory?.card ?? createEmptyCard(when), when, RATING[grade]).card;
+  // FSRS counts the days between reviews by UTC calendar dates (ts-fsrs dateDiffInDays), which would split a Bogotá evening at 7 pm. It's
+  // handed each review at noon UTC of its learner's day (dayNumber), so its "same day" and "days since" are the learner's; the card
+  // keeps the real moment, and its day in cardDay for the next review.
+  const noon = (n) => new Date(n * DAY + DAY / 2);
+  // (A day before the card's own can happen where an older row's UTC day, or a placement's, meets a learner's day key: as the same day.)
+  const before = memory?.card ? { ...memory.card, last_review: noon(Math.min(day, memory.cardDay ?? dayNumber(+memory.card.last_review))) } : createEmptyCard(noon(day));
+  const next = engine(kind).next(before, noon(day), RATING[grade]).card;
+  const card = { ...next, last_review: when, due: new Date(at + next.scheduled_days * DAY) };
   // A lapse: a miss after it had been recalled at least once; one a day at most, as Anki counts them (the learner's day, dayNumber).
   const lapsed = grade === "again" && Boolean(memory?.recalled) && day !== memory.lastLapse;
   return {
     card,
     firstAt: memory?.firstAt ?? at,
     firstDay: memory?.firstDay ?? day,
+    cardDay: day,
     lastAt: at,
     lastGrade: answer,
     recalled: Boolean(memory?.recalled) || answer !== "again",
@@ -201,8 +209,8 @@ export function seededMemory(kind, at, stability, memory = null) {
   const first = memory?.card ?? engine(kind).next(createEmptyCard(when), when, Rating.Good).card;
   const card = { ...first, stability, scheduled_days: Math.round(stability), due: new Date(at + Math.round(stability) * DAY), last_review: when };
   // Over answers before it (the placement's own right ones, a lesson's): their counts stay; it's known from the placement on.
-  if (memory) return { ...memory, card, lastAt: at, placed: at };
-  return { card, firstAt: at, lastAt: at, lastGrade: "placed", recalled: true, lapseDays: 0, reviews: 0, days: 0, lastDay: Math.floor(at / DAY), placed: at };
+  if (memory) return { ...memory, card, cardDay: dayNumber(at), lastAt: at, placed: at };
+  return { card, firstAt: at, lastAt: at, lastGrade: "placed", recalled: true, lapseDays: 0, reviews: 0, days: 0, lastDay: dayNumber(at), cardDay: dayNumber(at), placed: at };
 }
 
 /**
