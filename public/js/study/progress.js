@@ -35,7 +35,7 @@
 import { KINDS, KNOWN_AT, SKILLS, calibration as calibrate, kindOf, knownUntil, levelOfMemory, recallAt, replay, strengthAt } from "./scheduler.js";
 import { getStudySettings, onStudySettingsChange } from "./settings.js";
 import { CHARACTERS, onScriptChange, scriptOf } from "./script.js";
-import { learning } from "./learning.js";
+import { chosenHere, learning, setLearning } from "./learning.js";
 import { canonical, hashText, registerSync } from "../sync.js";
 import { SAMPLE_DB_SUFFIX, sampleDb, sampleOn } from "./sample-mode.js";
 
@@ -267,6 +267,7 @@ export async function loadProgress() {
   // are up: refreshClears.)
   const { before } = cutoffOf(clears.values());
   if (cache.some((row) => row.at < before) || [...kept.values()].some((e) => e.row.at >= before)) commit({ settle: true });
+  followAccount();
   return cache.length;
 }
 
@@ -1234,7 +1235,24 @@ async function applyNewer(newer) {
     }
   }
   if (put.length) await commit({ put });
+  followAccount();
   return refused;
+}
+
+/**
+ * A device that hasn't a language of its own learns what the account learned last (10 Dec 2026: a second device signed in to an account that
+ * learns Italian started on the default, Dutch, which our course list doesn't offer, and listed it among your languages). Once it has one,
+ * picked here or taken so, this never changes it.
+ */
+export function followAccount() {
+  if (chosenHere() || !cache.length) return false;
+  const lang = cache[cache.length - 1].lang;
+  if (typeof lang !== "string" || lang === learning()) return false;
+  try {
+    return setLearning(lang);
+  } catch {
+    return false; // a language this copy of the app doesn't know
+  }
 }
 
 registerSync({

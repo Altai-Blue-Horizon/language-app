@@ -2,6 +2,14 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 10 Dec 2026 – A new device follows the account's language
+
+The language you're learning is a setting of each device (Lexicommons' design, `study/learning.js`), with Dutch as the default until you
+pick. On Rafael's second device, signed in to an account learning Italian, the app started in Dutch (which our course list doesn't offer)
+and listed it among his languages. Now a device that hasn't a language of its own takes the one the account learned last, as soon as the
+account's progress is there (`study/progress.js followAccount`, on loading and after a sync); once a device has one, picked or taken so,
+nothing changes it. Each device still keeps its own choice after that. Test: `scripts/test-follow-account.mjs`.
+
 ## 10 Dec 2026 – Our course list: Italian and Kazakh's starter (Rafael)
 
 The app's `/library/` (the catalog that decides which languages the picker offers, and the packs, grammar and notes it names) is built

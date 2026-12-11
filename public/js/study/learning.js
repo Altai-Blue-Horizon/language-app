@@ -24,6 +24,16 @@ function read() {
 
 let current = read();
 
+/** Whether this device has a language of its own (picked here, or taken from the account: progress.js followAccount); false while it's
+ * still on the default, Dutch, which our course list doesn't even offer. */
+export function chosenHere() {
+  try {
+    return valid(JSON.parse(localStorage.getItem(KEY) ?? "null"));
+  } catch {
+    return false;
+  }
+}
+
 /** The language you're learning ("nl"). */
 export const learning = () => current.lang;
 
