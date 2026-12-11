@@ -2,6 +2,10 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 10 Dec 2026 – Tiers look like metals and gems
+
+The 8 tiers are Bronze, Silver, Gold, Platinum, Sapphire, Emerald, Ruby, Diamond, drawn as numbered badges (one more corner per tier, sparkles from tier 5). Reason (Rafael): collecting rarer materials motivates more than a plain colour scale, the order is known to everyone (Duolingo's leagues use metals and gems), the materials bring their own colours so tiers don't depend on the corporate design being redone, and number plus shape keep tiers readable without colour. Rejected: one blue ramp, growth and mountain metaphors, MMO rarity words (their order must be learned; "Legendary" is planned for unit levels), Kazakh jewellery materials (order unclear to outsiders; could return as a per-course family). The drawing style with a separate object per tier was shown and set aside for the numbered badges.
+
 ## 10 Dec 2026 – Tier boundaries about ×3 apart
 
 The 8 tiers are FSRS stability ranges: under 1 day, 1–3 days, 3–7 days, 1–3 weeks, 3–8 weeks, 2–6 months, 6–12 months, over a year. Reason (Rafael asked for steps backed by science): stability is FSRS's measure (days until recall drops to 90%); memory grows multiplicatively with each successful review, so tiers about ×3 apart mean roughly one review per tier; the top at a year fits Bahrick's long-term retention studies (school Spanish declined for 3–6 years, then held for decades; word pairs revisited 30 days apart lasted 8 years); 3 weeks sits at Anki's "mature" line, a convention rather than a finding. The cut points are a design choice on these anchors, to be checked with anonymous measuring. Rejected: steps by feel (1–2 weeks, 2–4 weeks…), doubling (tier 8 after two months).
