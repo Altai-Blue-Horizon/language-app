@@ -28,7 +28,7 @@ Every Claude session reads this file fully before touching the code.
 - **Hosting:** the ABH hosting (iTools, WordPress). The app has its own address on it (live: `app.altai-blue-horizon.org`; staging: `app-test.altai-blue-horizon.org`, which talks to the test site's WordPress, `new.altai-blue-horizon.org`), served from its own folder (Rafael, 7 Dec 2026: the app keeps its addresses as they are, apart from the website); backend = the WordPress plugin `abh-learn`; deploy = GitHub Actions → FTPS.
 - **Repository:** public, in the ABH GitHub organisation (`altai-blue-horizon/language-app`). The ABH website repository stays separate and private.
 - **Languages:** Italian (test language), then Kazakh; interface in English at launch.
-- **Current phase: 0 (Foundation).** Goal: the stripped app runs at its own address on the ABH hosting; a test account logs in, learns and syncs between two devices. Nothing from a later phase is started early.
+- **Current phase: 1 (Core), being planned.** Phase 0 (Foundation) was done on 10 Dec 2026: the app runs as Blue Horizon at app-test.altai-blue-horizon.org, and Rafael's test account signed in, learned Italian and synced between his phone and his computer. Phase 1's steps are agreed with Rafael before any is built (`docs/status.md`). Nothing from a later phase is started early.
 
 ## Working with Rafael
 
