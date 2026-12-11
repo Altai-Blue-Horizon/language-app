@@ -53,7 +53,7 @@ shrinks (content credits, the drop until 5.5.2, the front and demo pages until R
 **Phase 0 done (10 Dec 2026):** Rafael signed in to test1 (a Learner on the test site) on his phone and his computer, did an Italian lesson on
 each, and each device showed both. Found on the way and fixed: test1 had WordPress's default role (Subscriber), and a second device started
 in Dutch (`docs/feedback.md`). Next: the phase 1 plan, as small steps agreed with Rafael, starting with the strategy's open questions.
-Rafael's real account: Raffitaffi on app-test, from 10 Dec 2026 (`docs/decisions.md`); to move to the live app when it goes up. He starts learning on it only with our own Italian course (phase 2), not Lexicommons' sets; the phases keep their order (Rafael, 10 Dec 2026).
+Rafael's real account: Raffitaffi on app-test, from 10 Dec 2026 (`docs/decisions.md`); to move to the live app when it goes up. He starts learning on it with our own Italian course, not Lexicommons' sets: the first Italian A1 units are written alongside phase 1 (the strategy's one exception, Rafael, 10 Dec 2026), and he starts once the first unit is on staging.
 Open: Rafael deletes the branch `plant-quiet-browser` and the empty repository `APP_TEST_FTP_PASSWORD` (Claude can't delete on GitHub).
 
 ## Open

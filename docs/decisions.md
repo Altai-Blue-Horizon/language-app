@@ -2,6 +2,10 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 10 Dec 2026 – First Italian units written alongside phase 1
+
+The content of the first Italian A1 units (words and sentences, unit by unit) is written while phase 1 is built; phase 2's tools and new exercises still wait for phase 1. Reason: phase 1 is only done after two weeks of daily use, which tells more with our own course than with Lexicommons' sets, and Rafael can start learning on his own account sooner. Conditions: every item keeps a fixed ID from the start, so his answers stay attached to it; if phase 1 changes the pack format, the packs are converted by a tested script, never rewritten by hand; each unit is approved by Rafael before it goes to staging. Written into the strategy's phase rule as its one exception.
+
 ## 10 Dec 2026 – Rafael's real account lives on staging, then moves to live
 
 Rafael wants to learn Italian (and later Kazakh) while he builds and tests the app, without losing progress or repeating lessons. His real

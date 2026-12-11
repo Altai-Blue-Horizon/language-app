@@ -218,7 +218,7 @@ A few anonymous numbers guide course revision and what to build next.
 
 ## Phases
 
-Each phase ends with a usable, tested app; nothing from a later phase is started early.
+Each phase ends with a usable, tested app; nothing from a later phase is started early. One exception (Rafael, 10 Dec 2026): the content of the first Italian A1 units is written alongside phase 1, so that the phase 1 test runs on our own course; phase 2's tools and new exercises (editor, import, building forms, transform, find the mistake) still wait for phase 1.
 
 | Phase | Goal | Contains | Done when |
 | --- | --- | --- | --- |
