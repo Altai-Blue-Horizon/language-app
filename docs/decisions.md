@@ -2,6 +2,10 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 10 Dec 2026 – Tier boundaries about ×3 apart
+
+The 8 tiers are FSRS stability ranges: under 1 day, 1–3 days, 3–7 days, 1–3 weeks, 3–8 weeks, 2–6 months, 6–12 months, over a year. Reason (Rafael asked for steps backed by science): stability is FSRS's measure (days until recall drops to 90%); memory grows multiplicatively with each successful review, so tiers about ×3 apart mean roughly one review per tier; the top at a year fits Bahrick's long-term retention studies (school Spanish declined for 3–6 years, then held for decades; word pairs revisited 30 days apart lasted 8 years); 3 weeks sits at Anki's "mature" line, a convention rather than a finding. The cut points are a design choice on these anchors, to be checked with anonymous measuring. Rejected: steps by feel (1–2 weeks, 2–4 weeks…), doubling (tier 8 after two months).
+
 ## 10 Dec 2026 – Italian is our own course only
 
 Italian offers only our course (`packs/it-a1.json`, unit 1 "Ciao!" on the course plan `library/courses/it.json`); Lexicommons' Italian packs (starter-it, path-it) stay in `packs/` but are not offered. Rafael chose this over our unit followed by Lexicommons' lessons: he learns on his own account from our content only. it-a1 is listed as needing a native-speaker check, so it reaches staging but not live. Learners' answers on the old packs are kept (evidence is never deleted), just not shown. Seen on the way: with three lessons Italian is no longer a "full course" in the app's eyes, so a newcomer isn't asked "Do you know some already?" (there is nothing to place them on yet).

@@ -118,7 +118,7 @@ The full Lexicommons set (18 games) plus new exercise families. Each exercise ha
 Timing is adaptive (FSRS), shown as tiers. Every item has three memories, reading, hearing and saying (typing counts as saying), whatever mode reviews it. The planner picks the exercise for the weakest skill that is due. The tier shown is the lowest of the skills the learner trains.
 
 - **FSRS** tracks per item: stability (how long it would be remembered now), difficulty (how hard it is for this learner) and recall chance. An item is due when its recall chance falls to the target, 90%.
-- **Tiers** are stability ranges: tier 1 = under a day, up to tier 8 = over a year (exact boundaries to define).
+- **Tiers** are stability ranges: FSRS stability, the days until recall drops to 90%. Boundaries (Rafael, 10 Dec 2026), growing about ×3 per tier so each tier is roughly one more successful review: 1 under 1 day, 2 1–3 days, 3 3–7 days, 4 1–3 weeks, 5 3–8 weeks, 6 2–6 months, 7 6–12 months, 8 over a year. Checked with real data from anonymous measuring (do learners move up about one tier per review?) and adjusted if not.
 - **Answer rules in a real review:**
   - Typing or speaking from memory: full credit, can lift an item to any tier.
   - Recognition (choices, matching, listening): feeds reading or hearing only, so the saying memory, and with it the tier, stays low until the item is produced.
@@ -266,7 +266,8 @@ Italian comes first as the test language: problems in the core show up faster in
 ## Open questions
 
 - [ ] The end of a lesson: separate screen, path with panel, or path only. To be decided with mockups.
-- [ ] Exact tier boundaries and tier colours.
+- [x] Exact tier boundaries (Rafael, 10 Dec 2026: about ×3 per tier, see Practice and timing).
+- [ ] Tier colours (and the symbol beside each).
 - [ ] How the tier system is explained in the app.
 - [x] A better name for Repeat: **Practice** (Rafael, 10 Dec 2026).
 - [ ] The Learn map: one map per level (A1, A2 …) or one map for all; how the placement test works on a network. To be decided with mockups.
