@@ -77,32 +77,39 @@
    "chunks": [
     "ciao"
    ],
-   "text": "Ciao!",
-   "means": "Hi!",
+   "text": "Ciao, Marco!",
+   "means": "Hi, Marco!",
    "words": [
     [
-     "Ciao"
+     "Ciao,"
+    ],
+    [
+     "Marco"
     ]
    ],
    "punct": "!",
    "literal": [
     [
-     "Hi"
+     "Hi,"
+    ],
+    [
+     "Marco"
     ]
    ],
    "english": [
-    0
+    0,
+    1
    ],
    "moved": [],
    "wrong": [
-    "Chao!"
+    "Chao, Marco!"
    ],
    "gap": {
     "index": 0,
     "options": [
-     "Ciao",
-     "Grazie",
-     "Arrivederci"
+     "Ciao,",
+     "Grazie,",
+     "Arrivederci,"
     ]
    }
   },
@@ -113,32 +120,39 @@
    "chunks": [
     "buongiorno"
    ],
-   "text": "Buongiorno!",
-   "means": "Good morning!",
+   "text": "Buongiorno, Giulia!",
+   "means": "Good morning, Giulia!",
    "words": [
     [
-     "Buongiorno"
+     "Buongiorno,"
+    ],
+    [
+     "Giulia"
     ]
    ],
    "punct": "!",
    "literal": [
     [
-     "Good morning"
+     "Good morning,"
+    ],
+    [
+     "Giulia"
     ]
    ],
    "english": [
-    0
+    0,
+    1
    ],
    "moved": [],
    "wrong": [
-    "Buongiorna!"
+    "Buongiorna, Giulia!"
    ],
    "gap": {
     "index": 0,
     "options": [
-     "Buongiorno",
-     "Buonasera",
-     "Ciao"
+     "Buongiorno,",
+     "Buonasera,",
+     "Ciao,"
     ]
    }
   },
@@ -149,32 +163,39 @@
    "chunks": [
     "buonasera"
    ],
-   "text": "Buonasera!",
-   "means": "Good evening!",
+   "text": "Buonasera, Marco!",
+   "means": "Good evening, Marco!",
    "words": [
     [
-     "Buonasera"
+     "Buonasera,"
+    ],
+    [
+     "Marco"
     ]
    ],
    "punct": "!",
    "literal": [
     [
-     "Good evening"
+     "Good evening,"
+    ],
+    [
+     "Marco"
     ]
    ],
    "english": [
-    0
+    0,
+    1
    ],
    "moved": [],
    "wrong": [
-    "Buonasero!"
+    "Buonasero, Marco!"
    ],
    "gap": {
     "index": 0,
     "options": [
-     "Buonasera",
-     "Buongiorno",
-     "Grazie"
+     "Buonasera,",
+     "Buongiorno,",
+     "Grazie,"
     ]
    }
   },
@@ -185,32 +206,39 @@
    "chunks": [
     "arrivederci"
    ],
-   "text": "Arrivederci!",
-   "means": "Goodbye!",
+   "text": "Arrivederci, Giulia!",
+   "means": "Goodbye, Giulia!",
    "words": [
     [
-     "Arrivederci"
+     "Arrivederci,"
+    ],
+    [
+     "Giulia"
     ]
    ],
    "punct": "!",
    "literal": [
     [
-     "Goodbye"
+     "Goodbye,"
+    ],
+    [
+     "Giulia"
     ]
    ],
    "english": [
-    0
+    0,
+    1
    ],
    "moved": [],
    "wrong": [
-    "Arrividerci!"
+    "Arrividerci, Giulia!"
    ],
    "gap": {
     "index": 0,
     "options": [
-     "Arrivederci",
-     "Ciao",
-     "Buonasera"
+     "Arrivederci,",
+     "Ciao,",
+     "Buonasera,"
     ]
    }
   },
@@ -1070,32 +1098,39 @@
    "chunks": [
     "prego"
    ],
-   "text": "Prego!",
-   "means": "You're welcome!",
+   "text": "Prego, Giulia!",
+   "means": "You're welcome, Giulia!",
    "words": [
     [
-     "Prego"
+     "Prego,"
+    ],
+    [
+     "Giulia"
     ]
    ],
    "punct": "!",
    "literal": [
     [
-     "You're welcome"
+     "You're welcome,"
+    ],
+    [
+     "Giulia"
     ]
    ],
    "english": [
-    0
+    0,
+    1
    ],
    "moved": [],
    "wrong": [
-    "Prega!"
+    "Prega, Giulia!"
    ],
    "gap": {
     "index": 0,
     "options": [
-     "Prego",
-     "Grazie",
-     "Piacere"
+     "Prego,",
+     "Grazie,",
+     "Piacere,"
     ]
    }
   },
@@ -1149,12 +1184,6 @@
      "Prego,"
     ]
    }
-  }
- ],
- "units": [
-  {
-   "id": "ciao",
-   "title": "Ciao!"
   }
  ],
  "lessons": [
@@ -1264,6 +1293,12 @@
     "come-7",
     "come-8"
    ]
+  }
+ ],
+ "units": [
+  {
+   "id": "ciao",
+   "title": "Ciao!"
   }
  ]
 }

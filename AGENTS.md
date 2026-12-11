@@ -139,5 +139,6 @@ Each entry: date, what happened, the rule it led to. Newest first.
 
 | Date | What happened | Rule |
 | --- | --- | --- |
+| 10 Dec 2026 | Italian unit 1 was pushed after only the course tests ran; four other tests (pack covers, sentences of one word, sentences shared with Lexicommons' packs, a build test using the old Italian list) failed in GitHub Actions and the deploy stopped. | Before a push, run `scripts/run-tests.sh` in full, not only the tests that seem related; a new pack touches many checks. |
 | 4 Dec 2026 | Stripping Lexicommons, Claude deleted whole features and went beyond the approved list (the grammar book, admin tools, new wording) without asking; Rafael wanted them hidden and kept, and lost track of what had changed. | Park, don't delete; touch only items approved one by one; before each step say in a few lines what will change, after it what did. |
 | 3 Dec 2026 | The first version of the app (Oct–Nov 2026) grew by adding features in batches from feedback, without tests or a written strategy; the code became hard to change and was abandoned. | Strategy before code; a test for every rule; small finished steps; foundations before features. |

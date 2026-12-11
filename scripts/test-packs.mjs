@@ -225,8 +225,12 @@ const DEFAULTS = existsSync(PACKS_DIR)
       .map((name) => ({ name, pack: JSON.parse(readFileSync(join(PACKS_DIR, name), "utf8")) }))
   : [];
 const PATTERN_SENTENCES = 3;
+// The packs a device holds beside this one: the ones the app offers with it (library/ours.json), or, for a pack the app doesn't offer
+// (Lexicommons' own Italian since our course replaced it, 10 Dec 2026), the other packs of its language that aren't offered either.
+const OURS = JSON.parse(readFileSync(join(HERE, "../library/ours.json"), "utf8")).languages;
+const offered = (pack) => (OURS[pack.language] ?? []).includes(pack.id);
 const defaultsBeside = (pack) =>
-  [...BUILT_IN, ...DEFAULTS.map((d) => d.pack)].filter((other) => other.language === pack.language && other.id !== pack.id).map((other) => ({ ...other, builtIn: true }));
+  [...BUILT_IN, ...DEFAULTS.map((d) => d.pack)].filter((other) => other.language === pack.language && other.id !== pack.id && offered(other) === offered(pack)).map((other) => ({ ...other, builtIn: true }));
 
 for (const { name, pack } of DEFAULTS) {
   test(`packs/${name}: named for its id, its language in the registry, its own checked form with no warnings`, () => {

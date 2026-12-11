@@ -161,7 +161,7 @@ refuses("a removed id used again is refused", (p) => (p.removed = ["sea"]), /sea
     let built = null;
     let refused = "";
     try {
-      built = await buildLibrary({ coursesDir: dir });
+      built = await buildLibrary({ coursesDir: dir, ours: { languages: { it: ["starter-it", "path-it"] } } });
     } catch (error) {
       refused = error.message;
     }
@@ -170,7 +170,7 @@ refuses("a removed id used again is refused", (p) => (p.removed = ["sea"]), /sea
     writeFileSync(join(dir, "it.json"), JSON.stringify(plan));
     let stopped = null;
     try {
-      await buildLibrary({ coursesDir: dir });
+      await buildLibrary({ coursesDir: dir, ours: { languages: { it: ["starter-it", "path-it"] } } });
     } catch (error) {
       stopped = error.message;
     }
