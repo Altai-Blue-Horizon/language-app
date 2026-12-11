@@ -14,6 +14,8 @@
 //   marked   a free test graded wrong: whether the grader pointed at your exact words
 //   p        a graded row's predicted recall (0–1) of its unit's strength just before it, as the scheduler had it (from
 //            27 Oct 2026; absent for a strength's first test)
+//   day      the learner's day it was answered on, "YYYY-MM-DD" where they were, turning at 4 am (know/streak.js dayKey): the day the
+//            scheduler counts it on (from 11 Dec 2026; a row without one counts by its UTC day)
 //   uid      the row's id on every device (16 hex; rows from one answer in the order they were recorded): rows from
 //            before it have none, and their content stands in (evidenceKey)
 // gradeOf(row) turns a row into a review grade (again · hard · good), or null for exposure and pronunciation: the one
@@ -37,6 +39,7 @@ import { getStudySettings, onStudySettingsChange } from "./settings.js";
 import { CHARACTERS, onScriptChange, scriptOf } from "./script.js";
 import { chosenHere, learning, setLearning } from "./learning.js";
 import { canonical, hashText, registerSync } from "../sync.js";
+import { dayKey, isDayKey } from "../know/streak.js";
 import { SAMPLE_DB_SUFFIX, sampleDb, sampleOn } from "./sample-mode.js";
 
 // The sample learner's own while it's on (sample-mode.js): never yours.
@@ -613,7 +616,7 @@ function reviewsOf(rows, until, script = CHARACTERS) {
     if (row.at >= until) continue;
     if (!inScript(row, script)) continue;
     const grade = gradeOf(row);
-    if (grade) reviews.push({ at: row.at, skill: row.skill, grade, spoken: spokenRow(row) });
+    if (grade) reviews.push({ at: row.at, skill: row.skill, grade, spoken: spokenRow(row), ...(row.day ? { day: row.day } : {}) });
   }
   return reviews;
 }
@@ -715,7 +718,10 @@ export function record(events) {
   const at = Date.now();
   const ids = uids(events.length);
   const rows = events.map((event, i) => {
+    // day: the learner's own day it was answered on (turning at 4 am, as the streak's), fixed now so every device and time zone counts it
+    // the same (scheduler.js dayNumber; rows from before 11 Dec 2026 have none and count by their UTC day).
     const row = { at, v: 2, skill: "read", test: "recall", help: "none", ...event, lang: event.lang ?? learning(), uid: ids[i] };
+    row.day = dayKey(row.at);
     // Read in a romanization (study/script.js): kept with it, so it never counts as reading the characters.
     const script = scriptOf(row.lang);
     if (script !== CHARACTERS && normalize(row).skill === "read") row.script = script;
@@ -1201,6 +1207,7 @@ const ROW_FIELDS = {
   how: oneOf("typed", "spoken"),
   p: (v) => Number.isFinite(v) && v >= 0 && v <= 1,
   uid: (v) => typeof v === "string" && /^[0-9a-f]{16}$/.test(v),
+  day: isDayKey,
   activity: text(80),
   item: text(300),
   source: text(40),
