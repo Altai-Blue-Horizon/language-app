@@ -58,7 +58,20 @@ coordinates of the town centre in degrees (approximate is enough for a dot).
   "places": { "roma": { "name": "Roma", "lat": 41.90, "lon": 12.50 } } }
 ```
 
+## The rules on top: `public/js/study/course-network.js`
+
+- **Done:** every lesson of a unit is done, or it was tested out.
+- **Open:** not done, and every unit it needs is done (the start always is). Everything else is **locked**; a test-out opens
+  any unit at any time.
+- **Next:** the first open required unit in the plan's order, else the first open optional one.
+- **Placement** marks a set of units known: a unit and everything it builds on.
+- **Learned** (where a lesson's wrong choices may come from): what the learner's own done units taught, plus the lesson itself.
+- **A test-out** puts down every word, phrase and sentence of the unit as known (at a medium memory, checked soon in Practice).
+
+`scripts/test-course-network.mjs` checks each rule and runs 300 simulated learners on random routes (with test-outs): none
+meets a word before it is learned, and every route reaches the end.
+
 ## Not yet
 
-The app doesn't read plans yet: phase 1's step 2 (which units are open, what counts as known) and step 6 (the map on screen)
-build on this. Until then the app keeps Lexicommons' path.
+The app doesn't read plans yet: the map on screen (phase 1, step 6) puts these rules in front of learners. Until then the app
+keeps Lexicommons' path.
