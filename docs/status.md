@@ -53,6 +53,7 @@ shrinks (content credits, the drop until 5.5.2, the front and demo pages until R
 **Phase 0 done (10 Dec 2026):** Rafael signed in to test1 (a Learner on the test site) on his phone and his computer, did an Italian lesson on
 each, and each device showed both. Found on the way and fixed: test1 had WordPress's default role (Subscriber), and a second device started
 in Dutch (`docs/feedback.md`). Next: the phase 1 plan, as small steps agreed with Rafael, starting with the strategy's open questions.
+Rafael's real account: Raffitaffi on app-test, from 10 Dec 2026 (`docs/decisions.md`); to move to the live app when it goes up.
 Open: Rafael deletes the branch `plant-quiet-browser` and the empty repository `APP_TEST_FTP_PASSWORD` (Claude can't delete on GitHub).
 
 ## Open

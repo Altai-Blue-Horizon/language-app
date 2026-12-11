@@ -2,6 +2,16 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 10 Dec 2026 – Rafael's real account lives on staging, then moves to live
+
+Rafael wants to learn Italian (and later Kazakh) while he builds and tests the app, without losing progress or repeating lessons. His real
+account is his existing Learner account on the test site, Raffitaffi (rafael.huber@…; its old beta progress is in the old plugin's tables
+and doesn't show in the new app). He uses it on app-test, so he sees every change first; test1 is for trying things out. When the live app
+(app.altai-blue-horizon.org) goes up, his account and everything it keeps (the account's copy of progress, settings and own packs) move to
+the live site's WordPress, tested on a copy first. Until then, the test site's learner data is treated as live data (AGENTS.md, Data).
+What can't be promised: lessons that are rewritten later (phase 2's own Italian course) may count his answers to old lessons under the old
+items; nothing he answered is lost, as every answer is kept as raw evidence.
+
 ## 10 Dec 2026 – A new device follows the account's language
 
 The language you're learning is a setting of each device (Lexicommons' design, `study/learning.js`), with Dutch as the default until you

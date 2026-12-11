@@ -68,6 +68,7 @@ Rafael is the director: he decides what the app does and how it looks. Claude bu
 - Every answer is stored as raw evidence with full detail (item, verb, person, tense, form, exercise, help used, time). Memory, tiers and statistics are derived from it, never stored as the truth.
 - Learner data is never lost: migrations keep or convert it, and are tested on real-shaped data first.
 - **Back up the database** before any change to how learner data is stored, and note in `status.md` where the backup is.
+- **Staging holds real learner data too** (Rafael, 10 Dec 2026): Rafael learns on app-test with his own account (Raffitaffi), and it moves to the live app when that goes up. So the test site gets the same care as live: its database is backed up before any change to how learner data is stored, nothing resets or clears it, and trying things out uses test accounts (test1), never his.
 - Course content has one source of truth (the packs). The editor, imports and AI drafts all pass the same checks.
 - **Content publishing:** every pack passes the automatic checks. Content in a language Rafael doesn't know well (Kazakh) is never published before the native-speaker check.
 
