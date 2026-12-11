@@ -20,20 +20,38 @@ Copied from the working document on 3 Dec 2026. How learning works in the app. E
 - **Base:** the Lexicommons shell and learning engine (FSRS, evidence store, games), adapted carefully. Languages are added one at a time.
 - **Lean content.** No padding: fast learners must be able to move fast.
 
-## Learn and Repeat
+## Learn and Practice
 
-Repeat is the default and Learn is the choice. Learn moves you forward; Repeat keeps what you learned.
+Practice was called Repeat until 10 Dec 2026.
+
+Practice is the default and Learn is the choice. Learn moves you forward; Practice keeps what you learned.
 
 - **Both have a path,** and learners see it often.
-- **Repeat** shows what is due. Later it offers focused choices (words only, verb drills such as "present tense" or "essere", lesson-style mix, one tense such as the subjunctive) and possibly a proposed repetition path.
+- **Practice** shows what is due. Later it offers focused choices (words only, verb drills such as "present tense" or "essere", lesson-style mix, one tense such as the subjunctive) and possibly a proposed repetition path.
 - **A large due pile** shows a warning before a new lesson. It never blocks.
 - **Extra practice** of items that aren't due is always allowed and counts by what it is worth (FSRS): early right answers add little, due ones a lot, mistakes always count; on the same day a right answer adds nothing. This leaves nothing to farm.
 
-**The Repeat section** has three parts: a Repeat path made of short paths of 5 stops, each stop one Repeat session filled with due and weak items first; finishing one raises a counter ("Paths solved: 12") and a new one appears, with a chosen focus (a grammar point, a topic, difficult words) or one picked by the system; a main Repeat button that picks the most pressing items (due first, weakest first); and menus for focused drills on a chosen topic (e.g. *por* vs. *para*, "Verbs → present tense").
+**The Practice section** has three parts: a Practice path made of short paths of 5 stops, each stop one Practice session filled with due and weak items first; finishing one raises a counter ("Paths solved: 12") and a new one appears, with a chosen focus (a grammar point, a topic, difficult words) or one picked by the system; a main Practice button that picks the most pressing items (due first, weakest first); and menus for focused drills on a chosen topic (e.g. *por* vs. *para*, "Verbs → present tense").
 
 **On the Learn path,** each unit shows its memory strength, and a "Prove it" challenge (typing, no hints) can be taken per unit; passing it lifts the unit's items.
 
-**Session size** is one setting for both modes: Small (default), Medium or Large = 5, 7 or 9 new items in Learn, 10, 15 or 20 due items in Repeat, about 3–5, 5–7 or 8–9 minutes. Mistakes come back once before the end; another session can always follow.
+**Session size** is one setting for both modes: Small (default), Medium or Large = 5, 7 or 9 new items in Learn, 10, 15 or 20 due items in Practice, about 3–5, 5–7 or 8–9 minutes. Mistakes come back once before the end; another session can always follow.
+
+## The app's tabs
+
+Decided with Rafael on 10 Dec 2026, to be tried and changed quickly if it doesn't work (the tabs are defined in one place).
+
+| Tab | Its job |
+| --- | --- |
+| **Practice** (home) | Keep what you know: today's flame and what is due with one big Practice button, the Practice path, focus choices, a short line on what you know and what is slipping, and one card with the next unit on the map |
+| **Learn** | The Learn map: new units, optional dead ends, knowledge stops; kept for momentum, no reference material on it |
+| **Me** | Your words, your statistics, progress over time and "My grammar" (every pattern met, with its rule card and strength; "Practise this"); later achievements and avatar |
+
+- **The app always opens on Practice.** When nothing is due (a newcomer, or all caught up), its top card becomes "Learn your first words" or "Learn something new" and leads to the map, so it never looks empty.
+- **What you know:** Practice shows only a short line; everything else lives in Me.
+- **Grammar** is also reached where it is met: a lesson's idea button and a word's page.
+- **Explore** comes back as a fourth tab once it has real content (the reference, stories, own word lists); until then "Add your own pack" is in Settings → Courses.
+- **Settings** stays as the gear.
 
 ## The Learn map
 
@@ -44,9 +62,9 @@ The Learn path is a network, shown as a map of the country where the language is
 - **The map is drawn from the course data, never by hand.** Each unit has a place (a city or region); its dot sits at that place's coordinates, several units in one place are grouped around it, and the lines are the "needs" links. Moving a unit means changing its place, reordering means changing its "needs", adding or removing a unit means adding or removing its entry; the map redraws itself.
 - **Moving or removing never touches progress:** progress belongs to the fixed IDs of units and items, never to their position. A removed unit's answers stay kept.
 - **Automatic checks on the course data:** no circles in the links, every unit reachable from the start, nothing required depends on an optional unit, and a unit's sentences only use words from the units it needs (so a learner who came by any route knows them).
-- **The look:** a metro-style map (dots and lines) over the country's outline, with the neighbouring countries in grey (e.g. Italy with Ticino and Switzerland). The outline comes from open map data (Natural Earth, public domain), turned into one picture by our own script when the app is built: no online map service, works offline. An artist's map can replace it later without other changes. Colours from the theme, never colour alone. What is due in Repeat and each unit's strength stay visible on top of the map.
+- **The look:** a metro-style map (dots and lines) over the country's outline, with the neighbouring countries in grey (e.g. Italy with Ticino and Switzerland). The outline comes from open map data (Natural Earth, public domain), turned into one picture by our own script when the app is built: no online map service, works offline. An artist's map can replace it later without other changes. Colours from the theme, never colour alone. What is due in Practice and each unit's strength stay visible on top of the map.
 - **Place names are language:** cities, countries and their adjectives (*Roma*, *la Svizzera*, *svizzero*, *a Roma*, *in Italia*) are normal words in normal units; the map's labels are words being learned.
-- **Knowledge is optional.** Facts about the country (flags, capitals, regions, rivers, culture) are knowledge stops at places on the map. They use the same learning core but stay off until the learner starts one; started facts go into a separate Knowledge mode with its own Repeat, and a switch ("Include knowledge in my Repeat") mixes them into the normal Repeat and can be turned back at any time. Ignoring knowledge never blocks a path and never counts against progress or Repeat; knowledge practice keeps the streak alive at the lowest flame level only. One setting hides knowledge entirely.
+- **Knowledge is optional.** Facts about the country (flags, capitals, regions, rivers, culture) are knowledge stops at places on the map. They use the same learning core but stay off until the learner starts one; started facts go into a separate Knowledge mode with its own Practice, and a switch ("Include knowledge in my Practice") mixes them into the normal Practice and can be turned back at any time. Ignoring knowledge never blocks a path and never counts against progress or Practice; knowledge practice keeps the streak alive at the lowest flame level only. One setting hides knowledge entirely.
 
 ## Learn lessons
 
@@ -69,8 +87,8 @@ Three kinds of items keep the number of reviews small while tracking everything 
 - A regular form (*parliamo*) counts for its word and its pattern; an irregular form (*siamo*) for its word and its paradigm.
 - The conjugation sheet trains a pattern (with mixed regular verbs) or an irregular paradigm.
 - **Every answer stores full detail** (verb, person, tense, form), so tracking can later switch to one item per form by recalculation, without losing progress.
-- Weak persons (e.g. voi forms) are kept as statistics, not tiers, and can drive focused Repeat.
-- **Exercise difficulty follows the item's tier:** recognition while an item is new, recall with help in the middle, recall from memory at the top. There is no strict split of exercises between Learn and Repeat.
+- Weak persons (e.g. voi forms) are kept as statistics, not tiers, and can drive focused Practice.
+- **Exercise difficulty follows the item's tier:** recognition while an item is new, recall with help in the middle, recall from memory at the top. There is no strict split of exercises between Learn and Practice.
 
 ## Exercises
 
@@ -95,7 +113,7 @@ The full Lexicommons set (18 games) plus new exercise families. Each exercise ha
   - Exercises: answer the question, describe the picture, guided writing, shadowing. **Every unit ends with one output task.** Speaking follows the same levels; offline and for Kazakh it is "say it, compare with the model, rate yourself".
 - **The app learns from use:** anonymous answers from online learners reveal missing correct variants and common mistakes (which get their own feedback); answers graded by learners' own AI (with consent) become candidate model answers. Nothing goes live without a human check in the editor; improvements then reach every learner, offline ones included.
 
-## Repeat and timing
+## Practice and timing
 
 Timing is adaptive (FSRS), shown as tiers. Every item has three memories, reading, hearing and saying (typing counts as saying), whatever mode reviews it. The planner picks the exercise for the weakest skill that is due. The tier shown is the lowest of the skills the learner trains.
 
@@ -112,7 +130,7 @@ Timing is adaptive (FSRS), shown as tiers. Every item has three memories, readin
 
 ## Placement, breaks and difficult items
 
-- **Placement and test-out:** a placement test at the start, plus a short test-out for any unit at any time. Skipped items start with a medium memory and are checked soon in Repeat. On the Learn map, placement marks a set of units as known, not a point on a line.
+- **Placement and test-out:** a placement test at the start, plus a short test-out for any unit at any time. Skipped items start with a medium memory and are checked soon in Practice. On the Learn map, placement marks a set of units as known, not a point on a line.
 - **After a break:** today's share comes first ("Today: 45"), with the full pile visible below it ("300 in total, spread over 7 days") and always doable.
 - **Difficult items:** detected in two steps, first quiet help (shown next to the word it is confused with, a memory hook), then the "Difficult words" drill. Never paused or hidden. Thresholds start at about 3 and 5 misses on different days and are tuned with real data.
 
@@ -141,8 +159,8 @@ Everything is built, but learners meet one system at a time, when it starts to m
 | When | What appears |
 | --- | --- |
 | Day 1 | the Learn map (zoomed in on the start), a lesson, first words, the streak flame |
-| First Repeat | tiers |
-| Day 3–7 | flame levels, Repeat paths |
+| First Practice | tiers |
+| Day 3–7 | flame levels, Practice paths |
 | Week 2 | daily quests, coins, avatar |
 | First unit done | unit levels, Prove it, grammar map |
 | Week 3+ | friends, leagues, Legendary |
@@ -163,7 +181,7 @@ Full gamification in the long term, designed fresh (not copied from the old app)
 - **Daily quests:** small changing tasks each day.
 - **Streak protection:** can be bought with coins earned in the app (coins are never sold for money).
 - **Friends:** follow friends, friend streaks.
-- **Unit levels on the Learn path:** each unit can be levelled up (e.g. 1–5, then Legendary) with harder challenges. Earned levels stay (for now); memory strength is shown separately, e.g. as a glow that dims when the unit is neglected. This is how learners keep going after the last unit, together with the Repeat section.
+- **Unit levels on the Learn path:** each unit can be levelled up (e.g. 1–5, then Legendary) with harder challenges. Earned levels stay (for now); memory strength is shown separately, e.g. as a glow that dims when the unit is neglected. This is how learners keep going after the last unit, together with the Practice section.
 
 ## Me page
 
@@ -215,7 +233,7 @@ The app has its own character, not a reskin of Lexicommons.
 
 A few anonymous numbers guide course revision and what to build next.
 
-- **Measured:** learners active after 1, 7 and 30 days; items reaching higher tiers per week and memory health; where learners stop; items and exercises with the most mistakes; use of Learn vs. Repeat, drills and session sizes.
+- **Measured:** learners active after 1, 7 and 30 days; items reaching higher tiers per week and memory health; where learners stop; items and exercises with the most mistakes; use of Learn vs. Practice, drills and session sizes.
 - **Rules:** counts only, never content; children's data only as group totals; a visible, switchable setting (on by default for adults); stored on the app's own server, no third-party trackers.
 
 ## Hosting
@@ -236,7 +254,7 @@ Each phase ends with a usable, tested app; nothing from a later phase is started
 | Phase | Goal | Contains | Done when |
 | --- | --- | --- | --- |
 | 0. Foundation | Base runs | Lexicommons stripped down, rulebook, backend jobs added to the abh-learn plugin | The stripped app runs at its own address on the ABH hosting; a test account logs in, learns and syncs between two devices |
-| 1. Core (MVP) | Learning works | Learn/Repeat, the Learn map (network of units drawn from the course data), three memories, tiers, session sizes, Repeat paths, nickname/email login, offline, sounds and reactions, first-5-minutes flow, anonymous measuring | The builder and 5 testers use it daily for 2 weeks |
+| 1. Core (MVP) | Learning works | Learn/Practice, the Learn map (network of units drawn from the course data), three memories, tiers, session sizes, Practice paths, nickname/email login, offline, sounds and reactions, first-5-minutes flow, anonymous measuring | The builder and 5 testers use it daily for 2 weeks |
 | 2. Italian | First real course (test language) | A1 curriculum with output tasks and optional units, the Knowledge mode with the first knowledge stops, editor and import, building forms, transform, find the mistake | A tester finishes A1 |
 | 3. Kazakh | Main language | Script course and switch, ending builder, letter row, audio, Ulgii variants, Kazakh A1 checked by the ABH team | First Kazakh learners from ABH |
 | 4. Motivation | Retention | Streak flames, quests, achievements, Me page, notifications, avatar, coins, unit levels, concept budget | Testers return more often (measured) |
@@ -250,7 +268,7 @@ Italian comes first as the test language: problems in the core show up faster in
 - [ ] The end of a lesson: separate screen, path with panel, or path only. To be decided with mockups.
 - [ ] Exact tier boundaries and tier colours.
 - [ ] How the tier system is explained in the app.
-- [ ] A better name for Repeat.
+- [x] A better name for Repeat: **Practice** (Rafael, 10 Dec 2026).
 - [ ] The Learn map: one map per level (A1, A2 …) or one map for all; how the placement test works on a network. To be decided with mockups.
 - [ ] Which areas each course's map shows (for Kazakh: Kazakhstan, Bayan-Ulgii, other regions where Kazakh is spoken), decided with the ABH team.
-- [ ] Design of the Repeat path, the end of a lesson and the streak colours, in the mockup phase.
+- [ ] Design of the Practice path, the end of a lesson and the streak colours, in the mockup phase.
