@@ -60,7 +60,7 @@ export function setWeights(kind, w) {
  * out by. Changing either changes it, so what was kept is worked out again.
  */
 export const modelStamp = () =>
-  `${KNOWN_AT} ${LEVEL_DAYS.join(",")} ${JSON.stringify(weights)} pooled ${POOLED_KINDS.join(",")} ${POOL_GOOD} ${POOL_HARD} ${SLIP_MISSES}/${SLIP_RUN} firm ${IDEA_FIRM.answers}/${IDEA_FIRM.days}`;
+  `${KNOWN_AT} ${LEVEL_DAYS.join(",")} tiers ${TIER_DAYS.join(",")}/${IDEA_TIER_CAP} ${JSON.stringify(weights)} pooled ${POOLED_KINDS.join(",")} ${POOL_GOOD} ${POOL_HARD} ${SLIP_MISSES}/${SLIP_RUN} firm ${IDEA_FIRM.answers}/${IDEA_FIRM.days}`;
 
 // ---------- ideas: scheduled on their rate ----------
 // An idea (a pattern, kind p) is in most sentences, so it's answered many times between the days it's due. FSRS models a review when a unit
@@ -252,6 +252,26 @@ export function replay(unit, reviews, { after = null } = {}) {
 /** A strength's level (1–4) by its stability in days (LEVEL_DAYS) alone. What's shown is levelOfMemory's. */
 export const levelOf = (stability) => (stability < LEVEL_DAYS[0] ? 1 : stability < LEVEL_DAYS[1] ? 2 : stability < LEVEL_DAYS[2] ? 3 : 4);
 
+/**
+ * The 8 tiers (strategy, Practice and timing; Rafael, 10 Dec 2026): stability ranges about ×3 apart, so each tier is roughly one more
+ * successful review. Tier 1 under 1 day, 2 under 3 days, 3 under 7, 4 under 21 (3 weeks), 5 under 56 (8 weeks), 6 under 182 (6 months),
+ * 7 under 365, 8 a year or more. Their look: 1 Bronze, 2 Silver, 3 Gold, 4 Platinum, 5 Sapphire, 6 Emerald, 7 Ruby, 8 Diamond.
+ */
+export const TIER_DAYS = [1, 3, 7, 21, 56, 182, 365];
+export const TIERS = 8;
+/** A strength's tier (1–8) by its stability in days alone. What's shown is tierOfMemory's. */
+export const tierOf = (stability) => 1 + TIER_DAYS.filter((days) => stability >= days).length;
+/**
+ * An idea's tier until it's firm (firmEnough): held at IDEA_TIER_CAP, as its level is held at Getting there (Lexicommons' rule: a few
+ * right answers on two days gave an idea weeks of stability, 7 Nov 2026), so an idea climbs only on answers spread over days.
+ */
+export const IDEA_TIER_CAP = 3;
+/** A strength's tier (1–8), as screens show it: its stability's (tierOf), an idea's held at IDEA_TIER_CAP until firmEnough. */
+export const tierOfMemory = (kind, memory) => {
+  const tier = tierOf(memory.card.stability);
+  return tier > IDEA_TIER_CAP && !firmEnough(kind, memory) ? IDEA_TIER_CAP : tier;
+};
+
 /** Whether a strength has had the answers its level needs: an idea's IDEA_FIRM (answers on different days), any other kind's always. */
 export const firmEnough = (kind, memory) => !POOLED_KINDS.includes(kind) || (memory.reviews >= IDEA_FIRM.answers && memory.days >= IDEA_FIRM.days);
 
@@ -262,7 +282,7 @@ export const levelOfMemory = (kind, memory) => {
 };
 
 /**
- * A strength at a moment: { recall, stability, difficulty, level 1–4, known, due, dueAt, firstAt, lastAt, reviews,
+ * A strength at a moment: { recall, stability, difficulty, level 1–4, tier 1–8, known, due, dueAt, firstAt, lastAt, reviews,
  * lapses, leech }. target: the predicted recall it's due at (its interval rounds to whole days, at least one).
  */
 export function strengthAt(kind, memory, now, target = 0.9) {
@@ -275,6 +295,7 @@ export function strengthAt(kind, memory, now, target = 0.9) {
     stability: card.stability,
     difficulty: card.difficulty,
     level: levelOfMemory(kind, memory),
+    tier: tierOfMemory(kind, memory),
     known: recall >= KNOWN_AT && card.stability >= 1,
     due: dueAt <= now,
     dueAt,

@@ -887,11 +887,20 @@ export function evidenceStamp(lang = learning()) {
   return `${n} ${latest} ${sum} ${mix >>> 0} ${scriptOf(lang)}${placed ? ` placed ${placed}` : ""}`;
 }
 
+/** A unit's tier (0–8) from its strengths (strengthAt's, null when never tested) and the strengths you train; see unitState. */
+export function tierOfState(strengths, train) {
+  if (!SKILLS.some((skill) => strengths[skill])) return 0;
+  const counted = train.length ? train : SKILLS;
+  return Math.min(...counted.map((skill) => strengths[skill]?.tier ?? 1));
+}
+
 /**
  * Everything about a unit at a moment (optionally from its evidence before `until` only):
  *   strengths  { read, hear, say }: each strength's state (scheduler.js strengthAt) or null when never tested
  *   trained    the strengths you train (a strength you don't is never due)
  *   level      0–4: its strongest strength's level (0: never tested)
+ *   tier       0–8 (strategy): the lowest of the strengths you train, a trained one never tested counting as tier 1 (recognising a word
+ *              doesn't lift a tier that saying it would); 0 when nothing's been tested. Not shown yet: the screens take it in phase 1, step 5.
  *   due        a trained strength is due; dueAt: the soonest a trained strength is due (0: none)
  *   slipping   due, and that strength had been learned (level 2 or more)
  *   leech      a strength missed on 8 different days after it was learned
@@ -935,6 +944,7 @@ export function unitState(unit, { lang = learning(), now = Date.now(), until = I
     strengths,
     trained: train,
     level: Math.max(0, ...started.map((skill) => strengths[skill].level)),
+    tier: tierOfState(strengths, train),
     isNew: reviews === 0 && !placedAt,
     placedAt,
     due: dueNow.length > 0,
