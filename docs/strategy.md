@@ -35,6 +35,19 @@ Repeat is the default and Learn is the choice. Learn moves you forward; Repeat k
 
 **Session size** is one setting for both modes: Small (default), Medium or Large = 5, 7 or 9 new items in Learn, 10, 15 or 20 due items in Repeat, about 3–5, 5–7 or 8–9 minutes. Mistakes come back once before the end; another session can always follow.
 
+## The Learn map
+
+The Learn path is a network, shown as a map of the country where the language is spoken (Rafael, 10 Dec 2026). Learners choose their own way through it; only real dependencies set an order.
+
+- **Units form a network.** Each unit lists the units it builds on ("needs"). A unit opens when the units it needs are done; test-out still opens any unit at any time. Grammar keeps its real order through these links (the past tense needs *avere*); everything else is free.
+- **Optional units are dead ends:** extra words, extra verbs, places, knowledge. Nothing required builds on them, so skipping one changes nothing.
+- **The map is drawn from the course data, never by hand.** Each unit has a place (a city or region); its dot sits at that place's coordinates, several units in one place are grouped around it, and the lines are the "needs" links. Moving a unit means changing its place, reordering means changing its "needs", adding or removing a unit means adding or removing its entry; the map redraws itself.
+- **Moving or removing never touches progress:** progress belongs to the fixed IDs of units and items, never to their position. A removed unit's answers stay kept.
+- **Automatic checks on the course data:** no circles in the links, every unit reachable from the start, nothing required depends on an optional unit, and a unit's sentences only use words from the units it needs (so a learner who came by any route knows them).
+- **The look:** a metro-style map (dots and lines) over the country's outline, with the neighbouring countries in grey (e.g. Italy with Ticino and Switzerland). The outline comes from open map data (Natural Earth, public domain), turned into one picture by our own script when the app is built: no online map service, works offline. An artist's map can replace it later without other changes. Colours from the theme, never colour alone. What is due in Repeat and each unit's strength stay visible on top of the map.
+- **Place names are language:** cities, countries and their adjectives (*Roma*, *la Svizzera*, *svizzero*, *a Roma*, *in Italia*) are normal words in normal units; the map's labels are words being learned.
+- **Knowledge is optional.** Facts about the country (flags, capitals, regions, rivers, culture) are knowledge stops at places on the map. They use the same learning core but stay off until the learner starts one; started facts go into a separate Knowledge mode with its own Repeat, and a switch ("Include knowledge in my Repeat") mixes them into the normal Repeat and can be turned back at any time. Ignoring knowledge never blocks a path and never counts against progress or Repeat; knowledge practice keeps the streak alive at the lowest flame level only. One setting hides knowledge entirely.
+
 ## Learn lessons
 
 - **Items first:** words and verb forms are introduced one at a time, Memrise style, with a picture where possible.
@@ -99,7 +112,7 @@ Timing is adaptive (FSRS), shown as tiers. Every item has three memories, readin
 
 ## Placement, breaks and difficult items
 
-- **Placement and test-out:** a placement test at the start, plus a short test-out for any unit at any time. Skipped items start with a medium memory and are checked soon in Repeat.
+- **Placement and test-out:** a placement test at the start, plus a short test-out for any unit at any time. Skipped items start with a medium memory and are checked soon in Repeat. On the Learn map, placement marks a set of units as known, not a point on a line.
 - **After a break:** today's share comes first ("Today: 45"), with the full pile visible below it ("300 in total, spread over 7 days") and always doable.
 - **Difficult items:** detected in two steps, first quiet help (shown next to the word it is confused with, a memory hook), then the "Difficult words" drill. Never paused or hidden. Thresholds start at about 3 and 5 misses on different days and are tuned with real data.
 
@@ -114,8 +127,8 @@ Timing is adaptive (FSRS), shown as tiers. Every item has three memories, readin
 
 1. Pick a language (interface language from the phone).
 2. "New to it, or know some?" New: straight into lesson 1. Know some: short placement test.
-3. First lesson right away, without an account: 5 new words with pictures, sound and the eagle reacting.
-4. First success: "You learned 5 words!", the flame lights up.
+3. The Learn map appears, zoomed in on the start city; the first lesson starts from there right away, without an account: 5 new words with pictures, sound and the eagle reacting.
+4. First success: "You learned 5 words!", the flame lights up, the start dot fills in and the next places open on the map.
 5. Then the account: "Save your progress" with nickname or email and password.
 6. One small choice: daily goal level and an optional reminder time.
 
@@ -127,7 +140,7 @@ Everything is built, but learners meet one system at a time, when it starts to m
 
 | When | What appears |
 | --- | --- |
-| Day 1 | a lesson, first words, the streak flame |
+| Day 1 | the Learn map (zoomed in on the start), a lesson, first words, the streak flame |
 | First Repeat | tiers |
 | Day 3–7 | flame levels, Repeat paths |
 | Week 2 | daily quests, coins, avatar |
@@ -143,7 +156,7 @@ Everything is built, but learners meet one system at a time, when it starts to m
 Full gamification in the long term, designed fresh (not copied from the old app) and built in steps after the learning core works.
 
 - **What is rewarded:** a mix of consistency, real learning progress and effort; effort counts less per session above the daily goal, so nothing can be farmed.
-- **Streak with four daily levels:** any level keeps the streak alive; the flame takes the colour of the level reached, so doing more is visible without making the streak hard to keep. Colours to be decided.
+- **Streak with four daily levels:** any level keeps the streak alive (knowledge practice alone reaches the lowest level only); the flame takes the colour of the level reached, so doing more is visible without making the streak hard to keep. Colours to be decided.
 - **Learning milestones** on top (e.g. words at high tiers, patterns mastered, units finished).
 - **Reminders:** push notifications at a time the learner chooses (optional).
 - **Game feel is very important:** sounds, animations and reactions on every answer and milestone.
@@ -179,8 +192,8 @@ Full gamification in the long term, designed fresh (not copied from the old app)
 - **Sustainability:** costs near zero for now (hosting already paid, no paid AI); later costs (voices, hosting) covered by ABH, donations or grants. The app must not depend on one person: the rulebook and docs let others continue, the code is public, and content review is a shareable role.
 - **Pack files and an editor, one source of truth.** Courses are pack files as in Lexicommons; the in-app editor edits the pack itself. Editor changes, imported files and AI-written content all pass the same checks before going live. Changes are drafts until published; earlier versions can be restored.
 - **First languages:** Italian and Kazakh. English for Kazakh speakers later.
-- **Curriculum by CEFR level:** each course is planned as a syllabus mapped to A1–C2 (what each unit teaches); levels are visible on the path and in statistics.
-- **Culture:** cultural notes and content (e.g. Kazakhstan, Bayan-Ulgii, the Italian-speaking world) are part of the courses.
+- **Curriculum by CEFR level:** each course is planned as a syllabus mapped to A1–C2 (what each unit teaches); levels are visible on the Learn map and in statistics. Each unit has its place, its "needs" and whether it is optional from the start (see The Learn map).
+- **Culture:** cultural notes and content (e.g. Kazakhstan, Bayan-Ulgii, the Italian-speaking world) are part of the courses; facts to learn are optional knowledge stops on the Learn map.
 - **Own word lists:** learners can import vocabulary (tab-separated lists, Anki decks), create their own sets, keep them online and share them.
 - **Reference section:** look up any verb's full conjugation or any word's endings, also outside the course.
 - **Courses grow by adding units** (written by hand or with AI help, through the editor or as files).
@@ -223,8 +236,8 @@ Each phase ends with a usable, tested app; nothing from a later phase is started
 | Phase | Goal | Contains | Done when |
 | --- | --- | --- | --- |
 | 0. Foundation | Base runs | Lexicommons stripped down, rulebook, backend jobs added to the abh-learn plugin | The stripped app runs at its own address on the ABH hosting; a test account logs in, learns and syncs between two devices |
-| 1. Core (MVP) | Learning works | Learn/Repeat, three memories, tiers, session sizes, Repeat paths, nickname/email login, offline, sounds and reactions, first-5-minutes flow, anonymous measuring | The builder and 5 testers use it daily for 2 weeks |
-| 2. Italian | First real course (test language) | A1 curriculum with output tasks, editor and import, building forms, transform, find the mistake | A tester finishes A1 |
+| 1. Core (MVP) | Learning works | Learn/Repeat, the Learn map (network of units drawn from the course data), three memories, tiers, session sizes, Repeat paths, nickname/email login, offline, sounds and reactions, first-5-minutes flow, anonymous measuring | The builder and 5 testers use it daily for 2 weeks |
+| 2. Italian | First real course (test language) | A1 curriculum with output tasks and optional units, the Knowledge mode with the first knowledge stops, editor and import, building forms, transform, find the mistake | A tester finishes A1 |
 | 3. Kazakh | Main language | Script course and switch, ending builder, letter row, audio, Ulgii variants, Kazakh A1 checked by the ABH team | First Kazakh learners from ABH |
 | 4. Motivation | Retention | Streak flames, quests, achievements, Me page, notifications, avatar, coins, unit levels, concept budget | Testers return more often (measured) |
 | 5. Groups and children | Ulgii and classes | Groups, leaders, assignments, class lists, shared devices, children's mode, privacy check | A first class uses it |
@@ -238,4 +251,6 @@ Italian comes first as the test language: problems in the core show up faster in
 - [ ] Exact tier boundaries and tier colours.
 - [ ] How the tier system is explained in the app.
 - [ ] A better name for Repeat.
+- [ ] The Learn map: one map per level (A1, A2 …) or one map for all; how the placement test works on a network. To be decided with mockups.
+- [ ] Which areas each course's map shows (for Kazakh: Kazakhstan, Bayan-Ulgii, other regions where Kazakh is spoken), decided with the ABH team.
 - [ ] Design of the Repeat path, the end of a lesson and the streak colours, in the mockup phase.
