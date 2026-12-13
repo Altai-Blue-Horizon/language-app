@@ -38,7 +38,7 @@ Rafael is the director: he decides what the app does and how it looks. Claude bu
 - **Plain language.** Explanations without jargon; when Rafael doesn't understand, explain again more simply, with an example.
 - **Small steps.** One change at a time, finished and tested before the next. Changes are small, visible and reversible.
 - **Bigger changes are proposed first,** even internal ones: anything larger than one step is described and approved before work starts.
-- **Screens:** no new or changed screen is built before Rafael has seen a mockup, with options beside the plain version. A passing test never replaces his look at it on a phone-sized screen.
+- **Screens:** no new or changed screen is built before Rafael has seen a mockup, with options beside the plain version and the screen in children's mode beside it (13 Dec 2026). From phase 1's milestone 2, mockups are drawn in ABH's design system "Altai Blue Horizon". A passing test never replaces his look at it on a phone-sized screen.
 - **Staging before live:** every change goes to the staging app first (`app-test.altai-blue-horizon.org`). Rafael reviews it on his phone there; only after his approval does it reach the live app.
 - **Approval needed for:** anything that changes learning rules, anything learners see, deleting or migrating learner data, deploying to the live site, adding a paid service or a third-party dependency.
 - **No approval needed for:** internal refactoring within one step with all tests passing, new tests, fixing a bug whose correct behaviour is already written in the strategy.
@@ -70,7 +70,7 @@ Rafael is the director: he decides what the app does and how it looks. Claude bu
 - **Back up the database** before any change to how learner data is stored, and note in `status.md` where the backup is.
 - **Staging holds real learner data too** (Rafael, 10 Dec 2026): Rafael learns on app-test with his own account (Raffitaffi), and it moves to the live app when that goes up. So the test site gets the same care as live: its database is backed up before any change to how learner data is stored, nothing resets or clears it, and trying things out uses test accounts (test1), never his.
 - Course content has one source of truth (the packs). The editor, imports and AI drafts all pass the same checks.
-- **Content publishing:** every pack passes the automatic checks. Content in a language Rafael doesn't know well (Kazakh) is never published before the native-speaker check.
+- **Content publishing:** every pack passes the automatic checks and a separate AI review with a fixed checklist (grammar, natural phrasing, register, pronunciation notes), recorded with the pack; no human native-speaker check for now, for any language (Rafael, 13 Dec 2026: AI only until someone takes over the app, as Lexicommons did). Revisited before the first children use Kazakh content (phase 5).
 
 **Privacy and security.**
 

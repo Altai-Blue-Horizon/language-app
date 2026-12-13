@@ -1,10 +1,23 @@
 # Status
 
-Updated: 7 Dec 2026
+Updated: 13 Dec 2026
 
 ## Where we are
 
 Phase 0 (Foundation), step 3 done (6 Dec 2026): every item of the approved list is parked (`parked/README.md`: what, where, when it comes back) or stays in place on purpose (Whisper, inactive; the other languages, until step 5). Explore keeps the grammar and Add your own pack. Step 4 (our own server) starts; Rafael asked Claude on 6 Dec to go on alone as far as possible and stop where he is needed.
+
+## Phase 1 milestones (Rafael, 13 Dec 2026)
+
+Each ends with a test by Rafael on his phone on staging; each screen has its mockup first (in the ABH design system, children's mode beside it). Before milestone 1: the audit's open points (doc "Blue Horizon – deep audit", https://claude.ai/artifact/GZBtXsoCaQDWebgoxoEMEc).
+
+1. [ ] Course format: units with paths and stop types, lessons of 12–20 items, the order check; Roma planned as a full unit; the native-check mark renamed for the AI review.
+2. [ ] The map on screen: unit panel, zoom like a map app, path view; lessons with fixed-length sessions. First test: Roma's lessons.
+3. [ ] Story stop and speed round.
+4. [ ] Speaking stop and the unit test, after a speech test on real phones (Italian, Kazakh, offline).
+5. [ ] The Practice tab: top card, treasure shelf, Practice path with its stop types.
+6. [ ] Test-out (fixed and sampled first), measuring, the first 5 minutes; then the 2-week test with 5 testers.
+
+Meanwhile Rafael learns Italian unit 1 on app-test with his account; his answers carry over into the full Roma unit.
 
 ## Phase 0 steps
 

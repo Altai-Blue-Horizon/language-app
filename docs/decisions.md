@@ -2,6 +2,10 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 13 Dec 2026 – After the deep audit: milestones, AI-only review, design system, children in view
+
+Rafael's answers to the audit (doc "Blue Horizon – deep audit"): one unit test instead of three, plus "Test myself"; units wear the same tiers as words (80% rule), replacing unit levels, Legendary and the glow; phase 1 cut into six milestones, each tested on staging; content reviewed by a separate AI with a checklist only, for every language, until someone takes over the app (as Lexicommons did; revisited before children use Kazakh content); mockups in the ABH design system from milestone 2; children's mode beside every mockup and an early pilot. Reason: fewer systems for learners and code, feedback early, and the mission users in view. Risk accepted by Rafael: an AI reviewing AI-written language shares its blind spots.
+
 ## 13 Dec 2026 – Full unit paths in phase 1; checked can-dos; a real test-out
 
 Rafael: phase 1 carries the whole unit path (lessons, story, speaking, speed round, can-do check), so his test shows the app as meant; unit 1 becomes a full Roma unit; the test-out is a real, research-based test (recall, sampled, adaptive, about 85%, verified over time in Practice) and earns the can-do like the check does; the Practice path's focus is chosen by the learner or the system; the map zooms like a map app. Reason: a can-do must rest on evidence the app checks itself. Feasible because Lexicommons already brings an on-device recognizer (Whisper) and a story reader; Kazakh recognition is tested before it is relied on.
