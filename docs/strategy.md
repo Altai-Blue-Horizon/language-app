@@ -39,6 +39,8 @@ Language apps mostly offer study and a little input; real ability needs all four
 - **"Can't speak now":** every speaking stop offers the written version of the same task, counting the same, so no one is stuck without a microphone or before a language has speech recognition.
 - **The speed round:** only well-known items of the unit, answered fast against a timer (about 60 seconds), with the score to beat next time; mistakes don't lower tiers; it can run without a timer (children, or by choice).
 - **The can-do check** is the unit's last stop (Rafael, 13 Dec 2026): a short mix of real tasks, understand (a dialogue or story heard or read, with questions), respond (a turn in a dialogue) and say it (spoken and checked by the on-device recognizer; with "Can't speak now", written and checked). Only answers the app checks itself count; self-rating is practice and never earns a can-do. The result names each part ("ask how someone is ✓, say goodbye politely: almost"), and a missed part can become the Practice path's next focus.
+- **One unit test** (Rafael, 13 Dec 2026): the test-out, the can-do check and "Prove it" are one test with one set of rules, met in three places: as the unit's last stop, as "Skip this unit", and as "Refresh" later. A separate **"Test myself"** (like Quizlet's test) lets learners test themselves on anything they choose (a unit, a lesson, difficult words, a pattern, a tier), with the length and question types they pick; it counts as practice, never as proof, and earns no can-do.
+- **Units wear tiers too** (Rafael, 13 Dec 2026): a unit has the same 8 tiers as words, the tier that 80% of its items have reached (Rafael chose A), so one slipped word doesn't sink it. It replaces unit levels, Legendary and the glow; the can-do stays earned through the unit test, and the unit's tier shows how fresh it is.
 - **Progress is shown as what learners can do,** not as lessons ticked off. Nothing shows progress that memory doesn't back.
 - **Measured:** anonymous measuring counts the time spent in each strand, so the balance can be checked and tuned.
 
@@ -55,7 +57,7 @@ Practice is the default and Learn is the choice. Learn moves you forward; Practi
 
 **The Practice section** has three parts: a Practice path made of short paths of 5 stops with a focus, at the heart of the Practice tab (Rafael, 13 Dec 2026). The stops vary and use only known material: a review of due items, a lesson-style replay of known items in new sentences, a known story again with its questions reordered, a speed round, and a climb check whose passed words climb a tier; so Practice trains all four strands, not only study. Finishing a path raises a counter ("Paths solved: 12") and a new one appears, with a focus the learner chooses (a grammar point, a topic, difficult words) or one the system picks, both always possible (Rafael, 13 Dec 2026); a main Practice button that picks the most pressing items (due first, weakest first); and menus for focused drills on a chosen topic (e.g. *por* vs. *para*, "Verbs → present tense").
 
-**On the Learn path,** each unit shows its memory strength, and a "Prove it" challenge (typing, no hints) can be taken per unit; passing it lifts the unit's items.
+**On the Learn path,** each unit shows its tier, and the unit test can be taken at any time.
 
 **Session size** is one setting for both modes: Small (default), Medium or Large = 5, 7 or 9 new items per Learn session, 10, 15 or 20 due items in Practice, about 3–5, 5–7 or 8–9 minutes. Mistakes come back once before the end; another session can always follow. Large is meant for learners who already know some of the language, so they move faster (Rafael, 13 Dec 2026).
 
@@ -189,8 +191,8 @@ Everything is built, but learners meet one system at a time, when it starts to m
 | First Practice | tiers |
 | Day 3–7 | flame levels, Practice paths |
 | Week 2 | daily quests, coins, avatar |
-| First unit done | unit levels, Prove it, grammar map |
-| Week 3+ | friends, leagues, Legendary |
+| First unit done | unit tiers, the unit test as Refresh, grammar map |
+| Week 3+ | friends, leagues |
 
 - Each new system gets a short introduction the first time (one screen, ideally with the mascot).
 - "Show me everything" in settings lets experienced learners skip ahead.
@@ -208,7 +210,7 @@ Full gamification in the long term, designed fresh (not copied from the old app)
 - **Daily quests:** small changing tasks each day.
 - **Streak protection:** can be bought with coins earned in the app (coins are never sold for money).
 - **Friends:** follow friends, friend streaks.
-- **Unit levels on the Learn path:** each unit can be levelled up (e.g. 1–5, then Legendary) with harder challenges. Earned levels stay (for now); memory strength is shown separately, e.g. as a glow that dims when the unit is neglected. This is how learners keep going after the last unit, together with the Practice section.
+- **Units keep going through their tiers:** after the last unit, learners keep units climbing towards Diamond with Practice and refresh faded ones with the unit test (unit levels, Legendary and the glow were replaced by unit tiers, 13 Dec 2026).
 
 ## Me page
 
@@ -284,7 +286,7 @@ Each phase ends with a usable, tested app; nothing from a later phase is started
 | 1. Core (MVP) | Learning works | Learn/Practice, the Learn map (network of units drawn from the course data, each unit with its own path: lessons, story, speaking, speed round, can-do check; zoom like a map app), test-out, three memories, tiers, session sizes, Practice paths, nickname/email login, offline, sounds and reactions, first-5-minutes flow, anonymous measuring | The builder and 5 testers use it daily for 2 weeks |
 | 2. Italian | First real course (test language) | the rest of the A1 curriculum (units with their full paths) and optional units, the Knowledge mode with the first knowledge stops, editor and import, building forms, transform, find the mistake | A tester finishes A1 |
 | 3. Kazakh | Main language | Script course and switch, ending builder, letter row, audio, Ulgii variants, Kazakh A1 checked by the ABH team | First Kazakh learners from ABH |
-| 4. Motivation | Retention | Streak flames, quests, achievements, Me page, notifications, avatar, coins, unit levels, concept budget | Testers return more often (measured) |
+| 4. Motivation | Retention | Streak flames, quests, achievements, Me page, notifications, avatar, coins, concept budget | Testers return more often (measured) |
 | 5. Groups and children | Ulgii and classes | Groups, leaders, assignments, class lists, shared devices, children's mode, privacy check | A first class uses it |
 | 6. Depth | Rich app | Stories, dialogues, podcasts, reference, own lists, friends, leagues, culture, community recordings, English for Kazakh speakers | — |
 
