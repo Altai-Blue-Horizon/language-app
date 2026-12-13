@@ -2,6 +2,10 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 13 Dec 2026 – Units with their own path; sessions of fixed length; the Practice path keeps its focus
+
+Interview with Rafael after an audit of the day's decisions. A unit is a place on the map with its own path (3–4 lessons with story, speaking and speed round in between), opened from the map in a panel and shown inline in the path view; its stops go in order and the whole path opens the next places (A), with "Can't speak now" for every speaking stop. A session is a number of questions; when a lesson runs low on new items, earlier items of the lesson fill it. The Practice path stays (from his working document), with a focus and varied stops of known material; the treasure shelf is one row above it. Reason: optional extras get skipped, so a can-do would rest on vocabulary alone; bigger units also keep the map readable on a phone; a fixed session length keeps the routine predictable, as Duolingo's lessons do. Not built yet: the course format and network rules still know units as lessons only, and need a change agreed step by step.
+
 ## 13 Dec 2026 – Four kinds of practice; lessons split into sessions
 
 Rafael chose to make Nation's four strands (input, output, study, fluency) the backbone of the strategy: every unit has a can-do goal and ends with a story or dialogue of known words, an output task and a speed round; progress is shown as can-dos. A lesson becomes a topic chunk of about 12–20 new items; the session size (5, 7, 9) is how many of them one session takes. Reason: apps mostly train study alone, so learners feel progress they can't use; the research on spacing, explicit grammar, lexical coverage, retrieval direction and chunks supports each part (strategy, Four kinds of practice). The units' endings are built in phase 2 with the A1 course; units written now already get a can-do goal so they need no rework.

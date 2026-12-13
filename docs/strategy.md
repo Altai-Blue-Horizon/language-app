@@ -33,9 +33,12 @@ The app teaches the whole language, not just its words (Rafael, 13 Dec 2026: "th
 
 Language apps mostly offer study and a little input; real ability needs all four. Research behind it: spaced retrieval (the scheduler), explicit grammar beats hidden grammar (rule cards), input needs about 95–98% known words to teach (stories built from known words), recognising and producing are separate skills (the three memories), and chunks build fluency (phrases as items).
 
-- **A unit has a can-do goal** in plain words ("Order a coffee and pay"). Its lessons teach what the goal needs; it ends with the three other strands: a short **story or dialogue** made only of words the learner knows (input), one **output task** (output) and a **speed round** of the unit's items (fluency).
-- **Progress is shown as what learners can do,** not as lessons ticked off: a done unit adds its can-do to "What you can do" (Me), and its items carry their tiers. Nothing shows progress that memory doesn't back.
-- **Nothing blocks:** the unit's ending can be skipped like anything else, but the unit counts as fully done only with it.
+- **A unit is a place on the map with its own path** (Rafael, 13 Dec 2026), like one unit in Duolingo: tapping the place opens a panel with the unit's path; in the path view the same stops are part of the whole path. A unit is bigger than a few words: about 40–60 new items in 3–4 lessons, so a level (A1) has about 10–15 places.
+- **A unit has a can-do goal** in plain words ("Order a coffee and pay"). Its path mixes the four strands in between the lessons, e.g. lesson 1 → lesson 2 → story → lesson 3 → speaking → speed round: a **story or dialogue** made only of words the learner knows (input), an **output task** (output), the **lessons** (study) and a **speed round** of the unit's items (fluency).
+- **The stops go in order, and the whole path opens the next places** (Rafael chose A, 13 Dec 2026). The can-do comes with the last stop and is added to "What you can do" (Me). The test-out still skips a whole unit and placement starts further on, so nothing really blocks.
+- **"Can't speak now":** every speaking stop offers the written version of the same task, counting the same, so no one is stuck without a microphone or before a language has speech recognition.
+- **The speed round:** only well-known items of the unit, answered fast against a timer (about 60 seconds), with the score to beat next time; mistakes don't lower tiers; it can run without a timer (children, or by choice).
+- **Progress is shown as what learners can do,** not as lessons ticked off. Nothing shows progress that memory doesn't back.
 - **Measured:** anonymous measuring counts the time spent in each strand, so the balance can be checked and tuned.
 
 ## Learn and Practice
@@ -49,7 +52,7 @@ Practice is the default and Learn is the choice. Learn moves you forward; Practi
 - **A large due pile** shows a warning before a new lesson. It never blocks.
 - **Extra practice** of items that aren't due is always allowed and counts by what it is worth (FSRS): early right answers add little, due ones a lot, mistakes always count; on the same day a right answer adds nothing. This leaves nothing to farm.
 
-**The Practice section** has three parts: a Practice path made of short paths of 5 stops, each stop one Practice session filled with due and weak items first; finishing one raises a counter ("Paths solved: 12") and a new one appears, with a chosen focus (a grammar point, a topic, difficult words) or one picked by the system; a main Practice button that picks the most pressing items (due first, weakest first); and menus for focused drills on a chosen topic (e.g. *por* vs. *para*, "Verbs → present tense").
+**The Practice section** has three parts: a Practice path made of short paths of 5 stops with a focus, at the heart of the Practice tab (Rafael, 13 Dec 2026). The stops vary and use only known material: a review of due items, a lesson-style replay of known items in new sentences, a known story again with its questions reordered, a speed round, and a climb check whose passed words climb a tier; so Practice trains all four strands, not only study. Finishing a path raises a counter ("Paths solved: 12") and a new one appears, with a chosen focus (a grammar point, a topic, difficult words) or one picked by the system; a main Practice button that picks the most pressing items (due first, weakest first); and menus for focused drills on a chosen topic (e.g. *por* vs. *para*, "Verbs → present tense").
 
 **On the Learn path,** each unit shows its memory strength, and a "Prove it" challenge (typing, no hints) can be taken per unit; passing it lifts the unit's items.
 
@@ -61,7 +64,7 @@ Decided with Rafael on 10 Dec 2026, to be tried and changed quickly if it doesn'
 
 | Tab | Its job |
 | --- | --- |
-| **Practice** (home) | Keep what you know: today's flame and what is due with one big Practice button, the Practice path, focus choices, a short line on what you know and what is slipping, and one card with the next unit on the map |
+| **Practice** (home) | Keep what you know: today's flame and what is due with one big Practice button, the treasure shelf (one row: how many words in each tier, tap for Me), the Practice path with its focus, focus choices, what is slipping, and one card with the next unit on the map |
 | **Learn** | The Learn map: new units, optional dead ends, knowledge stops; kept for momentum, no reference material on it |
 | **Me** | Your words, your statistics, progress over time and "My grammar" (every pattern met, with its rule card and strength; "Practise this"); later achievements and avatar |
 
@@ -90,7 +93,7 @@ The Learn path is a network, shown as a map of the country where the language is
 - **Items first:** words and verb forms are introduced one at a time, Memrise style, with a picture where possible.
 - **Then in sentences:** each new item soon appears in short sentences where everything else is known.
 - **Grammar is discovered:** learners meet the forms in exercises first; the rule card follows after the first examples. Grammar has three depths: a plain-words rule card for everyone; a "More" view with terms, full tables and exceptions (default set by "Grammar: simple / detailed"); and a grammar section to look up every pattern met. Exercises always ask for forms; naming a grammar term only exists with detailed grammar on and counts little.
-- **Lessons and sessions** (Rafael, 13 Dec 2026): a lesson is a topic chunk of a unit, about 12–20 new items; a session takes the next 5, 7 or 9 of them (the learner's size, default 5), so the size sets how fast a learner moves through a lesson, not what it contains. A new item is a new word, a phrase learned whole, a new pattern, or each new irregular form; regular forms come along with their pattern; sentences are what items are practised in, never items themselves. Each item comes back about 5 times in its session (about 25, 35 or 45 questions). At 9, early items return more often so they aren't lost.
+- **Lessons and sessions** (Rafael, 13 Dec 2026): a lesson is a topic chunk of a unit, about 12–20 new items; a session takes the next 5, 7 or 9 of them (the learner's size, default 5), so the size sets how fast a learner moves through a lesson, not what it contains. **A session's length is its number of questions** (about 25, 35 or 45): when fewer new items are left in the lesson, the free questions go to the lesson's earlier items, weakest first, so a session is never cut short and never takes items from the next lesson (Rafael, 13 Dec 2026). A new item is a new word, a phrase learned whole, a new pattern, or each new irregular form; regular forms come along with their pattern; sentences are what items are practised in, never items themselves. Each item comes back about 5 times in its session (about 25, 35 or 45 questions). At 9, early items return more often so they aren't lost.
 - **Order inside a lesson:** items are written in an order where every session, wherever it starts, only uses items taught in it or before (checked automatically).
 - **Mistakes in a session** come back before the session ends.
 
@@ -286,7 +289,6 @@ Italian comes first as the test language: problems in the core show up faster in
 
 ## Open questions
 
-- [ ] When a session reaches the end of a lesson with fewer items left than the session size: stop there (shorter session, a "lesson done" moment) or fill up from the next lesson.
 - [ ] The end of a lesson: separate screen, path with panel, or path only. To be decided with mockups.
 - [x] Exact tier boundaries (Rafael, 10 Dec 2026: about ×3 per tier, see Practice and timing).
 - [x] Tier colours and symbols (Rafael, 10 Dec 2026: metals and gems with numbered badges, see Practice and timing).
