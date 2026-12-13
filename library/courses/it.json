@@ -1,10 +1,39 @@
 {
   "format": "abh-course",
-  "version": 1,
+  "version": 2,
   "language": "it",
   "map": "italy",
   "units": [
-    { "id": "ciao", "title": "Ciao!", "place": "roma", "needs": [], "lessons": ["it-a1/greetings", "it-a1/who-are-you", "it-a1/how-are-you"] }
+    {
+      "id": "ciao",
+      "title": "Ciao!",
+      "canDo": "Greet people, introduce yourself, say where you're from and ask how they are",
+      "place": "roma",
+      "needs": [],
+      "path": [
+        {
+          "lesson": "it-a1/ciao"
+        },
+        {
+          "lesson": "it-a1/di-dove-sei"
+        },
+        {
+          "story": "it-a1/in-piazza"
+        },
+        {
+          "lesson": "it-a1/molto-bene"
+        },
+        {
+          "speaking": "it-a1/presentati"
+        },
+        {
+          "speed": true
+        },
+        {
+          "test": true
+        }
+      ]
+    }
   ],
   "removed": []
 }

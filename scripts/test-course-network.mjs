@@ -1,146 +1,128 @@
 // The Learn map's rules (public/js/study/course-network.js; strategy "The Learn map"): which units are open, done and
 // locked, what comes next, what a placement and a test-out mark, and what a learner has learned. Then simulated learners:
-// many random routes through a plan, each checked at every lesson (every word it uses is learned or taught in it, an
-// optional dead end never blocks anything, and every route finishes the course).
+// many random routes through a plan, each checked at every stop (every word a lesson or story uses is learned or taught
+// by then, an optional dead end never blocks anything, and every route finishes the course).
 //   node scripts/test-course-network.mjs   (exit 0 = pass)
-import { readFileSync } from "node:fs";
-import { checkCourse } from "../public/js/study/course-plan.js";
-import { learnedFrom, nextUnit, unitItems, unitStates, withAncestors } from "../public/js/study/course-network.js";
+import { checkCourse, lessonsOf, stopKind } from "../public/js/study/course-plan.js";
+import { courseUnitTier, learnedFrom, nextUnit, stopKey, unitItems, unitStates, withAncestors } from "../public/js/study/course-network.js";
+import { PLACES, syntheticCourse } from "./fixtures/synthetic-course.mjs";
 
 let failed = 0;
 const check = (name, ok, detail = "") => {
   console.log(`${ok ? "ok  " : "FAIL"} ${name}${ok ? "" : `: ${detail}`}`);
   if (!ok) failed++;
 };
-const states = (plan, done = [], testedOut = []) => Object.fromEntries(unitStates(plan, { lessonDone: (ref) => done.includes(ref), testedOut: new Set(testedOut) }));
 
-// A small test language: hello is the start; bread and sea (optional) build on it; wine builds on bread.
-const word = (lemma) => ({ lemma, forms: [lemma], means: lemma });
-const pack = {
-  id: "test",
-  lessons: [
-    { id: "a", words: [word("ciao")], items: ["a1"] },
-    { id: "b", words: [word("pane")], items: ["b1"] },
-    { id: "b2", words: [word("burro")], items: ["b2"] },
-    { id: "c", words: [word("vino")], items: ["c1"] },
-    { id: "d", words: [word("mare")], phrases: ["al-mare"], items: ["d1"] },
-    { id: "e", words: [word("pesce")], items: ["e1"] },
-  ],
-  items: [
-    { id: "a1", words: [["Ciao", "ciao"]] },
-    { id: "b1", words: [["Ciao", "ciao"], ["pane", "pane"]] },
-    { id: "b2", words: [["pane", "pane"], ["burro", "burro"]] },
-    { id: "c1", words: [["pane", "pane"], ["vino", "vino"]] },
-    { id: "d1", words: [["Ciao", "ciao"], ["mare", "mare"]], chunks: ["c:al-mare"] },
-    { id: "e1", words: [["vino", "vino"], ["mare", "mare"], ["pesce", "pesce"]] },
-  ],
-};
+// A made-up course (scripts/fixtures/synthetic-course.mjs): hello is the start; bread and sea (optional) build on it; wine
+// builds on bread; fish (optional) needs wine and sea. Each unit's path: lesson 1, story, lesson 2, speaking, speed, test.
+const { pack, plan } = syntheticCourse([
+  { id: "hello", needs: [] },
+  { id: "sea", needs: ["hello"], optional: true },
+  { id: "bread", needs: ["hello"] },
+  { id: "wine", needs: ["bread"] },
+  { id: "fish", needs: ["wine", "sea"], optional: true },
+]);
 const packs = { test: pack };
-const plan = {
-  format: "abh-course",
-  version: 1,
-  language: "it",
-  map: "italy",
-  units: [
-    { id: "hello", title: "Hello", place: "roma", needs: [], lessons: ["test/a"] },
-    { id: "sea", title: "The sea", place: "bari", needs: ["hello"], optional: true, lessons: ["test/d"] },
-    { id: "bread", title: "Bread", place: "milano", needs: ["hello"], lessons: ["test/b", "test/b2"] },
-    { id: "wine", title: "Wine", place: "milano", needs: ["bread"], lessons: ["test/c"] },
-    { id: "fish", title: "Fish", place: "bari", needs: ["wine", "sea"], optional: true, lessons: ["test/e"] },
-  ],
-  removed: [],
-};
-const places = { roma: { name: "Roma", lat: 41.9, lon: 12.5 }, milano: { name: "Milano", lat: 45.46, lon: 9.19 }, bari: { name: "Bari", lat: 41.12, lon: 16.87 } };
-check("the test plan passes its checks", checkCourse(plan, { places, packs }).plan);
+const unitOf = (id) => plan.units.find((unit) => unit.id === id);
+const stopsOf = (id) => unitOf(id).path.map((stop) => stopKey(unitOf(id), stop));
+const all = (...ids) => ids.flatMap(stopsOf);
+const states = (done = [], testedOut = []) => Object.fromEntries(unitStates(plan, { stopDone: (key) => done.includes(key), testedOut: new Set(testedOut) }));
+check("the test plan passes its checks", checkCourse(plan, { places: PLACES, packs }).plan);
+check("a stop's key names its kind and its content, or its unit for speed and the test", JSON.stringify(stopsOf("hello")) === JSON.stringify(["lesson:test/hello1", "story:test/hello-story", "lesson:test/hello2", "speaking:test/hello-say", "speed:hello", "test:hello"]), JSON.stringify(stopsOf("hello")));
 
 // Open, done, locked.
-check("at first only the start is open", JSON.stringify(states(plan)) === JSON.stringify({ hello: "open", sea: "locked", bread: "locked", wine: "locked", fish: "locked" }), JSON.stringify(states(plan)));
-check("finishing the start opens everything that needs only it", JSON.stringify(states(plan, ["test/a"])) === JSON.stringify({ hello: "done", sea: "open", bread: "open", wine: "locked", fish: "locked" }), JSON.stringify(states(plan, ["test/a"])));
-check("a unit is done only when every lesson of it is done", states(plan, ["test/a", "test/b"]).bread === "open", JSON.stringify(states(plan, ["test/a", "test/b"])));
-check("a unit needing two stays locked while one of them isn't done", states(plan, ["test/a", "test/d"]).fish === "locked" && states(plan, ["test/a", "test/b", "test/b2", "test/c"]).fish === "locked");
-check("…and opens once both are", states(plan, ["test/a", "test/b", "test/b2", "test/c", "test/d"]).fish === "open");
-check("a unit opens when all it needs is done", states(plan, ["test/a", "test/b", "test/b2"]).wine === "open");
-check("an optional dead end left undone blocks nothing", states(plan, ["test/a", "test/b", "test/b2", "test/c"]).wine === "done" && states(plan, ["test/a", "test/b", "test/b2", "test/c"]).sea === "open");
-check("a test-out marks a unit done at any time, even a locked one", states(plan, [], ["wine"]).wine === "done");
-check("a test-out opens what needs only that unit", states(plan, [], ["hello"]).bread === "open");
+check("at first only the start is open", JSON.stringify(states()) === JSON.stringify({ hello: "open", sea: "locked", bread: "locked", wine: "locked", fish: "locked" }), JSON.stringify(states()));
+check("finishing the start opens everything that needs only it", JSON.stringify(states(all("hello"))) === JSON.stringify({ hello: "done", sea: "open", bread: "open", wine: "locked", fish: "locked" }), JSON.stringify(states(all("hello"))));
+check("a unit isn't done with its lessons alone: the whole path opens the next places", states(["lesson:test/hello1", "lesson:test/hello2"]).hello === "open");
+check("a unit isn't done before its unit test", states(all("hello").filter((key) => key !== "test:hello")).hello === "open");
+check("a unit needing two stays locked while one of them isn't done", states(all("hello", "sea")).fish === "locked" && states(all("hello", "bread", "wine")).fish === "locked");
+check("…and opens once both are", states(all("hello", "bread", "wine", "sea")).fish === "open");
+check("a unit opens when all it needs is done", states(all("hello", "bread")).wine === "open");
+check("an optional dead end left undone blocks nothing", states(all("hello", "bread", "wine")).wine === "done" && states(all("hello", "bread", "wine")).sea === "open");
+check("a test-out marks a unit done at any time, even a locked one", states([], ["wine"]).wine === "done");
+check("a test-out opens what needs only that unit", states([], ["hello"]).bread === "open");
 
 // What comes next.
-check("next prefers a required unit over an optional one", nextUnit(plan, unitStates(plan, { lessonDone: (r) => r === "test/a" }))?.id === "bread");
-check("next offers an optional unit once the required ones are done", nextUnit(plan, unitStates(plan, { lessonDone: (r) => r !== "test/d" && r !== "test/e" }))?.id === "sea");
-check("next is nothing when all is done", nextUnit(plan, unitStates(plan, { lessonDone: () => true })) === null);
+const statesOf = (done) => unitStates(plan, { stopDone: (key) => done.includes(key) });
+check("next prefers a required unit over an optional one", nextUnit(plan, statesOf(all("hello")))?.id === "bread");
+check("next offers an optional unit once the required ones are done", nextUnit(plan, statesOf(all("hello", "bread", "wine")))?.id === "sea");
+check("next is nothing when all is done", nextUnit(plan, unitStates(plan, { stopDone: () => true })) === null);
 
 // Placement and test-out.
 check("a placement at a unit marks what it builds on too", JSON.stringify([...withAncestors(plan, ["wine"])].sort()) === '["bread","hello","wine"]', JSON.stringify([...withAncestors(plan, ["wine"])]));
 check("a placement never marks an optional unit it doesn't name", !withAncestors(plan, ["wine"]).has("sea"));
 {
   const taught = unitItems(plan, packs, "bread");
-  check("a test-out puts down every word and sentence of the unit", JSON.stringify([...taught.words]) === '["pane","burro"]' && JSON.stringify(taught.sentences) === '["test/b1","test/b2"]', JSON.stringify({ w: [...taught.words], s: taught.sentences }));
+  check("a test-out puts down every word and sentence of the unit's lessons", taught.words.size === 30 && taught.words.has("bread1w1") && taught.words.has("bread2w15") && taught.sentences.length === 30 && taught.sentences[0] === "test/bread1-s1", JSON.stringify({ w: taught.words.size, s: taught.sentences.slice(0, 2) }));
 }
 {
   const learned = learnedFrom(plan, packs, ["hello", "sea"]);
-  check("what's learned is what the done units taught, on this learner's own route", learned.words.has("mare") && learned.phrases.has("al-mare") && !learned.words.has("pane"), JSON.stringify([...learned.words]));
+  check("what's learned is what the done units taught, on this learner's own route", learned.words.has("sea1w1") && !learned.words.has("bread1w1"), [...learned.words].slice(0, 5).join(","));
 }
 
-// Simulated learners: random routes, half through the small network above, half through Lexicommons' Italian path as a
-// chain of 16 units (200 lessons), with a test-out now and then; each checked at every lesson.
-const pathIt = JSON.parse(readFileSync(new URL("../packs/path-it.json", import.meta.url), "utf8"));
-const chain = pathIt.units.map((unit, i) => ({
-  id: unit.id,
-  title: unit.title,
-  place: "roma",
-  needs: i ? [pathIt.units[i - 1].id] : [],
-  lessons: pathIt.lessons.filter((l) => l.unit === unit.id).map((l) => `path-it/${l.id}`),
-}));
-const big = { format: "abh-course", version: 1, language: "it", map: "italy", units: chain, removed: [] };
-const bigPacks = { "path-it": pathIt };
-check("the simulation's plan passes its checks", checkCourse(big, { places: { roma: places.roma }, packs: bigPacks }).plan);
+// A unit's tier: the tier 80% of its items have reached.
+{
+  const items = (counts) => Object.entries(counts).flatMap(([tier, n]) => Array(n).fill(Number(tier)));
+  check("a unit with nothing learned is tier 0", courseUnitTier(items({ 0: 50 })) === 0 && courseUnitTier([]) === 0);
+  check("45 of 50 items Gold or better: the unit is Gold", courseUnitTier(items({ 3: 40, 5: 5, 1: 5 })) === 3, String(courseUnitTier(items({ 3: 40, 5: 5, 1: 5 }))));
+  check("one slipped word doesn't sink a unit", courseUnitTier(items({ 6: 49, 1: 1 })) === 6);
+  check("but a fifth of its items slipping does", courseUnitTier(items({ 6: 39, 1: 11 })) === 1);
+  check("exactly 80% at a tier is enough", courseUnitTier(items({ 4: 40, 2: 10 })) === 4, String(courseUnitTier(items({ 4: 40, 2: 10 }))));
+}
+
+// Simulated learners: random routes, half through the small network above, half through a chain of 16 units (32 lessons,
+// 480 words), with a test-out now and then; each checked at every stop.
+const big = syntheticCourse(Array.from({ length: 16 }, (_, i) => ({ id: `u${i + 1}`, needs: i ? [`u${i}`] : [] })));
+check("the simulation's plan passes its checks", checkCourse(big.plan, { places: PLACES, packs: { test: big.pack } }).plan);
 {
   let seed = 7;
   const random = () => ((seed = (seed * 1103515245 + 12345) % 2 ** 31) / 2 ** 31);
-  const branched = structuredClone(plan);
   let broken = "";
   let finished = 0;
   const learners = 300;
   for (let n = 0; n < learners && !broken; n++) {
-    const target = n % 2 ? branched : big;
-    const tpacks = n % 2 ? packs : bigPacks;
+    const { plan: target, pack: tpack } = n % 2 ? { plan, pack } : big;
+    const tpacks = { test: tpack };
+    const items = new Map(tpack.items.map((i) => [i.id, i]));
     const done = new Set();
     const testedOut = new Set();
-    for (let steps = 0; steps < 500; steps++) {
-      const now = unitStates(target, { lessonDone: (ref) => done.has(ref), testedOut });
+    const learned = new Set();
+    for (let steps = 0; steps < 2000; steps++) {
+      const now = unitStates(target, { stopDone: (key) => done.has(key), testedOut });
       const open = target.units.filter((u) => now.get(u.id) === "open");
       if (!open.length) break;
       const unit = open[Math.floor(random() * open.length)];
-      if (random() < 0.05) {
-        testedOut.add(unit.id); // a test-out now and then
+      if (random() < 0.03) {
+        testedOut.add(unit.id); // a test-out now and then: the unit's words are put down as known
+        for (const w of unitItems(target, tpacks, unit.id).words) learned.add(w);
         continue;
       }
-      const doneUnits = target.units.filter((u) => now.get(u.id) === "done").map((u) => u.id);
-      const learned = learnedFrom(target, tpacks, doneUnits);
-      // and the lessons already done in units not finished yet (this one's earlier lessons)
-      for (const ref of done) {
-        const [p, l] = ref.split("/");
-        for (const w of tpacks[p].lessons.find((x) => x.id === l)?.words ?? []) learned.words.add(w.lemma);
+      // What the done units taught, as the app would count it, and everything this learner met on their own stops.
+      for (const w of learnedFrom(target, tpacks, target.units.filter((u) => now.get(u.id) === "done").map((u) => u.id)).words) learned.add(w);
+      const stop = unit.path.find((one) => !done.has(stopKey(unit, one)));
+      const kind = stopKind(stop);
+      const uses = (lemmas, where) => {
+        for (const lemma of lemmas) if (lemma && !learned.has(lemma)) broken ||= `${where} uses ${lemma} before it was learned`;
+      };
+      if (kind === "lesson") {
+        const lesson = tpack.lessons.find((l) => `test/${l.id}` === stop.lesson);
+        for (const w of lesson.words) learned.add(w.lemma);
+        for (const id of lesson.items) uses((items.get(id).words ?? []).map(([, lemma]) => lemma), stop.lesson);
+      } else if (kind === "story") {
+        const story = tpack.stories.find((s) => `test/${s.id}` === stop.story);
+        uses(story.lines.flatMap((line) => line.words.map(([, lemma]) => lemma)), stop.story);
+      } else if (kind === "speaking") {
+        const task = tpack.tasks.find((t) => `test/${t.id}` === stop.speaking);
+        uses(task.model.words.map(([, lemma]) => lemma), stop.speaking);
+      } else if (kind === "speed" || kind === "test") {
+        uses([...lessonsOf(unit)].flatMap((ref) => tpack.lessons.find((l) => `test/${l.id}` === ref).words.map((w) => w.lemma)), `${unit.id}'s ${kind}`);
       }
-      for (const ref of unit.lessons) {
-        if (done.has(ref)) continue;
-        const [packId, lessonId] = ref.split("/");
-        const lesson = tpacks[packId].lessons.find((l) => l.id === lessonId);
-        for (const w of lesson.words ?? []) learned.words.add(w.lemma);
-        const items = new Map(tpacks[packId].items.map((i) => [i.id, i]));
-        for (const id of lesson.items ?? []) {
-          for (const [, lemma] of items.get(id)?.words ?? []) {
-            if (lemma && !learned.words.has(lemma)) broken = `${ref} uses ${lemma} before it was learned on route ${[...done].join(",")}`;
-          }
-        }
-        done.add(ref);
-        break; // one lesson per step, then choose again
-      }
+      done.add(stopKey(unit, stop));
     }
-    const end = unitStates(target, { lessonDone: (ref) => done.has(ref), testedOut });
+    const end = unitStates(target, { stopDone: (key) => done.has(key), testedOut });
     if ([...end.values()].every((s) => s === "done")) finished++;
   }
-  check(`${learners} simulated learners never meet a word before it's learned`, !broken, broken);
+  check(`${learners} simulated learners never meet a word before it's learned, at any stop`, !broken, broken);
   check("every simulated route reaches the end of the course", finished === learners, `${finished} of ${learners}`);
 }
 

@@ -1285,7 +1285,7 @@ const placeIndex = (lessons) => {
   const place = placeOn(contentLanguage());
   return place ? Math.max(0, lessons.findIndex((lesson) => lesson.id === place)) : 0;
 };
-// A lesson's behind you once you've finished it (and haven't cleared what it taught), or know all it teaches. Most of it, learned elsewhere (the word packs, an
+// A lesson's behind you once you've met every new thing it teaches (a lesson takes as many sessions as it needs: lesson.js SESSION_NEW), or know all it teaches. Most of it, learned elsewhere (the word packs, an
 // older path), counts too, unless you've started it as a lesson: then the rest of it is what's next.
 const LEARNED_ELSEWHERE = 0.3;
 const doneMarks = () => new Set([...lessonsFinished(), ...markedOn(contentLanguage())]);
@@ -1297,7 +1297,8 @@ const lessonDone = (lesson, ctx, finished) => {
   // A chosen pack's lesson (path.js: one you chose or made for its subject) is its words, whatever was done under its id: the pack can grow,
   // and its lessons are laid out again around the new words, so an id you finished may now hold one you haven't met. Never skipped for that.
   if (lesson.chosen) return !fresh;
-  if (finished.has(lesson.id)) return !own.length || fresh < own.length;
+  // Finished once (a session of it) is done only when nothing of it is new any more: its next session brings the rest (strategy, Learn lessons).
+  if (finished.has(lesson.id)) return !fresh;
   // A worked-out lesson is its words: behind you once none of them is new, so whatever you don't know yet of a pack is still taught.
   if (lesson.worked) return !fresh;
   // A unit's full lesson is done when it's done: knowing all its words isn't having done it.

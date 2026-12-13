@@ -10,7 +10,7 @@ Phase 0 (Foundation), step 3 done (6 Dec 2026): every item of the approved list 
 
 Each ends with a test by Rafael on his phone on staging; each screen has its mockup first (in the ABH design system, children's mode beside it). Before milestone 1: the audit's open points (doc "Blue Horizon – deep audit", https://claude.ai/artifact/GZBtXsoCaQDWebgoxoEMEc).
 
-1. [ ] Course format: units with paths and stop types, lessons of 12–20 items, the order check; Roma planned as a full unit; the native-check mark renamed for the AI review.
+1. [x] Course format: units with paths and stop types, lessons of 12–20 items, the order check; Roma written as a full unit (3 lessons, story, speaking task); the review mark renamed `awaitingReview` (13 Dec 2026, `docs/decisions.md`). Pulled forward: lessons taught 7 new things per session.
 2. [ ] The map on screen: unit panel, zoom like a map app, path view; lessons with fixed-length sessions. First test: Roma's lessons.
 3. [ ] Story stop and speed round.
 4. [ ] Speaking stop and the unit test, after a speech test on real phones (Italian, Kazakh, offline).

@@ -25,7 +25,7 @@ const TARGETS = {
   "app-test": {
     source: "public",
     extra: { ".htaccess": "scripts/deploy/app-test.htaccess", "api.php": "scripts/deploy/app-test-api.php" },
-    // The courses (scripts/build-library.mjs) at /library/: staging may hold packs still waiting for their native-speaker check.
+    // The courses (scripts/build-library.mjs) at /library/: staging may hold packs still waiting for their review.
     library: { live: false },
     // The catalog after the packs it names, then the app.
     last: ["library/catalogue.json", ...APP_LAST],

@@ -5,19 +5,22 @@ How a course's Learn map is written down (strategy: "The Learn map"; decided wit
 
 ## The course plan: `library/courses/<language>.json`
 
-One file per language. It says which units the course has and how they hang together; the content (words, sentences, lessons)
-stays in the packs (`packs/`), and the plan points to their lessons. To reshape a course, edit this one file.
+One file per language (format abh-course, version 2, from 13 Dec 2026). It says which units the course has, how they hang
+together and the path of each; the content (words, sentences, lessons, stories, speaking tasks) stays in the packs (`packs/`),
+and the plan points to it. To reshape a course, edit this one file.
 
 ```json
 {
   "format": "abh-course",
-  "version": 1,
+  "version": 2,
   "language": "it",
   "map": "italy",
   "units": [
-    { "id": "ciao", "title": "Hello", "place": "roma", "needs": [], "lessons": ["it-a1/hello-1", "it-a1/hello-2"] },
-    { "id": "al-bar", "title": "At the bar", "place": "milano", "needs": ["ciao"], "lessons": ["it-a1/bar-1"] },
-    { "id": "il-mare", "title": "By the sea", "place": "bari", "needs": ["ciao"], "optional": true, "lessons": ["it-a1/sea-1"] }
+    { "id": "ciao", "title": "Ciao!", "canDo": "Greet people, introduce yourself and ask how they are", "place": "roma", "needs": [],
+      "path": [
+        { "lesson": "it-a1/ciao" }, { "lesson": "it-a1/di-dove-sei" }, { "story": "it-a1/in-piazza" },
+        { "lesson": "it-a1/molto-bene" }, { "speaking": "it-a1/presentati" }, { "speed": true }, { "test": true }
+      ] }
   ],
   "removed": []
 }
@@ -27,14 +30,38 @@ stays in the packs (`packs/`), and the plan points to their lessons. To reshape 
 | --- | --- |
 | `id` | Fixed for good: answers given in the unit stay attached to it. Lowercase letters, digits, dashes. |
 | `title` | The unit's name. |
+| `canDo` | Its goal in plain words: what a learner can do once its unit test is passed. |
 | `place` | Where its dot sits: an id from the map's places list. Several units may share a place. |
 | `needs` | The units it builds on. Empty only for the start. |
 | `optional` | `true` for a dead end (extra words, verbs, places, knowledge); left out for a required unit. |
-| `lessons` | Its lessons, in order, as `<pack id>/<lesson id>`. |
+| `path` | Its stops, in order. Each stop is one of: `{ "lesson": "<pack>/<lesson>" }` (study), `{ "story": "<pack>/<story>" }` (input), `{ "speaking": "<pack>/<task>" }` (output), `{ "speed": true }` (fluency), `{ "test": true }` (the unit test, always last). |
 | `removed` | Ids of units taken off the plan. An id is never reused. |
 
 **What a change costs:** move a unit = change its `place`; reorder = change its `needs`; add = a new entry; remove = delete the
 entry and put its id in `removed`. Progress belongs to ids, never to positions, so none of this loses anyone's answers.
+
+**Done:** a unit is done when every stop of its path is done, its unit test last (Rafael, 13 Dec 2026: the whole path opens the
+next places), or when it was tested out. A stop's progress is kept under its key: `lesson:<pack>/<lesson>`,
+`story:<pack>/<story>`, `speaking:<pack>/<task>`, `speed:<unit>`, `test:<unit>`.
+
+## Stories and speaking tasks in a pack
+
+A pack holds them beside its lessons, so all content has one source.
+
+```json
+"stories": [{ "id": "in-piazza", "title": "In piazza",
+  "lines": [{ "who": "Marco", "text": "Ciao, Giulia!", "means": "Hi, Giulia!", "words": [["Ciao,"], ["Giulia"]], "chunks": ["ciao"] }],
+  "glossed": { "piazza": "square" },
+  "questions": [{ "q": "Where does Marco meet Giulia?", "options": ["in a square", "at a bar"], "answer": 0 }] }],
+"tasks": [{ "id": "presentati", "kind": "speaking", "prompt": "Introduce yourself to Giulia.",
+  "parts": [{ "says": "greet her", "accept": ["ciao", "buongiorno", "salve"] }],
+  "model": { "text": "Ciao, mi chiamo Rafael.", "words": [["Ciao,"], ["mi"], ["chiamo"], ["Rafael"]], "chunks": ["ciao", "mi-chiamo"] } }]
+```
+
+A line's and a model's `words` are written as a sentence's are (`[text, lemma]`, no lemma for a name or part of a phrase).
+`glossed` lists a story's new words with their meaning: tappable, never tested. A task's `parts` say what the answer must
+contain, each with the ways it may be said; any correct way passes (strategy: output tasks). A story has 1 to 6 questions,
+`answer` being the right option's place.
 
 ## The checks
 
@@ -42,9 +69,15 @@ A plan is refused (and the build stops) when:
 
 - not exactly one unit needs nothing (the start), or a unit needs a unit that isn't there, or the needs go in a circle;
 - a required unit needs an optional one (an optional unit must stay a dead end);
-- a lesson's sentence uses a word or phrase that isn't taught first: by that lesson, an earlier lesson of its unit, or a unit
-  it needs (directly or further back), so every route to a unit has taught its words;
-- a place isn't on the map, a lesson isn't in its pack, a lesson is in two units, two units share an id, a unit has no lessons;
+- a unit has no can-do goal, or its path has no lesson, a speed round before any lesson, or doesn't end with exactly one unit test;
+- a lesson has fewer than 12 or more than 20 new items (words, phrases, its pattern); a new item no sentence of the lesson uses;
+  a new item that can't be practised in its own session (new items come in the order the sentences first use them, and a
+  session may start anywhere, so each needs a sentence whose new items all came at or before it);
+- a lesson's sentence, a story or a speaking task's model uses a word or phrase that isn't taught first: by an earlier stop of
+  its unit or a unit it needs (directly or further back), so every route to a unit has taught its words;
+- a story's new words aren't glossed, are more than 5% of its words, or a glossed word is taught already; a story outside the
+  start unit takes fewer than a third of its words from earlier units;
+- a place isn't on the map, a stop's content isn't in its pack or is in two units, two units share an id;
 - a unit id that any committed version of the plan had is neither a unit nor in `removed` (`scripts/test-course-ids.mjs`, from
   git's history), or an id in `removed` is used again.
 
@@ -82,7 +115,7 @@ of a country drawn, or at most 8 units off its coast (a lagoon or harbour town).
 
 ## The rules on top: `public/js/study/course-network.js`
 
-- **Done:** every lesson of a unit is done, or it was tested out.
+- **Done:** every stop of a unit's path is done, its unit test last, or it was tested out (keys: see Done above).
 - **Open:** not done, and every unit it needs is done (the start always is). Everything else is **locked**; a test-out opens
   any unit at any time.
 - **Next:** the first open required unit in the plan's order, else the first open optional one.
@@ -90,10 +123,11 @@ of a country drawn, or at most 8 units off its coast (a lagoon or harbour town).
 - **Learned** (where a lesson's wrong choices may come from): what the learner's own done units taught, plus the lesson itself.
 - **A test-out** puts down every word, phrase and sentence of the unit as known (at a medium memory, checked soon in Practice).
 
-`scripts/test-course-network.mjs` checks each rule and runs 300 simulated learners on random routes (with test-outs): none
-meets a word before it is learned, and every route reaches the end.
+`scripts/test-course-network.mjs` checks each rule and runs 300 simulated learners on random routes (with test-outs) through
+a made-up course (`scripts/fixtures/synthetic-course.mjs`): none meets a word before it is learned, at any stop, and every
+route reaches the end.
 
 ## Not yet
 
-The app doesn't read plans yet: the map on screen (phase 1, step 6) puts these rules in front of learners. Until then the app
+The app doesn't read plans yet: the map on screen (phase 1, milestone 2) puts these rules in front of learners. Until then the app
 keeps Lexicommons' path.

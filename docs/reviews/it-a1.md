@@ -28,3 +28,28 @@ chunk texts lowercase.
 
 **Suggested for later (content, for Rafael to decide):** *Come ti chiami?*; more answers to *Come stai?* (*molto bene, così così,
 non c'è male*); *a presto*, *salve*, *buonanotte*; *piacere mio*; *di niente*; recognising *Lei* forms (*Come sta?*).
+
+## 13 Dec 2026, review of the full unit Roma
+
+**Reviewer:** the same separate Claude agent, same checklist, plus: the story (natural dialogue, one right answer per question,
+nothing culturally odd), the speaking task (accept lists complete for an A1 answer, nothing wrong in them) and the lesson word
+notes.
+
+**Checked:** chi-8 (*Ciao! Come ti chiami?*), lesson *Di dove sei?* (dove-1 … dove-19), lesson *Molto bene!* (bene-1 … bene-15),
+the new phrases and words, the story *In piazza*, the speaking task *presentati*.
+
+**Found (must fix):** five distractors were correct Italian (*Di dove sono?*, *Sono di Roma?*, *Sì, sei di Milano.*, *Sono
+svizzeri.*, *Dove abito?*); the task's bare *sono* would also pass "say your name" for *sono di Roma*.
+
+**Found (should fix):** borderline distractors (*Abito a Roma?*, *sono non di Roma*, *Abito non a Roma*, doubled ones in bene-7
+and bene-8, *Abito qua qui*); gaps on a name (bene-8, 9, 13, 15) testing nothing; *sono* = they are not in the notes; the task's
+accept lists missing *stai bene*, *come va*, *vengo da*, *il mio nome è*; a real name and town in the model answer.
+
+**Changed:** every distractor replaced by a real mistake; the gaps moved to *Ci*, *domani*, *niente*, *mille*; notes on *sono*
+= they are, no capitals for nationalities, and pronunciation (*abito* A-bee-toh, *qui* kwee, *svizzero*, *c'è* cheh, *salve*,
+*chiami*, *buonanotte*, *benissimo*); the accept lists extended; the model is *Mi chiamo Luca, sono di Bologna*.
+
+**Kept on purpose:** bare *sono* stays accepted for the name: the speaking matcher (phase 1, milestone 4) must require a name after
+it. The story ends *Ciao, Marco!*: *a presto* is taught only in lesson 3, after the story.
+
+**Second pass:** all fine; nothing wrong left or introduced. it-a1 is taken off `awaitingReview`.

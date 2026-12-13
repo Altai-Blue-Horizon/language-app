@@ -22,6 +22,13 @@ import literalOkJa from "../lang/literal-ok.ja.js";
 
 /** Questions in a lesson. */
 export const LESSON_QUESTIONS = 15;
+/**
+ * New things one session of a lesson brings at most (strategy, Learn lessons: a session takes the next 5, 7 or 9 of a lesson's new
+ * items). Until phase 1's milestone 2 brings the size setting and longer sessions, a session is this file's 15-question lesson, which
+ * carries 5 to 7 new things as measured; so a bigger lesson (ours have 12 to 20) is taught 7 at a time, in the order its sentences
+ * first use them, each session's other questions on what's known (Rafael, 13 Dec 2026).
+ */
+export const SESSION_NEW = 7;
 /** Questions in a unit's full lesson: a bit longer, and asking across all of it. */
 export const FULL_UNIT_QUESTIONS = 25;
 /** Questions in a lesson of one idea: nothing new to learn by heart, so fewer. */
@@ -47,6 +54,25 @@ let hasStory = () => false;
 export const setStories = (fn) => {
   hasStory = fn ?? (() => false);
 };
+
+/**
+ * A lesson's things in the order its sentences first use them, left to right (study/course-plan.js lessonProblems checks a lesson
+ * can be taught that way); things no sentence uses (a lesson worked out from the packs has none) keep their place, after.
+ */
+export function nextThings(lesson, byId) {
+  const first = new Map();
+  let at = 0;
+  // A thing with its forms (a new form of a known word, sei after sono) first comes where one of them does.
+  const formsOf = new Map(lesson.things.filter((thing) => thing.lemma && thing.forms?.length).map((thing) => [thing.lemma, new Set(thing.forms.map(bare))]));
+  const wordKey = ([text, lemma]) => (lemma && (!formsOf.has(lemma) || formsOf.get(lemma).has(bare(text))) ? `w:${lemma}` : null);
+  for (const id of lesson.items ?? []) {
+    const item = byId?.get(id)?.item;
+    if (!item) continue;
+    for (const key of [...(item.words ?? []).map(wordKey), ...(item.chunks ?? []).map((chunk) => `c:${chunk.replace(/^c:/, "")}`)]) if (key && !first.has(key)) first.set(key, at++);
+  }
+  const place = (thing) => first.get(thing.unit) ?? Infinity;
+  return lesson.things.map((thing, i) => ({ thing, i })).sort((a, b) => place(a.thing) - place(b.thing) || a.i - b.i).map(({ thing }) => thing);
+}
 
 /** A word with its article: an article that runs into its word stays against it (l'eau). */
 export const articled = (article, text) => `${article}${/['’]$/.test(article) ? "" : " "}${text}`;
@@ -254,7 +280,7 @@ export function lessonSteps(lesson, lessons, ctx, { allowed = null, count = less
   const pool = poolOf(lesson, lessons, ctx);
   const entry = (thing) => pool.find((one) => one.key === (thing.lemma ?? thing.phrase)) ?? { key: thing.lemma ?? thing.phrase, thing, own: true, ...shownThing(thing) };
   const fresh = (thing) => ctx.st(thing.unit).isNew;
-  const todo = lesson.things.filter((thing) => (thing.formOnly ? !ctx.formMet?.(thing) : fresh(thing)));
+  const todo = nextThings(lesson, ctx.byId).filter((thing) => (thing.formOnly ? !ctx.formMet?.(thing) : fresh(thing))).slice(0, SESSION_NEW);
   // Its sentences: a written lesson's, or for one worked out from the packs, a few that hold its words and otherwise what you know.
   const inLesson = new Set(lesson.things.filter((thing) => thing.lemma).map((thing) => thing.lemma));
   // What an idea's card says here, and what it's called: an idea told in parts says the parts whose words you know once this lesson's are in
@@ -285,6 +311,9 @@ export function lessonSteps(lesson, lessons, ctx, { allowed = null, count = less
     }
   }
   sentences = sentences.filter(fits);
+  // A new thing this session doesn't bring (a later session of the lesson does) is in none of its sentences.
+  const later = new Set(lesson.things.filter((thing) => !thing.formOnly && fresh(thing) && !todo.includes(thing)).map((thing) => thing.unit));
+  if (later.size) sentences = sentences.filter((item) => !lemmasOf(item).some((word) => later.has(`w:${word}`)) && !(item.chunks ?? []).some((id) => later.has(`c:${id.replace(/^c:/, "")}`)));
   // Too many words you haven't met in one sentence is no question at all: those go, as long as there are a few left to ask about.
   const readable = sentences.filter((item) => borrowedIn(item).length <= MOST_BORROWED);
   sentences = readable.length >= 3 ? readable : [...sentences].sort((a, b) => borrowedIn(a).length - borrowedIn(b).length).slice(0, 3);
@@ -299,7 +328,8 @@ export function lessonSteps(lesson, lessons, ctx, { allowed = null, count = less
     sentences = [...sentences, ...more.slice(0, Math.max(0, IDEA_SENTENCES - sentences.length))];
   }
 
-  const seen = new Set(lesson.things.filter((thing) => !todo.includes(thing)).map((thing) => thing.unit));
+  // Met before this session: what it doesn't bring and no later session will (those stay out of it altogether).
+  const seen = new Set(lesson.things.filter((thing) => !todo.includes(thing) && !later.has(thing.unit)).map((thing) => thing.unit));
   const unseenIn = (item) =>
     todo.filter((thing) => {
       if (seen.has(thing.unit)) return false;
@@ -526,7 +556,7 @@ export function lessonSteps(lesson, lessons, ctx, { allowed = null, count = less
   const questions = () => steps.filter((step) => step.kind !== "meet").length;
   for (let guard = 0; guard < 40 && questions() < count; guard++) if (!bringBack()) break;
   // Anything that hasn't come back enough gets one more turn, in the room there is.
-  for (const thing of lesson.full ? [] : lesson.things) {
+  for (const thing of lesson.full ? [] : lesson.things.filter((one) => !later.has(one.unit))) {
     if (thing.formOnly || questions() >= count + 2 || uses.get(thing.unit) >= 3) continue;
     const step = wordStep(entry(thing), pool);
     if (step && can("word")) push(step);

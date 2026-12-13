@@ -4,7 +4,7 @@
 // the catalog has a pack for it (shell/welcome.js), so the app shows these and no other.
 //
 //   node scripts/build-library.mjs <out dir> [--live]   writes the files at their keys and catalogue.json; exit 0 = done
-// --live refuses a pack that still needs its native-speaker check (ours.json needsNativeCheck): those go to staging only.
+// --live refuses a pack still waiting for its review (ours.json awaitingReview; AGENTS.md, Content publishing): those go to staging only.
 // A language's course plan (library/courses/<lang>.json, study/course-plan.js) is checked against its packs and its map's places
 // (library/places/<map>.json) and its outline (library/maps/<map>.json, every place on land); a plan with an error stops the
 // build, so it never reaches a server.
@@ -25,7 +25,7 @@ const sha256 = (bytes) => createHash("sha256").update(bytes).digest("hex");
  * { files: [{ key, path } | { key, text }], catalogue, packs: { id: version } } for the courses `ours` lists (default: library/ours.json).
  * Also courses: { lang: plan } for the languages with a course plan (not served yet: the app reads them from phase 1's step 2).
  * Throws on anything a device would refuse, on a course plan that fails its checks, on a pack or language ours.json names that isn't there, and (live) on a pack that still
- * needs its native-speaker check.
+ * is waiting for its review.
  */
 export async function buildLibrary({ live = false, ours = JSON.parse(readFileSync(join(ROOT, "library/ours.json"), "utf8")), coursesDir = join(ROOT, "library/courses") } = {}) {
   const seed = JSON.parse(readFileSync(join(ROOT, "library/catalogue-seed.json"), "utf8"));
@@ -37,7 +37,7 @@ export async function buildLibrary({ live = false, ours = JSON.parse(readFileSyn
   };
   let catalogue = { format: "lexicommons-catalogue", v: 1, books: [], lists: {} };
   const languages = Object.keys(ours.languages);
-  const unchecked = new Set(ours.needsNativeCheck ?? []);
+  const unchecked = new Set(ours.awaitingReview ?? []);
 
   // Each language's shared grammar first, so a pack using a later revision's pattern passes.
   for (const lang of languages) {
@@ -66,7 +66,7 @@ export async function buildLibrary({ live = false, ours = JSON.parse(readFileSyn
   const packs = {};
   for (const lang of languages) {
     for (const id of ours.languages[lang]) {
-      if (live && unchecked.has(id)) throw new Error(`${id} still needs its native-speaker check: it may go to staging only.`);
+      if (live && unchecked.has(id)) throw new Error(`${id} is still waiting for its review: it may go to staging only.`);
       const raw = JSON.parse(readFileSync(join(ROOT, "packs", `${id}.json`), "utf8"));
       if (raw.id !== id || raw.language !== lang) throw new Error(`packs/${id}.json is ${raw.id} in ${raw.language}, not ${id} in ${lang}.`);
       const installed = await defaultInstalled(catalogue, lang, fetchPack, id);

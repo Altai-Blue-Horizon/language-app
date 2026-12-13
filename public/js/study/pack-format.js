@@ -114,12 +114,18 @@ export function upgradeChange(change) {
  * scripts/test-packs.mjs fingerprints the check's code and fails until it's bumped and the fingerprint in
  * scripts/fixtures/pack-checks.json is updated. Every stored pack is then checked in full once more, at its next start.
  */
-export const PACK_CHECKS = 16; // 16: a pack in a language of its own (languageDef, 12 Nov 2026); 15: a pack's teaches: "script" (8 Nov 2026); 14: a Russian word's stress mark as its reading (8 Nov 2026); 13: an item's otherGender (8 Nov 2026); 12: a copy into another learner language says its own means (6 Nov 2026); 2: a pack's own patterns as <pack id>.<id>, and same (2 Nov 2026); 3: lessons (4 Nov 2026); 4: a lesson word's article (4 Nov 2026); 5: plain cards (4 Nov 2026); 6: a lesson word's picture, and a phrase's readings (4 Nov 2026); 7: units, and a lesson's theme (4 Nov 2026); 8: version 2, one kind of item (5 Nov 2026); 9: extras and tags on a plain item (5 Nov 2026); 10: an item's shapes (5 Nov 2026); 11: an item's copyOf (5 Nov 2026)
+export const PACK_CHECKS = 17; // 17: stories and speaking tasks, and a lesson's new words up to 20, more refused instead of cut (13 Dec 2026); 16: a pack in a language of its own (languageDef, 12 Nov 2026); 15: a pack's teaches: "script" (8 Nov 2026); 14: a Russian word's stress mark as its reading (8 Nov 2026); 13: an item's otherGender (8 Nov 2026); 12: a copy into another learner language says its own means (6 Nov 2026); 2: a pack's own patterns as <pack id>.<id>, and same (2 Nov 2026); 3: lessons (4 Nov 2026); 4: a lesson word's article (4 Nov 2026); 5: plain cards (4 Nov 2026); 6: a lesson word's picture, and a phrase's readings (4 Nov 2026); 7: units, and a lesson's theme (4 Nov 2026); 8: version 2, one kind of item (5 Nov 2026); 9: extras and tags on a plain item (5 Nov 2026); 10: an item's shapes (5 Nov 2026); 11: an item's copyOf (5 Nov 2026)
 
 export const PACK_LIMITS = {
   items: ITEM_LIMITS.items, // items in one pack
   lessons: 500,
-  lessonWords: 12, // new words in one lesson
+  lessonWords: 20, // new words in one lesson (a lesson has 12 to 20 new items: study/course-plan.js LESSON_ITEMS)
+  stories: 200,
+  storyLines: 40,
+  questions: 6,
+  tasks: 200,
+  taskParts: 8,
+  accept: 12,
   words: 16, // words in one sentence
   word: 40, // characters in one word as written
   lemma: 48,
@@ -164,7 +170,7 @@ const CHUNK_ID = /^[\p{Ll}\p{N}][\p{Ll}\p{N}-]{0,47}$/u;
 // lowercase dictionary form may hold them.
 const LEMMA = { lower: /^[\p{Ll}\u02BB\u02BC](?:[\p{Ll}\p{M}\u02BB\u02BC'’ -]|[\u200C\u200D](?=\p{Ll}))*$/u, any: /^\p{L}(?:[\p{L}\p{M}'’ -]|[\u200C\u200D](?=\p{L}))*$/u };
 const HAS_ALNUM = /[\p{L}\p{N}]/u;
-const PACK_FIELDS = new Set(["format", "version", "id", "name", "about", "language", "languageDef", "from", "copiedFrom", "teaches", "topics", "words", "readings", "chunks", "patterns", "items", "lessons", "units"]);
+const PACK_FIELDS = new Set(["format", "version", "id", "name", "about", "language", "languageDef", "from", "copiedFrom", "teaches", "topics", "words", "readings", "chunks", "patterns", "items", "lessons", "units", "stories", "tasks"]);
 // An item's fields in the learner's language: what a copy into another learner language says in its own (copyOf).
 const SIDE_FIELDS = new Set(["means", "literal", "english", "moved"]);
 const ITEM_FIELDS = new Set(["id", "copyOf", "topic", "concepts", "chunks", "text", "means", "reading", "words", "punct", "literal", "english", "moved", "wrong", "otherGender", "gap", "shapes", "sentence", "sentenceBack", "cloze", "extras", "tags"]);
@@ -229,9 +235,11 @@ export function checkRulesOf(language) {
 // Rules 15 only add a pack's teaches, which a pack checked before can't have (the field was dropped), so a proof under 14 still holds.
 // Rules 14 only let a Russian word carry its stress mark as a reading, which a Russian pack checked before can't have (a reading was refused),
 // and change no other language's, so a proof under 13 still holds (a Russian pack's proof names Russian's rules, which changed: it's checked again).
+// Rules 17 add stories and tasks, which a pack checked before can't have (the fields were left out with a warning), and keep a lesson's new
+// words up to 20 (before: cut at 12, so a stored pack holds at most 12), so a proof under 16 still holds.
 // Rules 16 only add a pack's languageDef (a language Lexicommons doesn't list), which a pack checked before can't have (the field was dropped,
 // and its language was refused), so a proof under 15 still holds.
-const proofStillGood = (checks, pack) => checks === PACK_CHECKS || checks === 15 || checks === 14 || checks === 13 || checks === 12 || checks === 11 || checks === 10 || checks === 9 || checks === 8 || checks === 7 || ((checks === 5 || checks === 6) && pack?.lessons === undefined) || ((checks === 3 || checks === 4) && pack?.cards === undefined && pack?.lessons === undefined);
+const proofStillGood = (checks, pack) => checks === PACK_CHECKS || checks === 16 || checks === 15 || checks === 14 || checks === 13 || checks === 12 || checks === 11 || checks === 10 || checks === 9 || checks === 8 || checks === 7 || ((checks === 5 || checks === 6) && pack?.lessons === undefined) || ((checks === 3 || checks === 4) && pack?.cards === undefined && pack?.lessons === undefined);
 
 /** What a public pack fully checked at a version is kept with: the rules it passed under, and that version. */
 export const checkedProof = (pack, version) => ({ checks: PACK_CHECKS, rules: checkRulesOf(pack?.language), version });
@@ -599,6 +607,7 @@ function checkLessons(value, { items, chunks, patterns, units }, r) {
     if (seen.has(id)) r.error(`${at}.id`, `${at}: another lesson has the id ${id}.`);
     seen.add(id);
     const title = r.text(lesson.title, `${at}.title`, PACK_LIMITS.name, { required: true });
+    if (Array.isArray(lesson.words) && lesson.words.length > PACK_LIMITS.lessonWords) r.error(`${at}.words`, `${at}: a lesson teaches at most ${PACK_LIMITS.lessonWords} new words.`);
     const words = Array.isArray(lesson.words) ? lesson.words.slice(0, PACK_LIMITS.lessonWords).flatMap((word, w) => {
       if (!isObject(word) || !plain(word.lemma) || !Array.isArray(word.forms) || word.forms.some((form) => !plain(form))) return r.error(`${at}.words[${w}]`, `${at}: a word is { lemma, forms, means }.`), [];
       const article = word.article === undefined ? null : r.text(word.article, `${at}.words[${w}].article`, 24);
@@ -623,6 +632,80 @@ function checkLessons(value, { items, chunks, patterns, units }, r) {
     for (const item of held) if (!ids.has(item)) r.error(`${at}.items`, `${at}: "${item.slice(0, 40)}" isn't one of the pack's items.`);
     if (!held.length) r.error(`${at}.items`, `${at}: a lesson runs on at least one sentence.`);
     return [{ id, title, ...(unit ? { unit } : {}), ...(theme ? { theme } : {}), words, phrases, concept, items: held }];
+  });
+}
+
+// A story's or a model answer's words, as a sentence's are: [text] or [text, lemma] (study/course-plan.js checks they're taught).
+function checkWordsLine(value, at, r) {
+  const words = r.list(value, at, PACK_LIMITS.storyLines * PACK_LIMITS.words, { min: 1 });
+  return words.flatMap((word, w) => {
+    if (!Array.isArray(word) || !word.length || word.length > 2 || word.some((part) => part !== null && typeof part !== "string")) return r.error(`${at}[${w}]`, `${at}[${w}] is [text] or [text, lemma].`), [];
+    const text = r.text(word[0], `${at}[${w}]`, PACK_LIMITS.word, { required: true });
+    const lemma = word[1] ? r.text(word[1], `${at}[${w}]`, PACK_LIMITS.lemma) : null;
+    return text ? [lemma ? [text, lemma] : [text]] : [];
+  });
+}
+
+function checkChunkRefs(value, at, chunks, r) {
+  const ids = r.list(value, at, PACK_LIMITS.unitsPerItem * 4).map((one) => plain(one).replace(/^c:/, ""));
+  for (const id of ids) if (!chunks.has(id)) r.error(at, `${at}: the phrase "${id.slice(0, 40)}" isn't one of the pack's chunks.`);
+  return ids;
+}
+
+// Stories (the input strand): lines of known words with their meaning, a few glossed new words, and questions to answer.
+function checkStories(value, { chunks }, r) {
+  const seen = new Set();
+  return r.list(value, "stories", PACK_LIMITS.stories).flatMap((story, i) => {
+    const at = `stories[${i}]`;
+    if (!isObject(story)) return r.error(at, `${at} must be an object.`), [];
+    const id = plain(story.id);
+    if (!/^[a-z0-9-]{1,48}$/.test(id)) r.error(`${at}.id`, `${at}: id must be lowercase letters, digits and dashes.`);
+    if (seen.has(id)) r.error(`${at}.id`, `${at}: another story has the id ${id}.`);
+    seen.add(id);
+    const title = r.text(story.title, `${at}.title`, PACK_LIMITS.name, { required: true });
+    const lines = r.list(story.lines, `${at}.lines`, PACK_LIMITS.storyLines, { min: 1 }).flatMap((line, l) => {
+      const la = `${at}.lines[${l}]`;
+      if (!isObject(line)) return r.error(la, `${la} must be an object.`), [];
+      const who = line.who === undefined ? null : r.text(line.who, `${la}.who`, PACK_LIMITS.name);
+      const out = { ...(who ? { who } : {}), text: r.text(line.text, `${la}.text`, PACK_LIMITS.sentence, { required: true }), means: r.text(line.means, `${la}.means`, PACK_LIMITS.sentence, { required: true }), words: checkWordsLine(line.words, `${la}.words`, r) };
+      const ids = checkChunkRefs(line.chunks, `${la}.chunks`, chunks, r);
+      return [ids.length ? { ...out, chunks: ids } : out];
+    });
+    const glossed = Object.fromEntries(r.map(story.glossed, `${at}.glossed`, 50).map(([lemma, means]) => [plain(lemma), r.text(means, `${at}.glossed.${lemma}`, PACK_LIMITS.sentence, { required: true })]));
+    const questions = r.list(story.questions, `${at}.questions`, PACK_LIMITS.questions, { min: 1 }).flatMap((question, q) => {
+      const qa = `${at}.questions[${q}]`;
+      if (!isObject(question)) return r.error(qa, `${qa} must be an object.`), [];
+      const options = r.list(question.options, `${qa}.options`, PACK_LIMITS.options, { min: 2 }).map((option, o) => r.text(option, `${qa}.options[${o}]`, PACK_LIMITS.sentence, { required: true }));
+      if (!Number.isInteger(question.answer) || question.answer < 0 || question.answer >= options.length) r.error(`${qa}.answer`, `${qa}: answer is the place of the right option (0 for the first).`);
+      return [{ q: r.text(question.q, `${qa}.q`, PACK_LIMITS.sentence, { required: true }), options, answer: question.answer }];
+    });
+    return [{ id, title, lines, glossed, questions }];
+  });
+}
+
+// Speaking tasks (the output strand): what to say, the parts the answer must contain with the ways each may be said, and a model.
+function checkTasks(value, { chunks }, r) {
+  const seen = new Set();
+  return r.list(value, "tasks", PACK_LIMITS.tasks).flatMap((task, i) => {
+    const at = `tasks[${i}]`;
+    if (!isObject(task)) return r.error(at, `${at} must be an object.`), [];
+    const id = plain(task.id);
+    if (!/^[a-z0-9-]{1,48}$/.test(id)) r.error(`${at}.id`, `${at}: id must be lowercase letters, digits and dashes.`);
+    if (seen.has(id)) r.error(`${at}.id`, `${at}: another task has the id ${id}.`);
+    seen.add(id);
+    if (task.kind !== "speaking") r.error(`${at}.kind`, `${at}: kind is "speaking".`);
+    const parts = r.list(task.parts, `${at}.parts`, PACK_LIMITS.taskParts, { min: 1 }).flatMap((part, p) => {
+      const pa = `${at}.parts[${p}]`;
+      if (!isObject(part)) return r.error(pa, `${pa} must be an object.`), [];
+      const accept = r.list(part.accept, `${pa}.accept`, PACK_LIMITS.accept, { min: 1 }).map((one, a) => r.text(one, `${pa}.accept[${a}]`, PACK_LIMITS.sentence, { required: true }));
+      return [{ says: r.text(part.says, `${pa}.says`, PACK_LIMITS.sentence, { required: true }), accept }];
+    });
+    const model = isObject(task.model) ? { text: r.text(task.model.text, `${at}.model.text`, PACK_LIMITS.sentence, { required: true }), words: checkWordsLine(task.model.words, `${at}.model.words`, r) } : (r.error(`${at}.model`, `${at}: a task has a model answer { text, words }.`), null);
+    if (model) {
+      const ids = checkChunkRefs(task.model.chunks, `${at}.model.chunks`, chunks, r);
+      if (ids.length) model.chunks = ids;
+    }
+    return [{ id, kind: "speaking", prompt: r.text(task.prompt, `${at}.prompt`, PACK_LIMITS.sentence, { required: true }), parts, model }];
   });
 }
 
@@ -830,6 +913,8 @@ export function* checkPackSteps(given, { installed: others_ = [] } = {}) {
   const units = checkUnits(value.units, r);
   const lessons = checkLessons(value.lessons, { items, chunks: ctx.chunks, patterns: new Set([...Object.keys(catalogue), ...Object.keys(patterns)]), units: new Set(units.map((unit) => unit.id)) }, r);
   checkUnitOrder(units, lessons, r);
+  const stories = checkStories(value.stories, { chunks: ctx.chunks }, r);
+  const tasks = checkTasks(value.tasks, { chunks: ctx.chunks }, r);
   // A script's cards are a letter and how it's said, played as a deck: nothing else the games of a script would ask wrongly.
   if (teaches) {
     const others = items.filter((item) => isSentence(item) || item.cloze || !item.means).map((item) => item.id);
@@ -855,6 +940,8 @@ export function* checkPackSteps(given, { installed: others_ = [] } = {}) {
     items,
     ...(lessons.length ? { lessons } : {}),
     ...(units.length ? { units } : {}),
+    ...(stories.length ? { stories } : {}),
+    ...(tasks.length ? { tasks } : {}),
   });
 }
 
