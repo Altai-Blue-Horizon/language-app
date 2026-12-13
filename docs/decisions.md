@@ -2,6 +2,10 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 13 Dec 2026 – Full unit paths in phase 1; checked can-dos; a real test-out
+
+Rafael: phase 1 carries the whole unit path (lessons, story, speaking, speed round, can-do check), so his test shows the app as meant; unit 1 becomes a full Roma unit; the test-out is a real, research-based test (recall, sampled, adaptive, about 85%, verified over time in Practice) and earns the can-do like the check does; the Practice path's focus is chosen by the learner or the system; the map zooms like a map app. Reason: a can-do must rest on evidence the app checks itself. Feasible because Lexicommons already brings an on-device recognizer (Whisper) and a story reader; Kazakh recognition is tested before it is relied on.
+
 ## 13 Dec 2026 – Units with their own path; sessions of fixed length; the Practice path keeps its focus
 
 Interview with Rafael after an audit of the day's decisions. A unit is a place on the map with its own path (3–4 lessons with story, speaking and speed round in between), opened from the map in a panel and shown inline in the path view; its stops go in order and the whole path opens the next places (A), with "Can't speak now" for every speaking stop. A session is a number of questions; when a lesson runs low on new items, earlier items of the lesson fill it. The Practice path stays (from his working document), with a focus and varied stops of known material; the treasure shelf is one row above it. Reason: optional extras get skipped, so a can-do would rest on vocabulary alone; bigger units also keep the map readable on a phone; a fixed session length keeps the routine predictable, as Duolingo's lessons do. Not built yet: the course format and network rules still know units as lessons only, and need a change agreed step by step.
