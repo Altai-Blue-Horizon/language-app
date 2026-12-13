@@ -2,6 +2,10 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 13 Dec 2026 – Four kinds of practice; lessons split into sessions
+
+Rafael chose to make Nation's four strands (input, output, study, fluency) the backbone of the strategy: every unit has a can-do goal and ends with a story or dialogue of known words, an output task and a speed round; progress is shown as can-dos. A lesson becomes a topic chunk of about 12–20 new items; the session size (5, 7, 9) is how many of them one session takes. Reason: apps mostly train study alone, so learners feel progress they can't use; the research on spacing, explicit grammar, lexical coverage, retrieval direction and chunks supports each part (strategy, Four kinds of practice). The units' endings are built in phase 2 with the A1 course; units written now already get a can-do goal so they need no rework.
+
 ## 13 Dec 2026 – The map's outline is drawn once and checked in
 
 The Learn map's outline comes from Natural Earth's countries at 1:50m (public domain; downloaded through Rafael's browser on 13 Dec 2026, since this workspace can't reach GitHub's raw files). `scripts/build-map.mjs` turns it, by a recipe per map (`library/maps/<map>.recipe.json`: the course's own countries, the grey neighbours, the frame, the detail kept), into `library/maps/<map>.json`: SVG outlines in a frame, about 17 KB for Italy. That file is checked in; the 3 MB source is not (it is downloaded again only to change a map). One projection (`public/js/study/map-outline.js` project) places both the outline and the dots, so they always agree. The build refuses a course whose map is missing or has a place off the land (a coastal town may sit up to 8 units off the simplified coast: Venezia's centre falls in the lagoon at this scale). Reason: works offline, no map service or new library in the app, a new map is one recipe, and a wrong coordinate is caught before any learner sees it.

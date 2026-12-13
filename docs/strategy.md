@@ -20,6 +20,24 @@ Copied from the working document on 3 Dec 2026. How learning works in the app. E
 - **Base:** the Lexicommons shell and learning engine (FSRS, evidence store, games), adapted carefully. Languages are added one at a time.
 - **Lean content.** No padding: fast learners must be able to move fast.
 
+## Four kinds of practice
+
+The app teaches the whole language, not just its words (Rafael, 13 Dec 2026: "the app should really be holistic"). It follows the best-supported framework for course design, Nation's four strands: a balanced course gives roughly equal time to
+
+| Strand | What the learner does | In the app |
+| --- | --- | --- |
+| **Input** | reads and listens to understand something | the unit's story or dialogue; later the reading section, podcasts, songs |
+| **Output** | says or writes something so that someone understands | the unit's output task; speaking and writing exercises |
+| **Study** | deliberate work on words, forms and grammar | lessons, Practice, drills, rule cards |
+| **Fluency** | uses what is already well known, fast | the unit's speed round; later timed Practice of high-tier items |
+
+Language apps mostly offer study and a little input; real ability needs all four. Research behind it: spaced retrieval (the scheduler), explicit grammar beats hidden grammar (rule cards), input needs about 95–98% known words to teach (stories built from known words), recognising and producing are separate skills (the three memories), and chunks build fluency (phrases as items).
+
+- **A unit has a can-do goal** in plain words ("Order a coffee and pay"). Its lessons teach what the goal needs; it ends with the three other strands: a short **story or dialogue** made only of words the learner knows (input), one **output task** (output) and a **speed round** of the unit's items (fluency).
+- **Progress is shown as what learners can do,** not as lessons ticked off: a done unit adds its can-do to "What you can do" (Me), and its items carry their tiers. Nothing shows progress that memory doesn't back.
+- **Nothing blocks:** the unit's ending can be skipped like anything else, but the unit counts as fully done only with it.
+- **Measured:** anonymous measuring counts the time spent in each strand, so the balance can be checked and tuned.
+
 ## Learn and Practice
 
 Practice was called Repeat until 10 Dec 2026.
@@ -35,7 +53,7 @@ Practice is the default and Learn is the choice. Learn moves you forward; Practi
 
 **On the Learn path,** each unit shows its memory strength, and a "Prove it" challenge (typing, no hints) can be taken per unit; passing it lifts the unit's items.
 
-**Session size** is one setting for both modes: Small (default), Medium or Large = 5, 7 or 9 new items in Learn, 10, 15 or 20 due items in Practice, about 3–5, 5–7 or 8–9 minutes. Mistakes come back once before the end; another session can always follow. Large is meant for learners who already know some of the language, so they move faster (Rafael, 13 Dec 2026).
+**Session size** is one setting for both modes: Small (default), Medium or Large = 5, 7 or 9 new items per Learn session, 10, 15 or 20 due items in Practice, about 3–5, 5–7 or 8–9 minutes. Mistakes come back once before the end; another session can always follow. Large is meant for learners who already know some of the language, so they move faster (Rafael, 13 Dec 2026).
 
 ## The app's tabs
 
@@ -72,8 +90,9 @@ The Learn path is a network, shown as a map of the country where the language is
 - **Items first:** words and verb forms are introduced one at a time, Memrise style, with a picture where possible.
 - **Then in sentences:** each new item soon appears in short sentences where everything else is known.
 - **Grammar is discovered:** learners meet the forms in exercises first; the rule card follows after the first examples. Grammar has three depths: a plain-words rule card for everyone; a "More" view with terms, full tables and exceptions (default set by "Grammar: simple / detailed"); and a grammar section to look up every pattern met. Exercises always ask for forms; naming a grammar term only exists with detailed grammar on and counts little.
-- **Size, chosen by the learner:** 5, 7 or 9 new items per lesson, default 5. A new item is a new word, a new pattern, or each new irregular form; regular forms come along with their pattern. Each item comes back about 5 times in the lesson (about 25, 35 or 45 questions). At 9, early items return more often so they aren't lost.
-- **Mistakes in a lesson** come back before the lesson ends.
+- **Lessons and sessions** (Rafael, 13 Dec 2026): a lesson is a topic chunk of a unit, about 12–20 new items; a session takes the next 5, 7 or 9 of them (the learner's size, default 5), so the size sets how fast a learner moves through a lesson, not what it contains. A new item is a new word, a phrase learned whole, a new pattern, or each new irregular form; regular forms come along with their pattern; sentences are what items are practised in, never items themselves. Each item comes back about 5 times in its session (about 25, 35 or 45 questions). At 9, early items return more often so they aren't lost.
+- **Order inside a lesson:** items are written in an order where every session, wherever it starts, only uses items taught in it or before (checked automatically).
+- **Mistakes in a session** come back before the session ends.
 
 ## Items and verbs
 
@@ -104,14 +123,14 @@ The full Lexicommons set (18 games) plus new exercise families. Each exercise ha
 - **Dictation:** hear a sentence, type it. Low = some words given; middle = whole sentence with slow replay and word count; high = whole sentence, normal replay only. Checked word by word.
 - **Typing slips:** a small slip (accent, one letter) is "almost": second try, and right then counts as a small step. A slip that makes another real form (*parla* for *parli*) is wrong.
 - **Script and phonetics, for every language:** letters, sounds and reading rules. A short first-letters lesson (6–8 letters), then 1–2 new letters per lesson as words need them; the second script as an optional helper; a full script course on the side. Kazakh gets Latin/Cyrillic switching.
-- **Short stories:** every word tappable (meaning, sound, add to words), read-aloud with highlighting, 2–3 comprehension questions. One optional story at the end of each unit, plus a reading section where stories unlock at about 90% known words. Reading is exposure; only the questions count.
+- **Short stories:** every word tappable (meaning, sound, add to words), read-aloud with highlighting, 2–3 comprehension questions. One story or dialogue at the end of each unit (the input strand, see Four kinds of practice), plus a reading section where stories unlock at about 90% known words. Reading is exposure; only the questions count.
 - **Podcasts and songs:** both planned as formats, starting with openly licensed material (licence and credit kept), own content later.
 - **Dialogues:** scripted dialogues for everyone; conversation with the learner's own AI as an option for those who have one. No paid AI for now.
 - **Output (speaking and writing), three levels, all working offline.** Core rule: only grade what can be checked reliably; never mark a right answer wrong.
   - **Closed:** e.g. translate a sentence. Main answers listed in the pack, usual variants generated (dropped subject, free word order, gender). "My answer should be accepted" reports feed the pack after review. Counts fully.
   - **Guided:** free within a frame, e.g. *Mi chiamo [name] e abito a [city].* Slots accept categories; required forms are checked with grammar data; feedback per part; parts the app can't check are shown as "couldn't check", never as wrong. Counts per checked part.
   - **Free:** e.g. describe your weekend. Offline: a model answer and a checklist, self-rated (counts little). With a teacher (groups) or the learner's own AI: real feedback.
-  - Exercises: answer the question, describe the picture, guided writing, shadowing. **Every unit ends with one output task.** Speaking follows the same levels; offline and for Kazakh it is "say it, compare with the model, rate yourself".
+  - Exercises: answer the question, describe the picture, guided writing, shadowing. **Every unit ends with one output task** (the output strand). Speaking follows the same levels; offline and for Kazakh it is "say it, compare with the model, rate yourself".
 - **The app learns from use:** anonymous answers from online learners reveal missing correct variants and common mistakes (which get their own feedback); answers graded by learners' own AI (with consent) become candidate model answers. Nothing goes live without a human check in the editor; improvements then reach every learner, offline ones included.
 
 ## Practice and timing
@@ -257,7 +276,7 @@ Each phase ends with a usable, tested app; nothing from a later phase is started
 | --- | --- | --- | --- |
 | 0. Foundation | Base runs | Lexicommons stripped down, rulebook, backend jobs added to the abh-learn plugin | The stripped app runs at its own address on the ABH hosting; a test account logs in, learns and syncs between two devices |
 | 1. Core (MVP) | Learning works | Learn/Practice, the Learn map (network of units drawn from the course data), three memories, tiers, session sizes, Practice paths, nickname/email login, offline, sounds and reactions, first-5-minutes flow, anonymous measuring | The builder and 5 testers use it daily for 2 weeks |
-| 2. Italian | First real course (test language) | A1 curriculum with output tasks and optional units, the Knowledge mode with the first knowledge stops, editor and import, building forms, transform, find the mistake | A tester finishes A1 |
+| 2. Italian | First real course (test language) | A1 curriculum with each unit's can-do goal and ending (story or dialogue, output task, speed round) and optional units, the Knowledge mode with the first knowledge stops, editor and import, building forms, transform, find the mistake | A tester finishes A1 |
 | 3. Kazakh | Main language | Script course and switch, ending builder, letter row, audio, Ulgii variants, Kazakh A1 checked by the ABH team | First Kazakh learners from ABH |
 | 4. Motivation | Retention | Streak flames, quests, achievements, Me page, notifications, avatar, coins, unit levels, concept budget | Testers return more often (measured) |
 | 5. Groups and children | Ulgii and classes | Groups, leaders, assignments, class lists, shared devices, children's mode, privacy check | A first class uses it |
@@ -267,6 +286,7 @@ Italian comes first as the test language: problems in the core show up faster in
 
 ## Open questions
 
+- [ ] When a session reaches the end of a lesson with fewer items left than the session size: stop there (shorter session, a "lesson done" moment) or fill up from the next lesson.
 - [ ] The end of a lesson: separate screen, path with panel, or path only. To be decided with mockups.
 - [x] Exact tier boundaries (Rafael, 10 Dec 2026: about ×3 per tier, see Practice and timing).
 - [x] Tier colours and symbols (Rafael, 10 Dec 2026: metals and gems with numbered badges, see Practice and timing).
