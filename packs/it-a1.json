@@ -18,39 +18,39 @@
  },
  "chunks": {
   "ciao": {
-   "text": "Ciao",
+   "text": "ciao",
    "en": "Hi / Bye",
-   "about": "To anyone you say tu to: friends, family, children. It means hello and goodbye."
+   "about": "Hello and goodbye, to anyone you say tu to: friends, family, children. Sounds like \"chow\"."
   },
   "buongiorno": {
-   "text": "Buongiorno",
+   "text": "buongiorno",
    "en": "Good morning",
-   "about": "Hello from morning to early afternoon, to anyone."
+   "about": "Hello (and goodbye) until early afternoon; polite, to strangers and in shops. With friends, ciao. Say \"bwon-JOR-no\"."
   },
   "buonasera": {
-   "text": "Buonasera",
+   "text": "buonasera",
    "en": "Good evening",
-   "about": "Hello from late afternoon on."
+   "about": "Hello or goodbye from late afternoon (about 5 pm) on; polite. Say \"bwo-na-SEH-ra\"."
   },
   "arrivederci": {
-   "text": "Arrivederci",
+   "text": "arrivederci",
    "en": "Goodbye",
-   "about": "Literally until we see again."
+   "about": "Polite goodbye (to strangers, in shops); with friends say ciao. Literally until we see each other again. Hold the double r: \"ar-ree-veh-DER-chee\"."
   },
   "grazie": {
    "text": "grazie",
    "en": "thank you",
-   "about": "Also just thanks."
+   "about": "Also just thanks. Three syllables, the final e spoken: \"GRAHT-tsyeh\"."
   },
   "mi-chiamo": {
    "text": "mi chiamo",
    "en": "my name is",
-   "about": "Literally I call myself."
+   "about": "Literally I call myself. chi sounds like k: \"mee KYAH-mo\"."
   },
   "piacere": {
    "text": "piacere",
    "en": "nice to meet you",
-   "about": "Literally pleasure."
+   "about": "Literally pleasure. Say \"pya-CHEH-reh\"."
   },
   "e-tu": {
    "text": "e tu?",
@@ -58,14 +58,14 @@
    "about": "tu is you, to someone you say tu to."
   },
   "come-stai": {
-   "text": "Come stai?",
-   "en": "How are you?",
-   "about": "To someone you say tu to; literally how stay you."
+   "text": "come stai?",
+   "en": "how are you?",
+   "about": "To someone you say tu to. Italian uses stare (to stay), not essere, for how you are: literally how stay you? stai is one syllable, \"sty\"."
   },
   "prego": {
    "text": "prego",
    "en": "you're welcome",
-   "about": "The answer to grazie."
+   "about": "The answer to grazie; also please, go ahead (holding a door)."
   }
  },
  "patterns": {},
@@ -275,14 +275,14 @@
    ],
    "moved": [],
    "wrong": [
-    "Grazia, ciao!"
+    "Grazzie, ciao!"
    ],
    "gap": {
     "index": 0,
     "options": [
      "Grazie,",
-     "Ciao,",
-     "Buongiorno,"
+     "Buonasera,",
+     "Arrivederci,"
     ]
    }
   },
@@ -325,8 +325,7 @@
     "index": 1,
     "options": [
      "arrivederci",
-     "buongiorno",
-     "ciao"
+     "buonasera"
     ]
    }
   },
@@ -335,26 +334,26 @@
    "topic": "talk",
    "concepts": [],
    "chunks": [
-    "buonasera",
-    "grazie"
+    "grazie",
+    "buonasera"
    ],
-   "text": "Buonasera, grazie!",
-   "means": "Good evening, thank you!",
+   "text": "Grazie, buonasera!",
+   "means": "Thank you, good evening!",
    "words": [
     [
-     "Buonasera,"
+     "Grazie,"
     ],
     [
-     "grazie"
+     "buonasera"
     ]
    ],
    "punct": "!",
    "literal": [
     [
-     "Good evening,"
+     "Thank you,"
     ],
     [
-     "thank you"
+     "good evening"
     ]
    ],
    "english": [
@@ -363,14 +362,13 @@
    ],
    "moved": [],
    "wrong": [
-    "Buonasera, grazia!"
+    "Grazzie, buonasera!"
    ],
    "gap": {
-    "index": 0,
+    "index": 1,
     "options": [
-     "Buonasera,",
-     "Arrivederci,",
-     "Ciao,"
+     "buonasera",
+     "buongiorno"
     ]
    }
   },
@@ -467,8 +465,7 @@
     "Mi"
    ],
    "wrong": [
-    "Mi chiama Giulia.",
-    "Ti chiamo Giulia."
+    "Mi chiamo è Giulia."
    ],
    "gap": {
     "index": 1,
@@ -488,15 +485,11 @@
    "chunks": [
     "piacere"
    ],
-   "text": "Piacere, io sono Rafael.",
+   "text": "Piacere, sono Rafael.",
    "means": "Nice to meet you, I'm Rafael.",
    "words": [
     [
      "Piacere,"
-    ],
-    [
-     "io",
-     "io"
     ],
     [
      "sono",
@@ -512,10 +505,7 @@
      "Pleasure,"
     ],
     [
-     "I"
-    ],
-    [
-     "am"
+     "I am"
     ],
     [
      "Rafael"
@@ -524,20 +514,18 @@
    "english": [
     0,
     1,
-    2,
-    3
+    2
    ],
    "moved": [],
    "wrong": [
-    "Piacere, io è Rafael.",
     "Piacere, io sei Rafael."
    ],
    "gap": {
-    "index": 2,
+    "index": 1,
     "options": [
      "sono",
-     "io",
-     "piacere"
+     "grazie",
+     "ciao"
     ]
    }
   },
@@ -597,8 +585,7 @@
     "Mi"
    ],
    "wrong": [
-    "Mi chiamo Marco, e ti?",
-    "Mi chiama Marco, e tu?"
+    "Mi chiamo è Marco, e tu?"
    ],
    "gap": {
     "index": 4,
@@ -680,15 +667,11 @@
    "chunks": [
     "ciao"
    ],
-   "text": "Ciao, io sono Rafael.",
+   "text": "Ciao, sono Rafael.",
    "means": "Hi, I'm Rafael.",
    "words": [
     [
      "Ciao,"
-    ],
-    [
-     "io",
-     "io"
     ],
     [
      "sono",
@@ -704,10 +687,7 @@
      "Hi,"
     ],
     [
-     "I"
-    ],
-    [
-     "am"
+     "I am"
     ],
     [
      "Rafael"
@@ -716,20 +696,18 @@
    "english": [
     0,
     1,
-    2,
-    3
+    2
    ],
    "moved": [],
    "wrong": [
-    "Ciao, io sei Rafael.",
-    "Ciao, io è Rafael."
+    "Ciao, io sei Rafael."
    ],
    "gap": {
     "index": 1,
     "options": [
-     "io",
-     "tu",
-     "grazie"
+     "sono",
+     "grazie",
+     "piacere"
     ]
    }
   },
@@ -782,8 +760,7 @@
     "mi"
    ],
    "wrong": [
-    "Buongiorno, mi chiama Giulia.",
-    "Buongiorno, ti chiamo Giulia."
+    "Buongiorno, mi chiamo è Giulia."
    ],
    "gap": {
     "index": 0,
@@ -878,8 +855,8 @@
     "index": 0,
     "options": [
      "Bene,",
-     "No,",
-     "Ciao,"
+     "Prego,",
+     "Piacere,"
     ]
    }
   },
@@ -951,11 +928,11 @@
     "ciao",
     "come-stai"
    ],
-   "text": "Ciao Marco, come stai?",
-   "means": "Hi Marco, how are you?",
+   "text": "Ciao, Marco, come stai?",
+   "means": "Hi, Marco, how are you?",
    "words": [
     [
-     "Ciao"
+     "Ciao,"
     ],
     [
      "Marco,"
@@ -970,7 +947,7 @@
    "punct": "?",
    "literal": [
     [
-     "Hi"
+     "Hi,"
     ],
     [
      "Marco,"
@@ -990,14 +967,14 @@
    ],
    "moved": [],
    "wrong": [
-    "Ciao Marco, come stei?"
+    "Ciao, Marco, come stei?"
    ],
    "gap": {
     "index": 0,
     "options": [
-     "Ciao",
-     "Grazie",
-     "Prego"
+     "Ciao,",
+     "Grazie,",
+     "Prego,"
     ]
    }
   },
@@ -1035,14 +1012,14 @@
    "moved": [],
    "wrong": [
     "Si, grazie.",
-    "Sì, grazia."
+    "Sì, grazzie."
    ],
    "gap": {
     "index": 0,
     "options": [
      "Sì,",
-     "Bene,",
-     "Ciao,"
+     "Prego,",
+     "Piacere,"
     ]
    }
   },
@@ -1080,13 +1057,13 @@
    "moved": [],
    "wrong": [
     "Non, grazie.",
-    "No, grazia."
+    "No, grazzie."
    ],
    "gap": {
     "index": 0,
     "options": [
      "No,",
-     "Sì,",
+     "Piacere,",
      "Prego,"
     ]
    }
@@ -1123,7 +1100,7 @@
    ],
    "moved": [],
    "wrong": [
-    "Prega, Giulia!"
+    "Preggo, Giulia!"
    ],
    "gap": {
     "index": 0,
@@ -1229,7 +1206,7 @@
      "forms": [
       "sono"
      ],
-     "means": "sono = am (with io)"
+     "means": "sono = I am (io is usually left out: Sono Marco)"
     }
    ],
    "phrases": [
