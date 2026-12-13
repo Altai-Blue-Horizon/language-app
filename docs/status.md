@@ -17,7 +17,7 @@ Each ends with a test by Rafael on his phone on staging; each screen has its moc
 5. [ ] The Practice tab: top card, treasure shelf, Practice path with its stop types.
 6. [ ] Test-out (fixed and sampled first), measuring, the first 5 minutes; then the 2-week test with 5 testers.
 
-Meanwhile Rafael learns Italian unit 1 on app-test with his account; his answers carry over into the full Roma unit.
+Meanwhile Rafael learns Italian unit 1 on app-test with his account; his answers carry over into the full Roma unit. Unit 1 had its AI review on 13 Dec 2026 (`docs/reviews/it-a1.md`): distractors that were correct Italian replaced, notes and pronunciation added; deployed to app-test.
 
 ## Phase 0 steps
 
