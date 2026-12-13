@@ -371,7 +371,13 @@ export function messageProblem(text, englishText) {
 }
 
 /** The plural categories a plural in this locale must have options for ("one", "few", "other", …); ordinal: a selectordinal's. */
-export const pluralCategories = (code, { ordinal = false } = {}) => new Intl.PluralRules(code, ordinal ? { type: "ordinal" } : undefined).resolvedOptions().pluralCategories;
+// The plural categories in CLDR's order (zero, one, two, few, many, other): engines return them in different orders (Node 22 sorts
+// them, Node 24 and most browsers don't), and a message's options and its checks must not depend on which engine runs them.
+const CLDR_ORDER = ["zero", "one", "two", "few", "many", "other"];
+export const pluralCategories = (code, { ordinal = false } = {}) => {
+  const found = new Intl.PluralRules(code, ordinal ? { type: "ordinal" } : undefined).resolvedOptions().pluralCategories;
+  return CLDR_ORDER.filter((category) => found.includes(category));
+};
 
 // ---------- formatting ----------
 

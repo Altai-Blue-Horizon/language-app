@@ -105,6 +105,7 @@ At the top level: `AGENTS.md` (this rulebook), `CLAUDE.md` (a pointer to it), `R
 
 - `scripts/run-tests.sh`: all tests; ends with `passed=… failed=…`, exit 0 = all passed. GitHub Actions (`.github/workflows/tests.yml`) runs it on every push; the run's summary lists failures.
 - `node scripts/test-<name>.mjs [inputs]`: one test; exit 0 = pass. Tests that need inputs (e.g. the word list) have them in `scripts/test-inputs.txt`.
+- **Running the tests in Claude's workspace** (no package downloads there): link the globally installed tools once, `mkdir -p node_modules && for m in typescript playwright sharp; do ln -sfn $(npm root -g)/$m node_modules/$m; done` (not committed; `node_modules/` is ignored). Then everything passes locally except `test-quiet-browser`, which needs the pinned Chrome for Testing that only GitHub Actions downloads (13 Dec 2026).
 
 - `scripts/wp-local.sh setup`: a WordPress on this computer (SQLite, downloaded into `.wp-local/`) with the `abh-learn` plugin from `plugin/abh-learn/`; ends with `ready`. `scripts/wp-local.sh reset` starts it empty.
 - `scripts/wp-local.sh serve [port]`: the app and its server at `http://localhost:8090/app/` until Ctrl-C.
