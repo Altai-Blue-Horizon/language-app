@@ -114,6 +114,7 @@ Three kinds of items keep the number of reviews small while tracking everything 
 | Irregular paradigm | *essere* · present | forms that must be learned as they are |
 
 - A regular form (*parliamo*) counts for its word and its pattern; an irregular form (*siamo*) for its word and its paradigm.
+- **Nouns come with their article** (Rafael, 13 Dec 2026): a noun is one item together with its article (*il caffè*, *la pizza*, *l'amico*), so its gender comes along; choosing the article and making adjectives agree (*il caffè caldo*, *la pizza calda*) are pattern items with their own rule cards, practised across many nouns. The same idea applies wherever a language marks gender or class on the article.
 - The conjugation sheet trains a pattern (with mixed regular verbs) or an irregular paradigm.
 - **Every answer stores full detail** (verb, person, tense, form), so tracking can later switch to one item per form by recalculation, without losing progress.
 - Weak persons (e.g. voi forms) are kept as statistics, not tiers, and can drive focused Practice.
