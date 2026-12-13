@@ -10,8 +10,8 @@
   [data-part="language-choice"]:not([data-state="selected"]):active { background: var(--fill-active); }
   [data-part="language-choice"][data-state="selected"] { border-color: var(--edge-strong); background: var(--tab-bubble); color: var(--ink-1); }
   /* The pack up front: an outline holding it, as Home's main card. */
-  [data-part="featured-pack"] { display: grid; grid-template-columns: 112px minmax(0, 1fr); align-items: center; gap: var(--space-4); padding: var(--space-3); margin-bottom: 4px; border: 2px solid var(--edge-strong); border-radius: 22px; background: none; box-shadow: 0 4px 0 var(--edge-strong); color: var(--ink-1); text-decoration: none; }
-  [data-part="featured-pack"]:active { transform: translateY(4px); box-shadow: 0 0 0 var(--edge-strong); background: var(--fill-active); }
+  [data-part="featured-pack"] { display: grid; grid-template-columns: 112px minmax(0, 1fr); align-items: center; gap: var(--space-4); padding: var(--space-3); margin-bottom: 4px; border: 2px solid var(--edge-strong); border-radius: 22px; background: none; box-shadow: 0 calc(4px * var(--lift, 1)) 0 var(--edge-strong); color: var(--ink-1); text-decoration: none; }
+  [data-part="featured-pack"]:active { transform: translateY(calc(4px * var(--lift, 1))); box-shadow: 0 0 0 var(--edge-strong); background: var(--fill-active); }
   .lx-feature-text { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
   [data-part="featured-pack"] h2 { margin: 0; font: 700 22px / 1.18 var(--type-head); letter-spacing: -0.01em; }
   [data-part="featured-pack"] .lx-feature-kicker { color: var(--ink-2); font: 500 var(--size-14) / 1.2 var(--type-ui); }
@@ -30,7 +30,7 @@
   /* Everything you can press shows it. */
   .lx-ai-kinds [data-part="request-kind"]:active,
   [data-part="language-choice"]:active { background: var(--fill-active); }
-  [data-part="ai-card"] { padding: var(--space-4); border: 2px solid var(--edge-strong); border-radius: 22px; background: none; box-shadow: 0 4px 0 var(--edge-strong); margin-bottom: 4px; }
+  [data-part="ai-card"] { padding: var(--space-4); border: 2px solid var(--edge-strong); border-radius: 22px; background: none; box-shadow: 0 calc(4px * var(--lift, 1)) 0 var(--edge-strong); margin-bottom: 4px; }
   [data-part="ai-card"] > [data-part="button"] { margin-top: var(--space-3); }
   /* An empty state with its own drawing: no box round it. */
   [data-part="empty-state"]:has(> .lx-empty-art) { display: flex; flex-direction: column; align-items: center; gap: var(--space-3); padding: var(--space-4) 0; border: 0; background: none; text-align: center; }
@@ -44,8 +44,8 @@
   .lx-ai-focal [data-part="request-kinds"] { display: block; }
   /* Never connected: the apps that work, by their own marks, over the card's words. */
   /* Your requests' page: each request a plain row, a hairline between them, its kind's mark with no well (no box around each). */
-  .lx-ai-focal [data-part="request-kind"] { display: flex; align-items: center; gap: var(--space-3); min-height: 96px; padding: var(--space-4); margin-bottom: 4px; border: 2px solid var(--edge-strong); border-radius: 22px; background: none; box-shadow: 0 4px 0 var(--edge-strong); }
-  .lx-ai-focal [data-part="request-kind"]:active { transform: translateY(4px); box-shadow: 0 0 0 var(--edge-strong); background: var(--fill-active); }
+  .lx-ai-focal [data-part="request-kind"] { display: flex; align-items: center; gap: var(--space-3); min-height: 96px; padding: var(--space-4); margin-bottom: 4px; border: 2px solid var(--edge-strong); border-radius: 22px; background: none; box-shadow: 0 calc(4px * var(--lift, 1)) 0 var(--edge-strong); }
+  .lx-ai-focal [data-part="request-kind"]:active { transform: translateY(calc(4px * var(--lift, 1))); box-shadow: 0 0 0 var(--edge-strong); background: var(--fill-active); }
   .lx-ai-focal .lx-kind-title { font: 700 22px / 1.18 var(--type-head); letter-spacing: -0.01em; }
   .lx-ai-focal .lx-kind-sub { color: var(--ink-2); font-size: var(--size-14); }
   .lx-ai-kinds [data-part="request-kinds"] { display: flex; flex-direction: column; gap: 0; }

@@ -257,7 +257,7 @@ Full gamification in the long term, designed fresh (not copied from the old app)
 
 The app has its own character, not a reskin of Lexicommons.
 
-- **One design system, several themes:** buttons, layout and functions stay exactly the same; themes change colours, fonts, backgrounds, decorations and mascot style. Planned themes: NGO (clean, corporate), Kazakh, Mongolian, School. One theme is finished first, the others follow.
+- **One design system, several themes:** buttons, layout and functions stay exactly the same; themes change colours, fonts, backgrounds, decorations and mascot style. Planned themes: NGO (clean, corporate), Kazakh, Mongolian, School. One theme is finished first, the others follow. The NGO theme is the first: Blue Horizon (and Altai night after dark) wear ABH's design system "Altai Blue Horizon": its colours, Literata headings and Onest text, flat shapes with its smaller corners, and the landscape band under a page's title (Rafael, 13 Dec 2026). A theme may change shapes like these; what a button does and where it is stay the same.
 - **Mascots:** animals from Mongolia, with the golden eagle as the main mascot.
 - **Name:** to brainstorm later.
 

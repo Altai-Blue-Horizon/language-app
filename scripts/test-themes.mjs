@@ -264,7 +264,8 @@ test("a new learner starts in the NGO's theme: the first of ours, and theme-boot
   const want = { id: P.DEFAULT_THEME, base: P.readyTheme(P.DEFAULT_THEME).base, tokens: P.readyTokens(P.DEFAULT_THEME) };
   const same = (got) => JSON.stringify(got) === JSON.stringify(want);
   ok(same(bootDefault(boot)), "theme-boot.js's DEFAULT_READY isn't the default theme's tokens: write it again from readyTokens");
-  ok(!same(bootDefault(boot.replace('"--canvas": "#ffffff"', '"--canvas": "#fffffe"'))), "a planted difference passed");
+  const canvas = want.tokens["--canvas"];
+  ok(!same(bootDefault(boot.replace(`"--canvas": "${canvas}"`, `"--canvas": "${canvas === "#000000" ? "#000001" : "#000000"}"`))), "a planted difference passed");
   ok(boot.includes(`saved = { version: 1, theme: "${P.DEFAULT_THEME}", ready: DEFAULT_READY }`), "theme-boot.js puts the default on when nothing is saved");
   // The site's own pages (signing in) wear the NGO's two themes by the phone's light or dark (10 Dec 2026): Altai night's copy too.
   const m = /var NIGHT_READY = (\{[\s\S]*?\n  \});/.exec(boot);

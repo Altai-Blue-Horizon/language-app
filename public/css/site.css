@@ -1,6 +1,7 @@
 /* The public pages: the privacy notice (/privacy) and the terms (/terms). The app's look in the NGO's colors and its Onest: a quiet page,
  * color in the one way forward; light when the device asks for it. (The home page that shared this file is parked: parked/front-page/.) */
 
+@font-face { font-family: "Literata"; src: url("/fonts/literata-semibold.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
 @font-face { font-family: "Instrument Sans"; src: url("/fonts/instrument-sans-var.woff2") format("woff2-variations"); font-weight: 400 700; font-display: swap; }
 @font-face { font-family: "Onest"; src: url("/fonts/onest-var-latin.woff2") format("woff2-variations"); font-weight: 100 900; font-display: swap; unicode-range: U+0000-00FF, U+0100-017F, U+018F, U+01A0-01A1, U+01AF-01B0, U+0218-021B, U+0259, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0300-0304, U+0306-0309, U+030B-030C, U+0323, U+0326-0328, U+1E00-1EFF, U+2000-206F, U+20AC, U+20B4, U+20BA, U+20BD, U+2122, U+2190-2193, U+2212, U+2215, U+FEFF, U+FFFD; }
 @font-face { font-family: "Onest"; src: url("/fonts/onest-var-cyrillic.woff2") format("woff2-variations"); font-weight: 100 900; font-display: swap; unicode-range: U+0400-052F, U+1C80-1C88, U+2116; }
@@ -9,25 +10,25 @@
   /* The NGO's two themes (theme-presets.js), as the sign-in page has them (10 Dec 2026): Altai night when the device is dark. */
   color-scheme: dark;
   --type-ui: "Onest", "Instrument Sans", ui-sans-serif, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --type-head: "Onest", "Instrument Sans", ui-sans-serif, sans-serif;
+  --type-head: "Literata", "Noto Sans Armenian", "Noto Sans Georgian", "Noto Sans Arabic", "Noto Sans Hebrew", Georgia, serif;
   /* The app's reading measure (tokens.css --measure): ~68 characters a line, at most 640 px. */
   --measure: min(31em, 640px);
-  --canvas: #1e3d58;
-  --chrome: #27445e;
-  --well: #2d4963;
-  --hair: rgba(228, 229, 227, 0.09);
-  --edge: rgba(228, 229, 227, 0.14);
-  --ink-1: #f7f5f0;
-  --ink-2: #b7c2ca;
-  --ink-3: #a3b3c1;
-  --solid: #faf8f5;
-  --solid-hover: #d8dcde;
-  --on-solid: #091a28;
-  --ring: rgba(250, 248, 245, 0.6);
-  --go: #f6ca71;
-  --go-deep: #c89d43;
-  --on-go: #030a12;
-  --line-strong: rgba(228, 229, 227, 0.26);
+  --canvas: #1c2431;
+  --chrome: #242c38;
+  --well: #29313d;
+  --hair: rgba(225, 224, 220, 0.09);
+  --edge: rgba(225, 224, 220, 0.14);
+  --ink-1: #f5f2ec;
+  --ink-2: #9fa1a4;
+  --ink-3: #92959b;
+  --solid: #f8f7f3;
+  --solid-hover: #d5d6d5;
+  --on-solid: #080c13;
+  --ring: rgba(248, 247, 243, 0.6);
+  --go: #5c9bd6;
+  --go-deep: #3170a8;
+  --on-go: #020406;
+  --line-strong: #515a68;
   --phone-body: #121211;
   --phone-edge: rgba(228, 229, 227, 0.26);
 }
@@ -35,22 +36,22 @@
   /* Blue Horizon by day. */
   :root {
     color-scheme: light;
-    --canvas: #ffffff;
-    --chrome: #f8f9fa;
-    --well: #f4f5f7;
-    --hair: rgba(51, 78, 104, 0.08);
-    --edge: rgba(51, 78, 104, 0.14);
-    --ink-1: #1e3d58;
-    --ink-2: #5b6f82;
-    --ink-3: #627281;
-    --solid: #132b3f;
-    --solid-hover: #304557;
-    --on-solid: #ffffff;
-    --ring: rgba(19, 43, 63, 0.5);
-    --go: #2c5a80;
-    --go-deep: #013456;
+    --canvas: #f5f2ec;
+    --chrome: #eeebe6;
+    --well: #eae8e3;
+    --hair: rgba(46, 54, 65, 0.08);
+    --edge: rgba(46, 54, 65, 0.14);
+    --ink-1: #1c2431;
+    --ink-2: #62676f;
+    --ink-3: #66696f;
+    --solid: #121822;
+    --solid-hover: #2c313a;
+    --on-solid: #faf8f5;
+    --ring: rgba(18, 24, 34, 0.5);
+    --go: #2a71af;
+    --go-deep: #04497c;
     --on-go: #ffffff;
-    --line-strong: rgba(51, 78, 104, 0.26);
+    --line-strong: #abb8c6;
     --phone-edge: #304557;
   }
 }
@@ -91,11 +92,11 @@ a:focus-visible, .site-button:focus-visible { outline: 2px solid var(--ring); ou
   text-decoration: none;
   white-space: nowrap;
 }
-.site-bar .site-button { border-color: var(--line-strong); box-shadow: 0 3px 0 var(--line-strong); margin-bottom: 3px; }
+.site-bar .site-button { border-color: var(--line-strong); box-shadow: 0 calc(3px * var(--lift, 1)) 0 var(--line-strong); margin-bottom: 3px; }
 .site-button:active { background: var(--well); }
 /* The one way forward. */
-.site-button[data-variant="go"] { min-height: 56px; margin-bottom: 4px; padding: 0 40px; border: 0; border-radius: 16px; background: var(--go); color: var(--on-go); font: 700 18px / 1 var(--type-head); letter-spacing: -0.01em; box-shadow: 0 4px 0 var(--go-deep); }
-.site-button[data-variant="go"]:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--go-deep); background: var(--go); }
+.site-button[data-variant="go"] { min-height: 56px; margin-bottom: 4px; padding: 0 40px; border: 0; border-radius: 16px; background: var(--go); color: var(--on-go); font: 700 18px / 1 var(--type-head); letter-spacing: -0.01em; box-shadow: 0 calc(4px * var(--lift, 1)) 0 var(--go-deep); }
+.site-button[data-variant="go"]:active { transform: translateY(calc(3px * var(--lift, 1))); box-shadow: 0 calc(1px * var(--lift, 1)) 0 var(--go-deep); background: var(--go); }
 @media (hover: hover) {
   .site-button:hover { background: var(--well); }
   .site-button[data-variant="go"]:hover { background: var(--go); filter: brightness(1.06); }
@@ -133,7 +134,7 @@ a:focus-visible, .site-button:focus-visible { outline: 2px solid var(--ring); ou
   border: 2px solid var(--phone-edge);
   border-radius: calc(var(--phone) * 0.16);
   background: var(--phone-body);
-  box-shadow: 0 6px 0 var(--phone-edge);
+  box-shadow: 0 calc(6px * var(--lift, 1)) 0 var(--phone-edge);
 }
 .site-screen { position: relative; overflow: hidden; padding: calc(var(--screen) * 0.115) 0 calc(var(--screen) * 0.115); border-radius: calc(var(--screen) * 0.115); background: #000; }
 .site-screen::before { content: ""; position: absolute; top: calc(var(--screen) * 0.03); left: 50%; width: calc(var(--screen) * 0.28); height: calc(var(--screen) * 0.06); transform: translateX(-50%); border-radius: 999px; background: #1b1b1a; }

@@ -36,14 +36,14 @@
   .lx-signin-ways form { margin: 0; }
   .lx-signin-ways-title { margin: 0; color: var(--ink-2); font: 500 var(--size-14) / 1.3 var(--type-ui); }
   /* A way in: something you press, among others. */
-  .lx-signin [data-part="sign-in-button"] { min-height: 52px; margin-bottom: 3px; border-radius: var(--radius-16); font-weight: 600; box-shadow: 0 3px 0 var(--line-strong); transition: transform 70ms var(--ease-standard), box-shadow 70ms var(--ease-standard); }
+  .lx-signin [data-part="sign-in-button"] { min-height: 52px; margin-bottom: 3px; border-radius: var(--radius-16); font-weight: 600; box-shadow: 0 calc(3px * var(--lift, 1)) 0 var(--line-strong); transition: transform 70ms var(--ease-standard), box-shadow 70ms var(--ease-standard); }
   /* Google's keeps its own colors and face, by Google's rules. */
   .lx-signin [data-part="sign-in-button"]:not([data-variant="google"]) { border: 2px solid var(--line-strong); background: none; color: var(--ink-1); }
-  .lx-signin [data-part="sign-in-button"]:not(:disabled):active { transform: translateY(2px); box-shadow: 0 1px 0 var(--line-strong); }
+  .lx-signin [data-part="sign-in-button"]:not(:disabled):active { transform: translateY(calc(2px * var(--lift, 1))); box-shadow: 0 calc(1px * var(--lift, 1)) 0 var(--line-strong); }
   .lx-signin [data-part="sign-in-button"]:not([data-variant="google"]):not(:disabled):active { background: var(--fill-active); }
   /* The one way forward on these pages. */
-  .lx-signin [data-part="button"][data-variant="white"] { min-height: 56px; margin-bottom: 4px; border: 0; border-radius: var(--radius-16); background: var(--go); color: var(--on-go); font: 700 18px / 1 var(--type-head); letter-spacing: -0.01em; box-shadow: 0 4px 0 var(--go-deep); transition: transform 70ms var(--ease-standard), box-shadow 70ms var(--ease-standard); }
-  .lx-signin [data-part="button"][data-variant="white"]:not(:disabled):active { transform: translateY(3px); box-shadow: 0 1px 0 var(--go-deep); background: var(--go); }
+  .lx-signin [data-part="button"][data-variant="white"] { min-height: 56px; margin-bottom: 4px; border: 0; border-radius: var(--radius-16); background: var(--go); color: var(--on-go); font: 700 18px / 1 var(--type-head); letter-spacing: -0.01em; box-shadow: 0 calc(4px * var(--lift, 1)) 0 var(--go-deep); transition: transform 70ms var(--ease-standard), box-shadow 70ms var(--ease-standard); }
+  .lx-signin [data-part="button"][data-variant="white"]:not(:disabled):active { transform: translateY(calc(3px * var(--lift, 1))); box-shadow: 0 calc(1px * var(--lift, 1)) 0 var(--go-deep); background: var(--go); }
 
   /* Creating an account with a passkey: a row that opens the form under it. */
   .lx-signin-new { margin: 0; }

@@ -449,7 +449,7 @@
     background: var(--solid);
     color: var(--on-solid);
     font: 600 var(--size-20) / 1.1 var(--type-ui);
-    box-shadow: 0 4px 0 var(--edge-strong);
+    box-shadow: 0 calc(4px * var(--lift, 1)) 0 var(--edge-strong);
     transition: background-color var(--dur-200) var(--ease-standard), color var(--dur-200) var(--ease-standard);
   }
   [data-part="mic-button"] > .lx-icon { width: 34px; height: 34px; flex: none; }
@@ -944,7 +944,7 @@
     background: var(--chrome);
     color: var(--ink-1);
     font: 500 var(--size-16) / 1 var(--type-read);
-    box-shadow: 0 1px 0 var(--edge);
+    box-shadow: 0 calc(1px * var(--lift, 1)) 0 var(--edge);
   }
   [data-part="tile"][data-state="right"] { border-color: var(--m-right-edge); color: var(--m-right); background: var(--m-right-bg); }
   [data-part="tile"][data-state="wrong"] { border-color: var(--m-wrong-edge); color: var(--m-wrong); background: var(--m-wrong-bg); }
@@ -1097,7 +1097,7 @@
 
   /* ============ lists and surfaces ============ */
 
-  [data-part="card"] { padding: var(--space-4); border: 1px solid var(--hair); border-radius: var(--radius-16); background: var(--well); }
+  [data-part="card"] { padding: var(--space-4); border: 1px solid var(--hair); border-radius: var(--radius-16); background: var(--face, var(--well)); }
   /* Lists: rows separated by space, not lines. A row that opens something highlights as a whole, rounded, reaching
    * past the text on both sides (its padding is taken back out of the page's gutter). */
   [data-part="list"] { display: flex; flex-direction: column; gap: 2px; margin: 0; padding: 0; list-style: none; }
@@ -1131,8 +1131,8 @@
   [data-part="list-row"] > .lx-icon:last-child { flex: none; width: 18px; height: 18px; color: var(--ink-4); }
   /* A row that opens a sheet over the page is a button, not a way to another page: a border with a hard edge under it (something you
    * press, among other things, docs/design-bible.md), the page's width, and no chevron. Pressing pushes it down onto its edge. */
-  :is(a, button)[data-part="list-row"][data-opens="sheet"] { width: 100%; margin: var(--space-1) 0 calc(var(--space-1) + 3px); border: 2px solid var(--line-strong); border-radius: var(--radius-16); box-shadow: 0 3px 0 var(--line-strong); transition: transform 70ms var(--ease-standard), box-shadow 70ms var(--ease-standard), background-color var(--dur-150) var(--ease-standard); }
-  :is(a, button)[data-part="list-row"][data-opens="sheet"]:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--line-strong); }
+  :is(a, button)[data-part="list-row"][data-opens="sheet"] { width: 100%; margin: var(--space-1) 0 calc(var(--space-1) + 3px); border: 2px solid var(--line-strong); border-radius: var(--radius-16); box-shadow: 0 calc(3px * var(--lift, 1)) 0 var(--line-strong); transition: transform 70ms var(--ease-standard), box-shadow 70ms var(--ease-standard), background-color var(--dur-150) var(--ease-standard); }
+  :is(a, button)[data-part="list-row"][data-opens="sheet"]:active { transform: translateY(calc(2px * var(--lift, 1))); box-shadow: 0 calc(1px * var(--lift, 1)) 0 var(--line-strong); }
   .lx-row-text { display: flex; flex: 1; flex-direction: column; gap: 1px; min-width: 0; }
   .lx-row-title { color: var(--ink-1); }
   .lx-row-sub { color: var(--ink-3); font-size: var(--size-14); line-height: 1.35; }
@@ -2364,7 +2364,7 @@
     border: 2px solid var(--line-strong);
     border-radius: var(--radius-16);
     background: var(--fill);
-    box-shadow: 0 5px 0 var(--line-strong);
+    box-shadow: 0 calc(5px * var(--lift, 1)) 0 var(--line-strong);
     color: var(--ink-1);
     font: 600 var(--size-14) / 1.2 var(--type-ui);
     text-align: center;
@@ -2377,12 +2377,12 @@
   [data-part="way-tile"] .lx-way-art-held { width: 100%; height: 100%; }
   /* Long names may break, never short words: WebKit hyphenated "Tap the picture" as "pic-ture" on a 390-wide tile (7 Nov 2026). */
   [data-part="way-tile"] .lx-way-name { min-width: 0; max-width: 100%; overflow-wrap: anywhere; hyphens: auto; hyphenate-limit-chars: 9 4 4; -webkit-hyphenate-limit-before: 4; -webkit-hyphenate-limit-after: 4; }
-  [data-part="way-tile"]:active { transform: translateY(3px); box-shadow: 0 2px 0 var(--line-strong); }
+  [data-part="way-tile"]:active { transform: translateY(calc(3px * var(--lift, 1))); box-shadow: 0 calc(2px * var(--lift, 1)) 0 var(--line-strong); }
   @media (hover: hover) { [data-part="way-tile"]:hover { border-color: var(--edge); } }
   /* Can't play here, or not before your first words (later): quieter by its ink, still pressable, to say why or start the first lesson. */
-  [data-part="way-tile"]:is([data-state="unavailable"], [data-state="later"]) { border-color: var(--line); background: none; box-shadow: 0 5px 0 var(--line); color: var(--ink-2); }
+  [data-part="way-tile"]:is([data-state="unavailable"], [data-state="later"]) { border-color: var(--line); background: none; box-shadow: 0 calc(5px * var(--lift, 1)) 0 var(--line); color: var(--ink-2); }
   [data-part="way-tile"]:is([data-state="unavailable"], [data-state="later"]) .lx-way-art { color: var(--ink-3); }
-  [data-part="way-tile"]:is([data-state="unavailable"], [data-state="later"]):active { box-shadow: 0 2px 0 var(--line); }
+  [data-part="way-tile"]:is([data-state="unavailable"], [data-state="later"]):active { box-shadow: 0 calc(2px * var(--lift, 1)) 0 var(--line); }
   @media (max-width: 359px) {
     [data-part="way-tile"] { min-height: 92px; padding: 6px var(--space-1); gap: 6px; font-size: var(--size-13, 13px); }
     [data-part="way-tile"] .lx-way-art, [data-part="way-tile"] .lx-way-art > svg { width: 44px; height: 44px; }

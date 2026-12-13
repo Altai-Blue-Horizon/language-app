@@ -14,6 +14,8 @@
 @layer lx.tokens, lx.base, lx.components, lx.presets, lx.page;
 
 
+/* Literata, the ABH design system's headings (theme-presets.js type "abh"): one SemiBold file for every weight, so no weight is ever faked. */
+@font-face { font-family: "Literata"; src: url("/fonts/literata-semibold.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
 @font-face { font-family: "Instrument Sans"; src: url("/fonts/instrument-sans-var.woff2") format("woff2-variations"); font-weight: 400 700; font-display: swap; }
 @font-face { font-family: "Onest"; src: url("/fonts/onest-var-latin.woff2") format("woff2-variations"); font-weight: 100 900; font-display: swap; unicode-range: U+0000-00FF, U+0100-017F, U+018F, U+01A0-01A1, U+01AF-01B0, U+0218-021B, U+0259, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0300-0304, U+0306-0309, U+030B-030C, U+0323, U+0326-0328, U+1E00-1EFF, U+2000-206F, U+20AC, U+20B4, U+20BA, U+20BD, U+2122, U+2190-2193, U+2212, U+2215, U+FEFF, U+FFFD; }
 @font-face { font-family: "Onest"; src: url("/fonts/onest-var-cyrillic.woff2") format("woff2-variations"); font-weight: 100 900; font-display: swap; unicode-range: U+0400-052F, U+1C80-1C88, U+2116; }
@@ -73,6 +75,11 @@
     --radius-16: 16px;
     --radius-24: 24px;
     --radius-full: 999px;
+
+    /* How far a pressable thing stands up from its ground: 1 draws the lifted edge under buttons, cards and answers (and their press
+     * down), 0 makes them flat (the ABH design system's themes, theme-presets.js shape "flat"). Every lifted edge is calc(Npx * --lift).
+     * --face, unset here, is a theme's fill for cards and answers (white on ger-white in Blue Horizon); unset, each keeps its own. */
+    --lift: 1;
 
     /* Controls: 32px like NeedWright on a desk, 44px for touch. The density preset picks one. */
     --control-32: 32px;

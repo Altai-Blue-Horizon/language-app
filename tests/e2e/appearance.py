@@ -44,7 +44,7 @@ try:
         page.goto(f"{BASE}/app/#today", wait_until="networkidle")
         page.wait_for_timeout(1500)
         first = page.evaluate("window.__firstPaint")
-        check(first and first["ready"] == "abh" and first["theme"] == "paper" and first["canvas"] == "#ffffff", f"a new device's first paint is Blue Horizon ({first})")
+        check(first and first["ready"] == "abh" and first["theme"] == "paper" and first["canvas"] == "#f5f2ec", f"a new device's first paint is Blue Horizon ({first})")
         now = page.evaluate("import('/js/lx/theme.js').then((t) => t.themeInUse())")
         check(now["id"] == "abh", f"the app starts in Blue Horizon ({now})")
 

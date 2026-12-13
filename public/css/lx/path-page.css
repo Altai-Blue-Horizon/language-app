@@ -104,7 +104,7 @@
   /* (A placeholder until the solid drawings are in: the theme's flat symbol at the icon's size, in the face's color, pressing in a little.) */
   .lx-ps-face { display: block; width: var(--s, 84px); height: var(--s, 84px); line-height: 0; color: var(--art-stop-face); transition: color 360ms var(--ease-out), transform 90ms var(--ease-standard); }
   .lx-ps-face > svg { display: block; width: 100%; height: 100%; }
-  .lx-ps:active .lx-ps-face:not([data-art="solid"]) { transform: translateY(2px) scale(0.94); }
+  .lx-ps:active .lx-ps-face:not([data-art="solid"]) { transform: translateY(calc(2px * var(--lift, 1))) scale(0.94); }
   /* A solid one: pressed, its face and the near half of its walls go down and right onto the far half, which stays (user units of its 96 box). */
   .lx-ps-face[data-art="solid"] { color: inherit; }
   .lx-ps-face[data-art="solid"] .lx-stop-top { transition: transform 70ms var(--ease-standard); }
@@ -193,8 +193,8 @@
 
   /* ---------- the bubble out of a stop ---------- */
   /* (Over the path: a soft shadow under it, so what it covers reads as under it.) */
-  .lx-path-bubble { position: absolute; z-index: 4; padding: var(--space-4); border: 2px solid var(--line-strong); border-radius: 20px; background: var(--chrome); box-shadow: 0 4px 0 var(--line-strong), 0 18px 44px color-mix(in srgb, #000 60%, transparent); }
-  :root:is([data-theme="paper"], [data-theme="sepia"]) .lx-path-bubble { box-shadow: 0 4px 0 var(--line-strong), 0 16px 40px color-mix(in srgb, #000 16%, transparent); }
+  .lx-path-bubble { position: absolute; z-index: 4; padding: var(--space-4); border: 2px solid var(--line-strong); border-radius: 20px; background: var(--chrome); box-shadow: 0 calc(4px * var(--lift, 1)) 0 var(--line-strong), 0 18px 44px color-mix(in srgb, #000 60%, transparent); }
+  :root:is([data-theme="paper"], [data-theme="sepia"]) .lx-path-bubble { box-shadow: 0 calc(4px * var(--lift, 1)) 0 var(--line-strong), 0 16px 40px color-mix(in srgb, #000 16%, transparent); }
   .lx-bubble-arrow { position: absolute; top: -9px; left: calc(var(--arrow, 50%) - 8px); width: 16px; height: 16px; border-top: 2px solid var(--line-strong); border-left: 2px solid var(--line-strong); background: var(--chrome); transform: rotate(45deg); }
   /* Above its lesson, pointing down at it: the arrow under the bubble, with the bubble's hard edge under the arrow too. */
   .lx-path-bubble[data-side="above"] .lx-bubble-arrow { top: auto; bottom: -9px; border: 0; border-right: 2px solid var(--line-strong); border-bottom: 2px solid var(--line-strong); box-shadow: 3px 3px 0 var(--line-strong); }

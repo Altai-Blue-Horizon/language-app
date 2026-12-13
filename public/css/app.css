@@ -123,4 +123,4 @@ main.narrow .head { font-weight: 700; font-size: 32px; margin-bottom: 4px; }
   font: 700 18px/1 var(--type-head); letter-spacing: -0.01em; box-shadow: 0 4px 0 #5e40c4;
   transition: transform 70ms var(--ease), box-shadow 70ms var(--ease);
 }
-.button.go:active { transform: translateY(3px); box-shadow: 0 1px 0 #5e40c4; }
+.button.go:active { transform: translateY(calc(3px * var(--lift, 1))); box-shadow: 0 1px 0 #5e40c4; }

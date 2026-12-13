@@ -567,6 +567,7 @@ const SHELL = [
   "/fonts/onest-var-latin.woff2",
   "/fonts/onest-var-cyrillic.woff2",
   "/fonts/geist-mono-var-latin.woff2",
+  "/fonts/literata-semibold.woff2",
 ];
 const NEVER_CACHE = [
   "/api/",

@@ -2,6 +2,20 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 13 Dec 2026 – The app in ABH's design system, before milestone 2
+
+Rafael chose to bring his design system "Altai Blue Horizon" to the whole app before the map (option B), and with its shapes too (option B
+again), after seeing the real screens tried both ways on the canvas. Built through the theme engine, so every screen changes at once and no
+other theme does: Blue Horizon and Altai night take the design system's colours (`theme-presets.js` OURS, eagle gold never text on the light
+ground), type "abh" (Literata headings, Onest text), shape "flat", face (white cards by day), edge (glacier lines), band (the landscape strips)
+and title (high-sky). Three new tokens carry the shapes: `--lift` (1 draws the lifted edge under buttons, cards and answers, 0 makes them flat:
+all 70 lifted edges and 24 presses in the CSS are `calc(Npx * var(--lift, 1))`), `--face` (the fill of cards and answers) and `--band` with
+`--band-height` and `--band-room` (drawn at the header's foot, `shell.css`). Literata is one SemiBold file of our own (the one WordPress's
+Twenty Twenty-Five ships, OFL, in NOTICE), declared for every weight so none is faked, and kept offline by the service worker. The public pages,
+the sign-in page's bar and the installed app's colours follow the new grounds. Reason: one look across the app, and the map built once in it;
+a token per shape keeps the other 150 themes exactly as they were (`test-design-system`). The two theme pictures in Appearance were made by a
+one-off copy of `build-theme-tiles.mjs`'s crop on this computer's Chrome (its pinned Chrome for Testing isn't here), from a newcomer's Home.
+
 ## 13 Dec 2026 – Milestone 1: the course format v2, and lessons taught in sessions now
 
 Course plans are format abh-course version 2: a unit has a can-do goal and a path of stops ({ lesson }, { story }, { speaking }, { speed: true }, { test: true }), and is done when its whole path is (Rafael's A). Stories and speaking tasks live in the packs (pack-format.js `stories`, `tasks`), so all content has one source. The checks (course-plan.js) hold lessons to 12–20 new items, each practisable in its own session (form-aware: sei after sono counts by its form), stories to known words (at most 5% glossed new ones) and to a third of their words from earlier units outside the start, and the path to one unit test at its end. The course tests run on a generated course (`scripts/fixtures/synthetic-course.mjs`), not on Lexicommons' path, whose lessons are smaller than ours. A course unit's tier is the tier 80% of its items reached (course-network.js courseUnitTier); an item's own tier stays its weakest trained skill. The review mark is `awaitingReview` (ours.json). Pulled forward from milestone 2 with Rafael's approval: a lesson session brings at most 7 new things (lesson.js SESSION_NEW, the most the current 15-question lesson carries, as measured), in the order the sentences first use them, and a lesson counts as done only when all its new things are met (plan.js lessonDone), so Roma's bigger lessons can be learned now; the 5/7/9 setting and longer sessions stay in milestone 2. Lexicommons' lesson-word limit went from 12 (cut silently) to 20 (refused beyond). Reason: the strategy's structure, held by automatic checks, without degrading today's learning.

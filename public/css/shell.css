@@ -164,10 +164,10 @@
    * (--header-room: the header's own height, which is fixed) and fading as it scrolls away under it. Its buttons are glass,
    * as the bar is. Then the same fade at the foot, under the floating bar. Both fade to --page-ground: the canvas, or the
    * color a page paints itself (set it on :root while that page is up). Not in Translate, whose header is its own. */
-  :root { --page-ground: var(--canvas); --header-room: calc(var(--space-3) * 2 + 40px + env(safe-area-inset-top)); }
+  :root { --page-ground: var(--canvas); --header-room: calc(var(--space-3) * 2 + 40px + env(safe-area-inset-top) + var(--band-room, 0px)); }
   /* A computer: the title is the page's heading (components.css, 28 px), with room over it (frame.md §3). Translate keeps its own header. */
   @media (min-width: 1024px) {
-    :root:not([data-translate]):has([data-part="app"] > [data-part="tab-bar"]) { --header-room: calc(var(--space-6) + var(--space-3) + 40px); }
+    :root:not([data-translate]):has([data-part="app"] > [data-part="tab-bar"]) { --header-room: calc(var(--space-6) + var(--space-3) + 40px + var(--band-room, 0px)); }
     :root:not([data-translate]) [data-part="app"]:has(> [data-part="tab-bar"]) > [data-part="app-header"] { padding-top: var(--space-6); }
   }
   :root:not([data-translate]) [data-part="app"] > [data-part="app-header"] { background: none; box-shadow: none; clip-path: none; }
@@ -189,6 +189,19 @@
     backdrop-filter: blur(4px);
     -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - var(--header-band)), transparent);
     mask-image: linear-gradient(to bottom, #000 calc(100% - var(--header-band)), transparent);
+  }
+  /* A theme's landscape band (the ABH design system: flat strips of sky, glacier, steppe and sand) along the foot of the header, under the
+     page's title: --band paints it, --band-height is its height and --band-room the room it adds under the title (theme-presets.js band).
+     A theme without one sets none of them, and the header is as it was. */
+  :root:not([data-translate]) [data-part="app"] > [data-part="app-header"] { padding-bottom: calc(var(--space-3) + var(--band-room, 0px)); }
+  :root:not([data-translate]) [data-part="app"] > [data-part="app-header"]::before {
+    content: "";
+    position: absolute;
+    inset-inline: 0;
+    bottom: 0;
+    height: var(--band-height, 0px);
+    background: var(--band, none);
+    pointer-events: none;
   }
   /* The same solid band on every theme, a look with its own picture too (theme.js data-has-picture): the picture stays under the page and
      never shows through the bar. */
@@ -375,8 +388,8 @@
   [data-settings] .lx-swatches { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-2); }
   /* Under 360 px (a 320 phone), two a row: a name gets ~120 px and stays whole at its own size (three across left 72, and Luxembourg broke). */
   @media (max-width: 359px) { [data-settings] .lx-swatches { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-  [data-settings] [data-part="theme-swatch"] { margin-bottom: 3px; border: 2px solid var(--line); box-shadow: 0 3px 0 var(--line); }
-  [data-settings] [data-part="theme-swatch"][aria-pressed="true"] { border-color: var(--line-strong); box-shadow: 0 3px 0 var(--line-strong), inset 0 0 0 1px var(--line-strong); }
+  [data-settings] [data-part="theme-swatch"] { margin-bottom: 3px; border: 2px solid var(--line); box-shadow: 0 calc(3px * var(--lift, 1)) 0 var(--line); }
+  [data-settings] [data-part="theme-swatch"][aria-pressed="true"] { border-color: var(--line-strong); box-shadow: 0 calc(3px * var(--lift, 1)) 0 var(--line-strong), inset 0 0 0 1px var(--line-strong); }
   [data-settings] [data-part="theme-swatch"][aria-pressed="true"] .lx-swatch-name { font-weight: 700; }
   [data-settings] .lx-theme-picker > [data-part="group-note"] { display: none; }
   /* Picking a pause's days, in its sheet: two fields side by side, the button under them, nothing past the sheet's edge. */

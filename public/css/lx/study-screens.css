@@ -56,8 +56,8 @@
      the gear in it is a phone's, where the gear sits over the card's edge; on a wide card it read as a circle cutting the card's border. The
      card takes the doors' own border again (redesign.css hides it under the notch's drawing), and its words end clear of the gear. */
   @media (min-width: 1024px) {
-    [data-part="study-door"][data-door="practice"] { border-color: var(--line-strong); box-shadow: 0 3px 0 var(--line-strong); }
-    [data-part="study-door"][data-door="practice"]:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--line-strong); }
+    [data-part="study-door"][data-door="practice"] { border-color: var(--line-strong); box-shadow: 0 calc(3px * var(--lift, 1)) 0 var(--line-strong); }
+    [data-part="study-door"][data-door="practice"]:active { transform: translateY(calc(2px * var(--lift, 1))); box-shadow: 0 calc(1px * var(--lift, 1)) 0 var(--line-strong); }
     [data-part="study-door"][data-door="practice"] > svg.lx-edge { display: none; }
     [data-part="study-door"][data-door="practice"] > .lx-door-words { padding-inline-end: calc(44px - var(--space-2)); }
     .lx-door-gear { top: calc(50% - 1.5px); inset-inline-end: calc(var(--space-4) + 2px + 20px + var(--space-1)); translate: 0 -50%; }
@@ -71,8 +71,8 @@
     .lx-study-foot { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-4); align-items: center; }
     /* Your packs beside Study a topic takes that row's shape (components.css's row that opens a sheet), so the two are a pair: a bare
        row beside a boxed one read as two kinds of thing. It keeps its chevron and its count: it still goes to a page. */
-    .lx-study-foot .lx-study-yours a[data-part="list-row"] { width: 100%; margin: var(--space-1) 0 calc(var(--space-1) + 3px); border: 2px solid var(--line-strong); border-radius: var(--radius-16); box-shadow: 0 3px 0 var(--line-strong); transition: transform 70ms var(--ease-standard), box-shadow 70ms var(--ease-standard), background-color var(--dur-150) var(--ease-standard); }
-    .lx-study-foot .lx-study-yours a[data-part="list-row"]:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--line-strong); }
+    .lx-study-foot .lx-study-yours a[data-part="list-row"] { width: 100%; margin: var(--space-1) 0 calc(var(--space-1) + 3px); border: 2px solid var(--line-strong); border-radius: var(--radius-16); box-shadow: 0 calc(3px * var(--lift, 1)) 0 var(--line-strong); transition: transform 70ms var(--ease-standard), box-shadow 70ms var(--ease-standard), background-color var(--dur-150) var(--ease-standard); }
+    .lx-study-foot .lx-study-yours a[data-part="list-row"]:active { transform: translateY(calc(2px * var(--lift, 1))); box-shadow: 0 calc(1px * var(--lift, 1)) 0 var(--line-strong); }
   }
 
   /* ---------- a lesson's page ---------- */
@@ -111,16 +111,16 @@
     border: 2px solid var(--line);
     border-radius: var(--radius-12, 12px);
     background: none;
-    box-shadow: 0 4px 0 var(--line);
+    box-shadow: 0 calc(4px * var(--lift, 1)) 0 var(--line);
     color: var(--ink-2);
     font: 600 var(--size-12, 12px) / 1.2 var(--type-ui);
     text-align: center;
     cursor: pointer;
     -webkit-tap-highlight-color: transparent;
   }
-  [data-part="game-toggle"][aria-pressed="true"] { border-color: var(--line-strong); background: var(--fill); box-shadow: 0 4px 0 var(--line-strong); color: var(--ink-1); }
-  [data-part="game-toggle"]:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--line); }
-  [data-part="game-toggle"][aria-pressed="true"]:active { box-shadow: 0 1px 0 var(--line-strong); }
+  [data-part="game-toggle"][aria-pressed="true"] { border-color: var(--line-strong); background: var(--fill); box-shadow: 0 calc(4px * var(--lift, 1)) 0 var(--line-strong); color: var(--ink-1); }
+  [data-part="game-toggle"]:active { transform: translateY(calc(3px * var(--lift, 1))); box-shadow: 0 calc(1px * var(--lift, 1)) 0 var(--line); }
+  [data-part="game-toggle"][aria-pressed="true"]:active { box-shadow: 0 calc(1px * var(--lift, 1)) 0 var(--line-strong); }
   [data-part="game-toggle"] .lx-toggle-art { display: grid; place-items: center; width: 40px; height: 40px; }
   [data-part="game-toggle"] .lx-toggle-art > svg { width: 40px; height: 40px; }
   [data-part="game-toggle"] .lx-toggle-art[data-art="theme"] { color: var(--ink-3); }
@@ -160,8 +160,8 @@
   [data-part="know-headline"] [data-part="share-ring"] { width: 120px; height: 120px; }
   [data-part="know-headline"] .lx-know-share { font: 700 var(--size-24, 24px) / 1.2 var(--type-head); }
   [data-part="know-headline"] .lx-know-counts { color: var(--ink-2); font-size: var(--size-14); }
-  [data-part="skill-tile"] { border: 2px solid var(--line); border-radius: var(--radius-16); background: none; box-shadow: 0 3px 0 var(--line); }
-  [data-part="skill-tile"]:active { background: none; transform: translateY(2px); box-shadow: 0 1px 0 var(--line); }
+  [data-part="skill-tile"] { border: 2px solid var(--line); border-radius: var(--radius-16); background: none; box-shadow: 0 calc(3px * var(--lift, 1)) 0 var(--line); }
+  [data-part="skill-tile"]:active { background: none; transform: translateY(calc(2px * var(--lift, 1))); box-shadow: 0 calc(1px * var(--lift, 1)) 0 var(--line); }
   [data-part="skill-tile"] .lx-icon { display: none; }
   [data-part="skill-tile"] .lx-tile-number { font: 700 var(--size-28) / 1 var(--type-head); }
   .lx-know-search [data-part="text-field"] { background: none; }

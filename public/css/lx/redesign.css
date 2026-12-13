@@ -12,17 +12,17 @@
     color: var(--on-go);
     font: 700 18px / 1 var(--type-head);
     letter-spacing: -0.01em;
-    box-shadow: 0 4px 0 var(--go-deep);
+    box-shadow: 0 calc(4px * var(--lift, 1)) 0 var(--go-deep);
     transition: transform 70ms var(--ease-standard), box-shadow 70ms var(--ease-standard);
   }
-  [data-part="button"][data-variant="go"]:not(:disabled):active { transform: translateY(3px); box-shadow: 0 1px 0 var(--go-deep); background: var(--go); }
+  [data-part="button"][data-variant="go"]:not(:disabled):active { transform: translateY(calc(3px * var(--lift, 1))); box-shadow: 0 calc(1px * var(--lift, 1)) 0 var(--go-deep); background: var(--go); }
   @media (hover: hover) { [data-part="button"][data-variant="go"]:not(:disabled):hover { background: var(--go); filter: brightness(1.06); } }
 
   /* The day's already counted: the same action, nothing pushing it. A border, because it's a choice. */
   [data-part="button"][data-variant="calm"] { min-height: 56px; border: 2px solid var(--line-strong); border-radius: var(--radius-16); background: none; color: var(--ink-1); font: 700 18px / 1 var(--type-head); letter-spacing: -0.01em; }
   [data-part="button"][data-variant="calm"]:not(:disabled):active { background: var(--fill-active); }
 
-  [data-part="app-title"] { font-weight: 700; }
+  [data-part="app-title"] { font-weight: 700; color: var(--title-ink, inherit); }
 
   /* ---------- the floating tab bar: content runs under it to the foot of the screen. A row of gray links; a purple copy over them, shown only through the bubble. ---------- */
   [data-part="tab"] > svg:not(.lx-icon) { width: 28px; height: 28px; flex: none; }
@@ -96,7 +96,7 @@
   [data-part="mic-button"][data-size="sm"]:is([data-state="listening"], [data-state="hearing"], [data-state="thinking"], [data-state="loading"]) > svg[data-symbol] { display: none; }
 
   /* ---------- the main card: an outline, because you press what's in it, with a hard edge under it ---------- */
-  [data-part="next-step"] { position: relative; padding: var(--space-4); border: 2px solid var(--line-strong); border-radius: var(--radius-24); background: none; box-shadow: 0 4px 0 var(--line-strong); margin-bottom: 4px; }
+  [data-part="next-step"] { position: relative; padding: var(--space-4); border: 2px solid var(--line-strong); border-radius: var(--radius-24); background: none; box-shadow: 0 calc(4px * var(--lift, 1)) 0 var(--line-strong); margin-bottom: 4px; }
   [data-part="next-step"] h2 { font-weight: 700; }
   /* Home's held first lesson (know/today.js heldFirstLesson): what it says meanwhile, on the two lines the lesson's name takes. */
   [data-part="next-step"] .lx-next-coming { display: block; min-height: 2lh; }
@@ -194,7 +194,7 @@
   [data-part="week-day"][data-state][data-ink] .lx-week-mark { box-shadow: inset 0 0 0 2.5px var(--ink-2); }
 
   /* A stat: its number leads, a quiet symbol on the same line, level with the digits; what it's made of under it. An outline, because it opens something. */
-  [data-part="stat-tile"] { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: var(--space-2); row-gap: 2px; align-content: start; padding: var(--space-4) var(--space-3) var(--space-3); border: 2px solid var(--line); border-radius: var(--radius-16); background: none; box-shadow: 0 3px 0 var(--line); margin-bottom: 3px; }
+  [data-part="stat-tile"] { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: var(--space-2); row-gap: 2px; align-content: start; padding: var(--space-4) var(--space-3) var(--space-3); border: 2px solid var(--line); border-radius: var(--radius-16); background: none; box-shadow: 0 calc(3px * var(--lift, 1)) 0 var(--line); margin-bottom: 3px; }
   a[data-part="stat-tile"]:active { background: var(--fill-active); }
   @media (hover: hover) { a[data-part="stat-tile"]:not(:active):hover { background: var(--fill-hover); } }
   [data-part="stat-tile"] .lx-tile-number { grid-column: 1; grid-row: 1; font: 700 var(--size-stat) / 1 var(--type-head); }
@@ -253,8 +253,8 @@
     [data-part="study-door"]:is([data-door="practice"], [data-door="lesson"]):not([data-held], :active):hover { background: var(--fill-hover); border-radius: 20px; }
     [data-part="study-door"]:not([data-door="practice"], [data-door="lesson"], [data-held], :active):hover { background: var(--fill-hover); }
   }
-  [data-part="study-door"] { position: relative; display: flex; align-items: center; column-gap: var(--space-4); min-height: 112px; margin-bottom: 3px; padding: var(--space-3) var(--space-4) var(--space-3) var(--space-3); border: 2px solid var(--line-strong); border-radius: 20px; box-shadow: 0 3px 0 var(--line-strong); background: none; color: var(--ink-1); text-decoration: none; }
-  [data-part="study-door"]:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--line-strong); }
+  [data-part="study-door"] { position: relative; display: flex; align-items: center; column-gap: var(--space-4); min-height: 112px; margin-bottom: 3px; padding: var(--space-3) var(--space-4) var(--space-3) var(--space-3); border: 2px solid var(--line-strong); border-radius: 20px; box-shadow: 0 calc(3px * var(--lift, 1)) 0 var(--line-strong); background: none; color: var(--ink-1); text-decoration: none; }
+  [data-part="study-door"]:active { transform: translateY(calc(2px * var(--lift, 1))); box-shadow: 0 calc(1px * var(--lift, 1)) 0 var(--line-strong); }
   [data-part="study-door"] > svg[data-symbol] { flex: none; width: 88px; height: 88px; }
   .lx-door-words { display: grid; gap: 2px; min-width: 0; flex: 1; }
   .lx-door-title { font: 700 24px / 1.15 var(--type-head); letter-spacing: var(--track-head); }
@@ -262,7 +262,7 @@
   /* The first lesson's door with the app's starter in it (the language's lessons not here yet): why, on a line of its own under the lesson's name. */
   .lx-door-note { display: block; }
   /* Its door held while the lesson comes (shell/study.js heldDoor): no link yet, so a press shows nothing. */
-  [data-part="study-door"][data-held]:active { transform: none; box-shadow: 0 3px 0 var(--line-strong); }
+  [data-part="study-door"][data-held]:active { transform: none; box-shadow: 0 calc(3px * var(--lift, 1)) 0 var(--line-strong); }
   [data-part="study-door"] > .lx-icon { flex: none; color: var(--ink-3); }
   /* The ticket draws its own line. The stub holds the picture. */
   [data-part="study-door"][data-door="lesson"] { border-color: transparent; box-shadow: none; column-gap: 30px; }
@@ -298,37 +298,37 @@
   /* ========== A question ========== */
   /* What you can press: an outline with a hard edge, as Home's cards. Border widths stay the same in every state, so an answer moves nothing. */
   [data-part="tile"] { border-width: 2px; }
-  [data-part="tile"]:not([data-state]) { border-color: var(--line-strong); background: none; box-shadow: 0 3px 0 var(--line-strong); }
-  [data-part="tile"]:not([data-state]):active { transform: translateY(2px); box-shadow: 0 1px 0 var(--line-strong); background: none; }
-  [data-part="tile"][data-state="right"] { box-shadow: 0 3px 0 var(--m-right-edge); }
-  [data-part="tile"][data-state="wrong"] { box-shadow: 0 3px 0 var(--m-wrong-edge); }
+  [data-part="tile"]:not([data-state]) { border-color: var(--line-strong); background: none; box-shadow: 0 calc(3px * var(--lift, 1)) 0 var(--line-strong); }
+  [data-part="tile"]:not([data-state]):active { transform: translateY(calc(2px * var(--lift, 1))); box-shadow: 0 calc(1px * var(--lift, 1)) 0 var(--line-strong); background: none; }
+  [data-part="tile"][data-state="right"] { box-shadow: 0 calc(3px * var(--lift, 1)) 0 var(--m-right-edge); }
+  [data-part="tile"][data-state="wrong"] { box-shadow: 0 calc(3px * var(--lift, 1)) 0 var(--m-wrong-edge); }
   [data-part="arrange-answer"] { border: 2px dashed var(--line); }
   [data-part="arrange-bank"] { border: 2px solid transparent; background: none; }
-  [data-part="fill-sentence"] + .lx-row > [data-part="button"] { min-height: var(--control); border: 2px solid var(--line-strong); border-radius: var(--radius-12); background: none; box-shadow: 0 3px 0 var(--line-strong); }
-  [data-part="fill-sentence"] + .lx-row > [data-part="button"]:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--line-strong); background: none; }
+  [data-part="fill-sentence"] + .lx-row > [data-part="button"] { min-height: var(--control); border: 2px solid var(--line-strong); border-radius: var(--radius-12); background: none; box-shadow: 0 calc(3px * var(--lift, 1)) 0 var(--line-strong); }
+  [data-part="fill-sentence"] + .lx-row > [data-part="button"]:active { transform: translateY(calc(2px * var(--lift, 1))); box-shadow: 0 calc(1px * var(--lift, 1)) 0 var(--line-strong); background: none; }
   :is([data-part="choice"], [data-part="match-item"]) { border-width: 2px; }
-  :is([data-part="choice"], [data-part="match-item"]):not([data-state]) { border-color: var(--line-strong); background: none; box-shadow: 0 3px 0 var(--line-strong); }
-  :is([data-part="choice"], [data-part="match-item"]):not([data-state]):active { transform: translateY(2px); box-shadow: 0 1px 0 var(--line-strong); background: none; }
-  [data-part="choice"][data-state="right"], [data-part="match-item"][data-state="matched"] { box-shadow: 0 3px 0 var(--m-right-edge); }
-  :is([data-part="choice"], [data-part="match-item"])[data-state="wrong"] { box-shadow: 0 3px 0 var(--m-wrong-edge); }
-  :is([data-part="choice"], [data-part="match-item"])[data-state="selected"] { box-shadow: 0 3px 0 var(--line-strong); }
+  :is([data-part="choice"], [data-part="match-item"]):not([data-state]) { border-color: var(--line-strong); background: var(--face, none); box-shadow: 0 calc(3px * var(--lift, 1)) 0 var(--line-strong); }
+  :is([data-part="choice"], [data-part="match-item"]):not([data-state]):active { transform: translateY(calc(2px * var(--lift, 1))); box-shadow: 0 calc(1px * var(--lift, 1)) 0 var(--line-strong); background: var(--face, none); }
+  [data-part="choice"][data-state="right"], [data-part="match-item"][data-state="matched"] { box-shadow: 0 calc(3px * var(--lift, 1)) 0 var(--m-right-edge); }
+  :is([data-part="choice"], [data-part="match-item"])[data-state="wrong"] { box-shadow: 0 calc(3px * var(--lift, 1)) 0 var(--m-wrong-edge); }
+  :is([data-part="choice"], [data-part="match-item"])[data-state="selected"] { box-shadow: 0 calc(3px * var(--lift, 1)) 0 var(--line-strong); }
   [data-part="choice"][data-state="dimmed"] { border-color: var(--line); background: none; }
   /* A flash card you only read: its outline, nothing behind it. */
-  [data-part="study-card"] { border: 2px solid var(--line-strong); background: none; }
+  [data-part="study-card"] { border: 2px solid var(--line-strong); background: var(--face, none); }
 
   /* A picture: its Hard light tile fills the top of the card, the word bare under it. The pictures you didn't pick step back in color and light, rather than going see-through and muddy. */
   [data-part="picture-choice"] { border-width: 2px; border-radius: var(--radius-16); }
-  [data-part="picture-choice"]:not([data-state]) { border-color: var(--line-strong); background: none; box-shadow: 0 3px 0 var(--line-strong); }
-  [data-part="picture-choice"]:not([data-state]):active { transform: translateY(2px); box-shadow: 0 1px 0 var(--line-strong); background: none; }
-  [data-part="picture-choice"][data-state="right"] { background: none; box-shadow: 0 3px 0 var(--m-right-edge); }
-  [data-part="picture-choice"][data-state="wrong"] { background: none; box-shadow: 0 3px 0 var(--m-wrong-edge); }
+  [data-part="picture-choice"]:not([data-state]) { border-color: var(--line-strong); background: var(--face, none); box-shadow: 0 calc(3px * var(--lift, 1)) 0 var(--line-strong); }
+  [data-part="picture-choice"]:not([data-state]):active { transform: translateY(calc(2px * var(--lift, 1))); box-shadow: 0 calc(1px * var(--lift, 1)) 0 var(--line-strong); background: var(--face, none); }
+  [data-part="picture-choice"][data-state="right"] { background: var(--face, none); box-shadow: 0 calc(3px * var(--lift, 1)) 0 var(--m-right-edge); }
+  [data-part="picture-choice"][data-state="wrong"] { background: var(--face, none); box-shadow: 0 calc(3px * var(--lift, 1)) 0 var(--m-wrong-edge); }
   [data-part="picture-choice"][data-state="dimmed"] { border-color: var(--line); }
   [data-part="picture-choice"][data-state="dimmed"] [data-part="picture-choice-art"] { opacity: 1; filter: saturate(0.2) brightness(0.55); }
   :root:is([data-theme="paper"], [data-theme="sepia"]) [data-part="picture-choice"][data-state="dimmed"] [data-part="picture-choice-art"] { filter: saturate(0.2) brightness(1.05) opacity(0.5); }
   @media (max-height: 700px) { [data-part="picture-choices"] { width: min(100%, 318px); margin-inline: auto; } }
   /* One thing's drawing under its English (Pick the word, Type the word): its Hard light tile alone, with a picture choice's outline and hard
      edge, centered. Smaller as the step tightens to fit a short screen. */
-  [data-part="word-picture"] { align-self: center; flex: none; width: min(44%, 168px); margin-top: var(--space-2); overflow: hidden; border: 2px solid var(--line-strong); border-radius: var(--radius-16); box-shadow: 0 3px 0 var(--line-strong); }
+  [data-part="word-picture"] { align-self: center; flex: none; width: min(44%, 168px); margin-top: var(--space-2); overflow: hidden; border: 2px solid var(--line-strong); border-radius: var(--radius-16); box-shadow: 0 calc(3px * var(--lift, 1)) 0 var(--line-strong); }
   [data-part="session"]:is([data-fit="3"], [data-fit="4"]) [data-part="word-picture"] { width: 120px; }
   [data-part="session"]:is([data-fit="5"], [data-fit="6"], [data-fit="7"]) [data-part="word-picture"] { width: 88px; margin-top: 0; }
   /* The keys up on a short screen (study/session.js fit, data-keys-fit): the drawing smaller, then not drawn, never under the session's bar. */
@@ -362,11 +362,11 @@
   [data-part="session"]:is([data-fit="2"], [data-fit="3"], [data-fit="4"], [data-fit="5"], [data-fit="6"], [data-fit="7"]) :is([data-part="activity-prompt"] > p, [data-part="see-word"], [data-part="translate-line"], .lx-stimulus > [data-part="spoken-line"]) { padding: var(--space-2) var(--space-3); font-size: 18px; }
 
   /* The way forward: Continue and Check are the solid button, as on Home. */
-  [data-part="answer-bar"] [data-part="button"][data-variant="white"] { margin-bottom: 4px; border: 0; border-radius: var(--radius-16); background: var(--go); color: var(--on-go); font: 700 18px / 1 var(--type-head); letter-spacing: -0.01em; box-shadow: 0 4px 0 var(--go-deep); transition: transform 70ms var(--ease-standard), box-shadow 70ms var(--ease-standard); }
-  [data-part="answer-bar"] [data-part="button"][data-variant="white"]:not(:disabled):active { transform: translateY(3px); box-shadow: 0 1px 0 var(--go-deep); background: var(--go); }
+  [data-part="answer-bar"] [data-part="button"][data-variant="white"] { margin-bottom: 4px; border: 0; border-radius: var(--radius-16); background: var(--go); color: var(--on-go); font: 700 18px / 1 var(--type-head); letter-spacing: -0.01em; box-shadow: 0 calc(4px * var(--lift, 1)) 0 var(--go-deep); transition: transform 70ms var(--ease-standard), box-shadow 70ms var(--ease-standard); }
+  [data-part="answer-bar"] [data-part="button"][data-variant="white"]:not(:disabled):active { transform: translateY(calc(3px * var(--lift, 1))); box-shadow: 0 calc(1px * var(--lift, 1)) 0 var(--go-deep); background: var(--go); }
   [data-part="answer-bar"] [data-part="button"][data-variant="white"]:disabled { background: none; color: var(--ink-3); box-shadow: inset 0 0 0 2px var(--line); opacity: 1; }
-  [data-part="answer-bar"] [data-part="button"][data-variant="gray"] { border: 2px solid var(--line-strong); background: none; box-shadow: 0 3px 0 var(--line-strong); margin-bottom: 3px; }
-  [data-part="answer-bar"] [data-part="button"][data-variant="gray"]:not(:disabled):active { transform: translateY(2px); box-shadow: 0 1px 0 var(--line-strong); background: var(--fill-active); }
+  [data-part="answer-bar"] [data-part="button"][data-variant="gray"] { border: 2px solid var(--line-strong); background: none; box-shadow: 0 calc(3px * var(--lift, 1)) 0 var(--line-strong); margin-bottom: 3px; }
+  [data-part="answer-bar"] [data-part="button"][data-variant="gray"]:not(:disabled):active { transform: translateY(calc(2px * var(--lift, 1))); box-shadow: 0 calc(1px * var(--lift, 1)) 0 var(--line-strong); background: var(--fill-active); }
   [data-part="feedback-title"] { font: 700 var(--size-20) / 1.2 var(--type-head); letter-spacing: var(--track-head); }
   [data-part="feedback"] { align-items: flex-start; }
 
