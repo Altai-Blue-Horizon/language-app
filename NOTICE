@@ -32,3 +32,7 @@ Third-party parts included through Lexicommons keep their own licences, in
 files beside them, as listed in Lexicommons' README (fonts: SIL OFL 1.1;
 flags: MIT; sound effects and vendored libraries: see their own files).
 This list is completed when the code is brought in (phase 0).
+
+Map outlines (library/maps/*.json) are drawn from Natural Earth
+(https://www.naturalearthdata.com), Admin 0 countries 1:50m, which is in the
+public domain. Credit: "Made with Natural Earth."

@@ -35,7 +35,7 @@ Practice is the default and Learn is the choice. Learn moves you forward; Practi
 
 **On the Learn path,** each unit shows its memory strength, and a "Prove it" challenge (typing, no hints) can be taken per unit; passing it lifts the unit's items.
 
-**Session size** is one setting for both modes: Small (default), Medium or Large = 5, 7 or 9 new items in Learn, 10, 15 or 20 due items in Practice, about 3–5, 5–7 or 8–9 minutes. Mistakes come back once before the end; another session can always follow.
+**Session size** is one setting for both modes: Small (default), Medium or Large = 5, 7 or 9 new items in Learn, 10, 15 or 20 due items in Practice, about 3–5, 5–7 or 8–9 minutes. Mistakes come back once before the end; another session can always follow. Large is meant for learners who already know some of the language, so they move faster (Rafael, 13 Dec 2026).
 
 ## The app's tabs
 

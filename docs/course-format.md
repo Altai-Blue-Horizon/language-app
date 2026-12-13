@@ -58,6 +58,28 @@ coordinates of the town centre in degrees (approximate is enough for a dot).
   "places": { "roma": { "name": "Roma", "lat": 41.90, "lon": 12.50 } } }
 ```
 
+## The map's outline: `library/maps/<map>.json`
+
+Drawn once from Natural Earth's countries (1:50m, public domain) by `node scripts/build-map.mjs <ne_50m_admin_0_countries.geojson> <map>`,
+following the map's recipe, `library/maps/<map>.recipe.json`:
+
+```json
+{ "map": "italy", "main": ["IT", "SM", "VA"], "neighbours": ["CH", "FR", "AT", "SI"],
+  "frame": { "west": 5.6, "south": 35.3, "east": 19.2, "north": 47.4, "width": 1000 }, "tolerance": 0.8, "minArea": 3 }
+```
+
+- **main:** the course's own countries (drawn in the map colour); **neighbours:** drawn in grey. Countries by their ISO code.
+- **frame:** the part of the world shown, in degrees, and the picture's width; the height follows. Outlines are cut at the frame.
+- **tolerance:** detail dropped (in picture units); **minArea:** islands smaller than this disappear.
+
+The result (format abh-map v1) holds the frame, the source with its credit, and one SVG path per country. The app places a dot
+with `project(lon, lat, frame)` from `public/js/study/map-outline.js`, the same function that drew the outline. To change a map:
+edit its recipe, download the Natural Earth file again (github.com/nvkelso/natural-earth-vector, `geojson/`), run the script.
+
+**Checks** (`checkMap`; the script and `scripts/build-library.mjs` stop on them, `scripts/test-map.mjs` tests them): format, frame,
+source, at least one main country, outlines are plain paths; every place of the map's places list is inside the frame and on land
+of a country drawn, or at most 8 units off its coast (a lagoon or harbour town).
+
 ## The rules on top: `public/js/study/course-network.js`
 
 - **Done:** every lesson of a unit is done, or it was tested out.

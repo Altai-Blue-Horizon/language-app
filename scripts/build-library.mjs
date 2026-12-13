@@ -6,7 +6,8 @@
 //   node scripts/build-library.mjs <out dir> [--live]   writes the files at their keys and catalogue.json; exit 0 = done
 // --live refuses a pack that still needs its native-speaker check (ours.json needsNativeCheck): those go to staging only.
 // A language's course plan (library/courses/<lang>.json, study/course-plan.js) is checked against its packs and its map's places
-// (library/places/<map>.json); a plan with an error stops the build, so it never reaches a server.
+// (library/places/<map>.json) and its outline (library/maps/<map>.json, every place on land); a plan with an error stops the
+// build, so it never reaches a server.
 import { createHash } from "node:crypto";
 import { mkdirSync, readFileSync, writeFileSync, copyFileSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -14,6 +15,7 @@ import { fileURLToPath } from "node:url";
 import { catalogueEntry, checkPack, defaultInstalled, packKey, packText, packVersion, withPackEntry } from "../public/js/study/pack-format.js";
 import { checkNotes, notesCatalogueProblems, notesVersion, notesUrl, withNotesEntry, formsCatalogueProblems } from "../public/js/study/pack-notes.js";
 import { checkCourse, checkPlaces } from "../public/js/study/course-plan.js";
+import { checkMap } from "../public/js/study/map-outline.js";
 import { checkGrammar, checkGrammarMore, grammarCatalogueProblems, grammarEntry, grammarKey, grammarVersion, keepsEveryId, moreRef, seedGrammar, useGrammar, withGrammarEntry } from "../public/js/lang/grammar.js";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -106,6 +108,14 @@ export async function buildLibrary({ live = false, ours = JSON.parse(readFileSyn
     }
     const checkedPlaces = checkPlaces(placesRaw);
     if (!checkedPlaces.places) throw new Error(`library/places/${raw.map}.json is refused: ${checkedPlaces.errors.map((e) => `${e.at}: ${e.message}`).join("; ")}`);
+    let mapRaw;
+    try {
+      mapRaw = JSON.parse(readFileSync(join(ROOT, "library/maps", `${raw.map}.json`), "utf8"));
+    } catch {
+      throw new Error(`${lang}'s course plan uses the map ${raw.map}, but library/maps/${raw.map}.json isn't there (scripts/build-map.mjs draws it).`);
+    }
+    const checkedMap = checkMap(mapRaw, { places: checkedPlaces.places });
+    if (!checkedMap.map) throw new Error(`library/maps/${raw.map}.json is refused: ${checkedMap.errors.map((e) => `${e.at}: ${e.message}`).join("; ")}`);
     const packsHere = Object.fromEntries(ours.languages[lang].map((id) => [id, parsed.get(`${id}@${packs[id]}`)]));
     const { plan, errors } = checkCourse(raw, { places: checkedPlaces.places, packs: packsHere });
     if (!plan || raw.language !== lang) throw new Error(`${lang}'s course plan is refused: ${errors.slice(0, 5).map((e) => `${e.at}: ${e.message}`).join("; ") || `it is for ${raw.language}`}`);

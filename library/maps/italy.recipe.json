@@ -1,0 +1,9 @@
+{
+  "map": "italy",
+  "about": "How scripts/build-map.mjs draws the Italian course's map from Natural Earth's countries (1:50m): the course's own countries, the neighbours drawn in grey, the frame in degrees, and how much detail is kept (tolerance in frame units of a 1000-wide map).",
+  "main": ["IT", "SM", "VA"],
+  "neighbours": ["CH", "LI", "FR", "MC", "AT", "DE", "SI", "HR", "BA", "ME", "AL", "GR", "MT", "TN", "DZ"],
+  "frame": { "west": 5.6, "south": 35.3, "east": 19.2, "north": 47.4, "width": 1000 },
+  "tolerance": 0.8,
+  "minArea": 3
+}
