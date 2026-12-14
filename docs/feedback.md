@@ -4,7 +4,7 @@ Rafael's feedback from testing, newest first. Each entry: date, what was noticed
 
 | Date | What Rafael noticed | Status |
 | --- | --- | --- |
-| 14 Dec 2026 | End of a lesson: a list of words with numbers like 8/11 and (7), unclear what they mean | Explained: 8/11 = right out of times asked this session per word; the bars beside it are Lexicommons' old 4-level strength, not our tiers. Planned: redesign of the end of a lesson (mockup first), showing tiers |
+| 14 Dec 2026 | End of a lesson: a list of words with numbers like 8/11 and (7), unclear what they mean | Explained: 8/11 = right out of times asked this session per word; the bars beside it are Lexicommons' old 4-level strength, not our tiers. Rafael chose A with a touch of C (14 Dec): words met and climbed with their badges, the lesson's progress, "Bravo!" and a short shine. To build |
 | 14 Dec 2026 | Story "In piazza" a bit strange and unclear; its questions can be answered without understanding Italian | Planned: rewrite the story and make its questions need the Italian (content review checklist gets that rule) |
 | 14 Dec 2026 | The Practice tab isn't nice to look at | Planned: Practice redesign, mockup first |
 | 14 Dec 2026 | The streak flame shows only one colour (blue); the four goal levels should show in its colour | Planned: daily goal levels and flame colours (strategy, streak), mockup first |

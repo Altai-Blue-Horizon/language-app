@@ -303,7 +303,7 @@ Italian comes first as the test language: problems in the core show up faster in
 
 ## Open questions
 
-- [ ] The end of a lesson: separate screen, path with panel, or path only. To be decided with mockups.
+- [x] The end of a lesson (Rafael, 14 Dec 2026): a separate summary page (canvas, "End of a lesson · A") with a touch of C: a "Bravo!" heading with sparkles and the climbed badges shining briefly; it shows the lesson's progress (x of y met), the words met today (at Bronze) and the words that climbed a tier, never tallies.
 - [x] Exact tier boundaries (Rafael, 10 Dec 2026: about ×3 per tier, see Practice and timing).
 - [x] Tier colours and symbols (Rafael, 10 Dec 2026: metals and gems with numbered badges, see Practice and timing; 14 Dec 2026: look B, metals as coins (plain, beaded, sunburst, hex) and gems as cut stones (oval, emerald, trillion, brilliant), each with its number; canvas row "14 Dec · tiers that look like treasure").
 - [x] How the tier system is explained in the app (Rafael, 10 Dec 2026: one card at the first Practice, the ladder one tap away).
