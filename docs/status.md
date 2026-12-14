@@ -19,6 +19,15 @@ Each ends with a test by Rafael on his phone on staging; each screen has its moc
 
 Meanwhile Rafael learns Italian unit 1 on app-test with his account; his answers carry over into the full Roma unit. Unit 1 had its AI review on 13 Dec 2026 (`docs/reviews/it-a1.md`): distractors that were correct Italian replaced, notes and pronunciation added; deployed to app-test.
 
+## Night of 13–14 Dec 2026 (built at Rafael's word, screens without mockups first, for his review on staging)
+
+On staging: the tabs Practice, Learn and Me; the Learn map with Roma's panel and the path view; "x of y met" in each lesson; session sizes;
+introduction cards for new things; the story, speed round, speaking task and unit test (and test-out); the treasure shelf and next-unit card
+on Practice. Still to build for phase 1: the Practice path (short paths of 5 stops with a focus), anonymous measuring, the first 5 minutes,
+an example sentence on the introduction card; the speech test on Rafael's phones; then the 2-week test with 5 testers.
+One deploy's check failed once because the server still served the old sw.js for a moment; a re-run went through (if it happens often,
+the check should wait and retry).
+
 ## Phase 0 steps
 
 1. [x] Create the repository with strategy, rulebook, licence and credits.
