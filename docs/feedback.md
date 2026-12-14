@@ -4,6 +4,12 @@ Rafael's feedback from testing, newest first. Each entry: date, what was noticed
 
 | Date | What Rafael noticed | Status |
 | --- | --- | --- |
+| 14 Dec 2026 | End of a lesson: a list of words with numbers like 8/11 and (7), unclear what they mean | Explained: 8/11 = right out of times asked this session per word; the bars beside it are Lexicommons' old 4-level strength, not our tiers. Planned: redesign of the end of a lesson (mockup first), showing tiers |
+| 14 Dec 2026 | Story "In piazza" a bit strange and unclear; its questions can be answered without understanding Italian | Planned: rewrite the story and make its questions need the Italian (content review checklist gets that rule) |
+| 14 Dec 2026 | The Practice tab isn't nice to look at | Planned: Practice redesign, mockup first |
+| 14 Dec 2026 | The streak flame shows only one colour (blue); the four goal levels should show in its colour | Planned: daily goal levels and flame colours (strategy, streak), mockup first |
+| 14 Dec 2026 | The calendar shows only one week, with a tick instead of a flame | Planned: with the streak redesign |
+| 14 Dec 2026 | The tiers all look blue: not exciting, and not clear what they are | Planned: tier look (metals and gems, each its own colour and badge) and the tier explanation card, mockup first |
 | 14 Dec 2026 | Session counter: Standard (15) showed 22; Big said 48 and went on past it | Cause found: the counter counts every screen (introduction cards, idea cards) instead of questions, a lesson may run up to 3 questions over its size, and a wrong answer's "Once more" is added without the total changing (session.js, lesson.js). Planned: batch 1 |
 | 14 Dec 2026 | "Piacere mio, io sono Marco." refused for "The pleasure is mine, I'm Marco" | Cause found: sentences accept only their written text; the io sono fix covered verb forms and the unit test only. Planned: batch 1 (a subject word said before its verb counts, as one rule for Italian) |
 | 14 Dec 2026 | Capitals inconsistent: full sentences should have them, word tiles shouldn't (a capital gives the first word away) | Planned: batch 1 |
