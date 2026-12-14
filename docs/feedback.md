@@ -4,6 +4,7 @@ Rafael's feedback from testing, newest first. Each entry: date, what was noticed
 
 | Date | What Rafael noticed | Status |
 | --- | --- | --- |
+| 13 Dec 2026 | After two lesson sessions on staging: no idea where he stands in Ciao!; new words "just thrown in" (asked first, without being introduced); a colour bug (where: to ask) | Open: brainstorm with Rafael, new words first |
 | 13 Dec 2026 | Session sizes: 25/35/45 questions too long; "progress should not be measured by fixed new items … decided by the algorithm"; sizes 15 (standard), 25 (medium), 40 (big) | Planned: strategy rewritten the same evening; mockup A (three cards) chosen; built in milestone 2, step 2 |
 | 13 Dec 2026 | The app's look: chose to bring his design system to the whole app before the map (B), with its shapes too (B), after the real screens tried on the canvas; approved the trial ("yes") | Done: on staging; Rafael on his phone: "for now looks good" |
 | 13 Dec 2026 | Milestone 2 mockups (canvas, row "Milestone 2 · the map and units", first in the ABH design system): picked option A for a unit's panel (a sheet over the map listing every stop) | Planned: milestone 2 |
