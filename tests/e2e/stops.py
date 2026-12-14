@@ -23,7 +23,10 @@ def api(route):
         route.fulfill(status=503, content_type="application/json", body='{"error":"not here"}')
 
 pack = json.load(open(os.path.join(ROOT, "packs/it-a1.json")))
-story = next(s for s in pack["stories"] if s["id"] == "in-piazza")
+plan = json.load(open(os.path.join(ROOT, "library/courses/it.json")))
+roma = plan["units"][0]["path"]
+story = next(s for s in pack["stories"] if s["id"] == next(stop["story"] for stop in roma if "story" in stop).split("/")[1])
+task = next(t for t in pack["tasks"] if t["id"] == next(stop["speaking"] for stop in roma if "speaking" in stop).split("/")[1])
 site = tempfile.mkdtemp(prefix="stops-")
 shutil.copytree(os.path.join(ROOT, "public"), site, dirs_exist_ok=True)
 if os.environ.get("PLANT"):
@@ -63,11 +66,11 @@ try:
         page.wait_for_timeout(1200)
         if page.locator(".lx-say-cant").count():
             page.click(".lx-say-cant")
-        page.fill(".lx-say-field", "Ciao! Mi chiamo Anna.")
+        page.fill(".lx-say-field", task["parts"][0]["accept"][0])
         page.click(".lx-say-write [data-part='button']")
         states = page.eval_on_selector_all(".lx-say-parts li", "els => els.map((e) => e.dataset.state)")
-        check(states == ["said", "said", "missing", "missing"], f"written with two parts missing: each part checked ({states})")
-        page.fill(".lx-say-field", "Ciao Giulia! Mi chiamo Anna, sono di Zurigo. Come stai?")
+        check(len(states) == len(task["parts"]) and states[0] == "said" and "missing" in states, f"written with parts missing: each part checked ({states})")
+        page.fill(".lx-say-field", task["model"]["text"])
         page.click(".lx-say-write [data-part='button']")
         check("You said everything" in page.locator(".lx-say-result").inner_text(), "every part there: done, the model answer shown")
         page.screenshot(path="/tmp/stops-speaking.png", full_page=True)
@@ -83,7 +86,7 @@ try:
         answers = page.evaluate("""async () => {
           const { courseNow } = await import('/js/study/course-now.js');
           const { unitEntries } = await import('/js/study/stop-page.js');
-          return Object.fromEntries(unitEntries(courseNow().course.plan, 'ciao').map((e) => [e.means, e.text]));
+          return unitEntries(courseNow().course.plan, 'ciao').map((e) => [e.means, e.text]);
         }""")
         page.evaluate("location.hash = '#study/stop/test/ciao'")
         page.wait_for_timeout(1200)
@@ -93,12 +96,13 @@ try:
             if not page.locator(".lx-test-field").count():
                 break
             means = page.locator(".lx-test-means").inner_text()
-            page.fill(".lx-test-field", answers.get(means, "?"))
+            page.fill(".lx-test-field", next((text for m, text in answers if m == means), "?"))
             page.keyboard.press("Enter")
             asked += 1
         check(asked == 15, f"the unit test asks 15 ({asked})")
         text = page.locator(".lx-test").inner_text()
-        check("15 of 15" in text and "Passed" in text, f"every answer right: passed, with the can-do ({text[:80]!r})")
+        dupes = sorted({m for m, _ in answers if [n for n, _ in answers].count(m) > 1})
+        check("15 of 15" in text and "Passed" in text, f"every answer right: passed, with the can-do ({text[:80]!r}; meanings shared: {dupes})")
         page.screenshot(path="/tmp/stops-test.png", full_page=True)
         page.evaluate("location.hash = '#study'")
         page.wait_for_timeout(1500)

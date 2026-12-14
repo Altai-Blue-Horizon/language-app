@@ -119,7 +119,7 @@ export const PACK_CHECKS = 17; // 17: stories and speaking tasks, and a lesson's
 export const PACK_LIMITS = {
   items: ITEM_LIMITS.items, // items in one pack
   lessons: 500,
-  lessonWords: 20, // new words in one lesson (our course's lessons have 8 to 12 new items: study/course-plan.js LESSON_ITEMS)
+  lessonWords: 20, // new words in one lesson (a lesson has 12 to 20 new items: study/course-plan.js LESSON_ITEMS)
   stories: 200,
   storyLines: 40,
   questions: 6,

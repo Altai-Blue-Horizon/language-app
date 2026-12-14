@@ -256,7 +256,8 @@ function speakingPage(page, { unit, task, key }) {
 function testPage(page, { unit, plan, key }) {
   const lang = learning();
   const title = t("study.stop.testTitle", { title: unit.title });
-  const items = shuffle(unitEntries(plan, unit.id)).slice(0, TEST_QUESTIONS);
+  const entries = unitEntries(plan, unit.id);
+  const items = shuffle(entries).slice(0, TEST_QUESTIONS);
   const pass = testPassMark(items.length);
   const area = el("div", { class: "lx-test" });
   let at = 0;
@@ -267,9 +268,10 @@ function testPage(page, { unit, plan, key }) {
     const entry = items[at];
     const field = el("input", { type: "text", lang, class: "lx-test-field", autocapitalize: "off", autocorrect: "off", autocomplete: "off", spellcheck: "false", "aria-label": t("study.stop.testType") });
     const submit = () => {
-      // A verb form's subject said is right too (io sono for sono): study/subjects.js.
-      const lemma = entry.unit.startsWith("w:") ? entry.unit.slice(2) : null;
-      const ok = [entry.text, ...wordSubjectVariants(entry.text, entry.means, { lang, items: ITEMS, lemma })].some((text) => typedMatches(field.value, text, lang));
+      // Any of the unit's words or phrases with the same English is right (come stai? and come sta? are both "how are you?"), and so is a
+      // verb form with its subject said (io sono for sono): study/subjects.js.
+      const ways = (one) => [one.text, ...wordSubjectVariants(one.text, one.means, { lang, items: ITEMS, lemma: one.unit.startsWith("w:") ? one.unit.slice(2) : null })];
+      const ok = entries.filter((one) => one.means === entry.means).flatMap(ways).some((text) => typedMatches(field.value, text, lang));
       record([{ concept: entry.unit, outcome: ok ? "right" : "wrong", activity: "type-word", ...TESTS["type-word"], ...(ok ? {} : { said: field.value.slice(0, 300) }) }]);
       if (ok) right++;
       else missed.push(entry);

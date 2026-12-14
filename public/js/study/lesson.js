@@ -408,7 +408,9 @@ export function lessonSteps(lesson, lessons, ctx, { allowed = null, count = less
     fill() {
       if (!can("fill") || !fill) return false;
       for (const item of [...ready()].sort((a, b) => (asked.get(a.id) ?? 0) - (asked.get(b.id) ?? 0))) {
-        if (!item.gap) continue;
+        // A gap on a word of a phrase trains no word's form (the phrase is met whole), and its choices would be whatever words are known:
+        // as a session's plan does (plan.js), a lesson fills only a gap on a taught word.
+        if (!item.gap || !targetOf(item)) continue;
         const options = fill(item, { also: pool });
         if (!options) continue;
         push(withBorrowed({ kind: "fill", item, target: targetOf(item), options, skill: "read" }, item), item);

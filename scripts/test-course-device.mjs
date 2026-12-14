@@ -68,7 +68,7 @@ try {
   let result = await syncCourse(catalogue, "it", packs, { fetchText });
   check("a device takes the course the catalog names", result.changed && !result.problems.length && keptCourseVersion("it") === entry.version, JSON.stringify(result.problems));
   const course = courseFor("it", packs);
-  check("and has it, checked: Roma's unit with its can-do and 7 stops, its place and the map's outline", course?.plan.units[0]?.id === "ciao" && course.plan.units[0].path.length === 7 && Boolean(course.places.roma) && Boolean(course.map), JSON.stringify(course?.plan.units.map((u) => u.id)));
+  check("and has it, checked: Roma's unit with its can-do and its stops as the plan has them, its place and the map's outline", course?.plan.units[0]?.id === "ciao" && course.plan.units[0].path.length === JSON.parse(readFileSync(new URL("../library/courses/it.json", import.meta.url), "utf8")).units[0].path.length && Boolean(course.places.roma) && Boolean(course.map), JSON.stringify(course?.plan.units.map((u) => u.id)));
   fetched = [];
   result = await syncCourse(catalogue, "it", packs, { fetchText: async () => { throw new Error("offline"); } });
   check("offline, the kept course stays and is used", !result.changed && !result.problems.length && courseFor("it", packs)?.plan.units[0].id === "ciao");

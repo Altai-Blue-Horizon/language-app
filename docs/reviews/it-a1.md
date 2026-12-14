@@ -1,3 +1,22 @@
+# Italian A1 in full – review of 14 Dec 2026
+
+The whole pack was rewritten as 20 units (100 lessons, 1,012 new items, 1,572 sentences, 20 stories, 20 speaking tasks) and reviewed
+by independent AI reviewers, briefed as teachers of Italian, with the fixed checklist in `it-a1-2026-12-14/CHECKLIST.md` (grammar and
+spelling, natural phrasing, register, English, distractors, notes and pronunciation, level, content and child safety). Every finding
+went back to the unit's writer, who fixed it or gave a reason; the next round, by a reviewer who had seen neither, checked the fixes and
+read everything again. The findings and the writers' responses are in `it-a1-2026-12-14/r<round>-<unit>.md`.
+
+| Round | Units | Must fix | Should fix |
+| --- | --- | --- | --- |
+| 1 | 20 | 93 | 159 |
+| 2 | 20 | 168 | 70 |
+| 3 | 16 | 6 | 37 |
+
+Round 2's count is high because it also checked gaps as the app plays them (the app drops a choice no sentence writes with a lemma
+and adds a random known word); every gap was rewritten to choices the app keeps. All must-fixes of every round are fixed. Units 1–4
+had their round-2 fixes checked by the automatic checks only (no third round, for time); their remaining should-fixes (stress hints on
+phrase notes) are open. Automatic checks: the pack and course checks and the full test suite pass.
+
 # AI review: packs/it-a1.json (Italian A1, unit "Ciao!")
 
 Content is reviewed by a separate AI with a fixed checklist before it is used (rulebook, Content publishing; Rafael, 13 Dec 2026).

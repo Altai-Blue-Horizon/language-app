@@ -2,6 +2,20 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 14 Dec 2026 – Italian A1 in full: 20 units, about 1,000 items, written by agents and reviewed in rounds
+
+Rafael chose the high version of the A1 estimate (20 units, about 1,000 items) and asked for it built, audited several times and on
+staging by his lunch break. How it was made: a planning agent wrote the word plan (20 units × 5 lessons of 8–12 new items, 1,012 items,
+De Mauro's basic vocabulary first, CILS and Goethe A1 topics; no word taught twice, function words early); five writer agents wrote four
+units each in the pack format, each unit passing the app's own pack and course checks before the next (a checker that stands in for the
+earlier units with stubs from the plan); independent reviewer agents (briefed as Italian teachers, fixed checklist) reviewed every unit
+in rounds, the writers fixed every must-fix, and the next round checked the fixes and looked again (docs/reviews/it-a1.md). One fictional
+cast (Emma from Dublin travelling through Italy, Giulia, Marco, Sara, Luca, Nonna Rosa…), nothing about Rafael, child-safe (no alcohol,
+romance or violence). The authoring tools stayed outside the repository: packs/it-a1.json is the one source of the content.
+Found on the way and fixed in the app: the unit test now takes any of the unit's words with the same English (come stai? and come sta?)
+and a verb form with its subject said (io sono); gaps are written on taught words with choices the app keeps (it drops a choice no
+sentence writes with a lemma). Unit 1 (Roma) keeps its id and the sentences it kept their ids, so Rafael's answers carry over.
+
 ## 14 Dec 2026 – Lessons of 8–12 new items; A1 words from De Mauro's basic vocabulary
 
 Rafael approved two results of the A1 research (doc "Italian A1 – what it contains and how many units and lessons we need", https://claude.ai/artifact/HCDuHAj7gAEt5q2rxUFz6e). (1) A lesson teaches 8–12 new items, no longer 12–20 (strategy, Lessons and sessions). Reason: memory studies find set size matters little once spacing is equal (Nakata and Webb 2016; Kornell 2009), so a lesson is sized to be finished in one or two days; at today's rules a newcomer's Standard session brings 3 new items, so a 20-item lesson took about 7 sessions and Rafael lost track of where he stood in Ciao. The course check (course-plan.js, test-course-plan.mjs, course-format.md) and Roma's three lessons (23, 19, 15 items) change together with the new Italian content, so no test is left failing in between. (2) A1 words come from De Mauro's Nuovo vocabolario di base, fundamental band first, high-availability words for concrete topics, topics from CILS A1 and the Goethe A1 inventory. Reason: Italian certifications give no A1 word count; the fundamental band covers 86% of running text. Still open: 16 or about 20 units; questions per item until firm (to be measured with simulated learners); the unit list.

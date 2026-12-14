@@ -12,7 +12,7 @@ const check = (name, ok, detail = "") => {
 };
 const base = JSON.parse(readFileSync(new URL("../packs/it-a1.json", import.meta.url), "utf8"));
 const story = () => ({ id: "in-piazza", title: "In piazza", lines: [{ who: "Marco", text: "Ciao, Giulia!", means: "Hi, Giulia!", words: [["Ciao,"], ["Giulia"]], chunks: ["ciao"] }, { text: "Come stai?", means: "How are you?", words: [["Come"], ["stai"]], chunks: ["come-stai"] }], glossed: { piazza: "square" }, questions: [{ q: "Who says hi?", options: ["Marco", "Giulia"], answer: 0 }] });
-const task = () => ({ id: "presentati", kind: "speaking", prompt: "Introduce yourself.", parts: [{ says: "greet", accept: ["ciao", "buongiorno"] }, { says: "your name", accept: ["mi chiamo", "sono"] }], model: { text: "Ciao, sono Rafael.", words: [["Ciao,"], ["sono", "essere"], ["Rafael"]], chunks: ["ciao"] } });
+const task = () => ({ id: "presentati", kind: "speaking", prompt: "Introduce yourself.", parts: [{ says: "greet", accept: ["ciao", "buongiorno"] }, { says: "your name", accept: ["mi chiamo", "sono"] }], model: { text: "Ciao, sono Luca.", words: [["Ciao,"], ["sono", "essere"], ["Luca"]], chunks: ["ciao"] } });
 const withParts = (change = () => {}) => {
   const pack = structuredClone(base);
   pack.stories = [story()];

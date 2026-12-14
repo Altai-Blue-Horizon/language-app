@@ -1,5 +1,5 @@
 // The rules of a unit's stops other than its lessons (public/js/study/stop-rules.js; strategy "Four kinds of practice", "One unit test";
-// Rafael, 13 Dec 2026), on Roma's own speaking task (packs/it-a1.json): the unit test is 15 questions passed at 13 (85%), and a shorter unit's
+// Rafael, 13 Dec 2026), on a speaking task of its own (Roma's first): the unit test is 15 questions passed at 13 (85%), and a shorter unit's
 // at 85% of its own; a speaking task's parts are found in what's said or written, whatever the case, accents and punctuation, a phrase only
 // whole and in order, each part by any of its accepted ways; the model answer has every part; the speed round runs 60 seconds and needs 4
 // well-known items.
@@ -39,8 +39,17 @@ check("the unit test: 15 questions, 13 right passes (85%)", TEST_QUESTIONS === 1
 check("…a unit with fewer items: 85% of its own, rounded up (10 → 9, 7 → 6)", testPassMark(10) === 9 && testPassMark(7) === 6, `${testPassMark(10)} ${testPassMark(7)}`);
 check("the speed round: 60 seconds, at least 4 well-known items", SPEED_SECONDS === 60 && SPEED_LEAST === 4);
 
-const pack = JSON.parse(readFileSync(join(ROOT, "packs/it-a1.json"), "utf8"));
-const task = pack.tasks.find((one) => one.id === "presentati");
+// A speaking task of its own (unit 1's first one, as written on 13 Dec 2026), so the rule is tested whatever the course's content says.
+const task = {
+  id: "presentati", kind: "speaking", prompt: "You meet Giulia. Greet her, say your name and where you're from, and ask how she is.",
+  parts: [
+    { says: "greet her", accept: ["ciao", "buongiorno", "buonasera", "salve"] },
+    { says: "say your name", accept: ["mi chiamo", "io sono", "sono", "il mio nome è"] },
+    { says: "say where you're from", accept: ["sono di", "vengo da", "abito a", "abito in", "sono italiano", "sono italiana"] },
+    { says: "ask how she is", accept: ["come stai", "stai bene", "come va"] },
+  ],
+  model: { text: "Ciao, Giulia! Mi chiamo Luca, sono di Bologna. Come stai?" },
+};
 const said = (text) => partsSaid(task, text, "it");
 check("the model answer has every part", said(task.model.text).every(Boolean), JSON.stringify(said(task.model.text)));
 check("case, accents and punctuation aside", said("CIAO!!! Mi chiamo Anna, sono di Zurigo... come stai").every(Boolean), JSON.stringify(said("CIAO!!! Mi chiamo Anna, sono di Zurigo... come stai")));

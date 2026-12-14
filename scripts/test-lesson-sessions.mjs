@@ -49,7 +49,18 @@ const lessons = pathLessons();
 const first = lessons.find((lesson) => lesson.id === "it-a1/ciao");
 check("our Italian path starts with Roma's first lesson, Ciao!", lessons[0]?.id === "it-a1/ciao", lessons.slice(0, 3).map((l) => l.id).join(", "));
 const own = first.things.filter((thing) => !thing.formOnly);
-check("lesson 1 has 16 new things, more than one session brings", own.length === 16 && own.length > Math.floor(40 / QUESTIONS_PER_NEW), String(own.length));
+check("lesson 1 has 8 to 12 new things, more than a Standard session brings", own.length >= 8 && own.length <= 12 && own.length > Math.floor(15 / QUESTIONS_PER_NEW), String(own.length));
+// The sessions a learner who gets everything right takes through it: a newcomer's share first, then one new thing for every three questions.
+const sessionsFor = (count) => {
+  const out = [];
+  let left = own.length;
+  for (let first = true; left > 0; first = false) {
+    const n = Math.min(left, first ? newItemsFor(count, { answers: 0 }) : Math.floor(count / QUESTIONS_PER_NEW));
+    out.push(n);
+    left -= n;
+  }
+  return JSON.stringify(out);
+};
 
 // A learner through lesson 1, every answer right, at a size; each session's plan, what it was to bring, and what it met.
 async function through(size) {
@@ -74,12 +85,14 @@ async function through(size) {
     at += plan.steps.length * 30_000;
     finishedLesson(plan.lesson.id, at);
     const met = [...before].filter((unit) => !conceptState(unit).isNew);
+    phraseFills += plan.steps.filter((step) => step.kind === "fill" && !step.target).length;
     sessions.push({ count: sized.count, newItems: sized.newItems, met: met.length, questions: plan.steps.filter(isQuestion).length, intros: plan.steps.filter((step) => step.kind === "intro").length, tooEarly, metRight: met.length === bringing.size && met.every((unit) => bringing.has(unit)) });
     at += 3_600_000;
   }
   return { sessions, at };
 }
 
+let phraseFills = 0;
 const standard = await through("standard");
 const s = standard.sessions;
 check("standard: every session is 15 questions long", s.every((one) => one.count === 15), JSON.stringify(s.map((one) => one.count)));
@@ -87,16 +100,17 @@ check("…the first brings a newcomer's 3 new things, as the rule says", s[0]?.n
 check("…a learner who gets everything right gets more after it, up to one for every three questions (5)", s.slice(1, -1).every((one) => one.newItems === Math.floor(15 / QUESTIONS_PER_NEW)), JSON.stringify(s.map((one) => one.newItems)));
 check("…each session meets exactly the new things it brings, the next ones in the order the sentences first use them", s.every((one) => one.metRight), JSON.stringify(s));
 check("…no question uses a new thing a later session brings", s.every((one) => !one.tooEarly.length), JSON.stringify(s.map((one) => one.tooEarly)));
-check("…lesson 1's 16 new things take four sessions (3, 5, 5, 3)", JSON.stringify(s.map((one) => one.met)) === "[3,5,5,3]", JSON.stringify(s.map((one) => one.met)));
+check(`…lesson 1's ${own.length} new things take ${sessionsFor(15)} sessions`, JSON.stringify(s.map((one) => one.met)) === sessionsFor(15), JSON.stringify(s.map((one) => one.met)));
 check("…every new thing of lesson 1 has been met at the end", own.every((thing) => !conceptState(thing.unit).isNew));
-check("…then the next lesson is Di dove sei?", studyOverview(standard.at).lesson?.id === "it-a1/di-dove-sei", studyOverview(standard.at).lesson?.id);
+check("…then the next lesson is the path's second", studyOverview(standard.at).lesson?.id === lessons[1]?.id, studyOverview(standard.at).lesson?.id);
 
 const big = await through("big");
 const b = big.sessions;
 check("big: 40 questions, a newcomer's 8 new things first, then the rest of the lesson (at most 13)", b.every((one) => one.count === 40) && b[0]?.newItems === 8 && b.every((one) => one.newItems <= 13), JSON.stringify(b.map((one) => [one.count, one.newItems, one.met])));
 check("each session asks its size's questions (a few more at most), in standard and big; each new thing it brings has its introduction card on top", [...s, ...b].every((one) => one.questions >= one.count && one.questions <= one.count + 3 && one.intros === one.met), JSON.stringify([...s, ...b].map((one) => [one.count, one.questions, one.intros, one.met])));
-check("…lesson 1 in two sessions (8 and 8), each meeting what it brings", JSON.stringify(b.map((one) => one.met)) === "[8,8]" && b.every((one) => one.metRight && !one.tooEarly.length), JSON.stringify(b));
+check(`…lesson 1 in ${sessionsFor(40)} in big, each meeting what it brings`, JSON.stringify(b.map((one) => one.met)) === sessionsFor(40) && b.every((one) => one.metRight && !one.tooEarly.length), JSON.stringify(b));
 setStudySetting("session.size", "standard");
+check("no fill question sits on a word of a phrase (its choices would be any known words)", phraseFills === 0, String(phraseFills));
 
 // A learner who gets lesson 1's first session all wrong: the next session brings nothing new, and goes over what the first brought.
 await clearProgress();

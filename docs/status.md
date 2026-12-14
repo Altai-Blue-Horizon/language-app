@@ -1,6 +1,6 @@
 # Status
 
-Updated: 13 Dec 2026
+Updated: 14 Dec 2026
 
 ## Where we are
 
@@ -37,9 +37,16 @@ the check should wait and retry).
 5. [ ] Connect and deploy: the app talks to the plugin and runs on staging at its own test address.
 6. [ ] Check: Rafael logs in with a test account, does a lesson, and sees the progress on a second device.
 
-## Italian A1 plan (14 Dec 2026)
+## Italian A1 (14 Dec 2026)
 
-Research doc: "Italian A1 – what it contains and how many units and lessons we need" (https://claude.ai/artifact/HCDuHAj7gAEt5q2rxUFz6e). Estimate: about 800 items in 16–20 units, one can-do each, about 80 lessons. Decided: lessons of 8–12 new items; words from De Mauro's basic vocabulary (`docs/decisions.md`). Open: 16 or about 20 units; questions per item until firm, to measure with simulated learners; the unit list. Then: the course check to 8–12, the "io sono" fix (subject pronoun optional), and new Italian content with fictional characters (nothing about Rafael), Roma included. A1 is built as the first half of A2 (doc, "Looking ahead to A2").
+Research doc: "Italian A1 – what it contains and how many units and lessons we need" (https://claude.ai/artifact/HCDuHAj7gAEt5q2rxUFz6e).
+Rafael chose the high version and it is built: 20 units on the map (Roma to Lecce), 100 lessons of 8–12 new items, 1,012 new items,
+about 1,600 sentences, 20 stories, 20 speaking tasks, one fictional cast, nothing about Rafael (`docs/decisions.md`; three review
+rounds in `docs/reviews/it-a1.md`). Also done: lessons of 8–12 in the strategy and the check; io sono right for a verb form; the unit
+test takes any word with the same English; no fill question on a phrase's word.
+Open: questions per item until firm (the estimate's 5/7/10 are guesses; measure with simulated learners); grammar concept cards
+(lessons have concept null; sentences carry concepts); pictures for the new words; the letter names (elle, esse…) aren't items yet;
+themes free, nature and school have no stop drawing. A1 is built as the first half of A2 (doc, "Looking ahead to A2").
 
 ## Next
 

@@ -1,7 +1,7 @@
 # The Learn tab with Italian's course (study/learn-page.js; Rafael, 13 Dec 2026), in a phone-sized browser: the tabs are Practice, Learn and
 # Me; Learn opens on the map with Roma, the unit to go on with, and the card under it ("You are in Roma", the next lesson and how much of it
-# is met); Open shows Roma's panel with its can-do, its tier and its 7 stops in order, Continue leading to the next lesson, the other stops
-# coming; + and − zoom the map and dragging moves it; the Path view lists the unit with the same stops, and the choice is remembered; Me
+# is met); Open shows Roma's panel with its can-do, its tier and its stops in order, Continue leading to the next lesson, the other stops
+# coming; + and − zoom the map and dragging moves it; the Path view lists every unit with its stops, and the choice is remembered; Me
 # reaches Explore; "More ways to study" opens Study's own page. Saves screenshots to /tmp/learn-*.png.
 #   python3 tests/e2e/learn.py   (serves public/ and a library built for it itself, the account answered by a stand-in; exit 0 = pass)
 # PLANT=1 runs it on a planted mistake (the course never kept, so Learn has no map): it must fail.
@@ -11,6 +11,12 @@ from playwright.sync_api import sync_playwright
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 PORT = 8793
 BASE = f"http://localhost:{PORT}"
+import json
+PLAN = json.load(open(os.path.join(ROOT, "library/courses/it.json")))
+PACK = json.load(open(os.path.join(ROOT, "packs/it-a1.json")))
+FIRST = next(l for l in PACK["lessons"] if l["id"] == "ciao")
+FIRST_NEW = len(FIRST["words"]) + len(FIRST["phrases"])
+KINDS = [next(iter(stop)) for stop in PLAN["units"][0]["path"]]
 ME = '{"user":{"id":"u-e2e","name":"Aigerim"},"roles":[],"accountSync":false,"features":{},"plan":null,"passkeys":[],"providers":{}}'
 
 failures = []
@@ -51,7 +57,7 @@ try:
         roma = page.locator(".lx-map-unit[data-unit='ciao']")
         check(roma.count() == 1 and roma.get_attribute("data-here") == "true", "Roma's unit is on it, marked as where you are")
         here = page.locator(".lx-learn-here").inner_text() if page.locator(".lx-learn-here").count() else ""
-        check("You are in Roma" in here and "of 16 met" in here, f"the card under it says where you are and how much of the lesson is met ({here!r})")
+        check("You are in Roma" in here and f"of {FIRST_NEW} met" in here, f"the card under it says where you are and how much of the lesson is met ({here!r})")
         page.screenshot(path="/tmp/learn-map.png")
         box = lambda: page.get_attribute(".lx-learn-map", "viewBox")
         before = box()
@@ -78,7 +84,7 @@ try:
             check("Greet people" in text, "…with its can-do")
             check(page.locator(".lx-unit-panel .lx-tier-badge").count() == 1, "…its tier, by name and number")
             stops = page.eval_on_selector_all(".lx-unit-panel .lx-stop", "els => els.map((e) => e.dataset.kind)")
-            check(stops == ["lesson", "lesson", "story", "lesson", "speaking", "speed", "test"], f"…its 7 stops in order ({stops})")
+            check(stops == KINDS, f"…its {len(KINDS)} stops in order ({stops})")
             go = page.get_attribute(".lx-unit-panel .lx-unit-actions a[data-variant='go']", "href")
             check(go and go.startswith("#study/session/lesson/it-a1%2Fciao"), f"…Continue leads to the next lesson ({go})")
             page.screenshot(path="/tmp/learn-panel.png")
@@ -89,7 +95,8 @@ try:
         page.click("[data-part='segment'] >> text=Path")
         page.wait_for_timeout(500)
         units = page.locator(".lx-learn-unit").count()
-        check(units == 1 and page.locator(".lx-learn-unit .lx-stop").count() == 7, f"the Path view lists the unit with its 7 stops ({units})")
+        states = page.eval_on_selector_all(".lx-learn-unit", "els => els.map((e) => e.dataset.state)")
+        check(units == len(PLAN["units"]) and page.locator(".lx-learn-unit .lx-stop").count() == len(KINDS) and states == ["open"] + ["locked"] * (len(PLAN["units"]) - 1), f"the Path view lists every unit, Roma open with its stops and the rest locked ({units} units, {page.locator('.lx-learn-unit .lx-stop').count()} stops, {states[:3]}…)")
         page.screenshot(path="/tmp/learn-path.png")
         page.reload(wait_until="networkidle")
         page.wait_for_timeout(3000)
