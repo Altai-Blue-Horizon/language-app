@@ -1,8 +1,8 @@
 // The app in Altai Blue Horizon's design system (Rafael, 13 Dec 2026): Blue Horizon and Altai night wear its colors (altai-sky, high-sky,
-// glacier, ger-white, mountain-shadow, the landscape band's sky, glacier, steppe and sand), its type (Literata headings from a file of our own,
-// Onest text) and its shapes (no lifted edge, the smaller corners, white cards by day, the band under a page's title). Every other theme keeps
-// the app's own: none of these tokens. And the CSS lets a theme do it: every lifted edge and press goes through --lift, cards and answers take
-// --face, the header draws --band.
+// glacier, ger-white, mountain-shadow, eagle gold), its type (Literata headings from a file of our own, Onest text) and its shapes (no lifted
+// edge, the smaller corners, white cards by day). The landscape band under a page's title came off the same evening (Rafael: for now), and
+// nothing draws one. Every other theme keeps the app's own: none of these tokens. And the CSS lets a theme do it: every lifted edge and press
+// goes through --lift, cards and answers take --face.
 //   node scripts/test-design-system.mjs   (exit 0 = pass)   PLANT=lift, face, gold-text or round runs it on a planted mistake (each must fail).
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -21,7 +21,6 @@ const check = (name, ok, detail = "") => {
 
 // The design system's own colors (its tokens.json), lower case.
 const DS = { sky: "#2a71af", high: "#234985", glacier: "#cfddeb", ger: "#f5f2ec", white: "#ffffff", shadow: "#1c2431", sand: "#ceba9a", steppe: "#5e7050", gold: "#bc935c" };
-const BAND = [DS.sky, DS.glacier, DS.steppe, DS.sand];
 
 // ---------- the planted mistakes ----------
 const plantCss = (css) => {
@@ -47,15 +46,14 @@ const D = tokensOf("abh"), N = tokensOf("abh-night");
 for (const [name, t] of [["Blue Horizon", D], ["Altai night", N]]) {
   check(`${name}: Literata headings, Onest text`, t["--type-head"]?.startsWith('"Literata"') && t["--type-ui"]?.startsWith('"Onest"'), `${t["--type-head"]} / ${t["--type-ui"]}`);
   check(`${name}: flat, with the design system's corners (8 for buttons and answers, 16 for big cards)`, t["--lift"] === "0" && t["--radius-16"] === "8px" && t["--radius-12"] === "8px" && t["--radius-24"] === "16px", `${t["--lift"]} ${t["--radius-16"]} ${t["--radius-24"]}`);
-  const strips = [...(t["--band"] ?? "").matchAll(/#[0-9a-f]{6}/g)].map((m) => m[0]);
-  check(`${name}: the landscape band under a page's title, sky, glacier, steppe and sand`, JSON.stringify(strips) === JSON.stringify(BAND) && t["--band-height"] === `${BAND.length * P.BAND_STRIP}px` && parseInt(t["--band-room"]) > parseInt(t["--band-height"]), t["--band"]);
+  check(`${name}: no landscape band (off for now, 13 Dec 2026)`, !Object.keys(t).some((n) => n.startsWith("--band")), Object.keys(t).filter((n) => n.startsWith("--band")).join(", "));
 }
 check("Blue Horizon: white cards and answers on ger-white, glacier lines", D["--face"] === DS.white && D["--line"] === DS.glacier, `${D["--face"]} ${D["--line"]}`);
 check("Blue Horizon: a page's title in high-sky", D["--title-ink"] === DS.high, D["--title-ink"]);
 check("Blue Horizon's way forward is altai sky itself, with white words", D["--go"] === DS.sky && D["--on-go"] === "#ffffff", `${D["--go"]} ${D["--on-go"]}`);
 
 // ---------- every other theme keeps the app's own shapes and type ----------
-const OWN = ["--lift", "--face", "--band", "--band-height", "--band-room", "--title-ink"];
+const OWN = ["--lift", "--face", "--title-ink"];
 const ids = P.READY_THEMES.map((t) => t.id).filter((id) => !id.startsWith("abh"));
 const changed = ids.filter((id) => OWN.some((n) => n in (P.readyTokens(id) ?? {})));
 check(`the other ${ids.length} ready-made themes keep the app's own shapes: none of ${OWN.join(", ")}`, ids.length > 100 && !changed.length, changed.join(", "));
@@ -85,7 +83,7 @@ const faced = ["choice", "picture-choice", "study-card"].filter((part) => new Re
 check("answers, picture answers and the study card take a theme's --face", faced.length === 3, `only ${faced}`);
 check("a card takes --face, else its own well", read("public/css/lx/components.css").includes("background: var(--face, var(--well));"));
 const shell = read("public/css/shell.css");
-check("the header draws a theme's band at its foot, with room for it under the title", /app-header"\]::before \{[^}]*height: var\(--band-height, 0px\);[^}]*background: var\(--band, none\);/.test(shell) && /--header-room: calc\([^;]*var\(--band-room, 0px\)\)/.test(shell));
+check("nothing draws a band: the header's rule for one is gone with it", !/--band\b|--band-(height|room)/.test(shell));
 check("tokens.css: --lift is 1 unless a theme says otherwise", /\n\s+--lift: 1;/.test(read("public/css/lx/tokens.css")));
 
 // ---------- Literata: our own file, offline, credited ----------

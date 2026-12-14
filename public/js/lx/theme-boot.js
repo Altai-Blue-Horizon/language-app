@@ -86,9 +86,6 @@ if (window.performance && performance.setResourceTimingBufferSize) performance.s
       "--face": "#ffffff",
       "--line": "#cfddeb",
       "--line-strong": "#abb8c6",
-      "--band": "linear-gradient(#2a71af 0% 25%, #cfddeb 25% 50%, #5e7050 50% 75%, #ceba9a 75% 100%)",
-      "--band-height": "12px",
-      "--band-room": "20px",
       "--title-ink": "#234985"
     }
   };
@@ -154,10 +151,7 @@ if (window.performance && performance.setResourceTimingBufferSize) performance.s
       "--radius-16": "8px",
       "--radius-24": "16px",
       "--line": "#323d4e",
-      "--line-strong": "#515a68",
-      "--band": "linear-gradient(#2a71af 0% 25%, #cfddeb 25% 50%, #5e7050 50% 75%, #ceba9a 75% 100%)",
-      "--band-height": "12px",
-      "--band-room": "20px"
+      "--line-strong": "#515a68"
     }
   };
 

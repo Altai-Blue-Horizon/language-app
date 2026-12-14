@@ -164,10 +164,10 @@
    * (--header-room: the header's own height, which is fixed) and fading as it scrolls away under it. Its buttons are glass,
    * as the bar is. Then the same fade at the foot, under the floating bar. Both fade to --page-ground: the canvas, or the
    * color a page paints itself (set it on :root while that page is up). Not in Translate, whose header is its own. */
-  :root { --page-ground: var(--canvas); --header-room: calc(var(--space-3) * 2 + 40px + env(safe-area-inset-top) + var(--band-room, 0px)); }
+  :root { --page-ground: var(--canvas); --header-room: calc(var(--space-3) * 2 + 40px + env(safe-area-inset-top)); }
   /* A computer: the title is the page's heading (components.css, 28 px), with room over it (frame.md §3). Translate keeps its own header. */
   @media (min-width: 1024px) {
-    :root:not([data-translate]):has([data-part="app"] > [data-part="tab-bar"]) { --header-room: calc(var(--space-6) + var(--space-3) + 40px + var(--band-room, 0px)); }
+    :root:not([data-translate]):has([data-part="app"] > [data-part="tab-bar"]) { --header-room: calc(var(--space-6) + var(--space-3) + 40px); }
     :root:not([data-translate]) [data-part="app"]:has(> [data-part="tab-bar"]) > [data-part="app-header"] { padding-top: var(--space-6); }
   }
   :root:not([data-translate]) [data-part="app"] > [data-part="app-header"] { background: none; box-shadow: none; clip-path: none; }
@@ -189,19 +189,6 @@
     backdrop-filter: blur(4px);
     -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - var(--header-band)), transparent);
     mask-image: linear-gradient(to bottom, #000 calc(100% - var(--header-band)), transparent);
-  }
-  /* A theme's landscape band (the ABH design system: flat strips of sky, glacier, steppe and sand) along the foot of the header, under the
-     page's title: --band paints it, --band-height is its height and --band-room the room it adds under the title (theme-presets.js band).
-     A theme without one sets none of them, and the header is as it was. */
-  :root:not([data-translate]) [data-part="app"] > [data-part="app-header"] { padding-bottom: calc(var(--space-3) + var(--band-room, 0px)); }
-  :root:not([data-translate]) [data-part="app"] > [data-part="app-header"]::before {
-    content: "";
-    position: absolute;
-    inset-inline: 0;
-    bottom: 0;
-    height: var(--band-height, 0px);
-    background: var(--band, none);
-    pointer-events: none;
   }
   /* The same solid band on every theme, a look with its own picture too (theme.js data-has-picture): the picture stays under the page and
      never shows through the bar. */

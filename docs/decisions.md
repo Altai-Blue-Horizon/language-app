@@ -2,6 +2,15 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 13 Dec 2026 – The landscape band off, for now; new items introduced by a card
+
+Rafael saw the band (four 3 px strips under the title) as a colour bug on Altai night and asked to remove it for now. Removed with its
+mechanism (the `--band` tokens, the header's rule, the room under the title), since nothing else used it; it can come back from commit
+823a0c5 if a bolder band is chosen. He also chose that every new item gets an introduction card before it's asked (strategy, Items first),
+replacing Lexicommons' guess-first; built after the map (step 3), with a mockup first. The purple on today's path page (the unit's "Unit 1"
+and its stop icons, Lexicommons' violet) isn't fixed on its own: step 3 replaces that page with the map and the path view in the design
+system.
+
 ## 13 Dec 2026 – Session size is a length; the app decides the new items
 
 Rafael: 25, 35 or 45 questions was too long (they were estimated, not measured: about three meetings per new item plus as many review

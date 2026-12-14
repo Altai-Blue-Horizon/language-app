@@ -146,21 +146,13 @@ export const TYPEFACES = { serif: SERIF, mono: MONO, abh: ABH_HEAD };
 /**
  * A theme's shapes, beyond its colors (the ABH design system's, Rafael, 13 Dec 2026): shape "flat" draws no lifted edge under buttons, cards and
  * answers (--lift 0, tokens.css) and takes the design system's smaller corners; face is the fill of cards and answers (white on ger-white); edge
- * the color of their thin lines (--line, and --line-strong a step darker); band the landscape strips under a page's title, as [color, …] from top
- * to bottom (shell.css); title the page title's color. A theme without them sets none of these, and keeps the app's own.
+ * the color of their thin lines (--line, and --line-strong a step darker);  title the page title's color. A theme without them sets none of these, and keeps the app's own.
  */
-export const BAND_STRIP = 3;
 function shapeTokens(p, { canvas, ink1 }) {
   const t = {};
   if (p.shape === "flat") Object.assign(t, { "--lift": "0", "--radius-12": "8px", "--radius-16": "8px", "--radius-24": "16px" });
   if (p.face) t["--face"] = p.face;
   if (p.edge) Object.assign(t, { "--line": p.edge, "--line-strong": mix(p.edge, ink1, 0.18) });
-  if (p.band?.length) {
-    const step = 100 / p.band.length;
-    t["--band"] = `linear-gradient(${p.band.map((c, i) => `${c} ${+(i * step).toFixed(3)}% ${+((i + 1) * step).toFixed(3)}%`).join(", ")})`;
-    t["--band-height"] = `${p.band.length * BAND_STRIP}px`;
-    t["--band-room"] = `${p.band.length * BAND_STRIP + 8}px`;
-  }
   if (p.title) t["--title-ink"] = fit(p.title, [canvas], 4.5);
   return t;
 }
@@ -494,16 +486,15 @@ export function backdropGrounds(layers = [], canvas, { points = true } = {}) {
 /**
  * Altai Blue Horizon's own themes (group "ours"), in the NGO's design system "Altai Blue Horizon" (Rafael, 13 Dec 2026; before it, the
  * website's palette of 7 Dec): altai-sky #2A71AF, high-sky #234985, glacier #CFDDEB, ger-white #F5F2EC, mountain-shadow #1C2431, sand #CEBA9A,
- * steppe #5E7050, eagle-gold #BC935C; Literata headings and Onest text; flat shapes, white cards and the landscape band. Eagle gold is never text
+ * steppe #5E7050, eagle-gold #BC935C; Literata headings and Onest text; flat shapes and white cards (the landscape band under a page's title came off on 13 Dec 2026, Rafael: for now). Eagle gold is never text
  * on a light ground (the design system's rule), so the light theme's second color is high-sky. First in Settings → Appearance, and the first
  * one is the theme a new learner starts with (DEFAULT_THEME; Rafael, 7 Dec 2026).
  */
-const ABH_BAND = ["#2a71af", "#cfddeb", "#5e7050", "#ceba9a"];
 export const OURS = [
   { id: "abh", name: "Blue Horizon", about: "Ger white, mountain shadow and altai sky: the NGO's design system", scheme: "light", canvas: "#f5f2ec", ink: "#1c2431", accent: "#2a71af", accent2: "#234985",
-    type: "abh", shape: "flat", face: "#ffffff", edge: "#cfddeb", band: ABH_BAND, title: "#234985" },
+    type: "abh", shape: "flat", face: "#ffffff", edge: "#cfddeb", title: "#234985" },
   { id: "abh-night", name: "Altai night", about: "Mountain shadow, glacier and eagle gold: the NGO's design system after dark", scheme: "dark", canvas: "#1c2431", ink: "#f5f2ec", accent: "#5c9bd6", accent2: "#bc935c",
-    type: "abh", shape: "flat", edge: "#323d4e", band: ABH_BAND },
+    type: "abh", shape: "flat", edge: "#323d4e" },
 ];
 /** The theme a device starts with, until its learner picks another (theme.js defaults; theme-boot.js's first paint). */
 export const DEFAULT_THEME = "abh";
