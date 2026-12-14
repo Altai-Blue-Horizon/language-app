@@ -280,7 +280,7 @@ async function sessionWalk(game) {
   // Right, then Continue: the result bar coming and going, the next step coming in.
   let info = await stepInfo();
   if (info?.summary || !info?.kind) return;
-  if (info.kind === "card" || info.kind === "meet") {
+  if (info.kind === "card" || info.kind === "meet" || info.kind === "intro") {
     await scene(`${game}/card`, async () => {
       if (await hasBarButton("Show meaning")) await press(barButton("Show meaning"));
     });
@@ -351,7 +351,7 @@ async function sessionWalk(game) {
         const now = await stepInfo();
         if (!now || now.summary) break;
         if (now.kind === "say" || now.kind === "repeat") await press(barButton("I don't know"));
-        else if (now.kind === "card" || now.kind === "meet") {
+        else if (now.kind === "card" || now.kind === "meet" || now.kind === "intro") {
           if (await hasBarButton("Show meaning")) await press(barButton("Show meaning"));
         } else await answer(now, { wrong: i % 2 === 1 }).catch(() => {});
         const button = page.locator(`${SESSION} [data-part="answer-bar"] [data-variant="white"]`).first();
@@ -715,7 +715,7 @@ async function answerAny(wrong = false) {
   if (!step) return null;
   const session = page.locator(SESSION);
   const other = (i, n) => (i + 1) % n;
-  if (step.kind === "meet") return { step, needsNoAnswer: true };
+  if (step.kind === "meet" || step.kind === "intro") return { step, needsNoAnswer: true };
   if (step.kind === "see") await press(session.locator('[data-part="picture-choice"]').nth(wrong ? other(step.correct, step.optionCount) : step.correct));
   else if (step.kind === "word") await press(session.locator('[data-part="choice"]').nth(wrong ? other(step.correct, step.optionCount) : step.correct));
   else if (step.kind === "translate" && !wrong) {
@@ -1056,7 +1056,7 @@ async function sessionAround() {
     if (!now || now.summary) break;
     try {
       if (now.kind === "say" || now.kind === "repeat") await press(barButton("I don't know"));
-      else if (now.kind === "card" || now.kind === "meet") {
+      else if (now.kind === "card" || now.kind === "meet" || now.kind === "intro") {
         if (await hasBarButton("Show meaning")) await press(barButton("Show meaning"));
       } else await answer(now, { wrong: false });
     } catch {

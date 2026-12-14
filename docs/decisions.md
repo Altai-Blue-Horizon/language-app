@@ -2,6 +2,14 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 13 Dec 2026 – New things introduced on a card
+
+lesson.js puts an "intro" step right before the step that first shows each new thing (a picture question or a sentence that brings it):
+the thing, its meaning, its sound and drawing, "Got it". It records a "met" row (activity "intro"), so a thing stays new until it's
+answered, and it's no question (isQuestion: a session still asks its size's questions; meet and intro are shown, not asked). A new form
+of a word met before comes with its word, without a card. Lexicommons' rule "no teaching screen, a question first" is replaced; its tests
+now check that every new thing is introduced before any step asks it. The example sentence the strategy mentions isn't on the card yet.
+
 ## 13 Dec 2026 – The Learn tab and the new tabs
 
 The tabs are Practice, Learn and Me, kept on the shell's existing pages and addresses (#today, #study, #know): Practice is Home's page,

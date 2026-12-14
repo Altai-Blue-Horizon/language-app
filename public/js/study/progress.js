@@ -493,6 +493,8 @@ export const TESTS = {
   match: { test: "pick", skill: "read" },
   card: { test: "self", skill: "read" },
   meet: { test: "self", skill: "read" },
+  // A new thing's introduction card (lesson.js intro): shown before it's asked, met, no answer.
+  intro: { test: "self", skill: "read" },
   see: { test: "pick", skill: "read" },
   // A lesson you jumped past and said you know: your word for it, as a card's "I knew it" is.
   marked: { test: "self", skill: "read" },

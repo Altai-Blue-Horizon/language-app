@@ -1,5 +1,5 @@
 // The one way a check plays a session (study/session.js) step by step: each step answered by its kind as the session records it
-// (root.lxStep: one of plan.js's GAMES, or card, meet and deck), never by its instruction's words, which change with the language and
+// (root.lxStep: one of plan.js's GAMES, or card, meet, intro and deck), never by its instruction's words, which change with the language and
 // whenever a game is renamed. A kind with no handler here fails by name at once, rather than a check pressing on until the session runs
 // out of steps ("the session should end in a summary": five checks did, quietly, the day the typing games came). A new game gets its
 // handler in the same landing; scripts/test-play-session.mjs fails until it has one.
@@ -149,6 +149,11 @@ export const HANDLERS = {
   // A new word or idea met: nothing to answer, the bar's Continue.
   async meet() {
     return {};
+  },
+  // A new thing's introduction card (lesson.js intro): nothing to answer, Got it moves on.
+  async intro(ctx) {
+    await ctx.press(ctx.session.getByRole("button", { name: /^Got it$/ }));
+    return { continued: true };
   },
   async choose(ctx) {
     needItem(ctx.step);

@@ -69,6 +69,7 @@ function doLesson(at) {
   plan.steps.forEach((step, i) => {
     const when = at + i * 30_000;
     if (step.kind === "meet") return record([{ concept: `p:${step.concept.pattern}`, at: when, outcome: "met", test: "self", skill: "read", activity: "meet", item: step.item?.id }]);
+    if (step.kind === "intro") return record([{ concept: step.unit, at: when, outcome: "met", test: "self", skill: "read", activity: "intro" }]);
     if (step.kind === "see" || step.kind === "word") return record([{ concept: step.unit, at: when, outcome: "right", test: "pick", skill: "read", activity: step.kind }]);
     if (step.kind === "match") return record(step.words.map((word) => ({ concept: `w:${word}`, at: when, outcome: "right", test: "pick", skill: "read", activity: "match" })));
     const { item } = step;

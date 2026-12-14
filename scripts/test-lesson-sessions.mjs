@@ -14,7 +14,7 @@ import { sentenceUnits } from "../public/js/study/content.js";
 import { savePack } from "../public/js/study/packs.js";
 import { setLearning } from "../public/js/study/learning.js";
 import { pathLessons } from "../public/js/study/path.js";
-import { nextThings } from "../public/js/study/lesson.js";
+import { isQuestion, nextThings } from "../public/js/study/lesson.js";
 import { clearFinished, finishedLesson } from "../public/js/study/done.js";
 
 let failed = 0;
@@ -33,6 +33,7 @@ clearFinished();
 // One step's rows, as session.js records them (all right), and the step recorded.
 function rowsOf(step, at) {
   if (step.kind === "meet") return [{ concept: `p:${step.concept.pattern}`, at, outcome: "met", test: "self", skill: "read", activity: "meet", item: step.item?.id }];
+  if (step.kind === "intro") return [{ concept: step.unit, at, outcome: "met", test: "self", skill: "read", activity: "intro" }];
   if (["see", "word"].includes(step.kind)) return [{ concept: step.unit, at, outcome: "right", test: "pick", skill: "read", activity: step.kind }];
   if (["type-word", "say-word", "repeat-word"].includes(step.kind)) return [{ concept: step.unit, at, outcome: "right", test: "recall", skill: step.kind === "repeat-word" ? "sound" : "say", activity: step.kind }];
   if (step.kind === "match") return [...step.words.map((word) => ({ concept: `w:${word}`, at, outcome: "right", test: "pick", skill: "read", activity: "match" })), ...(step.phrases ?? []).map((id) => ({ concept: `c:${id}`, at, outcome: "right", test: "pick", skill: "read", activity: "match" }))];
@@ -73,7 +74,7 @@ async function through(size) {
     at += plan.steps.length * 30_000;
     finishedLesson(plan.lesson.id, at);
     const met = [...before].filter((unit) => !conceptState(unit).isNew);
-    sessions.push({ count: sized.count, newItems: sized.newItems, met: met.length, questions: plan.steps.length, tooEarly, metRight: met.length === bringing.size && met.every((unit) => bringing.has(unit)) });
+    sessions.push({ count: sized.count, newItems: sized.newItems, met: met.length, questions: plan.steps.filter(isQuestion).length, intros: plan.steps.filter((step) => step.kind === "intro").length, tooEarly, metRight: met.length === bringing.size && met.every((unit) => bringing.has(unit)) });
     at += 3_600_000;
   }
   return { sessions, at };
@@ -93,7 +94,7 @@ check("…then the next lesson is Di dove sei?", studyOverview(standard.at).less
 const big = await through("big");
 const b = big.sessions;
 check("big: 40 questions, a newcomer's 8 new things first, then the rest of the lesson (at most 13)", b.every((one) => one.count === 40) && b[0]?.newItems === 8 && b.every((one) => one.newItems <= 13), JSON.stringify(b.map((one) => [one.count, one.newItems, one.met])));
-check("each session asks at least its size's questions, in standard and big (a new thing's first card comes on top)", [...s, ...b].every((one) => one.questions >= one.count && one.questions <= one.count + one.newItems), JSON.stringify([...s, ...b].map((one) => [one.count, one.questions])));
+check("each session asks its size's questions (a few more at most), in standard and big; each new thing it brings has its introduction card on top", [...s, ...b].every((one) => one.questions >= one.count && one.questions <= one.count + 3 && one.intros === one.met), JSON.stringify([...s, ...b].map((one) => [one.count, one.questions, one.intros, one.met])));
 check("…lesson 1 in two sessions (8 and 8), each meeting what it brings", JSON.stringify(b.map((one) => one.met)) === "[8,8]" && b.every((one) => one.metRight && !one.tooEarly.length), JSON.stringify(b));
 setStudySetting("session.size", "standard");
 

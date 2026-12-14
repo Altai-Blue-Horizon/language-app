@@ -97,6 +97,7 @@ async function test(name, fn) {
 // One step, recorded as session.js records it (test-study.mjs play), right.
 function play(step, at) {
   if (step.kind === "meet") return record([{ concept: `p:${step.concept.pattern}`, at, outcome: "met", test: "self", skill: "read", activity: "meet", item: step.item?.id }]);
+  if (step.kind === "intro") return record([{ concept: step.unit, at, outcome: "met", test: "self", skill: "read", activity: "intro" }]);
   if (step.kind === "see" || step.kind === "word") return record([{ concept: step.unit, at, outcome: "right", test: "pick", skill: "read", activity: step.kind }]);
   if (step.kind === "type-word" || step.kind === "say-word") return record([{ concept: step.unit, at, outcome: "right", test: "recall", skill: "say", activity: step.kind }]);
   if (step.kind === "repeat-word") return record([{ concept: step.unit, at, outcome: "right", test: "recall", skill: "sound", activity: step.kind }]);

@@ -35,7 +35,7 @@ import { PAST_FIRST, fillChoices, firstSentenceOf, isHeavy, isNotFirst, lemmasOf
 import { lessonForms, pathBuild, pathLessons, pathThing, pathWarm, taughtForm, warmPath } from "./path.js";
 import { spelledAlike } from "../lang/index.js";
 import { pictureOfWord } from "./pictures.js";
-import { lessonSteps, poolOf, seeStep, shownThing, speakWordStep, translateStep, typeWordStep, wordStep } from "./lesson.js";
+import { isQuestion, lessonSteps, poolOf, seeStep, shownThing, speakWordStep, translateStep, typeWordStep, wordStep } from "./lesson.js";
 import { ideaLine, ideaName } from "./idea-parts.js";
 import { conceptLabel, focusNow } from "./concept-focus.js";
 import { lastLessonFinished, lessonsFinished, practicedToday, practicesDone, practicesSinceLesson } from "./done.js";
@@ -2101,7 +2101,7 @@ function plannedSession(mode, arg, now) {
  */
 export function slipInSteps(unit, { have = new Set(), count = 3, now = Date.now() } = {}) {
   return planSession("concept", unit, now)
-    .steps.filter((step) => step.kind !== "meet" && !(step.item && have.has(step.item.id)))
+    .steps.filter((step) => isQuestion(step) && !(step.item && have.has(step.item.id)))
     .slice(0, count)
     .map((step) => ({ ...step, slipped: unit }));
 }

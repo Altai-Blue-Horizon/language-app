@@ -135,7 +135,7 @@ async function playOther(step) {
     await bar().click();
     return;
   }
-  if (step.kind === "meet") return bar().click();
+  if (step.kind === "meet" || step.kind === "intro") return bar().click();
   const dontKnow = session.getByRole("button", { name: "I don't know" });
   if (await dontKnow.count()) await dontKnow.click();
   else if (await session.getByRole("button", { name: "Can't speak now" }).count()) {

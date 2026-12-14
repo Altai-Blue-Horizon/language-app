@@ -605,7 +605,7 @@ await stage("a lesson: the \"?\" on a right answer too, and the drawer saying th
     for (let i = 0; i < 30 && !idea; i++) {
       const step = await nextStep(page);
       if (step.kind === "summary") break;
-      if (step.kind === "meet") {
+      if (step.kind === "meet" || step.kind === "intro") {
         await page.locator(`${SESSION} [data-part="answer-bar"] [data-variant="white"]`).first().click();
         continue;
       }

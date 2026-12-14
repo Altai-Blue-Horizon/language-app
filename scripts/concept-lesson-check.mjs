@@ -147,7 +147,7 @@ let meetAt = null;
 await stage("before the idea's met, no Idea button", async () => {
   for (let n = 0; n < 6; n++) {
     const now = await stepNow();
-    if (now.kind === "meet") {
+    if (now.kind === "meet" || now.kind === "intro") {
       meetAt = n;
       return `the idea comes at step ${n + 1}`;
     }

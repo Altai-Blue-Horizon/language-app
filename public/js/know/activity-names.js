@@ -22,6 +22,7 @@ const OWN = {
   marked: "Marked as done",
   // A lesson's new thing, met: nothing asked, so never graded, but named all the same.
   meet: "Met in a lesson",
+  intro: "Introduced in a lesson",
   reader: "Reading",
 };
 

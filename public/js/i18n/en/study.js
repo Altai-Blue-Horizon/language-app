@@ -4,6 +4,10 @@
 // words, from the pack's notes.
 
 export default {
+  "study.intro.tag": ["New", "A lesson: the tag over a new word's or phrase's introduction card. One word."],
+  "study.intro.prompt": ["Something new", "A lesson: the line over a new word's or phrase's introduction card. A few words."],
+  "study.intro.hear": ["Hear it", "A lesson: the button on an introduction card that says the word again."],
+  "study.intro.gotIt": ["Got it", "A lesson: the button under an introduction card that moves on to the questions. Two words."],
   "study.learn.kindLesson": ["Lesson", "Learn: a lesson stop's name when it has no title of its own. One word."],
   "study.learn.kindStory": ["Story", "Learn: a story stop's name when it has no title of its own. One word."],
   "study.learn.kindSpeaking": ["Say it (or write it)", "Learn: a unit's speaking task, as a stop on its path. A few words."],

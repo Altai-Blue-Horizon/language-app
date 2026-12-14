@@ -21,7 +21,7 @@ import { typedRight } from "../public/js/study/attribute.js";
 import { sourceOf } from "../public/js/know/summary.js";
 import { pathLessons, refreshPictures, taughtForm } from "../public/js/study/path.js";
 import { anchorOf, clearPlaces, markedOn, pathSync, setAnchor, setPlace } from "../public/js/study/path-place.js";
-import { LESSON_QUESTIONS, englishTiles, meaningOfThing, seeStep, setPictures, setStories, shownThing, translateStep, wordStep } from "../public/js/study/lesson.js";
+import { LESSON_QUESTIONS, isQuestion, englishTiles, meaningOfThing, seeStep, setPictures, setStories, shownThing, translateStep, wordStep } from "../public/js/study/lesson.js";
 import { rewordingOf, wordForWord } from "../public/js/study/reword.js";
 import { literalOkText } from "./literal-ok.mjs";
 import { clearFinished, finishedLesson, finishedPractice, lessonsFinished, practicedToday, practicesSinceLesson } from "../public/js/study/done.js";
@@ -74,12 +74,13 @@ const eq = (actual, expected, what = "") => {
   const e = JSON.stringify(expected);
   if (a !== e) throw new Error(`${what ? `${what}: ` : ""}${a} ≠ ${e}`);
 };
-const asked = (steps) => steps.filter((step) => step.kind !== "meet");
+const asked = (steps) => steps.filter(isQuestion);
 
 // One step, recorded as session.js records it: right unless told. At `at`.
 function play(step, at, right = true) {
   const outcome = right ? "right" : "wrong";
   if (step.kind === "meet") return record([{ concept: `p:${step.concept.pattern}`, at, outcome: "met", test: "self", skill: "read", activity: "meet", item: step.item?.id }]);
+  if (step.kind === "intro") return record([{ concept: step.unit, at, outcome: "met", test: "self", skill: "read", activity: "intro" }]);
   if (step.kind === "see" || step.kind === "word") return record([{ concept: step.unit, at, outcome, test: "pick", skill: "read", activity: step.kind }]);
   if (step.kind === "type-word" || step.kind === "say-word") return record([{ concept: step.unit, at, outcome, test: "recall", skill: "say", activity: step.kind }]);
   if (step.kind === "repeat-word") return record([{ concept: step.unit, at, outcome, test: "recall", skill: "sound", activity: step.kind }]);
@@ -147,12 +148,21 @@ await test("a brand-new learner: the first lesson is the one thing to do, with n
   return `${study.lesson.title}, ${study.lesson.newThings} new`;
 });
 
-await test("lesson 1's first session, as measured: no teaching screen, a question first, 15 questions, a sentence by the fifth, a newcomer's new things (study/session-size.js) each back at least 3 times, the rest for a later session", () => {
+await test("lesson 1's first session, as measured: each new thing introduced on its card right before it's first asked (strategy, Items first), no idea card, 15 questions, a sentence by the fifth, a newcomer's new things (study/session-size.js) each back at least 3 times, the rest for a later session", () => {
   const plan = planSession("lesson", undefined, T0);
   const steps = plan.steps;
-  eq(steps.filter((step) => step.kind === "meet").length, 0, "teaching screens");
-  eq(steps[0].kind, "see", "the first question");
-  ok(steps[0].isNew, "the first question isn't marked new");
+  eq(steps.filter((step) => step.kind === "meet").length, 0, "idea cards");
+  eq(steps[0].kind, "intro", "the first step is a new thing's introduction");
+  eq(steps[1].kind, "see", "the first question");
+  ok(steps[1].isNew && steps[1].unit === steps[0].unit, "the first question is on the thing just introduced, marked new");
+  // Every new thing is introduced before any step asks about it.
+  const introducedAt = new Map(steps.map((step, i) => [step, i]).filter(([step]) => step.kind === "intro").map(([step, i]) => [step.unit, i]));
+  for (const [i, step] of steps.entries()) {
+    if (step.kind === "intro") continue;
+    for (const unit of [step.unit, ...(step.news ?? []).flatMap((key) => [`w:${key}`, `c:${key}`])].filter((u) => u && pathLessons()[0].things.some((thing) => thing.unit === u))) {
+      ok(introducedAt.has(unit) && introducedAt.get(unit) < i, `${unit} asked at step ${i} before its introduction`);
+    }
+  }
   eq(asked(steps).length, LESSON_QUESTIONS, "questions");
   const firstSentence = steps.findIndex((step) => step.item);
   ok(firstSentence >= 0 && firstSentence < 5, `the first sentence is question ${firstSentence + 1}`);
@@ -180,7 +190,7 @@ await test("nothing's asked before it's been introduced: each new thing's first 
         for (const news of step.news) seen.add(news);
       }
       if (step.kind === "word" && (step.target ?? step.phrase)) ok(seen.has(step.target ?? step.phrase), `${lesson.id}: asked "${step.target ?? step.phrase}" before it's been introduced`);
-      if (step.item && step.kind !== "meet" && !step.isNew) {
+      if (step.item && isQuestion(step) && !step.isNew) {
         const unseen = lemmasOf(step.item).filter((word) => inLesson.has(word) && !seen.has(word));
         eq(unseen, [], `${lesson.id} ${step.kind} "${sentence(step)}" before`);
       }
@@ -303,13 +313,13 @@ await test("tiles: a sentence's plain English, with I and its contractions kept"
 await test("a picture question needs 3 drawings on the screen: fewer, and it's asked in words, never a blank", () => {
   try {
     setPictures((concept) => ["coffee", "tea", "water", "milk"].includes(concept));
-    const first = planSession("lesson", undefined, T0).steps[0];
+    const first = planSession("lesson", undefined, T0).steps.find(isQuestion);
     ok(first.options.every((option) => option.picture), "lesson 1's first question has a card without a picture");
     setPictures((concept) => concept === "coffee" || concept === "tea");
-    const two = planSession("lesson", undefined, T0).steps[0];
+    const two = planSession("lesson", undefined, T0).steps.find(isQuestion);
     ok(two.options.every((option) => !option.picture), "two drawings shouldn't make a picture question");
     setPictures(() => false);
-    const none = planSession("lesson", undefined, T0).steps[0];
+    const none = planSession("lesson", undefined, T0).steps.find(isQuestion);
     ok(none.kind === "see" && none.options.every((option) => !option.picture && option.label), "with no drawings, it's its words");
     return `${first.options.length} pictures, else words`;
   } finally {
@@ -891,7 +901,7 @@ await test("Choose the games reaches a lesson: each game alone on, it asks that 
       const shown = new Set(lesson.steps.flatMap((step) => [step.unit, ...(step.news ?? []).flatMap((key) => [`w:${key}`, `c:${key}`])]));
       const showing = lesson.lesson.units.filter((unit) => conceptState(unit).isNew && (shown.has(unit) || lesson.steps.some((step) => step.item && sentenceUnits(step.item).includes(unit))));
       eq(showing.length, lessonSession(T0).newItems, `${only} alone: the new things the session brings, each shown`);
-      for (const step of lesson.steps) ok(step.kind === (only === "cards" ? "card" : only) || step.kind === "meet" || (step.kind === "see" && step.isNew), `${only} alone, the lesson asks ${step.kind}${step.isNew ? " (new)" : ""}`);
+      for (const step of lesson.steps) ok(step.kind === (only === "cards" ? "card" : only) || step.kind === "meet" || step.kind === "intro" || (step.kind === "see" && step.isNew), `${only} alone, the lesson asks ${step.kind}${step.isNew ? " (new)" : ""}`);
       ok(lesson.steps.length >= lessonSession(T0).newItems, `${only} alone: ${lesson.steps.length} questions`);
     }
     // With a game off and the rest on, its turns go to the others, the lesson as long as before.
@@ -899,7 +909,7 @@ await test("Choose the games reaches a lesson: each game alone on, it asks that 
     setStudySetting("quick.include.translate", false);
     const without = planSession("lesson", undefined, T0);
     ok(!without.steps.some((step) => step.kind === "translate"), "translate is off");
-    ok(without.steps.filter((step) => step.kind !== "meet").length >= 12, `${without.steps.length} questions`);
+    ok(without.steps.filter(isQuestion).length >= 12, `${without.steps.length} questions`);
     ok(without.steps.some((step) => step.kind === "arrange"), `its turns went to: ${without.steps.map((step) => step.kind)}`);
     // Practice, each alone, after a lesson: never empty.
     for (const way of ways) setStudySetting(`quick.include.${way}`, true);
@@ -941,7 +951,7 @@ await test("a game that can't be played becomes another on the same sentence or 
 
 await test("a drawn word a sentence taught gets its picture question too, in a turn something was coming back anyway, and the lesson's no longer for it", () => {
   const drawn = ["coffee", "tea", "water", "milk"];
-  const questions = (steps) => steps.filter((step) => step.kind !== "meet").length;
+  const questions = (steps) => steps.filter(isQuestion).length;
   const pictured = (steps) => steps.filter((step) => step.kind === "see" && step.options.every((option) => option.picture));
   // A session big enough to bring the whole of lesson 1 (a newcomer's 8 in 40 questions: study/session-size.js), so its four drawn words meet.
   setStudySetting("session.size", "big");
@@ -954,7 +964,7 @@ await test("a drawn word a sentence taught gets its picture question too, in a t
     const answers = pictured(steps).map((step) => step.options[step.correct].key);
     eq(answers.filter((key) => key === "melk").length, 1, `picture answers: ${answers}`);
     for (const key of ["koffie", "thee", "water"]) eq(answers.filter((one) => one === key).length, 1, `${key} in ${answers}`);
-    eq(steps.slice(0, 3).map((step) => step.options[step.correct].key), ["koffie", "thee", "water"], "the opening stays as it was");
+    eq(steps.filter(isQuestion).slice(0, 3).map((step) => step.options[step.correct].key), ["koffie", "thee", "water"], "the opening stays as it was (each after its introduction)");
     const sentence = steps.findIndex((step) => step.news?.includes("melk"));
     const picture = steps.findIndex((step) => step.kind === "see" && step.target === "melk");
     ok(sentence >= 0 && sentence < picture, `its sentence teaches it first: ${sentence}, then its picture: ${picture}`);
@@ -1025,7 +1035,7 @@ await test("a lesson of one idea: its sentence, then the idea, then questions on
     const meet = steps.findIndex((step) => step.kind === "meet");
     ok(meet >= 1 && meet <= 2, `the idea comes after its first sentence: ${steps.map((step) => step.kind)}`);
     ok(steps[meet - 1].item?.concepts.includes("present"), "the sentence before it shows it");
-    const questions = steps.filter((step) => step.kind !== "meet");
+    const questions = steps.filter(isQuestion);
     ok(questions.length >= 8 && questions.length <= 12, `${questions.length} questions`);
     const onIt = questions.filter((step) => step.item?.concepts?.includes("present")).length;
     ok(onIt >= questions.length - 1, `questions on its idea: ${onIt} of ${questions.length}`);
@@ -1358,7 +1368,7 @@ await test("Practice this slips in up to 3 questions on its concept, none on a s
   const unit = "p:present";
   const steps = slipInSteps(unit, { now: end });
   ok(steps.length >= 1 && steps.length <= 3, `${steps.length} questions`);
-  ok(steps.every((step) => step.slipped === unit && step.kind !== "meet" && step.item?.concepts.includes("present")), JSON.stringify(steps.map((step) => [step.kind, step.item?.id])));
+  ok(steps.every((step) => step.slipped === unit && isQuestion(step) && step.item?.concepts.includes("present")), JSON.stringify(steps.map((step) => [step.kind, step.item?.id])));
   const have = new Set(steps.map((step) => step.item.id));
   ok(slipInSteps(unit, { have, now: end }).every((step) => !have.has(step.item.id)), "it asks again what the session has coming");
   const every = new Set(planSession("concept", unit, end).steps.map((step) => step.item?.id).filter(Boolean));

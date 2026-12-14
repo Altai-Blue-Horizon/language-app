@@ -1623,6 +1623,35 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
     setBar(null, el("div", { class: "lx-answer-actions" }, ui.button("Continue", { variant: "white", size: "lg", block: true, onclick: met })));
   }
 
+  // A new thing's introduction (strategy, Items first; Rafael, 13 Dec 2026): the thing in the language being learned, said as it comes (with
+  // a button to hear it again), what it means and its drawing where it has one; Got it moves on. Met, never answered: it isn't graded.
+  function introStep(step) {
+    withDrawing(step, (pictured) => {
+      const lang = contentLanguage();
+      const speak = voice.hearsWord(step.text) ? ui.speakButton(() => voice.speakWord(step.text), { label: t("study.intro.hear") }) : null;
+      const card = el(
+        "div",
+        { class: "lx-intro-card" },
+        pictured && step.picture ? el("div", { class: "lx-intro-picture" }, heldPicture(step.picture)) : null,
+        el("div", { class: "lx-intro-word" }, speak, el("span", { lang, class: "lx-intro-text", "data-word": step.text }, step.text)),
+        el("p", { class: "lx-intro-means" }, step.means),
+      );
+      const met = () => {
+        if (current.answered) return;
+        current.answered = true;
+        record([{ concept: step.unit, outcome: "met", activity: "intro", ...TESTS.intro }]);
+        touched.add(step.unit);
+        results[index] = "right";
+        advance();
+      };
+      current.continue = met;
+      current.revealed = true;
+      show(el("span", { class: "lx-step-tag", "data-meaning": "new" }, t("study.intro.tag")), prompt(t("study.intro.prompt"), null), card);
+      if (speak && settings.listening.cards) speak.lxPlay?.();
+      setBar(null, el("div", { class: "lx-answer-actions" }, ui.button(t("study.intro.gotIt"), { variant: "go", size: "lg", block: true, onclick: met })));
+    });
+  }
+
   function cardStep(step) {
     const item = step.item;
     const lemma = step.target ?? targetOf(item) ?? item.words.find(([, word]) => word)?.[1];
@@ -2375,6 +2404,7 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
     // A Meet step is a lesson's idea (lesson.js makes none without one), on its card. A word or phrase met on a card of its own (ui.meetCard) is
     // gone: no plan made one (7 Nov 2026).
     else if (step.kind === "meet") ideaStep(step);
+    else if (step.kind === "intro") introStep(step);
     else if (step.kind === "see") seeStep(step);
     else if (step.kind === "word") wordStep(step);
     else if (step.kind === "type-word") typeWordStep(step);

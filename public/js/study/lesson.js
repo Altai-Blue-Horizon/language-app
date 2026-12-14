@@ -23,6 +23,8 @@ import literalOkJa from "../lang/literal-ok.ja.js";
 
 /** Questions in a lesson when no session size is given: the standard size (study/session-size.js). */
 export const LESSON_QUESTIONS = questionsOf(DEFAULT_SIZE);
+/** Whether a step asks something: a lesson's idea (meet) and a new thing's introduction (intro) are shown, not asked. */
+export const isQuestion = (step) => step.kind !== "meet" && step.kind !== "intro";
 /** Questions in a unit's full lesson: a bit longer, and asking across all of it. */
 export const FULL_UNIT_QUESTIONS = 25;
 /** Questions in a lesson of one idea: nothing new to learn by heart, so fewer. */
@@ -502,6 +504,18 @@ export function lessonSteps(lesson, lessons, ctx, { allowed = null, count = less
     return review.type() || review.say() || review.repeat();
   };
 
+  // Each new thing is introduced before it's asked (strategy, Items first; Rafael, 13 Dec 2026): a card of its own with the thing, what it
+  // means, its sound and its drawing, and "Got it", right before the step that first shows it. It's no question (isQuestion), so a session
+  // still asks its size's questions. A new form of a word met before (formOnly) comes with its word's card, never one of its own.
+  const introduced = new Set();
+  const introduce = (things) => {
+    for (const thing of things) {
+      if (thing.formOnly || introduced.has(thing.unit)) continue;
+      introduced.add(thing.unit);
+      const shown = entry(thing);
+      steps.push({ kind: "intro", unit: thing.unit, target: thing.lemma ?? null, phrase: thing.phrase ?? null, text: shown.text, means: shown.means, ...pictureOf(shown) });
+    }
+  };
   // The first things: up to 3 shown alone, things you can see first.
   const concrete = todo.filter((thing) => !thing.formOnly && (thing.article || thing.picture || thing.phrase));
   let opened = 0;
@@ -509,6 +523,7 @@ export function lessonSteps(lesson, lessons, ctx, { allowed = null, count = less
     if (opened >= 3) break;
     const step = can("see") ? seeStep(entry(thing), pool, { isNew: true }) : null;
     if (!step) continue;
+    introduce([thing]);
     push(step);
     seen.add(thing.unit);
     opened++;
@@ -520,13 +535,17 @@ export function lessonSteps(lesson, lessons, ctx, { allowed = null, count = less
     if (opening && can("translate")) {
       for (const thing of opening.news) seen.add(thing.unit);
       const news = opening.news.map((thing) => thing.lemma ?? thing.phrase);
+      introduce(opening.news);
       push(withBorrowed(translateStep(opening.item, sentences, pool, { news }), opening.item, news), opening.item);
     } else {
       const thing = todo.find((one) => !seen.has(one.unit) && !one.formOnly) ?? todo.find((one) => !seen.has(one.unit));
       seen.add(thing.unit);
       // However few games are on, a new word gets its first showing, and this is the plainest: Choose the games says so.
       const step = thing.formOnly ? null : (seeStep(entry(thing), pool, { isNew: true }) ?? wordStep(entry(thing), pool));
-      if (step) push(step);
+      if (step) {
+        introduce([thing]);
+        push(step);
+      }
     }
     // The lesson's idea comes once you've seen it: after its first sentence, never before.
     if (!conceptShown) {
@@ -537,7 +556,7 @@ export function lessonSteps(lesson, lessons, ctx, { allowed = null, count = less
         conceptShown = true;
       }
     }
-    if (steps.filter((step) => step.kind !== "meet").length >= 3) bringBack();
+    if (steps.filter(isQuestion).length >= 3) bringBack();
   }
   // Nothing new to show first (a lesson of one idea, or you knew its words): its idea still comes, after a sentence that shows it.
   if (!conceptShown) {
@@ -550,7 +569,7 @@ export function lessonSteps(lesson, lessons, ctx, { allowed = null, count = less
     }
   }
   // The rest of the lesson's questions: what it taught coming back, the least seen first.
-  const questions = () => steps.filter((step) => step.kind !== "meet").length;
+  const questions = () => steps.filter(isQuestion).length;
   for (let guard = 0; guard < 40 && questions() < count; guard++) if (!bringBack()) break;
   // Anything that hasn't come back enough gets one more turn, in the room there is.
   for (const thing of lesson.full ? [] : lesson.things.filter((one) => !later.has(one.unit))) {
@@ -562,7 +581,7 @@ export function lessonSteps(lesson, lessons, ctx, { allowed = null, count = less
   // first question on a sentence that has the idea and one of those words: the idea's card, saying every part you know from now on.
   for (const { pattern, part, words } of partsBrought(contentLanguage(), (word) => ctx.known(word), (word) => inLesson.has(word))) {
     if (pattern === lesson.concept?.pattern) continue;
-    const at = steps.findIndex((step) => step.kind !== "meet" && step.item?.concepts?.includes(pattern) && lemmasOf(step.item).some((word) => words.includes(word)));
+    const at = steps.findIndex((step) => isQuestion(step) && step.item?.concepts?.includes(pattern) && lemmasOf(step.item).some((word) => words.includes(word)));
     if (at < 0) continue;
     steps.splice(at + 1, 0, { kind: "meet", item: steps[at].item, concept: { pattern, line: lineOf(pattern, null), name: nameOf(pattern, ctx.patternName?.(pattern) ?? pattern), part }, meaning: "new" });
   }

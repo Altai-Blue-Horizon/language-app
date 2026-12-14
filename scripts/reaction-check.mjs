@@ -131,7 +131,7 @@ async function untilQuestion(page, wanted, limit = 60) {
       }
       await page.waitForFunction((S) => !document.querySelector(`${S} [data-motion-hidden]`), SESSION, { timeout: 6000 }).catch(() => {});
       await page.locator(`${SESSION} [data-part="picture-choice"]`).nth(step.correct).click({ force: true });
-    } else if (step.kind === "meet") {
+    } else if (step.kind === "meet" || step.kind === "intro") {
       await next(page).click();
       await page.waitForTimeout(100);
       continue;

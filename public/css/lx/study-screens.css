@@ -210,3 +210,14 @@
     .lx-placement-known strong { font-size: calc(var(--size-28) * 1.5); }
   }
 }
+
+/* A new thing's introduction card (study/session.js introStep; strategy, Items first): the thing large, its sound beside it, its meaning,
+ * its drawing above where it has one; on the theme's card face. */
+@layer lx.page {
+  .lx-intro-card { display: flex; flex-direction: column; align-items: center; gap: var(--space-3); padding: var(--space-5) var(--space-4); border-radius: var(--radius-16); border: 1px solid var(--line); background: var(--face, var(--well)); text-align: center; }
+  .lx-intro-picture { width: 140px; height: 140px; display: grid; place-items: center; }
+  .lx-intro-picture > * { max-width: 100%; max-height: 100%; }
+  .lx-intro-word { display: flex; align-items: center; gap: var(--space-2); }
+  .lx-intro-text { font: 600 var(--size-target, 26px) / 1.2 var(--type-read, var(--type-head)); }
+  .lx-intro-means { margin: 0; font-size: var(--size-20); color: var(--ink-2); }
+}
