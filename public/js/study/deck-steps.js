@@ -5,7 +5,10 @@
 import { t } from "../lx/i18n.js";
 import * as ui from "../lx/ui.js";
 import { el } from "../lx/ui.js";
-import { LANGUAGES, withoutAccents } from "../lang/index.js";
+import { LANGUAGES } from "../lang/index.js";
+import { typedMatches } from "./typed.js";
+// (Its answers are compared as typed answers are everywhere: study/typed.js, the one rule.)
+export { typedMatches };
 import { orderOf, plainItems } from "./pack-items.js";
 import { allPacks } from "./packs.js";
 import { learningFrom, learningFromName, learningName } from "./learning.js";
@@ -19,21 +22,6 @@ import { cardPage, learnButton, openLearn, roundPage } from "./learn-more.js";
 const CHOICES = 4;
 
 const quiet = (text) => el("span", {}, text);
-
-// Typed text as it's compared: its case, the space and marks around it, and the accents if the settings forgive them.
-function typedKey(text, lang, forgiving) {
-  const plain = text.normalize("NFC").toLocaleLowerCase(lang).replace(/[^\p{L}\p{M}\p{N}]+/gu, " ").trim();
-  // Accents don't apply to a language written without spaces: folding them would drop kana's voicing marks.
-  return forgiving && LANGUAGES[lang]?.separator !== "" ? withoutAccents(plain) : plain;
-}
-
-/** Whether what's typed is what the card says, counting a card's slashes or commas as its alternatives ("huis, woning"). */
-export function typedMatches(typed, expected, lang, forgiving = true) {
-  const answer = typedKey(typed, lang, forgiving);
-  if (!answer) return false;
-  if (answer === typedKey(expected, lang, forgiving)) return true;
-  return expected.split(/[,;/]/).some((part) => typedKey(part, lang, forgiving) === answer);
-}
 
 // The words of a card's text as a line shows them: split where the language puts spaces, whole where it has none.
 const wordsOf = (text, lang) => (LANGUAGES[lang]?.separator === "" ? [text] : text.trim().split(/\s+/).filter(Boolean));

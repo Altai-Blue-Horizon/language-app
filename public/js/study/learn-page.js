@@ -40,12 +40,12 @@ const keepView = (view) => {
   } catch {}
 };
 
-// Where a stop leads: a lesson its session; the other kinds their own sessions as they come (study/session.js modes "story", "speed",
-// "speaking", "test"; until one is built its stop isn't ready and leads nowhere).
+// Where a stop leads: a lesson its session; the other kinds their own page (study/stop-page.js, #study/stop/<kind>/<unit>). A stop that
+// isn't ready leads nowhere.
 export const stopHref = (stop, unit) => {
   if (!stop.ready) return null;
   if (stop.kind === "lesson") return `#study/session/lesson/${encodeURIComponent(stop.ref)}?from=learn`;
-  return `#study/session/${stop.kind}/${encodeURIComponent(stop.kind === "speed" || stop.kind === "test" ? unit.id : stop.ref)}?from=learn`;
+  return `#study/stop/${stop.kind}/${encodeURIComponent(unit.id)}`;
 };
 
 function stopSub(stop, now) {
@@ -62,7 +62,11 @@ function stopSub(stop, now) {
 function stopRow(stop, unit, now, isNext) {
   const mark = el("span", { class: "lx-stop-mark", "data-state": stop.done ? "done" : isNext ? "next" : "ahead" }, icon(stop.done ? "check" : STOP_ICON[stop.kind]));
   const text = el("span", { class: "lx-stop-text" }, el("span", { class: "lx-stop-title" }, titleOf(stop)), stopSub(stop, now) ? el("span", { class: "lx-stop-sub" }, stopSub(stop, now)) : null);
-  const href = unit.state !== "locked" ? stopHref(stop, unit) : null;
+  // The stops go in order (strategy, Rafael chose A): a stop opens once those before it are done; a done one can be taken again, and the
+  // unit test any time (it skips the unit).
+  const reachable = stop.done || isNext || stop.kind === "test";
+  // A locked unit can still be tested out (strategy: the test-out opens any unit at any time): its test, nothing else.
+  const href = reachable && (unit.state !== "locked" || stop.kind === "test") ? stopHref(stop, unit) : null;
   return el("li", { class: "lx-stop", "data-kind": stop.kind, "data-ready": String(stop.ready) }, href ? el("a", { href, class: "lx-stop-link" }, mark, text) : el("span", { class: "lx-stop-link" }, mark, text));
 }
 
@@ -92,7 +96,7 @@ function unitActions(now, unit) {
     ? el("a", { part: "button", variant: "go", "data-block": "", href }, t("study.learn.continue", { title: titleOf(next) }))
     : el("p", { class: "lx-unit-wait" }, unit.state === "locked" ? t("study.learn.lockedNeeds") : unit.state === "done" ? t("study.learn.unitDone") : t("study.learn.restComing"));
   const test = unit.stops.find((stop) => stop.kind === "test");
-  const testHref = test && unit.state !== "done" ? stopHref(test, unit) : null;
+  const testHref = test && unit.state !== "done" ? stopHref(test, unit) : null; // locked too: the test-out
   const skip = testHref ? el("a", { class: "lx-unit-skip", href: testHref }, t("study.learn.takeTest")) : unit.state !== "done" ? el("p", { class: "lx-unit-skip", "aria-disabled": "true" }, t("study.learn.testComing")) : null;
   return el("div", { class: "lx-unit-actions" }, go, skip);
 }
@@ -264,7 +268,7 @@ function pathView(now) {
         "section",
         { class: "lx-learn-unit", "data-state": unit.state, "data-optional": String(unit.optional) },
         unitHead(now, unit),
-        unit.state === "locked" ? el("p", { class: "lx-unit-wait" }, t("study.learn.lockedNeeds")) : [el("p", { class: "lx-unit-cando" }, el("b", {}, t("study.learn.canDoLead")), " ", unit.canDo), stopList(unit, now), unitActions(now, unit)],
+        unit.state === "locked" ? [el("p", { class: "lx-unit-wait" }, t("study.learn.lockedNeeds")), unitActions(now, unit)] : [el("p", { class: "lx-unit-cando" }, el("b", {}, t("study.learn.canDoLead")), " ", unit.canDo), stopList(unit, now), unitActions(now, unit)],
       ),
     ),
   );

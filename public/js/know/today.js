@@ -4,6 +4,7 @@
 // know), the streak (know/streak.js: forgiving, never a warning) and the days you studied this week. Then where to
 // keep going. Everything on it opens something.
 
+import { nextUnitCard, shelfCard } from "./practice-extras.js";
 import * as ui from "../lx/ui.js";
 import { el } from "../lx/ui.js";
 import * as motion from "../lx/motion.js";
@@ -527,6 +528,8 @@ export function renderToday(page) {
     const offer = installOffer({ finishedSomething: streakNow().longest > 0 });
     const wanted = [];
     if (offer) wanted.push({ key: JSON.stringify(["install", offer.inApp]), make: () => ({ node: installCard({ inApp: offer.inApp, onDismiss: () => (offer.dismiss(), drawCards()) }) }) });
+    // The Practice tab's shelf (words in each tier, opens Me) and the next unit on the map (know/practice-extras.js).
+    for (const card of [shelfCard(now()), nextUnitCard()]) if (card) wanted.push({ key: card.key, make: () => ({ node: card.node }) });
     const next = new Map();
     for (const { key, make } of wanted) next.set(key, shown.get(key) ?? make());
     const nodes = [...next.values()].map((card) => card.node);

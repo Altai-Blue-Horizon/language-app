@@ -69,3 +69,21 @@ export function typedWord(text, typed, { forgiving = true, lemma = null, reading
   const result = typedResult({ words, punct: "" }, typed, forgiving);
   return { correct: typedRight(result), result };
 }
+
+// A card's answer, the unit test's and a written speaking task's parts (deck-steps.js, stop-page.js, stop-rules.js): typed text against a
+// text, as a whole (not word by word as a sentence above).
+// Typed text as it's compared: its case, the space and marks around it, and the accents if the settings forgive them.
+function typedKey(text, lang, forgiving) {
+  const plain = text.normalize("NFC").toLocaleLowerCase(lang).replace(/[^\p{L}\p{M}\p{N}]+/gu, " ").trim();
+  // Accents don't apply to a language written without spaces: folding them would drop kana's voicing marks.
+  return forgiving && LANGUAGES[lang]?.separator !== "" ? withoutAccents(plain) : plain;
+}
+
+/** Whether what's typed is what the card says, counting a card's slashes or commas as its alternatives ("huis, woning"). */
+export function typedMatches(typed, expected, lang, forgiving = true) {
+  const answer = typedKey(typed, lang, forgiving);
+  if (!answer) return false;
+  if (answer === typedKey(expected, lang, forgiving)) return true;
+  return expected.split(/[,;/]/).some((part) => typedKey(part, lang, forgiving) === answer);
+}
+

@@ -23,6 +23,10 @@ const OWN = {
   // A lesson's new thing, met: nothing asked, so never graded, but named all the same.
   meet: "Met in a lesson",
   intro: "Introduced in a lesson",
+  story: "Read a story",
+  speed: "Speed round",
+  speaking: "A speaking task",
+  "unit-test": "Unit test",
   reader: "Reading",
 };
 

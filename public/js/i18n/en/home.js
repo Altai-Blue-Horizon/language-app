@@ -2,6 +2,9 @@
 // about says what it is, where it shows and how much room it has, for whoever translates it.
 
 export default {
+  "home.shelfLabel": ["Your words in each tier: open Me", "Practice: what a screen reader says for the treasure shelf (one row: how many words in each of the 8 tiers)."],
+  "home.nextUnit": ["Next on the map · {place}", "Practice: over the next unit's title on its card. {place}: its place (Roma)."],
+  "home.openMap": ["Open", "Practice: the next unit's card, the word that opens the map. One word."],
   "home.practiceTitle": ["Practice", "The Practice tab's title (know/today.js, the page the app opens on). One word."],
   "home.learnSomethingNew": ["Learn something new: {title}", "Home (know/today.js, pickNext): a link's or a line's words. {title}: study.lesson.title."],
   "home.lettersFirst": ["First, the letters: {name}", "Home (know/today.js, pickNext): a link under a new learner's first lesson, to a pack that teaches how the language is written (Japanese's kana), before or instead of lesson 1 as they choose. {name}: the pack's name, as “Hiragana and katakana”."],

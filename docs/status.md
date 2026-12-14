@@ -12,10 +12,10 @@ Each ends with a test by Rafael on his phone on staging; each screen has its moc
 
 1. [x] Course format: units with paths and stop types, lessons of 12–20 items, the order check; Roma written as a full unit (3 lessons, story, speaking task); the review mark renamed `awaitingReview` (13 Dec 2026, `docs/decisions.md`). Pulled forward: lessons taught 7 new things per session.
 2. [ ] Before it (Rafael, 13 Dec 2026): the app in his design system, colours, fonts and shapes (`docs/decisions.md`). Then: step 1 [x] the course on the phone (13 Dec 2026: served by the library, kept offline, where a learner is); step 2 [x] session sizes (13 Dec 2026: Standard 15, Medium 25, Big 40; the app decides the new items); step 5 [x] the introduction card for new items (13 Dec 2026, night: built directly at Rafael's word; the example sentence on it still to come); where a learner stands in a lesson (options to come); step 3 [x] the map on screen (13 Dec 2026, night: Learn tab with the map, Roma's panel, the path view, "x of y met"; tabs Practice, Learn, Me):  unit panel, zoom like a map app, path view; lessons with fixed-length sessions. First test: Roma's lessons.
-3. [ ] Story stop and speed round.
-4. [ ] Speaking stop and the unit test, after a speech test on real phones (Italian, Kazakh, offline).
-5. [ ] The Practice tab: top card, treasure shelf, Practice path with its stop types.
-6. [ ] Test-out (fixed and sampled first), measuring, the first 5 minutes; then the 2-week test with 5 testers.
+3. [x] Story stop and speed round (13 Dec 2026, night: study/stop-page.js).
+4. [x] Speaking stop and the unit test (13 Dec 2026, night): speaking with the phone's recognition where it works, written otherwise; the speech test on real phones still to come. Unit test 15 at 85%.
+5. [ ] The Practice tab: the tabs and the treasure shelf and next-unit card are built (13 Dec 2026, night); the Practice path (short paths of 5 stops with a focus) still to build.
+6. [ ] Test-out built (the unit test from any unit, locked ones too, 13 Dec 2026); measuring and the first 5 minutes still to build; then the 2-week test with 5 testers.
 
 Meanwhile Rafael learns Italian unit 1 on app-test with his account; his answers carry over into the full Roma unit. Unit 1 had its AI review on 13 Dec 2026 (`docs/reviews/it-a1.md`): distractors that were correct Italian replaced, notes and pronunciation added; deployed to app-test.
 

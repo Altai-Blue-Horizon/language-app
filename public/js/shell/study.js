@@ -20,6 +20,7 @@ import { articled, meaningOfThing } from "../study/lesson.js";
 import { pathLessons } from "../study/path.js";
 import { pathPageTake } from "../study/path-page.js";
 import { learnPage } from "../study/learn-page.js";
+import { stopPage } from "../study/stop-page.js";
 import { onCourseChange } from "../study/course.js";
 import { pathStrip, studyDoor } from "../study/doors.js";
 import { symbol } from "../lx/symbols.js";
@@ -322,6 +323,11 @@ export function renderStudy(page, rest, params = {}) {
   if (rest[0] === "concepts" || rest[0] === "topics") return renderStudy(page, [], params);
   // The tab is Learn (Rafael, 13 Dec 2026): for a language with a course, the map (study/learn-page.js); what Study's own page held (the games,
   // your packs, a topic) is "More ways to study", #study/more, a row at the Learn page's foot.
+  // A unit's story, speed round, speaking task or unit test (study/stop-page.js).
+  if (rest[0] === "stop" && rest[1] && rest[2]) {
+    const stop = stopPage(page, rest[1], decodeURIComponent(rest[2]));
+    if (stop) return { title: stop.title, back: { href: "#study", label: t("study.learn.title") } };
+  }
   if (rest[0] === "more") rest = [];
   else if (rest.length === 0 || (rest[0] === "path" && !rest[1])) {
     const learn = learnPage(page);

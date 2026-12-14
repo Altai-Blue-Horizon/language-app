@@ -1,6 +1,6 @@
 // Where a learner is in a course (public/js/study/course-progress.js), on a made-up course (scripts/fixtures/synthetic-course.mjs): a
 // newcomer at the start's first lesson and every other unit locked; each lesson done moves the next stop on; stops the app can't play yet
-// (story, speaking, speed round, unit test) shown as coming and never offered as next; a unit done only when its whole path is, or tested
+// (none now: every kind is played) would be shown as coming; a unit done only when its whole path is, or tested
 // out, and then the units it opens; a unit's tier by the 80% rule from its lessons' words and phrases; titles from the packs.
 //   node scripts/test-course-progress.mjs   (exit 0 = pass)
 //   PLANT=ready|next|tier|state runs it on a planted mistake in course-progress.js (each must fail).
@@ -14,8 +14,8 @@ import { stopKey } from "../public/js/study/course-network.js";
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const FILE = join(ROOT, "public/js/study/course-progress.js");
 const PLANTS = {
-  ready: ['export const READY_KINDS = new Set(["lesson"]);', 'export const READY_KINDS = new Set(["lesson", "story", "speaking", "speed", "test"]);'],
-  next: ["const next = current?.stops.find((stop) => !stop.done && stop.ready) ?? null;", "const next = current?.stops.find((stop) => !stop.done) ?? null;"],
+  ready: ['export const READY_KINDS = new Set(["lesson", "story", "speaking", "speed", "test"]);', 'export const READY_KINDS = new Set(["lesson"]);'],
+  next: ["const next = current?.stops.find((stop) => !stop.done && stop.ready) ?? null;", "const next = current?.stops.findLast((stop) => !stop.done && stop.ready) ?? null;"],
   tier: ["tier: courseUnitTier(items.map((item) => itemTier(item))),", "tier: Math.max(0, ...items.map((item) => itemTier(item))),"],
   state: ["const states = unitStates(plan, { stopDone: done, testedOut });", "const states = unitStates(plan, { stopDone: done });"],
 };
@@ -59,15 +59,15 @@ let p = run();
 check("a newcomer: the start is open, every other unit locked", unit(p, "bread").state === "open" && unit(p, "milk").state === "locked" && unit(p, "cheese").state === "locked", p.units.map((u) => `${u.id}=${u.state}`).join(" "));
 check("a newcomer goes on with the start, at its first lesson", p.current?.id === "bread" && p.next?.key === "lesson:test/bread1", `${p.current?.id} ${p.next?.key}`);
 check("a stop's title comes from its pack", unit(p, "bread").stops[0].title === pack.lessons.find((l) => l.id === "bread1").title && unit(p, "bread").stops.some((s) => s.kind === "test" && s.title === null), unit(p, "bread").stops.map((s) => s.title).join(", "));
-check("only lessons are ready now; story, speaking, speed round and unit test are coming", JSON.stringify([...READY_KINDS]) === '["lesson"]' && unit(p, "bread").stops.every((s) => s.ready === (s.kind === "lesson")), unit(p, "bread").stops.map((s) => `${s.kind}:${s.ready}`).join(" "));
+check("every kind of stop is ready to play (lesson, story, speaking, speed round, unit test)", ["lesson", "story", "speaking", "speed", "test"].every((k) => READY_KINDS.has(k)) && unit(p, "bread").stops.every((s) => s.ready), unit(p, "bread").stops.map((s) => `${s.kind}:${s.ready}`).join(" "));
 
 // Lessons done, one after another.
 const bread = keysOf("bread");
 p = run(new Set([bread[0]]));
-check("one lesson done: the unit's next stop is its story, coming; the next one to play is its second lesson", unit(p, "bread").next?.key === "story:test/bread-story" && !unit(p, "bread").next.ready && p.next?.key === "lesson:test/bread2" && unit(p, "bread").stops[0].done, `${unit(p, "bread").next?.key} / ${p.next?.key}`);
+check("one lesson done: the unit's next stop is its story, and that's the one to play next (stops go in order)", unit(p, "bread").next?.key === "story:test/bread-story" && p.next?.key === "story:test/bread-story" && unit(p, "bread").stops[0].done, `${unit(p, "bread").next?.key} / ${p.next?.key}`);
 const lessonsOnly = new Set(bread.filter((k) => k.startsWith("lesson:")));
 p = run(lessonsOnly);
-check("every lesson done but not the rest: the unit isn't done, and nothing playable is offered next", unit(p, "bread").state === "open" && p.current?.id === "bread" && p.next === null && unit(p, "bread").next !== null, `${unit(p, "bread").state} next=${p.next?.key}`);
+check("every lesson done but not the rest: the unit isn't done, and its first stop not done (the story) is next", unit(p, "bread").state === "open" && p.current?.id === "bread" && p.next?.key === "story:test/bread-story", `${unit(p, "bread").state} next=${p.next?.key}`);
 
 // The whole path done.
 p = run(new Set(bread));

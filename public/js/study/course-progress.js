@@ -18,8 +18,9 @@
 import { courseUnitTier, nextUnit, stopKey, unitItems, unitStates } from "./course-network.js";
 import { stopKind } from "./course-plan.js";
 
-/** The kinds of stop the app can play now; the rest come in later milestones (story and speed round 3, speaking and unit test 4). */
-export const READY_KINDS = new Set(["lesson"]);
+/** The kinds of stop the app can play (all of them since 13 Dec 2026: study/stop-page.js plays the story, the speed round, the speaking
+ * task and the unit test). A kind added to the course format later is shown as coming until it's here. */
+export const READY_KINDS = new Set(["lesson", "story", "speaking", "speed", "test"]);
 
 const SECTION = { lesson: "lessons", story: "stories", speaking: "tasks" };
 // A stop's own title, from its pack (a lesson's, a story's); null for a kind whose stops are named by the screen (a speaking task, the speed

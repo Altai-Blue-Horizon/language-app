@@ -1,7 +1,7 @@
 // Service worker: keeps the app shell available offline. Pages that change who you are or what you can reach
 // (sign-in, consent, the gate, every API, MCP, uploads) always go to the network and are never cached.
 
-const VERSION = "shell-758";
+const VERSION = "shell-760";
 // The whole app shell, so it works offline straight after install. Bump VERSION (and the ?v= in app/index.html)
 // whenever these change.
 const SHELL = [
@@ -123,6 +123,9 @@ const SHELL = [
   "/js/study/map-outline.js",
   "/js/study/learn-map-view.js",
   "/js/study/learn-page.js",
+  "/js/study/stop-page.js",
+  "/js/know/practice-extras.js",
+  "/js/study/stop-rules.js",
   "/js/study/session-size.js",
   "/js/lx/tier-badge.js",
   "/js/study/path-layout.js",

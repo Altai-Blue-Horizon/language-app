@@ -2,6 +2,18 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 13 Dec 2026 – Milestones 3 and 4: a unit's other stops
+
+study/stop-page.js draws the story, the speed round, the speaking task and the unit test at #study/stop/<kind>/<unit>; their rules are
+study/stop-rules.js (pure). The story is done once its questions are answered (the score shown, never a gate). The speed round asks the
+unit's items that aren't new, what each means among four, for 60 seconds; its runs are evidence rows with their score (the best is the
+highest), and its answers aren't recorded as reviews (strategy: mistakes don't lower tiers). The speaking task uses speech.js listen with
+the browser's recognizer when the phone is online and has one, and the written version otherwise; a part is found when one of its
+accepted ways is in the text whole and in order (typed.js typedMatches, accents and case aside). The unit test asks 15 of the unit's
+words and phrases, each typed from its meaning, records each answer as type-word evidence, and passed (13 of 15) records the test stop,
+which makes the unit done. On the panel a stop opens once the ones before it are done (the unit test always). typedMatches moved from
+deck-steps.js into typed.js (one rule for typed text); deck-steps.js re-exports it.
+
 ## 13 Dec 2026 – New things introduced on a card
 
 lesson.js puts an "intro" step right before the step that first shows each new thing (a picture question or a sentence that brings it):
