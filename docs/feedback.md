@@ -4,6 +4,7 @@ Rafael's feedback from testing, newest first. Each entry: date, what was noticed
 
 | Date | What Rafael noticed | Status |
 | --- | --- | --- |
+| 14 Dec 2026 | "io sono" marked wrong where only "sono" was accepted (a subject pronoun said should count); content weak, and sentences about Rafael himself (his name, Swiss) | Open: content plan first (A1 research and an estimate of units and lessons), then the fix and new content |
 | 13 Dec 2026 | "I want phase 1 done by tomorrow": build directly without mockups (review on staging in the morning), tabs Practice/Learn/Me now, speaking with written fallback, unit test 15 questions at 85% | In progress overnight (decisions.md) |
 | 13 Dec 2026 | After two lesson sessions on staging: no idea where he stands in Ciao!; new words "just thrown in" (asked first, without being introduced); a colour bug (where: to ask) | Colour bug = the band's thin stripes: removed the same evening. New words: an introduction card first (A), in the strategy, built after the map with a mockup first. Where he stands in a lesson: options to come |
 | 13 Dec 2026 | Session sizes: 25/35/45 questions too long; "progress should not be measured by fixed new items … decided by the algorithm"; sizes 15 (standard), 25 (medium), 40 (big) | Planned: strategy rewritten the same evening; mockup A (three cards) chosen; built in milestone 2, step 2 |
