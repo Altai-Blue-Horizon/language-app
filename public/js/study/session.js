@@ -15,7 +15,9 @@ import { learningFrom, learningFromName, learningLocale, learningName } from "./
 import { LANGUAGES, withArticle } from "../lang/index.js";
 import { isQuestion, questionCount, questionNumber, withRetry } from "./session-count.js";
 import { extraTiles, firstLower, literalFirstLower, withCapital } from "./word-tiles.js";
-import { allEvidence, conceptState, meaningOf, readingHides, record as recordEvidence, studiedUnits, TESTS } from "./progress.js";
+import { allEvidence, conceptState, meaningOf, readingHides, record as recordEvidence, studiedUnits, TESTS, unitState } from "./progress.js";
+import { lessonSummary } from "./lesson-summary.js";
+import { tierBadge, tierName } from "../lx/tier-badge.js";
 import { allWrong, orderOutcome, patternOutcomes, slipBetween, slipOfResult, typedRight, wordOutcomes } from "./attribute.js";
 import { conceptKind } from "../lang/form-concepts.js";
 import { formNow, formsReady, notesNow, notesReady } from "./notes.js";
@@ -2455,6 +2457,9 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
     const right = graded.filter((r) => r === "right").length;
     const accuracy = graded.length ? Math.round((right / graded.length) * 100) : 0;
     const minutes = Math.max(1, Math.round((Date.now() - startedAt) / 60000));
+    // A lesson's own end (Rafael, 14 Dec 2026): what moved, in tiers, and how far the lesson is.
+    // Its numbers are the counter's (study/session-count.js): questions only, a missed one's "once more" among them.
+    if (plan.lesson && !plan.lesson.full && !tryOut) return lessonEnd({ questions: questionCount(plan.steps), right: plan.steps.filter((step, i) => isQuestion(step) && results[i] === "right").length, minutes });
     const stat = (value, label, format) => {
       const strong = el("strong", {}, format(value));
       motion.countUp(strong, value, { format });
@@ -2544,6 +2549,85 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
       return;
     }
     setBar(null, el("div", { class: "lx-answer-actions" }, again, done));
+  }
+
+  // The end of a lesson (strategy, open questions: the end of a lesson; canvas "End of a lesson · A" with a touch of C): "Bravo!", how far
+  // the lesson is (x of y met, today's in a lighter shade), the things met first today with their tier, the things that climbed a tier
+  // (their badges shine once), and the ways on: the lesson's next part (or the next lesson), Practice, the map. No tallies.
+  function lessonEnd({ questions, right, minutes }) {
+    const lang = contentLanguage();
+    const sum = lessonSummary({
+      own: plan.lesson.own ?? plan.lesson.units,
+      touched: [...touched].filter((unit) => /^[wc]:/.test(unit)),
+      before: (unit) => unitState(unit, { lang, until: startedAt }),
+      after: (unit) => unitState(unit, { lang }),
+    });
+    const nameOf = (unit) => {
+      const info = describe(unit);
+      const shown = info.kind === "word" ? shownName(unit) : info.name;
+      return { text: typeof shown === "string" ? shown : shown.text, gloss: info.kind === "word" ? shortMeaning(info.name) : (info.en ?? "") };
+    };
+    const row = (unit, badge) => {
+      const { text, gloss } = nameOf(unit);
+      return el("div", { class: "lx-end-row" }, el("div", { class: "lx-end-word" }, el("span", { class: "lx-end-text", lang }, text), gloss ? el("span", { class: "lx-end-gloss" }, gloss) : null), badge);
+    };
+    const MOST_NEW = 3;
+    const MOST_CLIMBED = 4;
+    const metLine = t("study.learn.lessonMet", { met: sum.met, total: sum.total });
+    const segments = Array.from({ length: sum.total }, (_, i) => el("span", { "data-state": i < sum.met - sum.metToday ? "before" : i < sum.met ? "today" : "left" }));
+    const progressCard = el(
+      "div",
+      { class: "lx-end-card" },
+      el("div", { class: "lx-end-spread" }, el("strong", {}, plan.lesson.title), el("span", {}, metLine)),
+      el("div", { class: "lx-end-bar", role: "img", "aria-label": metLine }, ...segments),
+      el("span", { class: "lx-end-note" }, sum.left ? t("study.end.leftToday", { today: sum.metToday, left: sum.left }) : t("study.end.allMet")),
+    );
+    const climbedBadges = [];
+    const newRows = sum.newToday.length
+      ? [
+          el("h3", { class: "lx-end-label" }, t("study.end.newToday")),
+          ...sum.newToday.slice(0, MOST_NEW).map(({ unit, tier }) => row(unit, tierBadge(tier, { size: 30, named: true }))),
+          sum.newToday.length > MOST_NEW ? el("span", { class: "lx-end-note" }, t("study.end.andMore", { count: sum.newToday.length - MOST_NEW })) : null,
+        ]
+      : [];
+    const climbRows = sum.climbed.length
+      ? [
+          el("h3", { class: "lx-end-label" }, t("study.end.climbed")),
+          ...sum.climbed.slice(0, MOST_CLIMBED).map(({ unit, from, to }) => {
+            const now = tierBadge(to, { size: 32, named: true });
+            climbedBadges.push(now);
+            return row(unit, el("span", { class: "lx-end-climb", role: "img", "aria-label": t("study.end.climbedFrom", { from: tierName(from), to: tierName(to) }) }, tierBadge(from, { size: 24 }), icon("chevron"), now));
+          }),
+          sum.climbed.length > MOST_CLIMBED ? el("span", { class: "lx-end-note" }, t("study.end.andMore", { count: sum.climbed.length - MOST_CLIMBED })) : null,
+        ]
+      : [];
+    const movedCard = newRows.length || climbRows.length ? el("div", { class: "lx-end-card" }, ...newRows, ...climbRows) : null;
+    const sparkles = el("span", { class: "lx-end-sparkles", "aria-hidden": "true" }, ...Array.from({ length: 6 }, () => el("i")));
+    show(
+      el(
+        "section",
+        { part: "session-summary", "data-kind": "lesson", "data-end": "lesson" },
+        el("div", { class: "lx-end-head" }, sparkles, el("h2", {}, t("study.end.bravo")), el("span", { class: "lx-end-note" }, t("study.end.stats", { questions, right, minutes }))),
+        progressCard,
+        movedCard,
+        ...[keepNoteOnce()].filter(Boolean),
+      ),
+    );
+    // The climbed badges shine once, drawn over a page that's already there (motion.js: a tap ends it, Animations Off means none).
+    climbedBadges.forEach((badge, i) =>
+      motion.decorate(badge, [{ transform: "scale(1)", filter: "brightness(1)" }, { transform: "scale(1.25)", filter: "brightness(1.35)", offset: 0.45 }, { transform: "scale(1)", filter: "brightness(1)" }], { duration: 640, delay: 250 + i * 120 }),
+    );
+    const lessonDone = !sum.left;
+    const goOn = ui.button(lessonDone ? t("study.end.nextLesson") : t("study.end.goOn", { title: plan.lesson.title }), {
+      variant: "white",
+      size: "lg",
+      block: true,
+      onclick: () => (location.hash = lessonDone ? "#study/session/lesson" : `#study/session/lesson/${encodeURIComponent(plan.lesson.id)}`),
+    });
+    const practice = ui.button(t("study.end.practice"), { variant: "gray", size: "lg", onclick: () => (location.hash = "#study/session/practice") });
+    const map = ui.button(t("study.end.map"), { variant: "gray", size: "lg", onclick: () => end() });
+    current = { answered: true, continue: () => goOn.click() };
+    setBar(null, el("div", { class: "lx-answer-actions lx-end-actions" }, goOn, el("div", { class: "lx-end-pair" }, practice, map)));
   }
 
   function emptyPlan() {

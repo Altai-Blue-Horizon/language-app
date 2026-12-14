@@ -221,3 +221,38 @@
   .lx-intro-text { font: 600 var(--size-target, 26px) / 1.2 var(--type-read, var(--type-head)); }
   .lx-intro-means { margin: 0; font-size: var(--size-20); color: var(--ink-2); }
 }
+
+/* ---------- the end of a lesson (session.js lessonEnd; Rafael, 14 Dec 2026: canvas "End of a lesson · A" with a touch of C) ---------- */
+@layer lx.page {
+  [data-part="session-summary"][data-end="lesson"] { display: flex; flex-direction: column; gap: var(--space-3); text-align: start; }
+  .lx-end-head { position: relative; display: flex; flex-direction: column; gap: var(--space-1); padding-top: var(--space-3); }
+  .lx-end-head h2 { margin: 0; font-family: var(--type-head); font-size: var(--size-28); color: var(--go); }
+  /* Six small sparkles around the heading: drawn, never pressed, still with Animations Off. */
+  .lx-end-sparkles { position: absolute; inset: 0 0 auto 0; height: 56px; pointer-events: none; }
+  .lx-end-sparkles i { position: absolute; width: 10px; height: 10px; background: #E9B10C; clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%); }
+  .lx-end-sparkles i:nth-child(1) { left: 132px; top: 4px; }
+  .lx-end-sparkles i:nth-child(2) { left: 160px; top: 26px; width: 7px; height: 7px; background: var(--go); }
+  .lx-end-sparkles i:nth-child(3) { left: 196px; top: 8px; width: 13px; height: 13px; }
+  .lx-end-sparkles i:nth-child(4) { right: 40px; top: 14px; width: 8px; height: 8px; background: var(--go); }
+  .lx-end-sparkles i:nth-child(5) { right: 12px; top: 34px; }
+  .lx-end-sparkles i:nth-child(6) { right: 76px; top: 40px; width: 6px; height: 6px; }
+  .lx-end-card { display: flex; flex-direction: column; gap: var(--space-2); padding: var(--space-3) var(--space-4); border: 1px solid var(--edge); border-radius: var(--radius-16); background: var(--canvas); }
+  .lx-end-spread { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-2); }
+  .lx-end-spread span, .lx-end-note { font-size: var(--size-14); color: var(--ink-3); }
+  .lx-end-bar { display: flex; gap: 3px; }
+  .lx-end-bar span { flex: 1; height: 10px; border-radius: 3px; background: var(--hair); }
+  .lx-end-bar span[data-state="before"] { background: color-mix(in oklab, var(--go) 70%, var(--ink-1)); }
+  .lx-end-bar span[data-state="today"] { background: var(--go); }
+  .lx-end-label { margin: var(--space-1) 0 0; font-size: var(--size-12); font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--ink-3); }
+  .lx-end-row { display: flex; align-items: center; gap: var(--space-3); padding: 6px 0; border-bottom: 1px solid var(--hair); }
+  .lx-end-row:last-of-type { border-bottom: 0; }
+  .lx-end-word { display: flex; flex-direction: column; flex: 1; min-width: 0; }
+  .lx-end-text { font-family: var(--type-head); font-size: 17px; font-weight: 600; color: var(--ink-1); }
+  .lx-end-gloss { font-size: 13px; color: var(--ink-3); }
+  .lx-end-row .lx-tier-badge { flex-direction: column; gap: 2px; }
+  .lx-end-climb { display: inline-flex; align-items: center; gap: 4px; }
+  .lx-end-climb > .lx-icon { width: 14px; height: 14px; color: var(--ink-3); }
+  [data-part="session"]:has(> [data-part="activity"] [data-part="session-summary"]) > [data-part="answer-bar"] .lx-answer-actions.lx-end-actions { display: flex; flex-direction: column; gap: var(--space-2); }
+  .lx-end-actions > [data-part="button"], .lx-end-pair > [data-part="button"] { flex: none; height: auto; min-height: var(--control-44); }
+  .lx-end-pair { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-2); }
+}

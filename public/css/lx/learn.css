@@ -68,9 +68,9 @@
 
   /* ---------- a tier's badge (lx/tier-badge.js) ---------- */
   .lx-tier-badge { display: inline-flex; align-items: center; gap: var(--space-1); flex: none; }
-  .lx-tier-shape { fill: color-mix(in oklab, var(--go) 22%, var(--canvas)); stroke: var(--go); stroke-width: 2; }
-  .lx-tier-badge[data-tier="0"] .lx-tier-shape { fill: none; stroke: var(--ink-3); stroke-dasharray: 4 4; }
-  .lx-tier-number { font: 700 13px var(--type-ui); fill: var(--ink-1); }
+  /* The badge's own colours are the tier's (lx/tier-art.js); only the empty ring and the number's font follow the theme. */
+  .lx-tier-empty { stroke: var(--ink-3); stroke-width: 2; stroke-dasharray: 4 4; }
+  .lx-tier-number { font-family: var(--type-ui); }
   .lx-tier-name { font-size: var(--size-12); font-weight: 600; color: var(--ink-2); }
 }
 

@@ -2,6 +2,17 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 14 Dec 2026 – Tier badges as coins and gems; the end of a lesson in tiers
+
+Rafael chose badge look B and end-of-lesson A with a touch of C (canvas, rows of 14 Dec). The badge was one shape per tier coloured with the
+theme's way-forward colour (blue in Blue Horizon), so every tier looked blue: lx/tier-art.js now holds each tier's drawing as data (coins
+for the metals, cut stones for the gems, the tier's own colours, its number), lx/tier-badge.js draws it, and learn.css no longer colours it.
+The end of a normal lesson is its own screen (session.js lessonEnd): Bravo! with drawn sparkles, the stats as the counter counts them, how
+far the lesson is (study/lesson-summary.js: met, met today, still to come, a bar per new thing), the things met first today with their
+badge, the things that climbed a tier (from and to, the new badge shining once through motion.decorate), and Go on (the lesson's next
+part, or the next lesson once all is met), Practice, Back to the map. A unit's full lesson and Practice keep their old end until their own
+redesign (Practice tab mockups). plan.js hands the lesson's own things (formOnly left out) as lesson.own.
+
 ## 14 Dec 2026 – Fixes from Rafael's test: session length, subject after a lead-in, tile capitals, bigger banks
 
 Rafael approved fixing these first (feedback 14 Dec 2026) and left the open question to Claude's recommendation. (1) A session asks exactly

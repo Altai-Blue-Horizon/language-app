@@ -1890,7 +1890,7 @@ function plannedSession(mode, arg, now) {
     const sized = lesson.full || lesson.kind === "idea" ? {} : sessionOfLesson(ctx, settings);
     const steps = lessonSteps(lesson, lessons, ctx, { allowed, ...sized, fill: (item, options) => fillChoices(item, { known: ctx.known, seen: formsSeen(ctx, lesson), ...options }) });
     let pool = null;
-    return { title: lesson.title, steps, lessonPool: () => (pool ??= poolOf(lesson, lessons, ctx)), lesson: { id: lesson.id, title: lesson.title, n: lesson.n ?? null, full: Boolean(lesson.full), worked: Boolean(lesson.worked), units: lesson.things.map((thing) => thing.unit), idea: lesson.teaches?.idea ?? null }, retries: true };
+    return { title: lesson.title, steps, lessonPool: () => (pool ??= poolOf(lesson, lessons, ctx)), lesson: { id: lesson.id, title: lesson.title, n: lesson.n ?? null, full: Boolean(lesson.full), worked: Boolean(lesson.worked), units: lesson.things.map((thing) => thing.unit), own: lesson.things.filter((thing) => !thing.formOnly).map((thing) => thing.unit), idea: lesson.teaches?.idea ?? null }, retries: true };
   }
   if (mode === "frequent") {
     // The most common words you haven't studied yet.
