@@ -272,7 +272,7 @@ function taughtOn(lessons) {
  * Returns the steps, or [] when there's nothing left to teach in it.
  */
 // A session of a lesson brings the next newItems of its new things, in the order its sentences first use them (nextThings), and its other
-// questions go to what's known: a lesson bigger than a session (ours have 12 to 20) takes as many sessions as it needs. How many is the app's
+// questions go to what's known: a lesson bigger than a session (ours have 8 to 12) takes as many sessions as it needs. How many is the app's
 // choice (study/session-size.js newItemsFor, from how the learner is doing: plan.js hands it in); without one, a newcomer's.
 export function lessonSteps(lesson, lessons, ctx, { allowed = null, count = lesson.full ? FULL_UNIT_QUESTIONS : lesson.kind === "idea" ? IDEA_QUESTIONS : LESSON_QUESTIONS, newItems = newItemsFor(count), fill = null } = {}) {
   const can = (kind) => !allowed || allowed.includes(kind);

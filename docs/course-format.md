@@ -70,7 +70,7 @@ A plan is refused (and the build stops) when:
 - not exactly one unit needs nothing (the start), or a unit needs a unit that isn't there, or the needs go in a circle;
 - a required unit needs an optional one (an optional unit must stay a dead end);
 - a unit has no can-do goal, or its path has no lesson, a speed round before any lesson, or doesn't end with exactly one unit test;
-- a lesson has fewer than 12 or more than 20 new items (words, phrases, its pattern); a new item no sentence of the lesson uses;
+- a lesson has fewer than 8 or more than 12 new items (words, phrases, its pattern); a new item no sentence of the lesson uses;
   a new item that can't be practised in its own session (new items come in the order the sentences first use them, and a
   session may start anywhere, so each needs a sentence whose new items all came at or before it);
 - a lesson's sentence, a story or a speaking task's model uses a word or phrase that isn't taught first: by an earlier stop of

@@ -246,5 +246,17 @@ await test("said from its English (Say it): the recognizer's matcher with the sa
   assert(!other.ok, `heard "lui bevo acqua": right`);
 });
 
+// A single verb form typed from its English (type the word, the unit test): its subject said is right too, never a wrong person.
+await test("a verb form typed with its subject is right (io sono for sono), never with another person's", async () => {
+  const v = (text, means, lemma) => subjects.wordSubjectVariants(text, means, { lang: "it", items: [], lemma });
+  assert(v("sono", "sono = I am (io is usually left out)", "essere").includes("io sono"), `sono, I am: ${JSON.stringify(v("sono", "I am", "essere"))}`);
+  assert(v("sei", "you are", "essere").join() === "tu sei", `sei, you are: ${JSON.stringify(v("sei", "you are", "essere"))}`);
+  assert(v("abito", "I live", "abitare").join() === "io abito", "abito, I live");
+  assert(!v("sono", "you are", "essere").length, `sono, you are: ${JSON.stringify(v("sono", "you are", "essere"))}`);
+  assert(!v("è", "I am", "essere").length, "è, I am");
+  assert(!v("pizza", "she likes pizza", "pizza").length, "a noun gets no pronoun");
+  assert(!v("io", "I", null).length, "a pronoun itself gets none");
+});
+
 console.log(failed ? `${failed} FAILED` : "all passed");
 process.exit(failed ? 1 : 0);

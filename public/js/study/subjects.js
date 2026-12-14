@@ -126,6 +126,22 @@ export function subjectVariants(item, { lang, items = [], means = item?.means } 
     .flatMap((one) => [i, ...(opener >= 0 ? [opener] : [])].map((k) => ({ text: join(withOne(k, one)), kind: "add", at: k, pronoun: one })));
 }
 
+/**
+ * A single verb form asked from its English (a lesson's "type the word", the unit test): its subject said is right too, by the same rule
+ * as a sentence's: "io sono" for sono, "I am" (Rafael, 14 Dec 2026: io sono was refused). Only a pronoun that is the form's person (the
+ * language's sentences, its endings) and the English's subject: never "tu sono", never one for a word that isn't a verb. [text].
+ */
+export function wordSubjectVariants(text, means, { lang, items = [], lemma = null } = {}) {
+  const table = SUBJECTS[lang];
+  const subject = englishSubject(means);
+  const parts = String(text ?? "").trim().split(/\s+/u);
+  if (!table || !subject || parts.length !== 1 || !isVerb(lemma)) return [];
+  const form = bare(parts[0]);
+  if (!form || form in table.pronouns) return [];
+  const persons = new Set([...(personsOf(lang, items).get(form) ?? []), ...endingPersons(table, form)]);
+  return [...persons].filter((one) => table.pronouns[one] === subject).map((one) => `${one} ${parts[0]}`);
+}
+
 // The learner's sentences by their English, as written (case, spacing and marks aside): kept per items array, worked out once.
 const plainEnglish = (text) => String(text ?? "").normalize("NFC").toLocaleLowerCase().replace(/[\p{P}\s]+/gu, " ").trim();
 const BY_ENGLISH = new WeakMap();

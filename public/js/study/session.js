@@ -26,7 +26,7 @@ import * as voice from "./voice.js";
 import { play as playSound } from "../lx/sound.js";
 import { chooseEngine, loadingText, readyWhisper, speechApi, wakeSpeech } from "./speaking.js";
 import { typedResult, typedWord } from "./typed.js";
-import { asWritten as subjectsAsWritten, genderVariants, sameEnglishVariants, subjectVariants } from "./subjects.js";
+import { wordSubjectVariants, asWritten as subjectsAsWritten, genderVariants, sameEnglishVariants, subjectVariants } from "./subjects.js";
 import { optionText, separatorOf } from "./pack-format.js";
 import { fillChoices, heardChoices, readingOfForm, matchEnglish, meaningChoices, meaningOfWord, meaningsOfWord, shortMeaning, strayTile, targetOf } from "./new-words.js";
 import { loadPictures, pictureNode } from "./pictures.js";
@@ -1562,7 +1562,9 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
       onCheck: (typed) => {
         if (current.answered) return;
         const reading = step.text.includes(" ") ? null : readingOfForm(step.text);
-        const { correct } = typedWord(step.text, typed, { forgiving: settings.type.accents !== "strict", lemma: step.target, reading });
+        const typedAs = (text) => typedWord(text, typed, { forgiving: settings.type.accents !== "strict", lemma: step.target, reading }).correct;
+        // A verb form's subject said is right too (io sono for sono, "I am"): study/subjects.js.
+        const correct = typedAs(step.text) || wordSubjectVariants(step.text, step.means, { lang, items: ITEMS, lemma: step.target }).some(typedAs);
         field.setAttribute("data-state", correct ? "right" : "wrong");
         if (correct) motion.pop(field.lxInput);
         else {

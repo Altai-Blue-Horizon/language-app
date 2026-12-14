@@ -88,17 +88,17 @@ refuses("a lesson in two units is refused", (p) => unit(p, "wine").path.unshift(
 // Lessons on their own.
 refusesPack("a lesson with too few new items is refused", (pk) => {
   const lesson = pk.lessons.find((l) => l.id === "bread2");
-  lesson.words.splice(11);
-  lesson.items.splice(11);
-}, /test\/bread2: it has 11 new items: a lesson has 12 to 20/);
+  lesson.words.splice(7);
+  lesson.items.splice(7);
+}, /test\/bread2: it has 7 new items: a lesson has 8 to 12/);
 refusesPack("a lesson with too many new items is refused", (pk) => {
   const lesson = pk.lessons.find((l) => l.id === "bread2");
-  for (let k = 16; k <= 21; k++) {
+  for (let k = 11; k <= 13; k++) {
     lesson.words.push({ lemma: `bread2w${k}`, forms: [`bread2w${k}`], means: "x" });
     pk.items.push({ id: `bread2-s${k}`, words: [[`bread2w${k}`, `bread2w${k}`]] });
     lesson.items.push(`bread2-s${k}`);
   }
-}, /test\/bread2: it has 21 new items/);
+}, /test\/bread2: it has 13 new items/);
 refusesPack("a new item no sentence uses is refused", (pk) => pk.lessons.find((l) => l.id === "bread2").words.push({ lemma: "orphan", forms: ["orphan"], means: "x" }), /"orphan" is taught but no sentence of the lesson uses it/);
 refusesPack("a new item with no sentence of its own session is refused", (pk) => {
   // bread2w2's only sentence also uses bread2w5, which comes later: a session ending after bread2w2 couldn't practise it.
@@ -161,8 +161,8 @@ refusesPack("a story word not taught first and not glossed is refused", (pk) => 
 refusesPack("a story that glosses a taught word is refused", (pk) => (pk.stories.find((s) => s.id === "bread-story").glossed = { hello1w1: "x" }), /glosses "hello1w1", which is taught already/);
 refusesPack("a story outside the start with too few earlier words is refused", (pk) => {
   const story = pk.stories.find((s) => s.id === "bread-story");
-  story.lines = [{ text: "…", means: "…", words: Array.from({ length: 12 }, (_, k) => [`bread1w${k + 1}`, `bread1w${k + 1}`]) }];
-}, /takes 0 of its 12 words from earlier units: at least a third/);
+  story.lines = [{ text: "…", means: "…", words: Array.from({ length: 10 }, (_, k) => [`bread1w${k + 1}`, `bread1w${k + 1}`]) }];
+}, /takes 0 of its 10 words from earlier units: at least a third/);
 refusesPack("a speaking task's model with an untaught word is refused", (pk) => pk.tasks.find((t) => t.id === "bread-say").model.words.push(["wine1w2", "wine1w2"]), /test\/bread-say's model answer uses "wine1w2"/);
 
 // Ids from earlier versions.

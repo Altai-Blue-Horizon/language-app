@@ -34,8 +34,8 @@
 
 export const COURSE_FORMAT = "abh-course";
 export const COURSE_VERSION = 2;
-/** New items a lesson teaches: about 12–20 (strategy, Learn lessons). */
-export const LESSON_ITEMS = { least: 12, most: 20 };
+/** New items a lesson teaches: 8–12, small enough to finish in a day or two (strategy, Lessons and sessions; Rafael, 14 Dec 2026). */
+export const LESSON_ITEMS = { least: 8, most: 12 };
 /** The share of a story's words that may be new (glossed, never tested): input needs 95–98% known words. */
 export const STORY_NEW = 0.05;
 /** The share of a story's words that come from earlier units, outside the start unit (strategy, Recycling). */

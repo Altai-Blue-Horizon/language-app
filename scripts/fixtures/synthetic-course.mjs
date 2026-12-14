@@ -8,7 +8,7 @@
 
 export const PLACES = { roma: { name: "Roma", lat: 41.9, lon: 12.5 }, milano: { name: "Milano", lat: 45.46, lon: 9.19 }, bari: { name: "Bari", lat: 41.12, lon: 16.87 } };
 const PLACE_IDS = Object.keys(PLACES);
-export const WORDS_PER_LESSON = 15;
+export const WORDS_PER_LESSON = 10;
 
 export function syntheticCourse(units) {
   const pack = { id: "test", lessons: [], items: [], stories: [], tasks: [] };

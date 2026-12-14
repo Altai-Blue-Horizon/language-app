@@ -5,7 +5,7 @@
 //   node scripts/test-course-network.mjs   (exit 0 = pass)
 import { checkCourse, lessonsOf, stopKind } from "../public/js/study/course-plan.js";
 import { courseUnitTier, learnedFrom, nextUnit, stopKey, unitItems, unitStates, withAncestors } from "../public/js/study/course-network.js";
-import { PLACES, syntheticCourse } from "./fixtures/synthetic-course.mjs";
+import { PLACES, WORDS_PER_LESSON, syntheticCourse } from "./fixtures/synthetic-course.mjs";
 
 let failed = 0;
 const check = (name, ok, detail = "") => {
@@ -53,7 +53,7 @@ check("a placement at a unit marks what it builds on too", JSON.stringify([...wi
 check("a placement never marks an optional unit it doesn't name", !withAncestors(plan, ["wine"]).has("sea"));
 {
   const taught = unitItems(plan, packs, "bread");
-  check("a test-out puts down every word and sentence of the unit's lessons", taught.words.size === 30 && taught.words.has("bread1w1") && taught.words.has("bread2w15") && taught.sentences.length === 30 && taught.sentences[0] === "test/bread1-s1", JSON.stringify({ w: taught.words.size, s: taught.sentences.slice(0, 2) }));
+  check("a test-out puts down every word and sentence of the unit's lessons", taught.words.size === 2 * WORDS_PER_LESSON && taught.words.has("bread1w1") && taught.words.has(`bread2w${WORDS_PER_LESSON}`) && taught.sentences.length === 2 * WORDS_PER_LESSON && taught.sentences[0] === "test/bread1-s1", JSON.stringify({ w: taught.words.size, s: taught.sentences.slice(0, 2) }));
 }
 {
   const learned = learnedFrom(plan, packs, ["hello", "sea"]);

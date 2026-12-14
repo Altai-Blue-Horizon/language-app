@@ -23,6 +23,8 @@ import { pathLessons } from "./path.js";
 import { shownThing } from "./lesson.js";
 import { TESTS, record, unitEvidence, unitState } from "./progress.js";
 import { typedMatches } from "./typed.js";
+import { wordSubjectVariants } from "./subjects.js";
+import { ITEMS } from "./content.js";
 import { SPEED_LEAST, SPEED_SECONDS, TEST_QUESTIONS, partsSaid, testPassMark } from "./stop-rules.js";
 import * as voice from "./voice.js";
 import { languageCode, listen } from "../speech/speech.js";
@@ -265,7 +267,9 @@ function testPage(page, { unit, plan, key }) {
     const entry = items[at];
     const field = el("input", { type: "text", lang, class: "lx-test-field", autocapitalize: "off", autocorrect: "off", autocomplete: "off", spellcheck: "false", "aria-label": t("study.stop.testType") });
     const submit = () => {
-      const ok = typedMatches(field.value, entry.text, lang);
+      // A verb form's subject said is right too (io sono for sono): study/subjects.js.
+      const lemma = entry.unit.startsWith("w:") ? entry.unit.slice(2) : null;
+      const ok = [entry.text, ...wordSubjectVariants(entry.text, entry.means, { lang, items: ITEMS, lemma })].some((text) => typedMatches(field.value, text, lang));
       record([{ concept: entry.unit, outcome: ok ? "right" : "wrong", activity: "type-word", ...TESTS["type-word"], ...(ok ? {} : { said: field.value.slice(0, 300) }) }]);
       if (ok) right++;
       else missed.push(entry);
