@@ -2,6 +2,10 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 14 Dec 2026 – Lessons of 8–12 new items; A1 words from De Mauro's basic vocabulary
+
+Rafael approved two results of the A1 research (doc "Italian A1 – what it contains and how many units and lessons we need", https://claude.ai/artifact/HCDuHAj7gAEt5q2rxUFz6e). (1) A lesson teaches 8–12 new items, no longer 12–20 (strategy, Lessons and sessions). Reason: memory studies find set size matters little once spacing is equal (Nakata and Webb 2016; Kornell 2009), so a lesson is sized to be finished in one or two days; at today's rules a newcomer's Standard session brings 3 new items, so a 20-item lesson took about 7 sessions and Rafael lost track of where he stood in Ciao. The course check (course-plan.js, test-course-plan.mjs, course-format.md) and Roma's three lessons (23, 19, 15 items) change together with the new Italian content, so no test is left failing in between. (2) A1 words come from De Mauro's Nuovo vocabolario di base, fundamental band first, high-availability words for concrete topics, topics from CILS A1 and the Goethe A1 inventory. Reason: Italian certifications give no A1 word count; the fundamental band covers 86% of running text. Still open: 16 or about 20 units; questions per item until firm (to be measured with simulated learners); the unit list.
+
 ## 14 Dec 2026 – Testers before the release, not at the end of phase 1
 
 Rafael: other people test before the release, not now; he tries the app himself while building goes on. Phase 1 is done when what it lists
