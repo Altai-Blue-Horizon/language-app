@@ -2,6 +2,11 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 14 Dec 2026 – Testers before the release, not at the end of phase 1
+
+Rafael: other people test before the release, not now; he tries the app himself while building goes on. Phase 1 is done when what it lists
+is built and he uses it daily (strategy, phase table), no longer "5 testers for 2 weeks".
+
 ## 13 Dec 2026 – Milestones 3 and 4: a unit's other stops
 
 study/stop-page.js draws the story, the speed round, the speaking task and the unit test at #study/stop/<kind>/<unit>; their rules are

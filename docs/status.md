@@ -15,7 +15,7 @@ Each ends with a test by Rafael on his phone on staging; each screen has its moc
 3. [x] Story stop and speed round (13 Dec 2026, night: study/stop-page.js).
 4. [x] Speaking stop and the unit test (13 Dec 2026, night): speaking with the phone's recognition where it works, written otherwise; the speech test on real phones still to come. Unit test 15 at 85%.
 5. [ ] The Practice tab: the tabs and the treasure shelf and next-unit card are built (13 Dec 2026, night); the Practice path (short paths of 5 stops with a focus) still to build.
-6. [ ] Test-out built (the unit test from any unit, locked ones too, 13 Dec 2026); measuring and the first 5 minutes still to build; then the 2-week test with 5 testers.
+6. [ ] Test-out built (the unit test from any unit, locked ones too, 13 Dec 2026); measuring and the first 5 minutes still to build. (Testers: later, before the release; Rafael, 14 Dec 2026.)
 
 Meanwhile Rafael learns Italian unit 1 on app-test with his account; his answers carry over into the full Roma unit. Unit 1 had its AI review on 13 Dec 2026 (`docs/reviews/it-a1.md`): distractors that were correct Italian replaced, notes and pronunciation added; deployed to app-test.
 
@@ -24,7 +24,7 @@ Meanwhile Rafael learns Italian unit 1 on app-test with his account; his answers
 On staging: the tabs Practice, Learn and Me; the Learn map with Roma's panel and the path view; "x of y met" in each lesson; session sizes;
 introduction cards for new things; the story, speed round, speaking task and unit test (and test-out); the treasure shelf and next-unit card
 on Practice. Still to build for phase 1: the Practice path (short paths of 5 stops with a focus), anonymous measuring, the first 5 minutes,
-an example sentence on the introduction card; the speech test on Rafael's phones; then the 2-week test with 5 testers.
+an example sentence on the introduction card; the speech test on Rafael's phones. Testers come later, before the release (Rafael, 14 Dec 2026).
 One deploy's check failed once because the server still served the old sw.js for a moment; a re-run went through (if it happens often,
 the check should wait and retry).
 
