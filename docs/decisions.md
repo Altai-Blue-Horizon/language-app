@@ -2,6 +2,14 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 14 Dec 2026 – The spacing model stays as it is (no cramming limit, no 12-hour rule)
+
+Measured: FSRS (Lexicommons' scheduler, short-term mode) adds no strength for right answers on the same learner day; 1 to 40 right answers in
+a morning leave a word at Silver, next due in 2 days. Claude's earlier finding (20 answers reach Platinum) was a test that crossed the 4 am
+day line, so its later answers were a second day. A rule that a second day counts only after 12 hours was weighed and dropped with Rafael:
+it would block a rare 4 am trick but turn honest evening-then-morning study (10 pm and 9 am, children in Ulgii) into no progress. Revisited
+with phase 1's measuring: do words that climbed after a short overnight gap fall back more often?
+
 ## 14 Dec 2026 – Phase 1 step 1, small fixes: answer choices, the tier card, the climb card
 
 (1) Answer choices showed the pack's sentence marks and capitals (Buonasera,; Hi / Bye): study/word-tiles.js choiceText is the one rule for
