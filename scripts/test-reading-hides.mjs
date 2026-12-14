@@ -135,7 +135,7 @@ await test("a stray tile shows its reading as the sentence's words do (new-words
     said.push(cases.map(([text]) => JSON.stringify(words.strayTile(text))).join(" "));
   }
   const session = readFileSync(join(APP, "public/js/study/session.js"), "utf8");
-  assert(/const stray = strayText && !inEnglish \? shownStray\(strayText\)/.test(session), "Put it in order's stray tile isn't drawn through shownStray");
+  assert(/const strays = inEnglish \? strayTexts : strayTexts\.map\(shownStray\)/.test(session), "Put it in order's stray tiles aren't drawn through shownStray");
   assert(/\(step\.stray \?\? \[\]\)\.map\(shownStray\)/.test(session), "Listening's stray tiles aren't drawn through shownStray");
   return said.join("; ");
 });

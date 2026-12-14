@@ -75,9 +75,10 @@ export function subjectVariants(item, { lang, items = [], means = item?.means } 
   const texts = words.map(([text]) => String(text));
   const punct = item.punct ?? "";
   const join = (list) => list.join(" ") + punct;
-  // The clause's start: past a leading word or two set off by a comma (Sí, · No, grazie,), never the sentence's last word.
+  // The clause's start: past a lead-in of up to three words that ends with a comma (Sí, · No, grazie, · Piacere mio,), never the
+  // sentence's last word. (Before 14 Dec 2026 each word had to end in a comma, so Piacere mio, io sono Marco. was refused.)
   let at = 0;
-  while (at < 2 && at < texts.length - 1 && /,$/.test(texts[at])) at++;
+  for (let j = 0; j < 3 && j < texts.length - 1; j++) if (/,$/.test(texts[j])) at = j + 1;
   // Its opening marks (Spanish's ¿ ¡) stay at the front of whatever begins it.
   const lead = texts[at].match(/^[¿¡]*/u)[0];
   const atStart = at === 0;

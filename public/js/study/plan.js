@@ -1689,10 +1689,12 @@ function formsSeen(ctx, lesson = null) {
 }
 
 /** A tile that isn't in a sentence, for Put it in order: a word you know, in the form you know it. */
-export function strayYouKnow(item) {
+/** Up to `count` words you know (taught on the path, not new to you) that the sentence hasn't got, for its tiles; the same for the same sentence. */
+export function strayYouKnow(item, count = 1) {
   const inSentence = new Set(item.words.map(([text]) => text.toLocaleLowerCase().replace(/[^\p{L}\p{M}\p{N}]+$/u, "")));
   const known = [...new Set(pathLessons().flatMap((lesson) => lesson.things).filter((thing) => thing.lemma && !thing.formOnly).filter((thing) => !conceptState(thing.unit).isNew).map((thing) => taughtForm(thing)))].filter((form) => !inSentence.has(form.toLocaleLowerCase()));
-  return known.length ? known[[...item.id].reduce((h, c) => Math.imul(h ^ c.charCodeAt(0), 16777619) >>> 0, 2166136261) % known.length] : null;
+  const start = known.length ? [...item.id].reduce((h, c) => Math.imul(h ^ c.charCodeAt(0), 16777619) >>> 0, 2166136261) % known.length : 0;
+  return [...known.slice(start), ...known.slice(0, start)].slice(0, count);
 }
 
 /** Whether a lesson's behind you. */

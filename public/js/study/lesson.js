@@ -5,6 +5,7 @@
 // Every other choice on the screen is something you know or something in this lesson, never anything further on, and
 // never a word on the not-a-choice list. Pure, so it runs in Node.
 
+import { extraTiles } from "./word-tiles.js";
 import { contentLanguage, WORDS } from "./content.js";
 import { glossOfForm, isHeavy, isNotFirst, lemmasOf, oneEnglishEach, pairsWithItself, sentencesWith, shortMeaning, targetOf, thingEnglish } from "./new-words.js";
 import { taughtForm } from "./path.js";
@@ -24,7 +25,8 @@ import literalOkJa from "../lang/literal-ok.ja.js";
 /** Questions in a lesson when no session size is given: the standard size (study/session-size.js). */
 export const LESSON_QUESTIONS = questionsOf(DEFAULT_SIZE);
 /** Whether a step asks something: a lesson's idea (meet) and a new thing's introduction (intro) are shown, not asked. */
-export const isQuestion = (step) => step.kind !== "meet" && step.kind !== "intro";
+export { isQuestion } from "./session-count.js";
+import { isQuestion } from "./session-count.js";
 /** Questions in a unit's full lesson: a bit longer, and asking across all of it. */
 export const FULL_UNIT_QUESTIONS = 25;
 /** Questions in a lesson of one idea: nothing new to learn by heart, so fewer. */
@@ -216,7 +218,7 @@ function strayEnglish(answer, sentences, pool, seed, count) {
 
 function strayLanguage(item, pool, seed) {
   const used = new Set(item.words.map(([text]) => bare(text)));
-  return mixed(pool.filter((one) => !one.thing.phrase).map((one) => (one.thing.forms?.[0] ?? one.thing.text)).filter((form) => !used.has(bare(form))), seed).slice(0, 1);
+  return mixed(pool.filter((one) => !one.thing.phrase).map((one) => (one.thing.forms?.[0] ?? one.thing.text)).filter((form) => !used.has(bare(form))), seed).slice(0, extraTiles(item.words.length));
 }
 
 /** A sentence to translate: it's said and shown, you build its English from tiles. news: the words in it that are new here. */
@@ -256,7 +258,7 @@ export function translateStep(item, sentences, pool, { news = [] } = {}) {
   // Read word for word, the sentence's English can be right too: its words go in the bank, and strays never repeat them.
   const also = alsoAnswer(item);
   const extra = also ? beyond(also, answer) : [];
-  const stray = strayEnglish([...answer, ...extra], sentences, pool, item.id, answer.length <= 3 ? 1 : 2);
+  const stray = strayEnglish([...answer, ...extra], sentences, pool, item.id, extraTiles(answer.length));
   return { kind: "translate", item, answer, ...(also ? { also } : {}), tiles: mixed([...answer.map((word, i) => `${i}|${word}`), ...extra.map((word, i) => `a${i}|${word}`), ...stray.map((word, i) => `s${i}|${word}`)], item.id).map((key) => key.slice(key.indexOf("|") + 1)), skill: "read", ...(news.length ? { news, isNew: true, meaning: "new" } : {}) };
 }
 
@@ -532,7 +534,9 @@ export function lessonSteps(lesson, lessons, ctx, { allowed = null, count = less
   }
   // Then one at a time: a sentence that's otherwise known (up to two new things at once, as "Ik drink" comes), else the thing alone.
   let conceptShown = !lesson.concept;
-  for (let guard = 0; guard < 24 && todo.some((thing) => !seen.has(thing.unit)) && steps.length < count + 3; guard++) {
+  // A session asks exactly its size's questions (Rafael, 14 Dec 2026): cards (introductions, ideas) aren't questions and never count.
+  const questions = () => steps.filter(isQuestion).length;
+  for (let guard = 0; guard < 24 && todo.some((thing) => !seen.has(thing.unit)) && questions() < count; guard++) {
     const opening = sentences.map((item) => ({ item, news: unseenIn(item) })).filter((one) => one.news.length >= 1 && one.news.length <= 2).sort((a, b) => a.news.length - b.news.length || a.item.words.length - b.item.words.length)[0];
     if (opening && can("translate")) {
       for (const thing of opening.news) seen.add(thing.unit);
@@ -571,11 +575,10 @@ export function lessonSteps(lesson, lessons, ctx, { allowed = null, count = less
     }
   }
   // The rest of the lesson's questions: what it taught coming back, the least seen first.
-  const questions = () => steps.filter(isQuestion).length;
   for (let guard = 0; guard < 40 && questions() < count; guard++) if (!bringBack()) break;
   // Anything that hasn't come back enough gets one more turn, in the room there is.
   for (const thing of lesson.full ? [] : lesson.things.filter((one) => !later.has(one.unit))) {
-    if (thing.formOnly || questions() >= count + 2 || uses.get(thing.unit) >= 3) continue;
+    if (thing.formOnly || questions() >= count || uses.get(thing.unit) >= 3) continue;
     const step = wordStep(entry(thing), pool);
     if (step && can("word")) push(step);
   }

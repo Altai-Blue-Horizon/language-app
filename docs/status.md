@@ -1,10 +1,22 @@
 # Status
 
-Updated: 14 Dec 2026
+Updated: 14 Dec 2026 (afternoon)
 
 ## Where we are
 
 Phase 0 (Foundation), step 3 done (6 Dec 2026): every item of the approved list is parked (`parked/README.md`: what, where, when it comes back) or stays in place on purpose (Whisper, inactive; the other languages, until step 5). Explore keeps the grammar and Add your own pack. Step 4 (our own server) starts; Rafael asked Claude on 6 Dec to go on alone as far as possible and stop where he is needed.
+
+## 14 Dec 2026, afternoon: Rafael's test, and the plan to finish phase 1
+
+Rafael tested on staging and gave feedback (`docs/feedback.md`, 14 Dec). Agreed order ("fix all of phase 1"): (1) fixes — done 14 Dec:
+session length (questions only, exactly the size), io sono after "Piacere mio,", tile capitals, banks of 3–6 extra words (`docs/decisions.md`);
+(2) a mockup round for what was built overnight without mockups, with his feedback in it: the end of a lesson (tiers, not tallies), the
+Practice tab with the tier look and the tier card, the word card (word type, gender, plural, form details; also when a word in an exercise
+is tapped; needs those fields in the pack), the map as a network with forks starting in Milano; then build what he approves;
+(3) finish phase 1: Practice paths, first 5 minutes, measuring, example sentence on the introduction card, speech test on his phones.
+Flame colours and the bigger calendar stay in phase 4 (Rafael). The story "In piazza" is rewritten later (Rafael), with the content gaps
+(pictures, grammar cards, missing lemmas on some verb forms). Open: a "(7)" on the end-of-lesson list Rafael couldn't place; looked for with
+the end-of-lesson redesign.
 
 ## Phase 1 milestones (Rafael, 13 Dec 2026)
 

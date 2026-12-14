@@ -8,6 +8,7 @@ import { readFileSync, readdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { TESTS, allEvidence, clearProgress, conceptState, record, studiedUnits, unitState } from "../public/js/study/progress.js";
+import { extraTiles } from "../public/js/study/word-tiles.js";
 import { GAMES, lessonFinished, lessonSession, lessonsSkippedBy, markLessonsDone, needsSound, pathOverview, planSession, setHearing, setWordHearing, slipInSteps, strayYouKnow, studyOverview } from "../public/js/study/plan.js";
 import * as planModule from "../public/js/study/plan.js";
 import { WAYS, getStudySettings, resetStudySettings, setStudySetting } from "../public/js/study/settings.js";
@@ -790,8 +791,8 @@ await test("every choice is a form you've met: Fill the gap and a stray tile sho
       for (const step of planSession("practice", undefined, T0).steps) {
         check(step, `practice after ${lesson.id}`);
         if (step.item) {
-          const stray = strayYouKnow(step.item);
-          if (stray) {
+          // As many as a bank holds (study/word-tiles.js extraTiles), each a form you've met and none in the sentence.
+          for (const stray of strayYouKnow(step.item, extraTiles(step.item.words.length))) {
             strays++;
             ok(taught.has(bare(stray)), `practice after ${lesson.id}: the stray tile "${stray}"`);
             ok(!step.item.words.some(([text]) => bare(text) === bare(stray)), `the stray tile "${stray}" is in the sentence`);

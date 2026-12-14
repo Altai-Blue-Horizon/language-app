@@ -2,6 +2,23 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 14 Dec 2026 – Fixes from Rafael's test: session length, subject after a lead-in, tile capitals, bigger banks
+
+Rafael approved fixing these first (feedback 14 Dec 2026) and left the open question to Claude's recommendation. (1) A session asks exactly
+its size's questions: the counter counted every screen (introduction and idea cards), lessons ran up to 3 questions over, and a missed
+question's "once more" was added without changing the total, so Big showed 48 and went on. Now cards never count (study/session-count.js,
+isQuestion moved there from lesson.js, which re-exports it), lesson.js stops at the size, and a retry takes the place of the last later plain
+review question (never a new item's showing or another retry). (2) The subject rule found a clause's start only past words that each end in
+a comma, so *Piacere mio, io sono Marco.* was refused; it now skips a lead-in of up to three words ending in a comma (study/subjects.js).
+(3) Tiles: the first word small unless a name (a word with a lemma, opening one of the sentence's phrases, or written small somewhere in the
+course; names never are), in Put it in order, Listen and order and the word-for-word English; what's built is shown with its capital
+(study/word-tiles.js). (4) Banks hold extraTiles(n) = ceil(n/2)+1 extra words, 3 to 6 (was 1 or 2), in translate, Put it in order and
+Listen and order; placement counts banks and guessing odds by the same rule (it had its own copy of the old one, and its Portuguese
+simulation drifted past a limit until its guess model used the rule too). Tests: test-session-count, test-word-tiles, a new case in
+test-subjects, exact sizes and bank sizes in test-lesson-sessions, each proven to fail on a planted mistake.
+Found on the way, for content: some sentence-initial verb forms (Ho, Hai, Vado, Faccio, Vengo, Vieni, Abbiamo, Facciamo) have no lemma in
+packs/it-a1.json, so they count as no word's evidence; fixed with the next content round.
+
 ## 14 Dec 2026 – Italian A1 in full: 20 units, about 1,000 items, written by agents and reviewed in rounds
 
 Rafael chose the high version of the A1 estimate (20 units, about 1,000 items) and asked for it built, audited several times and on

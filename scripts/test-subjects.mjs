@@ -246,6 +246,15 @@ await test("said from its English (Say it): the recognizer's matcher with the sa
   assert(!other.ok, `heard "lui bevo acqua": right`);
 });
 
+await test("after a lead-in of two words and a comma (Piacere mio,), the subject said is right too (Rafael, 14 Dec 2026)", async () => {
+  await learning("it");
+  const piacere = made([["Piacere"], ["mio,"], ["sono", "essere"], ["Marco"]], ".", "The pleasure is mine, I'm Marco.");
+  const persons = [made([["Io", "io"], ["sono", "essere"], ["Giulia"]], ".", "I'm Giulia."), piacere];
+  const variants = subjects.subjectVariants(piacere, { lang: "it", items: persons }).map((one) => one.text);
+  assert(variants.includes("Piacere mio, io sono Marco."), `variants: ${JSON.stringify(variants)}`);
+  assert(!variants.some((text) => /\b(tu|lui|lei)\b/i.test(text)), `another person offered: ${JSON.stringify(variants)}`);
+});
+
 // A single verb form typed from its English (type the word, the unit test): its subject said is right too, never a wrong person.
 await test("a verb form typed with its subject is right (io sono for sono), never with another person's", async () => {
   const v = (text, means, lemma) => subjects.wordSubjectVariants(text, means, { lang: "it", items: [], lemma });

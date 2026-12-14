@@ -12,6 +12,7 @@
 // the weeks after, a few a day, so each is confirmed or taught again); the words you missed in it, and an idea missed in the unit that teaches
 // it, are taught as new. Pure but for applyPlacement, so its rules run in Node.
 
+import { extraTiles } from "./word-tiles.js";
 import { WORDS, contentLanguage, itemById } from "./content.js";
 import { pathLessons } from "./path.js";
 import { alsoAnswer, englishTiles, shownThing, translateStep, wordStep } from "./lesson.js";
@@ -183,7 +184,7 @@ export function shortStep(unit, kind, random, avoid = new Set()) {
     if (answer.length < PLACEMENT.leastShort) continue;
     // Its bank as translateStep makes it, counted without making it (a block's stand-ins weigh every sentence of the unit): the English's
     // tiles, the word-for-word reading's beyond them, and its strays.
-    const tiles = answer.length + beyondCount(alsoAnswer(item), answer) + (answer.length <= 3 ? 1 : 2);
+    const tiles = answer.length + beyondCount(alsoAnswer(item), answer) + extraTiles(answer.length);
     choices.push({ item, size: Math.max(letters(item) / 26, tiles / 8) });
   }
   const [one] = choices.sort((a, b) => a.size - b.size);
@@ -274,14 +275,14 @@ function orderChance(tiles, answer) {
 }
 /**
  * A step's chance of being right by guessing alone, from its real choices and tiles: a word's 1 in its choices; What does it say?'s orders that
- * read right (its word-for-word reading's too) over every order; Put it in order's its own words and the one stray (session.js strayFor). The
+ * read right (its word-for-word reading's too) over every order; Put it in order's its own words and its extra ones (study/word-tiles.js extraTiles). The
  * search weighs a right answer by it, so a lucky short sentence counts for little.
  */
 export function guessChance(step) {
   if (step.kind === "word") return 1 / Math.max(1, step.options?.length ?? 3);
   if (step.kind === "translate") return Math.min(1, orderChance(step.tiles, step.answer) + (step.also ? orderChance(step.tiles, step.also) : 0));
   const words = step.item.words.map(([text]) => text);
-  return orderChance([...words, "\u0000stray"], words);
+  return orderChance([...words, ...Array.from({ length: extraTiles(words.length) }, (_, i) => `\u0000stray${i}`)], words);
 }
 const LOGIT = () => Math.log(SEARCH.known / SEARCH.ceiling / (1 - SEARCH.known / SEARCH.ceiling));
 /** Where such a learner starts: the first unit whose words they know under SEARCH.known (count + 1: the whole course). */

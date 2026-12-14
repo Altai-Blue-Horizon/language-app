@@ -13,6 +13,8 @@ import { englishOrderTexts, orderDiffers } from "../lx/literal-case.js";
 import { CHUNKS, ITEMS, READINGS, aboutOf, conceptsOf, contentLanguage, describe, itemById, nameLang, sentence, sentenceUnits, shownName } from "./content.js";
 import { learningFrom, learningFromName, learningLocale, learningName } from "./learning.js";
 import { LANGUAGES, withArticle } from "../lang/index.js";
+import { isQuestion, questionCount, questionNumber, withRetry } from "./session-count.js";
+import { extraTiles, firstLower, literalFirstLower, withCapital } from "./word-tiles.js";
 import { allEvidence, conceptState, meaningOf, readingHides, record as recordEvidence, studiedUnits, TESTS } from "./progress.js";
 import { allWrong, orderOutcome, patternOutcomes, slipBetween, slipOfResult, typedRight, wordOutcomes } from "./attribute.js";
 import { conceptKind } from "../lang/form-concepts.js";
@@ -112,13 +114,15 @@ const PROMPTS = {
 // verb where there is one (lezen for gelezen), else a little word the sentence doesn't use (the language's own,
 // lang/<code>.js stray).
 const strayWords = (lang) => LANGUAGES[lang]?.stray ?? [];
-function strayFor(item, english) {
+// Up to `count` words a sentence's tiles can have too, where the session has no words you know to give (study/word-tiles.js extraTiles).
+function strayFor(item, english, count) {
   if (english) {
     const used = item.literal.flatMap(([text]) => text.toLowerCase().split(/\s+/));
-    return strayWords(learningFrom()).find((word) => !used.includes(word));
+    return strayWords(learningFrom()).filter((word) => !used.includes(word)).slice(0, count);
   }
   const used = item.words.map(([text]) => text.toLowerCase());
-  return (item.gap?.options ?? []).map(optionText).find((option) => !used.includes(option.toLowerCase())) ?? strayWords(contentLanguage()).find((word) => !used.includes(word));
+  const options = (item.gap?.options ?? []).map(optionText);
+  return [...new Set([...options, ...strayWords(contentLanguage())])].filter((option) => !used.includes(option.toLowerCase())).slice(0, count);
 }
 
 // The word Where does it go asks about: the moved word furthest along the sentence (a verb sent to the end has one
@@ -342,7 +346,6 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
       return ready;
     });
   getDrawings([...new Set(plan.steps.flatMap(drawingsOf))]);
-  let questions = plan.steps.length;
   const settings = getStudySettings();
   const startedAt = Date.now();
   // What the summary celebrates against (know/celebrate.js): the streak and the words you'd recall as it starts.
@@ -399,9 +402,10 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
       sessionBar.lxCount.textContent = "Finding your level";
       return;
     }
-    const states = plan.steps.map((_, i) => results[i] ?? (i === index ? "current" : "upcoming"));
+    // Questions only (study/session-count.js): cards have no place on the bar or in the count.
+    const states = plan.steps.flatMap((step, i) => (isQuestion(step) ? [results[i] ?? (i === index ? "current" : "upcoming")] : []));
     ui.setProgress(sessionBar.lxProgress, states);
-    sessionBar.lxCount.textContent = `${Math.min(index + 1, questions)}/${questions}`;
+    sessionBar.lxCount.textContent = `${questionNumber(plan.steps, index)}/${questionCount(plan.steps)}`;
   };
 
   // A step fits the screen with nothing in it to scroll: on a small phone, or with a long sentence, it's drawn tighter a
@@ -900,9 +904,11 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
     // What's said after the answer waits for it to pass (afterAnswerSound).
     current.answerClear = sound && !skipped ? playSound(outcome === "wrong" ? "wrong" : "right").clear : null;
     results[index] = outcome === "wrong" ? "wrong" : "right";
-    // A lesson or a practice: what you missed comes back before the end, once more than it was missed, up to twice.
+    // A lesson or a practice: what you missed comes back before the end, up to twice, in the place of a later question so the session
+    // keeps its size (study/session-count.js withRetry).
     const asked = plan.steps[index];
-    if (outcome === "wrong" && plan.retries && (asked.tries ?? 0) < 2) plan.steps.push(stillPlayable({ ...asked, tries: (asked.tries ?? 0) + 1, again: true, isNew: false, news: undefined }));
+    const retry = outcome === "wrong" && plan.retries && (asked.tries ?? 0) < 2 ? stillPlayable({ ...asked, tries: (asked.tries ?? 0) + 1, again: true, isNew: false, news: undefined }) : null;
+    if (retry) plan.steps.splice(0, plan.steps.length, ...withRetry(plan.steps, index, retry));
     updateProgress();
     // Answered: nothing more to type, and the keys go, so the result has the screen and Continue is where it always is. The app
     // has the screen back now, in this frame, for the result to be laid out on; the keys slide away over it.
@@ -1210,16 +1216,20 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
       // English chunks for a sentence you're new to (the Dutch order before the Dutch words), Dutch words after. On
       // mix, the session's plan can ask for one (step.mode: english tests saying it, dutch tests reading it).
       const inEnglish = s.tiles === "english" || (s.tiles === "mix" && (step.mode ? step.mode === "english" : level <= 1));
-      const answer = inEnglish ? item.literal.map(([text]) => text) : item.words.map(shownWord);
+      // Tiles carry no capital that gives the first word away (study/word-tiles.js); what you built is shown as a sentence, with it.
+      const phraseText = (id) => CHUNKS[id]?.text ?? "";
+      const lowered = firstLower(item, phraseText, ITEMS);
+      const answer = inEnglish ? literalFirstLower(item, phraseText, ITEMS) : item.words.map(([, lemma, reading], i) => shownWord([lowered[i], lemma, reading]));
       // A word you've never seen is no choice, in a lesson or Practice: one you know, in the form you know it.
-      const strayText = s.stray ? (plan.retries && !inEnglish ? strayYouKnow(item) : strayFor(item, inEnglish)) : null;
-      const stray = strayText && !inEnglish ? shownStray(strayText) : strayText;
+      const extra = extraTiles(answer.length);
+      const strayTexts = s.stray ? (plan.retries && !inEnglish ? strayYouKnow(item, extra) : strayFor(item, inEnglish, extra)) : [];
+      const strays = inEnglish ? strayTexts : strayTexts.map(shownStray);
       const moved = inEnglish ? item.literal.filter(([, m]) => m).map(([text]) => text) : item.moved;
-      game = ui.arrange(shuffled(stray ? [...answer, stray] : answer, item.id), answer, { onCheck: answered, ...tileSounds(!inEnglish), moved, lang: inEnglish ? learningFrom() : contentLanguage(), checkButton: false });
+      game = ui.arrange(shuffled([...answer, ...strays], item.id), answer, { onCheck: answered, ...tileSounds(!inEnglish), moved, lang: inEnglish ? learningFrom() : contentLanguage(), checkButton: false });
       // Your order growing a row as tiles go in: the step fits again (only ever tighter).
       game.lxOnChange = () => fit();
-      answerOf = ({ placed }) => placed && (inEnglish ? placed.join(" ") : answerText(placed, item.punct));
-      if (!inEnglish) wordsShown = [...words, ...(stray ? [typeof stray === "string" ? stray : wordOfTile(stray)] : [])];
+      answerOf = ({ placed }) => placed && withCapital(inEnglish ? placed.join(" ") : answerText(placed, item.punct));
+      if (!inEnglish) wordsShown = [...words, ...strays.map((stray) => (typeof stray === "string" ? stray : wordOfTile(stray)))];
       shortLabel = inEnglish ? PROMPTS.arrangeEnglishShort : PROMPTS.arrangeShort;
       if (inEnglish) {
         label = PROMPTS.arrangeEnglish;
@@ -1349,10 +1359,13 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
       } else {
         label = PROMPTS.listenOrder;
         shortLabel = PROMPTS.listenOrderShort;
-        game = ui.arrange(shuffled([...item.words.map(shownWord), ...(step.stray ?? []).map(shownStray)], item.id), item.words.map(shownWord), { onCheck: answered, ...tileSounds(true), moved: item.moved, checkButton: false });
+        // Its tiles as Put it in order's: no capital giving the first word away (study/word-tiles.js).
+        const lowered = firstLower(item, (id) => CHUNKS[id]?.text ?? "", ITEMS);
+        const answer = item.words.map(([, lemma, reading], i) => shownWord([lowered[i], lemma, reading]));
+        game = ui.arrange(shuffled([...answer, ...(step.stray ?? []).map(shownStray)], item.id), answer, { onCheck: answered, ...tileSounds(true), moved: item.moved, checkButton: false });
         // Your order growing a row as tiles go in: the step fits again (only ever tighter).
         game.lxOnChange = () => fit();
-        answerOf = ({ placed }) => placed && answerText(placed, item.punct);
+        answerOf = ({ placed }) => placed && withCapital(answerText(placed, item.punct));
         record = (correct, _, report) => ({ activity: "listen-order", patterns: correct ? "right" : "wrong", slip: placedSlip(correct, report) });
         current.check = () => game.lxCheck();
         wordsShown = words;
@@ -2168,7 +2181,6 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
     const extra = [...fresh, ...brought];
     if (!extra.length) return 0;
     plan.steps.splice(index + 1, 0, ...extra);
-    questions += fresh.length;
     notesReady([...new Set(extra.flatMap((step) => [step.item?.copyOf, step.item?.pack]).filter(Boolean))]).catch(() => {});
     updateProgress();
     const toasts = sessionToasts();
@@ -2188,7 +2200,6 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
       const next = stillPlayable(plan.steps[i]);
       if (next) plan.steps[i] = next;
       else {
-        if (!plan.steps[i].again) questions--;
         plan.steps.splice(i, 1);
       }
     }

@@ -23,6 +23,7 @@
 // Usage: node scripts/test-placement.mjs [<app dir>] [--trials <n>] [--only <regex>]   (exit 0 = pass)
 // <app dir>: another copy's modules on these packs, to see it fail on one from before.
 import "./fixtures/library-grammar.mjs";
+import { extraTiles } from "../public/js/study/word-tiles.js";
 import { readFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
@@ -193,7 +194,7 @@ for (const lang of COURSES) {
         const dutch = short.item.words.map(([text]) => text).join(" ").length;
         const fits = short.kind === "arrange" ? dutch <= 35 : dutch <= 26 && short.tiles.length <= 8;
         // (Its bank counted without making it, as made.)
-        if (short.kind === "translate") ok(short.tiles.length === short.answer.length + (short.also ? short.also.filter((w, i, every) => every.slice(0, i + 1).filter((x) => x === w).length > short.answer.filter((x) => x === w).length).length : 0) + (short.answer.length <= 3 ? 1 : 2), `a stand-in's bank counted wrong: ${short.tiles.length} tiles`);
+        if (short.kind === "translate") ok(short.tiles.length === short.answer.length + (short.also ? short.also.filter((w, i, every) => every.slice(0, i + 1).filter((x) => x === w).length > short.answer.filter((x) => x === w).length).length : 0) + extraTiles(short.answer.length), `a stand-in's bank counted wrong: ${short.tiles.length} tiles`);
         if (fits) small++;
         else big++;
         worst = Math.max(worst, guessOf(short));

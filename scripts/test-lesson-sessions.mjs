@@ -16,8 +16,10 @@ import { setLearning } from "../public/js/study/learning.js";
 import { pathLessons } from "../public/js/study/path.js";
 import { isQuestion, nextThings } from "../public/js/study/lesson.js";
 import { clearFinished, finishedLesson } from "../public/js/study/done.js";
+import { extraTiles } from "../public/js/study/word-tiles.js";
 
 let failed = 0;
+const banks = [];
 const check = (name, ok, detail = "") => {
   console.log(`${ok ? "ok  " : "FAIL"} ${name}${ok ? "" : `: ${detail}`}`);
   if (!ok) failed++;
@@ -86,6 +88,8 @@ async function through(size) {
     finishedLesson(plan.lesson.id, at);
     const met = [...before].filter((unit) => !conceptState(unit).isNew);
     phraseFills += plan.steps.filter((step) => step.kind === "fill" && !step.target).length;
+    // A sentence's English built from tiles: the bank holds the answer and extraTiles more (study/word-tiles.js; Rafael, 14 Dec 2026).
+    for (const step of plan.steps.filter((one) => one.kind === "translate")) banks.push([step.answer.length, step.tiles.length - step.answer.length - (step.also ? step.also.length - step.answer.length : 0)]);
     sessions.push({ count: sized.count, newItems: sized.newItems, met: met.length, questions: plan.steps.filter(isQuestion).length, intros: plan.steps.filter((step) => step.kind === "intro").length, tooEarly, metRight: met.length === bringing.size && met.every((unit) => bringing.has(unit)) });
     at += 3_600_000;
   }
@@ -107,9 +111,10 @@ check("…then the next lesson is the path's second", studyOverview(standard.at)
 const big = await through("big");
 const b = big.sessions;
 check("big: 40 questions, a newcomer's 8 new things first, then the rest of the lesson (at most 13)", b.every((one) => one.count === 40) && b[0]?.newItems === 8 && b.every((one) => one.newItems <= 13), JSON.stringify(b.map((one) => [one.count, one.newItems, one.met])));
-check("each session asks its size's questions (a few more at most), in standard and big; each new thing it brings has its introduction card on top", [...s, ...b].every((one) => one.questions >= one.count && one.questions <= one.count + 3 && one.intros === one.met), JSON.stringify([...s, ...b].map((one) => [one.count, one.questions, one.intros, one.met])));
+check("each session asks exactly its size's questions, in standard and big; each new thing it brings has its introduction card on top", [...s, ...b].every((one) => one.questions === one.count && one.intros === one.met), JSON.stringify([...s, ...b].map((one) => [one.count, one.questions, one.intros, one.met])));
 check(`…lesson 1 in ${sessionsFor(40)} in big, each meeting what it brings`, JSON.stringify(b.map((one) => one.met)) === sessionsFor(40) && b.every((one) => one.metRight && !one.tooEarly.length), JSON.stringify(b));
 setStudySetting("session.size", "standard");
+check("a translate bank holds 3 to 6 words beyond its answer, as extraTiles says", banks.length > 0 && banks.every(([n, more]) => more === extraTiles(n)), JSON.stringify(banks.slice(0, 12)));
 check("no fill question sits on a word of a phrase (its choices would be any known words)", phraseFills === 0, String(phraseFills));
 
 // A learner who gets lesson 1's first session all wrong: the next session brings nothing new, and goes over what the first brought.

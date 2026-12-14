@@ -1,0 +1,44 @@
+// Capitals on word tiles (study/word-tiles.js; Rafael, 14 Dec 2026), on our Italian A1 course (packs/it-a1.json): the first word's tile in
+// small letters unless it's a name, in Italian and in the word-for-word English; a sentence built from tiles shown with its capital.
+//   node scripts/test-word-tiles.mjs   (exit 0 = pass)
+//   PLANT=names  lowers every first word, names too (must fail)
+//   PLANT=keep   keeps every capital (must fail)
+import { readFileSync } from "node:fs";
+import * as tc from "../public/js/study/word-tiles.js";
+
+const plant = process.env.PLANT;
+const lower = (text) => text.charAt(0).toLocaleLowerCase() + text.slice(1);
+const firstLower = plant === "names" ? (item) => item.words.map(([text], i) => (i ? text : lower(text))) : plant === "keep" ? (item) => item.words.map(([text]) => text) : tc.firstLower;
+
+let failed = 0;
+const check = (name, ok, detail = "") => {
+  console.log(`${ok ? "ok  " : "FAIL"} ${name}${ok ? "" : `: ${detail}`}`);
+  if (!ok) failed++;
+};
+
+const pack = JSON.parse(readFileSync(new URL("../packs/it-a1.json", import.meta.url), "utf8"));
+const phrase = (id) => pack.chunks[id]?.text ?? "";
+const byText = (text) => pack.items.find((item) => item.text === text);
+const tiles = (text) => firstLower(byText(text), phrase, pack.items);
+
+check("a phrase's first word goes small: Piacere mio, sono Marco.", tiles("Piacere mio, sono Marco.")[0] === "piacere", tiles("Piacere mio, sono Marco.").join(" "));
+check("…and a name later in it keeps its capital", tiles("Piacere mio, sono Marco.")[3] === "Marco");
+check("a name first keeps its capital: Marco è di Milano.", tiles("Marco è di Milano.")[0] === "Marco", tiles("Marco è di Milano.").join(" "));
+const ho = pack.items.find((item) => item.words[0][0] === "Ho");
+check("a verb form with no lemma, written small elsewhere, goes small (Ho)", Boolean(ho) && firstLower(ho, phrase, pack.items)[0] === "ho", ho ? firstLower(ho, phrase, pack.items).join(" ") : "no Ho sentence");
+const named = new Set();
+for (const item of pack.items) {
+  const first = firstLower(item, phrase, pack.items)[0];
+  if (/^\p{Lu}/u.test(first)) named.add(first.replace(/\W+$/u, ""));
+}
+const notNames = [...named].filter((word) => pack.items.some((item) => item.words.slice(1).some(([text]) => text.replace(/^\W+|\W+$/gu, "") === word.toLocaleLowerCase())));
+check("across the course, only names keep a capital on the first tile", !notNames.length, notNames.join(", "));
+
+const piacere = byText("Piacere mio, sono Marco.");
+check("word-for-word English: the first word small (pleasure), I and names kept", tc.literalFirstLower(piacere, phrase, pack.items)[0] === "pleasure" && tc.literalFirstLower(byText("Marco è di Milano."), phrase, pack.items)[0] === "Marco", JSON.stringify(tc.literalFirstLower(piacere, phrase, pack.items)));
+check("a built sentence is shown with its capital", tc.withCapital("piacere mio, sono Marco.") === "Piacere mio, sono Marco." && tc.withCapital("¿qué tal?") === "¿Qué tal?");
+
+check("extra words: 3 for short answers, half again plus one, at most 6", tc.extraTiles(1) === 3 && tc.extraTiles(4) === 3 && tc.extraTiles(6) === 4 && tc.extraTiles(9) === 6 && tc.extraTiles(20) === 6);
+
+console.log(failed ? `${failed} failed` : "all passed");
+process.exit(failed ? 1 : 0);
