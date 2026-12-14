@@ -15,7 +15,7 @@ Practice tab with the tier look and the tier card, the word card (word type, gen
 is tapped; needs those fields in the pack), the map as a network with forks starting in Milano; then build what he approves;
 (3) finish phase 1: Practice paths, first 5 minutes, measuring, example sentence on the introduction card, speech test on his phones.
 Flame colours and the bigger calendar stay in phase 4 (Rafael). The story "In piazza" is rewritten later (Rafael), with the content gaps
-(pictures, grammar cards, missing lemmas on some verb forms). Step 2 started 14 Dec: mockups on the canvas (rows "14 Dec · the end of a lesson": A summary, B on the path, C big moment, children; "14 Dec · tiers that look like treasure": badge looks A plain, B coins and gems (Claude's pick), C Altai peaks, the tier card, children's card, a word climbing in a session); waiting for Rafael's picks. Open: a "(7)" on the end-of-lesson list Rafael couldn't place; looked for with
+(pictures, grammar cards, missing lemmas on some verb forms). Step 2 started 14 Dec: mockups on the canvas (rows "14 Dec · the end of a lesson": A summary, B on the path, C big moment, children; "14 Dec · tiers that look like treasure": badge looks A plain, B coins and gems (Claude's pick), C Altai peaks, the tier card, children's card, a word climbing in a session); badges: Rafael chose B (14 Dec); end of a lesson: waiting for his pick. Open: a "(7)" on the end-of-lesson list Rafael couldn't place; looked for with
 the end-of-lesson redesign.
 
 ## Phase 1 milestones (Rafael, 13 Dec 2026)

@@ -305,7 +305,7 @@ Italian comes first as the test language: problems in the core show up faster in
 
 - [ ] The end of a lesson: separate screen, path with panel, or path only. To be decided with mockups.
 - [x] Exact tier boundaries (Rafael, 10 Dec 2026: about ×3 per tier, see Practice and timing).
-- [x] Tier colours and symbols (Rafael, 10 Dec 2026: metals and gems with numbered badges, see Practice and timing).
+- [x] Tier colours and symbols (Rafael, 10 Dec 2026: metals and gems with numbered badges, see Practice and timing; 14 Dec 2026: look B, metals as coins (plain, beaded, sunburst, hex) and gems as cut stones (oval, emerald, trillion, brilliant), each with its number; canvas row "14 Dec · tiers that look like treasure").
 - [x] How the tier system is explained in the app (Rafael, 10 Dec 2026: one card at the first Practice, the ladder one tap away).
 - [x] A better name for Repeat: **Practice** (Rafael, 10 Dec 2026).
 - [ ] The Learn map: one map per level (A1, A2 …) or one map for all; how the placement test works on a network. To be decided with mockups.
