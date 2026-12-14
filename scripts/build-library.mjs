@@ -7,7 +7,8 @@
 // --live refuses a pack still waiting for its review (ours.json awaitingReview; AGENTS.md, Content publishing): those go to staging only.
 // A language's course plan (library/courses/<lang>.json, study/course-plan.js) is checked against its packs and its map's places
 // (library/places/<map>.json) and its outline (library/maps/<map>.json, every place on land); a plan with an error stops the
-// build, so it never reaches a server.
+// build, so it never reaches a server. One that passes is served as one course file (study/course-bundle.js: the plan, its places
+// and its outline) at courses/<lang>/<version>.json, which the catalog names (courses.<lang>); a device keeps it (study/course.js).
 import { createHash } from "node:crypto";
 import { mkdirSync, readFileSync, writeFileSync, copyFileSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -15,6 +16,7 @@ import { fileURLToPath } from "node:url";
 import { catalogueEntry, checkPack, defaultInstalled, packKey, packText, packVersion, withPackEntry } from "../public/js/study/pack-format.js";
 import { checkNotes, notesCatalogueProblems, notesVersion, notesUrl, withNotesEntry, formsCatalogueProblems } from "../public/js/study/pack-notes.js";
 import { checkCourse, checkPlaces } from "../public/js/study/course-plan.js";
+import { checkCourseFile, courseCatalogueProblems, courseKey, courseText, courseUrl, courseVersion } from "../public/js/study/course-bundle.js";
 import { checkMap } from "../public/js/study/map-outline.js";
 import { checkGrammar, checkGrammarMore, grammarCatalogueProblems, grammarEntry, grammarKey, grammarVersion, keepsEveryId, moreRef, seedGrammar, useGrammar, withGrammarEntry } from "../public/js/lang/grammar.js";
 
@@ -23,7 +25,7 @@ const sha256 = (bytes) => createHash("sha256").update(bytes).digest("hex");
 
 /**
  * { files: [{ key, path } | { key, text }], catalogue, packs: { id: version } } for the courses `ours` lists (default: library/ours.json).
- * Also courses: { lang: plan } for the languages with a course plan (not served yet: the app reads them from phase 1's step 2).
+ * Also courses: { lang: plan } for the languages with a course plan, each served as one course file (study/course-bundle.js) the catalog names.
  * Throws on anything a device would refuse, on a course plan that fails its checks, on a pack or language ours.json names that isn't there, and (live) on a pack that still
  * is waiting for its review.
  */
@@ -120,9 +122,16 @@ export async function buildLibrary({ live = false, ours = JSON.parse(readFileSyn
     const { plan, errors } = checkCourse(raw, { places: checkedPlaces.places, packs: packsHere });
     if (!plan || raw.language !== lang) throw new Error(`${lang}'s course plan is refused: ${errors.slice(0, 5).map((e) => `${e.at}: ${e.message}`).join("; ") || `it is for ${raw.language}`}`);
     courses[lang] = plan;
+    // Served as one file, as a device checks it (study/course-bundle.js): the plan, its places and its outline, named by its content.
+    const text = courseText({ language: lang, plan: raw, places: placesRaw, map: mapRaw });
+    const served = checkCourseFile(JSON.parse(text), { packs: packsHere });
+    if (!served.course) throw new Error(`${lang}'s course file would be refused on a device: ${served.errors.slice(0, 3).map((e) => `${e.at}: ${e.message}`).join("; ")}`);
+    const version = await courseVersion(text);
+    files.push({ key: courseKey(lang, version), text });
+    catalogue = { ...catalogue, courses: { ...(catalogue.courses ?? {}), [lang]: { version, url: courseUrl(lang, version) } } };
   }
 
-  const problems = [...grammarCatalogueProblems(catalogue), ...notesCatalogueProblems(catalogue), ...formsCatalogueProblems(catalogue)];
+  const problems = [...courseCatalogueProblems(catalogue), ...grammarCatalogueProblems(catalogue), ...notesCatalogueProblems(catalogue), ...formsCatalogueProblems(catalogue)];
   if (problems.length) throw new Error(`The catalog isn't valid:\n  ${problems.join("\n  ")}`);
   files.push({ key: "catalogue.json", text: JSON.stringify(catalogue) });
   return { files: [...new Map(files.map((file) => [file.key, file])).values()], catalogue, packs, courses };

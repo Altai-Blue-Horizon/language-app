@@ -1,7 +1,7 @@
 // The Learn map's rules: which units are open, which are done, what a learner has learned, and what comes next
 // (strategy "The Learn map"; the plan is course-plan.js's, checked first). Pure: what's done is handed in (stopDone, the
-// units tested out), so the app, the tests and simulated learners use the same rules. Not wired into the app's path yet:
-// the map on screen (phase 1, milestone 2) reads these.
+// units tested out), so the app, the tests and simulated learners use the same rules. course-progress.js reads them for a learner;
+// the map on screen (phase 1, milestone 2, step 3) shows what it gives.
 //
 //   stopKey(unit, stop) → the key a stop's progress is kept under: "lesson:<pack>/<lesson>", "story:<pack>/<story>",
 //     "speaking:<pack>/<task>", "speed:<unit id>", "test:<unit id>"

@@ -2,6 +2,15 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 13 Dec 2026 – Milestone 2, step 1: the course on the phone
+
+The build serves each course as one file (plan, places, outline; `study/course-bundle.js`), named by its content like a pack, and the
+catalog names it; a device keeps it in `localStorage` (`study/course.js`, about 19 KB for Italian) after its packs arrive, checked against
+them, and checks it again before use. One file rather than three: a device never holds a plan whose map doesn't match it. Where a learner
+is comes from `study/course-progress.js`, pure, on top of `course-network.js`. Until story, speaking, speed round and unit test exist,
+those stops are "coming": they're shown, never offered as next, and a unit can't be finished yet (Roma isn't done before milestone 4).
+A unit's tier counts its lessons' words and phrases (the items a learner meets as new things); its sentences don't count.
+
 ## 13 Dec 2026 – The app in ABH's design system, before milestone 2
 
 Rafael chose to bring his design system "Altai Blue Horizon" to the whole app before the map (option B), and with its shapes too (option B

@@ -127,7 +127,23 @@ of a country drawn, or at most 8 units off its coast (a lagoon or harbour town).
 a made-up course (`scripts/fixtures/synthetic-course.mjs`): none meets a word before it is learned, at any stop, and every
 route reaches the end.
 
+## On a device: the course file, `public/js/study/course-bundle.js` and `course.js`
+
+The build serves each course as one file: the plan, its places and its outline (format `abh-course-file`, version 1), named by the
+first 12 hex of the sha256 of its text, at `/library/courses/<language>/<version>.json`; the catalog names it
+(`courses.<language>: { version, url }`). A device fetches it after the language's packs (`packs.js` sync), checks that its content is
+its version and that it passes every check above against the packs here, and keeps it in `localStorage` (`lx.course.v1`), so the map
+works offline. A file that fails is not kept, and the course kept before stays; a catalog without a course takes the kept one away.
+Before it's used, a kept course is checked again (`courseFor`). `scripts/test-course-device.mjs` checks all of this on the real library.
+
+## Where a learner is: `public/js/study/course-progress.js`
+
+`courseProgress(course, { packs, stopDone, itemTier, testedOut })` gives each unit its state, its tier (80% rule, from its lessons'
+words `w:` and phrases `c:`), its stops (each done or not, and ready or coming: only lessons are ready until milestones 3 and 4) and
+its next stop, plus the unit to go on with and its next stop the app can play (a coming stop is passed over, so a learner is never
+stuck). `scripts/test-course-progress.mjs` checks it on the made-up course.
+
 ## Not yet
 
-The app doesn't read plans yet: the map on screen (phase 1, milestone 2) puts these rules in front of learners. Until then the app
-keeps Lexicommons' path.
+No screen reads a course yet: the map (phase 1, milestone 2, step 3) puts these in front of learners. Until then the app keeps
+Lexicommons' path.

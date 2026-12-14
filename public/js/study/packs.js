@@ -49,6 +49,7 @@ import { BUILT_IN } from "../packs/index.js";
 // The shared grammar first: what it keeps on this device is installed before any pack here is checked.
 import { onGrammarChange, syncGrammar } from "./grammar.js";
 import { syncForms, syncNotes } from "./notes.js";
+import { syncCourse } from "./course.js";
 import { checkPack, checkPackSteps, checkedProof, isAudioUrl, isPackId, isPackRef, PACK_ID, packBytesSteps, packRefs, packUrl, packVersion, proofHolds, upgradePack, versionOfBytes } from "./pack-format.js";
 import { inSlices } from "../know/slices.js";
 import { checkAudio, clipsOf, clipUrl, fitAudio, readAudio, unchangedItems } from "./pack-audio.js";
@@ -788,6 +789,9 @@ export const allPacks = () => [
   ...records.map((record) => ({ ...record.pack, origin: { kind: "yours", ...(record.through > 0 ? { relayed: true } : {}) } })),
 ];
 
+/** The library's packs of a language here, as a course file's stops find them ({ id: pack }; study/course.js): never your own. */
+export const coursePacks = (language) => Object.fromEntries(allPacks().filter((pack) => pack.language === language && pack.origin?.kind !== "yours").map((pack) => [pack.id, pack]));
+
 /** Your packs with when and by whom: [{ id, pack, addedAt, changedAt, by, lastChange, through }]. */
 export const yourPacks = () => records.map((record) => ({ ...record }));
 
@@ -1397,6 +1401,8 @@ async function syncNow() {
   // Each pack's notes (notes.js), for the packs here in the language you're learning. Never in the way of anything above.
   problems.push(...(await syncNotes(catalogue, allPacks().filter((pack) => pack.language === language && pack.origin?.kind !== "yours").map((pack) => pack.id))));
   problems.push(...(await syncForms(catalogue, language)));
+  // The language's course (the Learn map's plan, places and outline), last: it's checked against the packs it uses, all here by now.
+  problems.push(...(await syncCourse(catalogue, language, coursePacks(language))).problems);
   return { ok: true, defaults: defaults.length, follows: follows?.length ?? null, problems };
 }
 
