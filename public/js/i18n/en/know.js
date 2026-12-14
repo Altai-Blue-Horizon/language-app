@@ -2,6 +2,8 @@
 // about says what it is, where it shows and how much room it has, for whoever translates it.
 
 export default {
+  "know.meTitle": ["Me", "The Me tab's title (know/page.js as a tab): your words, your statistics. One word."],
+  "know.explore": ["Explore", "The Me tab: the row that opens Explore (packs and courses to add). One word."],
   "know.whatsInIt": ["What's in it", "Home, Knowledge and Translate's parts (know/ui.js, nextStep): what a screen reader reads for it (not shown)."],
   "know.thisWeekStudied": ["This week: {count, plural, one {# day} other {# days}} studied", "Home (know/ui.js, weekStrip): what a screen reader reads for the week's seven squares."],
   "know.todayCounts": ["Today counts", "Home, Knowledge and Translate's parts (know/ui.js, streakSummary): words on the screen."],

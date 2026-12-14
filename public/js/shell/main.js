@@ -82,12 +82,14 @@ async function bringProgress(started) {
   if (!splash) drop();
 }
 
-const PAGES = { today: "Home", study: "Study", know: "Knowledge", explore: "Explore" };
+const PAGES = { today: "Practice", study: "Learn", know: "Me", explore: "Explore" };
+// Practice, Learn and Me (strategy "The app's tabs"; Rafael, 13 Dec 2026): Practice is Home's page (the app opens on it), Learn is Study's
+// (the map, for a language with a course: study/learn-page.js), Me is Knowledge's (your words, your statistics). Explore keeps its page and
+// address, reached from Me until it comes back as a tab of its own.
 const tabs = () => [
-  ["today", "Home", "sun"],
-  ["study", "Study", "cards"],
-  ["know", "Knowledge", "chart"],
-  ["explore", "Explore", "compass"],
+  ["today", "Practice", "refresh"],
+  ["study", "Learn", "compass"],
+  ["know", "Me", "user"],
 ];
 // The tab a page lives under: every page has its own now (Read, AI and Practice, which lived under another, are parked).
 const tabOf = (page) => page;
@@ -101,7 +103,7 @@ const state = {
   session: null,
   closing: false,
   lastTab: "#today",
-  lastTabName: "Home",
+  lastTabName: "Practice",
   // The screen before Settings, by its route (Settings → Report a bug says it, as lx/bug-rules.js cleanContext keeps it: its names only).
   lastScreen: "/app/#today",
   installPrompt: null,
@@ -746,7 +748,7 @@ function render(force = false, { kind = null, from = nav.i, replaced = false, sy
   const key = overPath ? "study/path?" : inSession ? "study/?" : `${path}?${new URLSearchParams(params)}${asTab}`;
   if (tab !== "settings") {
     state.lastTab = inSession ? "#study" : `#${tab}`;
-    state.lastTabName = PAGES[tab] ?? "Home";
+    state.lastTabName = PAGES[tab] ?? "Practice";
     state.lastScreen = `/app/#${path}`;
   }
   // Whether a session was over the page as this began (a move from under one never slides).

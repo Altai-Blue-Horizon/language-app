@@ -2,6 +2,25 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 13 Dec 2026 – The Learn tab and the new tabs
+
+The tabs are Practice, Learn and Me, kept on the shell's existing pages and addresses (#today, #study, #know): Practice is Home's page,
+Learn is Study's, which draws the map for a language with a course (study/learn-page.js) and Lexicommons' path page otherwise, Me is
+Knowledge's, with a row to Explore. Study's own page (games, packs, topics) is "More ways to study" (#study/more) at Learn's foot. Nothing
+parked. A stop other than a lesson is done by a row in the evidence (unit "stop:<key>"), not a store of its own, so it syncs and the rule
+"evidence is the truth" holds; the unit test passed is the test-out (the same test). Stop names that aren't a pack's (speaking, speed
+round, unit test) come from the screen, through the translation system. The service worker's shell lists the new modules (it didn't list
+milestone 2's course modules until now) and its version moved to shell-758. Tested by tests/e2e/learn.py.
+
+## 13 Dec 2026 – Phase 1 built in one night (Rafael's four answers)
+
+Rafael wants phase 1 built by 14 Dec. His answers: screens are built directly in the design system, without mockups first, and he reviews
+them on staging in the morning (this night only, for phase 1's remaining screens); the tabs switch now to Practice, Learn and Me (Learn holds
+the map; Home, Knowledge and Explore stay reachable, from Me, nothing parked); the speaking stop uses the phone's recognition when it works
+and the written version otherwise ("can't speak now", offline), the speech test on his phones still to come; the unit test is 15 recall
+questions sampled from the whole unit, passed at 85% (13 of 15), retried any time, the same rule as test-out. Phase 1's "done when" (two
+weeks of use by Rafael and 5 testers) still holds: built by 14 Dec, done after the two weeks.
+
 ## 13 Dec 2026 – The landscape band off, for now; new items introduced by a card
 
 Rafael saw the band (four 3 px strips under the title) as a colour bug on Altai night and asked to remove it for now. Removed with its

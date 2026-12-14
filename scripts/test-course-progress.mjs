@@ -58,7 +58,7 @@ const keysOf = (id) => {
 let p = run();
 check("a newcomer: the start is open, every other unit locked", unit(p, "bread").state === "open" && unit(p, "milk").state === "locked" && unit(p, "cheese").state === "locked", p.units.map((u) => `${u.id}=${u.state}`).join(" "));
 check("a newcomer goes on with the start, at its first lesson", p.current?.id === "bread" && p.next?.key === "lesson:test/bread1", `${p.current?.id} ${p.next?.key}`);
-check("a stop's title comes from its pack", unit(p, "bread").stops[0].title === pack.lessons.find((l) => l.id === "bread1").title && unit(p, "bread").stops.some((s) => s.kind === "test" && s.title === "Unit test"), unit(p, "bread").stops.map((s) => s.title).join(", "));
+check("a stop's title comes from its pack", unit(p, "bread").stops[0].title === pack.lessons.find((l) => l.id === "bread1").title && unit(p, "bread").stops.some((s) => s.kind === "test" && s.title === null), unit(p, "bread").stops.map((s) => s.title).join(", "));
 check("only lessons are ready now; story, speaking, speed round and unit test are coming", JSON.stringify([...READY_KINDS]) === '["lesson"]' && unit(p, "bread").stops.every((s) => s.ready === (s.kind === "lesson")), unit(p, "bread").stops.map((s) => `${s.kind}:${s.ready}`).join(" "));
 
 // Lessons done, one after another.

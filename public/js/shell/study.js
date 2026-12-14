@@ -19,6 +19,8 @@ import { focusNow, onFocusChange } from "../study/concept-focus.js";
 import { articled, meaningOfThing } from "../study/lesson.js";
 import { pathLessons } from "../study/path.js";
 import { pathPageTake } from "../study/path-page.js";
+import { learnPage } from "../study/learn-page.js";
+import { onCourseChange } from "../study/course.js";
 import { pathStrip, studyDoor } from "../study/doors.js";
 import { symbol } from "../lx/symbols.js";
 import { onVoicesChange } from "../study/voice.js";
@@ -317,7 +319,21 @@ export function renderStudy(page, rest, params = {}) {
   if (rest[0] === "packs") return packsSettings(page, { href: "#study", label: "Study" });
   // More ways to study and its pickers are gone (Study cards is a game, a concept is Choose your concepts, a topic its own pack): an old link
   // to one of them is Study itself.
-  if (rest[0] === "more" || rest[0] === "concepts" || rest[0] === "topics") return renderStudy(page, [], params);
+  if (rest[0] === "concepts" || rest[0] === "topics") return renderStudy(page, [], params);
+  // The tab is Learn (Rafael, 13 Dec 2026): for a language with a course, the map (study/learn-page.js); what Study's own page held (the games,
+  // your packs, a topic) is "More ways to study", #study/more, a row at the Learn page's foot.
+  if (rest[0] === "more") rest = [];
+  else if (rest.length === 0 || (rest[0] === "path" && !rest[1])) {
+    const learn = learnPage(page);
+    if (learn) return { title: learn.title, dispose: learn.dispose, refresh: () => learnPage(page) };
+    // No course here yet: a newcomer's first minutes, before its file has come after the packs (study/course.js). When it comes, the map
+    // takes the page's place, as long as the page is still this one.
+    const off = onCourseChange((lang) => {
+      if (lang !== learning() || !page.isConnected) return;
+      off();
+      learnPage(page);
+    });
+  }
   // Opened from the path's foot (?from=path), its way back is the path, where you were.
   if (rest[0] === "more-lessons") return { title: moreLessonsPage(page), back: params.from === "path" ? { href: "#study/path", label: "Where you are" } : { href: "#study", label: "Study" }, refresh: () => moreLessonsPage(page) };
   // A lesson's address opens the path with its bubble open: a lesson has no page of its own.

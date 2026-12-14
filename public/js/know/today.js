@@ -652,7 +652,7 @@ export function renderToday(page) {
     }, 0);
   };
   return {
-    title: "Home",
+    title: t("home.practiceTitle"),
     ready,
     dispose: () => {
       alive = false;

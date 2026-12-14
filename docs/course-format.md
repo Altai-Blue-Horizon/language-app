@@ -143,7 +143,10 @@ words `w:` and phrases `c:`), its stops (each done or not, and ready or coming: 
 its next stop, plus the unit to go on with and its next stop the app can play (a coming stop is passed over, so a learner is never
 stuck). `scripts/test-course-progress.mjs` checks it on the made-up course.
 
-## Not yet
+## On screen: `public/js/study/course-now.js`, `learn-page.js`
 
-No screen reads a course yet: the map (phase 1, milestone 2, step 3) puts these in front of learners. Until then the app keeps
-Lexicommons' path.
+`courseNow()` joins the kept course, the packs, the path's lessons and the learner's memory, and gives `courseProgress`'s answer
+with how many of each lesson's new things are met. A stop other than a lesson is done when the evidence has a row for it (unit
+`stop:<key>`, outcome `met`: `finishStop`), so it syncs with the rest; the unit test passed makes the unit done (it's the test-out too).
+`learn-page.js` draws it as the Learn tab: the map (`learn-map-view.js`: each unit at its place, the view it opens on, zoom and pan
+within the frame), a unit's panel, and the path view. A language without a course keeps Lexicommons' path page.

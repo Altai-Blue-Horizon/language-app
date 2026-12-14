@@ -3,6 +3,16 @@
 // Keys are "core.<name>" and never change once used; a new meaning is a new key (lx/i18n.js has the format).
 
 export default {
+  "core.tier0": ["Not started", "A tier's name (study's 8 tiers): nothing practised yet. Two words at most."],
+  "core.tier1": ["Bronze", "Tier 1's name. One word."],
+  "core.tier2": ["Silver", "Tier 2's name. One word."],
+  "core.tier3": ["Gold", "Tier 3's name. One word."],
+  "core.tier4": ["Platinum", "Tier 4's name. One word."],
+  "core.tier5": ["Sapphire", "Tier 5's name. One word."],
+  "core.tier6": ["Emerald", "Tier 6's name. One word."],
+  "core.tier7": ["Ruby", "Tier 7's name. One word."],
+  "core.tier8": ["Diamond", "Tier 8's name. One word."],
+  "core.tierLabel": ["Tier {n}, {name}", "What a screen reader says for a tier's badge (lx/tier-badge.js). {n}: 0–8; {name}: the tier's name."],
   "core.badge.right": ["Right", "A small badge on something you got right (a word, a sentence). One short word."],
   "core.badge.wrong": ["Missed", "A small badge on something you got wrong. One short word, never harsh."],
   "core.badge.slipping": ["Slipping", "A small badge on something you're starting to forget. One short word."],

@@ -10,7 +10,7 @@
 //   testedOut  the units tested out (a Set of ids)
 // Each unit: { id, title, canDo, place, optional, state ("done" | "open" | "locked"), tier, items, stops, next }
 //   tier       its items' tier by the 80% rule (courseUnitTier), from its lessons' words and phrases; items: how many
-//   stops      each { kind, key, ref, title, done, ready }; ready: false for a kind the app can't play yet (READY_KINDS), shown as coming
+//   stops      each { kind, key, ref, title (its pack's, or null: the screen names it), done, ready }; ready: false for a kind the app can't play yet (READY_KINDS), shown as coming
 //   next       the first stop of its path not done yet, or null when all are
 // current: the unit to go on with (course-network.js nextUnit: the first open required unit, else an open optional one), or null when every
 // unit is done; next: its next stop that the app can play, or null.
@@ -22,12 +22,12 @@ import { stopKind } from "./course-plan.js";
 export const READY_KINDS = new Set(["lesson"]);
 
 const SECTION = { lesson: "lessons", story: "stories", speaking: "tasks" };
-const TITLE = { speed: "Speed round", test: "Unit test" };
-
+// A stop's own title, from its pack (a lesson's, a story's); null for a kind whose stops are named by the screen (a speaking task, the speed
+// round, the unit test), so every word shown goes through the translation system.
 function titleOf(packs, kind, ref) {
-  if (!SECTION[kind]) return TITLE[kind];
+  if (!SECTION[kind]) return null;
   const [packId, id] = ref.split("/");
-  return packs[packId]?.[SECTION[kind]]?.find((one) => one.id === id)?.title ?? id;
+  return packs[packId]?.[SECTION[kind]]?.find((one) => one.id === id)?.title ?? null;
 }
 
 /** { units, current, next } for a course; see the top of this file. */

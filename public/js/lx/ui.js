@@ -1339,10 +1339,12 @@ export function animateStrength(meter, from, to, { delay = 0 } = {}) {
 
 // ---------- app shell ----------
 
-const TAB_SYMBOL = { today: "tabs2-home", read: "tabs2-read", know: "tabs2-know", explore: "tabs2-explore", ai: "tabs2-ai", practice: "tabs2-ai" };
+// The tabs' drawings: Practice (today) its loop, Learn (study) a place on the map, Me (know) the plain person icon (no drawing of its own yet:
+// the icon named by the tab); Explore keeps its own for when it's a tab again.
+const TAB_SYMBOL = { today: "practice", study: "theme-places", read: "tabs2-read", explore: "tabs2-explore", ai: "tabs2-ai" };
 /** A tab's symbol: one color, from currentColor, so the row and its purple copy draw the same shape. */
 const tabSymbol = (id, iconName) => {
-  const name = id === "study" ? "tabs2-study-a" : TAB_SYMBOL[id];
+  const name = TAB_SYMBOL[id];
   return SYMBOL_NAMES.includes(name) ? symbol(name, { size: 28 }) : icon(iconName);
 };
 

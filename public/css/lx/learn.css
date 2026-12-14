@@ -1,0 +1,75 @@
+/* The Learn tab (study/learn-page.js): the map, the card under it, a unit's panel and the path view. Every colour from the theme's tokens,
+ * so it wears the design system in Blue Horizon and Altai night and the app's own in any other theme; a state is never told by colour alone
+ * (done has its tick, next its halo and words, locked its line). */
+@layer lx.page {
+  .lx-learn { display: flex; flex-direction: column; gap: var(--space-3); }
+  .lx-learn-body { display: flex; flex-direction: column; gap: var(--space-3); }
+
+  /* ---------- the map ---------- */
+  .lx-map-box { position: relative; height: min(62dvh, 520px); border-radius: var(--radius-16); overflow: hidden; border: 1px solid var(--line); touch-action: none; }
+  .lx-learn-map { display: block; width: 100%; height: 100%; touch-action: none; user-select: none; -webkit-user-select: none; cursor: grab; }
+  .lx-map-sea { fill: color-mix(in oklab, var(--go) 14%, var(--canvas)); }
+  .lx-map-land { fill: var(--face, var(--canvas)); stroke: color-mix(in oklab, var(--go) 55%, var(--canvas)); stroke-width: 1.6; stroke-linejoin: round; }
+  .lx-map-neighbour { fill: color-mix(in oklab, var(--ink-1) 8%, var(--canvas)); stroke: color-mix(in oklab, var(--ink-1) 25%, var(--canvas)); stroke-width: 1.2; }
+  .lx-map-link { stroke: var(--ink-3); stroke-opacity: 0.5; stroke-width: 4; stroke-linecap: round; }
+  .lx-map-link[data-open="true"] { stroke: var(--go); stroke-opacity: 0.9; }
+  .lx-map-link[data-optional="true"] { stroke-dasharray: 4 7; }
+  .lx-map-unit { cursor: pointer; outline: none; }
+  .lx-map-dot { fill: var(--face, var(--canvas)); stroke: var(--ink-3); stroke-width: 3; }
+  .lx-map-unit[data-optional="true"] .lx-map-dot { stroke-dasharray: 3 3; }
+  .lx-map-unit[data-state="open"] .lx-map-dot { stroke: var(--go); }
+  .lx-map-unit[data-state="done"] .lx-map-dot { fill: var(--m-right); stroke: var(--m-right); }
+  .lx-map-tick { fill: none; stroke: var(--face, var(--canvas)); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+  .lx-map-unit[data-here="true"] .lx-map-dot { fill: var(--go); stroke: var(--face, var(--canvas)); stroke-width: 4; }
+  .lx-map-halo { fill: var(--go); opacity: 0.18; }
+  .lx-map-unit:focus-visible .lx-map-dot { stroke: var(--ring); stroke-width: 5; }
+  .lx-map-place, .lx-map-title { paint-order: stroke; stroke: var(--face, var(--canvas)); stroke-width: 5; stroke-linejoin: round; }
+  .lx-map-place { font: 600 15px var(--type-head); fill: var(--ink-1); }
+  .lx-map-title { font: 400 12px var(--type-ui); fill: var(--ink-2); }
+  .lx-map-unit[data-state="locked"] :is(.lx-map-place, .lx-map-title) { fill: var(--ink-3); }
+  .lx-map-controls { position: absolute; right: var(--space-3); top: var(--space-3); display: flex; flex-direction: column; gap: var(--space-2); }
+  .lx-map-control { width: 44px; height: 44px; display: grid; place-items: center; border-radius: var(--radius-8); border: 1px solid var(--line); background: var(--face, var(--canvas)); color: var(--ink-1); }
+  .lx-map-control:active { background: var(--fill-active); }
+
+  /* ---------- the card under the map ---------- */
+  .lx-learn-here { display: flex; align-items: center; gap: var(--space-3); padding: var(--space-3) var(--space-4); border-radius: var(--radius-16); border: 1px solid var(--line); background: var(--face, var(--well)); }
+  .lx-learn-here-text { display: flex; flex-direction: column; flex: 1; min-width: 0; }
+  .lx-learn-here-kicker { font-size: var(--size-12); font-weight: 600; color: var(--ink-3); }
+  .lx-learn-here-title { font: 600 var(--size-20) / 1.2 var(--type-head); }
+  .lx-learn-here-next { font-size: var(--size-14); color: var(--ink-2); }
+  .lx-learn-here [data-part="button"] { min-height: 44px; margin: 0; flex: none; }
+
+  /* ---------- a unit: head, can-do, stops, actions (the panel and the path view alike) ---------- */
+  .lx-unit-panel { display: flex; flex-direction: column; gap: var(--space-3); padding-bottom: var(--space-3); }
+  .lx-unit-head { display: flex; align-items: center; gap: var(--space-3); }
+  .lx-unit-names { display: flex; flex-direction: column; flex: 1; min-width: 0; }
+  .lx-unit-kicker { font-size: var(--size-12); font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-3); }
+  .lx-unit-title { margin: 0; font: 600 var(--size-28) / 1.15 var(--type-head); color: var(--title-ink, var(--ink-1)); }
+  .lx-unit-cando { margin: 0; padding: var(--space-2) var(--space-3); border-radius: var(--radius-8); background: color-mix(in oklab, var(--go) 14%, var(--canvas)); font-size: var(--size-14); line-height: 1.45; }
+  .lx-stops { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--space-1); position: relative; }
+  .lx-stop-link { display: flex; align-items: center; gap: var(--space-3); padding: var(--space-1) 0; color: inherit; text-decoration: none; min-height: 48px; }
+  .lx-stop-mark { width: 44px; height: 44px; flex: none; border-radius: 50%; display: grid; place-items: center; border: 2px solid var(--line); color: var(--ink-3); background: var(--face, var(--canvas)); }
+  .lx-stop-mark[data-state="done"] { background: var(--m-right); border-color: var(--m-right); color: var(--face, var(--canvas)); }
+  .lx-stop-mark[data-state="next"] { background: var(--go); border-color: var(--go); color: var(--on-go); box-shadow: 0 0 0 5px color-mix(in oklab, var(--go) 22%, transparent); }
+  .lx-stop-text { display: flex; flex-direction: column; min-width: 0; }
+  .lx-stop-title { font-weight: 600; }
+  .lx-stop-sub { font-size: var(--size-12); color: var(--ink-3); }
+  .lx-stop[data-ready="false"] .lx-stop-title { color: var(--ink-3); }
+  .lx-unit-actions { display: flex; flex-direction: column; gap: var(--space-2); }
+  .lx-unit-actions [data-part="button"] { text-decoration: none; display: flex; align-items: center; justify-content: center; }
+  .lx-unit-skip { text-align: center; font-size: var(--size-14); font-weight: 600; color: var(--title-ink, var(--go)); margin: 0; }
+  .lx-unit-skip[aria-disabled="true"] { color: var(--ink-3); font-weight: 500; }
+  .lx-unit-wait { margin: 0; color: var(--ink-2); font-size: var(--size-14); }
+
+  /* ---------- the path view ---------- */
+  .lx-learn-path { display: flex; flex-direction: column; gap: var(--space-3); }
+  .lx-learn-unit { display: flex; flex-direction: column; gap: var(--space-3); padding: var(--space-4); border-radius: var(--radius-16); border: 1px solid var(--line); background: var(--face, var(--well)); }
+  .lx-learn-unit[data-state="locked"] { opacity: 0.8; }
+
+  /* ---------- a tier's badge (lx/tier-badge.js) ---------- */
+  .lx-tier-badge { display: inline-flex; align-items: center; gap: var(--space-1); flex: none; }
+  .lx-tier-shape { fill: color-mix(in oklab, var(--go) 22%, var(--canvas)); stroke: var(--go); stroke-width: 2; }
+  .lx-tier-badge[data-tier="0"] .lx-tier-shape { fill: none; stroke: var(--ink-3); stroke-dasharray: 4 4; }
+  .lx-tier-number { font: 700 13px var(--type-ui); fill: var(--ink-1); }
+  .lx-tier-name { font-size: var(--size-12); font-weight: 600; color: var(--ink-2); }
+}

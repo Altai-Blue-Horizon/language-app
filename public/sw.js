@@ -1,7 +1,7 @@
 // Service worker: keeps the app shell available offline. Pages that change who you are or what you can reach
 // (sign-in, consent, the gate, every API, MCP, uploads) always go to the network and are never cached.
 
-const VERSION = "shell-757";
+const VERSION = "shell-758";
 // The whole app shell, so it works offline straight after install. Bump VERSION (and the ?v= in app/index.html)
 // whenever these change.
 const SHELL = [
@@ -114,6 +114,17 @@ const SHELL = [
   "/js/study/doors.js",
   "/js/study/strip-hop.js",
   "/js/study/path-page.js",
+  "/js/study/course-plan.js",
+  "/js/study/course-network.js",
+  "/js/study/course-bundle.js",
+  "/js/study/course.js",
+  "/js/study/course-progress.js",
+  "/js/study/course-now.js",
+  "/js/study/map-outline.js",
+  "/js/study/learn-map-view.js",
+  "/js/study/learn-page.js",
+  "/js/study/session-size.js",
+  "/js/lx/tier-badge.js",
   "/js/study/path-layout.js",
   "/js/study/after-answer.js",
   "/js/study/rule-examples.js",
@@ -520,6 +531,7 @@ const SHELL = [
   "/css/lx/redesign.css?v=755",
   "/css/lx/study-screens.css?v=755",
   "/css/lx/path-page.css?v=755",
+  "/css/lx/learn.css?v=755",
   "/js/read/book-format.js",
   "/js/read/bank.js",
   "/audio/starter-word-order/manifest.json",
