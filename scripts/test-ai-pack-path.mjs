@@ -12,7 +12,7 @@ import { readFileSync, readdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { clearProgress, record, unitState } from "../public/js/study/progress.js";
-import { lessonsSkippedBy, pathOverview, planSession } from "../public/js/study/plan.js";
+import { lessonFinished, lessonsSkippedBy, pathOverview, planSession } from "../public/js/study/plan.js";
 import { WORD_PACKS, sentenceUnits } from "../public/js/study/content.js";
 import { deletePack, savePack, setPackOn } from "../public/js/study/packs.js";
 import { useFrequency } from "../public/js/study/frequency.js";
@@ -88,12 +88,23 @@ function playSession(plan, at) {
   if (plan.lesson) finishedLesson(plan.lesson.id, end);
   return end;
 }
-/** The next lesson ("Learn something new"), played: its id. */
+/** A whole lesson from its first session (a session brings as many of its new things as the learner is ready for: study/session-size.js), its
+ * sessions played until it's behind you; the time after it. */
+function playLesson(first, at) {
+  let end = playSession(first, at);
+  for (let n = 0; first.lesson && n < 12; n++) {
+    const lesson = pathLessons().find((one) => one.id === first.lesson.id);
+    if (!lesson || lessonFinished(lesson, end)) break;
+    end = playSession(planSession("lesson", first.lesson.id, end + 60_000), end + 60_000);
+  }
+  return end;
+}
+/** The next lesson ("Learn something new"), played to its end: its id. */
 let clock = new Date(2026, 9, 1, 9).getTime();
 function nextLessonPlayed() {
   const plan = planSession("lesson", undefined, clock);
   ok(plan.lesson, `no next lesson: ${plan.empty}`);
-  clock = playSession(plan, clock) + 60_000;
+  clock = playLesson(plan, clock) + 60_000;
   return plan.lesson.id;
 }
 const nextLessonId = () => planSession("lesson", undefined, clock).lesson?.id ?? null;
@@ -177,7 +188,7 @@ await test("a new learner: your AI's pack comes right after the unit they're in,
   for (; played < 20; played++) {
     const plan = planSession("pack", pack.id, clock);
     if (!plan.lesson || plan.lesson.id.indexOf(`words/${pack.id}/`) !== 0) break;
-    clock = playSession(plan, clock) + 60_000;
+    clock = playLesson(plan, clock) + 60_000;
   }
   eq(played, lessons.length, "Study a topic played its lessons");
   // Its sentences need words the path's first unit teaches (de, het, ik, is…): the pack's lessons come after it, so once the unit's done too, all play.
@@ -275,7 +286,7 @@ await test("a pack's lesson studied by itself (Study a topic, or pressed on the 
   eq(lessonsSkippedBy(ofPack(pack.id)[0].id, clock), [], "pressing the pack's lesson on the path counts course lessons as skipped");
   const plan = planSession("pack", pack.id, clock);
   ok(plan.lesson?.id.startsWith(`words/${pack.id}/`), `Study a topic opened ${plan.lesson?.id}`);
-  clock = playSession(plan, clock) + 60_000;
+  clock = playLesson(plan, clock) + 60_000;
   const states = () => pathOverview(40, clock).lessons;
   const skipped = (list) => list.filter((lesson) => lesson.state === "skipped").map((lesson) => lesson.id);
   eq(skipped(states()), [], "course lessons called skipped after a pack's lesson");

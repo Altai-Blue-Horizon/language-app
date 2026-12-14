@@ -37,6 +37,7 @@ import { emailPage, emailRows } from "./settings-email.js";
 import { installAboutRow, installSettings, thisDevice } from "./settings-install.js";
 import { GAMES, planSession } from "../study/plan.js";
 import { LENGTHS, WAYS, getStudySettings, resetStudySettings, setStudySetting } from "../study/settings.js";
+import { DEFAULT_SIZE, SIZES, minutesFor } from "../study/session-size.js";
 import { cardItem } from "../study/session.js";
 import { targetOf } from "../study/new-words.js";
 import { currentVoiceName } from "../study/voice.js";
@@ -545,7 +546,8 @@ function studyMenu(page) {
     ...(placementGroup() ?? []),
     // The 6 Nov audit: Quick session's row went with its entry (More ways), Streak's page opens from Home's streak; resetting is this page's.
     ui.group(null, [
-      ui.listRow({ title: "Practice", value: `${s.practice.minutes} min`, href: "#settings/study/practice" }),
+      ui.listRow({ title: t("settings.size.title"), value: sizeName(s.session.size), href: "#settings/study/size" }),
+      ui.listRow({ title: "Practice", href: "#settings/study/practice" }),
       ui.listRow({ title: "Remembering", value: describeMemory(s), href: "#settings/study/memory" }),
       ui.listRow({ title: "Games", value: `${Object.keys(WAYS).filter((way) => s.quick.include[way]).length} of ${Object.keys(WAYS).length}`, href: "#settings/study/games" }),
     ]),
@@ -638,17 +640,33 @@ function memorySettings(page, back) {
   return { title: "Remembering", back };
 }
 
+// How long one session is, in Learn and in Practice (study/session-size.js; Rafael, 13 Dec 2026): the three sizes as a choice, the standard
+// one recommended, and how the app decides a session's new things.
+const SIZE_NAMES = { standard: () => t("settings.size.standard"), medium: () => t("settings.size.medium"), big: () => t("settings.size.big") };
+const sizeName = (id) => (SIZE_NAMES[id] ?? SIZE_NAMES[DEFAULT_SIZE])();
+function sizeSettings(page, back) {
+  const s = getStudySettings();
+  const rows = Object.entries(SIZES).map(([id, size]) =>
+    ui.radioRow({
+      title: sizeName(id),
+      sub: [t("settings.size.questions", { count: size.questions, minutes: minutesFor(size.questions) }), id === DEFAULT_SIZE ? t("settings.size.recommended") : null].filter(Boolean).join(" · "),
+      name: "session-size",
+      value: id,
+      checked: s.session.size === id,
+      onchange: (value) => setStudySetting("session.size", value),
+    }),
+  );
+  const choice = ui.group(null, rows, t("settings.size.how"));
+  choice.classList.add("lx-choice-cards");
+  page.replaceChildren(ui.pageTitle(t("settings.size.title"), t("settings.size.sub")), choice);
+  return { title: t("settings.size.title"), back };
+}
+
 function practiceSettings(page, back) {
   const s = getStudySettings();
   page.replaceChildren(
     ui.pageTitle("Practice"),
     ui.group(null, [
-      ui.choiceRow({
-        title: "About this long",
-        options: [[3, "3 min"], [5, "5 min"], [10, "10 min"]],
-        value: s.practice.minutes,
-        onchange: (value) => setStudySetting("practice.minutes", value),
-      }),
       ui.choiceRow({
         title: "Practices before a new lesson",
         options: [[2, "2"], [3, "3"], [5, "5"]],
@@ -1212,6 +1230,7 @@ export function renderSettings(page, rest, ctx, params = {}) {
   }
   else if (section === "voice") view = voiceMenu(page);
   else if (section === "study" && sub === "games") view = gamesMenu(page);
+  else if (section === "study" && sub === "size") view = sizeSettings(page, toStudy);
   else if (section === "study" && (sub === "practice" || sub === "day")) view = practiceSettings(page, toStudy);
   else if (section === "study" && sub === "quick") view = quickSettings(page, toStudy);
   else if (section === "study" && sub === "memory") view = memorySettings(page, toStudy);

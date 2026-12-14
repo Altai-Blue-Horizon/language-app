@@ -29,6 +29,10 @@ const { useFrequency } = await from("public/js/study/frequency.js");
 const { lemmasOf, shortMeaning } = await from("public/js/study/new-words.js");
 const { pathLessons, taughtForm } = await from("public/js/study/path.js");
 const { finishedLesson, finishedPractice } = await from("public/js/study/done.js");
+const { setStudySetting } = await from("public/js/study/settings.js");
+// Sessions big enough to bring all of lesson 1 at once (a newcomer's 8 in 40 questions: study/session-size.js): its word spelled the same
+// both ways and the rest are asked together, as this is about.
+setStudySetting("session.size", "big");
 
 const read = (name) => JSON.parse(readFileSync(join(HERE, "packs", name), "utf8"));
 for (const name of ["path-nl.json", "words-nl-01.json", "words-nl-02.json"]) {

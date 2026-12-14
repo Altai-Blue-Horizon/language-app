@@ -8,6 +8,7 @@
 import { contentLanguage, WORDS } from "./content.js";
 import { glossOfForm, isHeavy, isNotFirst, lemmasOf, oneEnglishEach, pairsWithItself, sentencesWith, shortMeaning, targetOf, thingEnglish } from "./new-words.js";
 import { taughtForm } from "./path.js";
+import { DEFAULT_SIZE, newItemsFor, questionsOf } from "./session-size.js";
 import { wordForWord } from "./reword.js";
 import { ideaLine, ideaName, partsBrought } from "./idea-parts.js";
 import { englishOrderTexts } from "../lx/literal-case.js";
@@ -20,15 +21,8 @@ import literalOkIt from "../lang/literal-ok.it.js";
 import literalOkRu from "../lang/literal-ok.ru.js";
 import literalOkJa from "../lang/literal-ok.ja.js";
 
-/** Questions in a lesson. */
-export const LESSON_QUESTIONS = 15;
-/**
- * New things one session of a lesson brings at most (strategy, Learn lessons: a session takes the next 5, 7 or 9 of a lesson's new
- * items). Until phase 1's milestone 2 brings the size setting and longer sessions, a session is this file's 15-question lesson, which
- * carries 5 to 7 new things as measured; so a bigger lesson (ours have 12 to 20) is taught 7 at a time, in the order its sentences
- * first use them, each session's other questions on what's known (Rafael, 13 Dec 2026).
- */
-export const SESSION_NEW = 7;
+/** Questions in a lesson when no session size is given: the standard size (study/session-size.js). */
+export const LESSON_QUESTIONS = questionsOf(DEFAULT_SIZE);
 /** Questions in a unit's full lesson: a bit longer, and asking across all of it. */
 export const FULL_UNIT_QUESTIONS = 25;
 /** Questions in a lesson of one idea: nothing new to learn by heart, so fewer. */
@@ -275,12 +269,15 @@ function taughtOn(lessons) {
  * A lesson's questions, for what's left of it. ctx: the plan's context (known, st, byId, hears, canHear); allowed: the games on.
  * Returns the steps, or [] when there's nothing left to teach in it.
  */
-export function lessonSteps(lesson, lessons, ctx, { allowed = null, count = lesson.full ? FULL_UNIT_QUESTIONS : lesson.kind === "idea" ? IDEA_QUESTIONS : LESSON_QUESTIONS, fill = null } = {}) {
+// A session of a lesson brings the next newItems of its new things, in the order its sentences first use them (nextThings), and its other
+// questions go to what's known: a lesson bigger than a session (ours have 12 to 20) takes as many sessions as it needs. How many is the app's
+// choice (study/session-size.js newItemsFor, from how the learner is doing: plan.js hands it in); without one, a newcomer's.
+export function lessonSteps(lesson, lessons, ctx, { allowed = null, count = lesson.full ? FULL_UNIT_QUESTIONS : lesson.kind === "idea" ? IDEA_QUESTIONS : LESSON_QUESTIONS, newItems = newItemsFor(count), fill = null } = {}) {
   const can = (kind) => !allowed || allowed.includes(kind);
   const pool = poolOf(lesson, lessons, ctx);
   const entry = (thing) => pool.find((one) => one.key === (thing.lemma ?? thing.phrase)) ?? { key: thing.lemma ?? thing.phrase, thing, own: true, ...shownThing(thing) };
   const fresh = (thing) => ctx.st(thing.unit).isNew;
-  const todo = nextThings(lesson, ctx.byId).filter((thing) => (thing.formOnly ? !ctx.formMet?.(thing) : fresh(thing))).slice(0, SESSION_NEW);
+  const todo = nextThings(lesson, ctx.byId).filter((thing) => (thing.formOnly ? !ctx.formMet?.(thing) : fresh(thing))).slice(0, newItems);
   // Its sentences: a written lesson's, or for one worked out from the packs, a few that hold its words and otherwise what you know.
   const inLesson = new Set(lesson.things.filter((thing) => thing.lemma).map((thing) => thing.lemma));
   // What an idea's card says here, and what it's called: an idea told in parts says the parts whose words you know once this lesson's are in

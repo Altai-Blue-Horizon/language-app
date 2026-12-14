@@ -4,6 +4,14 @@
 // how much room it has, for whoever translates it. {language}: a language's name, in the interface's language.
 
 export default {
+  "settings.size.title": ["Session size", "Settings → Study: the row, and the title of its page, where the learner picks how long one session is (Learn and Practice). Two words."],
+  "settings.size.sub": ["How long one session is, in Learn and in Practice. The app decides how many new things come in it, from how you're doing.", "Settings → Study → Session size: the line under the page's title. A sentence or two."],
+  "settings.size.standard": ["Standard", "Settings → Study → Session size: the shortest size, the default (15 questions). One word."],
+  "settings.size.medium": ["Medium", "Settings → Study → Session size: the middle size (25 questions). One word."],
+  "settings.size.big": ["Big", "Settings → Study → Session size: the longest size (40 questions). One word."],
+  "settings.size.questions": ["{count} questions · about {minutes} min", "Settings → Study → Session size: the line under a size, and the Study menu's row value. {count}: its questions; {minutes}: about how many minutes they take."],
+  "settings.size.recommended": ["Recommended", "Settings → Study → Session size: under the standard size. One word."],
+  "settings.size.how": ["Doing well? More new things come. Lots to review or a hard day? Fewer, and the session helps you catch up.", "Settings → Study → Session size: the note under the sizes, saying how the app decides the new things. Two short sentences."],
   "settings.appearance.more": ["More themes", "Settings → Appearance: the title over the ready-made themes (Night forest, Ocean and the rest), under the built-in ones. A few words."],
   "settings.appearance.forLanguage": ["For {language}", "Settings → Appearance: the title over the themes made for the language you're learning (its flag's), as in “For Dutch”; {language} is that language's name. A few words."],
   "settings.appearance.allFlags": ["All flags", "Settings → Appearance: the row that opens a page of every flag's theme; its count shows beside it. A few words."],

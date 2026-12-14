@@ -10,6 +10,7 @@ import { fileURLToPath } from "node:url";
 import { clearProgress, record, unitState } from "../public/js/study/progress.js";
 import { overview, planSession, studyOverview } from "../public/js/study/plan.js";
 import { getStudySettings, resetStudySettings, setStudySetting } from "../public/js/study/settings.js";
+import { questionsOf } from "../public/js/study/session-size.js";
 import { sentenceUnits } from "../public/js/study/content.js";
 import { allPacks, savePack, setPackOn } from "../public/js/study/packs.js";
 import { lemmasOf } from "../public/js/study/new-words.js";
@@ -203,7 +204,7 @@ await test("a big deck with everything due: it gets at most half of a practice, 
   const took = performance.now() - start;
   const plan = planSession("practice", undefined, end);
   const plain = plainStepsIn(plan);
-  const goal = Math.round((getStudySettings().practice.minutes * 60) / 20);
+  const goal = questionsOf(getStudySettings().session.size);
   ok(plain.length <= Math.ceil(goal / 2), `${plain.length} of ${goal}`);
   ok(plan.steps.length - plain.length >= 3, `only ${plan.steps.length - plain.length} other steps`);
   eq(new Set(plain.map((step) => step.unit)).size, plain.length, "a card twice");

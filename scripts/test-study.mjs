@@ -8,7 +8,7 @@ import { readFileSync, readdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { TESTS, allEvidence, clearProgress, conceptState, record, studiedUnits, unitState } from "../public/js/study/progress.js";
-import { GAMES, lessonsSkippedBy, markLessonsDone, needsSound, pathOverview, planSession, setHearing, setWordHearing, slipInSteps, strayYouKnow, studyOverview } from "../public/js/study/plan.js";
+import { GAMES, lessonFinished, lessonSession, lessonsSkippedBy, markLessonsDone, needsSound, pathOverview, planSession, setHearing, setWordHearing, slipInSteps, strayYouKnow, studyOverview } from "../public/js/study/plan.js";
 import * as planModule from "../public/js/study/plan.js";
 import { WAYS, getStudySettings, resetStudySettings, setStudySetting } from "../public/js/study/settings.js";
 import { ITEMS, LESSONS, PACKS as SHOWN_PACKS, PATTERNS, WORDS, packWords, sentenceUnits } from "../public/js/study/content.js";
@@ -102,10 +102,19 @@ function playAll(plan, at, right = () => true) {
   plan.steps.forEach((step, i) => play(step, at + i * 30_000, right(step, i)));
   return at + plan.steps.length * 30_000;
 }
+// A whole lesson: its sessions one after another until it's behind you (a session brings as many of its new things as the learner is ready
+// for: study/session-size.js; a lesson takes as many sessions as it needs).
 function doLesson(at, arg) {
-  const plan = planSession("lesson", arg, at);
-  const end = playAll(plan, at);
-  if (plan.lesson) finishedLesson(plan.lesson.id, end);
+  let end = at;
+  for (let n = 0; n < 12; n++) {
+    const plan = planSession("lesson", arg, end);
+    end = playAll(plan, end);
+    if (!plan.lesson) break;
+    finishedLesson(plan.lesson.id, end);
+    const lesson = pathLessons().find((one) => one.id === plan.lesson.id);
+    if (!lesson || lessonFinished(lesson, end)) break;
+    end += 60_000;
+  }
   return end;
 }
 function doPractice(at) {
@@ -138,7 +147,7 @@ await test("a brand-new learner: the first lesson is the one thing to do, with n
   return `${study.lesson.title}, ${study.lesson.newThings} new`;
 });
 
-await test("lesson 1, as measured: no teaching screen, a question first, 15 questions, a sentence by the fifth, each new thing back at least 3 times", () => {
+await test("lesson 1's first session, as measured: no teaching screen, a question first, 15 questions, a sentence by the fifth, a newcomer's new things (study/session-size.js) each back at least 3 times, the rest for a later session", () => {
   const plan = planSession("lesson", undefined, T0);
   const steps = plan.steps;
   eq(steps.filter((step) => step.kind === "meet").length, 0, "teaching screens");
@@ -149,10 +158,10 @@ await test("lesson 1, as measured: no teaching screen, a question first, 15 ques
   ok(firstSentence >= 0 && firstSentence < 5, `the first sentence is question ${firstSentence + 1}`);
   const lesson = pathLessons()[0];
   ok(lesson.things.length >= 5 && lesson.things.length <= 7, `${lesson.things.length} new things`);
-  for (const thing of lesson.things) {
-    const uses = steps.filter((step) => step.unit === thing.unit || (step.item && thing.lemma && lemmasOf(step.item).includes(thing.lemma)) || step.words?.includes(thing.lemma)).length;
-    ok(uses >= 3, `${thing.text} comes up ${uses} times`);
-  }
+  const usesOf = (thing) => steps.filter((step) => step.unit === thing.unit || (step.item && thing.lemma && lemmasOf(step.item).includes(thing.lemma)) || step.words?.includes(thing.lemma)).length;
+  const brought = lesson.things.filter((thing) => usesOf(thing) > 0);
+  eq(brought.length, lessonSession(T0).newItems, "new things in the first session");
+  for (const thing of brought) ok(usesOf(thing) >= 3, `${thing.text} comes up ${usesOf(thing)} times`);
   const kinds = new Set(steps.map((step) => step.kind));
   for (const kind of ["see", "word", "translate"]) ok(kinds.has(kind), `no ${kind}: ${[...kinds]}`);
   return steps.map((step) => step.kind).join(" ");
@@ -873,16 +882,17 @@ await test("a quick session with nothing studied and one game alone on plans onl
   return notes.join(", ");
 });
 
-await test("Choose the games reaches a lesson: each game alone on, it asks that game, and every new thing still gets its first showing", () => {
+await test("Choose the games reaches a lesson: each game alone on, it asks that game, and every new thing the session brings still gets its first showing", () => {
   const ways = Object.keys(WAYS);
   try {
     for (const only of ways) {
       for (const way of ways) setStudySetting(`quick.include.${way}`, way === only);
       const lesson = planSession("lesson", undefined, T0);
       const shown = new Set(lesson.steps.flatMap((step) => [step.unit, ...(step.news ?? []).flatMap((key) => [`w:${key}`, `c:${key}`])]));
-      for (const unit of lesson.lesson.units) if (conceptState(unit).isNew) ok(shown.has(unit) || lesson.steps.some((step) => step.item && sentenceUnits(step.item).includes(unit)), `${only} alone: ${unit} isn't shown: ${lesson.steps.map((step) => step.kind)}`);
+      const showing = lesson.lesson.units.filter((unit) => conceptState(unit).isNew && (shown.has(unit) || lesson.steps.some((step) => step.item && sentenceUnits(step.item).includes(unit))));
+      eq(showing.length, lessonSession(T0).newItems, `${only} alone: the new things the session brings, each shown`);
       for (const step of lesson.steps) ok(step.kind === (only === "cards" ? "card" : only) || step.kind === "meet" || (step.kind === "see" && step.isNew), `${only} alone, the lesson asks ${step.kind}${step.isNew ? " (new)" : ""}`);
-      ok(lesson.steps.length >= lesson.lesson.units.filter((unit) => conceptState(unit).isNew).length, `${only} alone: ${lesson.steps.length} questions`);
+      ok(lesson.steps.length >= lessonSession(T0).newItems, `${only} alone: ${lesson.steps.length} questions`);
     }
     // With a game off and the rest on, its turns go to the others, the lesson as long as before.
     for (const way of ways) setStudySetting(`quick.include.${way}`, true);
@@ -933,6 +943,8 @@ await test("a drawn word a sentence taught gets its picture question too, in a t
   const drawn = ["coffee", "tea", "water", "milk"];
   const questions = (steps) => steps.filter((step) => step.kind !== "meet").length;
   const pictured = (steps) => steps.filter((step) => step.kind === "see" && step.options.every((option) => option.picture));
+  // A session big enough to bring the whole of lesson 1 (a newcomer's 8 in 40 questions: study/session-size.js), so its four drawn words meet.
+  setStudySetting("session.size", "big");
   try {
     setPictures(() => false);
     const words = planSession("lesson", undefined, T0).steps;
@@ -961,6 +973,7 @@ await test("a drawn word a sentence taught gets its picture question too, in a t
     return `lesson 1 asks ${answers.join(", ")} in pictures, ${questions(steps)} questions`;
   } finally {
     setPictures(null);
+    setStudySetting("session.size", "standard");
   }
 });
 

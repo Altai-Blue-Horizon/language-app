@@ -1726,6 +1726,12 @@
   label.lx-row-control { cursor: pointer; -webkit-tap-highlight-color: transparent; }
   @media (hover: hover) { label.lx-row-control:hover { background: var(--fill-hover); } }
   label.lx-row-control:active { background: var(--fill-active); }
+  /* A choice of a few, each a card of its own (Settings → Study → Session size): the one chosen edged in the way forward's color, and its
+     radio says so too, so it's never told by color alone. On the theme's card face where it has one. */
+  .lx-choice-cards > [data-part="list"] { display: flex; flex-direction: column; gap: var(--space-2); }
+  .lx-choice-cards label.lx-row-control { margin-inline: 0; border: 2px solid var(--line); border-radius: var(--radius-16); background: var(--face, var(--well)); padding-block: var(--space-3); }
+  .lx-choice-cards label.lx-row-control:has([data-part="radio"]:checked) { border-color: var(--go); }
+  .lx-choice-cards > [data-part="group-note"] { margin-top: var(--space-2); padding: var(--space-3); border-radius: var(--radius-8); background: var(--well); color: var(--ink-2); font-size: var(--size-14); }
   /* A row that opens something and has its own switch beside it (never inside it): the text opens, the switch toggles. */
   [data-part="switch-link-row"] { display: flex; align-items: stretch; gap: var(--space-1); list-style: none; }
   [data-part="switch-link-row"] > [data-part="list-row"] { flex: 1; min-width: 0; width: auto; margin-inline-end: 0; }

@@ -1,9 +1,10 @@
-// How you like to study: how long a practice is, what a quick session is made of, and each way of studying's own settings. Settings →
+// How you like to study: how long a session is (Learn and Practice), what a quick session is made of, and each way of studying's own settings. Settings →
 // Study edits these. Kept on this device, and (12 Nov 2026) on your other devices, each setting as you last set it (below); what belongs
 // to a device stays on it.
 
 import { learningName } from "./learning.js";
 import { registerSync } from "../sync.js";
+import { SIZES } from "./session-size.js";
 
 const KEY = "lx.study.v1";
 
@@ -38,10 +39,13 @@ export const WAYS = {
 };
 
 const DEFAULTS = {
-  // 2 (9 Nov 2026): What does it say? shows its word-for-word line with the answer (load's migration).
-  version: 2,
-  // Practice: about how long, and after how many it suggests the next lesson.
-  practice: { minutes: 5, suggestEvery: 3 },
+  // 2 (9 Nov 2026): What does it say? shows its word-for-word line with the answer (load's migration). 3 (13 Dec 2026): session size.
+  version: 3,
+  // How long a session is, in Learn and in Practice (study/session-size.js SIZES: standard 15, medium 25, big 40 questions; Rafael, 13 Dec
+  // 2026). It replaces Practice's minutes (load's migration).
+  session: { size: "standard" },
+  // Practice: after how many it suggests the next lesson.
+  practice: { suggestEvery: 3 },
   // What does it say?: its word-for-word line with the answer, after a miss and on a right answer (right.literal), as every game shows it; never
   // offered as a hint unless you turn the hint on (its tiles include the word-for-word line's words).
   translate: { hint: false, literal: true },
@@ -137,6 +141,9 @@ function load() {
     // Before version 2 (9 Nov 2026) What does it say?'s word-for-word line was off by default, and a device that saved any setting saved that
     // off with it, though no one chose it: it comes on once. One turned off from version 2 on stays off.
     if (saved && (typeof saved.version !== "number" || saved.version < 2) && saved.translate?.literal === false) loaded.translate.literal = true;
+    // Before version 3 (13 Dec 2026) Practice was a number of minutes (3, 5 or 10, 20 seconds a question): 10 is about Medium's 25 questions.
+    if (saved && saved.session === undefined && typeof saved.practice?.minutes === "number" && saved.practice.minutes >= 8) loaded.session.size = "medium";
+    if (!Object.hasOwn(SIZES, loaded.session.size)) loaded.session.size = DEFAULTS.session.size;
     loaded.version = DEFAULTS.version;
     return loaded;
   } catch {
@@ -223,6 +230,7 @@ export function resetStudySettings({ everywhere = false } = {}) {
 const TIMES = "lx.study.times.v1";
 const HERE_ONLY = /^(?:version|sound(?:\.|$)|say\.(?:engine|model)$|listening\.device$)/;
 const CHOICES = {
+  "session.size": Object.keys(SIZES),
   "quick.length": Object.keys(LENGTHS),
   "cards.reveal": ["slide", "dutch", "english"],
   "cards.position": ["below", "above"],
@@ -234,7 +242,7 @@ const CHOICES = {
   "say.prompt": ["dutch", "english"],
   "listening.speed": ["normal", "slower"],
 };
-const RANGES = { "practice.minutes": [1, 180], "practice.suggestEvery": [1, 100], "quick.newPerSession": [0, 50], "match.pairs": [2, 12], "memory.target": [0.5, 0.99] };
+const RANGES = { "practice.suggestEvery": [1, 100], "quick.newPerSession": [0, 50], "match.pairs": [2, 12], "memory.target": [0.5, 0.99] };
 /** Whether a setting goes to your other devices, and a value is one it may be there. */
 function synced(path, value) {
   if (typeof path !== "string" || path.length > 120 || HERE_ONLY.test(path)) return false;

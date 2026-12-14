@@ -45,8 +45,9 @@ import { SKILLS, dueAtOf, recallAt } from "./scheduler.js";
 import { indexed, stateOf, wordEntries, wordEntry, wordIndexVersion } from "../know/word-index.js";
 import { DAY_STARTS, dayKey, dayNumber } from "../know/streak.js";
 import { LENGTHS, WAYS, getStudySettings } from "./settings.js";
+import { minutesFor, newItemsFor, questionsOf, RECENT as RECENT_ANSWERS } from "./session-size.js";
 import { rankOf } from "./frequency.js";
-import { learningFromName, learningName } from "./learning.js";
+import { learning, learningFromName, learningName } from "./learning.js";
 import { canMatchCard, deckInstead, deckSession, plainOfDay, plainShare, plainSteps } from "./deck.js";
 
 // How a game is answered, as Study groups the games: tapping (picking, ordering, pairing), typing, speaking. Each GAMES entry has one, and
@@ -767,6 +768,22 @@ function resting(info, now) {
   return run > RETRY_RUN;
 }
 
+// A lesson session's length and its new things (study/session-size.js newItemsFor): the learner's size; their last answers in the language
+// they're learning (right is anything but "again": a choice picked right grades "hard", and most of a beginner's answers are choices) and
+// what's due now. lessonSession(now): { count, newItems } for the next lesson session.
+export const lessonSession = (now = Date.now()) => sessionOfLesson(readingContext(now), getStudySettings());
+function sessionOfLesson(ctx, settings) {
+  const count = questionsOf(settings.session.size);
+  const lang = learning();
+  const graded = recentEvidence(RECENT_ANSWERS * 4)
+    .filter((row) => langOf(row) === lang)
+    .map(gradeOf)
+    .filter(Boolean)
+    .slice(-RECENT_ANSWERS);
+  const right = graded.filter((grade) => grade !== "again").length;
+  return { count, newItems: newItemsFor(count, { right, answers: graded.length, due: ctx.due.length }) };
+}
+
 // The share right lately (null with too few answers to tell).
 function recentRight() {
   const graded = recentEvidence(RECENT * 4)
@@ -1272,7 +1289,6 @@ export const GAP_TITLE = { read: "Reading what you're learning", hear: "Hearing 
 
 // ---------- Practice and lessons ----------
 
-const SECONDS_A_QUESTION = 20;
 const seededRandom = (text) => {
   let h = [...text].reduce((a, c) => Math.imul(a ^ c.charCodeAt(0), 16777619) >>> 0, 2166136261);
   return () => {
@@ -1285,7 +1301,7 @@ const placeIndex = (lessons) => {
   const place = placeOn(contentLanguage());
   return place ? Math.max(0, lessons.findIndex((lesson) => lesson.id === place)) : 0;
 };
-// A lesson's behind you once you've met every new thing it teaches (a lesson takes as many sessions as it needs: lesson.js SESSION_NEW), or know all it teaches. Most of it, learned elsewhere (the word packs, an
+// A lesson's behind you once you've met every new thing it teaches (a lesson takes as many sessions as it needs: lesson.js newItems), or know all it teaches. Most of it, learned elsewhere (the word packs, an
 // older path), counts too, unless you've started it as a lesson: then the rest of it is what's next.
 const LEARNED_ELSEWHERE = 0.3;
 const doneMarks = () => new Set([...lessonsFinished(), ...markedOn(contentLanguage())]);
@@ -1437,7 +1453,7 @@ function practiceOf(ctx, settings, { countOnly = false } = {}) {
   if (!pool.length && !plain.due.length && ITEMS.length) plain.fresh = [];
   if (!pool.length && !plain.due.length && !plain.fresh.length) return countOnly ? 0 : [];
   const random = seededRandom(`${dayKey(ctx.now)}:${practicesDone()}:${pool.length}`);
-  const goal = Math.round((settings.practice.minutes * 60) / SECONDS_A_QUESTION);
+  const goal = questionsOf(settings.session.size);
   const canRead = (info) => {
     if (!info.words.length && !(info.item.chunks ?? []).length) return false;
     if (!info.words.every((word) => ctx.known(word))) return false;
@@ -1782,7 +1798,7 @@ export function studyOverview(now = Date.now()) {
     nothing: false,
     practicedToday: practicedToday(now),
     firstTime,
-    practice: questions ? { questions, minutes: Math.max(1, Math.round((questions * SECONDS_A_QUESTION) / 60)) } : null,
+    practice: questions ? { questions, minutes: minutesFor(questions) } : null,
     lesson: lesson ? { id: lesson.id, title: lesson.title, n: lesson.n ?? null, full: Boolean(lesson.full), name: lesson.full ? lesson.title : `Lesson ${(lesson.inUnit ?? lesson.n).toLocaleString()}: ${lesson.title}`, place: lesson.full ? "Whole unit" : lesson.chosen && lesson.inUnit ? `${lesson.unit.title} · Lesson ${lesson.inUnit.toLocaleString()}` : lesson.inUnit ? `Unit ${lesson.unitN.toLocaleString()} · Lesson ${lesson.inUnit.toLocaleString()}` : `Lesson ${lesson.n.toLocaleString()}`, newThings: asked, minutes: lesson.full ? 7 : lesson.kind === "idea" ? 3 : 4, worked: Boolean(lesson.worked), ...(lesson.packName ? { wordsFrom: lesson.packName } : {}), kind: lesson.kind, teaches: lesson.teaches } : null,
     // Every few practices, and not on every one after that: said and let go.
     suggest: !firstTime && since > 0 && since % settings.practice.suggestEvery === 0,
@@ -1867,7 +1883,10 @@ function plannedSession(mode, arg, now) {
     const lesson = arg ? lessons.find((one) => one.id === arg) : nextLesson(ctx, lessons);
     if (!lesson) return { title: "Lessons", steps: [], empty: `You've done every ${learningName()} lesson here.`, pose: "lounge", next: { label: "See what's next", href: MORE_LESSONS } };
     const allowed = allWays.filter((way) => settings.quick.include[way]);
-    const steps = lessonSteps(lesson, lessons, ctx, { allowed, fill: (item, options) => fillChoices(item, { known: ctx.known, seen: formsSeen(ctx, lesson), ...options }) });
+    // A lesson's session is the learner's size, and brings as many new things as the learner is ready for (study/session-size.js); a unit's
+    // full lesson and a lesson of one idea keep their own length.
+    const sized = lesson.full || lesson.kind === "idea" ? {} : sessionOfLesson(ctx, settings);
+    const steps = lessonSteps(lesson, lessons, ctx, { allowed, ...sized, fill: (item, options) => fillChoices(item, { known: ctx.known, seen: formsSeen(ctx, lesson), ...options }) });
     let pool = null;
     return { title: lesson.title, steps, lessonPool: () => (pool ??= poolOf(lesson, lessons, ctx)), lesson: { id: lesson.id, title: lesson.title, n: lesson.n ?? null, full: Boolean(lesson.full), worked: Boolean(lesson.worked), units: lesson.things.map((thing) => thing.unit), idea: lesson.teaches?.idea ?? null }, retries: true };
   }

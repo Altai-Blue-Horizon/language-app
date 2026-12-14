@@ -81,12 +81,21 @@ await test("turned off from version 2 on: stays off, and through a reload", asyn
   const first = await startWith(before());
   first.setStudySetting("translate.literal", false);
   const kept = JSON.parse(store.get(KEY));
-  assert.equal(kept.version, 2, "the save says version 2");
+  assert.equal(kept.version, 3, "the save says the version it's at (3 since 13 Dec 2026, the session size)");
   assert.equal(kept.translate.literal, false);
   // The same device starting again, from what it saved.
   assert.equal((await startWith(kept)).getStudySettings().translate.literal, false);
   // And a save that says version 2 with it off, from another of the person's devices.
   assert.equal((await startWith({ ...before(), version: 2 })).getStudySettings().translate.literal, false);
+});
+
+await test("session size (13 Dec 2026): standard for a new device; Practice's minutes before version 3 carried over (10 min is medium, 3 or 5 standard); a size chosen since is kept", async () => {
+  assert.equal((await startWith(null)).getStudySettings().session.size, "standard");
+  assert.equal((await startWith({ version: 2, practice: { minutes: 10, suggestEvery: 3 } })).getStudySettings().session.size, "medium");
+  assert.equal((await startWith({ version: 2, practice: { minutes: 5, suggestEvery: 3 } })).getStudySettings().session.size, "standard");
+  assert.equal((await startWith({ version: 2, practice: { minutes: 3, suggestEvery: 3 } })).getStudySettings().session.size, "standard");
+  assert.equal((await startWith({ version: 3, session: { size: "big" }, practice: { minutes: 3, suggestEvery: 3 } })).getStudySettings().session.size, "big");
+  assert.equal((await startWith({ version: 3, session: { size: "huge" } })).getStudySettings().session.size, "standard", "a size that isn't one is the default");
 });
 
 await test("on before version 2 (someone turned it on): still on", async () => {
@@ -116,22 +125,22 @@ await test("a setting you choose goes to your other devices, dated when you chos
 
 await test("chosen before they went to other devices: carried as set at the dawn of time (1), nothing written on start, written with the first change", async () => {
   const S = await startWith({ version: 2, practice: { minutes: 10, suggestEvery: 3 }, say: { engine: "whisper" }, listening: { device: "Xander", pins: { "account-cafe": "anna" } }, cards: { reveal: "dutch" }, arrange: { tiles: "mix" } });
-  assert.deepEqual(shown(S.studySettingsSync.records()), { "practice.minutes": [1, 10], "cards.reveal": [1, "dutch"], "listening.pins.account-cafe": [1, "anna"] }, "only what differs from the defaults, and none of the device's own");
+  assert.deepEqual(shown(S.studySettingsSync.records()), { "session.size": [1, "medium"], "cards.reveal": [1, "dutch"], "listening.pins.account-cafe": [1, "anna"] }, "only what differs from the defaults, and none of the device's own");
   assert.equal(store.has(TIMES), false, "opening a page writes nothing");
   S.setStudySetting("match.pairs", 6);
-  assert.deepEqual(Object.keys(JSON.parse(store.get(TIMES))).sort(), ["cards.reveal", "listening.pins.account-cafe", "match.pairs", "practice.minutes"]);
+  assert.deepEqual(Object.keys(JSON.parse(store.get(TIMES))).sort(), ["cards.reveal", "listening.pins.account-cafe", "match.pairs", "session.size"]);
   // Read back on the next start, the same.
   const again = await import(`${pathToFileURL(`${APP}/public/js/study/settings.js`).href}?start=${++reads}`);
-  assert.deepEqual(shown(again.studySettingsSync.records()), { "practice.minutes": [1, 10], "cards.reveal": [1, "dutch"], "listening.pins.account-cafe": [1, "anna"], "match.pairs": ["now", 6] });
+  assert.deepEqual(shown(again.studySettingsSync.records()), { "session.size": [1, "medium"], "cards.reveal": [1, "dutch"], "listening.pins.account-cafe": [1, "anna"], "match.pairs": ["now", 6] });
 });
 
 await test("another device's settings: taken only when each is one of these settings and what it may be (crafted ones turned down), and taking them asks for no sync", async () => {
   const S = await startWith(null);
   const k = S.studySettingsSync;
-  const fine = [["cards.reveal", "english"], ["quick.include.say", false], ["practice.minutes", 10], ["memory.target", 0.95], ["match.pairs", 6], ["listening.speed", "slower"], ["listening.pins.trip-utrecht", "anna"], ["listening.pins.trip-utrecht", null]];
+  const fine = [["cards.reveal", "english"], ["quick.include.say", false], ["session.size", "big"], ["memory.target", 0.95], ["match.pairs", 6], ["listening.speed", "slower"], ["listening.pins.trip-utrecht", "anna"], ["listening.pins.trip-utrecht", null]];
   for (const [path, value] of fine) assert.equal(k.check({ at: 5, value }, path), true, `${path} = ${JSON.stringify(value)}`);
   const crafted = [
-    ["__proto__.polluted", true], ["constructor.prototype.x", true], ["practice", { minutes: 1 }], ["practice.minutes", "5"], ["practice.minutes", 1e9], ["practice.minutes", Number.NaN],
+    ["__proto__.polluted", true], ["constructor.prototype.x", true], ["practice", { minutes: 1 }], ["practice.minutes", 10], ["session.size", "huge"], ["session.size", 25], ["practice.suggestEvery", 1e9], ["practice.suggestEvery", Number.NaN],
     ["memory.target", 2], ["cards.reveal", "sideways"], ["quick.include.made-up", true], ["quick.include", {}], ["listening.pins.__proto__", "anna"], ["listening.pins.trip-utrecht", "Anna Smith"],
     ["listening.pins.trip-utrecht", 7], ["say.engine", "whisper"], ["say.model", "x"], ["listening.device", "x"], ["sound.effects", false], ["version", 3], ["cards.flip", "yes"], ["x".repeat(200), true],
   ];

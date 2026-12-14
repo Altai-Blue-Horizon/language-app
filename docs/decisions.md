@@ -10,6 +10,13 @@ Big 40 questions, for Learn and Practice alike; the number of new items in a Lea
 what's due, at most one per three questions, none on a bad day, the middle for a newcomer. Which items stay the lesson's order. Realistic
 with what the app has: every answer is stored and each item has its FSRS memory (due counts, predicted recall); lesson.js has one place that
 caps a session's new items (SESSION_NEW, 7 today), which becomes this calculation. Tuned in milestone 6 from measured sessions.
+Built the same evening: `study/session-size.js` (pure), `plan.js` hands a lesson session its length and new items (`lessonSession`),
+Practice's goal is the size (its minutes setting replaced; 10 minutes carried over as Medium). Two findings while testing: a choice picked
+right grades "hard", and most of a beginner's answers are choices, so "right" is anything but "again" (counting "hard" as half stopped every
+simulated beginner); and what's due may slow but never stop a learner who answers well (down to one new item), or one who only takes lessons
+would never move on. Minutes come from one estimate, 14 seconds a question (4, 6, 9 minutes), until answer times are measured. A unit's full
+lesson and a lesson of one idea keep their own length. Lexicommons' tests that took one session for a whole lesson now play a lesson's
+sessions to its end, or set the big size where a test is about all of lesson 1 at once.
 
 ## 13 Dec 2026 – Milestone 2, step 1: the course on the phone
 
