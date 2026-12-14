@@ -2,6 +2,15 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 13 Dec 2026 – Session size is a length; the app decides the new items
+
+Rafael: 25, 35 or 45 questions was too long (they were estimated, not measured: about three meetings per new item plus as many review
+questions), and a fixed number of new items per session holds progress back. Session size is now the length, Standard 15, Medium 25 or
+Big 40 questions, for Learn and Practice alike; the number of new items in a Learn session is decided from the learner's recent answers and
+what's due, at most one per three questions, none on a bad day, the middle for a newcomer. Which items stay the lesson's order. Realistic
+with what the app has: every answer is stored and each item has its FSRS memory (due counts, predicted recall); lesson.js has one place that
+caps a session's new items (SESSION_NEW, 7 today), which becomes this calculation. Tuned in milestone 6 from measured sessions.
+
 ## 13 Dec 2026 – Milestone 2, step 1: the course on the phone
 
 The build serves each course as one file (plan, places, outline; `study/course-bundle.js`), named by its content like a pack, and the
