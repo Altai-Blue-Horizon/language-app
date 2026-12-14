@@ -6,6 +6,10 @@ Updated: 14 Dec 2026 (afternoon)
 
 Phase 0 (Foundation), step 3 done (6 Dec 2026): every item of the approved list is parked (`parked/README.md`: what, where, when it comes back) or stays in place on purpose (Whisper, inactive; the other languages, until step 5). Explore keeps the grammar and Add your own pack. Step 4 (our own server) starts; Rafael asked Claude on 6 Dec to go on alone as far as possible and stop where he is needed.
 
+## The plan (14 Dec 2026)
+
+The detailed plan is the Claude Doc "Blue Horizon app – the plan (14 Dec 2026)" (https://claude.ai/artifact/RnV8QWYzVYDuiRG8X9cRqA): phase 1's remaining steps (1 small fixes, 2 learning rules to decide, 3 screen inventory, 4 one mockup round then build, 5 finish the list, 6 close phase 1 with the first live deploy and Raffitaffi moved), then phase 2 Italian, 3 Motivation, 4 Kazakh, 5 Groups and children, 6 Depth.
+
 ## 14 Dec 2026, afternoon: Rafael's test, and the plan to finish phase 1
 
 Rafael tested on staging and gave feedback (`docs/feedback.md`, 14 Dec). Agreed order ("fix all of phase 1"): (1) fixes — done 14 Dec:
@@ -14,7 +18,7 @@ session length (questions only, exactly the size), io sono after "Piacere mio,",
 Practice tab with the tier look and the tier card, the word card (word type, gender, plural, form details; also when a word in an exercise
 is tapped; needs those fields in the pack), the map as a network with forks starting in Milano; then build what he approves;
 (3) finish phase 1: Practice paths, first 5 minutes, measuring, example sentence on the introduction card, speech test on his phones.
-Flame colours and the bigger calendar stay in phase 4 (Rafael). The story "In piazza" is rewritten later (Rafael), with the content gaps
+Flame colours and the bigger calendar stay in phase 3, Motivation (Rafael; phases reordered 14 Dec: 3 Motivation, 4 Kazakh). The story "In piazza" is rewritten later (Rafael), with the content gaps
 (pictures, grammar cards, missing lemmas on some verb forms). Step 2 started 14 Dec: mockups on the canvas (rows "14 Dec · the end of a lesson": A summary, B on the path, C big moment, children; "14 Dec · tiers that look like treasure": badge looks A plain, B coins and gems (Claude's pick), C Altai peaks, the tier card, children's card, a word climbing in a session); badges: Rafael chose B (14 Dec); end of a lesson: A with a touch of C (14 Dec). Built 14 Dec: the badges (B) everywhere tierBadge is drawn, and the end of a lesson. Next: the tier card at the first Practice and the climb card in a session, then the Practice tab mockups. Open: a "(7)" on the end-of-lesson list Rafael couldn't place; looked for with
 the end-of-lesson redesign.
 

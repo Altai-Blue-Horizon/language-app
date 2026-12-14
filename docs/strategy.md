@@ -294,12 +294,12 @@ Each phase ends with a usable, tested app; nothing from a later phase is started
 | 0. Foundation | Base runs | Lexicommons stripped down, rulebook, backend jobs added to the abh-learn plugin | The stripped app runs at its own address on the ABH hosting; a test account logs in, learns and syncs between two devices |
 | 1. Core (MVP) | Learning works | Learn/Practice, the Learn map (network of units drawn from the course data, each unit with its own path: lessons, story, speaking, speed round, can-do check; zoom like a map app), test-out, three memories, tiers, session sizes, Practice paths, nickname/email login, offline, sounds and reactions, first-5-minutes flow, anonymous measuring | Everything listed is built and Rafael uses it daily while the next phases are built (Rafael, 14 Dec 2026: testers come later, before the release) |
 | 2. Italian | First real course (test language) | the rest of the A1 curriculum (units with their full paths) and optional units, the Knowledge mode with the first knowledge stops, editor and import, building forms, transform, find the mistake | A tester finishes A1 |
-| 3. Kazakh | Main language | Script course and switch, ending builder, letter row, audio, Ulgii variants, Kazakh A1 checked by the ABH team | First Kazakh learners from ABH |
-| 4. Motivation | Retention | Streak flames, quests, achievements, Me page, notifications, avatar, coins, concept budget | Testers return more often (measured) |
+| 3. Motivation | Retention | Streak flames, quests, achievements, Me page, notifications, avatar, coins, concept budget | Testers return more often (measured) |
+| 4. Kazakh | Main language | Script course and switch, ending builder, letter row, audio, Ulgii variants, Kazakh A1 checked by the ABH team | First Kazakh learners from ABH |
 | 5. Groups and children | Ulgii and classes | Groups, leaders, assignments, class lists, shared devices, children's mode, privacy check | A first class uses it |
 | 6. Depth | Rich app | Stories, dialogues, podcasts, reference, own lists, friends, leagues, culture, community recordings, English for Kazakh speakers | — |
 
-Italian comes first as the test language: problems in the core show up faster in a well-known language, before Kazakh content that needs native-speaker checks is built on top.
+Kazakh comes after Motivation (Rafael, 14 Dec 2026): the app is fixed and built first, so Kazakh lands on a finished product, still before the groups and children that need its content. Italian comes first as the test language: problems in the core show up faster in a well-known language, before Kazakh content that needs native-speaker checks is built on top.
 
 ## Open questions
 

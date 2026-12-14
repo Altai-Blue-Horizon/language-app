@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 14 Dec 2026 – Phases reordered: Motivation before Kazakh
+
+Rafael: fix and build the app first, then Kazakh. New order: 0 Foundation, 1 Core, 2 Italian, 3 Motivation, 4 Kazakh, 5 Groups and
+children, 6 Depth (strategy, Phases). Kazakh still comes before groups and children, whose classes in Ulgii need its content. The plan's
+detail is the Claude Doc "Blue Horizon app – the plan (14 Dec 2026)".
+
 ## 14 Dec 2026 – Tier badges as coins and gems; the end of a lesson in tiers
 
 Rafael chose badge look B and end-of-lesson A with a touch of C (canvas, rows of 14 Dec). The badge was one shape per tier coloured with the
