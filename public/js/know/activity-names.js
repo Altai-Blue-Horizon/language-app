@@ -27,6 +27,8 @@ const OWN = {
   speed: "Speed round",
   speaking: "A speaking task",
   "unit-test": "Unit test",
+  // The tier card, read once on the Practice tab (know/tier-card.js).
+  "tier-card": "Read about tiers",
   reader: "Reading",
 };
 

@@ -2,6 +2,18 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 14 Dec 2026 – Phase 1 step 1, small fixes: answer choices, the tier card, the climb card
+
+(1) Answer choices showed the pack's sentence marks and capitals (Buonasera,; Hi / Bye): study/word-tiles.js choiceText is the one rule for
+every word or phrase offered as a choice (Fill, Which word is it?, What does it mean?, Listening's meaning, the picture choices) and the
+English tiles: no edge marks (a phrase's ? stays), small letters unless the course writes the word with a capital inside a sentence (names,
+the polite Lei and Suo, Nonna Rosa) or English I; whole sentences (Which is right?) stay sentences. The pack's choices are left as written
+(cleaned in phase 2's content round). (2) The tier card (know/tier-card.js), once per account: seen is a row in the evidence
+("intro:tiers"), so it syncs; the ladder opens from it; a tap on any badge opening the ladder comes with the Practice and Me redesign; the
+children's version waits for children's mode (phase 5). (3) The climb card: session.js record notes the highest climb of a right answer
+(lesson-summary.js climbsAmong, the end of a lesson's rule too) and finishStep draws it in the answer, above Continue: first tried at the top
+of the screen (covered the question) and hung above the answer bar (covered the last choice), so it lives in the answer itself.
+
 ## 14 Dec 2026 – Phases reordered: Motivation before Kazakh
 
 Rafael: fix and build the app first, then Kazakh. New order: 0 Foundation, 1 Core, 2 Italian, 3 Motivation, 4 Kazakh, 5 Groups and

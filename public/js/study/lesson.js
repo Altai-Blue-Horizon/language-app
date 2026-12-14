@@ -5,8 +5,8 @@
 // Every other choice on the screen is something you know or something in this lesson, never anything further on, and
 // never a word on the not-a-choice list. Pure, so it runs in Node.
 
-import { extraTiles } from "./word-tiles.js";
-import { contentLanguage, WORDS } from "./content.js";
+import { extraTiles, itemNames } from "./word-tiles.js";
+import { contentLanguage, ITEMS, WORDS } from "./content.js";
 import { glossOfForm, isHeavy, isNotFirst, lemmasOf, oneEnglishEach, pairsWithItself, sentencesWith, shortMeaning, targetOf, thingEnglish } from "./new-words.js";
 import { taughtForm } from "./path.js";
 import { DEFAULT_SIZE, newItemsFor, questionsOf } from "./session-size.js";
@@ -95,7 +95,9 @@ export function englishTiles(natural) {
     .replace(/[.,!?;:…"“”]/g, "")
     .split(/\s+/)
     .filter(Boolean)
-    .map((word, i) => (i === 0 && !/^(I|I'm|I'd|I'll|I've)$/.test(word) ? word.toLocaleLowerCase() : word));
+    // A word that opens the line or follows a slash (hi / bye) goes small, unless it's I or the course writes it with a capital inside a
+    // sentence (a name: Marco; study/word-tiles.js), so no tile's capital says where it goes.
+    .map((word, i, all) => ((i === 0 || all[i - 1] === "/") && !/^(I|I'm|I'd|I'll|I've)$/.test(word) && !itemNames(ITEMS, "means").has(word.toLocaleLowerCase()) ? word.toLocaleLowerCase() : word));
 }
 
 // What's on offer for the wrong choices: this lesson's things (those to come too), then what you know, nearest first.

@@ -4,7 +4,8 @@
 // know), the streak (know/streak.js: forgiving, never a warning) and the days you studied this week. Then where to
 // keep going. Everything on it opens something.
 
-import { nextUnitCard, shelfCard } from "./practice-extras.js";
+import { nextUnitCard, shelfCard, tierCounts } from "./practice-extras.js";
+import { maybeTierCard } from "./tier-card.js";
 import * as ui from "../lx/ui.js";
 import { el } from "../lx/ui.js";
 import * as motion from "../lx/motion.js";
@@ -536,6 +537,8 @@ export function renderToday(page) {
     if (nodes.length !== keepList.children.length || nodes.some((node, i) => keepList.children[i] !== node)) keepList.replaceChildren(...nodes);
     shown = next;
     keepSection.hidden = !nodes.length;
+    // The tier card, once, as soon as a word has a tier (know/tier-card.js).
+    maybeTierCard(tierCounts(undefined, now()));
   };
   // The small movements play once, as the page first arrives; never on a redraw.
   if (motion.motionOn()) {

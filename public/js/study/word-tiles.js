@@ -61,3 +61,55 @@ export function withCapital(text) {
 
 export const EXTRA_TILES = { least: 3, most: 6 };
 export const extraTiles = (n) => Math.min(EXTRA_TILES.most, Math.max(EXTRA_TILES.least, Math.ceil(n / 2) + 1));
+
+// Answer choices (Rafael, 14 Dec 2026: "answer boxes with , or with capital letters"): a choice is a word or a phrase, never a sentence, so
+// it shows no edge marks (a comma or full stop the pack kept from its sentence; a phrase's own ? stays) and starts in small letters, like
+// the tiles, unless its capital means something: a word the course writes with a capital inside a sentence keeps it (names: Marco,
+// Milano; the polite Lei and Suo; Nonna Rosa), and English I; a word that only ever opens a sentence (Hi, Buonasera) goes small. Each part
+// of a choice with alternatives (hi / bye) the same.
+//   namesIn(texts)            the words written with a capital inside a sentence (a Set of bare words in small letters)
+//   choiceText(text, names, { english })   a choice as it's shown; english: I keeps its capital (in Italian I is an article: i ragazzi)
+
+const edgeMarks = /^[\s"“”«».,;:!]+|[\s"“”«».,;:!]+$/gu;
+const NAMES = new WeakMap();
+export function namesIn(texts) {
+  if (!Array.isArray(texts)) return new Set();
+  if (NAMES.has(texts)) return NAMES.get(texts);
+  const capital = new Set();
+  for (const text of texts) {
+    const words = String(text ?? "").split(/\s+/).filter(Boolean);
+    words.forEach((word, i) => {
+      const plain = word.replace(/^[^\p{L}]+|[^\p{L}'’]+$/gu, "");
+      if (!plain) return;
+      const opens = i === 0 || /[.!?:]["”»]?$/u.test(words[i - 1]);
+      if (!opens && plain !== plain.toLocaleLowerCase() && plain[0] === plain[0].toLocaleUpperCase()) capital.add(plain.toLocaleLowerCase());
+    });
+  }
+  NAMES.set(texts, capital);
+  return capital;
+}
+
+export function choiceText(text, names = new Set(), { english = false } = {}) {
+  return String(text ?? "")
+    .split(/\s+\/\s+/)
+    .map((part) => {
+      const shown = part.replace(edgeMarks, "");
+      const first = shown.split(/\s+/)[0] ?? "";
+      const plain = first.replace(/^[^\p{L}]+|[^\p{L}'’]+$/gu, "");
+      if ((english && /^I(?:['’]|$)/u.test(plain)) || names.has(plain.toLocaleLowerCase())) return shown;
+      const at = shown.search(/\p{L}/u);
+      return at < 0 ? shown : shown.slice(0, at) + shown.charAt(at).toLocaleLowerCase() + shown.slice(at + 1);
+    })
+    .join(" / ");
+}
+
+// The names of a course's sentences (its own language: field "text", read from their words) or of their English ("means"), worked out
+// once per sentence list.
+const ITEM_NAMES = new WeakMap();
+export function itemNames(items, field) {
+  if (!Array.isArray(items)) return new Set();
+  if (!ITEM_NAMES.has(items)) ITEM_NAMES.set(items, {});
+  const kept = ITEM_NAMES.get(items);
+  kept[field] ??= namesIn(items.map((item) => (field === "means" ? item?.means : (item?.words ?? []).map(([text]) => text).join(" "))));
+  return kept[field];
+}

@@ -256,3 +256,43 @@
   .lx-end-actions > [data-part="button"], .lx-end-pair > [data-part="button"] { flex: none; height: auto; min-height: var(--control-44); }
   .lx-end-pair { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-2); }
 }
+
+/* ---------- the tier card and the ladder (know/tier-card.js; canvas "First Practice · the tier card", Rafael 14 Dec 2026) ---------- */
+@layer lx.page {
+  .lx-tiercard, .lx-ladder { display: flex; flex-direction: column; gap: var(--space-3); padding: var(--space-2) var(--space-4) var(--space-4); }
+  .lx-tiercard h2, .lx-ladder h2 { margin: 0; font-family: var(--type-head); font-size: 26px; line-height: 32px; color: var(--go); }
+  .lx-tiercard p, .lx-ladder-lead { margin: 0; font-size: 15px; line-height: 22px; color: var(--ink-2); }
+  /* The badges climbing a slope, Bronze at its foot today, Diamond at its top in a year: drawn, never pressed. */
+  .lx-tiercard-climb { position: relative; height: 180px; border-radius: var(--radius-12); background: var(--m-right-bg, color-mix(in oklab, var(--go) 14%, var(--canvas))); overflow: hidden; }
+  .lx-tiercard-climb > span[data-step] { position: absolute; width: 34px; height: 34px; }
+  .lx-tiercard-climb > span[data-step="1"] { left: 4%; bottom: 10px; }
+  .lx-tiercard-climb > span[data-step="2"] { left: 16%; bottom: 28px; }
+  .lx-tiercard-climb > span[data-step="3"] { left: 28%; bottom: 44px; }
+  .lx-tiercard-climb > span[data-step="4"] { left: 40%; bottom: 62px; }
+  .lx-tiercard-climb > span[data-step="5"] { left: 52%; bottom: 82px; }
+  .lx-tiercard-climb > span[data-step="6"] { left: 64%; bottom: 102px; }
+  .lx-tiercard-climb > span[data-step="7"] { left: 76%; bottom: 122px; }
+  .lx-tiercard-climb > span[data-step="8"] { left: 86%; bottom: 140px; }
+  .lx-tiercard-today, .lx-tiercard-year { position: absolute; font-size: 12px; font-weight: 700; color: var(--go); }
+  .lx-tiercard-today { left: 12px; top: 10px; }
+  .lx-tiercard-year { right: 64px; top: 10px; }
+  .lx-tiercard-rules { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--space-2); }
+  .lx-tiercard-rules li { display: flex; align-items: center; gap: var(--space-3); font-size: 15px; line-height: 21px; color: var(--ink-1); }
+  .lx-tiercard-icon { flex: none; width: 36px; height: 36px; border-radius: var(--radius-8); display: flex; align-items: center; justify-content: center; background: var(--fill); color: var(--go); }
+  .lx-ladder ol { list-style: none; margin: 0; padding: 0; }
+  .lx-ladder-row { display: flex; align-items: center; gap: var(--space-3); padding: 8px 0; border-bottom: 1px solid var(--hair); }
+  .lx-ladder-row:last-child { border-bottom: 0; }
+  .lx-ladder-text { display: flex; flex-direction: column; flex: 1; }
+  .lx-ladder-text strong { font-size: 17px; color: var(--ink-1); }
+  .lx-ladder-text span, .lx-ladder-count { font-size: 13px; color: var(--ink-3); }
+}
+
+/* ---------- a word climbs, in a session (session.js showClimb; canvas "In a session · a word climbs", Rafael 14 Dec 2026) ---------- */
+@layer lx.page {
+  .lx-climb-card { display: flex; flex-direction: row; align-items: center; gap: var(--space-3); margin: var(--space-2) 0; padding: var(--space-2) var(--space-3); border: 1px solid var(--edge); border-radius: var(--radius-12); background: var(--canvas); text-align: start; }
+  .lx-climb-card .lx-end-climb { display: inline-flex; align-items: center; gap: 4px; flex: none; }
+  .lx-climb-card .lx-end-climb > .lx-icon { width: 14px; height: 14px; color: var(--ink-3); }
+  .lx-climb-text { display: flex; flex-direction: column; gap: 2px; }
+  .lx-climb-text strong { font-size: 16px; color: var(--ink-1); }
+  .lx-climb-text span { font-size: 13px; color: var(--ink-3); }
+}

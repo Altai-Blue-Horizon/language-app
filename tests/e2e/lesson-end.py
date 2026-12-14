@@ -36,14 +36,40 @@ if os.environ.get("PLANT"):
 summary = os.path.join(site, "js/study/lesson-summary.js")
 text = open(summary).read()
 text = text.replace("  return { met: met.length,", "  if (globalThis.localStorage?.getItem('e2e.climb') && met.length) climbed.push({ unit: met[0], from: 1, to: 2 });\n  return { met: met.length,")
+text += "\nconst realClimbs = climbsAmong;\n"
+text = text.replace("export function climbsAmong(units, before, after) {", "export function climbsAmong(units, before, after) {\n  if (globalThis.localStorage?.getItem('e2e.climbstep') && units.length) return [{ unit: units[0], from: 1, to: 2 }];")
 open(summary, "w").write(text)
+# This copy only: on request, every answer's units count (a learner pressing at random is never right), so a climb can be drawn.
+session = os.path.join(site, "js/study/session.js")
+text = open(session).read()
+text = text.replace('kept.filter((row) => row.outcome === "right" && /^[wc]:/', "kept.filter((row) => (globalThis.localStorage?.getItem('e2e.climbstep') || row.outcome === \"right\") && /^[wc]:/")
+open(session, "w").write(text)
 subprocess.run(["node", os.path.join(ROOT, "scripts/build-library.mjs"), os.path.join(site, "library")], check=True, stdout=subprocess.DEVNULL)
 server = subprocess.Popen([sys.executable, "-m", "http.server", str(PORT), "-d", site], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 time.sleep(1)
 
-def play_to_end(page, most=80):
+# Answer choices and tiles (Rafael, 14 Dec 2026): never an edge comma or full stop, never a capital that only opens a sentence. A word
+# keeps its capital when the course writes it with one inside a sentence (study/word-tiles.js namesIn).
+def capitals_inside(texts):
+    kept = set()
+    for text in texts:
+        words = text.split()
+        for i, word in enumerate(words):
+            plain = re.sub(r"^[^\w]+|[^\w'’]+$", "", word)
+            opens = i == 0 or re.search(r"[.!?:][\"”»]?$", words[i - 1])
+            if plain and not opens and plain != plain.lower() and plain[0].isupper():
+                kept.add(plain.lower())
+    return kept
+KEEP = capitals_inside([i["text"] for i in pack["items"]]) | capitals_inside([i["means"] for i in pack["items"]]) | {"i", "i'm", "i'd", "i'll", "i've"}
+shown_choices = []
+def note_choices(page):
+    for text in page.eval_on_selector_all("[data-part='activity'] [data-part='choice'], [data-part='activity'] [data-part='tile'], [data-part='activity'] [data-part='picture-choice-label']", "els => els.map(e => e.innerText.trim()).filter(Boolean)"):
+        shown_choices.append(text)
+
+def play_to_end(page, most=160):
     """Plays the open session to its end as a learner would, without knowing the answers."""
     for _ in range(most):
+        note_choices(page)
         if page.locator("[data-part='session-summary']").count():
             return True
         bar = page.locator("[data-part='answer-bar']")
@@ -108,6 +134,39 @@ try:
         asked = re.match(r"(\d+) questions", stats)
         total = re.search(r"/(\d+)", count)
         check(asked is not None and total is not None and asked.group(1) == total.group(1), f"the stats' questions are the counter's ({stats}; counter {count})")
+        # Whole sentences (Which is right?'s choices) are written as sentences: a capital and their end mark.
+        words_only = [t for t in shown_choices if not (" " in t and re.search(r"[.!?]$", t))]
+        bad = sorted({t for t in words_only if re.search(r"^[.,;:!]|[.,;:!]$", t) or (t[:1].isupper() and re.sub(r"[^\w'’]+$", "", t.split()[0]).lower() not in KEEP)})
+        check(len(words_only) > 20 and not bad, f"answer choices and tiles: no edge marks, no capital that only opens a sentence ({len(words_only)} seen; {bad[:6]})")
+        # The climb card in a session (this copy reports a climb on the first answer when asked).
+        page.evaluate("localStorage.removeItem('e2e.climb'); localStorage.setItem('e2e.climbstep', '1')")
+        page.get_by_role("button", name="Back to the map").click()
+        page.wait_for_timeout(1500)
+        page.evaluate(f"location.hash = '#study/session/lesson/' + encodeURIComponent('it-a1/{first['id']}') + '?from=learn&climb=1'")
+        page.wait_for_timeout(2500)
+        card_seen = False
+        for _ in range(12):
+            got = page.get_by_role("button", name=re.compile(r"^Got it$"))
+            dont = page.get_by_role("button", name=re.compile(r"I don.t know"))
+            if got.count() and got.first.is_visible():
+                got.first.click(); page.wait_for_timeout(300); continue
+            if dont.count() and dont.first.is_visible():
+                dont.first.click(); page.wait_for_timeout(500)
+            else:
+                page.keyboard.press("1"); page.wait_for_timeout(500)
+            if page.locator(".lx-climb-card").count():
+                card_seen = True
+                break
+            page.keyboard.press("Enter"); page.wait_for_timeout(300)
+        page.screenshot(path="/tmp/lesson-end-climbcard.png")
+        text = page.locator(".lx-climb-card").inner_text() if card_seen else ""
+        check(card_seen and "climbed to Silver" in text and "1–3 days" in text and page.locator(".lx-climb-card .lx-tier-badge").count() == 2, f"an answer that lifts a word shows the climb card ({text!r})")
+        cont = page.locator("[data-part='answer-bar']").get_by_role("button", name=re.compile(r"^Continue$"))
+        if cont.count():
+            cont.first.click()
+        page.wait_for_timeout(400)
+        check(page.locator(".lx-climb-card").count() == 0, "the card goes with the next step")
+        page.evaluate("localStorage.removeItem('e2e.climbstep')")
         check(not errors, f"no errors on the page ({errors[:2]})")
         browser.close()
 finally:

@@ -14,10 +14,13 @@ import { CHUNKS, ITEMS, READINGS, aboutOf, conceptsOf, contentLanguage, describe
 import { learningFrom, learningFromName, learningLocale, learningName } from "./learning.js";
 import { LANGUAGES, withArticle } from "../lang/index.js";
 import { isQuestion, questionCount, questionNumber, withRetry } from "./session-count.js";
-import { extraTiles, firstLower, literalFirstLower, withCapital } from "./word-tiles.js";
+import { choiceText, extraTiles, firstLower, itemNames, literalFirstLower, withCapital } from "./word-tiles.js";
+// An answer choice as shown: no edge marks, small letters unless its capital means something (study/word-tiles.js).
+const shownChoice = (text, field) => choiceText(text, itemNames(ITEMS, field), { english: field === "means" });
 import { allEvidence, conceptState, meaningOf, readingHides, record as recordEvidence, studiedUnits, TESTS, unitState } from "./progress.js";
-import { lessonSummary } from "./lesson-summary.js";
+import { climbsAmong, lessonSummary } from "./lesson-summary.js";
 import { tierBadge, tierName } from "../lx/tier-badge.js";
+import { TIER_SPANS } from "../know/tier-card.js";
 import { allWrong, orderOutcome, patternOutcomes, slipBetween, slipOfResult, typedRight, wordOutcomes } from "./attribute.js";
 import { conceptKind } from "../lang/form-concepts.js";
 import { formNow, formsReady, notesNow, notesReady } from "./notes.js";
@@ -339,7 +342,34 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
   // Find your level (study/placement.js) is a session of its own kind: its questions come one at a time as it finds where you are.
   const plan = mode === "placement" ? placementPlan(arg) : planSession(mode, arg);
   // What's kept of an answer: in a placement, only what was right (a word you were never taught isn't a memory that failed); else all of it.
-  const record = (rows) => recordEvidence(plan.placement ? rows.filter((row) => row.outcome === "right") : rows);
+  // Every answer goes in the evidence here. A right one that lifts a word or phrase you knew to a higher tier says so on a small card in
+  // the answer (canvas "In a session · a word climbs", Rafael 14 Dec 2026): the highest climb, noted here and drawn by finishStep with the
+  // answer, so it covers nothing and goes with it.
+  const record = (rows) => {
+    const kept = plan.placement ? rows.filter((row) => row.outcome === "right") : rows;
+    const lang = contentLanguage();
+    const units = [...new Set(kept.filter((row) => row.outcome === "right" && /^[wc]:/.test(row.concept)).map((row) => row.concept))];
+    const before = new Map(units.map((unit) => [unit, unitState(unit, { lang })]));
+    recordEvidence(kept);
+    const [climb] = plan.placement ? [] : climbsAmong(units, (unit) => before.get(unit), (unit) => unitState(unit, { lang }));
+    if (climb) pendingClimb = climb;
+  };
+  let pendingClimb = null;
+  function climbCard({ unit, from, to }) {
+    const info = describe(unit);
+    const shown = info.kind === "word" ? shownName(unit) : info.name;
+    const text = typeof shown === "string" ? shown : shown.text;
+    const now = tierBadge(to, { size: 44 });
+    const card = el(
+      "div",
+      { class: "lx-climb-card", role: "status" },
+      el("span", { class: "lx-end-climb" }, tierBadge(from, { size: 30 }), icon("chevron"), now),
+      el("span", { class: "lx-climb-text" }, el("strong", {}, t("study.climb.title", { word: text, tier: tierName(to) })), el("span", {}, t("study.climb.span", { span: TIER_SPANS[to]() }))),
+    );
+    // The new badge shines once the answer is up (motion.js: drawn over it, a tap ends it).
+    requestAnimationFrame(() => motion.decorate(now, [{ transform: "scale(1)" }, { transform: "scale(1.25)", offset: 0.45 }, { transform: "scale(1)" }], { duration: 640, delay: 150 }));
+    return card;
+  }
   // The session's drawings, got ready as it starts, so a picture question draws at once. Any that can't be had: that question's in words.
   const drawingsReady = new Set();
   const getDrawings = (ids) =>
@@ -973,7 +1003,9 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
     const englishLine = extras.find((part) => part?.classList?.contains("lx-answer-english")) ?? null;
     const parts = spoken && why ? { feedback: fb, why, more: null, holder: el("div", { class: "lx-answer-why" }), after: englishLine ?? spoken, keep: current.answersInEnglish && englishLine ? [spoken, englishLine] : [spoken] } : null;
     current.answerParts = parts;
-    setBar(feedbackMeaning, learnMore ? el("div", { class: "lx-answer-head" }, fb, learnMore) : fb, ...extras, el("div", { class: "lx-answer-actions" }, next));
+    const climbed = pendingClimb ? climbCard(pendingClimb) : null;
+    pendingClimb = null;
+    setBar(feedbackMeaning, learnMore ? el("div", { class: "lx-answer-head" }, fb, learnMore) : fb, ...extras, climbed, el("div", { class: "lx-answer-actions" }, next));
     // It hangs off the sentence: its first word's edge.
     const firstWord = spoken?.querySelector('[data-part="spoken-word"]');
     if (wayIn && firstWord) wayIn.style.setProperty("--hang", `${Math.max(0, firstWord.getBoundingClientRect().left - spoken.getBoundingClientRect().left)}px`);
@@ -1182,7 +1214,7 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
       const data = cardItem(item, { target: lemma });
       question = ui.targetLine(data.words, { lang: contentLanguage(), onWord: (word, node) => { if (word.state !== "target" || current.answered) showMeaning(node); } });
       const { options, correct } = meaningChoices(lemma, item, { known: knownNow }) ?? meaningChoices(lemma, item);
-      game = ui.choiceList(options, correct, { onAnswer: answered, lang: learningFrom() });
+      game = ui.choiceList(options.map((option) => shownChoice(option, "means")), correct, { onAnswer: answered, lang: learningFrom() });
       answerOf = ({ picked }) => options[picked];
       record = (right) => ({ activity: "meaning", patterns: "met", words: { [lemma]: right ? "right" : "wrong" } });
       english = null;
@@ -1270,9 +1302,10 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
       const gapWord = item.words[item.gap.index][1];
       const known = Boolean(gapWord) && readingHides(`w:${gapWord}`);
       const offered = step.options ?? fillChoices(item, { known: knownNow }) ?? item.gap.options;
-      const choices = offered.map((option) => (typeof option === "string" ? bareOf(option) : { ...option, text: bareOf(option.text), hidden: known }));
-      game = ui.fillSentence(before, after, shuffled(choices, item.id), bareOf(words[item.gap.index]), { head, onAnswer: (report) => (sayTapped(report.picked, { answers: true }), answered(report)) });
-      answerOf = ({ picked }) => answerText(words.map((word, i) => (i === item.gap.index ? head + picked + tail : word)), item.punct);
+      const asChoice = (text) => shownChoice(bareOf(text), "text");
+      const choices = offered.map((option) => (typeof option === "string" ? asChoice(option) : { ...option, text: asChoice(option.text), hidden: known }));
+      game = ui.fillSentence(before, after, shuffled(choices, item.id), asChoice(words[item.gap.index]), { head, onAnswer: (report) => (sayTapped(report.picked, { answers: true }), answered(report)) });
+      answerOf = ({ picked }) => withCapital(answerText(words.map((word, i) => (i === item.gap.index ? head + picked + tail : word)), item.punct));
       record = (correct, _, report) => ({ activity: "fill", patterns: correct ? "right" : "wrong", words: gapWord ? { [gapWord]: correct ? "right" : "wrong" } : {}, slip: correct || !report ? null : { kind: "form", at: [item.gap.index] } });
       current.pick = (n) => game.lxPick(n);
       wordsShown = offered.map(optionText).map(bareOf);
@@ -1507,7 +1540,7 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
     // A picture reacts to the answer (reactions.js): decoration on a game that's already answered.
     const pictureIds = step.options.map((option) => (pictured ? (option.picture ?? null) : null));
     prepareReactions(pictureIds);
-    const game = ui.pictureChoices(step.options.map((option) => ({ label: option.label, picture: pictured && option.picture ? heldPicture(option.picture) : null })), step.correct, {
+    const game = ui.pictureChoices(step.options.map((option) => ({ label: shownChoice(option.label, "means"), picture: pictured && option.picture ? heldPicture(option.picture) : null })), step.correct, {
       onAnswer: ({ correct, picked }) => {
         if (current.answered) return;
         record([{ concept: step.unit, outcome: correct ? "right" : "wrong", activity: "see", ...TESTS.see, ...(correct ? {} : { said: step.options[picked].label.slice(0, 300) }) }]);
@@ -1544,7 +1577,7 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
       const reading = readingOfForm(text);
       return reading ? { text, reading } : text;
     };
-    const game = ui.choiceList(step.options.map(withReading), step.correct, {
+    const game = ui.choiceList(step.options.map((option) => withReading(shownChoice(option, "text"))), step.correct, {
       lang: contentLanguage(),
       onAnswer: ({ correct, picked }) => {
         if (current.answered) return;
@@ -2396,6 +2429,7 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
   }
 
   function renderStep() {
+    pendingClimb = null;
     const step = plan.steps[index];
     current?.stopListening?.();
     current = { answered: false };

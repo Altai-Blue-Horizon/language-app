@@ -8,14 +8,21 @@
 //     before, after   unit → its state at the session's start and now
 //   met / total     the lesson's own things met so far, of all of them; metToday: met for the first time in this session; left: still to meet
 //   newToday        those met first today, with the tier they have now (Bronze, or Not started when only shown on a card)
-//   climbed         things known before (the lesson's or any other) whose tier rose in this session, highest first
+//   climbed         things known before (the lesson's or any other) whose tier rose in this session, highest first (climbsAmong)
+//
+//   climbsAmong(units, before, after) → [{ unit, from, to }]: the units known before whose tier rose, highest first, each once; the end of a
+//   lesson and the climb card in a session (session.js) use the same rule
 
 export function lessonSummary({ own = [], touched = [], before, after }) {
   const met = own.filter((unit) => !after(unit).isNew);
   const newToday = met.filter((unit) => before(unit).isNew).map((unit) => ({ unit, tier: after(unit).tier }));
-  const climbed = [...new Set(touched)]
+  const climbed = climbsAmong(touched, before, after);
+  return { met: met.length, total: own.length, metToday: newToday.length, left: own.length - met.length, newToday, climbed };
+}
+
+export function climbsAmong(units, before, after) {
+  return [...new Set(units)]
     .filter((unit) => !before(unit).isNew && after(unit).tier > before(unit).tier)
     .map((unit) => ({ unit, from: before(unit).tier, to: after(unit).tier }))
     .sort((a, b) => b.to - a.to || b.to - b.from - (a.to - a.from));
-  return { met: met.length, total: own.length, metToday: newToday.length, left: own.length - met.length, newToday, climbed };
 }

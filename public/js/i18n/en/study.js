@@ -150,5 +150,7 @@ export default {
   "study.end.nextLesson": ["Next lesson", "The end of a lesson: the button that starts the next lesson, once this one is met in full. Two words."],
   "study.end.practice": ["Practice", "The end of a lesson: the button that starts Practice. One word."],
   "study.end.map": ["Back to the map", "The end of a lesson: the button back to the Learn map. Short."],
+  "study.climb.title": ["{word} climbed to {tier}", "In a session, under a right answer: a word or phrase rose a tier. {word}: it, as written in the language learned; {tier}: the tier's name (Silver…)."],
+  "study.climb.span": ["You'd remember it for {span} now.", "Under the climb's line. {span}: the tier's time span, as the ladder says it (1–3 days)."],
   "study.learn.cardWords": ["Words in it", "The drawer about a deck's card: a heading over the words in it that the app's packs know, each with its meaning. Short."],
 };

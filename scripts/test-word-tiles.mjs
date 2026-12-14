@@ -3,11 +3,15 @@
 //   node scripts/test-word-tiles.mjs   (exit 0 = pass)
 //   PLANT=names  lowers every first word, names too (must fail)
 //   PLANT=keep   keeps every capital (must fail)
+//   PLANT=marks  answer choices keep their edge marks (must fail)
+// Answer choices (choiceText): no edge marks, small letters unless the course writes the word with a capital inside a sentence (Marco, the
+// polite Lei) or it's English I; on every gap choice and every English meaning of the course.
 import { readFileSync } from "node:fs";
 import * as tc from "../public/js/study/word-tiles.js";
 
 const plant = process.env.PLANT;
 const lower = (text) => text.charAt(0).toLocaleLowerCase() + text.slice(1);
+const choiceText = plant === "marks" ? (text) => text : tc.choiceText;
 const firstLower = plant === "names" ? (item) => item.words.map(([text], i) => (i ? text : lower(text))) : plant === "keep" ? (item) => item.words.map(([text]) => text) : tc.firstLower;
 
 let failed = 0;
@@ -39,6 +43,15 @@ check("word-for-word English: the first word small (pleasure), I and names kept"
 check("a built sentence is shown with its capital", tc.withCapital("piacere mio, sono Marco.") === "Piacere mio, sono Marco." && tc.withCapital("¿qué tal?") === "¿Qué tal?");
 
 check("extra words: 3 for short answers, half again plus one, at most 6", tc.extraTiles(1) === 3 && tc.extraTiles(4) === 3 && tc.extraTiles(6) === 4 && tc.extraTiles(9) === 6 && tc.extraTiles(20) === 6);
+
+const itNames = tc.itemNames(pack.items, "text");
+const enNames = tc.itemNames(pack.items, "means");
+check("choices: Buonasera, becomes buonasera; Marco and the polite Lei keep their capital", choiceText("Buonasera,", itNames) === "buonasera" && choiceText("Marco", itNames) === "Marco" && choiceText("Lei", itNames) === "Lei", [choiceText("Buonasera,", itNames), choiceText("Lei", itNames)].join(" "));
+check("English choices: Hi / Bye becomes hi / bye, I am stays; Italian I (the article) goes small", choiceText("Hi / Bye", enNames, { english: true }) === "hi / bye" && choiceText("I am", enNames, { english: true }) === "I am" && choiceText("I", itNames) === "i" && choiceText("come stai?", itNames) === "come stai?");
+const marked = pack.items.flatMap((item) => item.gap?.options ?? []).map((option) => choiceText(typeof option === "string" ? option : option.text, itNames)).filter((text) => /^[.,;:!]|[.,;:!]$/.test(text));
+check("no gap choice of the course shows an edge mark", !marked.length, marked.slice(0, 5).join(" | "));
+const opening = pack.items.flatMap((item) => item.gap?.options ?? []).map((option) => choiceText(typeof option === "string" ? option : option.text, itNames)).filter((text) => /^\p{Lu}/u.test(text) && !itNames.has(text.split(/\s+/)[0].replace(/[^\p{L}'’]+$/u, "").toLocaleLowerCase()));
+check("no gap choice keeps a capital that only opens a sentence", !opening.length, opening.slice(0, 5).join(" | "));
 
 console.log(failed ? `${failed} failed` : "all passed");
 process.exit(failed ? 1 : 0);
