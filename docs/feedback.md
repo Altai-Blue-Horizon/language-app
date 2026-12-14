@@ -4,6 +4,12 @@ Rafael's feedback from testing, newest first. Each entry: date, what was noticed
 
 | Date | What Rafael noticed | Status |
 | --- | --- | --- |
+| 14 Dec 2026 (afternoon) | The new end with badges shows only after a Learn session; Practice still ends the old way | Known: Practice's end is redone with the Practice tab (mockups next) |
+| 14 Dec 2026 (afternoon) | Question: can a word be ground to Diamond in a day, or is time the gatekeeper? | Answered: time is, for the top (on time, Diamond on about day 220 at the earliest); but 20 right answers in one day reach Platinum (1–3 weeks), which is too generous: rule question for Rafael (same-day answers capped?) |
+| 14 Dec 2026 (afternoon) | Answer boxes still with commas and capitals; some words start with a capital, others not (buonasera, buongiorno) | Cause found: the pack's gap choices are written as in the sentence (182 with a comma, 899 with a capital). Planned: one rule for every choice and word shown alone (small letters unless a name, no marks), like the tiles |
+| 14 Dec 2026 (afternoon) | The path view is ugly: every locked unit repeats "Opens when the units before it are done, or take its unit test" | Planned: path view redone with the map's network (batch 3), mockup first |
+| 14 Dec 2026 (afternoon) | "More ways to study" opens an old screen, a relic from Lexicommons | Planned: decide with Rafael what stays of Lexicommons' Study page (park it?) |
+| 14 Dec 2026 (afternoon) | Me and Practice both show some statistics, neither serves the purpose well ("a bit AI slop") | Planned: Practice and Me mockups together: one clear place for statistics |
 | 14 Dec 2026 | End of a lesson: a list of words with numbers like 8/11 and (7), unclear what they mean | Explained: 8/11 = right out of times asked this session per word; the bars beside it are Lexicommons' old 4-level strength, not our tiers. Rafael chose A with a touch of C (14 Dec): words met and climbed with their badges, the lesson's progress, "Bravo!" and a short shine. Built 14 Dec, on staging |
 | 14 Dec 2026 | Story "In piazza" a bit strange and unclear; its questions can be answered without understanding Italian | Planned: rewrite the story and make its questions need the Italian (content review checklist gets that rule) |
 | 14 Dec 2026 | The Practice tab isn't nice to look at | Planned: Practice redesign, mockup first |
