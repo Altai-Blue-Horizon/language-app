@@ -13,7 +13,7 @@ w білдіру | to express | to express, to let know: пікір білдір
 p meninoyymsha | менің ойымша | in my opinion | a little fuller than меніңше
 s Менің ойымша, бұл кітап тым ұзақ. | In my opinion this book is too long.
 s Бұл дұрыс шешім деп ойлаймын. | I think it’s the right decision. | w=Бұл дұрыс шешім дегенмен ойлаймын.; Бұл дұрыс шешім деп ойлаймыз мен.
-s Мен мұны маңызды деп есептеймін. | I consider this important.
+s Мен мұны маңызды деп есептеймін. | I consider this important. | l=I/this/important/saying/I consider
 s Менің ойымша, ол келмейді. | In my opinion he won’t come.
 s Ақшаны тағы бір рет есептейік. | Let’s count the money once more.
 s Шынында, мен оны бұрын көрмегенмін. | In fact, I’d never seen him before.
@@ -148,7 +148,7 @@ w дөрекі | rude | rude, rough
 w құрметтеу | to respect | to respect, from құрмет
 w сын | criticism | criticism
 w дереу | at once | at once, immediately
-s Бүгін желіде қызу талқылау болды. | There was a lively discussion on the net today.
+s Бүгін желіде қызу талқылау болды. | There was a lively discussion on the net today. | l=today/on the net/lively/discussion/was
 s Мен бұл желіні пайдаланбаймын. | I don’t use this network.
 s Мәселені бірге талқылайық. | Let’s discuss the problem together.
 s Бұл тақырып бәріне жақын. | This topic is close to everyone.

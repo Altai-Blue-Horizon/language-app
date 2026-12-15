@@ -142,7 +142,7 @@ w қарапайым | simple | simple, modest
 w мүмкіндігінше | as far as possible | as far as possible, from мүмкіндік
 s Апам маған ақыл айтты. | My apa gave me some good advice.
 s Үлкендердің ақылын тыңда. | Listen to the advice of your elders.
-s Салауатты өмір ерте тұрудан басталады. | A healthy life begins with getting up early.
+s Салауатты өмір ерте тұрудан басталады. | A healthy life begins with getting up early. | l=healthy/life/early/from getting up/begins
 s Салауатты тамақ қымбат болуы міндетті емес. | Healthy food doesn’t have to be expensive.
 s Әдет бір айда қалыптасады. | A habit takes shape in a month.
 s Мінез бала кезде қалыптасады. | Character is formed in childhood.
@@ -152,7 +152,7 @@ s Бәрін бірден өзгерту қиын. | It’s hard to change every
 s Мен бірден келістім. | I agreed at once.
 s Еркің күшті екен! | What a strong will you have!
 s Өз еркіммен келдім. | I came of my own free will.
-s Басында қиналдым, қазір оңай. | At first I found it hard, now it’s easy.
+s Басында қиналдым, қазір оңай. | At first I found it hard, now it’s easy. | l=at first/I found it hard/now/easy
 s Қиналсаң, маған айт. | If you find it hard, tell me.
 s Мейлі, ертең бастайсың. | All right, you’ll start tomorrow.
 s Мейлі, уайымдама. | Never mind, don’t worry.

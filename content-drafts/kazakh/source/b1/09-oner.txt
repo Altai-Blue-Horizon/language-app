@@ -61,7 +61,7 @@ s Тауға шықсам, шабыт келеді. | When I go up into the moun
 s Шабытсыз өлең шықпайды. | A poem doesn’t come out without inspiration.
 s Сахнаға шыққанда, қобалжыдым. | When I went on stage I was nervous.
 s Сахнада екі домбыра тұр. | There are two dombyras on the stage.
-s Осы жерін баяулатып ойна. | Play this part more slowly.
+s Осы жерін баяулатып ойна. | Play this part more slowly. | l=this/its place/slowing down/play
 s Жүрісіңді баяулатпа, кешігеміз! | Don’t slow down, we’ll be late!
 == film-turaly | Фильм не туралы? | free | -
 c kk-b1.they-say | What you learned, not saw yourself: -ыпты, -іпті, -пты: Ол қалаға келіпті, he came to the city, it turns out. It’s how people retell films and tales.

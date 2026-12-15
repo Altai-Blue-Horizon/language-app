@@ -24,7 +24,7 @@ s Киіз үйді бір сағатта құруға болады. | A yurt ca
 s Олар өзеннің бойына ауыл құрды. | They founded a village along the river.
 s Киізді баумен байлайды. | The felt is tied with straps.
 s Аяқ киімнің бауы үзіліп кетті. | My shoelace broke.
-s Қабырғада әдемі кілем тұр. | There’s a beautiful carpet on the wall.
+s Қабырғада әдемі кілем бар. | There’s a beautiful carpet on the wall.
 s Көшпенділер үйін түйемен тасыған. | The nomads carried their homes on camels.
 s Біздің ата-бабамыз көшпенді болған. | Our ancestors were nomads.
 s Жел қатты соқса да, киіз үй берік тұрады. | Even in a strong wind the yurt stands firm.
@@ -157,8 +157,8 @@ s Тері алдымен кептіріледі. | The hide is dried first.
 s Теріден киім тігеді. | Clothes are sewn from hides.
 s Әжем маған шұлық тоқыды. | My grandmother knitted me socks.
 s Кілем тоқу екі айға созылды. | Weaving the carpet took two months.
-s Атамның қамшысы қабырғада тұр. | My grandfather’s whip is on the wall.
-s Бұл қамшы — атамнан қалған мұра. | This whip was left to me by my grandfather.
+s Атамның қамшысы қабырғада. | My grandfather’s whip is on the wall.
+s Бұл қамшы — атамнан қалған{қалу} мұра. | This whip was left to me by my grandfather.
 s Көрме жексенбіге дейін ашық. | The exhibition is open until Sunday.
 s Көрмеде киіз үйлер де бар. | There are yurts at the exhibition too.
 s Әнші халықтың мұрасын жинады. | The singer collected the people’s heritage.

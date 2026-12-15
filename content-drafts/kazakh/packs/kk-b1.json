@@ -140,7 +140,7 @@
   "ұсыныс": "offer, suggestion",
   "сәйкес": "suitable, according to",
   "байланысу": "to get in touch",
-  "дайындалу": "to prepare oneself",
+  "дайындалу": "to get ready",
   "қызықтыру": "to interest",
   "шынайы": "sincere",
   "мақұлдау": "to approve",
@@ -1804,7 +1804,7 @@
    "punct": ".",
    "literal": [
     [
-     "its great-grandchilds"
+     "its great-grandchildren"
     ],
     [
      "always"
@@ -2487,7 +2487,7 @@
      "at village"
     ],
     [
-     "stands"
+     "lives"
     ]
    ],
    "english": null,
@@ -2917,7 +2917,7 @@
     ],
     [
      "оларға",
-     "ол"
+     "олар"
     ],
     [
      "ұнады",
@@ -2933,7 +2933,7 @@
      "settlement"
     ],
     [
-     "to him/her"
+     "to them"
     ],
     [
      "pleased"
@@ -2943,7 +2943,7 @@
    "moved": [],
    "wrong": [
     "Жаңа коныс оларға ұнады.",
-    "Жаңа қоныс олерге ұнады."
+    "Жаңа қоныс оларге ұнады."
    ],
    "gap": {
     "index": 1,
@@ -3634,7 +3634,7 @@
      "he/she"
     ],
     [
-     "own"
+     "native"
     ],
     [
      "its region"
@@ -3880,10 +3880,10 @@
      "one"
     ],
     [
-     "at land"
+     "at place"
     ],
     [
-     "stays for good"
+     "not staying for good"
     ],
     [
      "many"
@@ -3963,7 +3963,7 @@
      "its people"
     ],
     [
-     "stand"
+     "live"
     ]
    ],
    "english": null,
@@ -4294,7 +4294,7 @@
      "still"
     ],
     [
-     "got married"
+     "not got married"
     ],
     [
      "was"
@@ -4659,7 +4659,7 @@
    "punct": ".",
    "literal": [
     [
-     "old mans"
+     "old men"
     ],
     [
      "many"
@@ -5548,7 +5548,7 @@
      "at far"
     ],
     [
-     "from to stand"
+     "because of standing"
     ],
     [
      "we"
@@ -5610,7 +5610,7 @@
      "rain"
     ],
     [
-     "from to fall"
+     "because of falling"
     ],
     [
      "at house"
@@ -5903,7 +5903,7 @@
     ],
     [
      "шағымды",
-     "шағым"
+     "шақ"
     ],
     [
      "еске",
@@ -5929,7 +5929,7 @@
      "childhood"
     ],
     [
-     "complaint"
+     "my time of life"
     ],
     [
      "to memory"
@@ -6115,10 +6115,10 @@
    "punct": ".",
    "literal": [
     [
-     "own"
+     "native"
     ],
     [
-     "to land"
+     "to place"
     ],
     [
      "when coming"
@@ -6286,7 +6286,7 @@
      "more"
     ],
     [
-     "to my asked"
+     "to my having not asked"
     ],
     [
      "I regret"
@@ -6447,7 +6447,7 @@
      "you"
     ],
     [
-     "to my saw"
+     "to my having seen"
     ],
     [
      "joyful I-am"
@@ -6984,7 +6984,7 @@
      "Kazakhs"
     ],
     [
-     "stand"
+     "live"
     ]
    ],
    "english": null,
@@ -7657,7 +7657,7 @@
      "lesson"
     ],
     [
-     "from colour"
+     "from noon"
     ],
     [
      "after"
@@ -8472,7 +8472,7 @@
      "saying"
     ],
     [
-     "I count"
+     "I consider"
     ]
    ],
    "english": null,
@@ -8658,7 +8658,7 @@
      "before"
     ],
     [
-     "I hasn’t see"
+     "I haven’t seen"
     ]
    ],
    "english": null,
@@ -9545,7 +9545,7 @@
    "punct": ".",
    "literal": [
     [
-     "its example"
+     "for example"
     ],
     [
      "I"
@@ -9889,7 +9889,7 @@
      "expensive"
     ],
     [
-     "with its was"
+     "although was"
     ],
     [
      "of good quality"
@@ -9942,7 +9942,7 @@
    "punct": ".",
    "literal": [
     [
-     "with its got tired"
+     "although got tired"
     ],
     [
      "he/she"
@@ -10012,7 +10012,7 @@
      "difficult"
     ],
     [
-     "with its was"
+     "although was"
     ],
     [
      "to me"
@@ -10374,7 +10374,7 @@
      "was mistaken"
     ],
     [
-     "I will probably go out"
+     "probably I-am"
     ]
    ],
    "english": null,
@@ -13400,13 +13400,13 @@
      "today"
     ],
     [
-     "at network"
+     "on the net"
     ],
     [
-     "fever"
+     "lively"
     ],
     [
-     "to discuss"
+     "discussion"
     ],
     [
      "was"
@@ -13617,7 +13617,7 @@
      "topic"
     ],
     [
-     "let us change something"
+     "let us change"
     ]
    ],
    "english": null,
@@ -13878,7 +13878,7 @@
      "answer"
     ],
     [
-     "gave"
+     "given"
     ],
     [
      "right"
@@ -14856,7 +14856,7 @@
    "punct": ".",
    "literal": [
     [
-     "informations"
+     "information"
     ],
     [
      "again"
@@ -15778,7 +15778,7 @@
      "day"
     ],
     [
-     "I prepared oneself"
+     "I got ready"
     ]
    ],
    "english": null,
@@ -15831,7 +15831,7 @@
      "how"
     ],
     [
-     "you prepare oneself"
+     "you get ready"
     ]
    ],
    "english": null,
@@ -16011,7 +16011,7 @@
      "answer"
     ],
     [
-     "gave"
+     "given"
     ],
     [
      "right"
@@ -19469,7 +19469,7 @@
      "this"
     ],
     [
-     "to land"
+     "to place"
     ],
     [
      "to sign"
@@ -19594,7 +19594,7 @@
    "punct": ".",
    "literal": [
     [
-     "reads"
+     "not reading"
     ],
     [
      "hand"
@@ -20206,7 +20206,7 @@
      "little"
     ],
     [
-     "from to be"
+     "because of being"
     ],
     [
      "leaving"
@@ -22564,7 +22564,7 @@
      "this"
     ],
     [
-     "at land"
+     "at place"
     ],
     [
      "joins"
@@ -23318,7 +23318,7 @@
      "its life"
     ],
     [
-     "changed something"
+     "changed"
     ]
    ],
    "english": null,
@@ -23718,7 +23718,7 @@
      "its engine"
     ],
     [
-     "doing"
+     "not doing"
     ],
     [
      "is"
@@ -25546,7 +25546,7 @@
      "little"
     ],
     [
-     "its was"
+     "its having was"
     ],
     [
      "right"
@@ -27196,7 +27196,7 @@
      "my grandmother"
     ],
     [
-     "chose"
+     "chosen"
     ],
     [
      "day"
@@ -28046,7 +28046,7 @@
      "what"
     ],
     [
-     "gave"
+     "given"
     ],
     [
      "right"
@@ -28928,13 +28928,13 @@
    "punct": ".",
    "literal": [
     [
-     "from qonaqasy"
+     "from guest’s meal"
     ],
     [
      "head"
     ],
     [
-     "don’t play"
+     "don’t pull"
     ]
    ],
    "english": null,
@@ -33240,9 +33240,10 @@
    "id": "koshpendiler-15",
    "topic": "home",
    "concepts": [
-    "locative"
+    "locative",
+    "bar-zhoq"
    ],
-   "text": "Қабырғада әдемі кілем тұр.",
+   "text": "Қабырғада әдемі кілем бар.",
    "means": "There’s a beautiful carpet on the wall.",
    "words": [
     [
@@ -33258,8 +33259,8 @@
      "кілем"
     ],
     [
-     "тұр",
-     "тұру"
+     "бар",
+     "бар"
     ]
    ],
    "punct": ".",
@@ -33274,14 +33275,14 @@
      "carpet"
     ],
     [
-     "stands"
+     "there is"
     ]
    ],
    "english": null,
    "moved": [],
    "wrong": [
-    "Қабырғаде әдемі кілем тұр.",
-    "Қабырғада адемі кілем тұр."
+    "Қабырғаде әдемі кілем бар.",
+    "Қабырғада адемі кілем бар."
    ],
    "gap": {
     "index": 0,
@@ -33737,7 +33738,7 @@
      "at winter place"
     ],
     [
-     "stands"
+     "lives"
     ]
    ],
    "english": null,
@@ -38033,7 +38034,7 @@
     "genitive",
     "locative"
    ],
-   "text": "Атамның қамшысы қабырғада тұр.",
+   "text": "Атамның қамшысы қабырғада.",
    "means": "My grandfather’s whip is on the wall.",
    "words": [
     [
@@ -38047,10 +38048,6 @@
     [
      "қабырғада",
      "қабырға"
-    ],
-    [
-     "тұр",
-     "тұру"
     ]
    ],
    "punct": ".",
@@ -38063,16 +38060,13 @@
     ],
     [
      "at wall"
-    ],
-    [
-     "stands"
     ]
    ],
    "english": null,
    "moved": [],
    "wrong": [
-    "Атамның қамшысі қабырғада тұр.",
-    "Атамның қамшысы қабырғаде тұр."
+    "Атамның қамшысі қабырғада.",
+    "Атамның қамшысы қабырғаде."
    ],
    "gap": {
     "index": 1,
@@ -38087,6 +38081,8 @@
    "id": "koshpendiler-99",
    "topic": "work",
    "concepts": [
+    "kk-a2.has-done",
+    "kk-b1.which-i",
     "possessive",
     "ablative"
    ],
@@ -38107,7 +38103,7 @@
     ],
     [
      "қалған",
-     "қалған"
+     "қалу"
     ],
     [
      "мұра",
@@ -38126,7 +38122,7 @@
      "from my grandfather"
     ],
     [
-     "the rest"
+     "stayed"
     ],
     [
      "heritage"
@@ -38549,7 +38545,7 @@
      "water"
     ],
     [
-     "from to recede"
+     "because of receding"
     ],
     [
      "fishermen"
@@ -40022,7 +40018,7 @@
      "fertile"
     ],
     [
-     "at land"
+     "at place"
     ],
     [
      "all"
@@ -40738,7 +40734,7 @@
      "pipe"
     ],
     [
-     "from to break"
+     "because of breaking"
     ],
     [
      "water"
@@ -42370,7 +42366,7 @@
      "at mountain"
     ],
     [
-     "stands"
+     "lives"
     ]
    ],
    "english": null,
@@ -45567,7 +45563,7 @@
      "without reason"
     ],
     [
-     "comes"
+     "not coming"
     ],
     [
      "stayed"
@@ -45806,7 +45802,7 @@
    "punct": ".",
    "literal": [
     [
-     "sleeping"
+     "not sleeping"
     ],
     [
      "your strength"
@@ -45865,7 +45861,7 @@
      "food"
     ],
     [
-     "drinks"
+     "not drinking"
     ],
     [
      "to work"
@@ -46385,7 +46381,7 @@
      "in moderation"
     ],
     [
-     "ate"
+     "eaten"
     ],
     [
      "right"
@@ -49336,7 +49332,7 @@
      "early"
     ],
     [
-     "from to live"
+     "from getting up"
     ],
     [
      "begins"
@@ -49687,7 +49683,7 @@
      "at once"
     ],
     [
-     "to change something"
+     "to change"
     ],
     [
      "difficult"
@@ -49888,7 +49884,7 @@
    "punct": ".",
    "literal": [
     [
-     "at its head"
+     "at first"
     ],
     [
      "I found it hard"
@@ -52658,7 +52654,7 @@
      "this"
     ],
     [
-     "its land"
+     "its place"
     ],
     [
      "slowing down"
@@ -53140,7 +53136,7 @@
      "its grandfather"
     ],
     [
-     "wrote"
+     "written"
     ],
     [
      "it turns out"
@@ -56483,7 +56479,7 @@
      "in advance"
     ],
     [
-     "took"
+     "taken"
     ],
     [
      "right"
@@ -63480,7 +63476,7 @@
      "month"
     ],
     [
-     "prepared oneself"
+     "got ready"
     ]
    ],
    "english": null,
@@ -63941,7 +63937,7 @@
      "for"
     ],
     [
-     "gave an award"
+     "given an award"
     ],
     [
      "was"
@@ -64059,7 +64055,7 @@
      "my"
     ],
     [
-     "my came"
+     "my having came"
     ],
     [
      "contests"
@@ -64171,7 +64167,7 @@
      "which"
     ],
     [
-     "at land"
+     "at place"
     ],
     [
      "we hold"
@@ -65229,7 +65225,7 @@
      "some"
     ],
     [
-     "at land"
+     "at place"
     ],
     [
      "snow"
@@ -67037,7 +67033,7 @@
      "who"
     ],
     [
-     "its said"
+     "its having said"
     ],
     [
      "you know"
@@ -67207,7 +67203,7 @@
    "punct": ".",
    "literal": [
     [
-     "checks"
+     "not checking"
     ],
     [
      "news"
@@ -67601,7 +67597,7 @@
      "letter"
     ],
     [
-     "opens"
+     "not opening"
     ],
     [
      "deleting"
@@ -67769,7 +67765,7 @@
    "punct": ".",
    "literal": [
     [
-     "hurries"
+     "not hurrying"
     ],
     [
      "concluded"
@@ -67825,7 +67821,7 @@
      "what"
     ],
     [
-     "our read"
+     "our having read"
     ],
     [
      "let us conclude"
@@ -67890,7 +67886,7 @@
      "snow leopard"
     ],
     [
-     "saw"
+     "seen"
     ],
     [
      "not I-am"
@@ -71774,7 +71770,7 @@
      "set"
     ],
     [
-     "to land"
+     "to place"
     ],
     [
      "is threw"
@@ -73954,7 +73950,7 @@
      "this"
     ],
     [
-     "at land"
+     "at place"
     ],
     [
      "forest"
@@ -75214,7 +75210,7 @@
      "from its burrow"
     ],
     [
-     "going out"
+     "not going out"
     ],
     [
      "is"
@@ -75910,7 +75906,7 @@
      "there is"
     ],
     [
-     "at land"
+     "at place"
     ],
     [
      "daily life"
@@ -79009,7 +79005,7 @@
      "this"
     ],
     [
-     "at land"
+     "at place"
     ],
     [
      "sea"
@@ -79657,7 +79653,7 @@
      "at mountain"
     ],
     [
-     "stands"
+     "lives"
     ]
    ],
    "english": null,
@@ -83760,10 +83756,10 @@
      "which"
     ],
     [
-     "at land"
+     "at place"
     ],
     [
-     "your was born"
+     "your having was born"
     ],
     [
      "you say"
@@ -83830,7 +83826,7 @@
      "how"
     ],
     [
-     "your found"
+     "your having found"
     ],
     [
      "saying"
@@ -84395,7 +84391,7 @@
      "with who"
     ],
     [
-     "my talked together"
+     "my having talked together"
     ],
     [
      "I say"
@@ -85587,7 +85583,7 @@
      "without hurrying"
     ],
     [
-     "ate"
+     "eaten"
     ],
     [
      "right"
@@ -86891,7 +86887,7 @@
      "never"
     ],
     [
-     "saw"
+     "seen"
     ],
     [
      "not I-am"
@@ -87392,7 +87388,7 @@
      "writing to each other"
     ],
     [
-     "let us live"
+     "let us keep on"
     ]
    ],
    "english": null,

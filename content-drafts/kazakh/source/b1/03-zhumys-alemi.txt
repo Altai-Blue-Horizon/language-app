@@ -35,7 +35,7 @@ s Сіздерде бос орын бар ма? | Do you have a vacancy? (polite
 s Бос орын туралы хабарландыруды оқыдым. | I read the announcement of the vacancy.
 == zhumysqa-suhbat | Жұмысқа сұхбат | work | -
 c kk-a2.because | Good answers give a reason: Неге дәл біз? Why us? Өйткені бұл жұмыс менің мамандығыма сәйкес.
-w дайындалу | to prepare oneself | to get ready; with -ға: сұхбатқа дайындалу
+w дайындалу | to get ready | to get ready; with -ға: сұхбатқа дайындалу
 w қызықтыру | to interest | to interest someone, from қызығу
 w шынайы | sincere | sincere, genuine
 w мақұлдау | to approve | to approve

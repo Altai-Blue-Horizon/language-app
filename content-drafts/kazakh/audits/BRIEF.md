@@ -62,3 +62,12 @@ Give each fix as the exact new source line or part, so it can be pasted: `05:34 
 The first report of your share (`6-a2-r1-…md`) has been applied. Check that each must-fix was really carried out, then read `show.py` for the whole share again with fresh eyes.
 Run each unit task through `partsSaid` with three answers of your own. Report must-fix points (learner taught something false, wrong or unnatural Kazakh, marked wrong for something right) and only the should-fix points that matter.
 Write every fix as `NN:LL → `new source line`` with one code span per line number, and insertions as `after NN:LL add → …`, so they can be applied by script.
+
+## B1, first round
+
+Level B1 (`source/b1/*.txt`, `python3 show.py b1 <unit id>`): 15 units, 75 lessons. The same questions as for A2, for B1. The learner knows A1 and A2 and the B1 units before.
+Check every sentence, story, task, note, rule line and mistake line. Look hardest at: naturalness (no word-for-word English), endings and government of verbs, the grammar notes, literal lines that are false,
+WRONG versions or GAP choices that are right, words whose gloss misleads, culture notes (yurt, customs, eagles, tales), suitability for all ages, can-do coverage against `plan.md`.
+Run each task through `partsSaid` (end node scripts with process.exit(), use `timeout 60`) with three answers of your own; the app allows any number of single words in a part.
+Write every fix as `NN:LL → `new source line`` (the complete line, or only the `w=`, `g=` or `l=` part) with one code span per line number, and insertions as `after NN:LL add → …`, so they can be applied by script.
+`NN:LL` is the source file's number and line. Must-fix and should-fix as defined in "A2, first round".

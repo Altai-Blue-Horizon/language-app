@@ -179,7 +179,7 @@ def parse(text, at, known=None, extra=(), usable=None):
                 verbs = [l for l in hit if set(cands[l]) & {"aor", "ifi", "imp", "opt", "past"} and set(cands[l]) & {"v", "vaux"}] if re.search(r"[.,!?…»]$", t) or i == len(toks) - 1 or low[i + 1:i + 2] and low[i + 1] in ("ма", "ме", "ба", "бе", "па", "пе") else []
                 places = [l for l in hit if any(ll == l and {"loc", "n"} <= set(gg) for ll, gg in rs)]
                 after_ = [l for l in hit if l.endswith(("у", "ю")) and low[i].endswith(("ннан", "ннен")) and low[i + 1:i + 2] and low[i + 1] in ("кейін", "соң", "бұрын")]
-                lemma = next(x for x in hit if x in NUM) if low[i].endswith(("нші", "ншы")) and any(x in NUM for x in hit) or i and low[i - 1] in ("сағат",) and any(x in NUM for x in hit) else "қалу" if {"қалу", "қалау"} <= set(hit) else "өту" if {"өту", "өтеу"} <= set(hit) else "ол" if "ол" in hit else "да" if "да" in hit else max(after_ or (places if not (verbs and re.search(r"[.!]$", t)) else []) or [l for l in hit if re.search(r"[лдт][ае]р$", low[i]) and any(ll == l and {"pl", "n"} <= set(gg) for ll, gg in rs)] or verbs or hit, key=keeps); picked.append(f"{at} {t} → {lemma} (not {', '.join(x for x in hit if x != lemma)})")
+                lemma = next(x for x in hit if x in NUM) if low[i].endswith(("нші", "ншы")) and any(x in NUM for x in hit) or i and low[i - 1] in ("сағат",) and any(x in NUM for x in hit) else "қалу" if "қалу" in hit and words and "gna_perf" in words[-1][2] else "қалу" if {"қалу", "қалау"} <= set(hit) else "өту" if {"өту", "өтеу"} <= set(hit) else "олар" if "олар" in hit and low[i].startswith("олар") else "ол" if "ол" in hit else "да" if "да" in hit else max(after_ or (places if not (verbs and re.search(r"[.!]$", t)) else []) or [l for l in hit if re.search(r"[лдт][ае]р$", low[i]) and any(ll == l and {"pl", "n"} <= set(gg) for ll, gg in rs)] or verbs or hit, key=keeps); picked.append(f"{at} {t} → {lemma} (not {', '.join(x for x in hit if x != lemma)})")
             elif len(hit) > 1: lemma = hit[0]; errors.append(f"{at} \"{t}\" could be {hit}: name one with {{}}")
             elif EDGE.sub("", t)[:1].isupper() or EDGE.sub("", t).isdigit():
                 lemma = None
@@ -302,9 +302,10 @@ def past(v): return PAST.get(v) or (v + "d" if v.endswith("e") else v[:-1] + "ie
 SUBJ = {("p1", "sg"): "I", ("p1", "pl"): "we", ("p2", "sg"): "you", ("p2", "pl"): "you"}
 def short(g): return re.split(r"[,;(]", g)[0].strip()
 ENGLISH = {k: v for k, v in (x.split(":") for x in "көсе:Kose,алдар:Aldar,улаанбаатар:Ulaanbaatar,абай:Abai,ұлыбритания:Great Britain,петропавл:Petropavl,шымкент:Shymkent,алматы:Almaty,астана:Astana,лондон:London,тараз:Taraz,қызылорда:Qyzylorda,түркістан:Turkistan,семей:Semei,ақтөбе:Aqtobe,қарағанды:Qaragandy,павлодар:Pavlodar,өскемен:Oskemen,талдықорған:Taldyqorgan,катонқарағай:Katonqaragai,америка:America,англия:England,германия:Germany,алтай:the Altai,өлгий:Ulgii,әсел:Asel,асан:Asan,анна:Anna,сәкен:Saken,арал:Aral,дана:Dana,том:Tom".split(","))}
-LIT = {"ол": "he/she", "мен": "I", "сен": "you", "сіз": "you", "біз": "we"}
-OBJ = {"ол": "him/her", "мен": "me", "біз": "us"}
-OWN = {"ол": "his/her", "мен": "my", "сен": "your", "сіз": "your", "біз": "our"}
+LIT = {"олар": "they", "ол": "he/she", "мен": "I", "сен": "you", "сіз": "you", "біз": "we"}
+OBJ = {"олар": "them", "ол": "him/her", "мен": "me", "біз": "us"}
+OWN = {"олар": "their", "ол": "his/her", "мен": "my", "сен": "your", "сіз": "your", "біз": "our"}
+PREV_LOC = False  # whether a place (-да) stands before the word
 def literal(word, lemma, g, first=False, after="", plural=False):
     g0, g = g, set(g)
     if lemma == "ма": return "(question)"
@@ -321,6 +322,10 @@ def literal(word, lemma, g, first=False, after="", plural=False):
     if LEVEL != "a1":
         if bare(word) == "солға": return "to the left"
         if lemma == "сол": return "that"
+        if lemma == "мысал" and bare(word) == "мысалы": return "for example"
+        if bare(word) == "түстен": return "from noon"
+        if lemma == "шығар" and "cop" in g or bare(word) == "шығармын" and after == "past": return "probably" + (" I-am" if bare(word).endswith("мын") else "")
+        if lemma == "жер" and g & {"loc", "dat", "abl"}: return next(p for c, p in (("loc", "at "), ("dat", "to "), ("abl", "from ")) if c in g) + next((o for t, o in (("px1sg", "my "), ("px2sg", "your "), ("px3sp", "its ")) if t in g), "") + "place"
         if bare(word) == "неге": return "why"
         if lemma == "бәрі": return next((p for c, p in (("dat", "to "), ("gen", "of "), ("abl", "from ")) if c in g), "") + ("all of us" if bare(word).startswith("бәріміз") else "all")
         if lemma == "біреу" and "px3sp" in g: return "one of them"
@@ -354,11 +359,20 @@ def literal(word, lemma, g, first=False, after="", plural=False):
         if bare(word) in ("тұр", "жатыр", "отыр", "жүр") and not word.endswith("!"): return {"тұр": "stand", "жатыр": "lie", "отыр": "sit", "жүр": "go about"}[bare(word)] if plural else {"тұр": "stands", "жатыр": "lies", "отыр": "sits", "жүр": "goes about"}[bare(word)]
         if bare(word) == "тұр": return "get up"
         if ({"cop", "p2"} <= g or "post" in g) and bare(word).endswith(("сыз", "сіз")) and not word.endswith(("?", ".", "!")) and re.sub(r"(сыз|сіз)$", "", bare(word)) == lemma: return "without " + b
-        if lemma == "тұру" and per is None and not g & {"ger"}: b = "to stand"
+        if lemma == "тұру" and per is None and not g & {"ger"} and not (PREV_LOC and "aor" in g): b = "to stand"
         if bare(word).endswith(("дікі", "тікі", "нікі")): return {"кім": "whose"}.get(lemma, b + "’s")
     if b.startswith("to ") and ("v" in g or "vaux" in g):
         v, _, tail = b[3:].partition(" "); tail = " " + tail if tail else ""
         neg = "neg" in g
+        if LEVEL != "a1":
+            if {"ger_perf", "abl"} <= g: return f"because of {'not ' if neg else ''}{ing(v)}{tail}"
+            if "ger_past" in g and "ins" in g and bare(word).endswith(("німен", "нымен")): return f"although {'not ' if neg else ''}{past(v)}{tail}"
+            if neg and g & {"gna_perf", "prc_perf", "gna_impf", "prc_impf"} and after != "can": return f"not {ing(v)}{tail}"
+            if g & {"gpr_past", "ger_past"} and not g & {"loc", "abl"} and not subj:
+                own = next((o for t, o in (("px1sg", "my "), ("px2sg", "your "), ("px1pl", "our "), ("px2pl", "your "), ("px3sp", "its ")) if t in g), "")
+                pre = next((p for c, p in (("dat", "to "), ("gen", "of ")) if c in g), "")
+                if own or pre: return f"{pre}{own}having {'not ' if neg else ''}{PP.get(v) or past(v)}{tail}"
+                if not word.endswith((".", "?", "!", ",")): return f"{'not ' if neg else ''}{PP.get(v) or past(v)}{tail}"
         if LEVEL != "a1" and lemma == "болу" and "opt" in g and "p1" not in g: return "may it be"
         if "pass" in g:
             done = PP.get(v) or past(v)
@@ -384,14 +398,14 @@ def literal(word, lemma, g, first=False, after="", plural=False):
         if "ger_past" in g and "loc" in g: return f"when {ing(v)}{tail}"
         if "ger_past" in g and "abl" in g: return f"from having {past(v)}{tail}"
         if "opt" in g: return f"let {'him/her' if LEVEL == 'a1' else 'it'} {'not ' if neg else ''}{v}{tail}"
-        if "past" in g: x = f"hasn’t {v}{tail}" if neg else f"{past(v)}{tail}"; return f"{subj} {x}" if subj else x
+        if "past" in g: x = f"{'haven’t' if subj in ('I', 'you', 'we') else 'hasn’t'} {(PP.get(v) or past(v)) if LEVEL != 'a1' else v}{tail}" if neg else f"{past(v)}{tail}"; return f"{subj} {x}" if subj else x
         if g & {"pih", "gpr_impf"}: return f"{'not ' if neg else ''}{ing(v)}{tail}" if not subj and not word.endswith((".", "?", "!", ",")) else f"{subj + ' ' if subj else ''}used {'not ' if neg else ''}to {v}{tail}"
         if "gpr_past" in g or "ger_past" in g: b = f"{past(v)}{tail}"
         if "ger" in g: b = f"to {v}{tail}"
     if "comp" in g: b = ("rather " + b) if re.search(r"[лдт][ае]у$", bare(word)) else dict(good="better", bad="worse", many="more", little="less").get(b) or (b + "er" if b in ("cheap", "warm", "small", "fast", "slow", "cold", "long", "short", "new", "old", "strong", "quiet", "near", "clean", "high", "low", "light") else dict(big="bigger", hot="hotter", easy="easier", heavy="heavier", tasty="tastier", late="later", early="earlier").get(b) or "more " + b)
     if "sim" in g and lemma != bare(word): return "like " + b
     own = next((o for t, o in (("px1sg", "my"), ("px2sg", "your"), ("px1pl", "our"), ("px2pl", "your"), ("px3sp", "its")) if t in g), None)
-    if "pl" in g and not g & {"cop", "prn"} and not b.endswith("s") and not b.startswith("the ") and not b.endswith(" people"): b = {"child": "children", "person": "people", "man": "men", "woman": "women", "leaf": "leaves", "wolf": "wolves", "fisherman": "fishermen", "young man": "young men", "tooth": "teeth", "foot": "feet"}.get(b, b[:-1] + "ies" if re.search(r"[^aeiou]y$", b) else b + "es" if re.search(r"(sh|ch|x)$", b) else b + "s")
+    if "pl" in g and not g & {"cop", "prn"} and not b.endswith("s") and not b.startswith("the ") and not b.endswith(" people"): b = b[:-3] + "men" if b.endswith(" man") else b[:-5] + "children" if b.endswith("child") else b if b.startswith("information") else {"child": "children", "person": "people", "man": "men", "woman": "women", "leaf": "leaves", "wolf": "wolves", "fisherman": "fishermen", "young man": "young men", "tooth": "teeth", "foot": "feet"}.get(b, b[:-1] + "ies" if re.search(r"[^aeiou]y$", b) else b + "es" if re.search(r"(sh|ch|x)$", b) else b + "s")
     if own: b = f"{own} {b}"
     for t, pre in (("loc", "at "), ("dat", "to "), ("abl", "from "), ("ins", "with "), ("gen", "of "), ("acc", "")):
         if t in g: b = b if t == "dat" and b.startswith("to ") else pre + b; break
@@ -576,6 +590,7 @@ for u in units:
                         n_ = len(re.findall(r"[\w-]+", allchunks[words[k][2][0][6:]]["text"])); lit.append([literal(*words[k + n_ - 1])]); k += n_
                     else:
                         nl = words[k + 1][1] if k + 1 < len(words) else None; pg = words[k - 1][2] if k else []
+                        PREV_LOC = any("loc" in gg for _, _, gg in words[:k])
                         lit.append([literal(*words[k], first=k == 0, after="past" if k and set(words[k - 1][2]) & {"past", "gpr_past", "ger_past"} else "can" if nl == "алу" else "impf" if set(pg) & {"gna_impf", "prc_impf"} else "", plural=any(ll == "олар" and {"nom"} <= set(gg) or {"pl", "nom", "n"} <= set(gg) and not set(gg) & {"cop"} for _, ll, gg in words[:k]))]); k += 1
             items.append(dict(id=sid, topic=L["theme"], concepts=concepts_of(words, used), **({"chunks": used} if used else {}), text=" ".join(w[0] for w in ws) + punct, means=s["en"], words=ws, punct=punct, literal=lit, english=None, moved=[], wrong=wrong, gap=dict(index=gi, options=options)))
         if LEVEL != "a1":

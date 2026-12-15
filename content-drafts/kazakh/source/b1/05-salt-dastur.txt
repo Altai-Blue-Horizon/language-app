@@ -78,7 +78,7 @@ w кәде | custom gift | a small gift or act that custom asks for
 w мол | plentiful | plentiful, abundant
 p bas-tartu | бас тарту | to refuse | literally to pull one’s head back; with -дан
 s Үйге келген адамға қонақасы беріледі. | Whoever comes to the house is given a meal.
-s Қонақасыдан бас тартпаңыз. | Don’t refuse the guest’s meal. (polite)
+s Қонақасыдан бас тартпаңыз. | Don’t refuse the guest’s meal. (polite) | l=from guest’s meal/head/don’t pull
 s Бас тарту дөрекі болады. | It would be rude to refuse.
 s Қонаққа бас тарту қиын. | It’s hard for a guest to refuse.
 s Апам сіздің сыбағаңызды сақтап қойды. | My apa has kept your share for you. (polite)
