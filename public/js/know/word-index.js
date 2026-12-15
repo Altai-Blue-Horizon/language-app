@@ -26,7 +26,7 @@ import { sampleDb } from "../study/sample-mode.js";
 export const UNDERSTOOD_LEVEL = 3;
 
 // Kept snapshots of another shape are worked out again.
-const SCHEMA = 6; // 5: an entry's placedAt (a placement's seed, progress.js placedSeedOf); 6: the writing memory (four memories, 14 Dec 2026)
+const SCHEMA = 7; // 7: each strength's proven tier (Rafael, 15 Dec 2026); 5: an entry's placedAt (a placement's seed, progress.js placedSeedOf); 6: the writing memory (four memories, 14 Dec 2026)
 const DB = sampleDb("lexicommons-word-index");
 const STORE = "languages";
 const KEPT = /^[wcp]:/; // the units it keeps: words, phrases and ideas (patterns)
@@ -61,13 +61,13 @@ function build(lang) {
 
 // ---------- kept on the device ----------
 
-const packStrength = (s) => (s ? [s.level, s.until, s.stability, s.last, s.well.flat(), s.recalled.flat()] : 0);
+const packStrength = (s) => (s ? [s.level, s.until, s.stability, s.last, s.well.flat(), s.recalled.flat(), s.tier] : 0);
 const pairs = (flat) => {
   const out = [];
   for (let i = 0; i < flat.length; i += 2) out.push([flat[i], flat[i + 1]]);
   return out;
 };
-const unpackStrength = (s) => (s ? { level: s[0], until: s[1], stability: s[2], last: s[3], well: pairs(s[4]), recalled: pairs(s[5]) } : null);
+const unpackStrength = (s) => (s ? { level: s[0], until: s[1], stability: s[2], last: s[3], well: pairs(s[4]), recalled: pairs(s[5]), tier: s[6] } : null);
 
 /** A language's index as it's kept: plain data, the same for the same evidence (entries in unit order). */
 export function wordIndexSnapshot(lang = learning()) {

@@ -885,7 +885,7 @@ export function unitLasting(unit, lang = learning(), { well = 3 } = {}) {
     memories.set(key, memory);
     for (const skill of SKILLS) {
       const card = memory.strengths[skill]?.card;
-      if (card) strengths[skill] = { level: levelOfMemory(kind, memory.strengths[skill]), until: knownUntil(kind, card), stability: card.stability, last: +card.last_review, well: spans[skill], recalled: recalled[skill] };
+      if (card) strengths[skill] = { level: levelOfMemory(kind, memory.strengths[skill]), until: knownUntil(kind, card), stability: card.stability, last: +card.last_review, well: spans[skill], recalled: recalled[skill], tier: tierOfMemory(kind, memory.strengths[skill]) };
     }
   }
   // A placement's seed, where it took: met then if nothing came before it, and placed.

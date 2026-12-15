@@ -42,7 +42,7 @@ import { conceptLabel, focusNow } from "./concept-focus.js";
 import { lastLessonFinished, lessonsFinished, practicedToday, practicesDone, practicesSinceLesson } from "./done.js";
 import { addMarked, markedOn, placeAt, placeOn, placementOn } from "./path-place.js";
 import { TESTS, asked as askedRow, canonicalUnit, climbsIfRight, conceptState, evidenceSince, evidenceVersion, gradeOf, itemEvidence, langOf, latestBefore, memoryNow, recentEvidence, record, studiedUnits, unitEvidence, unitState } from "./progress.js";
-import { IDEA_TIER_CAP, SKILLS, dueAtOf, recallAt, tierOf } from "./scheduler.js";
+import { SKILLS, dueAtOf, recallAt } from "./scheduler.js";
 import { indexed, stateOf, wordEntries, wordEntry, wordIndexVersion } from "../know/word-index.js";
 import { DAY_STARTS, dayKey, dayNumber } from "../know/streak.js";
 import { LENGTHS, WAYS, getStudySettings } from "./settings.js";
@@ -369,9 +369,9 @@ function planState(unit, lang, now, memory) {
   const strengths = {};
   for (const skill of SKILLS) {
     const kept = entry?.[skill];
-    // Its tier (the ladder's step and the whole-sentence rule read it) and when it was last answered (once a day a memory): from what the
-    // index keeps. An idea held at Getting there is held at its tier cap too, as tierOfMemory holds it.
-    const tier = kept ? (unit.startsWith("p:") && kept.level <= 2 ? Math.min(IDEA_TIER_CAP, tierOf(kept.stability)) : tierOf(kept.stability)) : 0;
+    // Its tier (the ladder's step and the whole-sentence rule read it: the tier proven, scheduler.js tierOfMemory) and when it was last
+    // answered (once a day a memory): from what the index keeps.
+    const tier = kept ? kept.tier : 0;
     strengths[skill] = kept && s.strengths[skill] ? { ...s.strengths[skill], recall: recallAt(unit[0], { stability: kept.stability, last_review: kept.last }, now), tier, stability: kept.stability, lastAt: kept.last } : null;
   }
   const state = s
@@ -787,7 +787,8 @@ function sessionOfLesson(ctx, settings) {
     .filter((row) => langOf(row) === lang && askedRow(row))
     .slice(-RECENT_ANSWERS);
   const right = graded.filter((row) => row.outcome === "right" && row.help !== "answer").length;
-  return { count, newItems: newItemsFor(count, { right, answers: graded.length, due: ctx.due.length }) };
+  // What's due counts by words (Rafael, 15 Dec 2026): a word with a due memory is one, however many of its four memories are due.
+  return { count, newItems: newItemsFor(count, { right, answers: graded.length, due: new Set(ctx.due.map((one) => one.unit)).size }) };
 }
 
 // The share right lately (null with too few answers to tell).
@@ -2021,6 +2022,18 @@ function rulesPlan(ctx, settings, { lesson = null, lessons = null, count = quest
     reviews.push({ ...step, meaning: step.meaning ?? (why === "due" ? "review" : null), why });
   };
   for (const wanted of byUrgency(due)) take(wanted, "due");
+  // Each due word once first, its most urgent memory; then, with room, its other due memories, after them (Rafael, 15 Dec 2026).
+  const askedMemory = new Set(reviews.map((step) => `${step.about}|${step.skill}`));
+  for (const wanted of byUrgency(due)) {
+    if (room() <= 0) break;
+    if (!asked.has(wanted.unit) || askedMemory.has(`${wanted.unit}|${wanted.memory}`)) continue;
+    if (lesson && !wanted.own && earlier >= earlierUnitsShare(count)) continue;
+    const step = question(wanted.unit, wanted.memory);
+    if (!step) continue;
+    askedMemory.add(`${wanted.unit}|${wanted.memory}`);
+    if (lesson && !wanted.own) earlier++;
+    reviews.push({ ...step, meaning: step.meaning ?? "review", why: "due" });
+  }
 
   // 3. Room left. A lesson: its unit's newest things, a memory not yet started first (writing or saying it begins here), then the weakest;
   // the newest of all are the things met in this session, and a memory their meetings didn't ask (hearing, saying) starts here too, after

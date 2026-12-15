@@ -63,7 +63,7 @@ export function setWeights(kind, w) {
  * out by. Changing either changes it, so what was kept is worked out again.
  */
 export const modelStamp = () =>
-  `${SKILLS.join(",")} ${CREDIT} ${KNOWN_AT} ${LEVEL_DAYS.join(",")} tiers ${TIER_DAYS.join(",")}/${IDEA_TIER_CAP} ${JSON.stringify(weights)} pooled ${POOLED_KINDS.join(",")} ${POOL_GOOD} ${POOL_HARD} ${SLIP_MISSES}/${SLIP_RUN} firm ${IDEA_FIRM.answers}/${IDEA_FIRM.days}`;
+  `${SKILLS.join(",")} ${CREDIT} ${KNOWN_AT} ${LEVEL_DAYS.join(",")} tiers proven ${TIER_DAYS.join(",")} ${JSON.stringify(weights)} pooled ${POOLED_KINDS.join(",")} ${POOL_GOOD} ${POOL_HARD} ${SLIP_MISSES}/${SLIP_RUN} firm ${IDEA_FIRM.answers}/${IDEA_FIRM.days}`;
 
 // ---------- ideas: scheduled on their rate ----------
 // An idea (a pattern, kind p) is in most sentences, so it's answered many times between the days it's due. FSRS models a review when a unit
@@ -119,6 +119,11 @@ function counted(kind, memory, at, grade, answer, day) {
   const card = { ...next, last_review: when, due: new Date(at + next.scheduled_days * DAY) };
   // A lapse: a miss after it had been recalled at least once; one a day at most, as Anki counts them (the learner's day, dayNumber).
   const lapsed = grade === "again" && Boolean(memory?.recalled) && day !== memory.lastLapse;
+  // The tier proven (strategy, Practice and timing, "Tiers are proven"; Rafael, 15 Dec 2026): remembered across a gap of the learner's days
+  // since this memory's last answer lifts it to the tier that gap reaches; a miss lowers it one; never below Bronze.
+  const gap = memory?.card ? day - (memory.cardDay ?? dayNumber(+memory.card.last_review)) : 0;
+  const was = memory?.proven ?? 1;
+  const proven = grade === "again" ? Math.max(1, was - 1) : Math.max(was, provenBy(gap));
   return {
     card,
     firstAt: memory?.firstAt ?? at,
@@ -130,6 +135,7 @@ function counted(kind, memory, at, grade, answer, day) {
     lapseDays: (memory?.lapseDays ?? 0) + (lapsed ? 1 : 0),
     lastLapse: lapsed ? day : memory?.lastLapse,
     reviews: (memory?.reviews ?? 0) + 1,
+    proven,
     days: (memory?.days ?? 0) + (memory && memory.lastDay === day ? 0 : 1),
     lastDay: day,
     // Put down as known by a placement once: kept through the answers after it (a word's History shows it).
@@ -288,11 +294,13 @@ export const tierOf = (stability) => 1 + TIER_DAYS.filter((days) => stability >=
  * right answers on two days gave an idea weeks of stability, 7 Nov 2026), so an idea climbs only on answers spread over days.
  */
 export const IDEA_TIER_CAP = 3;
-/** A strength's tier (1–8), as screens show it: its stability's (tierOf), an idea's held at IDEA_TIER_CAP until firmEnough. */
-export const tierOfMemory = (kind, memory) => {
-  const tier = tierOf(memory.card.stability);
-  return tier > IDEA_TIER_CAP && !firmEnough(kind, memory) ? IDEA_TIER_CAP : tier;
-};
+/** The tier a gap remembered across proves: Silver after a day, Gold after 3, Platinum after a week … (TIER_DAYS). */
+export const provenBy = (days) => 1 + TIER_DAYS.filter((one) => days >= one).length;
+/**
+ * A strength's tier (1–8), as screens show it: the tier proven (Rafael, 15 Dec 2026: what the learner has shown, never what's only
+ * predicted; FSRS's stability decides when it comes back). A placement's seed proves the tier its stability reaches.
+ */
+export const tierOfMemory = (kind, memory) => memory.proven ?? tierOf(memory.card.stability);
 
 /** Whether a strength has had the answers its level needs: an idea's IDEA_FIRM (answers on different days), any other kind's always. */
 export const firmEnough = (kind, memory) => !POOLED_KINDS.includes(kind) || (memory.reviews >= IDEA_FIRM.answers && memory.days >= IDEA_FIRM.days);
