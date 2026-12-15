@@ -173,6 +173,16 @@ The full Lexicommons set (18 games) plus new exercise families. Each exercise ha
 
 Timing is adaptive (FSRS), shown as tiers. Every item has four memories (Rafael, 14 Dec 2026): reading, listening, speaking and writing, whatever mode reviews it. Speaking and writing are kept apart because writing also tests spelling and speaking does not; a learner may switch speaking off (and it is off for a language without a tested speech recognizer, such as Kazakh for now), and then it neither counts towards the tier nor is ever due. Repeating after a recording (pronunciation) is recorded but is no memory: a recognizer can't judge pronunciation. (Replaces three memories with typing counting as saying.) The planner picks the exercise for the weakest skill that is due. The tier shown is the lowest of the skills the learner trains.
 
+- **The sweet spot** (Rafael, 15 Dec 2026): the algorithm tests and lifts known words in a way that builds real ability, and brings new things in at the right amount for each learner, so that learning new things and repeating are in balance: tiers are true (they show what the learner can do), tiers move (the system doesn't hold them down or slow progress too much), and progress keeps its pace. Every learning rule is checked against these targets, first with simulated learners, then with measured data (first guesses, to be tuned):
+
+  | Target | Sweet spot |
+  | --- | --- |
+  | Right answers in a session | about 80–90% |
+  | New things in a lesson | never below about a quarter of it, even with a backlog |
+  | Questions on words already safe (recall above about 97%) | as few as possible |
+  | Tier climb | a word answered right on its days reaches Gold within about 1–2 weeks, Platinum within about a month |
+  | Tiers stay true | a word at Gold is still answered right about 90% of the time when it's due |
+
 - **FSRS** tracks per item: stability (how long it would be remembered now), difficulty (how hard it is for this learner) and recall chance. An item is due when its recall chance falls to the target, 90%.
 - **The learner's day** (for lapses, an idea's days and the like) is their own, turning at 4 am where they answered, as the streak's; each answer keeps its day, so the same answers count the same in any time zone (Rafael, 10 Dec 2026).
 - **Tiers** are stability ranges: FSRS stability, the days until recall drops to 90%. Boundaries (Rafael, 10 Dec 2026), growing about ×3 per tier: 1 under 1 day, 2 1–3 days, 3 3–7 days, 4 1–3 weeks, 5 3–8 weeks, 6 2–6 months, 7 6–12 months, 8 over a year. FSRS grows stability less at high tiers, so one review doesn't always climb one tier; the app never promises it, and "can climb" is calculated per item (an item due today whose right answer from memory would lift it into the next tier). Checked with real data from anonymous measuring and adjusted if needed. **Their look** (Rafael, 10 Dec 2026): metals and gems, each in its own colour: 1 Bronze, 2 Silver, 3 Gold, 4 Platinum, 5 Sapphire, 6 Emerald, 7 Ruby, 8 Diamond. Shown as a numbered badge whose frame gains a corner per tier (a triangle for tier 1 up to a ten-cornered frame for tier 8), with sparkles added from tier 5 (one to four), so a tier never rests on colour alone. Final drawings come with the new corporate design.
