@@ -1,6 +1,6 @@
 # Status
 
-Updated: 14 Dec 2026 (evening)
+Updated: 15 Dec 2026
 
 ## Where we are
 
@@ -9,6 +9,19 @@ Phase 0 (Foundation), step 3 done (6 Dec 2026): every item of the approved list 
 ## The plan (14 Dec 2026)
 
 The detailed plan is the Claude Doc "Blue Horizon app – the plan (14 Dec 2026)" (https://claude.ai/artifact/RnV8QWYzVYDuiRG8X9cRqA): phase 1's remaining steps (1 small fixes, 2 learning rules to decide, 3 screen inventory, 4 one mockup round then build, 5 finish the list, 6 close phase 1 with the first live deploy and Raffitaffi moved), then phase 2 Italian, 3 Motivation, 4 Kazakh, 5 Groups and children, 6 Depth.
+
+## 15 Dec 2026: building the learning rules (four steps)
+
+- Step 1 (four memories, credit by what an exercise tests): on staging (1b04fb0).
+- Step 2 (the new planner beside the old, `ladder.js`, `planByRules`): on staging, not used by the app (5d56787). Simulated learner, 84
+  days: old planner met 116 words, can write 102; rules planner met 140, can write 134.
+- Step 3 (lessons by the rules): built on branch `rules-step3`, not on main. Our Italian lessons pass; Lexicommons' Dutch lesson tests
+  (test-study) fail on lesson features the rules don't have yet: pictures for drawn words, Choose the games, word-for-word English,
+  and Dutch-only ones (lessons of one idea, a unit's full lesson, topic packs, jumping ahead). Waiting for Rafael: which of these the
+  rules take on, and which Dutch-only features are parked.
+- Open (Rafael): a session ends when the rules have nothing more to ask (each memory once a day), so it can be shorter than its size
+  (a first lesson session: 12 questions of 15). Fill up to the size, or end early?
+- Step 4 (Practice by the rules): not started.
 
 ## 14 Dec 2026, evening: plan step 2, the learning rules — designed
 

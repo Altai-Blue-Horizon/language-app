@@ -42,8 +42,11 @@ export const SETTINGS = {
   first: { read: 0.5, listen: 0.35, write: 0.15, speak: 0.15 },
 };
 
-/** A learner. seed makes its luck and its words' ease the same on every run. */
-export function makeLearner({ seed = 1, settings = SETTINGS } = {}) {
+/**
+ * A learner. seed makes its luck and its words' ease the same on every run. ease: how easily words stick for this learner, multiplying
+ * every word's own ease (1 an average learner; about 1.4 a strong one, 0.7 one who struggles).
+ */
+export function makeLearner({ seed = 1, settings = SETTINGS, ease: learnerEase = 1 } = {}) {
   const { growth: GROWTH, spacing: SPACING, byRecall, guessing, buildHelp: BUILD_HELP, missKeep: MISS_KEEP, floor: FLOOR, transfer: TRANSFER, first: FIRST } = settings;
   let state = seed >>> 0 || 1;
   const random = () => ((state = (Math.imul(state, 1664525) + 1013904223) >>> 0) / 2 ** 32);
@@ -51,7 +54,7 @@ export function makeLearner({ seed = 1, settings = SETTINGS } = {}) {
   const word = (unit) => {
     if (!words.has(unit)) {
       // A word's own ease, about 0.6 to 1.6: some words stick, some don't.
-      const ease = Math.exp((random() - 0.5) * 1);
+      const ease = Math.exp((random() - 0.5) * 1) * learnerEase;
       words.set(unit, { ease, mem: {} });
     }
     return words.get(unit);

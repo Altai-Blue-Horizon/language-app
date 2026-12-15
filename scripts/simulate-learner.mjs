@@ -4,10 +4,14 @@
 //   node scripts/simulate-learner.mjs [days=84] [seed=1]   (prints a report; writes it as JSON to /tmp/simulate-learner.json)
 // The routine: one lesson session and one Practice session a day at Standard size (15 questions). The learner can always speak.
 // PLANNER=rules: the sessions planned by the learning rules (plan.js planByRules) instead of the app's current ones.
+// LEARNER=strong|average|struggling|irregular: how easily words stick (ease 1.4, 1, 0.7), and irregular: an average learner who skips about
+// a third of the days and takes two weeks off from day 120. The report then measures the sweet spot (strategy, Practice and timing): right
+// answers per session, new things in a lesson, questions on safe words, how fast words climb, whether tiers stay true, fallbacks (an
+// easier exercise than the tier asks for) and the due pile.
 // Limits: the unit's stops (story, speaking task, test) are not played; a missed question's retry inside a session is not played.
 import { readFileSync, writeFileSync } from "node:fs";
 import { clearProgress, record, unitState, TESTS } from "../public/js/study/progress.js";
-import { lessonSession, planByRules, planSession } from "../public/js/study/plan.js";
+import { lessonSession, planByRules, planSession, setHearing, setWordHearing } from "../public/js/study/plan.js";
 import { setStudySetting } from "../public/js/study/settings.js";
 import { sentenceUnits } from "../public/js/study/content.js";
 import { targetOf } from "../public/js/study/new-words.js";
@@ -16,11 +20,12 @@ import { setLearning } from "../public/js/study/learning.js";
 import { isQuestion } from "../public/js/study/lesson.js";
 import { clearFinished, finishedLesson } from "../public/js/study/done.js";
 import { makeLearner } from "./sim/learner.mjs";
+import { exerciseLadder } from "../public/js/study/ladder.js";
 
 const DAYS = Number(process.argv[2] ?? 84);
 const SEED = Number(process.argv[3] ?? 1);
 const DAY = 86_400_000;
-const CHECKS = [7, 28, 56, 84].filter((d) => d <= DAYS);
+const CHECKS = [7, 28, 56, 84, 182, 273, 365].filter((d) => d <= DAYS);
 
 const pack = JSON.parse(readFileSync(new URL("../packs/it-a1.json", import.meta.url), "utf8"));
 const saved = await savePack(pack);
@@ -29,7 +34,18 @@ setLearning("it");
 await clearProgress();
 clearFinished();
 setStudySetting("session.size", 15);
-const learner = makeLearner({ seed: SEED });
+// A phone with a voice for the language: every sentence and word can be heard (Node has none of its own).
+setHearing(() => true);
+setWordHearing(() => true);
+const KIND = process.env.LEARNER ?? "average";
+const EASE = { strong: 1.4, average: 1, struggling: 0.7, irregular: 1 }[KIND] ?? 1;
+const learner = makeLearner({ seed: SEED, ease: EASE });
+// The irregular learner's days off: about a third at random, and two weeks from day 120 (its own luck, so the learner's stays the same).
+let offSeed = SEED * 7919 + 17;
+const offRandom = () => ((offSeed = (Math.imul(offSeed, 1664525) + 1013904223) >>> 0) / 2 ** 32);
+const dayOff = (day) => KIND === "irregular" && ((day >= 120 && day < 134) || offRandom() < 0.33);
+// The app's memories and the learner's.
+const APP_MEMORY = { read: "read", listen: "hear", write: "write", speak: "say" };
 
 // The step's activity, as session.js names it.
 function activityOf(step) {
@@ -114,11 +130,22 @@ const kinds = { lesson: {}, practice: {} }; // questions by exercise
 const dup = {};
 const spent = { tooEasy: 0, fitting: 0, tooHard: 0, total: 0 }; // the learner's chance of recall before each question's main memory
 const lessonsSeen = new Set();
+// The sweet spot (strategy): measured per session, per question and per word.
+const sweet = {
+  sessions: [], // { day, mode, questions, right, news } per session
+  truth: { asked: 0, right: 0 }, // questions on a memory at Gold or more, due: right?
+  fallback: { asked: 0, easier: 0, byMemory: {} }, // questions chosen for a memory's tier: an easier exercise than its ladder's first?
+  firstMet: new Map(), // unit → day met
+  reached: { 3: new Map(), 4: new Map() }, // tier → unit → first day at it
+  due: [], // { day, due memories }
+};
+const exerciseName = (step) => (step.mode ? `${step.kind}/${step.mode}` : step.kind);
 let at = Date.UTC(2026, 11, 15, 13); // 8 am in Bogotá
 const start = at;
 
 for (let day = 1; day <= DAYS; day++) {
-  for (const mode of ["lesson", "practice"]) {
+  for (const mode of dayOff(day) ? [] : ["lesson", "practice"]) {
+    const session = { day, mode, questions: 0, right: 0, news: 0 };
     const plan = process.env.PLANNER === "rules" ? planByRules(mode, undefined, at) : planSession(mode, undefined, at);
     if (!plan?.steps?.length) continue;
     if (plan.lesson) lessonsSeen.add(plan.lesson.id);
@@ -126,6 +153,7 @@ for (let day = 1; day <= DAYS; day++) {
     plan.steps.forEach((step, i) => {
       const t = at + i * 20_000;
       if (step.kind === "intro") {
+        if (!sweet.firstMet.has(step.unit)) sweet.firstMet.set(step.unit, day);
         learner.meet(step.unit, t);
         record([{ concept: step.unit, at: t, outcome: "met", test: "self", skill: "read", activity: "intro" }]);
         return;
@@ -148,13 +176,45 @@ for (let day = 1; day <= DAYS; day++) {
         else if (r < 0.5) spent.tooHard++;
         else spent.fitting++;
       }
+      // Before answering: the app's view of the memory this question was chosen for.
+      const about = step.about ?? main;
+      const appMemory = APP_MEMORY[memory];
+      const st = about ? unitState(about, { now: t }) : null;
+      const strength = st?.strengths?.[appMemory] ?? null;
+      if (strength?.due && strength.tier >= 3) sweet.truth.asked++;
+      if (step.about && step.meaning !== "new" && !step.retry) {
+        const ladder = exerciseLadder(appMemory, strength?.tier ?? 0, { started: Boolean(strength) });
+        // Easier: an exercise further down the memory's ladder than its first (the one its tier asks for); a help step first isn't one.
+        const at = ladder.findIndex(([kind, mode]) => (mode ? `${kind}/${mode}` : kind) === exerciseName(step));
+        const helpFirst = !strength && at > 0 && ladder.slice(0, at).every(([kind, mode]) => (kind === "arrange" && mode === "english") || kind === "repeat-word");
+        sweet.fallback.asked++;
+        const byM = (sweet.fallback.byMemory[appMemory] ??= { asked: 0, easier: 0 });
+        byM.asked++;
+        if (at > 0 && !helpFirst) {
+          sweet.fallback.easier++;
+          byM.easier++;
+        }
+      }
       const result = answerStep(step, t);
+      if (strength?.due && strength.tier >= 3 && result.right) sweet.truth.right++;
+      session.questions++;
+      if (result.right) session.right++;
+      if (step.meaning === "new") session.news++;
       record(rowsOf(step, t, result));
     });
+    if (session.questions) sweet.sessions.push(session);
     if (plan.lesson) finishedLesson(plan.lesson.id, at + plan.steps.length * 20_000);
     at += 30 * 60_000;
   }
   at = start + day * DAY;
+  // End of the day: each word's tier (when it first reached Gold and Platinum) and the due pile.
+  let dueNow = 0;
+  for (const unit of sweet.firstMet.keys()) {
+    const st = unitState(unit, { now: at });
+    for (const tier of [3, 4]) if (st.tier >= tier && !sweet.reached[tier].has(unit)) sweet.reached[tier].set(unit, day);
+    for (const m of ["read", "hear", "write", "say"]) if (st.strengths?.[m]?.due) dueNow++;
+  }
+  sweet.due.push({ day, due: dueNow });
   if (process.env.TRACE) console.error(`day ${day} done, ${(performance.now() / 1000).toFixed(0)} s`);
   if (CHECKS.includes(day)) {
     const met = learner.snapshot(at).filter((one) => one.unit.startsWith("w:") || one.unit.startsWith("c:"));
@@ -204,5 +264,48 @@ report.lessons = lessonsSeen.size;
 report.spent = spent;
 console.log(`questions: lessons ${asked.lesson}, Practice ${asked.practice}; lessons taken ${lessonsSeen.size}`);
 console.log(`questions on a word the learner (before answering) recalled: over 97% ${spent.tooEasy}, 50–97% ${spent.fitting}, under 50% ${spent.tooHard} (of ${spent.total})`);
-writeFileSync("/tmp/simulate-learner.json", JSON.stringify(report, null, 2));
+// The sweet spot, by quarter of the run.
+const pct = (a, b) => (b ? Math.round((100 * a) / b) : null);
+const median = (list) => (list.length ? [...list].sort((a, b) => a - b)[Math.floor(list.length / 2)] : null);
+const quarters = [];
+for (let q = 0; q < 4; q++) {
+  const from = Math.floor((q * DAYS) / 4) + 1;
+  const to = Math.floor(((q + 1) * DAYS) / 4);
+  const sessions = sweet.sessions.filter((one) => one.day >= from && one.day <= to);
+  const shares = sessions.map((one) => one.right / one.questions);
+  const lessons = sessions.filter((one) => one.mode === "lesson");
+  const newShares = lessons.map((one) => one.news / one.questions);
+  const dues = sweet.due.filter((one) => one.day >= from && one.day <= to).map((one) => one.due);
+  quarters.push({
+    days: `${from}-${to}`,
+    sessions: sessions.length,
+    rightMedian: pct(median(shares), 1),
+    rightIn80to90: pct(shares.filter((x) => x >= 0.8 && x <= 0.9).length, shares.length),
+    rightBelow80: pct(shares.filter((x) => x < 0.8).length, shares.length),
+    rightAbove90: pct(shares.filter((x) => x > 0.9).length, shares.length),
+    newMedian: pct(median(newShares), 1),
+    lessonsUnderAQuarterNew: pct(newShares.filter((x) => x < 0.25).length, newShares.length),
+    lessonsWithNothingNew: pct(newShares.filter((x) => x === 0).length, newShares.length),
+    dueAtEnd: dues.at(-1) ?? null,
+    dueMost: dues.length ? Math.max(...dues) : null,
+  });
+}
+// How fast words climb: of the words met at least 45 days before the end, the days from meeting to Gold and to Platinum.
+const climbs = (tier, within) => {
+  const old = [...sweet.firstMet].filter(([, day]) => day <= DAYS - 45);
+  const days = old.map(([unit, day]) => (sweet.reached[tier].has(unit) ? sweet.reached[tier].get(unit) - day : Infinity));
+  const finite = days.filter(Number.isFinite);
+  return { words: old.length, medianDays: median(finite), within: pct(days.filter((d) => d <= within).length, old.length), never: pct(days.filter((d) => !Number.isFinite(d)).length, old.length) };
+};
+report.sweet = {
+  learner: KIND,
+  quarters,
+  safeQuestions: pct(spent.tooEasy, spent.total),
+  toGold: climbs(3, 14),
+  toPlatinum: climbs(4, 30),
+  goldTrue: { asked: sweet.truth.asked, right: pct(sweet.truth.right, sweet.truth.asked) },
+  fallbacks: { asked: sweet.fallback.asked, easier: pct(sweet.fallback.easier, sweet.fallback.asked), byMemory: Object.fromEntries(Object.entries(sweet.fallback.byMemory).map(([m, v]) => [m, pct(v.easier, v.asked)])) },
+};
+console.log(`sweet spot (${KIND}): ${JSON.stringify(report.sweet, null, 1)}`);
+writeFileSync(process.env.OUT ?? "/tmp/simulate-learner.json", JSON.stringify(report, null, 2));
 process.exit(0);
