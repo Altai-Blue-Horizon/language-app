@@ -35,7 +35,7 @@ import { chooseEngine, loadingText, readyWhisper, speechApi, wakeSpeech } from "
 import { typedResult, typedWord } from "./typed.js";
 import { wordSubjectVariants, asWritten as subjectsAsWritten, genderVariants, sameEnglishVariants, subjectVariants } from "./subjects.js";
 import { optionText, separatorOf } from "./pack-format.js";
-import { fillChoices, heardChoices, readingOfForm, matchEnglish, meaningChoices, meaningOfWord, meaningsOfWord, shortMeaning, strayTile, targetOf } from "./new-words.js";
+import { fillChoices, heardChoices, lemmasOf, readingOfForm, matchEnglish, meaningChoices, meaningOfWord, meaningsOfWord, shortMeaning, strayTile, targetOf } from "./new-words.js";
 import { loadPictures, pictureNode } from "./pictures.js";
 import { finishedGame, finishedLesson, finishedPractice, finishedSession, lessonsFinished } from "./done.js";
 import { applyPlacement, keepPlacement, placedSeeds, placementPlan } from "./placement.js";
@@ -1391,7 +1391,8 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
         const options = shuffled([item.means, ...wrongHeard], `${item.id}:meaning`);
         game = ui.choiceList(options, options.indexOf(item.means), { onAnswer: answered, lang: "en" });
         answerOf = ({ picked }) => options[picked];
-        record = (correct) => ({ activity: "listen-meaning", options: options.length, patterns: correct ? "right" : "wrong" });
+        // Its words heard and understood when it's right, as Translate counts them for reading (14 Dec 2026: hearing counts what tests it).
+        record = (correct) => ({ activity: "listen-meaning", options: options.length, patterns: correct ? "right" : "wrong", words: correct ? Object.fromEntries(lemmasOf(item).map((word) => [word, "right"])) : {} });
         current.pick = (n) => game.lxPick(n);
       } else {
         label = PROMPTS.listenOrder;
@@ -1403,7 +1404,7 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
         // Your order growing a row as tiles go in: the step fits again (only ever tighter).
         game.lxOnChange = () => fit();
         answerOf = ({ placed }) => placed && withCapital(answerText(placed, item.punct));
-        record = (correct, _, report) => ({ activity: "listen-order", patterns: correct ? "right" : "wrong", slip: placedSlip(correct, report) });
+        record = (correct, _, report) => ({ activity: "listen-order", patterns: correct ? "right" : "wrong", words: correct ? Object.fromEntries(lemmasOf(item).map((word) => [word, "right"])) : {}, slip: placedSlip(correct, report) });
         current.check = () => game.lxCheck();
         wordsShown = words;
       }

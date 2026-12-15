@@ -173,6 +173,11 @@ export function seeStep(entry, pool, { isNew = false, again = false } = {}) {
 /** A thing's drawing, where it has one that's drawn: what a question about it by itself shows beside its English. */
 const pictureOf = (entry) => (entry.thing.picture && hasPicture(entry.thing.picture) ? { picture: entry.thing.picture } : {});
 
+/** A new thing's introduction card (strategy, Items first): the thing, what it means, its sound and its drawing; no question. */
+export function introStep(entry) {
+  return { kind: "intro", unit: entry.thing.unit, target: entry.thing.lemma ?? null, phrase: entry.thing.phrase ?? null, text: entry.text, means: entry.means, ...pictureOf(entry) };
+}
+
 /** A question from English: which of these says it? Words you know or this lesson's. Its drawing beside the English, where it has one. */
 export function wordStep(entry, pool) {
   const seed = `word:${entry.key}`;
@@ -518,8 +523,7 @@ export function lessonSteps(lesson, lessons, ctx, { allowed = null, count = less
     for (const thing of things) {
       if (thing.formOnly || introduced.has(thing.unit)) continue;
       introduced.add(thing.unit);
-      const shown = entry(thing);
-      steps.push({ kind: "intro", unit: thing.unit, target: thing.lemma ?? null, phrase: thing.phrase ?? null, text: shown.text, means: shown.means, ...pictureOf(shown) });
+      steps.push(introStep(entry(thing)));
     }
   };
   // The first things: up to 3 shown alone, things you can see first.

@@ -2,6 +2,16 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 15 Dec 2026 – Learning rules, step 2: the new planner, built beside the old
+
+public/js/study/ladder.js holds the strategy's session rules as plain functions (exercise ladder by a memory's tier, help first, whole
+sentences from Platinum when every word is Gold, a new thing's four meetings spread over the session, most urgent first, earlier units at
+most a third). plan.js rulesPlan/planByRules builds a lesson's or Practice's session from them in planSession's shape; nothing in the app
+calls it yet (steps 3 and 4 switch lessons, then Practice). Listening exercises answered right now credit hearing for each word of the
+sentence, as reading exercises already did for reading, so a word's hearing can climb. One new thing for every four questions
+(session-size.js) moves with the lessons in step 3: the old lesson loop can't fill a session around fewer new words (Dutch l005 came out at
+9 questions), and the rules planner fills with reviews. test-new-ideas now plays a lesson over as many sessions as it takes, as the app does.
+
 ## 14 Dec 2026 – Learning rules, step 1: four memories and credit by what an exercise tests
 
 Built as the strategy says (Practice and timing, Answer rules). No learner data changes: every answer is stored with its exercise, so the

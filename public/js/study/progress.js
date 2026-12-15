@@ -37,7 +37,7 @@
 // (a level 0–4, due, slipping, counts). Which strengths you train and the recall they're due at are Settings → Study →
 // Remembering (settings.js memory).
 
-import { KINDS, KNOWN_AT, SKILLS, calibration as calibrate, kindOf, knownUntil, levelOfMemory, recallAt, replay, strengthAt } from "./scheduler.js";
+import { KINDS, KNOWN_AT, SKILLS, calibration as calibrate, kindOf, knownUntil, levelOfMemory, nextMemory, recallAt, replay, strengthAt, tierOfMemory } from "./scheduler.js";
 import { getStudySettings, onStudySettingsChange } from "./settings.js";
 import { CHARACTERS, onScriptChange, scriptOf } from "./script.js";
 import { chosenHere, learning, setLearning } from "./learning.js";
@@ -1086,6 +1086,18 @@ export function conceptState(concept, { lang = learning(), now = Date.now(), unt
     lastAt: state.lastAt,
     isNew: state.isNew,
   };
+}
+
+/**
+ * Whether a right answer now would lift a strength into its next tier (strategy: "can climb" is calculated per item): what Practice's room
+ * goes to once what's due is asked. False for one never tested, and for one answered today (a second right answer the same day adds nothing).
+ */
+export function climbsIfRight(unit, skill, { lang = learning(), now = Date.now() } = {}) {
+  const kind = kindOf(unit);
+  const memory = kind ? memoryOf(lang, unit).strengths[skill] : null;
+  if (!memory) return false;
+  const next = nextMemory(kind, memory, now, "good");
+  return tierOfMemory(kind, next) > tierOfMemory(kind, memory);
 }
 
 /** A strength's predicted recall right now (0–1), or null when it has never been tested. */

@@ -35,13 +35,14 @@ import { PAST_FIRST, fillChoices, firstSentenceOf, isHeavy, isNotFirst, lemmasOf
 import { lessonForms, pathBuild, pathLessons, pathThing, pathWarm, taughtForm, warmPath } from "./path.js";
 import { spelledAlike } from "../lang/index.js";
 import { pictureOfWord } from "./pictures.js";
-import { isQuestion, lessonSteps, poolOf, seeStep, shownThing, speakWordStep, translateStep, typeWordStep, wordStep } from "./lesson.js";
+import { introStep, isQuestion, lessonSteps, nextThings, poolOf, seeStep, shownThing, speakWordStep, translateStep, typeWordStep, wordStep } from "./lesson.js";
+import { NEW_MEETINGS, byUrgency, earlierUnitsShare, exerciseLadder, interleave, readsWord, wholeSentenceFits } from "./ladder.js";
 import { ideaLine, ideaName } from "./idea-parts.js";
 import { conceptLabel, focusNow } from "./concept-focus.js";
 import { lastLessonFinished, lessonsFinished, practicedToday, practicesDone, practicesSinceLesson } from "./done.js";
 import { addMarked, markedOn, placeAt, placeOn, placementOn } from "./path-place.js";
-import { TESTS, asked as askedRow, canonicalUnit, conceptState, evidenceSince, evidenceVersion, gradeOf, itemEvidence, langOf, latestBefore, memoryNow, recentEvidence, record, studiedUnits, unitEvidence, unitState } from "./progress.js";
-import { SKILLS, dueAtOf, recallAt } from "./scheduler.js";
+import { TESTS, asked as askedRow, canonicalUnit, climbsIfRight, conceptState, evidenceSince, evidenceVersion, gradeOf, itemEvidence, langOf, latestBefore, memoryNow, recentEvidence, record, studiedUnits, unitEvidence, unitState } from "./progress.js";
+import { IDEA_TIER_CAP, SKILLS, dueAtOf, recallAt, tierOf } from "./scheduler.js";
 import { indexed, stateOf, wordEntries, wordEntry, wordIndexVersion } from "../know/word-index.js";
 import { DAY_STARTS, dayKey, dayNumber } from "../know/streak.js";
 import { LENGTHS, WAYS, getStudySettings } from "./settings.js";
@@ -368,7 +369,10 @@ function planState(unit, lang, now, memory) {
   const strengths = {};
   for (const skill of SKILLS) {
     const kept = entry?.[skill];
-    strengths[skill] = kept && s.strengths[skill] ? { ...s.strengths[skill], recall: recallAt(unit[0], { stability: kept.stability, last_review: kept.last }, now) } : null;
+    // Its tier (the ladder's step and the whole-sentence rule read it) and when it was last answered (once a day a memory): from what the
+    // index keeps. An idea held at Getting there is held at its tier cap too, as tierOfMemory holds it.
+    const tier = kept ? (unit.startsWith("p:") && kept.level <= 2 ? Math.min(IDEA_TIER_CAP, tierOf(kept.stability)) : tierOf(kept.stability)) : 0;
+    strengths[skill] = kept && s.strengths[skill] ? { ...s.strengths[skill], recall: recallAt(unit[0], { stability: kept.stability, last_review: kept.last }, now), tier, stability: kept.stability, lastAt: kept.last } : null;
   }
   const state = s
     ? { ...s, strengths }
@@ -1848,6 +1852,217 @@ export function planSession(mode, arg, now = Date.now()) {
     };
   }
   return plan;
+}
+
+// ---------- a session planned by the learning rules (strategy, Practice and timing; Rafael, 14 Dec 2026; the rules: ladder.js) ----------
+// What fills a session: due memories, the lowest recall first, each memory once a day; in a lesson its new things (four meetings each) and
+// due memories from earlier units up to a third of it; then room left (a lesson: its unit's newest things; Practice: the weakest). Each
+// question's exercise follows its memory's tier (exerciseLadder), a whole sentence only when every word in it is Gold or more there.
+
+/**
+ * A session by the learning rules: { steps, newThings }. Each question carries about (the unit it was chosen for) and why (due · room; a new
+ * thing's meetings have meaning "new"), so a test or a screen can say why it came. Used by lessons and Practice.
+ */
+function rulesPlan(ctx, settings, { lesson = null, lessons = null, count = questionsOf(settings.session.size), newItems = 0 } = {}) {
+  const allowed = Object.keys(WAYS).filter((way) => settings.quick.include[way]);
+  const train = memoryNow().train;
+  const today = dayKey(ctx.now);
+  const pool = lesson ? poolOf(lesson, lessons, ctx) : practicePool(ctx);
+  const entryOf = (unit, thing = null) => pool.find((one) => one.thing.unit === unit) ?? (thing ? { key: thing.lemma ?? thing.phrase, thing, own: true, ...shownThing(thing) } : null);
+  const strength = (unit, memory) => ctx.st(unit).strengths[memory] ?? null;
+  const tierIn = (unit, memory) => strength(unit, memory)?.tier ?? 0;
+  const answeredToday = (unit, memory) => {
+    const one = strength(unit, memory);
+    return Boolean(one?.lastAt) && dayKey(one.lastAt) === today;
+  };
+  // What a sentence may hold: words and phrases you read (reading Silver or more: ladder.js readsWord), and those this session introduces.
+  const meeting = new Set();
+  const reads = (unit) => meeting.has(unit) || readsWord(tierIn(unit, "read"));
+  const unitsOf = (item) => [...lemmasOf(item).map((lemma) => `w:${lemma}`), ...(item.chunks ?? []).map((id) => `c:${id}`)];
+  const usedItems = new Set();
+  // Sentences by the units they hold: the lesson's first (a lesson asks on its own sentences where it can), then every one the plan has.
+  const own = lesson ? new Set((lesson.items ?? []).filter((id) => ctx.byId.has(id))) : new Set();
+  const infos = [...[...own].map((id) => ctx.byId.get(id)), ...ctx.infos.filter((info) => !own.has(info.item.id))];
+  const holding = new Map();
+  for (const info of infos) for (const unit of [...unitsOf(info.item), ...sentenceUnits(info.item)]) holding.set(unit, [...(holding.get(unit) ?? []), info]);
+  const sentenceFor = (unit, { gap = false, whole = null } = {}) => {
+    const fits = (info) => {
+      const item = info.item;
+      if (usedItems.has(item.id) || isNotFirst(item) || resting(info, ctx.now)) return false;
+      if (gap && !(item.gap && `w:${targetOf(item)}` === unit)) return false;
+      if (!unitsOf(item).every((one) => one === unit || reads(one))) return false;
+      return !whole || wholeSentenceFits(unitsOf(item).map((one) => tierIn(one, whole)));
+    };
+    // The one asked least lately, so a word comes back in other sentences.
+    return (holding.get(unit) ?? []).filter(fits).sort((a, b) => (a.lastAt ?? 0) - (b.lastAt ?? 0))[0]?.item ?? null;
+  };
+  const sentences = () => infos.map((info) => info.item);
+  const canAsk = (exercise, item = null) => (exercise[0] === "intro" || usable(exercise, allowed, settings)) && (!item || canPlay(exercise, item, settings));
+
+  // One exercise on one unit, or null when it can't be asked (no fitting sentence, a game turned off, no sound here).
+  function build(unit, memory, exercise, { isNew = false } = {}) {
+    const [kind, mode] = exercise;
+    const word = unit.startsWith("w:") ? unit.slice(2) : null;
+    const entry = () => entryOf(unit);
+    const onItem = (item, step) => (item && canAsk(exercise, item) ? (usedItems.add(item.id), { ...step, item, skill: memory }) : null);
+    if (kind === "see") {
+      const one = entry();
+      return one && canAsk(exercise) ? seeStep(one, pool, { isNew }) : null;
+    }
+    if (kind === "type-word" || kind === "say-word" || kind === "repeat-word") {
+      const one = entry();
+      if (!one || !canAsk(exercise) || (kind === "repeat-word" && !hearsWordHere(one.text))) return null;
+      return kind === "type-word" ? typeWordStep(one) : speakWordStep(one, kind);
+    }
+    if (kind === "meaning") {
+      if (!word) return null;
+      const item = sentenceFor(unit);
+      return item && meaningChoices(word, item, { known: (lemma) => reads(`w:${lemma}`) }) ? onItem(item, { kind, target: word }) : null;
+    }
+    if (kind === "translate") {
+      const item = sentenceFor(unit);
+      return item && canAsk(exercise, item) ? (usedItems.add(item.id), { ...translateStep(item, sentences(), pool, isNew && word ? { news: [word] } : {}), skill: "read" }) : null;
+    }
+    if (kind === "type-gap" || kind === "hear-gap") {
+      // Any sentence with the word: its gap goes on that word (the pack's own gap where it's that one), so every word can be typed in a gap.
+      const item = word ? (sentenceFor(unit, { gap: true }) ?? sentenceFor(unit)) : null;
+      const at = item ? item.words.findIndex(([, lemma]) => lemma === word) : -1;
+      if (at < 0) return null;
+      const gapped = item.gap?.index === at ? item : { ...item, gap: { index: at, options: [] } };
+      return onItem(gapped, { kind, target: word });
+    }
+    if (kind === "arrange") return onItem(sentenceFor(unit), { kind, mode });
+    if (kind === "listen") return onItem(sentenceFor(unit, { whole: mode === "type" ? "hear" : null }), { kind, mode });
+    if (kind === "type") return onItem(sentenceFor(unit, { whole: "write" }), { kind });
+    if (kind === "say") return onItem(sentenceFor(unit, { whole: "say" }), { kind, mode });
+    return null;
+  }
+  // A memory's question: the first exercise of its ladder that can be asked. An idea (a pattern) is asked on sentences only.
+  const SENTENCE_KINDS = new Set(["translate", "listen", "type", "say", "arrange"]);
+  function question(unit, memory) {
+    const started = Boolean(strength(unit, memory));
+    let ladder = exerciseLadder(memory, tierIn(unit, memory), { started });
+    if (unit.startsWith("p:")) ladder = ladder.map(([kind, mode]) => (kind === "see" || kind === "meaning" ? ["translate"] : [kind, mode])).filter(([kind]) => SENTENCE_KINDS.has(kind));
+    for (const exercise of ladder) {
+      const step = build(unit, memory, exercise);
+      if (step) return { ...step, about: unit };
+    }
+    return null;
+  }
+
+  // 1. A lesson's new things, each with its meetings (ladder.js NEW_MEETINGS).
+  const news = [];
+  if (lesson && newItems > 0) {
+    const todo = nextThings(lesson, ctx.byId).filter((thing) => (thing.formOnly ? !ctx.formMet(thing) : ctx.st(thing.unit).isNew)).slice(0, newItems);
+    for (const thing of todo) {
+      if (thing.formOnly) {
+        // A new form of a word you know: met in a sentence that shows it, its English built from tiles.
+        const forms = new Set((thing.forms ?? []).map((form) => form.toLocaleLowerCase()));
+        const info = infos.find((one) => !usedItems.has(one.item.id) && one.item.words.some(([text]) => forms.has(text.toLocaleLowerCase().replace(/[^\p{L}\p{M}\p{N}]+$/u, ""))) && unitsOf(one.item).every(reads));
+        if (info) {
+          usedItems.add(info.item.id);
+          news.push([{ step: { ...translateStep(info.item, sentences(), pool, { news: [thing.lemma] }), skill: "read", meaning: "new" }, after: 0 }]);
+        }
+        continue;
+      }
+      const entry = entryOf(thing.unit, thing);
+      meeting.add(thing.unit);
+      const meetings = [];
+      for (const { exercise, after } of NEW_MEETINGS) {
+        const step = exercise[0] === "intro" ? introStep(entry) : exercise[0] === "type-gap" ? (build(thing.unit, "write", exercise, { isNew: true }) ?? build(thing.unit, "write", ["type-word"])) : build(thing.unit, exercise[0] === "see" ? "read" : "write", exercise, { isNew: true });
+        if (step) meetings.push({ step: { ...step, meaning: "new", about: thing.unit }, after });
+      }
+      if (meetings.length > 1) news.push(meetings);
+      else meeting.delete(thing.unit);
+    }
+  }
+  // A lesson's idea, new to you: first shown in a sentence of the lesson that shows it (its card follows that sentence, below).
+  const pattern = lesson?.concept?.pattern ?? null;
+  if (pattern && ctx.st(`p:${pattern}`).isNew) {
+    const info = infos.find((one) => own.has(one.item.id) && !usedItems.has(one.item.id) && one.item.concepts?.includes(pattern) && unitsOf(one.item).every(reads));
+    if (info) {
+      usedItems.add(info.item.id);
+      news.unshift([{ step: { ...translateStep(info.item, sentences(), pool), skill: "read", meaning: "new" }, after: 0 }]);
+    }
+  }
+  const newQuestions = news.reduce((n, meetings) => n + meetings.filter(({ step }) => isQuestion(step)).length, 0);
+
+  // 2. Due memories, the lowest recall first: a lesson's own unit before earlier units (those up to a third of the session).
+  const unitOfLesson = lesson?.unit?.id ?? null;
+  const inUnit = new Set(lesson ? (lessons ?? []).filter((one) => one.unit?.id && one.unit.id === unitOfLesson).flatMap((one) => one.things.map((thing) => thing.unit)) : []);
+  for (const thing of lesson?.things ?? []) inUnit.add(thing.unit);
+  const due = [];
+  for (const unit of new Set(studiedUnits(contentLanguage()))) {
+    if (!/^[wcp]:/.test(unit) || meeting.has(unit)) continue;
+    const st = ctx.st(unit);
+    if (st.isNew) continue;
+    for (const memory of train) {
+      const one = st.strengths[memory];
+      if (one?.due && !answeredToday(unit, memory)) due.push({ unit, memory, recall: one.recall, own: !lesson || inUnit.has(unit) });
+    }
+  }
+  const reviews = [];
+  const asked = new Set();
+  const room = () => count - newQuestions - reviews.length;
+  let earlier = 0;
+  const take = (wanted, why) => {
+    if (room() <= 0 || asked.has(wanted.unit)) return;
+    if (lesson && !wanted.own && earlier >= earlierUnitsShare(count)) return;
+    const step = question(wanted.unit, wanted.memory);
+    if (!step) return;
+    asked.add(wanted.unit);
+    if (lesson && !wanted.own) earlier++;
+    reviews.push({ ...step, meaning: step.meaning ?? (why === "due" ? "review" : null), why });
+  };
+  for (const wanted of byUrgency(due)) take(wanted, "due");
+
+  // 3. Room left. A lesson: its unit's newest things, a memory not yet started first (writing or saying it begins here), then the weakest.
+  // Practice: memories a right answer would lift a tier today (progress.js climbsIfRight); nothing else, as an early review adds little.
+  if (room() > 0) {
+    const candidates = [];
+    for (const unit of lesson ? [...inUnit] : new Set(studiedUnits(contentLanguage()))) {
+      if (!/^[wc]:/.test(unit) || meeting.has(unit) || asked.has(unit)) continue;
+      const st = ctx.st(unit);
+      if (st.isNew) continue;
+      for (const memory of train) {
+        if (answeredToday(unit, memory)) continue;
+        const started = Boolean(st.strengths[memory]);
+        if (!lesson && (!started || !climbsIfRight(unit, memory, { now: ctx.now }))) continue;
+        candidates.push({ unit, memory, recall: started ? st.strengths[memory].recall : -1, firstAt: st.firstAt ?? 0, own: true });
+      }
+    }
+    const order = lesson ? [...candidates].sort((a, b) => b.firstAt - a.firstAt || a.recall - b.recall) : byUrgency(candidates);
+    for (const wanted of order) take(wanted, "room");
+  }
+
+  // 4. In order: the reviews spread, each new thing's meetings among them; a lesson's idea after the first sentence that shows it.
+  const steps = interleave(reviews, news.map((meetings) => meetings));
+  if (pattern && ctx.st(`p:${pattern}`).isNew) {
+    const at = steps.findIndex((step) => step.item?.concepts?.includes(pattern));
+    if (at >= 0) steps.splice(at + 1, 0, { kind: "meet", item: steps[at].item, concept: { pattern, line: ideaLine(contentLanguage(), pattern, (word) => ctx.known(word)) ?? lesson.concept.line, name: ideaName(contentLanguage(), pattern, (word) => ctx.known(word)) ?? PATTERNS[pattern]?.name ?? lesson.title }, meaning: "new" });
+  }
+  return { steps, newThings: news.length };
+}
+
+/**
+ * A lesson's or Practice's session by the learning rules (rulesPlan), in planSession's shape. mode: "lesson" (arg: a lesson's id, else the
+ * next) or "practice".
+ */
+export function planByRules(mode, arg, now = Date.now()) {
+  const settings = getStudySettings();
+  const ctx = context(now, mode === "practice" ? focusNow() : null);
+  if (mode === "lesson") {
+    const lessons = pathLessons();
+    const lesson = arg ? lessons.find((one) => one.id === arg) : nextLesson(ctx, lessons);
+    if (!lesson) return { title: "Lessons", steps: [], empty: `You've done every ${learningName()} lesson here.`, pose: "lounge", next: { label: "See what's next", href: MORE_LESSONS } };
+    const sized = sessionOfLesson(ctx, settings);
+    const { steps } = rulesPlan(ctx, settings, { lesson, lessons, count: sized.count, newItems: lesson.full ? 0 : sized.newItems });
+    let pool = null;
+    return { title: lesson.title, steps, lessonPool: () => (pool ??= poolOf(lesson, lessons, ctx)), lesson: { id: lesson.id, title: lesson.title, n: lesson.n ?? null, full: Boolean(lesson.full), worked: Boolean(lesson.worked), units: lesson.things.map((thing) => thing.unit), own: lesson.things.filter((thing) => !thing.formOnly).map((thing) => thing.unit), idea: lesson.teaches?.idea ?? null }, retries: true };
+  }
+  const { steps } = rulesPlan(ctx, settings, {});
+  if (!steps.length) return { title: "Practice", steps: [], empty: "There's nothing to practice yet. Your first lesson gives you something to work with.", pose: "lounge" };
+  return { title: "Practice", steps, practice: true, retries: true };
 }
 
 let lastContext = null;

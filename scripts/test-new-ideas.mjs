@@ -115,14 +115,19 @@ function play(step, at) {
     ...lemmasOf(item).map((word) => ({ concept: `w:${word}`, at, outcome: answerWords ?? (word === step.target ? "right" : "met"), test, skill: step.skill ?? "read", activity: step.kind, item: item.id })),
   ]);
 }
-// A lesson played through and finished, as a session does; the time after it.
+// A lesson played through and finished, as sessions do: a lesson bigger than a session takes several (session-size.js: one new thing for every
+// four questions), each ending as a session ends; the time after it.
 function doLesson(at, id) {
-  const plan = planSession("lesson", id, at);
-  eq(plan.lesson?.id, id, "the lesson planned");
-  plan.steps.forEach((step, i) => play(step, at + i * 30_000));
-  const end = at + plan.steps.length * 30_000;
-  finishedLesson(id, end);
-  return end + 60_000;
+  for (let n = 0; n < 12; n++) {
+    const plan = planSession("lesson", id, at);
+    eq(plan.lesson?.id, id, "the lesson planned");
+    plan.steps.forEach((step, i) => play(step, at + i * 30_000));
+    at += plan.steps.length * 30_000;
+    finishedLesson(id, at);
+    at += 60_000;
+    if (pathOverview(400, at).lessons.find((lesson) => lesson.id === id)?.state === "done") return at;
+  }
+  throw new Error(`${id} not finished after 12 sessions`);
 }
 // Every lesson of the path in order up to and including lessons[last] (a unit's whole lesson too, as a learner meets it); the time after.
 function playThrough(lessons, last, at = T0) {

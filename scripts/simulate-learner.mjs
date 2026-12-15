@@ -3,10 +3,11 @@
 // learner can really do (its hidden memories) beside what the app shows (tiers). A test tool: it changes nothing in the app.
 //   node scripts/simulate-learner.mjs [days=84] [seed=1]   (prints a report; writes it as JSON to /tmp/simulate-learner.json)
 // The routine: one lesson session and one Practice session a day at Standard size (15 questions). The learner can always speak.
+// PLANNER=rules: the sessions planned by the learning rules (plan.js planByRules) instead of the app's current ones.
 // Limits: the unit's stops (story, speaking task, test) are not played; a missed question's retry inside a session is not played.
 import { readFileSync, writeFileSync } from "node:fs";
 import { clearProgress, record, unitState, TESTS } from "../public/js/study/progress.js";
-import { lessonSession, planSession } from "../public/js/study/plan.js";
+import { lessonSession, planByRules, planSession } from "../public/js/study/plan.js";
 import { setStudySetting } from "../public/js/study/settings.js";
 import { sentenceUnits } from "../public/js/study/content.js";
 import { targetOf } from "../public/js/study/new-words.js";
@@ -95,7 +96,8 @@ function rowsOf(step, at, result) {
   const one = (w, target) => row(`w:${w}`, w === target ? overall : "met");
   switch (a) {
     case "translate": { const news = new Set(step.news ?? []); return [...pat(overall), ...words.map((w) => row(`w:${w}`, result.right ? "right" : news.has(w) ? "wrong" : "met"))]; }
-    case "choose": case "arrange": case "place": case "listen-meaning": case "listen-order": return [...pat(overall), ...words.map((w) => row(`w:${w}`, "met"))];
+    case "choose": case "arrange": case "place": return [...pat(overall), ...words.map((w) => row(`w:${w}`, "met"))];
+    case "listen-meaning": case "listen-order": return [...pat(overall), ...words.map((w) => row(`w:${w}`, result.right ? "right" : "met"))];
     case "arrange-english": return pat(overall);
     case "fill": case "type-gap": return [...pat(overall), ...words.map((w) => one(w, gap))];
     case "hear-gap": return [...pat("met"), ...words.map((w) => one(w, gap))];
@@ -108,6 +110,8 @@ function rowsOf(step, at, result) {
 const TIER = ["none", "Bronze", "Silver", "Gold", "Platinum", "Sapphire", "Emerald", "Ruby", "Diamond"];
 const report = { days: DAYS, seed: SEED, checks: [] };
 const asked = { lesson: 0, practice: 0 };
+const kinds = { lesson: {}, practice: {} }; // questions by exercise
+const dup = {};
 const spent = { tooEasy: 0, fitting: 0, tooHard: 0, total: 0 }; // the learner's chance of recall before each question's main memory
 const lessonsSeen = new Set();
 let at = Date.UTC(2026, 11, 15, 13); // 8 am in Bogotá
@@ -115,7 +119,7 @@ const start = at;
 
 for (let day = 1; day <= DAYS; day++) {
   for (const mode of ["lesson", "practice"]) {
-    const plan = planSession(mode, undefined, at);
+    const plan = process.env.PLANNER === "rules" ? planByRules(mode, undefined, at) : planSession(mode, undefined, at);
     if (!plan?.steps?.length) continue;
     if (plan.lesson) lessonsSeen.add(plan.lesson.id);
     if (process.env.TRACE && mode === "lesson" && day % 5 === 0) console.error(`day ${day} lesson ${plan.lesson?.id} new items ${JSON.stringify(lessonSession(at))} intros ${plan.steps.filter((s) => s.kind === "intro").length}`);
@@ -132,6 +136,9 @@ for (let day = 1; day <= DAYS; day++) {
       }
       if (!isQuestion(step)) return;
       asked[mode]++;
+      const kindName = activityOf(step);
+      if (process.env.TRACE_MEM) { const k = `${day}|${step.unit ?? step.item?.id}|${ASKS[kindName]?.[0]}`; dup[k] = (dup[k] ?? 0) + 1; }
+      kinds[mode][kindName] = (kinds[mode][kindName] ?? 0) + 1;
       const [memory] = ASKS[activityOf(step)] ?? ["read"];
       const main = step.unit ?? (step.item && (step.item.gap ? `w:${targetOf(step.item)}` : null));
       if (main && learner.met(main)) {
@@ -175,7 +182,24 @@ if (process.env.TRACE) {
     if (fresh.length) console.error(`still new in ${lesson.id}: ${fresh.join(", ")}`);
   }
 }
+if (process.env.TRACE_MEM) {
+  const sums = {};
+  for (const one of learner.snapshot(at).filter((x) => x.unit.startsWith("w:"))) {
+    const st = unitState(one.unit, { now: at });
+    for (const m of ["read", "hear", "write", "say"]) {
+      const t = st.strengths[m]?.tier ?? 0;
+      sums[m] ??= {};
+      sums[m][t] = (sums[m][t] ?? 0) + 1;
+    }
+  }
+  console.error("tiers by memory: " + JSON.stringify(sums));
+  const twice = {};
+  for (const [k, n] of Object.entries(dup)) if (n > 1) { const m = k.split("|")[2]; twice[m] = (twice[m] ?? 0) + n - 1; }
+  console.error("asked again the same day, by memory: " + JSON.stringify(twice));
+}
 report.asked = asked;
+report.kinds = kinds;
+for (const mode of ["lesson", "practice"]) console.log(`${mode} exercises: ${Object.entries(kinds[mode]).sort((a, b) => b[1] - a[1]).map(([k, n]) => `${k} ${n}`).join(", ")}`);
 report.lessons = lessonsSeen.size;
 report.spent = spent;
 console.log(`questions: lessons ${asked.lesson}, Practice ${asked.practice}; lessons taken ${lessonsSeen.size}`);
