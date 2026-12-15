@@ -10,7 +10,7 @@
   },
   {
    "unit": "tarih",
-   "wrong": "Жаңбыр жауды себебі үйде қалдық.",
+   "wrong": "Жаңбыр жауды, себебі үйде қалдық.",
    "right": "Жаңбыр жауғандықтан, үйде қалдық.",
    "reason": "Себебі opens the reason, not the result; -ғандықтан puts the reason first."
   },
@@ -42,7 +42,7 @@
    "unit": "bilim",
    "wrong": "Бұл үй темірден жасады.",
    "right": "Бұл үй темірден жасалған.",
-   "reason": "When nobody is named, the verb takes -ыл, -ал: жасалған."
+   "reason": "When nobody is named, the verb takes -л after a vowel (жаса-л-ған), else -ыл, -іл."
   },
   {
    "unit": "bilim",
@@ -130,9 +130,9 @@
   },
   {
    "unit": "aqparat",
-   "wrong": "Жаңа мектеп ашылмақ болды еді.",
+   "wrong": "Жаңа мектеп ашпақ.",
    "right": "Жаңа мектеп ашылмақ.",
-   "reason": "-мақ alone says is to: no other verb is needed."
+   "reason": "Ашпақ is going to open something; what is opened by others needs -ыл-: ашылмақ."
   },
   {
    "unit": "qogam",
@@ -148,9 +148,9 @@
   },
   {
    "unit": "anyz",
-   "wrong": "Ертеде бір хан болды бар.",
+   "wrong": "Ертеде бір хан бар.",
    "right": "Ертеде бір хан болыпты.",
-   "reason": "A tale says what once was with -ыпты."
+   "reason": "A tale says what once was with -ыпты: болыпты."
   },
   {
    "unit": "anyz",
@@ -172,9 +172,9 @@
   },
   {
    "unit": "bolashaq",
-   "wrong": "Біз жазысамыз бір-бірімізге.",
-   "right": "Біз жазысамыз.",
-   "reason": "The -с already says to each other."
+   "wrong": "Мен досыма жазысамын.",
+   "right": "Мен досыммен жазысамын.",
+   "reason": "Жазысу is done together, so the other person takes -мен: досыммен."
   }
  ]
 }

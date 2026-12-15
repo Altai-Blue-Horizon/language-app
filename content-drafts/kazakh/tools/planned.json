@@ -230,7 +230,7 @@
   "title": "Білім мен ғылым",
   "place": "aqtobe",
   "canDo": "Explain how something works and describe a course of study",
-  "grammar": "passive -ыл/-ін, -у арқылы, -ып табылады (read only)",
+  "grammar": "passive -ыл/-ін, -у арқылы",
   "lessons": [
    "subjects and research, taking notes",
    "how things are made, following instructions",
@@ -245,7 +245,7 @@
   "title": "Салт-дәстүр",
   "place": "turkistan",
   "canDo": "Explain a custom: who does it, when and why",
-  "grammar": "-атын болған, -са керек (must be), reciprocal -с (көрісу, сөйлесу, жазысу)",
+  "grammar": "-са, … -ар еді (would), reciprocal -с (сендесу, көрісу)",
   "lessons": [
    "тұсаукесер",
    "шілдехана, сүйінші",
@@ -350,7 +350,7 @@
   "title": "Қоғам",
   "place": "atyrau",
   "canDo": "Talk about your town, its services and volunteering",
-  "grammar": "бір-бірі, өз, -ушылар, қанша … сонша (as much … as), соншалықты (so)",
+  "grammar": "бір-бірі, өз, -ушылар, қанша … сонша (as much … as)",
   "lessons": [
    "public services",
    "volunteering",

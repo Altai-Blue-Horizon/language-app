@@ -19,6 +19,7 @@ s Баспасөз бұл туралы көп жазды. | The press wrote a lo
 s Баспасөзде түрлі пікір бар. | There are various opinions in the press.
 s Мектеп директоры жаңа ереже туралы мәлімдеді. | The head of the school made a statement about the new rule.
 s Министрлік кеше мәлімдеді. | The ministry made a statement yesterday.
+s Министрлік жаңа мектеп ашылатынын хабарлады. | The ministry announced that a new school will open.
 s Компанияның өкілі сұрақтарға жауап берді. | A representative of the company answered the questions.
 s Әр сыныптан бір өкіл келді. | One representative came from each class.
 s Білім министрлігі жаңа бағдарлама дайындап жатыр. | The Ministry of Education is preparing a new programme.
@@ -32,7 +33,7 @@ s Бұл мақаланы кім жазған? | Who wrote this article?
 s Мақаланың тақырыбы анық емес. | The title of the article isn’t clear.
 s Құрылысқа байланысты көше жабық. | The street is closed because of construction work.
 w радио | radio | radio
-s Радиода ескі әндер айтылады. | Old songs are sung on the radio.
+s Радиода ескі әндер айтылады. | Old songs are sung on the radio. | l=at radio/old/songs/are sung
 == qysqa-habar | Қысқа хабар | talk | -
 w іс-шара | event | an organised event
 w ұйымдастырушы | organiser | organiser
@@ -43,11 +44,11 @@ w марапаттау | to give an award | to honour with an award
 w байқау | contest; to notice | a contest; also to notice
 w өткізу | to hold | to hold an event; to spend time; to let through
 w жалпыхалықтық | nationwide | of the whole people
-s Іс-шара орталық алаңда өтті. | The event took place on the central square.
+s Іс-шара орталық алаңда өтті. | The event took place on the central square. | l=event/central/at square/took place
 s Іс-шараға кіру тегін. | Entry to the event is free.
 s Ұйымдастырушы бәріне рақмет айтты. | The organiser thanked everyone.
 s Ұйымдастырушылар екі ай дайындалды. | The organisers prepared for two months.
-s Салтанатты кеште ән айтылды. | Songs were sung at the festive evening.
+s Салтанатты кеште ән айтылды. | Songs were sung at the festive evening. | l=festive/at evening/song/was sung
 s Мектептің ашылуы салтанатты болды. | The opening of the school was a festive one.
 s Бірінші жүлдені ауыл баласы алды. | A village child won the first prize.
 s Жүлде — жаңа велосипед. | The prize is a new bicycle.
@@ -55,8 +56,8 @@ s Жеңімпаз он бес жаста ғана. | The winner is only fifteen
 s Жеңімпаздарды бәрі құттықтады. | Everyone congratulated the winners.
 s Үздік оқушыларды марапаттады. | The best pupils were given awards.
 s Апамды еңбегі үшін марапаттаған еді. | My apa had been given an award for her work.
-s Байқауға жиырма ақын қатысты. | Twenty poets took part in the contest.
-s Ол менің келгенімді байқамады. | He didn’t notice that I had come.
+s Байқауға жиырма ақын қатысты. | Twenty poets took part in the contest. | l=to contest/twenty/poet/took part
+s Ол менің келгенімді байқамады. | He didn’t notice that I had come. | l=he/my/my having come/didn’t notice
 s Жазды ауылда өткіздім. | I spent the summer in the village.
 s Жиналысты қай жерде өткіземіз? | Where shall we hold the meeting?
 s Наурыз — жалпыхалықтық мереке. | Nauryz is a nationwide holiday.
@@ -71,7 +72,7 @@ w температура | temperature | temperature
 w орнау | to set in | of weather or peace, to settle, to set in
 w баламалы | alternative | alternative, from балама
 w кей | some, certain | some, certain: кей жерде, in some places
-w айналма | roundabout | going round: айналма жол, bypass, detour
+w айналма | going round | going round: айналма жол, bypass, detour
 p orta-eseppen | орта есеппен | on average | on average
 s Түстен кейін жауын күтіледі. | Rain is expected in the afternoon. | l=from noon/after/rain/is expected
 s Жауын таңға дейін тоқтамады. | The rain didn’t stop until dawn.
@@ -86,12 +87,12 @@ s Терезе өздігінен жабылды. | The window closed by itself.
 s Температура көтерілді. | The temperature has risen.
 s Түнде температура он градусқа төмендейді. | At night the temperature will fall by ten degrees.
 s Бұл өлкеде қыс ерте орнайды. | Winter sets in early in this region.
-s Далада тыныштық орнады. | Silence settled over the steppe.
+s Далада тыныштық орнады. | Silence settled over the steppe. | l=at steppe/silence/settled
 s Баламалы жол тау арқылы өтеді. | The alternative road goes over the mountain.
 s Баламалы жоспарымыз бар ма? | Do we have an alternative plan?
 s Кей жерде қар жауады. | It will snow in some places.
 s Кей адамдар суықты жақсы көреді. | Some people like the cold.
-s Айналма жолмен жүріңіздер. | Take the detour. (polite)
+s Айналма жолмен жүріңіздер. | Take the detour. (polite) | l=going round/with road/go
 s Айналма жол отыз минут ұзағырақ. | The detour is thirty minutes longer.
 s Мен күніне орта есеппен бес шақырым жүремін. | On average I walk five kilometres a day.
 s Орта есеппен айына екі кітап оқимын. | I read two books a month on average.
@@ -109,7 +110,7 @@ w қоғам | society | society
 w батылдық | courage | courage, from батыл
 s Тілші үш сұрақ дайындады. | The reporter prepared three questions.
 s Біздің тілші қазір Алтайда. | Our reporter is in the Altai now.
-s Мен атақты ақынмен сұхбаттастым. | I had an interview with a famous poet.
+s Мен атақты ақынмен сұхбаттастым. | I had an interview with a famous poet. | l=I/famous/with poet/I had an interview
 s Кіммен сұхбаттасқың келеді? | Who would you like to interview?
 s Дәйексөзді дәл жазу керек. | A quotation has to be written down exactly.
 s Мақала дәйексөзден басталады. | The article begins with a quotation.
@@ -120,8 +121,8 @@ s Арнайы киім кию керек. | One has to wear special clothes.
 s Эфирде қателесу қорқынышты. | Making a mistake on air is scary.
 s Бағдарлама тікелей эфирде өтеді. | The programme goes out live.
 s Астанаға тікелей рейс бар ма? | Is there a direct flight to Astana?
-s Сұхбат жексенбіде жарияланады. | The interview will be published on Sunday.
-s Суреттерім журналда жарияланды! | My pictures were published in a magazine!
+s Сұхбат жексенбіде жарияланады. | The interview will be published on Sunday. | l=interview/at Sunday/is published
+s Суреттерім журналда жарияланды! | My pictures were published in a magazine! | l=my pictures/at magazine/were published
 s Фильм бүгін кешке көрсетіледі. | The film will be shown tonight.
 s Жаңалықтар сағат сегізде көрсетіледі. | The news is shown at eight.
 s Бұл тақырып қоғам үшін маңызды. | This topic is important for society.
@@ -145,7 +146,7 @@ s Жалған хабарға сеніп қалдым. | I believed a piece of f
 s Өтірік айтпа! | Don’t lie!
 s Оның сөзі өтірік екен. | What he said turned out to be a lie.
 s Мұны кім айтқанын білесің бе? | Do you know who said this?
-s Бұл өсек екенін бәрі біледі. | Everyone knows that it’s gossip.
+s Бұл өсек екенін бәрі біледі. | Everyone knows that it’s gossip. | l=this/gossip/its being/all/knows
 s Өсекке құлақ салма. | Don’t listen to gossip.
 s Тексермей, хабар таратпа. | Don’t spread news without checking it.
 s Мұғалім оқушыларға кітап таратты. | The teacher handed out books to the pupils.
@@ -154,7 +155,7 @@ s Деректерді бұрмалауға болмайды. | Facts mustn’t 
 s Ол — кәсіби тілші. | She’s a professional reporter.
 s Кәсіби суретші болғым келеді. | I want to be a professional artist.
 s Бұл сілтеме маған күдікті. | This link looks suspicious to me.
-s Күдікті хатты ашпай, жойып таста.{тастау} | Delete a suspicious letter without opening it.
+s Күдікті хатты ашпай, жойып таста.{тастау} | Delete a suspicious message without opening it.
 s Ұзақ ізденістен кейін жауап таптым. | After a long search I found the answer.
 s Ғылым ізденістен басталады. | Science begins with looking for answers.
 s Асықпай қорытындылаған жөн. | It’s best not to hurry in drawing conclusions.
@@ -179,10 +180,10 @@ q What does Asel ask first? | what the source is; where the village is; how big 
 q Who is Barys? | Apa’s cat; a neighbour; a snow leopard
 q What must Asan do now? | send the truth to a hundred people; go to the village; buy a cat
 task aqparat-jetkizu | You’ve heard a piece of news. Tell it to a friend: say what happened, where and when, say where you heard it, and say whether you think it’s true.
-a say what happened | болды; болыпты; ашылды; ашылмақ; жабылды; басталды; өтті; өтпек; келді; келмек; күтіледі; жеңді
-a say where or when | қалада; ауылда; астанада; алматыда; кеше; бүгін; ертең; таңертең; түнде; аптада; жексенбіде; мектепте
-a say where you heard it | радиодан; жаңалықтан; жаңалықтардан; интернеттен; желіден; мақаладан; оқыдым; естідім; көрдім; айтты; досымнан
-a say whether it’s true | шын; рас; жалған; сенімді; сенемін; сенбеймін; ойлаймын; тексеру; шығар; дереккөзі
+a say what happened | болды; болыпты; болады; болмақ; ашылды; ашылыпты; ашылады; ашылмақ; жабылды; жабылыпты; жабық; басталды; басталады; бітті; өтті; өтіпті; өтеді; өтпек; келді; келіпті; келеді; келмек; күтіледі; күтілуде; жеңді; жеңіпті; алды; салынды; салынып; салынбақ; жауды; жауады; көрсетілді; жарияланды; мәлімдеді; өзгерді; көтерілді; қатысты
+a say where or when | қалада; қаламызда; ауылда; ауылымызда; астанада; алматыда; өлгийде; қазақстанда; моңғолияда; кеше; бүгін; ертең; таңертең; кешке; түнде; аптада; айда; жылы; қыста; жазда; күзде; көктемде; дүйсенбіде; сейсенбіде; сәрсенбіде; бейсенбіде; жұмада; сенбіде; жексенбіде; мектепте; көшеде; жолда; алаңда; орталықта; ауданда; кітапханада; саябақта
+a say where you heard it | радиодан; теледидардан; жаңалықтан; жаңалықтардан; баспасөзден; интернеттен; желіден; сайттан; мақаладан; оқыдым; естідім; көрдім; айтты; айтыпты; айтып; хабарлады; жазыпты; жазды; досымнан; апамнан; анамнан; көршімнен
+a say whether it’s true | шын; рас; шындық; өтірік; жалған; өсек; күдікті; сенімді; сенімсіз; сенемін; сенбеймін; ойлаймын; ойламаймын; меніңше; тексеру; тексердім; тексерейік; шығар; мүмкін; дереккөзі; білмеймін
 m Кеше қалада жаңа кітапхана ашылды. Мен бұл туралы радиодан естідім. Ашылуына көп адам келіпті. Дереккөзі сенімді, сондықтан бұл шын деп ойлаймын.
 f Мен ол қайда екен білемін. | Мен оның қайда екенін білемін. | Inside a sentence the question ends in екенін, -ғанын, and its subject takes -ның.
-f Жаңа мектеп ашылмақ болды еді. | Жаңа мектеп ашылмақ. | -мақ alone says is to: no other verb is needed.
+f Жаңа мектеп ашпақ. | Жаңа мектеп ашылмақ. | Ашпақ is going to open something; what is opened by others needs -ыл-: ашылмақ.

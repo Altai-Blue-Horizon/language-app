@@ -18,12 +18,12 @@ s Менің ниетім — осы тілді жақсы білу. | My intent
 s Тәуекел! Қазір бастаймыз. | Let’s go for it! We’ll start now.
 s Жаңа іс тәуекелсіз болмайды. | There’s no new venture without risk.
 s Алдымен бір мақсат белгіле. | Set yourself one goal first.
-s Біз кездесу күнін белгіледік. | We’ve set the day of the meeting.
+s Біз кездесу күнін белгіледік. | We’ve set the day of the meeting. | l=we/meeting/its day/we set
 s Мүмкіншілік болса, тағы келемін. | If there’s a possibility, I’ll come again.
 s Мүмкіншілігімізге қарай көмектесеміз. | We’ll help as far as we can.
 s Ол — ісіне берілген адам. | She’s devoted to her work.
-s Өзіне берілген уәдені ұмытпа. | Don’t forget a promise made to yourself.
-s Асықпай шешейік. | Let’s decide without hurrying.
+s Бізге берілген уақыт аз. | The time given to us is short. | l=to us/given/time/little
+s Асықпай шешейік. | Let’s decide without hurrying. | l=without hurrying/let us decide
 s Тамақты асықпай жеген жөн. | It’s best to eat without hurrying.
 s Кейінгі жоспарымды әлі білмеймін. | I don’t know my later plans yet.
 s Кейінгі аптада демаламыз. | We’ll rest the week after.
@@ -42,7 +42,7 @@ w ғарышкер | astronaut | astronaut
 w ғажап | marvellous | marvellous, wonderful
 w аралау | to travel around | to go around, to visit one place after another
 w мұхит | ocean | ocean
-w сенімсіздік | doubt | lack of confidence, doubt
+w сенімсіздік | lack of confidence | lack of confidence; also distrust
 w шексіз | endless | endless, from шек, limit
 s Қазақстанға қайта барсам екен! | If only I could go to Kazakhstan again!
 s Ертең қар жауса екен! | If only it would snow tomorrow! | w=Ертең қар жауса еді екен!; Ертең қар жауды екен!
@@ -61,7 +61,7 @@ s Әлемді аралағың келе ме? | Do you want to travel around th
 s Мұхитты ешқашан көрген емеспін. | I’ve never seen the ocean.
 s Кеме мұхиттан өтті. | The ship crossed the ocean.
 s Сенімсіздік арманға кедергі. | Lack of confidence stands in the way of a dream.
-s Сенімсіздікті бірге жеңейік. | Let’s overcome our doubts together.
+s Сенімсіздікті бірге жеңейік. | Let’s overcome our lack of confidence together.
 s Дала маған шексіз сияқты болды. | The steppe seemed endless to me.
 s Анамның шыдамы шексіз. | My mother’s patience is endless.
 == dosqa-hat | Досқа хат | talk | -
@@ -76,7 +76,7 @@ w баяғы | the old, the same | the one from long ago, the same as before
 w жолығу | to meet | to meet, to come across; with -ға
 s Қадірлі досым, хатыңды алдым! | Dear friend, I’ve got your letter!
 s Қадірлі қонақтар, төрге шығыңыздар! | Dear guests, please take the place of honour! (polite)
-s Біз екі жылдан бері жазысып жүрміз. | We’ve been writing to each other for two years.
+s Біз екі жылдан бері жазысып жүрміз. | We’ve been writing to each other for two years. | l=we/two/from year/since/writing to each other/we-are
 s Жазысып тұрайық! | Let’s keep writing to each other! | l=writing to each other/let us keep on
 s Алдымен амандығыңды білгім келеді. | First I’d like to know that you’re well.
 s Ауылда амандық па? | Is everybody well in the village?
@@ -96,7 +96,7 @@ s Жазда Өлгийде жолығайық! | Let’s meet in Ulgii in summe
 w аттандыру | to see off | to see someone off on a journey
 w риза | grateful | grateful, content; with -ға: сізге ризамын
 w қош | farewell | farewell; pleasant: қош бол!
-w айырылысу | to part | to part from each other
+w айырылысу | to part | to part from each other; of a couple, to separate
 w жүректен | from the heart | from the heart
 w кездескенше | see you | until we meet, see you
 w тілектес | well-wisher | one who wishes the same, a well-wisher
@@ -114,7 +114,7 @@ s Біз бекетте айырылыстық. | We parted at the station.
 s Жүректен шыққан сөз жүрекке жетеді. | Words from the heart reach the heart.
 s Жүректен рақмет айтамын. | I thank you from the heart.
 s Кездескенше, сау бол! | See you, take care!
-s Жақында кездескенше! | See you soon!
+s Келесі жазда кездескенше! | See you next summer!
 s Мен әрдайым сенің тілектесіңмін. | I’ll always wish you well.
 s Тілектес достарым көп. | I have many friends who wish me well.
 s Ізгі тілегіңізге рақмет! | Thank you for your kind wishes! (polite)
@@ -154,7 +154,7 @@ s Фильмді субтитрсіз түсіндім! | I understood the film 
 s Субтитр қазақша болса, жақсы. | It’s good if the subtitles are in Kazakh.
 s Батыл адам биік тауды да бағындырады. | A brave person conquers even a high mountain.
 s Бұл тауды екі рет бағындырдым. | I’ve conquered this mountain twice.
-s Әрі қарай не істейміз? | What shall we do next?
+s Әрі қарай не істейміз? | What shall we do next? | l=further/onwards/what/we do
 story songy-hat | Апаға соңғы хат
 l Анна | Қадірлі апа! Міне, мен үйдемін. Лондонда жаңбыр жауып тұр. | Dear apa! Here I am at home. It’s raining in London.
 l Анна | Шамаданымды аштым, ішінен бауырсақтың иісі шықты. Сіз жасырып салып қойыпсыз! | I opened my suitcase, and it smelled of bauyrsaq. You had hidden some in it!
@@ -172,10 +172,10 @@ q What does Anna wish for? | to come again next summer; to have a camel; to move
 q Who is waiting for Tom’s new hat? | the camel; Asan; the cat
 task bolashaq-hat | Write a letter to a friend you met while learning Kazakh. Greet him or her, say how you are and what has changed, tell a plan and a dream, and say goodbye warmly.
 a greet your friend | қадірлі; қымбатты; сәлем; құрметті
-a say how you are or what has changed | жақсымын; жақсы; өзгерді; жүрмін; сөйлей; түсінемін; бастадым; көштім; бітірдім; болдым
-a tell a plan | жоспарым; бармақшымын; оқымақшымын; үйренбекшімін; мақсатым; келесі; ниетім
+a say how you are or what has changed | жақсымын; жақсы; жақсарды; аман; аманбыз; аман-есенмін; аман-есенбіз; өзгерді; өзгеріс; өзгерістер; жүрмін; жатырмын; сөйлей; сөйлеймін; түсінемін; үйрендім; бастадым; көштім; бітірдім; болдым; таптым; түстім; бақыттымын
+a tell a plan | жоспарым; жоспарлап; бармақшымын; бармақпын; барамын; оқымақшымын; оқимын; үйренбекшімін; үйренемін; тапсырмақпын; тапсырмақшымын; көшпекшімін; жасамақшымын; бастамақшымын; келмекшімін; келемін; мақсатым; келесі; ниетім
 a tell a dream | арманым; армандаймын; екен; барар едім; келеді
-a say goodbye warmly | кездескенше; сау бол; қош бол; сағындым; күтемін; тілеймін; құшақтаймын; сәлем айт
+a say goodbye warmly | кездескенше; көріскенше; жолыққанша; сау бол; сау болыңыз; аман бол; қош бол; сағындым; сағынып; күтемін; тілеймін; құшақтаймын; сәлем айт
 m Қадірлі Дана! Мен жақсымын, жаңа жұмыс бастадым. Келесі жылы Өлгийге бармақшымын. Арманым — бүркіт тойын өз көзіммен көру. Жауабыңды асыға күтемін. Кездескенше!
 f Қазақстанға барам екен! | Қазақстанға барсам екен! | If only needs the if-form: барсам екен.
-f Біз жазысамыз бір-бірімізге. | Біз жазысамыз. | The -с already says to each other.
+f Мен досыма жазысамын. | Мен досыммен жазысамын. | Жазысу is done together, so the other person takes -мен: досыммен.

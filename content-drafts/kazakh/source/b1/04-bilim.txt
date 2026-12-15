@@ -17,7 +17,7 @@ s Кітапта қызықты деректер көп. | There are many intere
 s Бұл пікірдің негізі жоқ. | This opinion has no basis.
 s Математика — көп ғылымның негізі. | Mathematics is the basis of many sciences.
 s Зертханада тыныштық сақталады. | Silence is kept in the laboratory.
-s Біз зертханада тәжірибе жасадық. | We did an experiment in the laboratory.
+s Біз зертханада тәжірибе жасадық. | We did an experiment in the laboratory. | l=we/at laboratory/experiment/we made
 s Мектепте маған физика ұнайтын. | At school I used to like physics.
 s Физикадан емтихан тапсырамын. | I’m taking an exam in physics.
 s Химия сабағы зертханада өтеді. | The chemistry lesson is in the laboratory.
@@ -45,18 +45,18 @@ w өндіру | to produce | to produce
 w біртіндеп | step by step | step by step, gradually
 s Шкафты өзім құрастырдым. | I put the wardrobe together myself.
 s Велосипед зауытта құрастырылады. | The bicycle is assembled at a factory.
-s Бір бөлшегі жоғалып қалыпты. | One part turns out to be missing.
+s Бір бөлшегі жоғалып қалған. | One part has gone missing.
 s Бұл сағат жүз бөлшектен тұрады. | This watch consists of a hundred parts.
 s Көпір темірден жасалған. | The bridge is made of iron.
 s Темір суда жүзбейді. | Iron doesn’t float in water.
 s Жүнді қалай өңдейді? | How is wool processed?
 s Алдымен сүт өңделеді, содан кейін қаймақ алынады. | First the milk is processed, then the cream is taken off.
 s Есікті көк түске боядық. | We painted the door blue.
-s Қандай бояу алайық? | What paint shall we buy?
+s Қандай бояу алайық? | What paint shall we buy? | l=what kind of/paint/let us take
 s Пластик жүз жылда да жоғалмайды. | Plastic doesn’t disappear even in a hundred years.
 s Пластиктен не жасалады? | What is made from plastic?
-s Қағазды терезеге жапсырдық. | We stuck the paper on the window.
-s Жапсырма қорапқа жапсырылады. | The label is stuck on the box.
+s Қағазды терезеге жапсырдық. | We stuck the paper on the window. | l=paper/to window/we stuck
+s Жапсырма қорапқа жапсырылады. | The label is stuck on the box. | l=label/to box/is stuck
 s Екі бөлшек осы жерде қосылады. | The two parts are joined here.
 s Ойынға біз де қосылдық. | We joined in the game too.
 s Бұл зауыт не өндіреді? | What does this factory produce?
@@ -91,7 +91,7 @@ s Бұл қолданба оқуды жеңілдетеді. | This app makes le
 s Жұмысымызды қалай жеңілдетеміз? | How can we make our work easier?
 s Көліктің қозғалтқышы істемей тұр. | The car’s engine isn’t working.
 s Ауылға электр жетпіс жыл бұрын келді. | Electricity came to the village seventy years ago.
-s Электр болмаса, не істейміз? | What do we do if there’s no electricity?
+s Электр болмаса, не істейміз? | What do we do if there’s no electricity? | l=electricity/if there isn’t/what/we do
 s Технология тез өзгеріп жатыр. | Technology is changing fast.
 s Жаңа технологиядан қорықпаңыз. | Don’t be afraid of new technology. (polite)
 == qashyqtan-oqu | Қашықтан оқу | school | -
@@ -105,7 +105,7 @@ w өзіндік | one’s own, independent | one’s own; done on one’s own: 
 w үзіліссіз | without a break | without a break, from үзіліс and -сіз
 w қолжетімді | accessible | accessible, within reach
 w арттыру | to increase | to increase, to raise
-s Екі жыл қашықтан оқыдым. | I studied remotely for two years.
+s Екі жыл қашықтан оқыдым. | I studied remotely for two years. | l=two/year/remotely/I studied
 s Қашықтан жұмыс істеу ыңғайлы. | Working remotely is convenient.
 s Дәріс сағат онда басталады. | The lecture starts at ten.
 s Дәрістерді кейін де көруге болады. | You can also watch the lectures later.
@@ -114,7 +114,7 @@ s Тыңдаушылар сұрақтарын жазып жіберді. | The s
 s Сіздің деңгейіңіз қандай? | What’s your level? (polite)
 s Менің қазақшам орта деңгейде. | My Kazakh is at intermediate level.
 s Мұғалім жұмысымызды әділ бағалайды. | The teacher assesses our work fairly.
-s Уақытыңды бағала! | Value your time!
+s Уақытыңды бағала! | Value your time! | l=your time/value
 s Курстың соңында куәлік беріледі. | A certificate is given at the end of the course.
 s Куәлігімді алдым, қуаныштымын! | I’ve got my certificate, I’m so glad!
 s Өзіндік жұмысқа екі күн берілді. | Two days were given for independent work.
@@ -142,11 +142,11 @@ s Баяндамаға он минут беріледі. | Ten minutes are given
 s Кіріспеде тақырыпты түсіндіремін. | In the introduction I explain the topic.
 s Кіріспең тым ұзақ екен. | Your introduction is too long.
 s Негізгі түйін мынау: су — өмір. | The main point is this: water is life.
-s Әр бөлімнің түйінін айт. | Say the main point of each part.
+s Әр бөлімнің түйінін айт. | Say the main point of each part. | l=every/of part/its main point/say
 s Бірінші слайдқа қараңыздар.{қарау} | Look at the first slide. (polite)
 s Слайдта сөз аз болғаны жөн. | It’s best to have few words on a slide.
 s Бұл көрсеткіш жыл сайын өседі. | This figure grows every year.
-s Көрсеткіштер кестеде берілген. | The figures are given in the table.
+s Көрсеткіштер кестеде берілген. | The figures are given in the table. | l=figures/at table/given
 s Бір мысал келтірейін. | Let me give an example.
 s Ол үш дәлел келтірді. | He gave three arguments.
 s Жұмысты бүгін аяқтаймыз. | We’ll finish the work today.
@@ -156,30 +156,31 @@ s Қорытындылай келе, бәріңізге рақмет. | To concl
 s Келесі сөйлеуші — Дана. | The next speaker is Dana.
 s Сөйлеуші сұрақтарға жауап берді. | The speaker answered the questions.
 s Сөзіңізді толықтырсам бола ма? | May I add to what you said? (polite)
-s Кестені жаңа деректермен толықтырдық. | We completed the table with new data.
+s Кестені жаңа деректермен толықтырдық. | We completed the table with new data. | l=table/new/with data/we completed
 s Алға, достар! | Forward, friends!
 s Алға қарай жүріңіз. | Go forward. (polite)
 story tomnyn-onertabysy | Томның өнертабысы
 l Том | Құрметті тыңдаушылар! Бүгін мен жаңа өнертабысымды көрсетемін. | Dear listeners! Today I’ll show you my new invention.
 l Мұғалім | Тамаша, Том. Ол не үшін керек? | Wonderful, Tom. What’s it for?
 l Том | Таңертең тұруды жеңілдетеді. Мына арқан сағатқа байланған. | It makes getting up in the morning easier. This rope is tied to the clock.
-l Әсел | Ал екінші жағы? | And the other end?
+l Әсел | Ал екінші ұшы? | And the other end?
 l Том | Көрпеге! Сағат жетіде арқан көрпені тартып алады. | To the blanket! At seven the rope pulls the blanket off.
 l Мұғалім | Тәжірибе жасадың ба? | Have you tested it?
 l Том | Иә, үш рет. Біріншісінде көрпе түсті, мен ұйықтай бердім. | Yes, three times. The first time the blanket came off and I went on sleeping.
 l Том | Екіншісінде шам құлады. Үшіншісінде мысық қорқып, шкафқа шығып кетті. | The second time the lamp fell down. The third time the cat got a fright and climbed on the wardrobe.
 l Әсел | Қорытындысы қандай? | And the result?
-l Том | Қорытындылай келе: мысық енді сағат алтыда өзі оятады. Жұмыс істейді! | To conclude: the cat now wakes me at six by itself. It works!
+l Том | Қорытындылай келе: мысық енді мені сағат алтыда өзі оятады. Жұмыс істейді! | To conclude: the cat now wakes me at six by itself. It works!
 g ояту | to wake someone
+g ұш | end, tip
 q What should Tom’s invention make easier? | getting up; making breakfast; finding the cat
 q What is the rope tied to? | the clock and the blanket; the door and the lamp; the cat and the bed
-q What happened the third time? | The cat climbed on the wardrobe.; The lamp fell.; Tom woke up.
+q What happened the third time? | The cat climbed on the wardrobe.; The lamp fell.; The rope broke.
 q Who wakes Tom now? | the cat; the clock; Asel
 task bilim-tusindir | Explain to others how something works or is made, in a short talk. Open your talk, explain at least two steps in order, give an example, and close it.
-a open your talk | құрметті; баяндамам; бүгін; тақырыбым; сәлеметсіздер ме
-a explain the steps in order | алдымен; біріншіден; екіншіден; содан кейін; сосын; кейін
+a open your talk | құрметті; баяндамам; баяндама; бүгін; тақырыбым; достар; туралы; сәлеметсіздер ме; сәлеметсіз бе
+a explain the steps in order | алдымен; біріншіден; екіншіден; бірінші; екінші; содан кейін; одан кейін; сосын; кейін
 a give an example | мысалы; мысал
 a close the talk | қорытындылай келе; соңында; рақмет; аяқтаймын
 m Сәлеметсіздер ме! Бүгінгі баяндамам құрт туралы. Алдымен сүт қайнатылады, содан кейін ол кептіріледі. Мысалы, менің әжем құртты күнге кептіреді. Қорытындылай келе, құрт — пайдалы тағам. Рақмет!
-f Бұл үй темірден жасады. | Бұл үй темірден жасалған. | When nobody is named, the verb takes -ыл, -ал: жасалған.
+f Бұл үй темірден жасады. | Бұл үй темірден жасалған. | When nobody is named, the verb takes -л after a vowel (жаса-л-ған), else -ыл, -іл.
 f Кітап оқуды арқылы үйрендім. | Кітап оқу арқылы үйрендім. | Арқылы stands after the plain -у form.

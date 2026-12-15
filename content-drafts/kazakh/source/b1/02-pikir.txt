@@ -19,9 +19,9 @@ s Ақшаны тағы бір рет есептейік. | Let’s count the mo
 s Шынында, мен оны бұрын көрмегенмін. | In fact, I’d never seen him before.
 s Шынында да, қызықты екен. | It really is interesting.
 s Сенің көзқарасың маған жақын. | Your point of view is close to mine.
-s Көзқарасымыз басқа, бірақ біз доспыз. | We have different views, but we’re friends.
+s Көзқарасымыз бір емес, бірақ біз доспыз. | We have different views, but we’re friends.
 s Бұл әділ емес деп ойлаймын. | I think this isn’t fair.
-s Мұғаліміміз әділ адам. | Our teacher is a fair person.
+s Мұғаліміміз — әділ адам. | Our teacher is a fair person.
 s Мұның кімге пайдасы бар? | Who benefits from this?
 s Спорттың пайдасы көп. | Sport has many benefits.
 s Бұл сөздің маңызы үлкен. | This word has great importance.
@@ -68,7 +68,7 @@ s Бұл мәселе туралы дау көп. | There’s a lot of argument 
 s Менің күмәнім бар. | I have doubts.
 s Күмәнсіз, бұл — ең жақсы ойын. | Without doubt this is the best game.
 s Уақытын нақтылап алайын. | Let me make sure of the time.
-s Мекенжайды нақтылаңызшы. | Please make the address clear. (polite)
+s Мекенжайды нақтылаңызшы. | Please confirm the exact address. (polite)
 == sebepter | Себептерім бар | talk | -
 w дәлел | argument, proof | argument, proof
 w дәлелдеу | to prove | to prove
@@ -89,7 +89,7 @@ s Бұл шешімнің салдары болады. | This decision will have
 s Салдарын ойладың ба? | Have you thought about the consequences?
 s Нәтиже жаман болған жоқ. | The result wasn’t bad.
 s Нәтижесін ертең білеміз. | We’ll know the result tomorrow.
-s Көп жұмыс істедік, нәтижесінде бәрі үлгердік. | We worked a lot, and as a result we all finished in time.
+s Көп жұмыс істедік, нәтижесінде бәріміз үлгердік. | We worked a lot, and as a result we all finished in time.
 s Қар көп жауды, нәтижесінде жол жабылды. | It snowed a lot, and as a result the road was closed.
 s Мұнда мектеп, сондай-ақ кітапхана бар. | There’s a school here, as well as a library.
 s Ол ән айтады, сондай-ақ домбыра тартады. | She sings and also plays the dombyra.
@@ -98,11 +98,11 @@ s Ол тіпті сәлем де бермеді. | He didn’t even say hello.
 s Керісінше, маған ұнайды. | On the contrary, I like it.
 s Мен шаршаған жоқпын, керісінше, көңілдімін. | I’m not tired; on the contrary, I’m cheerful.
 s Бәрі ауа райына тәуелді. | It all depends on the weather.
-s Адам бәріне тәуелді емес. | A person isn’t dependent on everything.
+s Мен ешкімге тәуелді емеспін. | I don’t depend on anyone.
 s Достардың ықпалы үлкен. | The influence of friends is great.
 s Бұл кітап маған ықпал етті. | This book influenced me.
 s Пайдасыз дау керек емес. | We don’t need a useless argument.
-s Ескі карта қазір пайдасыз. | The old map is useless now.
+s Ескі карта қазір пайдасыз. | The old map is useless now. | l=old/map/now/useless
 == qaida-turgan-zhaqsy | Қайда тұрған жақсы? | places | -
 c kk-a2.compare | To weigh up: бір жағынан… екінші жағынан, on the one hand, on the other. Қалада жұмыс көп, ал ауылда тыныштық.
 w қоршаған | surrounding | surrounding: қоршаған орта, the environment
@@ -118,9 +118,9 @@ p bir-zhagynan | бір жағынан | on the one hand | followed by екін�
 s Бір жағынан, қалада жұмыс көп. | On the one hand, there’s a lot of work in the city.
 s Бір жағынан, қымбат, екінші жағынан, ыңғайлы. | On the one hand it’s expensive, on the other it’s convenient.
 s Қаланың ортасында үлкен саябақ бар. | There’s a big park in the middle of the city.
-s Қоршаған орта таза болсын! | May the environment be clean!
-s Қоршаған адамдар мейірімді екен. | The people around are kind.
-s Ауылда тұру жағдайы өзгерді. | Living conditions in the village have changed.
+s Қоршаған орта таза болсын! | May the environment be clean! | l=surrounding/environment/clean/may it be
+s Мені қоршаған адамдар мейірімді. | The people around me are kind.
+s Ауылдағы тұрмыс жағдайы өзгерді. | Living conditions in the village have changed.
 s Жағдайыңыз қалай? | How are you doing? (polite)
 s Ауыл тірлігі таңертең ерте басталады. | Village life starts early in the morning.
 s Тірлігі көп адам зерікпейді. | A person with a lot to do doesn’t get bored.
@@ -131,7 +131,7 @@ s Балалар аулада еркін ойнайды. | The children play fre
 s Қымбатшылық бәріне әсер етті. | The high prices affected everyone.
 s Қымбатшылық қашан бітеді? | When will the high prices end?
 s Қымбатшылықтан біз шағын пәтерге көштік. | Because of high prices we moved to a small flat.
-s Маған кеңістік керек. | I need space.
+s Маған даланың кеңістігі ұнайды. | I like the open space of the steppe.
 s Ауылда кеңістік те, тыныштық та бар. | In the village there’s both space and quiet.
 s Бұл аудан балаларға қолайлы. | This district is suitable for children.
 s Сізге қай уақыт қолайлы? | What time suits you? (polite)
@@ -166,11 +166,11 @@ s Бұл топта бәрі бір-бірін құрметтейді. | In this
 s Сын да пайдалы болады. | Criticism can be useful too.
 s Сынға ашуланба. | Don’t get angry at criticism.
 s Дереу жауап беру міндетті емес. | You don’t have to answer at once.
-s Мен оған дереу хабарластым. | I got in touch with him at once.
+s Мен онымен дереу хабарластым. | I got in touch with him at once.
 story chattagy-dau | Чаттағы дау
 l Асан | Достар, жексенбіде қайда барамыз? Менің ойымша, тауға барған жөн. | Friends, where are we going on Sunday? I think we should go to the mountains.
 l Дана | Келісемін, бірақ ауа райы суық болады деп айтты. | I agree, but they said the weather will be cold.
-l Том | Мен теңізге барғанды жақсы көремін! | I’d rather go to the sea!
+l Том | Мен теңізге барғанды жақсы көремін! | But I like going to the sea!
 l Асан | Том, Алматыда теңіз жоқ. | Tom, there’s no sea in Almaty.
 l Том | Сенің көзқарасыңды құрметтеймін. | I respect your point of view.
 l Әсел | Бұл — көзқарас емес, карта! | That’s not a point of view, it’s a map!
@@ -188,9 +188,9 @@ q Who was reading the chat all along? | Apa; the teacher; Saken
 q What ends the argument? | Apa’s bauyrsaq; the weather; Dana’s map
 task pikir-qala-auyl | A friend says that life in a big city is better. Say what you think, give a reason for it, accept one point of your friend’s, and ask for his or her opinion.
 a say what you think | ойымша; меніңше; ойлаймын; есептеймін
-a give a reason | өйткені; себебі; сондықтан; мысалы
-a accept a point of your friend’s | келісемін; дұрыс; дегенмен; болғанымен; түсінемін
-a ask for an opinion | пікірің; ойың; ойлайсың; пікіріңіз; ойлайсыз; қалай
+a give a reason | өйткені; себебі; сондықтан; мысалы; болғандықтан; тұрғандықтан
+a accept a point of your friend’s | келісемін; дұрыс; рас; дегенмен; болғанымен; түсінемін; мойындаймын
+a ask for an opinion | пікірің; ойың; ойлайсың; пікіріңіз; ойыңыз; ойлайсыз; қалай; сеніңше; сіздіңше
 m Менің ойымша, ауылда тұрған жақсы, өйткені ауасы таза. Дегенмен қалада жұмыс көп деген пікіріңмен келісемін. Ал сен қалай ойлайсың?
 f Мен бұл дұрыс ойлаймын. | Мен бұл дұрыс деп ойлаймын. | Between the opinion and ойлау stands деп.
 f Қымбат болғанымен, бірақ сапалы. | Қымбат болғанымен, сапалы. | -ғанымен already says although; бірақ is too much.

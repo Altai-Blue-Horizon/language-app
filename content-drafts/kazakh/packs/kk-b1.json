@@ -242,7 +242,7 @@
   "сүйінші": "suyinshi",
   "шілдехана": "shildekhana",
   "көрімдік": "korimdik",
-  "жеткізуші": "one who brings",
+  "жеткізуші": "delivery person",
   "егіз": "twins",
   "жеңге": "older brother’s wife",
   "сәби": "infant",
@@ -559,7 +559,7 @@
   "орнау": "to set in",
   "баламалы": "alternative",
   "кей": "some, certain",
-  "айналма": "roundabout",
+  "айналма": "going round",
   "тілші": "reporter",
   "сұхбаттасу": "to have an interview",
   "дәйексөз": "quotation",
@@ -588,7 +588,7 @@
   "төлқұжат": "passport",
   "рәсімдеу": "to process papers",
   "онлайн": "online",
-  "қызметші": "clerk",
+  "қызметші": "clerk, attendant",
   "ұйым": "organisation",
   "теміржол": "railway",
   "қайырымдылық": "charity",
@@ -605,7 +605,7 @@
   "көптілді": "multilingual",
   "мемлекеттік": "state",
   "ресми": "official",
-  "екпін": "stress, accent",
+  "екпін": "stress",
   "түсінісу": "to understand each other",
   "диалект": "dialect",
   "сөздік": "dictionary",
@@ -616,7 +616,7 @@
   "шектеу": "to limit",
   "белгіленген": "set, fixed",
   "ескертпе": "note, reminder",
-  "қабаттас": "neighbour in the block",
+  "көпқабатты": "multi-storey",
   "кедергі": "obstacle",
   "мүше": "member",
   "бағыну": "to obey",
@@ -628,7 +628,7 @@
   "жетіспеу": "to be lacking",
   "жақсарту": "to improve",
   "қалалық": "of the city",
-  "алаңқай": "small open space",
+  "алаңқай": "clearing, small open space",
   "белсенді": "active",
   "аңыз": "legend",
   "ертеде": "long ago",
@@ -666,7 +666,7 @@
   "батыр": "hero",
   "жау": "enemy",
   "садақ": "bow",
-  "тұлпар": "winged horse",
+  "тұлпар": "hero’s horse",
   "қанат": "wing",
   "айдаһар": "dragon",
   "ерлік": "bravery",
@@ -699,7 +699,7 @@
   "қырағы": "sharp-eyed",
   "қоштасу": "to say goodbye",
   "ертемен": "early in the morning",
-  "күтуші": "keeper",
+  "күтуші": "keeper, carer",
   "фестиваль": "festival",
   "шеру": "parade",
   "бәсеке": "contest",
@@ -744,7 +744,7 @@
   "ғажап": "marvellous",
   "аралау": "to travel around",
   "мұхит": "ocean",
-  "сенімсіздік": "doubt",
+  "сенімсіздік": "lack of confidence",
   "шексіз": "endless",
   "қадірлі": "esteemed, dear",
   "жазысу": "to write to each other",
@@ -2006,7 +2006,7 @@
      "to paper"
     ],
     [
-     "signed up"
+     "written"
     ]
    ],
    "english": null,
@@ -2811,7 +2811,7 @@
      "of river"
     ],
     [
-     "to its height"
+     "to its length"
     ],
     [
      "settled"
@@ -2963,8 +2963,8 @@
     "kk-a2.habit",
     "locative"
    ],
-   "text": "Қыстағы қоныс таудың астында болатын.",
-   "means": "The winter place used to be at the foot of the mountain.",
+   "text": "Қыстағы қоныс таудың жанында болатын.",
+   "means": "The winter place used to be beside the mountain.",
    "words": [
     [
      "Қыстағы",
@@ -2979,8 +2979,8 @@
      "тау"
     ],
     [
-     "астында",
-     "аст"
+     "жанында",
+     "жан"
     ],
     [
      "болатын",
@@ -2999,7 +2999,7 @@
      "of mountain"
     ],
     [
-     "at its underside"
+     "at its side"
     ],
     [
      "used to be"
@@ -3008,8 +3008,8 @@
    "english": null,
    "moved": [],
    "wrong": [
-    "Қыстағы коныс таудың астында болатын.",
-    "Қыстегі қоныс таудың астында болатын."
+    "Қыстағы коныс таудың жанында болатын.",
+    "Қыстегі қоныс таудың жанында болатын."
    ],
    "gap": {
     "index": 1,
@@ -3450,13 +3450,13 @@
    "punct": ".",
    "literal": [
     [
-     "of to move"
+     "of moving"
     ],
     [
      "main"
     ],
     [
-     "because"
+     "its reason"
     ],
     [
      "land"
@@ -3918,7 +3918,7 @@
     "plural"
    ],
    "text": "Бұл қалада әр ұлттың адамдары тұрады.",
-   "means": "People of every nation live in this city.",
+   "means": "People of many nationalities live in this city.",
    "words": [
     [
      "Бұл",
@@ -3986,65 +3986,48 @@
    "id": "tarih-43",
    "topic": "places",
    "concepts": [
-    "possessive",
-    "bar-zhoq"
+    "genitive",
+    "possessive"
    ],
-   "chunks": [
-    "mongoliia"
-   ],
-   "text": "Моңғолияда қазақ ұлты да бар.",
-   "means": "There are ethnic Kazakhs in Mongolia too.",
+   "text": "Оның ұлты— қазақ.",
+   "means": "He’s an ethnic Kazakh.",
    "words": [
     [
-     "Моңғолияда"
+     "Оның",
+     "ол"
+    ],
+    [
+     "ұлты—",
+     "ұлт"
     ],
     [
      "қазақ",
      "қазақ"
-    ],
-    [
-     "ұлты",
-     "ұлт"
-    ],
-    [
-     "да",
-     "да"
-    ],
-    [
-     "бар",
-     "бар"
     ]
    ],
    "punct": ".",
    "literal": [
     [
-     "in Mongolia"
-    ],
-    [
-     "Kazakh"
+     "his/her"
     ],
     [
      "its nation"
     ],
     [
-     "also"
-    ],
-    [
-     "there is"
+     "Kazakh"
     ]
    ],
    "english": null,
    "moved": [],
    "wrong": [
-    "Моңғолияда қазақ улты да бар.",
-    "Моңголияда қазақ ұлты да бар."
+    "Оның улты— қазақ."
    ],
    "gap": {
-    "index": 2,
+    "index": 1,
     "options": [
-     "ұлты",
-     "ұлтын",
-     "ұлтының"
+     "ұлты—",
+     "ұлтын—",
+     "ұлтының—"
     ]
    }
   },
@@ -4282,7 +4265,7 @@
    "punct": ".",
    "literal": [
     [
-     "he/she"
+     "that"
     ],
     [
      "at time"
@@ -4366,7 +4349,7 @@
      "leaving"
     ],
     [
-     "the rest"
+     "stayed"
     ],
     [
      "was"
@@ -5239,7 +5222,7 @@
      "to my side"
     ],
     [
-     "sits"
+     "sit"
     ],
     [
      "photos"
@@ -5879,15 +5862,19 @@
    "concepts": [
     "accusative",
     "dative",
-    "genitive",
-    "possessive"
+    "kk-a2.has-done",
+    "kk-b1.which-i"
    ],
-   "text": "Жаңа нанның иісі балалық шағымды еске түсіреді.",
-   "means": "The smell of fresh bread reminds me of my childhood.",
+   "text": "Жаңа піскен нанның иісі балалық шағымды еске түсіреді.",
+   "means": "The smell of freshly baked bread reminds me of my childhood.",
    "words": [
     [
      "Жаңа",
      "жаңа"
+    ],
+    [
+     "піскен",
+     "пісу"
     ],
     [
      "нанның",
@@ -5920,6 +5907,9 @@
      "new"
     ],
     [
+     "cooked"
+    ],
+    [
      "of bread"
     ],
     [
@@ -5941,11 +5931,11 @@
    "english": null,
    "moved": [],
    "wrong": [
-    "Жаңа нанның иисі балалық шағымды еске түсіреді.",
-    "Жаңа нанның иісі балалық шағымды еске түсірады."
+    "Жаңа піскен нанның иисі балалық шағымды еске түсіреді.",
+    "Жаңа піскен нанның иісі балалық шағымды еске түсірады."
    ],
    "gap": {
-    "index": 2,
+    "index": 3,
     "options": [
      "иісі",
      "иісін",
@@ -5957,11 +5947,11 @@
    "id": "tarih-75",
    "topic": "feelings",
    "concepts": [
+    "present-continuous",
     "genitive",
-    "possessive",
-    "bar-zhoq"
+    "possessive"
    ],
-   "text": "Мұнда гүлдің иісі бар.",
+   "text": "Мұнда гүлдің иісі шығып тұр.",
    "means": "It smells of flowers here.",
    "words": [
     [
@@ -5977,8 +5967,12 @@
      "иіс"
     ],
     [
-     "бар",
-     "бар"
+     "шығып",
+     "шығу"
+    ],
+    [
+     "тұр",
+     "тұру"
     ]
    ],
    "punct": ".",
@@ -5993,21 +5987,24 @@
      "its smell"
     ],
     [
-     "there is"
+     "going out"
+    ],
+    [
+     "is"
     ]
    ],
    "english": null,
    "moved": [],
    "wrong": [
-    "Мұнда гүлдің иисі бар.",
-    "Мұнда гүлдың иісі бар."
+    "Мұнда гүлдің иисі шығып тұр.",
+    "Мұнда гүлдың иісі шығып тұр."
    ],
    "gap": {
     "index": 2,
     "options": [
      "иісі",
-     "иісін",
-     "иісінің"
+     "иісінің",
+     "иісіне"
     ]
    }
   },
@@ -6080,11 +6077,12 @@
    "topic": "feelings",
    "concepts": [
     "dative",
-    "past",
-    "kk-a2.when"
+    "kk-a2.when",
+    "locative",
+    "present-future"
    ],
-   "text": "Туған жерге келгенде, жақсы сезім болды.",
-   "means": "It was a good feeling to come to the place I was born.",
+   "text": "Туған жерге келгенде, адамда ерекше сезім болады.",
+   "means": "Coming back to the place you were born is a special feeling.",
    "words": [
     [
      "Туған",
@@ -6099,15 +6097,19 @@
      "келу"
     ],
     [
-     "жақсы",
-     "жақсы"
+     "адамда",
+     "адам"
+    ],
+    [
+     "ерекше",
+     "ерекше"
     ],
     [
      "сезім",
      "сезім"
     ],
     [
-     "болды",
+     "болады",
      "болу"
     ]
    ],
@@ -6123,23 +6125,26 @@
      "when coming"
     ],
     [
-     "good"
+     "at person"
+    ],
+    [
+     "special"
     ],
     [
      "feeling"
     ],
     [
-     "was"
+     "will be"
     ]
    ],
    "english": null,
    "moved": [],
    "wrong": [
-    "Туған жерге келгенде, жақсы сезим болды.",
-    "Туған жерге келғанда, жақсы сезім болды."
+    "Туған жерге келгенде, адамда ерекше сезим болады.",
+    "Туған жерге келғанда, адамда ерекше сезім болады."
    ],
    "gap": {
-    "index": 4,
+    "index": 5,
     "options": [
      "сезім",
      "сезімді",
@@ -6330,7 +6335,7 @@
    "punct": ".",
    "literal": [
     [
-     "to last"
+     "to the past"
     ],
     [
      "don’t regret"
@@ -8794,9 +8799,11 @@
    "topic": "talk",
    "concepts": [
     "possessive",
+    "kk-a1.numbers",
+    "negation",
     "copula"
    ],
-   "text": "Көзқарасымыз басқа, бірақ біз доспыз.",
+   "text": "Көзқарасымыз бір емес, бірақ біз доспыз.",
    "means": "We have different views, but we’re friends.",
    "words": [
     [
@@ -8804,8 +8811,12 @@
      "көзқарас"
     ],
     [
-     "басқа,",
-     "басқа"
+     "бір",
+     "бір"
+    ],
+    [
+     "емес,",
+     "емес"
     ],
     [
      "бірақ",
@@ -8826,7 +8837,10 @@
      "our view"
     ],
     [
-     "other"
+     "one"
+    ],
+    [
+     "not"
     ],
     [
      "but"
@@ -8841,8 +8855,8 @@
    "english": null,
    "moved": [],
    "wrong": [
-    "Көзқарасымыз басқа, бірақ біз досымсың.",
-    "Көзқарасіміз басқа, бірақ біз доспыз."
+    "Көзқарасымыз бір емессіз, бірақ біз доспыз.",
+    "Көзқарасіміз бір емес, бірақ біз доспыз."
    ],
    "gap": {
     "index": 0,
@@ -8925,11 +8939,11 @@
    "concepts": [
     "possessive"
    ],
-   "text": "Мұғаліміміз әділ адам.",
+   "text": "Мұғаліміміз— әділ адам.",
    "means": "Our teacher is a fair person.",
    "words": [
     [
-     "Мұғаліміміз",
+     "Мұғаліміміз—",
      "мұғалім"
     ],
     [
@@ -8956,8 +8970,8 @@
    "english": null,
    "moved": [],
    "wrong": [
-    "Мұғаліміміз аділ адам.",
-    "Мұғалімымыз әділ адам."
+    "Мұғаліміміз— аділ адам.",
+    "Мұғалімымыз— әділ адам."
    ],
    "gap": {
     "index": 1,
@@ -10827,7 +10841,7 @@
     "kk-a1.imperative"
    ],
    "text": "Мекенжайды нақтылаңызшы.",
-   "means": "Please make the address clear. (polite)",
+   "means": "Please confirm the exact address. (polite)",
    "words": [
     [
      "Мекенжайды",
@@ -11293,7 +11307,7 @@
     "past",
     "possessive"
    ],
-   "text": "Көп жұмыс істедік, нәтижесінде бәрі үлгердік.",
+   "text": "Көп жұмыс істедік, нәтижесінде бәріміз үлгердік.",
    "means": "We worked a lot, and as a result we all finished in time.",
    "words": [
     [
@@ -11313,7 +11327,7 @@
      "нәтижесінде"
     ],
     [
-     "бәрі",
+     "бәріміз",
      "бәрі"
     ],
     [
@@ -11336,7 +11350,7 @@
      "as a result"
     ],
     [
-     "all"
+     "all of us"
     ],
     [
      "we were in time"
@@ -11345,8 +11359,8 @@
    "english": null,
    "moved": [],
    "wrong": [
-    "Көп жұмыс істедік, натижесінде бәрі үлгердік.",
-    "Көп жұмыс істедік, нәтижесінде бәрі үлгердық."
+    "Көп жұмыс істедік, натижесінде бәріміз үлгердік.",
+    "Көп жұмыс істедік, нәтижесінде бәріміз үлгердық."
    ],
    "gap": {
     "index": 3,
@@ -11855,49 +11869,49 @@
    "topic": "talk",
    "concepts": [
     "dative",
-    "possessive",
+    "kk-b1.someone",
     "negation"
    ],
-   "text": "Адам бәріне тәуелді емес.",
-   "means": "A person isn’t dependent on everything.",
+   "text": "Мен ешкімге тәуелді емеспін.",
+   "means": "I don’t depend on anyone.",
    "words": [
     [
-     "Адам",
-     "адам"
+     "Мен",
+     "мен"
     ],
     [
-     "бәріне",
-     "бәрі"
+     "ешкімге",
+     "ешкім"
     ],
     [
      "тәуелді",
      "тәуелді"
     ],
     [
-     "емес",
+     "емеспін",
      "емес"
     ]
    ],
    "punct": ".",
    "literal": [
     [
-     "person"
+     "I"
     ],
     [
-     "to all"
+     "to nobody"
     ],
     [
      "dependent"
     ],
     [
-     "not"
+     "not I-am"
     ]
    ],
    "english": null,
    "moved": [],
    "wrong": [
-    "Адам бәріне тауелді емес.",
-    "Адам бәріна тәуелді емес."
+    "Мен ешкімге тәуелді емес.",
+    "Мен ешкімге тауелді емеспін."
    ],
    "gap": {
     "index": 2,
@@ -12112,7 +12126,7 @@
      "old"
     ],
     [
-     "card"
+     "map"
     ],
     [
      "now"
@@ -12365,7 +12379,7 @@
      "surrounding"
     ],
     [
-     "middle"
+     "environment"
     ],
     [
      "clean"
@@ -12393,13 +12407,18 @@
    "id": "pikir-72",
    "topic": "places",
    "concepts": [
+    "accusative",
     "plural"
    ],
-   "text": "Қоршаған адамдар мейірімді екен.",
-   "means": "The people around are kind.",
+   "text": "Мені қоршаған адамдар мейірімді.",
+   "means": "The people around me are kind.",
    "words": [
     [
-     "Қоршаған",
+     "Мені",
+     "мен"
+    ],
+    [
+     "қоршаған",
      "қоршаған"
     ],
     [
@@ -12409,14 +12428,13 @@
     [
      "мейірімді",
      "мейірімді"
-    ],
-    [
-     "екен",
-     "екен"
     ]
    ],
    "punct": ".",
    "literal": [
+    [
+     "me"
+    ],
     [
      "surrounding"
     ],
@@ -12425,23 +12443,20 @@
     ],
     [
      "kind"
-    ],
-    [
-     "it turns out"
     ]
    ],
    "english": null,
    "moved": [],
    "wrong": [
-    "Коршаған адамдар мейірімді екен.",
-    "Қоршаған адамдар мейирімді екен."
+    "Мені коршаған адамдар мейірімді.",
+    "Мені қоршаған адамдар мейирімді."
    ],
    "gap": {
-    "index": 0,
+    "index": 1,
     "options": [
-     "Қоршаған",
-     "Коршаған",
-     "Қоршаган"
+     "қоршаған",
+     "коршаған",
+     "қоршаган"
     ]
    }
   },
@@ -12450,19 +12465,20 @@
    "topic": "places",
    "concepts": [
     "past",
+    "kk-a2.place-adjective",
     "locative",
     "possessive"
    ],
-   "text": "Ауылда тұру жағдайы өзгерді.",
+   "text": "Ауылдағы тұрмыс жағдайы өзгерді.",
    "means": "Living conditions in the village have changed.",
    "words": [
     [
-     "Ауылда",
+     "Ауылдағы",
      "ауыл"
     ],
     [
-     "тұру",
-     "тұру"
+     "тұрмыс",
+     "тұрмыс"
     ],
     [
      "жағдайы",
@@ -12479,7 +12495,7 @@
      "at village"
     ],
     [
-     "to live"
+     "daily life"
     ],
     [
      "its situation"
@@ -12491,15 +12507,15 @@
    "english": null,
    "moved": [],
    "wrong": [
-    "Ауылда тұру жагдайы өзгерді.",
-    "Ауылда тұру жағдайы өзгерды."
+    "Ауылдағы тұрмыс жагдайы өзгерді.",
+    "Ауылдегі тұрмыс жағдайы өзгерді."
    ],
    "gap": {
     "index": 2,
     "options": [
      "жағдайы",
-     "жағдайын",
-     "жағдайының"
+     "жағдайының",
+     "жағдайына"
     ]
    }
   },
@@ -13080,22 +13096,29 @@
    "id": "pikir-84",
    "topic": "places",
    "concepts": [
-    "dative"
+    "dative",
+    "genitive",
+    "possessive",
+    "present-future"
    ],
-   "text": "Маған кеңістік керек.",
-   "means": "I need space.",
+   "text": "Маған даланың кеңістігі ұнайды.",
+   "means": "I like the open space of the steppe.",
    "words": [
     [
      "Маған",
      "мен"
     ],
     [
-     "кеңістік",
+     "даланың",
+     "дала"
+    ],
+    [
+     "кеңістігі",
      "кеңістік"
     ],
     [
-     "керек",
-     "керек"
+     "ұнайды",
+     "ұнау"
     ]
    ],
    "punct": ".",
@@ -13104,24 +13127,27 @@
      "to me"
     ],
     [
-     "space"
+     "of steppe"
     ],
     [
-     "need"
+     "its space"
+    ],
+    [
+     "pleases"
     ]
    ],
    "english": null,
    "moved": [],
    "wrong": [
-    "Маған кеністік керек.",
-    "Маган кеңістік керек."
+    "Маған даланың кеністігі ұнайды.",
+    "Маған даланің кеңістігі ұнайды."
    ],
    "gap": {
-    "index": 1,
+    "index": 2,
     "options": [
-     "кеңістік",
-     "кеңістікті",
-     "кеңістіктің"
+     "кеңістігі",
+     "кеңістігін",
+     "кеңістігінің"
     ]
    }
   },
@@ -14358,11 +14384,11 @@
    "id": "pikir-107",
    "topic": "talk",
    "concepts": [
-    "dative",
     "past",
-    "kk-b1.each-other"
+    "kk-b1.each-other",
+    "instrumental"
    ],
-   "text": "Мен оған дереу хабарластым.",
+   "text": "Мен онымен дереу хабарластым.",
    "means": "I got in touch with him at once.",
    "words": [
     [
@@ -14370,7 +14396,7 @@
      "мен"
     ],
     [
-     "оған",
+     "онымен",
      "ол"
     ],
     [
@@ -14388,7 +14414,7 @@
      "I"
     ],
     [
-     "to him/her"
+     "with him/her"
     ],
     [
      "at once"
@@ -14400,8 +14426,8 @@
    "english": null,
    "moved": [],
    "wrong": [
-    "Мен оған дереу хабарласамыз.",
-    "Мен оған дереу хабарластім."
+    "Мен онымен дереу хабарласамыз.",
+    "Мен онымен дереу хабарластім."
    ],
    "gap": {
     "index": 2,
@@ -14417,11 +14443,11 @@
    "topic": "work",
    "concepts": [
     "accusative",
-    "dative",
     "possessive",
+    "instrumental",
     "kk-a1.imperative"
    ],
-   "text": "Түйіндемеңізді поштаға жіберіңіз.",
+   "text": "Түйіндемеңізді поштамен жіберіңіз.",
    "means": "Send your CV by mail. (polite)",
    "words": [
     [
@@ -14429,7 +14455,7 @@
      "түйіндеме"
     ],
     [
-     "поштаға",
+     "поштамен",
      "пошта"
     ],
     [
@@ -14443,7 +14469,7 @@
      "your CV"
     ],
     [
-     "to post"
+     "with post"
     ],
     [
      "send"
@@ -14452,8 +14478,8 @@
    "english": null,
    "moved": [],
    "wrong": [
-    "Түйіндемеңызды поштаға жіберіңіз.",
-    "Түйіндемеңізді поштаға жіберыңыз."
+    "Түйіндемеңызды поштамен жіберіңіз.",
+    "Түйіндемеңізді поштамен жіберыңыз."
    ],
    "gap": {
     "index": 0,
@@ -14919,10 +14945,10 @@
      "my"
     ],
     [
-     "up"
+     "high"
     ],
     [
-     "my knowledge"
+     "my education"
     ],
     [
      "there is"
@@ -18289,7 +18315,7 @@
      "clear"
     ],
     [
-     "signed up"
+     "written"
     ]
    ],
    "english": null,
@@ -18390,7 +18416,7 @@
      "my word"
     ],
     [
-     "suming up"
+     "summing up"
     ],
     [
      "if I say"
@@ -19058,7 +19084,7 @@
    "punct": ".",
    "literal": [
     [
-     "our each of them"
+     "each of us"
     ],
     [
      "self"
@@ -19793,11 +19819,11 @@
    "concepts": [
     "past",
     "kk-a2.has-done",
-    "kk-b1.had-done",
-    "kk-a1.postpositions"
+    "kk-a2.is-done",
+    "kk-b1.had-done"
    ],
-   "text": "Үстемақы туралы уәде болған еді.",
-   "means": "There had been a promise about a bonus.",
+   "text": "Үстемақы туралы уәде берілген еді.",
+   "means": "A promise had been made about a bonus.",
    "words": [
     [
      "Үстемақы",
@@ -19812,8 +19838,8 @@
      "уәде"
     ],
     [
-     "болған",
-     "болу"
+     "берілген",
+     "беру"
     ],
     [
      "еді",
@@ -19832,7 +19858,7 @@
      "promise"
     ],
     [
-     "was"
+     "given"
     ],
     [
      "was"
@@ -19841,8 +19867,8 @@
    "english": null,
    "moved": [],
    "wrong": [
-    "Үстемакы туралы уәде болған еді.",
-    "Үстемақы турали уәде болған еді."
+    "Үстемакы туралы уәде берілген еді.",
+    "Үстемақы туралы уәде берылған еді."
    ],
    "gap": {
     "index": 0,
@@ -20095,7 +20121,7 @@
      "to card"
     ],
     [
-     "gets off"
+     "comes down"
     ]
    ],
    "english": null,
@@ -20953,7 +20979,7 @@
      "at laboratory"
     ],
     [
-     "experience"
+     "experiment"
     ],
     [
      "we made"
@@ -21834,13 +21860,12 @@
    "id": "bilim-24",
    "topic": "things",
    "concepts": [
-    "past",
-    "kk-a2.helpers",
-    "kk-b1.they-say",
-    "kk-a1.numbers"
+    "kk-a2.and-then",
+    "kk-a1.numbers",
+    "possessive"
    ],
-   "text": "Бір бөлшегі жоғалып қалыпты.",
-   "means": "One part turns out to be missing.",
+   "text": "Бір бөлшегі жоғалып қалған.",
+   "means": "One part has gone missing.",
    "words": [
     [
      "Бір",
@@ -21855,8 +21880,8 @@
      "жоғалу"
     ],
     [
-     "қалыпты",
-     "қалу"
+     "қалған",
+     "қалған"
     ]
    ],
    "punct": ".",
@@ -21871,14 +21896,14 @@
      "getting lost"
     ],
     [
-     "stayed"
+     "the rest"
     ]
    ],
    "english": null,
    "moved": [],
    "wrong": [
-    "Бір болшегі жоғалып қалыпты.",
-    "Бір бөлшегі жоғаліп қалыпты."
+    "Бір болшегі жоғалып қалған.",
+    "Бір бөлшегі жоғаліп қалған."
    ],
    "gap": {
     "index": 1,
@@ -22277,7 +22302,7 @@
      "what kind of"
     ],
     [
-     "to paint"
+     "paint"
     ],
     [
      "let us take"
@@ -22449,7 +22474,7 @@
      "to window"
     ],
     [
-     "we sticked"
+     "we stuck"
     ]
    ],
    "english": null,
@@ -22501,7 +22526,7 @@
      "to box"
     ],
     [
-     "is sticked"
+     "is stuck"
     ]
    ],
    "english": null,
@@ -23845,7 +23870,7 @@
      "electricity"
     ],
     [
-     "if is"
+     "if there isn’t"
     ],
     [
      "what"
@@ -24015,7 +24040,7 @@
      "remotely"
     ],
     [
-     "I read"
+     "I studied"
     ]
    ],
    "english": null,
@@ -24524,7 +24549,7 @@
      "your time"
     ],
     [
-     "assess"
+     "value"
     ]
    ],
    "english": null,
@@ -25425,7 +25450,7 @@
      "every"
     ],
     [
-     "of department"
+     "of part"
     ],
     [
      "its main point"
@@ -25660,7 +25685,7 @@
      "figures"
     ],
     [
-     "at timetable"
+     "at table"
     ],
     [
      "given"
@@ -26206,16 +26231,16 @@
    "punct": ".",
    "literal": [
     [
-     "timetable"
+     "table"
     ],
     [
      "new"
     ],
     [
-     "with facts"
+     "with data"
     ],
     [
-     "we added to"
+     "we completed"
     ]
    ],
    "english": null,
@@ -27327,7 +27352,7 @@
     "locative"
    ],
    "text": "Ала мысық есік алдында отыр.",
-   "means": "The striped cat is sitting at the door.",
+   "means": "The black-and-white cat is sitting at the door.",
    "words": [
     [
      "Ала",
@@ -27353,7 +27378,7 @@
    "punct": ".",
    "literal": [
     [
-     "striped"
+     "two-coloured"
     ],
     [
      "cat"
@@ -27473,7 +27498,7 @@
      "address"
     ],
     [
-     "signed up"
+     "not written"
     ]
    ],
    "english": null,
@@ -27525,7 +27550,7 @@
      "this"
     ],
     [
-     "obligatory"
+     "duty"
     ],
     [
      "my apa"
@@ -27553,54 +27578,57 @@
    "id": "salt-dastur-22",
    "topic": "people",
    "concepts": [
-    "accusative"
+    "accusative",
+    "past"
    ],
-   "text": "Салтты дұрыс атқару маңызды.",
-   "means": "It’s important to carry out the custom properly.",
+   "text": "Бұл жұмысты жақсы атқардың!",
+   "means": "You carried out this job well!",
    "words": [
     [
-     "Салтты",
-     "салт"
+     "Бұл",
+     "бұл"
     ],
     [
-     "дұрыс",
-     "дұрыс"
+     "жұмысты",
+     "жұмыс"
     ],
     [
-     "атқару",
+     "жақсы",
+     "жақсы"
+    ],
+    [
+     "атқардың",
      "атқару"
-    ],
-    [
-     "маңызды",
-     "маңызды"
     ]
    ],
-   "punct": ".",
+   "punct": "!",
    "literal": [
     [
-     "custom"
+     "this"
     ],
     [
-     "right"
+     "work"
     ],
     [
-     "to carry out"
+     "good"
     ],
     [
-     "important"
+     "you carried out"
     ]
    ],
    "english": null,
    "moved": [],
    "wrong": [
-    "Салтты дұрыс аткару маңызды.",
-    "Салтты дұрыс атқару манызды."
+    "Бұл жұмысты жақсы атқардің!",
+    "Бұл жұмысті жақсы атқардың!"
    ],
    "gap": {
-    "index": 2,
+    "index": 3,
     "options": [
-     "атқару",
-     "аткару"
+     "атқардың",
+     "атқардің",
+     "атқартың",
+     "аткардың"
     ]
    }
   },
@@ -27695,7 +27723,7 @@
      "boy"
     ],
     [
-     "was born"
+     "gave birth to"
     ]
    ],
    "english": null,
@@ -28071,64 +28099,57 @@
    "id": "salt-dastur-31",
    "topic": "people",
    "concepts": [
-    "accusative",
-    "past",
-    "possessive"
+    "kk-a1.place-words",
+    "possessive",
+    "locative"
    ],
-   "text": "Қуанышты хабарды жеткізуші інім болды.",
-   "means": "It was my younger brother who brought the glad news.",
+   "text": "Жеткізуші есік алдында тұр.",
+   "means": "The delivery man is at the door.",
    "words": [
     [
-     "Қуанышты",
-     "қуанышты"
-    ],
-    [
-     "хабарды",
-     "хабар"
-    ],
-    [
-     "жеткізуші",
+     "Жеткізуші",
      "жеткізуші"
     ],
     [
-     "інім",
-     "іні"
+     "есік",
+     "есік"
     ],
     [
-     "болды",
-     "болу"
+     "алдында",
+     "алд"
+    ],
+    [
+     "тұр",
+     "тұру"
     ]
    ],
    "punct": ".",
    "literal": [
     [
-     "joyful"
+     "delivery person"
     ],
     [
-     "news"
+     "door"
     ],
     [
-     "one who brings"
+     "at its front"
     ],
     [
-     "my younger brother"
-    ],
-    [
-     "was"
+     "stands"
     ]
    ],
    "english": null,
    "moved": [],
    "wrong": [
-    "Қуанышты хабарды жеткизуші інім болды.",
-    "Куанышты хабарды жеткізуші інім болды."
+    "Жеткизуші есік алдында тұр.",
+    "Жеткізуші есік алдінде тұр."
    ],
    "gap": {
-    "index": 2,
+    "index": 0,
     "options": [
-     "жеткізуші",
-     "жеткізушіні",
-     "жеткизуші"
+     "Жеткізуші",
+     "Жеткізушіні",
+     "Жеткізушінің"
     ]
    }
   },
@@ -28136,55 +28157,56 @@
    "id": "salt-dastur-32",
    "topic": "people",
    "concepts": [
+    "accusative",
     "present-future"
    ],
-   "text": "Хат жеткізуші ертең келеді.",
-   "means": "The man who brings the letters comes tomorrow.",
+   "text": "Жеткізуші тамақты ертең әкеледі.",
+   "means": "The delivery man will bring the food tomorrow.",
    "words": [
     [
-     "Хат",
-     "хат"
+     "Жеткізуші",
+     "жеткізуші"
     ],
     [
-     "жеткізуші",
-     "жеткізуші"
+     "тамақты",
+     "тамақ"
     ],
     [
      "ертең",
      "ертең"
     ],
     [
-     "келеді",
-     "келу"
+     "әкеледі",
+     "әкелу"
     ]
    ],
    "punct": ".",
    "literal": [
     [
-     "letter"
+     "delivery person"
     ],
     [
-     "one who brings"
+     "food"
     ],
     [
      "tomorrow"
     ],
     [
-     "comes"
+     "brings"
     ]
    ],
    "english": null,
    "moved": [],
    "wrong": [
-    "Хат жеткизуші ертең келеді.",
-    "Хат жеткізуші ертең келады."
+    "Жеткизуші тамақты ертең әкеледі.",
+    "Жеткізуші тамақті ертең әкеледі."
    ],
    "gap": {
-    "index": 1,
+    "index": 0,
     "options": [
-     "жеткізуші",
-     "жеткізушіні",
-     "жеткізушінің"
+     "Жеткізуші",
+     "Жеткізушіні",
+     "Жеткізушінің"
     ]
    }
   },
@@ -28422,11 +28444,11 @@
    "concepts": [
     "accusative",
     "kk-a1.numbers",
-    "ablative",
-    "kk-a1.postpositions"
+    "instrumental",
+    "present-future"
    ],
-   "text": "Сәбиді қырық күннен кейін шомылдырады.",
-   "means": "The baby is bathed after forty days.",
+   "text": "Сәбиді қырық қасық сумен шомылдырады.",
+   "means": "By custom the baby is bathed with forty spoonfuls of water.",
    "words": [
     [
      "Сәбиді",
@@ -28437,12 +28459,12 @@
      "қырық"
     ],
     [
-     "күннен",
-     "күн"
+     "қасық",
+     "қасық"
     ],
     [
-     "кейін",
-     "кейін"
+     "сумен",
+     "су"
     ],
     [
      "шомылдырады",
@@ -28458,10 +28480,10 @@
      "forty"
     ],
     [
-     "from day"
+     "spoon"
     ],
     [
-     "after"
+     "with water"
     ],
     [
      "bathes"
@@ -28470,8 +28492,8 @@
    "english": null,
    "moved": [],
    "wrong": [
-    "Сәбиді қырық күннен кейін шомылдыреді.",
-    "Сәбиді қырық күннан кейін шомылдырады."
+    "Сәбиді қырық қасық сумен шомылдыреді.",
+    "Сәбиді кырық қасық сумен шомылдырады."
    ],
    "gap": {
     "index": 4,
@@ -28954,57 +28976,123 @@
    "id": "salt-dastur-46",
    "topic": "food",
    "concepts": [
-    "present-future"
+    "kk-a2.has-done",
+    "kk-b1.which-i",
+    "kk-a2.should",
+    "negation"
    ],
-   "chunks": [
-    "bas-tartu"
-   ],
-   "text": "Бас тарту дөрекі болады.",
-   "means": "It would be rude to refuse.",
+   "text": "Бас тартпаған жөн.",
+   "means": "It’s best not to refuse.",
    "words": [
     [
-     "Бас"
+     "Бас",
+     "бас"
     ],
     [
+     "тартпаған",
      "тарту"
     ],
     [
-     "дөрекі",
-     "дөрекі"
-    ],
-    [
-     "болады",
-     "болу"
+     "жөн",
+     "жөн"
     ]
    ],
    "punct": ".",
    "literal": [
     [
-     "to refuse"
+     "head"
     ],
     [
-     "rude"
+     "not pulled"
     ],
     [
-     "will be"
+     "right"
     ]
    ],
    "english": null,
    "moved": [],
    "wrong": [
-    "Бас тарту дорекі болады.",
-    "Бас тарту дөрекі боледі."
+    "Бас тартпеген жөн.",
+    "Бәс тартпаған жөн."
    ],
    "gap": {
-    "index": 3,
+    "index": 2,
     "options": [
-     "болады",
-     "боледі"
+     "жөн",
+     "жөнді"
     ]
    }
   },
   {
    "id": "salt-dastur-47",
+   "topic": "food",
+   "concepts": [
+    "kk-a1.postpositions",
+    "negation"
+   ],
+   "chunks": [
+    "bas-tartu"
+   ],
+   "text": "Қонақ үшін бас тарту оңай емес.",
+   "means": "It isn’t easy for a guest to refuse.",
+   "words": [
+    [
+     "Қонақ",
+     "қонақ"
+    ],
+    [
+     "үшін",
+     "үшін"
+    ],
+    [
+     "бас"
+    ],
+    [
+     "тарту"
+    ],
+    [
+     "оңай",
+     "оңай"
+    ],
+    [
+     "емес",
+     "емес"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "guest"
+    ],
+    [
+     "for"
+    ],
+    [
+     "to refuse"
+    ],
+    [
+     "easy"
+    ],
+    [
+     "not"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Конақ үшін бас тарту оңай емес.",
+    "Қонақ ушін бас тарту оңай емес."
+   ],
+   "gap": {
+    "index": 5,
+    "options": [
+     "емес",
+     "эмес"
+    ]
+   }
+  },
+  {
+   "id": "salt-dastur-48",
    "topic": "food",
    "concepts": [
     "dative"
@@ -29059,7 +29147,7 @@
    }
   },
   {
-   "id": "salt-dastur-48",
+   "id": "salt-dastur-49",
    "topic": "food",
    "concepts": [
     "accusative",
@@ -29125,7 +29213,7 @@
    }
   },
   {
-   "id": "salt-dastur-49",
+   "id": "salt-dastur-50",
    "topic": "food",
    "concepts": [
     "dative",
@@ -29177,7 +29265,7 @@
    }
   },
   {
-   "id": "salt-dastur-50",
+   "id": "salt-dastur-51",
    "topic": "food",
    "concepts": [
     "kk-a1.numbers",
@@ -29242,7 +29330,7 @@
    }
   },
   {
-   "id": "salt-dastur-51",
+   "id": "salt-dastur-52",
    "topic": "food",
    "concepts": [
     "accusative",
@@ -29301,7 +29389,7 @@
    }
   },
   {
-   "id": "salt-dastur-52",
+   "id": "salt-dastur-53",
    "topic": "food",
    "concepts": [
     "kk-a1.imperative"
@@ -29343,7 +29431,7 @@
    }
   },
   {
-   "id": "salt-dastur-53",
+   "id": "salt-dastur-54",
    "topic": "food",
    "concepts": [
     "genitive",
@@ -29408,7 +29496,7 @@
    }
   },
   {
-   "id": "salt-dastur-54",
+   "id": "salt-dastur-55",
    "topic": "food",
    "concepts": [
     "accusative",
@@ -29468,7 +29556,7 @@
    }
   },
   {
-   "id": "salt-dastur-55",
+   "id": "salt-dastur-56",
    "topic": "food",
    "concepts": [
     "accusative",
@@ -29520,7 +29608,7 @@
    }
   },
   {
-   "id": "salt-dastur-56",
+   "id": "salt-dastur-57",
    "topic": "food",
    "concepts": [
     "accusative",
@@ -29586,7 +29674,7 @@
    }
   },
   {
-   "id": "salt-dastur-57",
+   "id": "salt-dastur-58",
    "topic": "food",
    "concepts": [
     "accusative",
@@ -29637,7 +29725,7 @@
    }
   },
   {
-   "id": "salt-dastur-58",
+   "id": "salt-dastur-59",
    "topic": "food",
    "concepts": [
     "kk-a2.is-done",
@@ -29696,7 +29784,7 @@
    }
   },
   {
-   "id": "salt-dastur-59",
+   "id": "salt-dastur-60",
    "topic": "food",
    "concepts": [
     "dative",
@@ -29726,7 +29814,7 @@
    "punct": ".",
    "literal": [
     [
-     "dear"
+     "honoured"
     ],
     [
      "to guest"
@@ -29754,7 +29842,7 @@
    }
   },
   {
-   "id": "salt-dastur-60",
+   "id": "salt-dastur-61",
    "topic": "food",
    "concepts": [
     "accusative",
@@ -29788,7 +29876,7 @@
      "its custom gift"
     ],
     [
-     "if you give"
+     "if you don’t give"
     ],
     [
      "door"
@@ -29813,7 +29901,7 @@
    }
   },
   {
-   "id": "salt-dastur-61",
+   "id": "salt-dastur-62",
    "topic": "food",
    "concepts": [
     "kk-a2.with-without",
@@ -29865,7 +29953,7 @@
    }
   },
   {
-   "id": "salt-dastur-62",
+   "id": "salt-dastur-63",
    "topic": "food",
    "concepts": [
     "past"
@@ -29914,7 +30002,7 @@
    }
   },
   {
-   "id": "salt-dastur-63",
+   "id": "salt-dastur-64",
    "topic": "food",
    "concepts": [
     "copula"
@@ -29963,7 +30051,7 @@
    }
   },
   {
-   "id": "salt-dastur-64",
+   "id": "salt-dastur-65",
    "topic": "food",
    "concepts": [
     "accusative",
@@ -30013,7 +30101,7 @@
    }
   },
   {
-   "id": "salt-dastur-65",
+   "id": "salt-dastur-66",
    "topic": "people",
    "concepts": [
     "accusative",
@@ -30078,7 +30166,7 @@
    }
   },
   {
-   "id": "salt-dastur-66",
+   "id": "salt-dastur-67",
    "topic": "people",
    "concepts": [
     "accusative",
@@ -30137,7 +30225,7 @@
    }
   },
   {
-   "id": "salt-dastur-67",
+   "id": "salt-dastur-68",
    "topic": "people",
    "concepts": [
     "dative",
@@ -30187,7 +30275,7 @@
    }
   },
   {
-   "id": "salt-dastur-68",
+   "id": "salt-dastur-69",
    "topic": "people",
    "concepts": [
     "accusative",
@@ -30246,7 +30334,7 @@
    }
   },
   {
-   "id": "salt-dastur-69",
+   "id": "salt-dastur-70",
    "topic": "people",
    "concepts": [
     "past",
@@ -30304,7 +30392,7 @@
    }
   },
   {
-   "id": "salt-dastur-70",
+   "id": "salt-dastur-71",
    "topic": "people",
    "concepts": [
     "kk-a2.helpers",
@@ -30361,7 +30449,7 @@
    }
   },
   {
-   "id": "salt-dastur-71",
+   "id": "salt-dastur-72",
    "topic": "people",
    "concepts": [
     "genitive",
@@ -30390,13 +30478,13 @@
    "punct": ".",
    "literal": [
     [
-     "his/her"
+     "his"
     ],
     [
      "nickname"
     ],
     [
-     "its horse"
+     "his name"
     ],
     [
      "golden eagle"
@@ -30418,7 +30506,7 @@
    }
   },
   {
-   "id": "salt-dastur-72",
+   "id": "salt-dastur-73",
    "topic": "people",
    "concepts": [
     "kk-a2.has-done",
@@ -30484,7 +30572,7 @@
    }
   },
   {
-   "id": "salt-dastur-73",
+   "id": "salt-dastur-74",
    "topic": "people",
    "concepts": [
     "accusative",
@@ -30550,7 +30638,7 @@
    }
   },
   {
-   "id": "salt-dastur-74",
+   "id": "salt-dastur-75",
    "topic": "people",
    "concepts": [
     "accusative",
@@ -30601,7 +30689,7 @@
    }
   },
   {
-   "id": "salt-dastur-75",
+   "id": "salt-dastur-76",
    "topic": "people",
    "concepts": [
     "kk-b1.each-other",
@@ -30645,7 +30733,7 @@
    }
   },
   {
-   "id": "salt-dastur-76",
+   "id": "salt-dastur-77",
    "topic": "people",
    "concepts": [
     "past",
@@ -30712,7 +30800,7 @@
    }
   },
   {
-   "id": "salt-dastur-77",
+   "id": "salt-dastur-78",
    "topic": "people",
    "concepts": [
     "kk-b1.each-other",
@@ -30763,7 +30851,7 @@
    }
   },
   {
-   "id": "salt-dastur-78",
+   "id": "salt-dastur-79",
    "topic": "people",
    "concepts": [
     "kk-b1.each-other",
@@ -30808,7 +30896,7 @@
    }
   },
   {
-   "id": "salt-dastur-79",
+   "id": "salt-dastur-80",
    "topic": "people",
    "concepts": [
     "negation",
@@ -30851,7 +30939,7 @@
    }
   },
   {
-   "id": "salt-dastur-80",
+   "id": "salt-dastur-81",
    "topic": "people",
    "concepts": [
     "genitive",
@@ -30909,7 +30997,7 @@
    }
   },
   {
-   "id": "salt-dastur-81",
+   "id": "salt-dastur-82",
    "topic": "people",
    "concepts": [
     "dative",
@@ -30968,7 +31056,7 @@
    }
   },
   {
-   "id": "salt-dastur-82",
+   "id": "salt-dastur-83",
    "topic": "people",
    "concepts": [
     "copula"
@@ -31017,7 +31105,7 @@
    }
   },
   {
-   "id": "salt-dastur-83",
+   "id": "salt-dastur-84",
    "topic": "people",
    "concepts": [
     "accusative",
@@ -31077,7 +31165,7 @@
    }
   },
   {
-   "id": "salt-dastur-84",
+   "id": "salt-dastur-85",
    "topic": "people",
    "concepts": [
     "accusative",
@@ -31121,7 +31209,7 @@
    }
   },
   {
-   "id": "salt-dastur-85",
+   "id": "salt-dastur-86",
    "topic": "people",
    "concepts": [
     "possessive",
@@ -31153,7 +31241,7 @@
      "where"
     ],
     [
-     "stands"
+     "live"
     ]
    ],
    "english": null,
@@ -31172,7 +31260,7 @@
    }
   },
   {
-   "id": "salt-dastur-86",
+   "id": "salt-dastur-87",
    "topic": "talk",
    "concepts": [
     "genitive",
@@ -31231,7 +31319,7 @@
    }
   },
   {
-   "id": "salt-dastur-87",
+   "id": "salt-dastur-88",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -31290,7 +31378,7 @@
    }
   },
   {
-   "id": "salt-dastur-88",
+   "id": "salt-dastur-89",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -31349,7 +31437,7 @@
    }
   },
   {
-   "id": "salt-dastur-89",
+   "id": "salt-dastur-90",
    "topic": "talk",
    "concepts": [
     "dative",
@@ -31415,21 +31503,33 @@
    }
   },
   {
-   "id": "salt-dastur-90",
+   "id": "salt-dastur-91",
    "topic": "talk",
    "concepts": [
-    "accusative"
+    "accusative",
+    "dative",
+    "kk-a1.must"
    ],
-   "text": "Табалдырықты басу— тыйым.",
-   "means": "Stepping on the threshold is something one must not do.",
+   "chunks": [
+    "bolmaidy"
+   ],
+   "text": "Табалдырықты басуға болмайды— бұл тыйым.",
+   "means": "You mustn’t step on the threshold: it’s a taboo.",
    "words": [
     [
      "Табалдырықты",
      "табалдырық"
     ],
     [
-     "басу—",
+     "басуға",
      "басу"
+    ],
+    [
+     "болмайды—"
+    ],
+    [
+     "бұл",
+     "бұл"
     ],
     [
      "тыйым",
@@ -31445,17 +31545,23 @@
      "to press"
     ],
     [
+     "you mustn’t, not allowed"
+    ],
+    [
+     "this"
+    ],
+    [
      "taboo"
     ]
    ],
    "english": null,
    "moved": [],
    "wrong": [
-    "Табалдырықты басу— тийым.",
-    "Табалдырықті басу— тыйым."
+    "Табалдырықты басуға болмайды— бұл тийым.",
+    "Табалдырықті басуға болмайды— бұл тыйым."
    ],
    "gap": {
-    "index": 2,
+    "index": 4,
     "options": [
      "тыйым",
      "тыйымды",
@@ -31464,7 +31570,7 @@
    }
   },
   {
-   "id": "salt-dastur-91",
+   "id": "salt-dastur-92",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -31523,7 +31629,7 @@
    }
   },
   {
-   "id": "salt-dastur-92",
+   "id": "salt-dastur-93",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -31581,7 +31687,7 @@
    }
   },
   {
-   "id": "salt-dastur-93",
+   "id": "salt-dastur-94",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -31638,7 +31744,7 @@
    }
   },
   {
-   "id": "salt-dastur-94",
+   "id": "salt-dastur-95",
    "topic": "talk",
    "concepts": [
     "kk-a2.has-done",
@@ -31673,10 +31779,10 @@
      "tradition"
     ],
     [
-     "spacious"
+     "wide"
     ],
     [
-     "spreaded"
+     "spread"
     ]
    ],
    "english": null,
@@ -31696,7 +31802,7 @@
    }
   },
   {
-   "id": "salt-dastur-95",
+   "id": "salt-dastur-96",
    "topic": "talk",
    "concepts": [
     "past",
@@ -31727,7 +31833,7 @@
      "quickly"
     ],
     [
-     "spreaded"
+     "spread"
     ]
    ],
    "english": null,
@@ -31746,7 +31852,7 @@
    }
   },
   {
-   "id": "salt-dastur-96",
+   "id": "salt-dastur-97",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -31818,7 +31924,7 @@
    }
   },
   {
-   "id": "salt-dastur-97",
+   "id": "salt-dastur-98",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -31877,7 +31983,7 @@
    }
   },
   {
-   "id": "salt-dastur-98",
+   "id": "salt-dastur-99",
    "topic": "talk",
    "concepts": [
     "genitive",
@@ -31942,78 +32048,55 @@
    }
   },
   {
-   "id": "salt-dastur-99",
+   "id": "salt-dastur-100",
    "topic": "talk",
    "concepts": [
-    "accusative",
-    "dative",
-    "genitive",
-    "possessive"
+    "possessive",
+    "genitive"
    ],
-   "text": "Киіз үйдің ерекшелігі— оны тез құрастыруға болады.",
-   "means": "What’s special about a yurt is that it can be put up quickly.",
+   "text": "Ауылымыздың ерекшелігі— таза ауасы.",
+   "means": "What’s special about our village is its clean air.",
    "words": [
     [
-     "Киіз",
-     "киіз"
-    ],
-    [
-     "үйдің",
-     "үй"
+     "Ауылымыздың",
+     "ауыл"
     ],
     [
      "ерекшелігі—",
      "ерекшелік"
     ],
     [
-     "оны",
-     "ол"
+     "таза",
+     "таза"
     ],
     [
-     "тез",
-     "тез"
-    ],
-    [
-     "құрастыруға",
-     "құрастыру"
-    ],
-    [
-     "болады",
-     "болу"
+     "ауасы",
+     "ауа"
     ]
    ],
    "punct": ".",
    "literal": [
     [
-     "felt"
-    ],
-    [
-     "of house"
+     "of our village"
     ],
     [
      "its special feature"
     ],
     [
-     "him/her"
+     "clean"
     ],
     [
-     "quickly"
-    ],
-    [
-     "to put together"
-    ],
-    [
-     "will be"
+     "its air"
     ]
    ],
    "english": null,
    "moved": [],
    "wrong": [
-    "Киіз үйдің ерекшелигі— оны тез құрастыруға болады.",
-    "Киіз үйдің ерекшелігі— оны тез құрастыруге болады."
+    "Ауылымыздың ерекшелигі— таза ауасы.",
+    "Ауыліміздің ерекшелігі— таза ауасы."
    ],
    "gap": {
-    "index": 2,
+    "index": 1,
     "options": [
      "ерекшелігі—",
      "ерекшелігін—",
@@ -32022,7 +32105,7 @@
    }
   },
   {
-   "id": "salt-dastur-100",
+   "id": "salt-dastur-101",
    "topic": "talk",
    "concepts": [
     "plural",
@@ -32079,7 +32162,7 @@
    }
   },
   {
-   "id": "salt-dastur-101",
+   "id": "salt-dastur-102",
    "topic": "talk",
    "concepts": [
     "question",
@@ -32136,7 +32219,7 @@
    }
   },
   {
-   "id": "salt-dastur-102",
+   "id": "salt-dastur-103",
    "topic": "talk",
    "concepts": [
     "kk-a1.numbers"
@@ -32193,7 +32276,7 @@
    }
   },
   {
-   "id": "salt-dastur-103",
+   "id": "salt-dastur-104",
    "topic": "talk",
    "concepts": [
     "accusative"
@@ -32249,7 +32332,7 @@
    }
   },
   {
-   "id": "salt-dastur-104",
+   "id": "salt-dastur-105",
    "topic": "talk",
    "concepts": [
     "plural",
@@ -32306,7 +32389,7 @@
    }
   },
   {
-   "id": "salt-dastur-105",
+   "id": "salt-dastur-106",
    "topic": "talk",
    "concepts": [
     "copula"
@@ -32460,7 +32543,7 @@
      "lattice wall"
     ],
     [
-     "is spreaded"
+     "is spread"
     ],
     [
      "from that"
@@ -36974,7 +37057,7 @@
      "bed"
     ],
     [
-     "we spreaded out"
+     "we spread out"
     ]
    ],
    "english": null,
@@ -38433,11 +38516,12 @@
     "Арал теңізі бұрын өте үлкен болген."
    ],
    "gap": {
-    "index": 4,
+    "index": 5,
     "options": [
-     "үлкен",
-     "үлкенді",
-     "үлкеннің"
+     "болған",
+     "болген",
+     "болқан",
+     "болган"
     ]
    }
   },
@@ -56487,10 +56571,12 @@
     "Билетті алдин ала алған жөн."
    ],
    "gap": {
-    "index": 4,
+    "index": 3,
     "options": [
-     "жөн",
-     "жөнді"
+     "алған",
+     "алген",
+     "алқан",
+     "алган"
     ]
    }
   },
@@ -58590,10 +58676,11 @@
     "Сапарды кейинге қалдыру оңай шешім емес."
    ],
    "gap": {
-    "index": 5,
+    "index": 4,
     "options": [
-     "емес",
-     "эмес"
+     "шешім",
+     "шешімді",
+     "шешімнің"
     ]
    }
   },
@@ -59769,10 +59856,11 @@
     "Паспортымды жоғалтіп алдым."
    ],
    "gap": {
-    "index": 2,
+    "index": 1,
     "options": [
-     "алдым",
-     "алдім"
+     "жоғалтып",
+     "жоғалтіп",
+     "жогалтып"
     ]
    }
   },
@@ -62496,6 +62584,72 @@
    "id": "aqparat-9",
    "topic": "talk",
    "concepts": [
+    "accusative",
+    "past",
+    "kk-a2.habit",
+    "kk-b1.inside-question"
+   ],
+   "text": "Министрлік жаңа мектеп ашылатынын хабарлады.",
+   "means": "The ministry announced that a new school will open.",
+   "words": [
+    [
+     "Министрлік",
+     "министрлік"
+    ],
+    [
+     "жаңа",
+     "жаңа"
+    ],
+    [
+     "мектеп",
+     "мектеп"
+    ],
+    [
+     "ашылатынын",
+     "ашу"
+    ],
+    [
+     "хабарлады",
+     "хабарлау"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "ministry"
+    ],
+    [
+     "new"
+    ],
+    [
+     "school"
+    ],
+    [
+     "its to open"
+    ],
+    [
+     "informed"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Министрлик жаңа мектеп ашылатынын хабарлады.",
+    "Министрлік жаңа мектеп ашілетінін хабарлады."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Министрлік",
+     "Министрлікті",
+     "Министрліктің"
+    ]
+   }
+  },
+  {
+   "id": "aqparat-10",
+   "topic": "talk",
+   "concepts": [
     "dative",
     "past",
     "genitive",
@@ -62559,7 +62713,7 @@
    }
   },
   {
-   "id": "aqparat-10",
+   "id": "aqparat-11",
    "topic": "talk",
    "concepts": [
     "past",
@@ -62624,7 +62778,7 @@
    }
   },
   {
-   "id": "aqparat-11",
+   "id": "aqparat-12",
    "topic": "talk",
    "concepts": [
     "present-continuous",
@@ -62695,7 +62849,7 @@
    }
   },
   {
-   "id": "aqparat-12",
+   "id": "aqparat-13",
    "topic": "talk",
    "concepts": [
     "past",
@@ -62747,7 +62901,7 @@
    }
   },
   {
-   "id": "aqparat-13",
+   "id": "aqparat-14",
    "topic": "talk",
    "concepts": [
     "question"
@@ -62803,7 +62957,7 @@
    }
   },
   {
-   "id": "aqparat-14",
+   "id": "aqparat-15",
    "topic": "talk",
    "concepts": [
     "kk-a2.like",
@@ -62855,7 +63009,7 @@
    }
   },
   {
-   "id": "aqparat-15",
+   "id": "aqparat-16",
    "topic": "talk",
    "concepts": [
     "dative",
@@ -62914,7 +63068,7 @@
    }
   },
   {
-   "id": "aqparat-16",
+   "id": "aqparat-17",
    "topic": "talk",
    "concepts": [
     "kk-a2.is-done",
@@ -62972,7 +63126,7 @@
    }
   },
   {
-   "id": "aqparat-17",
+   "id": "aqparat-18",
    "topic": "talk",
    "concepts": [
     "dative",
@@ -63032,7 +63186,7 @@
    }
   },
   {
-   "id": "aqparat-18",
+   "id": "aqparat-19",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -63090,7 +63244,7 @@
    }
   },
   {
-   "id": "aqparat-19",
+   "id": "aqparat-20",
    "topic": "talk",
    "concepts": [
     "genitive",
@@ -63148,7 +63302,7 @@
    }
   },
   {
-   "id": "aqparat-20",
+   "id": "aqparat-21",
    "topic": "talk",
    "concepts": [
     "dative"
@@ -63205,7 +63359,7 @@
    }
   },
   {
-   "id": "aqparat-21",
+   "id": "aqparat-22",
    "topic": "talk",
    "concepts": [
     "kk-a2.is-done",
@@ -63245,7 +63399,7 @@
      "songs"
     ],
     [
-     "is said"
+     "are sung"
     ]
    ],
    "english": null,
@@ -63264,7 +63418,7 @@
    }
   },
   {
-   "id": "aqparat-22",
+   "id": "aqparat-23",
    "topic": "talk",
    "concepts": [
     "past",
@@ -63296,13 +63450,13 @@
      "event"
     ],
     [
-     "centre"
+     "central"
     ],
     [
      "at square"
     ],
     [
-     "passed"
+     "took place"
     ]
    ],
    "english": null,
@@ -63321,7 +63475,7 @@
    }
   },
   {
-   "id": "aqparat-23",
+   "id": "aqparat-24",
    "topic": "talk",
    "concepts": [
     "dative"
@@ -63371,7 +63525,7 @@
    }
   },
   {
-   "id": "aqparat-24",
+   "id": "aqparat-25",
    "topic": "talk",
    "concepts": [
     "dative",
@@ -63431,7 +63585,7 @@
    }
   },
   {
-   "id": "aqparat-25",
+   "id": "aqparat-26",
    "topic": "talk",
    "concepts": [
     "past",
@@ -63490,7 +63644,7 @@
    }
   },
   {
-   "id": "aqparat-26",
+   "id": "aqparat-27",
    "topic": "talk",
    "concepts": [
     "past",
@@ -63520,16 +63674,16 @@
    "punct": ".",
    "literal": [
     [
-     "ceremonial"
+     "festive"
     ],
     [
-     "at late"
+     "at evening"
     ],
     [
      "song"
     ],
     [
-     "was said"
+     "was sung"
     ]
    ],
    "english": null,
@@ -63548,7 +63702,7 @@
    }
   },
   {
-   "id": "aqparat-27",
+   "id": "aqparat-28",
    "topic": "talk",
    "concepts": [
     "past",
@@ -63607,7 +63761,7 @@
    }
   },
   {
-   "id": "aqparat-28",
+   "id": "aqparat-29",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -63672,7 +63826,7 @@
    }
   },
   {
-   "id": "aqparat-29",
+   "id": "aqparat-30",
    "topic": "talk",
    "concepts": [
     "copula"
@@ -63721,7 +63875,7 @@
    }
   },
   {
-   "id": "aqparat-30",
+   "id": "aqparat-31",
    "topic": "talk",
    "concepts": [
     "kk-a1.numbers",
@@ -63785,7 +63939,7 @@
    }
   },
   {
-   "id": "aqparat-31",
+   "id": "aqparat-32",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -63837,7 +63991,7 @@
    }
   },
   {
-   "id": "aqparat-32",
+   "id": "aqparat-33",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -63888,7 +64042,7 @@
    }
   },
   {
-   "id": "aqparat-33",
+   "id": "aqparat-34",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -63955,7 +64109,7 @@
    }
   },
   {
-   "id": "aqparat-34",
+   "id": "aqparat-35",
    "topic": "talk",
    "concepts": [
     "dative",
@@ -63993,7 +64147,7 @@
      "poet"
     ],
     [
-     "concerning"
+     "took part"
     ]
    ],
    "english": null,
@@ -64013,7 +64167,7 @@
    }
   },
   {
-   "id": "aqparat-35",
+   "id": "aqparat-36",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -64044,16 +64198,16 @@
    "punct": ".",
    "literal": [
     [
-     "he/she"
+     "he"
     ],
     [
      "my"
     ],
     [
-     "my having came"
+     "my having come"
     ],
     [
-     "contests"
+     "didn’t notice"
     ]
    ],
    "english": null,
@@ -64073,7 +64227,7 @@
    }
   },
   {
-   "id": "aqparat-36",
+   "id": "aqparat-37",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -64125,7 +64279,7 @@
    }
   },
   {
-   "id": "aqparat-37",
+   "id": "aqparat-38",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -64185,7 +64339,7 @@
    }
   },
   {
-   "id": "aqparat-38",
+   "id": "aqparat-39",
    "topic": "talk",
    "concepts": [
     "copula"
@@ -64233,7 +64387,7 @@
    }
   },
   {
-   "id": "aqparat-39",
+   "id": "aqparat-40",
    "topic": "talk",
    "concepts": [
     "past"
@@ -64288,7 +64442,7 @@
    }
   },
   {
-   "id": "aqparat-40",
+   "id": "aqparat-41",
    "topic": "nature",
    "concepts": [
     "kk-a2.is-done",
@@ -64347,7 +64501,7 @@
    }
   },
   {
-   "id": "aqparat-41",
+   "id": "aqparat-42",
    "topic": "nature",
    "concepts": [
     "dative",
@@ -64406,7 +64560,7 @@
    }
   },
   {
-   "id": "aqparat-42",
+   "id": "aqparat-43",
    "topic": "nature",
    "concepts": [
     "present-future"
@@ -64462,7 +64616,7 @@
    }
   },
   {
-   "id": "aqparat-43",
+   "id": "aqparat-44",
    "topic": "nature",
    "concepts": [
     "copula"
@@ -64518,7 +64672,7 @@
    }
   },
   {
-   "id": "aqparat-44",
+   "id": "aqparat-45",
    "topic": "nature",
    "concepts": [
     "locative",
@@ -64575,7 +64729,7 @@
    }
   },
   {
-   "id": "aqparat-45",
+   "id": "aqparat-46",
    "topic": "nature",
    "concepts": [
     "dative",
@@ -64633,7 +64787,7 @@
    }
   },
   {
-   "id": "aqparat-46",
+   "id": "aqparat-47",
    "topic": "nature",
    "concepts": [
     "locative"
@@ -64682,7 +64836,7 @@
    }
   },
   {
-   "id": "aqparat-47",
+   "id": "aqparat-48",
    "topic": "nature",
    "concepts": [
     "present-future"
@@ -64738,7 +64892,7 @@
    }
   },
   {
-   "id": "aqparat-48",
+   "id": "aqparat-49",
    "topic": "nature",
    "concepts": [
     "dative",
@@ -64796,7 +64950,7 @@
    }
   },
   {
-   "id": "aqparat-49",
+   "id": "aqparat-50",
    "topic": "nature",
    "concepts": [
     "past",
@@ -64846,7 +65000,7 @@
    }
   },
   {
-   "id": "aqparat-50",
+   "id": "aqparat-51",
    "topic": "nature",
    "concepts": [
     "past",
@@ -64889,7 +65043,7 @@
    }
   },
   {
-   "id": "aqparat-51",
+   "id": "aqparat-52",
    "topic": "nature",
    "concepts": [
     "dative",
@@ -64954,7 +65108,7 @@
    }
   },
   {
-   "id": "aqparat-52",
+   "id": "aqparat-53",
    "topic": "nature",
    "concepts": [
     "locative",
@@ -65017,7 +65171,7 @@
    }
   },
   {
-   "id": "aqparat-53",
+   "id": "aqparat-54",
    "topic": "nature",
    "concepts": [
     "past",
@@ -65048,7 +65202,7 @@
      "silence"
     ],
     [
-     "seted in"
+     "settled"
     ]
    ],
    "english": null,
@@ -65067,7 +65221,7 @@
    }
   },
   {
-   "id": "aqparat-54",
+   "id": "aqparat-55",
    "topic": "nature",
    "concepts": [
     "present-future"
@@ -65130,7 +65284,7 @@
    }
   },
   {
-   "id": "aqparat-55",
+   "id": "aqparat-56",
    "topic": "nature",
    "concepts": [
     "possessive",
@@ -65188,7 +65342,7 @@
    }
   },
   {
-   "id": "aqparat-56",
+   "id": "aqparat-57",
    "topic": "nature",
    "concepts": [
     "locative",
@@ -65244,7 +65398,7 @@
    }
   },
   {
-   "id": "aqparat-57",
+   "id": "aqparat-58",
    "topic": "nature",
    "concepts": [
     "plural",
@@ -65307,7 +65461,7 @@
    }
   },
   {
-   "id": "aqparat-58",
+   "id": "aqparat-59",
    "topic": "nature",
    "concepts": [
     "instrumental",
@@ -65332,7 +65486,7 @@
    "punct": ".",
    "literal": [
     [
-     "roundabout"
+     "going round"
     ],
     [
      "with road"
@@ -65357,7 +65511,7 @@
    }
   },
   {
-   "id": "aqparat-59",
+   "id": "aqparat-60",
    "topic": "nature",
    "concepts": [
     "kk-a2.compare",
@@ -65390,7 +65544,7 @@
    "punct": ".",
    "literal": [
     [
-     "roundabout"
+     "going round"
     ],
     [
      "road"
@@ -65421,7 +65575,7 @@
    }
   },
   {
-   "id": "aqparat-60",
+   "id": "aqparat-61",
    "topic": "nature",
    "concepts": [
     "dative",
@@ -65500,7 +65654,7 @@
    }
   },
   {
-   "id": "aqparat-61",
+   "id": "aqparat-62",
    "topic": "nature",
    "concepts": [
     "dative",
@@ -65571,7 +65725,7 @@
    }
   },
   {
-   "id": "aqparat-62",
+   "id": "aqparat-63",
    "topic": "talk",
    "concepts": [
     "past",
@@ -65628,7 +65782,7 @@
    }
   },
   {
-   "id": "aqparat-63",
+   "id": "aqparat-64",
    "topic": "talk",
    "concepts": [
     "genitive",
@@ -65684,7 +65838,7 @@
    }
   },
   {
-   "id": "aqparat-64",
+   "id": "aqparat-65",
    "topic": "talk",
    "concepts": [
     "past",
@@ -65723,7 +65877,7 @@
      "with poet"
     ],
     [
-     "I haved an interview"
+     "I had an interview"
     ]
    ],
    "english": null,
@@ -65743,7 +65897,7 @@
    }
   },
   {
-   "id": "aqparat-65",
+   "id": "aqparat-66",
    "topic": "talk",
    "concepts": [
     "want",
@@ -65796,7 +65950,7 @@
    }
   },
   {
-   "id": "aqparat-66",
+   "id": "aqparat-67",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -65853,7 +66007,7 @@
    }
   },
   {
-   "id": "aqparat-67",
+   "id": "aqparat-68",
    "topic": "talk",
    "concepts": [
     "kk-a2.is-done",
@@ -65904,7 +66058,7 @@
    }
   },
   {
-   "id": "aqparat-68",
+   "id": "aqparat-69",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -65961,7 +66115,7 @@
    }
   },
   {
-   "id": "aqparat-69",
+   "id": "aqparat-70",
    "topic": "talk",
    "concepts": [
     "question",
@@ -66039,7 +66193,7 @@
    }
   },
   {
-   "id": "aqparat-70",
+   "id": "aqparat-71",
    "topic": "talk",
    "concepts": [
     "copula"
@@ -66088,7 +66242,7 @@
    }
   },
   {
-   "id": "aqparat-71",
+   "id": "aqparat-72",
    "topic": "talk",
    "concepts": [
     "kk-a1.must"
@@ -66144,7 +66298,7 @@
    }
   },
   {
-   "id": "aqparat-72",
+   "id": "aqparat-73",
    "topic": "talk",
    "concepts": [
     "locative"
@@ -66193,7 +66347,7 @@
    }
   },
   {
-   "id": "aqparat-73",
+   "id": "aqparat-74",
    "topic": "talk",
    "concepts": [
     "locative",
@@ -66250,7 +66404,7 @@
    }
   },
   {
-   "id": "aqparat-74",
+   "id": "aqparat-75",
    "topic": "talk",
    "concepts": [
     "dative",
@@ -66314,7 +66468,7 @@
    }
   },
   {
-   "id": "aqparat-75",
+   "id": "aqparat-76",
    "topic": "talk",
    "concepts": [
     "kk-a2.is-done",
@@ -66346,7 +66500,7 @@
      "at Sunday"
     ],
     [
-     "is was published"
+     "is published"
     ]
    ],
    "english": null,
@@ -66364,7 +66518,7 @@
    }
   },
   {
-   "id": "aqparat-76",
+   "id": "aqparat-77",
    "topic": "talk",
    "concepts": [
     "past",
@@ -66397,7 +66551,7 @@
      "at magazine"
     ],
     [
-     "was was published"
+     "were published"
     ]
    ],
    "english": null,
@@ -66416,7 +66570,7 @@
    }
   },
   {
-   "id": "aqparat-77",
+   "id": "aqparat-78",
    "topic": "talk",
    "concepts": [
     "kk-a2.is-done",
@@ -66474,7 +66628,7 @@
    }
   },
   {
-   "id": "aqparat-78",
+   "id": "aqparat-79",
    "topic": "talk",
    "concepts": [
     "kk-a2.is-done",
@@ -66534,7 +66688,7 @@
    }
   },
   {
-   "id": "aqparat-79",
+   "id": "aqparat-80",
    "topic": "talk",
    "concepts": [
     "kk-a1.postpositions"
@@ -66597,7 +66751,7 @@
    }
   },
   {
-   "id": "aqparat-80",
+   "id": "aqparat-81",
    "topic": "talk",
    "concepts": [
     "present-continuous"
@@ -66646,7 +66800,7 @@
    }
   },
   {
-   "id": "aqparat-81",
+   "id": "aqparat-82",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -66718,7 +66872,7 @@
    }
   },
   {
-   "id": "aqparat-82",
+   "id": "aqparat-83",
    "topic": "talk",
    "concepts": [
     "genitive",
@@ -66773,7 +66927,7 @@
    }
   },
   {
-   "id": "aqparat-83",
+   "id": "aqparat-84",
    "topic": "talk",
    "concepts": [
     "kk-a1.verb-last"
@@ -66829,7 +66983,7 @@
    }
   },
   {
-   "id": "aqparat-84",
+   "id": "aqparat-85",
    "topic": "talk",
    "concepts": [
     "dative",
@@ -66887,7 +67041,7 @@
    }
   },
   {
-   "id": "aqparat-85",
+   "id": "aqparat-86",
    "topic": "talk",
    "concepts": [
     "negation",
@@ -66930,7 +67084,7 @@
    }
   },
   {
-   "id": "aqparat-86",
+   "id": "aqparat-87",
    "topic": "talk",
    "concepts": [
     "genitive",
@@ -66987,7 +67141,7 @@
    }
   },
   {
-   "id": "aqparat-87",
+   "id": "aqparat-88",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -67053,7 +67207,7 @@
    }
   },
   {
-   "id": "aqparat-88",
+   "id": "aqparat-89",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -67094,7 +67248,7 @@
      "gossip"
     ],
     [
-     "its it turns out"
+     "its being"
     ],
     [
      "all"
@@ -67119,7 +67273,7 @@
    }
   },
   {
-   "id": "aqparat-89",
+   "id": "aqparat-90",
    "topic": "talk",
    "concepts": [
     "dative",
@@ -67171,7 +67325,7 @@
    }
   },
   {
-   "id": "aqparat-90",
+   "id": "aqparat-91",
    "topic": "talk",
    "concepts": [
     "kk-b1.without-doing",
@@ -67223,7 +67377,7 @@
    }
   },
   {
-   "id": "aqparat-91",
+   "id": "aqparat-92",
    "topic": "talk",
    "concepts": [
     "dative",
@@ -67262,7 +67416,7 @@
      "book"
     ],
     [
-     "spreaded"
+     "spread"
     ]
    ],
    "english": null,
@@ -67281,7 +67435,7 @@
    }
   },
   {
-   "id": "aqparat-92",
+   "id": "aqparat-93",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -67333,7 +67487,7 @@
    }
   },
   {
-   "id": "aqparat-93",
+   "id": "aqparat-94",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -67388,7 +67542,7 @@
    }
   },
   {
-   "id": "aqparat-94",
+   "id": "aqparat-95",
    "topic": "talk",
    "concepts": [
     "copula"
@@ -67437,7 +67591,7 @@
    }
   },
   {
-   "id": "aqparat-95",
+   "id": "aqparat-96",
    "topic": "talk",
    "concepts": [
     "want",
@@ -67494,7 +67648,7 @@
    }
   },
   {
-   "id": "aqparat-96",
+   "id": "aqparat-97",
    "topic": "talk",
    "concepts": [
     "dative"
@@ -67551,7 +67705,7 @@
    }
   },
   {
-   "id": "aqparat-97",
+   "id": "aqparat-98",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -67560,7 +67714,7 @@
     "negation"
    ],
    "text": "Күдікті хатты ашпай, жойып таста.",
-   "means": "Delete a suspicious letter without opening it.",
+   "means": "Delete a suspicious message without opening it.",
    "words": [
     [
      "Күдікті",
@@ -67617,7 +67771,7 @@
    }
   },
   {
-   "id": "aqparat-98",
+   "id": "aqparat-99",
    "topic": "talk",
    "concepts": [
     "past",
@@ -67682,7 +67836,7 @@
    }
   },
   {
-   "id": "aqparat-99",
+   "id": "aqparat-100",
    "topic": "talk",
    "concepts": [
     "kk-a2.is-done",
@@ -67733,7 +67887,7 @@
    }
   },
   {
-   "id": "aqparat-100",
+   "id": "aqparat-101",
    "topic": "talk",
    "concepts": [
     "kk-b1.without-doing",
@@ -67786,7 +67940,7 @@
    }
   },
   {
-   "id": "aqparat-101",
+   "id": "aqparat-102",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -67838,7 +67992,7 @@
    }
   },
   {
-   "id": "aqparat-102",
+   "id": "aqparat-103",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -67903,7 +68057,7 @@
    }
   },
   {
-   "id": "aqparat-103",
+   "id": "aqparat-104",
    "topic": "talk",
    "concepts": [
     "kk-b1.someone",
@@ -68001,13 +68155,13 @@
      "city hall"
     ],
     [
-     "centre"
+     "central"
     ],
     [
      "at square"
     ],
     [
-     "was located"
+     "is located"
     ]
    ],
    "english": null,
@@ -68182,7 +68336,7 @@
      "all"
     ],
     [
-     "signed up"
+     "is written"
     ]
    ],
    "english": null,
@@ -68244,7 +68398,7 @@
      "public"
     ],
     [
-     "with car"
+     "with transport"
     ],
     [
      "I go"
@@ -68573,10 +68727,10 @@
      "online"
     ],
     [
-     "to process papers"
+     "to process"
     ],
     [
-     "will be"
+     "it’s possible"
     ]
    ],
    "english": null,
@@ -68939,7 +69093,7 @@
      "organisation"
     ],
     [
-     "seted up"
+     "founded"
     ]
    ],
    "english": null,
@@ -69139,16 +69293,20 @@
     "ablative",
     "present-future"
    ],
-   "text": "Қайырымдылық үйден басталады.",
-   "means": "Charity begins at home.",
+   "text": "Қайырымдылық шағын істен басталады.",
+   "means": "Charity begins with a small deed.",
    "words": [
     [
      "Қайырымдылық",
      "қайырымдылық"
     ],
     [
-     "үйден",
-     "үй"
+     "шағын",
+     "шағын"
+    ],
+    [
+     "істен",
+     "іс"
     ],
     [
      "басталады",
@@ -69161,7 +69319,10 @@
      "charity"
     ],
     [
-     "from house"
+     "small"
+    ],
+    [
+     "from deed"
     ],
     [
      "begins"
@@ -69170,15 +69331,15 @@
    "english": null,
    "moved": [],
    "wrong": [
-    "Кайырымдылық үйден басталады.",
-    "Қайырымдылық үйден басталеді."
+    "Кайырымдылық шағын істен басталады.",
+    "Қайырымдылық шағын істан басталады."
    ],
    "gap": {
-    "index": 0,
+    "index": 2,
     "options": [
-     "Қайырымдылық",
-     "Қайырымдылықты",
-     "Қайырымдылықтың"
+     "істен",
+     "істі",
+     "істің"
     ]
    }
   },
@@ -69303,58 +69464,63 @@
    "id": "qogam-24",
    "topic": "people",
    "concepts": [
-    "dative",
-    "past",
-    "kk-a2.has-done",
-    "kk-b1.which-i"
+    "present-continuous",
+    "kk-a2.these-days"
    ],
-   "text": "Иттерге арналған баспана ашылды.",
-   "means": "A shelter for dogs has been opened.",
+   "text": "Жас отбасы баспана іздеп жүр.",
+   "means": "The young family is looking for somewhere to live.",
    "words": [
     [
-     "Иттерге",
-     "ит"
+     "Жас",
+     "жас"
     ],
     [
-     "арналған",
-     "арнау"
+     "отбасы",
+     "отбасы"
     ],
     [
      "баспана",
      "баспана"
     ],
     [
-     "ашылды",
-     "ашу"
+     "іздеп",
+     "іздеу"
+    ],
+    [
+     "жүр",
+     "жүру"
     ]
    ],
    "punct": ".",
    "literal": [
     [
-     "to dogs"
+     "age"
     ],
     [
-     "dedicated"
+     "family"
     ],
     [
      "shelter"
     ],
     [
-     "was opened"
+     "looking for"
+    ],
+    [
+     "is"
     ]
    ],
    "english": null,
    "moved": [],
    "wrong": [
-    "Иттерге арналген баспана ашылды.",
-    "Иттарға арналған баспана ашылды."
+    "Жас отбаси баспана іздеп жүр.",
+    "Жас отбасы баспана издеп жүр."
    ],
    "gap": {
     "index": 2,
     "options": [
      "баспана",
-     "баспананы",
-     "баспананың"
+     "баспананың",
+     "баспанаға"
     ]
    }
   },
@@ -69362,29 +69528,28 @@
    "id": "qogam-25",
    "topic": "people",
    "concepts": [
-    "accusative",
     "dative",
     "past",
     "kk-a2.with-without"
    ],
-   "text": "Баспанасыз мысықты үйге алдым.",
-   "means": "I took a homeless cat home.",
+   "text": "Баспанасыз қалған отбасына көмектестік.",
+   "means": "We helped a family that had been left without a home.",
    "words": [
     [
      "Баспанасыз",
      "баспана"
     ],
     [
-     "мысықты",
-     "мысық"
+     "қалған",
+     "қалған"
     ],
     [
-     "үйге",
-     "үй"
+     "отбасына",
+     "отбасы"
     ],
     [
-     "алдым",
-     "алу"
+     "көмектестік",
+     "көмектесу"
     ]
    ],
    "punct": ".",
@@ -69393,20 +69558,20 @@
      "without shelter"
     ],
     [
-     "cat"
+     "the rest"
     ],
     [
-     "to house"
+     "to family"
     ],
     [
-     "I took"
+     "we helped"
     ]
    ],
    "english": null,
    "moved": [],
    "wrong": [
-    "Баспанасіз мысықты үйге алдым.",
-    "Баспанасыз мысықті үйге алдым."
+    "Баспанасіз қалған отбасына көмектестік.",
+    "Баспанасыз қалған отбасына көмектестық."
    ],
    "gap": {
     "index": 0,
@@ -69547,7 +69712,7 @@
     "genitive",
     "possessive"
    ],
-   "text": "Менің үлесім шағын ғана.",
+   "text": "Менің үлесім аз ғана.",
    "means": "My share is only small.",
    "words": [
     [
@@ -69559,8 +69724,8 @@
      "үлес"
     ],
     [
-     "шағын",
-     "шағын"
+     "аз",
+     "аз"
     ],
     [
      "ғана",
@@ -69576,7 +69741,7 @@
      "my share"
     ],
     [
-     "small"
+     "little"
     ],
     [
      "only"
@@ -69585,8 +69750,8 @@
    "english": null,
    "moved": [],
    "wrong": [
-    "Менің үлесым шағын ғана.",
-    "Меның үлесім шағын ғана."
+    "Менің үлесым аз ғана.",
+    "Меның үлесім аз ғана."
    ],
    "gap": {
     "index": 1,
@@ -70183,11 +70348,11 @@
     "Иги істер ұмытылмайды."
    ],
    "gap": {
-    "index": 1,
+    "index": 0,
     "options": [
-     "істер",
-     "істерді",
-     "істердің"
+     "Игі",
+     "Игіні",
+     "Игінің"
     ]
    }
   },
@@ -70623,10 +70788,10 @@
      "letter"
     ],
     [
-     "polite"
+     "politely"
     ],
     [
-     "signs up"
+     "is written"
     ]
    ],
    "english": null,
@@ -70689,10 +70854,10 @@
      "stress"
     ],
     [
-     "to after"
+     "to its end"
     ],
     [
-     "gets off"
+     "falls"
     ]
    ],
    "english": null,
@@ -70714,49 +70879,63 @@
    "id": "qogam-49",
    "topic": "talk",
    "concepts": [
-    "genitive",
-    "possessive"
+    "locative",
+    "question"
    ],
-   "text": "Сіздің екпініңіз жақсы.",
-   "means": "You have a good accent. (polite)",
+   "text": "Бұл сөзде екпін қай жерде?",
+   "means": "Where is the stress in this word?",
    "words": [
     [
-     "Сіздің",
-     "сіз"
+     "Бұл",
+     "бұл"
     ],
     [
-     "екпініңіз",
+     "сөзде",
+     "сөз"
+    ],
+    [
+     "екпін",
      "екпін"
     ],
     [
-     "жақсы",
-     "жақсы"
+     "қай",
+     "қай"
+    ],
+    [
+     "жерде",
+     "жер"
     ]
    ],
-   "punct": ".",
+   "punct": "?",
    "literal": [
     [
-     "your"
+     "this"
     ],
     [
-     "your stress"
+     "at word"
     ],
     [
-     "good"
+     "stress"
+    ],
+    [
+     "which"
+    ],
+    [
+     "at place"
     ]
    ],
    "english": null,
    "moved": [],
    "wrong": [
-    "Сіздің екпіныңыз жақсы.",
-    "Сіздың екпініңіз жақсы."
+    "Бұл сөзде екпин қай жерде?",
+    "Бұл сөзда екпін қай жерде?"
    ],
    "gap": {
-    "index": 1,
+    "index": 2,
     "options": [
-     "екпініңіз",
-     "екпініңізді",
-     "екпініңіздің"
+     "екпін",
+     "екпінді",
+     "екпіннің"
     ]
    }
   },
@@ -71476,7 +71655,7 @@
      "rule"
     ],
     [
-     "if breaks down"
+     "if is broken"
     ],
     [
      "fine"
@@ -71768,7 +71947,7 @@
      "to place"
     ],
     [
-     "is threw"
+     "is thrown"
     ]
    ],
    "english": null,
@@ -71905,55 +72084,56 @@
    "id": "qogam-70",
    "topic": "home",
    "concepts": [
-    "possessive"
+    "locative",
+    "present-future"
    ],
-   "text": "Қабаттас көршіміз өте сыпайы.",
-   "means": "Our neighbour on the same floor is very polite.",
+   "text": "Біз көпқабатты үйде тұрамыз.",
+   "means": "We live in a block of flats.",
    "words": [
     [
-     "Қабаттас",
-     "қабаттас"
+     "Біз",
+     "біз"
     ],
     [
-     "көршіміз",
-     "көрші"
+     "көпқабатты",
+     "көпқабатты"
     ],
     [
-     "өте",
-     "өте"
+     "үйде",
+     "үй"
     ],
     [
-     "сыпайы",
-     "сыпайы"
+     "тұрамыз",
+     "тұру"
     ]
    ],
    "punct": ".",
    "literal": [
     [
-     "neighbour in the block"
+     "we"
     ],
     [
-     "our neighbour"
+     "multi-storey"
     ],
     [
-     "very"
+     "at house"
     ],
     [
-     "polite"
+     "we live"
     ]
    ],
    "english": null,
    "moved": [],
    "wrong": [
-    "Кабаттас көршіміз өте сыпайы.",
-    "Қабаттас көршімыз өте сыпайы."
+    "Біз көпқабатты үйде тұрамын.",
+    "Біз көпкабатты үйде тұрамыз."
    ],
    "gap": {
-    "index": 0,
+    "index": 1,
     "options": [
-     "Қабаттас",
-     "Қабаттасты",
-     "Кабаттас"
+     "көпқабатты",
+     "көпкабатты",
+     "копқабатты"
     ]
    }
   },
@@ -71961,56 +72141,56 @@
    "id": "qogam-71",
    "topic": "home",
    "concepts": [
-    "plural",
-    "present-future"
+    "locative",
+    "plural"
    ],
-   "text": "Қабаттас балалар бірге ойнайды.",
-   "means": "The children on our floor play together.",
+   "text": "Қалада көпқабатты үйлер көп.",
+   "means": "There are many multi-storey buildings in the city.",
    "words": [
     [
-     "Қабаттас",
-     "қабаттас"
+     "Қалада",
+     "қала"
     ],
     [
-     "балалар",
-     "бала"
+     "көпқабатты",
+     "көпқабатты"
     ],
     [
-     "бірге",
-     "бірге"
+     "үйлер",
+     "үй"
     ],
     [
-     "ойнайды",
-     "ойнау"
+     "көп",
+     "көп"
     ]
    ],
    "punct": ".",
    "literal": [
     [
-     "neighbour in the block"
+     "at city"
     ],
     [
-     "children"
+     "multi-storey"
     ],
     [
-     "together"
+     "houses"
     ],
     [
-     "play"
+     "many"
     ]
    ],
    "english": null,
    "moved": [],
    "wrong": [
-    "Кабаттас балалар бірге ойнайды.",
-    "Қабаттас балалер бірге ойнайды."
+    "Қалада көпкабатты үйлер көп.",
+    "Қаладе көпқабатты үйлер көп."
    ],
    "gap": {
-    "index": 0,
+    "index": 1,
     "options": [
-     "Қабаттас",
-     "Қабаттасты",
-     "Қабаттастың"
+     "көпқабатты",
+     "көпкабатты",
+     "копқабатты"
     ]
    }
   },
@@ -72020,14 +72200,23 @@
    "concepts": [
     "dative",
     "past",
-    "plural"
+    "genitive",
+    "possessive"
    ],
-   "text": "Қабаттастар жиналысқа келді.",
-   "means": "The people of our block came to the meeting.",
+   "text": "Көпқабатты үйдің тұрғындары жиналысқа келді.",
+   "means": "The residents of the block of flats came to the meeting.",
    "words": [
     [
-     "Қабаттастар",
-     "қабаттас"
+     "Көпқабатты",
+     "көпқабатты"
+    ],
+    [
+     "үйдің",
+     "үй"
+    ],
+    [
+     "тұрғындары",
+     "тұрғын"
     ],
     [
      "жиналысқа",
@@ -72041,7 +72230,13 @@
    "punct": ".",
    "literal": [
     [
-     "neighbour in the blocks"
+     "multi-storey"
+    ],
+    [
+     "of house"
+    ],
+    [
+     "its residents"
     ],
     [
      "to meeting"
@@ -72053,15 +72248,15 @@
    "english": null,
    "moved": [],
    "wrong": [
-    "Қабаттастер жиналысқа келді.",
-    "Қабаттастар жиналыске келді."
+    "Көпкабатты үйдің тұрғындары жиналысқа келді.",
+    "Көпқабатты үйдің тұрғындері жиналысқа келді."
    ],
    "gap": {
     "index": 0,
     "options": [
-     "Қабаттастар",
-     "Қабаттастарды",
-     "Қабаттастардың"
+     "Көпқабатты",
+     "Көпкабатты",
+     "Копқабатты"
     ]
    }
   },
@@ -72070,9 +72265,10 @@
    "topic": "home",
    "concepts": [
     "dative",
+    "present-continuous",
     "possessive"
    ],
-   "text": "Велосипедің жолға кедергі.",
+   "text": "Велосипедің жолға кедергі болып тұр.",
    "means": "Your bicycle is in the way.",
    "words": [
     [
@@ -72086,6 +72282,14 @@
     [
      "кедергі",
      "кедергі"
+    ],
+    [
+     "болып",
+     "болу"
+    ],
+    [
+     "тұр",
+     "тұру"
     ]
    ],
    "punct": ".",
@@ -72098,20 +72302,26 @@
     ],
     [
      "obstacle"
+    ],
+    [
+     "being"
+    ],
+    [
+     "is"
     ]
    ],
    "english": null,
    "moved": [],
    "wrong": [
-    "Велосипедің жолға кедерги.",
-    "Велосипедың жолға кедергі."
+    "Велосипедің жолға кедерги болып тұр.",
+    "Велосипедың жолға кедергі болып тұр."
    ],
    "gap": {
     "index": 2,
     "options": [
      "кедергі",
-     "кедергіні",
-     "кедерги"
+     "кедергінің",
+     "кедергіге"
     ]
    }
   },
@@ -72120,7 +72330,6 @@
    "topic": "home",
    "concepts": [
     "kk-a2.if",
-    "kk-b1.each-other",
     "present-future"
    ],
    "chunks": [
@@ -72147,10 +72356,10 @@
      "obstacle"
     ],
     [
-     "I make"
+     "if I make"
     ],
     [
-     "excuse me, sorry"
+     "excuse me"
     ]
    ],
    "english": null,
@@ -72176,12 +72385,12 @@
     "possessive",
     "present-future"
    ],
-   "text": "Үйдің әр мүшесі дауыс береді.",
-   "means": "Every member of the household votes.",
+   "text": "Отбасының әр мүшесі дауыс береді.",
+   "means": "Every member of the family votes.",
    "words": [
     [
-     "Үйдің",
-     "үй"
+     "Отбасының",
+     "отбасы"
     ],
     [
      "әр",
@@ -72203,7 +72412,7 @@
    "punct": ".",
    "literal": [
     [
-     "of house"
+     "of family"
     ],
     [
      "every"
@@ -72221,8 +72430,8 @@
    "english": null,
    "moved": [],
    "wrong": [
-    "Үйдің әр мүшесы дауыс береді.",
-    "Үйдің әр мүшесі дауыс берады."
+    "Отбасының әр мүшесы дауыс береді.",
+    "Отбасынің әр мүшесі дауыс береді."
    ],
    "gap": {
     "index": 2,
@@ -72241,16 +72450,20 @@
     "copula",
     "possessive"
    ],
-   "text": "Мен кітапхананың мүшесімін.",
-   "means": "I’m a member of the library.",
+   "text": "Мен осы ұйымның мүшесімін.",
+   "means": "I’m a member of this organisation.",
    "words": [
     [
      "Мен",
      "мен"
     ],
     [
-     "кітапхананың",
-     "кітапхана"
+     "осы",
+     "осы"
+    ],
+    [
+     "ұйымның",
+     "ұйым"
     ],
     [
      "мүшесімін",
@@ -72263,7 +72476,10 @@
      "I"
     ],
     [
-     "of library"
+     "this"
+    ],
+    [
+     "of organisation"
     ],
     [
      "its member I-am"
@@ -72272,11 +72488,11 @@
    "english": null,
    "moved": [],
    "wrong": [
-    "Мен кітапхананың мүшесымын.",
-    "Мен кітапхананің мүшесімін."
+    "Мен осы ұйымның мүшесымын.",
+    "Мен осы ұйымнің мүшесімін."
    ],
    "gap": {
-    "index": 2,
+    "index": 3,
     "options": [
      "мүшесімін",
      "мүшесымын",
@@ -72432,10 +72648,10 @@
      "problem"
     ],
     [
-     "mutual"
+     "mutually"
     ],
     [
-     "we took off"
+     "we solved"
     ]
    ],
    "english": null,
@@ -72991,7 +73207,6 @@
    "id": "qogam-89",
    "topic": "places",
    "concepts": [
-    "kk-b1.each-other",
     "locative",
     "negation",
     "present-future"
@@ -73021,7 +73236,7 @@
      "tree"
     ],
     [
-     "is not lacking"
+     "is lacking"
     ]
    ],
    "english": null,
@@ -73044,7 +73259,6 @@
    "topic": "places",
    "concepts": [
     "dative",
-    "kk-b1.each-other",
     "negation",
     "present-future"
    ],
@@ -73073,7 +73287,7 @@
      "time"
     ],
     [
-     "is not lacking"
+     "is lacking"
     ]
    ],
    "english": null,
@@ -73318,57 +73532,56 @@
    "id": "qogam-95",
    "topic": "places",
    "concepts": [
-    "dative",
-    "plural",
-    "possessive"
+    "locative",
+    "bar-zhoq"
    ],
-   "text": "Балаларға ойын алаңқайы қажет.",
-   "means": "The children need a playground.",
+   "text": "Орманда шағын алаңқай бар.",
+   "means": "There’s a small clearing in the forest.",
    "words": [
     [
-     "Балаларға",
-     "бала"
+     "Орманда",
+     "орман"
     ],
     [
-     "ойын",
-     "ойын"
+     "шағын",
+     "шағын"
     ],
     [
-     "алаңқайы",
+     "алаңқай",
      "алаңқай"
     ],
     [
-     "қажет",
-     "қажет"
+     "бар",
+     "бар"
     ]
    ],
    "punct": ".",
    "literal": [
     [
-     "to children"
+     "at forest"
     ],
     [
-     "game"
+     "small"
     ],
     [
-     "its small open space"
+     "clearing"
     ],
     [
-     "necessary"
+     "there is"
     ]
    ],
    "english": null,
    "moved": [],
    "wrong": [
-    "Балаларға ойын алаңкайы қажет.",
-    "Балалерге ойын алаңқайы қажет."
+    "Орманда шағын алаңкай бар.",
+    "Орманде шағын алаңқай бар."
    ],
    "gap": {
     "index": 2,
     "options": [
-     "алаңқайы",
-     "алаңқайын",
-     "алаңқайының"
+     "алаңқай",
+     "алаңқайды",
+     "алаңқайдың"
     ]
    }
   },
@@ -73402,7 +73615,7 @@
    "punct": ".",
    "literal": [
     [
-     "at small open space"
+     "at clearing"
     ],
     [
      "three"
@@ -74101,7 +74314,6 @@
    "topic": "free",
    "concepts": [
     "past",
-    "kk-a2.probably",
     "kk-b1.they-say",
     "plural"
    ],
@@ -74346,8 +74558,8 @@
    "concepts": [
     "accusative",
     "past",
-    "kk-a2.probably",
-    "kk-b1.they-say"
+    "kk-b1.they-say",
+    "plural"
    ],
    "text": "Алдар сараң байды алдапты.",
    "means": "Aldar tricked the stingy rich man.",
@@ -74897,7 +75109,7 @@
      "of fox"
     ],
     [
-     "younger brother"
+     "its den"
     ],
     [
      "at forest"
@@ -75259,13 +75471,13 @@
      "hare"
     ],
     [
-     "I"
+     "and"
     ],
     [
      "tortoise"
     ],
     [
-     "competed"
+     "raced each other"
     ]
    ],
    "english": null,
@@ -75430,13 +75642,13 @@
      "summer"
     ],
     [
-     "its height"
+     "all through"
     ],
     [
-     "provisions"
+     "food"
     ],
     [
-     "tidied"
+     "gathered"
     ]
    ],
    "english": null,
@@ -76304,7 +76516,9 @@
    "topic": "talk",
    "concepts": [
     "accusative",
-    "kk-a2.and-then"
+    "kk-a2.helpers",
+    "negation",
+    "kk-a1.imperative"
    ],
    "text": "Инені жоғалтып алма.",
    "means": "Don’t lose the needle.",
@@ -76319,7 +76533,7 @@
     ],
     [
      "алма",
-     "алма"
+     "алу"
     ]
    ],
    "punct": ".",
@@ -76331,7 +76545,7 @@
      "losing"
     ],
     [
-     "apple"
+     "don’t take"
     ]
    ],
    "english": null,
@@ -76874,13 +77088,13 @@
    "punct": ".",
    "literal": [
     [
-     "asking advice"
+     "talking over"
     ],
     [
      "taking"
     ],
     [
-     "let us take off"
+     "let us decide"
     ]
    ],
    "english": null,
@@ -77502,7 +77716,7 @@
    "punct": ".",
    "literal": [
     [
-     "its winged horse"
+     "its hero’s horse"
     ],
     [
      "like wind"
@@ -77565,7 +77779,7 @@
      "reliable"
     ],
     [
-     "its winged horse"
+     "its hero’s horse"
     ]
    ],
    "english": null,
@@ -77593,7 +77807,7 @@
     "possessive"
    ],
    "text": "Тұлпардың қанаты бар деп айтады.",
-   "means": "They say the winged horse has wings.",
+   "means": "They say the hero’s horse has wings.",
    "words": [
     [
      "Тұлпардың",
@@ -77619,7 +77833,7 @@
    "punct": ".",
    "literal": [
     [
-     "of winged horse"
+     "of hero’s horse"
     ],
     [
      "its wing"
@@ -77682,7 +77896,7 @@
      "its wing"
     ],
     [
-     "spreaded"
+     "spread"
     ]
    ],
    "english": null,
@@ -77734,7 +77948,7 @@
      "seven"
     ],
     [
-     "main"
+     "headed"
     ],
     [
      "dragon"
@@ -77936,19 +78150,20 @@
    "topic": "people",
    "concepts": [
     "possessive",
+    "bar-zhoq",
     "negation",
     "present-future"
    ],
-   "text": "Намысы күшті адам алдамайды.",
-   "means": "A person with a strong sense of honour doesn’t cheat.",
+   "text": "Намысы бар адам алдамайды.",
+   "means": "A person with a sense of honour doesn’t cheat.",
    "words": [
     [
      "Намысы",
      "намыс"
     ],
     [
-     "күшті",
-     "күшті"
+     "бар",
+     "бар"
     ],
     [
      "адам",
@@ -77965,7 +78180,7 @@
      "its honour"
     ],
     [
-     "strong"
+     "there is"
     ],
     [
      "person"
@@ -77977,8 +78192,8 @@
    "english": null,
    "moved": [],
    "wrong": [
-    "Намисы күшті адам алдамайды.",
-    "Намысы күшті адам алдамейді."
+    "Намисы бар адам алдамайды.",
+    "Намысы бар адам алдамейді."
    ],
    "gap": {
     "index": 0,
@@ -78904,10 +79119,10 @@
    "concepts": [
     "ability",
     "past",
-    "kk-b1.they-say",
-    "plural"
+    "kk-a2.habit",
+    "kk-b1.they-say"
    ],
-   "text": "Баяғыда аңдар сөйлей алыпты.",
+   "text": "Баяғыда аңдар сөйлей алатын болыпты.",
    "means": "Once, long ago, animals could talk.",
    "words": [
     [
@@ -78923,8 +79138,12 @@
      "сөйлеу"
     ],
     [
-     "алыпты",
+     "алатын",
      "алу"
+    ],
+    [
+     "болыпты",
+     "болу"
     ]
    ],
    "punct": ".",
@@ -78940,13 +79159,16 @@
     ],
     [
      "can"
+    ],
+    [
+     "were"
     ]
    ],
    "english": null,
    "moved": [],
    "wrong": [
-    "Баягыда аңдар сөйлей алыпты.",
-    "Баяғыда аңдар сойлей алыпты."
+    "Баягыда аңдар сөйлей алатын болыпты.",
+    "Баяғыда аңдар сөйлей алатын боліпті."
    ],
    "gap": {
     "index": 0,
@@ -81005,10 +81227,10 @@
      "my grandfather"
     ],
     [
-     "its golden eagle"
+     "his eagle"
     ],
     [
-     "seted free"
+     "set free"
     ]
    ],
    "english": null,
@@ -81634,7 +81856,7 @@
      "its keeper"
     ],
     [
-     "age"
+     "young"
     ],
     [
      "girl"
@@ -81834,7 +82056,6 @@
    "id": "burkit-44",
    "topic": "free",
    "concepts": [
-    "accusative",
     "past",
     "locative",
     "kk-a1.numbers"
@@ -81872,7 +82093,7 @@
      "hundred"
     ],
     [
-     "horse"
+     "on horseback"
     ],
     [
      "person"
@@ -81935,7 +82156,7 @@
      "eagle hunter"
     ],
     [
-     "concerning"
+     "took part"
     ]
    ],
    "english": null,
@@ -82078,16 +82299,20 @@
     "kk-a2.these-days",
     "present-future"
    ],
-   "text": "Шырғаны ат тартып жүреді.",
-   "means": "A horse pulls the lure along.",
+   "text": "Шырғаны атты адам тартып жүреді.",
+   "means": "A rider pulls the lure along.",
    "words": [
     [
      "Шырғаны",
      "шырға"
     ],
     [
-     "ат",
+     "атты",
      "ат"
+    ],
+    [
+     "адам",
+     "адам"
     ],
     [
      "тартып",
@@ -82104,10 +82329,13 @@
      "lure"
     ],
     [
-     "horse"
+     "on horseback"
     ],
     [
-     "playing"
+     "person"
+    ],
+    [
+     "pulling"
     ],
     [
      "goes"
@@ -82116,8 +82344,8 @@
    "english": null,
    "moved": [],
    "wrong": [
-    "Шырғані ат тартып жүреді.",
-    "Шырғаны ат тартіп жүреді."
+    "Шырғані атты адам тартып жүреді.",
+    "Шырғаны атты адам тартіп жүреді."
    ],
    "gap": {
     "index": 0,
@@ -82639,8 +82867,8 @@
     "past",
     "kk-a2.is-done"
    ],
-   "text": "Жеңімпазға қошемет айтылды.",
-   "means": "The winner was given words of praise.",
+   "text": "Жеңімпазға қошемет көрсетілді.",
+   "means": "The winner was applauded.",
    "words": [
     [
      "Жеңімпазға",
@@ -82651,8 +82879,8 @@
      "қошемет"
     ],
     [
-     "айтылды",
-     "айту"
+     "көрсетілді",
+     "көрсетілу"
     ]
    ],
    "punct": ".",
@@ -82664,14 +82892,14 @@
      "applause"
     ],
     [
-     "was said"
+     "was shown"
     ]
    ],
    "english": null,
    "moved": [],
    "wrong": [
-    "Жеңімпазға кошемет айтылды.",
-    "Жеңімпазге қошемет айтылды."
+    "Жеңімпазға кошемет көрсетілді.",
+    "Жеңімпазге қошемет көрсетілді."
    ],
    "gap": {
     "index": 1,
@@ -83068,8 +83296,8 @@
     "index": 2,
     "options": [
      "моңғолша",
-     "моңғолшаны",
-     "моңғолшаның"
+     "моңғолшаның",
+     "моңголша"
     ]
    }
   },
@@ -83080,7 +83308,7 @@
     "present-future"
    ],
    "text": "Мен моңғолша аз түсінемін.",
-   "means": "I understand a little Mongolian.",
+   "means": "I don’t understand much Mongolian.",
    "words": [
     [
      "Мен",
@@ -83124,8 +83352,8 @@
     "index": 1,
     "options": [
      "моңғолша",
-     "моңғолшаны",
-     "моңғолшаның"
+     "моңғолшаның",
+     "моңголша"
     ]
    }
   },
@@ -83390,7 +83618,7 @@
    "punct": ".",
    "literal": [
     [
-     "age"
+     "young"
     ],
     [
      "entrepreneur"
@@ -83912,6 +84140,7 @@
    "id": "burkit-80",
    "topic": "talk",
    "concepts": [
+    "accusative",
     "kk-a1.imperative"
    ],
    "text": "Жауапты мұқият тыңдаңыз.",
@@ -83919,7 +84148,7 @@
    "words": [
     [
      "Жауапты",
-     "жауапты"
+     "жауап"
     ],
     [
      "мұқият",
@@ -83933,7 +84162,7 @@
    "punct": ".",
    "literal": [
     [
-     "responsible"
+     "answer"
     ],
     [
      "carefully"
@@ -84263,10 +84492,10 @@
      "voice recorder"
     ],
     [
-     "to add"
+     "to switch on"
     ],
     [
-     "is"
+     "is it possible"
     ],
     [
      "(question)"
@@ -84821,6 +85050,80 @@
    }
   },
   {
+   "id": "burkit-96",
+   "topic": "talk",
+   "concepts": [
+    "accusative",
+    "past",
+    "kk-b1.inside-question",
+    "possessive"
+   ],
+   "text": "Ол бүркіт баулуды атасынан үйренгенін айтты.",
+   "means": "She said that she had learnt eagle training from her grandfather.",
+   "words": [
+    [
+     "Ол",
+     "ол"
+    ],
+    [
+     "бүркіт",
+     "бүркіт"
+    ],
+    [
+     "баулуды",
+     "баулу"
+    ],
+    [
+     "атасынан",
+     "ата"
+    ],
+    [
+     "үйренгенін",
+     "үйрену"
+    ],
+    [
+     "айтты",
+     "айту"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "he/she"
+    ],
+    [
+     "golden eagle"
+    ],
+    [
+     "to train"
+    ],
+    [
+     "from its grandfather"
+    ],
+    [
+     "its having learned"
+    ],
+    [
+     "said"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Ол бүркіт баулуды атасынан үйренгенін айтасыз.",
+    "Ол бүркіт баулуды атасынан үйренғанын айтты."
+   ],
+   "gap": {
+    "index": 4,
+    "options": [
+     "үйренгенін",
+     "үйренғанын",
+     "үйренкенін",
+     "уйренгенін"
+    ]
+   }
+  },
+  {
    "id": "bolashaq-1",
    "topic": "work",
    "concepts": [
@@ -85247,13 +85550,13 @@
      "we"
     ],
     [
-     "to meet"
+     "meeting"
     ],
     [
      "its day"
     ],
     [
-     "we seted"
+     "we set"
     ]
    ],
    "english": null,
@@ -85441,51 +85744,48 @@
    "id": "bolashaq-12",
    "topic": "work",
    "concepts": [
-    "dative",
-    "accusative",
-    "possessive",
-    "negation"
+    "dative"
    ],
-   "text": "Өзіне берілген уәдені ұмытпа.",
-   "means": "Don’t forget a promise made to yourself.",
+   "text": "Бізге берілген уақыт аз.",
+   "means": "The time given to us is short.",
    "words": [
     [
-     "Өзіне",
-     "өз"
+     "Бізге",
+     "біз"
     ],
     [
      "берілген",
      "берілген"
     ],
     [
-     "уәдені",
-     "уәде"
+     "уақыт",
+     "уақыт"
     ],
     [
-     "ұмытпа",
-     "ұмыту"
+     "аз",
+     "аз"
     ]
    ],
    "punct": ".",
    "literal": [
     [
-     "to its self"
+     "to us"
     ],
     [
-     "devoted"
+     "given"
     ],
     [
-     "promise"
+     "time"
     ],
     [
-     "don’t forget"
+     "little"
     ]
    ],
    "english": null,
    "moved": [],
    "wrong": [
-    "Өзіне берилген уәдені ұмытпа.",
-    "Өзіне берілген уәдені ұмытпе."
+    "Бізге берилген уақыт аз.",
+    "Бізға берілген уақыт аз."
    ],
    "gap": {
     "index": 1,
@@ -85519,7 +85819,7 @@
      "without hurrying"
     ],
     [
-     "let us take off"
+     "let us decide"
     ]
    ],
    "english": null,
@@ -86974,7 +87274,7 @@
    "punct": ".",
    "literal": [
     [
-     "doubt"
+     "lack of confidence"
     ],
     [
      "to dream"
@@ -87006,7 +87306,7 @@
     "kk-a2.lets"
    ],
    "text": "Сенімсіздікті бірге жеңейік.",
-   "means": "Let’s overcome our doubts together.",
+   "means": "Let’s overcome our lack of confidence together.",
    "words": [
     [
      "Сенімсіздікті",
@@ -87024,7 +87324,7 @@
    "punct": ".",
    "literal": [
     [
-     "doubt"
+     "lack of confidence"
     ],
     [
      "together"
@@ -87331,7 +87631,7 @@
      "from year"
     ],
     [
-     "this way"
+     "since"
     ],
     [
      "writing to each other"
@@ -88738,14 +89038,18 @@
    "id": "bolashaq-72",
    "topic": "feelings",
    "concepts": [
-    "copula"
+    "locative"
    ],
-   "text": "Жақында кездескенше!",
-   "means": "See you soon!",
+   "text": "Келесі жазда кездескенше!",
+   "means": "See you next summer!",
    "words": [
     [
-     "Жақында",
-     "жақында"
+     "Келесі",
+     "келесі"
+    ],
+    [
+     "жазда",
+     "жаз"
     ],
     [
      "кездескенше",
@@ -88755,7 +89059,10 @@
    "punct": "!",
    "literal": [
     [
-     "soon"
+     "next"
+    ],
+    [
+     "at summer"
     ],
     [
      "see you"
@@ -88764,11 +89071,11 @@
    "english": null,
    "moved": [],
    "wrong": [
-    "Жакында кездескенше!",
-    "Жақында кэздескенше!"
+    "Келеси жазда кездескенше!",
+    "Келесі жазде кездескенше!"
    ],
    "gap": {
-    "index": 1,
+    "index": 2,
     "options": [
      "кездескенше",
      "кэздескенше"
@@ -90377,10 +90684,10 @@
    "punct": "?",
    "literal": [
     [
-     "and also"
+     "further"
     ],
     [
-     "towards"
+     "onwards"
     ],
     [
      "what"
@@ -90859,7 +91166,7 @@
    "phrases": [],
    "concept": {
     "pattern": "kk-b1.because-of",
-    "line": "The reason in one word: -ғандықтан, -гендіктен, -қандықтан: Алыста тұрғандықтан, сирек келеді, because he lives far away, he rarely comes."
+    "line": "The reason in one word: -ғандықтан, -гендіктен, -қандықтан, -кендіктен: Алыста тұрғандықтан, сирек келеді, because he lives far away, he rarely comes."
    },
    "items": [
     "tarih-68",
@@ -91421,6 +91728,7 @@
     {
      "lemma": "кеңістік",
      "forms": [
+      "кеңістігі",
       "кеңістік"
      ],
      "means": "space, room to move"
@@ -92757,7 +93065,7 @@
      "lemma": "атқару",
      "forms": [
       "атқарады",
-      "атқару"
+      "атқардың"
      ],
      "means": "to carry out, to perform a duty or a rite"
     },
@@ -92832,7 +93140,7 @@
      "forms": [
       "жеткізуші"
      ],
-     "means": "the one who brings or delivers"
+     "means": "one who brings or delivers, from жеткізу"
     },
     {
      "lemma": "егіз",
@@ -93013,7 +93321,8 @@
     "salt-dastur-61",
     "salt-dastur-62",
     "salt-dastur-63",
-    "salt-dastur-64"
+    "salt-dastur-64",
+    "salt-dastur-65"
    ]
   },
   {
@@ -93116,7 +93425,6 @@
     "line": "Do it to each other: -с: сендесу, to say сен to each other; сіздесу, to say сіз: Кел, сендесейік! Let’s say сен to each other!"
    },
    "items": [
-    "salt-dastur-65",
     "salt-dastur-66",
     "salt-dastur-67",
     "salt-dastur-68",
@@ -93124,9 +93432,9 @@
     "salt-dastur-70",
     "salt-dastur-71",
     "salt-dastur-72",
-    "salt-dastur-74",
     "salt-dastur-73",
     "salt-dastur-75",
+    "salt-dastur-74",
     "salt-dastur-76",
     "salt-dastur-77",
     "salt-dastur-78",
@@ -93136,7 +93444,8 @@
     "salt-dastur-82",
     "salt-dastur-83",
     "salt-dastur-84",
-    "salt-dastur-85"
+    "salt-dastur-85",
+    "salt-dastur-86"
    ]
   },
   {
@@ -93225,7 +93534,6 @@
    "phrases": [],
    "concept": null,
    "items": [
-    "salt-dastur-86",
     "salt-dastur-87",
     "salt-dastur-88",
     "salt-dastur-89",
@@ -93244,7 +93552,8 @@
     "salt-dastur-102",
     "salt-dastur-103",
     "salt-dastur-104",
-    "salt-dastur-105"
+    "salt-dastur-105",
+    "salt-dastur-106"
    ]
   },
   {
@@ -96158,7 +96467,8 @@
     "aqparat-18",
     "aqparat-19",
     "aqparat-20",
-    "aqparat-21"
+    "aqparat-21",
+    "aqparat-22"
    ]
   },
   {
@@ -96242,7 +96552,6 @@
    "phrases": [],
    "concept": null,
    "items": [
-    "aqparat-22",
     "aqparat-23",
     "aqparat-24",
     "aqparat-25",
@@ -96259,7 +96568,8 @@
     "aqparat-36",
     "aqparat-37",
     "aqparat-38",
-    "aqparat-39"
+    "aqparat-39",
+    "aqparat-40"
    ]
   },
   {
@@ -96347,7 +96657,6 @@
    ],
    "concept": null,
    "items": [
-    "aqparat-40",
     "aqparat-41",
     "aqparat-42",
     "aqparat-43",
@@ -96368,7 +96677,8 @@
     "aqparat-58",
     "aqparat-59",
     "aqparat-60",
-    "aqparat-61"
+    "aqparat-61",
+    "aqparat-62"
    ]
   },
   {
@@ -96463,7 +96773,6 @@
    "phrases": [],
    "concept": null,
    "items": [
-    "aqparat-62",
     "aqparat-63",
     "aqparat-64",
     "aqparat-65",
@@ -96483,7 +96792,8 @@
     "aqparat-79",
     "aqparat-80",
     "aqparat-81",
-    "aqparat-82"
+    "aqparat-82",
+    "aqparat-83"
    ]
   },
   {
@@ -96573,7 +96883,6 @@
     "line": "A question inside a sentence: кім айтқанын, қайдан келгенін, шын екенін: Мұны кім айтқанын білесің бе? Do you know who said this?"
    },
    "items": [
-    "aqparat-83",
     "aqparat-84",
     "aqparat-85",
     "aqparat-86",
@@ -96593,7 +96902,8 @@
     "aqparat-100",
     "aqparat-101",
     "aqparat-102",
-    "aqparat-103"
+    "aqparat-103",
+    "aqparat-104"
    ]
   },
   {
@@ -96660,7 +96970,7 @@
      "forms": [
       "қызметші"
      ],
-     "means": "clerk, office worker"
+     "means": "clerk, attendant; also servant, so staff are politely called қызметкер"
     },
     {
      "lemma": "ұйым",
@@ -96780,6 +97090,7 @@
     {
      "lemma": "іс",
      "forms": [
+      "істен",
       "іс",
       "істер"
      ],
@@ -96848,10 +97159,9 @@
     {
      "lemma": "екпін",
      "forms": [
-      "екпін",
-      "екпініңіз"
+      "екпін"
      ],
-     "means": "stress of a word; accent of a speaker"
+     "means": "the stress on a syllable; a speaker’s foreign accent is акцент"
     },
     {
      "lemma": "түсінісу",
@@ -96965,12 +97275,11 @@
      "means": "a written note or reminder"
     },
     {
-     "lemma": "қабаттас",
+     "lemma": "көпқабатты",
      "forms": [
-      "қабаттас",
-      "қабаттастар"
+      "көпқабатты"
      ],
-     "means": "somebody who lives on the same floor or in the same block"
+     "means": "multi-storey, from көп and қабат: көпқабатты үй, a block of flats"
     },
     {
      "lemma": "кедергі",
@@ -97090,10 +97399,10 @@
     {
      "lemma": "алаңқай",
      "forms": [
-      "алаңқайы",
+      "алаңқай",
       "алаңқайда"
      ],
-     "means": "a small open space, a clearing: ойын алаңқайы, playground"
+     "means": "a clearing, a small open space; a playground is usually ойын алаңы"
     },
     {
      "lemma": "белсенді",
@@ -97518,7 +97827,7 @@
       "тұлпары",
       "тұлпардың"
      ],
-     "means": "the hero’s horse, swift as if it had wings"
+     "means": "the hero’s swift horse; some tales give it wings"
     },
     {
      "lemma": "қанат",
@@ -97610,7 +97919,7 @@
       "шал",
       "шалға"
      ],
-     "means": "old man, in tales and in jokes"
+     "means": "old man, in tales and in jokes; never to his face: say ата or ақсақал"
     },
     {
      "lemma": "кемпір",
@@ -97618,7 +97927,7 @@
       "кемпір",
       "кемпірдің"
      ],
-     "means": "old woman, in tales"
+     "means": "old woman, in tales; never to her face: say апа or әже"
     },
     {
      "lemma": "сиқырлы",
@@ -97873,7 +98182,7 @@
      "forms": [
       "күтушісі"
      ],
-     "means": "one who looks after, keeper"
+     "means": "one who looks after a person or an animal: carer, keeper"
     }
    ],
    "phrases": [],
@@ -98188,7 +98497,8 @@
     "burkit-92",
     "burkit-93",
     "burkit-94",
-    "burkit-95"
+    "burkit-95",
+    "burkit-96"
    ]
   },
   {
@@ -98374,7 +98684,7 @@
       "сенімсіздік",
       "сенімсіздікті"
      ],
-     "means": "lack of confidence, doubt"
+     "means": "lack of confidence; also distrust"
     },
     {
      "lemma": "шексіз",
@@ -98544,7 +98854,7 @@
       "айырылысу",
       "айырылыстық"
      ],
-     "means": "to part from each other"
+     "means": "to part from each other; of a couple, to separate"
     },
     {
      "lemma": "жүректен",
@@ -98822,8 +99132,8 @@
     },
     {
      "who": "Апа",
-     "text": "Бұл — менің ағам Марат. Ол кезде он сегізде еді.",
-     "means": "That’s my older brother Marat. He was eighteen then.",
+     "text": "Бұл — менің ағам. Ол кезде он сегізде еді.",
+     "means": "That’s my older brother. He was eighteen then.",
      "words": [
       [
        "Бұл—",
@@ -98834,11 +99144,8 @@
        "мен"
       ],
       [
-       "ағам",
+       "ағам.",
        "аға"
-      ],
-      [
-       "Марат."
       ],
       [
        "Ол",
@@ -99074,8 +99381,8 @@
     },
     {
      "who": "Апа",
-     "text": "Менің жаңа қалпағымды. Оның өзі алды. Жеп қойды!",
-     "means": "My new hat. It took it by itself. It ate it up!",
+     "text": "Менің жаңа қалпағымды. Өзі алып, жеп қойды!",
+     "means": "My new hat. It took it by itself and ate it up!",
      "words": [
       [
        "Менің",
@@ -99090,19 +99397,15 @@
        "қалпақ"
       ],
       [
-       "Оның",
-       "ол"
-      ],
-      [
-       "өзі",
+       "Өзі",
        "өз"
       ],
       [
-       "алды.",
+       "алып,",
        "алу"
       ],
       [
-       "Жеп",
+       "жеп",
        "жеу"
       ],
       [
@@ -99293,7 +99596,7 @@
     {
      "who": "Том",
      "text": "Мен теңізге барғанды жақсы көремін!",
-     "means": "I’d rather go to the sea!",
+     "means": "But I like going to the sea!",
      "words": [
       [
        "Мен",
@@ -99760,7 +100063,7 @@
     },
     {
      "who": "Дана",
-     "text": "Күте тұр, жауап келіпті. Оқиын ба?",
+     "text": "Күте тұр, жауап келді. Оқиын ба?",
      "means": "Wait, there’s an answer. Shall I read it?",
      "words": [
       [
@@ -99776,7 +100079,7 @@
        "жауап"
       ],
       [
-       "келіпті.",
+       "келді.",
        "келу"
       ],
       [
@@ -100050,7 +100353,7 @@
     },
     {
      "who": "Әсел",
-     "text": "Ал екінші жағы?",
+     "text": "Ал екінші ұшы?",
      "means": "And the other end?",
      "words": [
       [
@@ -100062,8 +100365,8 @@
        "екінші"
       ],
       [
-       "жағы?",
-       "жақ"
+       "ұшы?",
+       "ұш"
       ]
      ]
     },
@@ -100226,7 +100529,7 @@
     },
     {
      "who": "Том",
-     "text": "Қорытындылай келе: мысық енді сағат алтыда өзі оятады. Жұмыс істейді!",
+     "text": "Қорытындылай келе: мысық енді мені сағат алтыда өзі оятады. Жұмыс істейді!",
      "means": "To conclude: the cat now wakes me at six by itself. It works!",
      "words": [
       [
@@ -100242,6 +100545,10 @@
       [
        "енді",
        "енді"
+      ],
+      [
+       "мені",
+       "мен"
       ],
       [
        "сағат",
@@ -100274,7 +100581,8 @@
     }
    ],
    "glossed": {
-    "ояту": "to wake someone"
+    "ояту": "to wake someone",
+    "ұш": "end, tip"
    },
    "questions": [
     {
@@ -100300,7 +100608,7 @@
      "options": [
       "The cat climbed on the wardrobe.",
       "The lamp fell.",
-      "Tom woke up."
+      "The rope broke."
      ],
      "answer": 0
     },
@@ -100470,8 +100778,8 @@
     },
     {
      "who": "Апа",
-     "text": "Мысығы ма?! Мен жеңгең туды деп ойладым!",
-     "means": "The cat?! I thought your brother’s wife had had her baby!",
+     "text": "Мысығы ма?! Мен келіні туды деп ойладым!",
+     "means": "The cat?! I thought their daughter-in-law had had her baby!",
      "words": [
       [
        "Мысығы",
@@ -100486,8 +100794,8 @@
        "мен"
       ],
       [
-       "жеңгең",
-       "жеңге"
+       "келіні",
+       "келін"
       ],
       [
        "туды",
@@ -103256,24 +103564,20 @@
     },
     {
      "who": "Дана",
-     "text": "Керемет! Біз өзгеріс жасадық!",
-     "means": "Wonderful! We’ve made a change!",
+     "text": "Керемет! Хатымыз көмектесті!",
+     "means": "Wonderful! Our letter helped!",
      "words": [
       [
        "Керемет!",
        "керемет"
       ],
       [
-       "Біз",
-       "біз"
+       "Хатымыз",
+       "хат"
       ],
       [
-       "өзгеріс",
-       "өзгеріс"
-      ],
-      [
-       "жасадық!",
-       "жасау"
+       "көмектесті!",
+       "көмектесу"
       ]
      ]
     },
@@ -103958,7 +104262,7 @@
     },
     {
      "who": "Анна",
-     "text": "Бүркітіңіздің есімі кім?",
+     "text": "Бүркітіңіздің аты кім?",
      "means": "What’s your eagle’s name?",
      "words": [
       [
@@ -103966,8 +104270,8 @@
        "бүркіт"
       ],
       [
-       "есімі",
-       "есім"
+       "аты",
+       "ат"
       ],
       [
        "кім?",
@@ -104581,39 +104885,25 @@
     {
      "says": "say where they came from",
      "accept": [
-      "атам",
-      "әжем",
-      "ата-бабам",
-      "ата-бабаларым",
-      "туған",
-      "туғандар",
-      "өскен",
-      "әулетіміз"
+      "атам/әжем/әкем/анам/ата-бабам/ата-бабаларым",
+      "ата-бабамыз/туған/туғандар/өскен/тұрған/келген",
+      "шыққан/әулетіміз"
      ]
     },
     {
      "says": "say whether they moved and why",
      "accept": [
-      "көшкен",
-      "көшті",
-      "көшпеген",
-      "қоныстанған",
-      "қоныстанды",
-      "себебі",
-      "өйткені",
-      "сондықтан"
+      "көшкен/көшті/көшіп/көштік/көшпеген/көшпеді",
+      "қоныстанған/қоныстанды/тұрақтаған/тұрақтады/себебі/өйткені",
+      "сондықтан/болғандықтан"
      ]
     },
     {
      "says": "describe a memory or a photo",
      "accept": [
-      "есімде",
-      "фото",
-      "фотода",
-      "еді",
-      "альбом",
-      "альбомда",
-      "естелік"
+      "есімде/еске/фото/фотода/фотолар/сурет",
+      "суретте/суреттер/еді/альбом/альбомда/естелік",
+      "естелігім/айтатын"
      ]
     },
     {
@@ -104623,9 +104913,14 @@
       "сақтадық",
       "сақталған",
       "сақтап",
+      "сақтаған",
       "дәстүр",
       "дәстүріміз",
-      "салт"
+      "дәстүрі",
+      "салт",
+      "салты",
+      "салтымыз",
+      "күнге дейін"
      ]
     }
    ],
@@ -104773,7 +105068,9 @@
       "өйткені",
       "себебі",
       "сондықтан",
-      "мысалы"
+      "мысалы",
+      "болғандықтан",
+      "тұрғандықтан"
      ]
     },
     {
@@ -104781,9 +105078,11 @@
      "accept": [
       "келісемін",
       "дұрыс",
+      "рас",
       "дегенмен",
       "болғанымен",
-      "түсінемін"
+      "түсінемін",
+      "мойындаймын"
      ]
     },
     {
@@ -104793,8 +105092,11 @@
       "ойың",
       "ойлайсың",
       "пікіріңіз",
+      "ойыңыз",
       "ойлайсыз",
-      "қалай"
+      "қалай",
+      "сеніңше",
+      "сіздіңше"
      ]
     }
    ],
@@ -104890,23 +105192,18 @@
      "says": "say which post it is about",
      "accept": [
       "бос орын",
-      "лауазым",
-      "лауазымға",
-      "лауазымына",
-      "хабарландыру",
-      "хабарландыруды",
-      "орынға"
+      "керек екенін",
+      "болғым келеді",
+      "лауазым/лауазымға/лауазымы/лауазымына/хабарландыру/хабарландыруды",
+      "орынға/қызмет/қызметі/қызметіне/үміткермін"
      ]
     },
     {
      "says": "say what education and experience you have",
      "accept": [
-      "тәжірибем",
-      "білімім",
-      "бітірдім",
-      "істедім",
-      "болдым",
-      "жүрмін"
+      "тәжірибем/тәжірибе/білімім/білім/бітірдім/бітіргенмін",
+      "оқыдым/оқығанмын/оқимын/істедім/істегенмін/істеймін",
+      "болдым/жүрмін"
      ]
     },
     {
@@ -104914,8 +105211,12 @@
      "accept": [
       "өйткені",
       "себебі",
+      "сондықтан",
       "сәйкес",
       "қызықтырады",
+      "қызығамын",
+      "ұнайды",
+      "жақсы көремін",
       "келеді"
      ]
     },
@@ -105051,9 +105352,13 @@
      "accept": [
       "құрметті",
       "баяндамам",
+      "баяндама",
       "бүгін",
       "тақырыбым",
-      "сәлеметсіздер ме"
+      "достар",
+      "туралы",
+      "сәлеметсіздер ме",
+      "сәлеметсіз бе"
      ]
     },
     {
@@ -105062,7 +105367,10 @@
       "алдымен",
       "біріншіден",
       "екіншіден",
+      "бірінші",
+      "екінші",
       "содан кейін",
+      "одан кейін",
       "сосын",
       "кейін"
      ]
@@ -105198,53 +105506,48 @@
     {
      "says": "name the custom",
      "accept": [
-      "салт",
-      "салты",
-      "дәстүр",
-      "дәстүрі",
-      "рәсім",
       "деп аталады",
-      "тұсаукесер",
-      "наурыз",
-      "сүйінші",
-      "шілдехана"
+      "салт/салты/дәстүр/дәстүрі/рәсім/рәсімі",
+      "мереке/мерекесі/тұсаукесер/наурыз/сүйінші/шілдехана",
+      "көрімдік/қонақасы"
+     ]
+    },
+    {
+     "says": "say who does it",
+     "accept": [
+      "адам/адамдар/әйел/әже/әжем/апа",
+      "апам/ата/атам/ата-ана/ата-анасы/туысқандар",
+      "көршілер/қонақ/қонақтар/қария/қариясы/отбасы",
+      "балалар/жастар/бәрі/бәріміз/біз"
      ]
     },
     {
      "says": "say when it is done",
      "accept": [
-      "кезде",
-      "кезінде",
-      "күні",
-      "туғанда",
-      "жылы",
-      "көктемде",
-      "қыста",
-      "кейін"
+      "кезде/кезінде/күні/туғанда/бастағанда/келгенде",
+      "көргенде/болғанда/жылы/сайын/көктемде/жазда",
+      "күзде/қыста/желтоқсанда/наурызда/кейін"
      ]
     },
     {
      "says": "say what happens",
      "accept": [
-      "береді",
-      "беріледі",
-      "жиналады",
-      "кеседі",
-      "айтады",
-      "пісіреді",
-      "байлайды",
-      "ұсынады",
-      "сыйлайды"
+      "береді/береміз/беріледі/жиналады/жиналамыз/кеседі",
+      "кесіледі/айтады/айтамыз/пісіреді/пісіреміз/байлайды",
+      "ұсынады/ұсынамыз/сыйлайды/сыйлаймыз/отырады/отырамыз",
+      "шомылдырады/тойлайды/тойлаймыз"
      ]
     },
     {
      "says": "say what it means",
      "accept": [
       "мәні",
+      "маңызы",
       "білдіреді",
       "бейнелейді",
       "тілейміз",
       "тілейді",
+      "тілек",
       "үшін"
      ]
     }
@@ -106153,66 +106456,43 @@
     {
      "says": "say what happened",
      "accept": [
-      "болды",
-      "болыпты",
-      "ашылды",
-      "ашылмақ",
-      "жабылды",
-      "басталды",
-      "өтті",
-      "өтпек",
-      "келді",
-      "келмек",
-      "күтіледі",
-      "жеңді"
+      "болды/болыпты/болады/болмақ/ашылды/ашылыпты",
+      "ашылады/ашылмақ/жабылды/жабылыпты/жабық/басталды",
+      "басталады/бітті/өтті/өтіпті/өтеді/өтпек",
+      "келді/келіпті/келеді/келмек/күтіледі/күтілуде",
+      "жеңді/жеңіпті/алды/салынды/салынып/салынбақ",
+      "жауды/жауады/көрсетілді/жарияланды/мәлімдеді/өзгерді",
+      "көтерілді/қатысты"
      ]
     },
     {
      "says": "say where or when",
      "accept": [
-      "қалада",
-      "ауылда",
-      "астанада",
-      "алматыда",
-      "кеше",
-      "бүгін",
-      "ертең",
-      "таңертең",
-      "түнде",
-      "аптада",
-      "жексенбіде",
-      "мектепте"
+      "қалада/қаламызда/ауылда/ауылымызда/астанада/алматыда",
+      "өлгийде/қазақстанда/моңғолияда/кеше/бүгін/ертең",
+      "таңертең/кешке/түнде/аптада/айда/жылы",
+      "қыста/жазда/күзде/көктемде/дүйсенбіде/сейсенбіде",
+      "сәрсенбіде/бейсенбіде/жұмада/сенбіде/жексенбіде/мектепте",
+      "көшеде/жолда/алаңда/орталықта/ауданда/кітапханада",
+      "саябақта"
      ]
     },
     {
      "says": "say where you heard it",
      "accept": [
-      "радиодан",
-      "жаңалықтан",
-      "жаңалықтардан",
-      "интернеттен",
-      "желіден",
-      "мақаладан",
-      "оқыдым",
-      "естідім",
-      "көрдім",
-      "айтты",
-      "досымнан"
+      "радиодан/теледидардан/жаңалықтан/жаңалықтардан/баспасөзден/интернеттен",
+      "желіден/сайттан/мақаладан/оқыдым/естідім/көрдім",
+      "айтты/айтыпты/айтып/хабарлады/жазыпты/жазды",
+      "досымнан/апамнан/анамнан/көршімнен"
      ]
     },
     {
      "says": "say whether it’s true",
      "accept": [
-      "шын",
-      "рас",
-      "жалған",
-      "сенімді",
-      "сенемін",
-      "сенбеймін",
-      "ойлаймын",
-      "тексеру",
-      "шығар",
-      "дереккөзі"
+      "шын/рас/шындық/өтірік/жалған/өсек",
+      "күдікті/сенімді/сенімсіз/сенемін/сенбеймін/ойлаймын",
+      "ойламаймын/меніңше/тексеру/тексердім/тексерейік/шығар",
+      "мүмкін/дереккөзі/білмеймін"
      ]
     }
    ],
@@ -106314,54 +106594,38 @@
     {
      "says": "say who you are",
      "accept": [
-      "тұрғыны",
-      "тұрғынымын",
-      "тұрғындары",
-      "атым",
-      "есімім",
-      "тұрамын"
+      "тұрғыны/тұрғынымын/тұрғынымыз/тұрғындары/тұрғындарымыз/атым",
+      "есімім/тұрамын/тұрамыз/оқушысы/оқушысымын/оқушымын",
+      "студентпін/мұғалімімін/мұғаліммін/мүшесімін/менмін"
      ]
     },
     {
      "says": "say what is missing or wrong",
      "accept": [
-      "жетіспейді",
-      "жоқ",
-      "мәселе",
-      "мәселесі",
-      "лас",
-      "аз",
-      "нашар",
-      "қауіпті",
-      "шулы"
+      "жетіспейді/жетпейді/жоқ/мәселе/мәселесі/мәселеміз",
+      "лас/аз/нашар/қауіпті/шулы/бұзылған",
+      "бұзылды/ескі/қараңғы/жабық/қиын/кедергі",
+      "қоқыс"
      ]
     },
     {
      "says": "say what you suggest",
      "accept": [
-      "ұсынамын",
-      "ұсынамыз",
-      "ұсынысым",
-      "ұсынысымыз",
-      "керек",
-      "қажет",
-      "жасайық",
-      "салайық",
-      "егейік"
+      "болар еді",
+      "ұсынамын/ұсынамыз/ұсынысым/ұсынысымыз/ұсыныс/керек",
+      "қажет/жасайық/салайық/егейік/ашайық/қояйық",
+      "қойсақ/салсақ/ексек/ашсақ/жасасақ/жақсартсақ"
      ]
     },
     {
      "says": "say how people can help",
      "accept": [
-      "көмектесеміз",
-      "көмектесе",
-      "үлес",
-      "еріктілер",
-      "тұрғындар",
-      "бірге",
-      "қолдайды",
-      "жинаймыз",
-      "қатысамыз"
+      "қол қою",
+      "қол қойыңыздар",
+      "көмектесеміз/көмектеседі/көмектесе/көмектесіңіздер/көмек/үлес",
+      "еріктілер/ерікті/тұрғындар/көршілер/бірге/қолдайды",
+      "қолдаңыздар/жинаймыз/жинайды/жинай/қатысамыз/қатысады",
+      "қатыса/қатысыңыздар"
      ]
     }
    ],
@@ -106470,24 +106734,22 @@
      "accept": [
       "болыпты",
       "бар екен",
-      "деген"
+      "деген",
+      "өмір сүріпті",
+      "тұрыпты",
+      "жатыпты",
+      "отырыпты"
      ]
     },
     {
      "says": "say what happened",
      "accept": [
-      "келіпті",
-      "айтыпты",
-      "кетіпті",
-      "алыпты",
-      "беріпті",
-      "көріпті",
-      "тауыпты",
-      "жеңіпті",
-      "алдапты",
-      "барыпты",
-      "сұрапты",
-      "қалыпты"
+      "келіпті/айтыпты/депті/кетіпті/алыпты/беріпті",
+      "көріпті/тауыпты/жеңіпті/алдапты/алданыпты/мақтапты",
+      "барыпты/сұрапты/қалыпты/жарысыпты/кездесіпті/жолығыпты",
+      "көмектесіпті/достасыпты/бөлісіпті/шақырыпты/қорқыпты/қорғапты",
+      "жасапты/ойлапты/жүгіріпті/ұйықтапты/ренжіпті/қуаныпты",
+      "шығыпты/отырыпты/аулапты/жинапты"
      ]
     },
     {
@@ -106496,7 +106758,11 @@
       "сөйтіп",
       "мұратына жетіпті",
       "соңында",
-      "ақыры"
+      "ақыры",
+      "ақырында",
+      "осымен",
+      "ертегі бітті",
+      "бақытты"
      ]
     }
    ],
@@ -106603,43 +106869,41 @@
      "says": "greet the person",
      "accept": [
       "сәлеметсіз бе",
+      "сәлеметсіздер ме",
       "сәлем",
-      "қайырлы күн"
+      "амансыз ба",
+      "қайырлы күн",
+      "қайырлы таң",
+      "қайырлы кеш",
+      "армысыз"
      ]
     },
     {
      "says": "ask about the past",
      "accept": [
-      "туғаныңызды",
-      "тудыңыз",
-      "туғансыз",
-      "өстіңіз",
-      "өскенсіз",
-      "бастадыңыз",
-      "үйрендіңіз",
-      "үйреткен",
-      "оқыдыңыз"
+      "бала кезіңізде",
+      "бала кезіңде",
+      "туғаныңызды/тудыңыз/туғансыз/өстіңіз/өскенсіз/өскеніңізді",
+      "бастадыңыз/бастағаныңызды/үйрендіңіз/үйренгеніңізді/үйреткен/үйретті",
+      "оқыдыңыз/оқығаныңызды/болдыңыз/балалық/туғаныңды/тудың",
+      "туғансың/өстің/өскеніңді/бастадың/бастағаныңды/үйрендің",
+      "үйренгеніңді/оқыдың/болдың"
      ]
     },
     {
      "says": "ask about work or the day",
      "accept": [
-      "істейсіз",
-      "істейтініңізді",
-      "жұмысыңыз",
-      "күніңіз",
-      "айналысасыз",
-      "тұрасыз"
+      "істейсіз/істейтініңізді/жұмысыңыз/жұмысыңызды/күніңіз/айналысасыз",
+      "айналысатыныңызды/тұрасыз/тұратыныңызды/істейсің/істейтініңді/жұмысың",
+      "жұмысыңды/күнің/айналысасың/айналысатыныңды/тұрасың"
      ]
     },
     {
      "says": "ask about the future",
      "accept": [
-      "арманыңыз",
-      "жоспарыңыз",
-      "болашақта",
-      "келешекте",
-      "қалайсыз"
+      "арманыңыз/армандайсыз/армандайтыныңызды/жоспарыңыз/жоспарларыңыз/мақсатыңыз",
+      "болашақта/болашағыңыз/келешекте/қалайсыз/арманың/армандайсың",
+      "жоспарың/жоспарларың/мақсатың/болашағың/қалайсың"
      ]
     },
     {
@@ -106738,27 +107002,18 @@
     {
      "says": "say how you are or what has changed",
      "accept": [
-      "жақсымын",
-      "жақсы",
-      "өзгерді",
-      "жүрмін",
-      "сөйлей",
-      "түсінемін",
-      "бастадым",
-      "көштім",
-      "бітірдім",
-      "болдым"
+      "жақсымын/жақсы/жақсарды/аман/аманбыз/аман-есенмін",
+      "аман-есенбіз/өзгерді/өзгеріс/өзгерістер/жүрмін/жатырмын",
+      "сөйлей/сөйлеймін/түсінемін/үйрендім/бастадым/көштім",
+      "бітірдім/болдым/таптым/түстім/бақыттымын"
      ]
     },
     {
      "says": "tell a plan",
      "accept": [
-      "жоспарым",
-      "бармақшымын",
-      "оқымақшымын",
-      "үйренбекшімін",
-      "мақсатым",
-      "келесі",
+      "жоспарым/жоспарлап/бармақшымын/бармақпын/барамын/оқымақшымын",
+      "оқимын/үйренбекшімін/үйренемін/тапсырмақпын/тапсырмақшымын/көшпекшімін",
+      "жасамақшымын/бастамақшымын/келмекшімін/келемін/мақсатым/келесі",
       "ниетім"
      ]
     },
@@ -106775,14 +107030,13 @@
     {
      "says": "say goodbye warmly",
      "accept": [
-      "кездескенше",
       "сау бол",
+      "сау болыңыз",
+      "аман бол",
       "қош бол",
-      "сағындым",
-      "күтемін",
-      "тілеймін",
-      "құшақтаймын",
-      "сәлем айт"
+      "сәлем айт",
+      "кездескенше/көріскенше/жолыққанша/сағындым/сағынып/күтемін",
+      "тілеймін/құшақтаймын"
      ]
     }
    ],

@@ -46,16 +46,16 @@ w мақтау | to praise | to praise
 w ін | burrow | burrow, den
 s Түлкі қарғаны мақтапты. | The fox praised the crow.
 s Біз бір ін таптық. | We found a burrow.
-s Түлкінің іні орманда. | The fox’s den is in the forest.
+s Түлкінің іні орманда. | The fox’s den is in the forest. | l=of fox/its den/at forest
 s Қарға ағашта отырыпты, аузында ірімшік. | The crow was sitting in a tree with cheese in its beak.
 s Қарға алданып қалыпты. | The crow was taken in.
 s Арыстан өзін ең күштімін деп ойлапты. | The lion thought he was the strongest.
 s Кішкентай қоян арыстанды жеңіпті. | The little hare beat the lion.
 s Қоян інінен шықпай отыр. | The hare is staying in its burrow.
-s Қоян мен тасбақа жарысыпты. | The hare and the tortoise had a race.
+s Қоян мен тасбақа жарысыпты. | The hare and the tortoise had a race. | l=hare/and/tortoise/raced each other
 s Тасбақа баяу, бірақ шыдамды. | The tortoise is slow but patient.
 s Тасбақа бірінші келіпті! | The tortoise came first!
-s Құмырсқа жаз бойы азық жинапты. | The ant gathered food all summer.
+s Құмырсқа жаз бойы азық жинапты. | The ant gathered food all summer. | l=ant/summer/all through/food/gathered
 s Құмырсқадан еңбектенуді үйрен. | Learn from the ant how to work.
 s Аю мен түлкі достасыпты. | The bear and the fox became friends.
 s Біз бір күнде достасып кеттік. | We became friends in a day.
@@ -83,7 +83,7 @@ s Үйге ырыс тілейміз! | We wish the home good fortune!
 s «Білім алтыннан қымбат». | “Knowledge is worth more than gold.”
 s Бұл білезік алтын ба? | Is this bracelet gold?
 s Инемен тігіп, киімді жөндедім. | I mended the clothes with a needle.
-s Инені жоғалтып алма. | Don’t lose the needle.
+s Инені жоғалтып алма.{алу} | Don’t lose the needle. | l=needle/losing/don’t take
 s Апам — отбасымыздың тірегі. | My apa is the support of our family.
 s Дос қиын күнде тірек болады. | A friend is a support on a hard day.
 s Қарлығаш ұясын бізде салды. | The swallow built its nest at our home.
@@ -93,7 +93,7 @@ s Балта тым ауыр, көтерме! | The axe is too heavy, don’t li
 s Тәрбие үйден басталады. | Good manners begin at home.
 s Балаға тәрбие керек. | A child needs a good upbringing.
 s Бұл туралы анаммен ақылдасамын. | I’ll talk this over with my mother.
-s Ақылдасып алып, шешейік. | Let’s talk it over and then decide.
+s Ақылдасып алып, шешейік. | Let’s talk it over and then decide. | l=talking over/taking/let us decide
 s Құс ағашқа ұя салды. | The bird built a nest in the tree.
 s Ұяда үш жұмыртқа бар. | There are three eggs in the nest.
 s Әр мәтелдің мәні бар. | Every saying has a meaning.
@@ -102,7 +102,7 @@ s Бұл мәтелді қайдан естідің? | Where did you hear this s
 w батыр | hero | hero, brave warrior
 w жау | enemy | enemy
 w садақ | bow | bow, for shooting arrows
-w тұлпар | winged horse | the hero’s horse, swift as if it had wings
+w тұлпар | hero’s horse | the hero’s swift horse; some tales give it wings
 w қанат | wing | wing
 w айдаһар | dragon | dragon
 w ерлік | bravery | bravery, a brave deed
@@ -117,21 +117,21 @@ s Садағын алып, тауға кетіпті. | He took his bow and went
 s Садақ ағаштан жасалады. | A bow is made of wood.
 s Тұлпары желдей жүгіріпті. | His horse ran like the wind.
 s Бұл — батырдың сенімді тұлпары. | This is the hero’s faithful horse.
-s Тұлпардың қанаты бар деп айтады. | They say the winged horse has wings.
-s Құс қанатын жайды. | The bird spread its wings.
-s Жеті басты айдаһар болыпты. | There was a dragon with seven heads.
+s Тұлпардың қанаты бар деп айтады. | They say the hero’s horse has wings.
+s Құс қанатын жайды. | The bird spread its wings. | l=bird/its wing/spread
+s Жеті басты айдаһар болыпты. | There was a dragon with seven heads. | l=seven/headed/dragon/was
 s Айдаһар тауда ұйықтап жатыпты. | The dragon was asleep in the mountains.
 s Батырдың ерлігі жырда айтылады. | The hero’s bravery is told in the epic.
 s Шындықты айту да — ерлік. | Telling the truth is bravery too.
-s Намысы күшті адам алдамайды. | A person with a strong sense of honour doesn’t cheat.
+s Намысы бар адам алдамайды. | A person with a sense of honour doesn’t cheat.
 s Ол ауылының намысын қорғады. | He defended the honour of his village.
 s Жырды таңға дейін тыңдадық. | We listened to the epic until dawn.
 s Жыршы домбырамен айтады. | The singer of epics sings with the dombyra.
 s Атақты жыршы ауылға келді. | A famous singer of epics came to the village.
 == ertegi-aitu | Ертегі айтайық | talk | -
 w ертегіші | storyteller | storyteller
-w шал | old man | old man, in tales and in jokes
-w кемпір | old woman | old woman, in tales
+w шал | old man | old man, in tales and in jokes; never to his face: say ата or ақсақал
+w кемпір | old woman | old woman, in tales; never to her face: say апа or әже
 w сиқырлы | magic | magic, enchanted
 w патша | king | king
 w баяғыда | once, long ago | once, long ago
@@ -150,7 +150,7 @@ s Оның сиқырлы кілемі болыпты. | He had a magic carpet.
 s Сиқырлы сөз — «рақмет». | The magic word is “thank you”.
 s Патша бәрін тойға шақырыпты. | The king invited everyone to a feast.
 s Патшаның сұрағы қиын екен. | The king’s question was hard.
-s Баяғыда аңдар сөйлей алыпты. | Once, long ago, animals could talk.
+s Баяғыда аңдар сөйлей алатын болыпты. | Once, long ago, animals could talk.
 s Баяғыда бұл жерде теңіз болыпты. | Long ago there was a sea here.
 s Сөйтіп, олар дос болыпты. | And so they became friends.
 s Сөйтіп, тасбақа жеңіпті. | And so the tortoise won.
@@ -176,9 +176,9 @@ q What did the rich man give him? | his coat and his horse; seventy tenge; some 
 q What does the rich man do at the end? | He counts the holes.; He laughs.; He buys a new coat.
 task anyz-ertegi | Tell a short tale, a Kazakh one or one from home. Open it the way tales begin, say who was in it, say what happened, and close it.
 a open the tale | ерте, ерте, ертеде; ертеде; баяғыда; бір күні
-a say who was in it | болыпты; бар екен; деген
-a say what happened | келіпті; айтыпты; кетіпті; алыпты; беріпті; көріпті; тауыпты; жеңіпті; алдапты; барыпты; сұрапты; қалыпты
-a close the tale | сөйтіп; мұратына жетіпті; соңында; ақыры
+a say who was in it | болыпты; бар екен; деген; өмір сүріпті; тұрыпты; жатыпты; отырыпты
+a say what happened | келіпті; айтыпты; депті; кетіпті; алыпты; беріпті; көріпті; тауыпты; жеңіпті; алдапты; алданыпты; мақтапты; барыпты; сұрапты; қалыпты; жарысыпты; кездесіпті; жолығыпты; көмектесіпті; достасыпты; бөлісіпті; шақырыпты; қорқыпты; қорғапты; жасапты; ойлапты; жүгіріпті; ұйықтапты; ренжіпті; қуаныпты; шығыпты; отырыпты; аулапты; жинапты
+a close the tale | сөйтіп; мұратына жетіпті; соңында; ақыры; ақырында; осымен; ертегі бітті; бақытты
 m Ерте, ерте, ертеде бір қоян болыпты. Ол «мен бәрінен жылдаммын» деп айтыпты. Тасбақа онымен жарысыпты. Қоян жолда ұйықтап қалыпты. Сөйтіп, тасбақа жеңіпті!
-f Ертеде бір хан болды бар. | Ертеде бір хан болыпты. | A tale says what once was with -ыпты.
+f Ертеде бір хан бар. | Ертеде бір хан болыпты. | A tale says what once was with -ыпты: болыпты.
 f Алдар байға алдапты. | Алдар байды алдапты. | Алдау takes the one who is tricked in -ды, -ді.

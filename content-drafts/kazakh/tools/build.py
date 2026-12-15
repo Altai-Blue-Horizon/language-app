@@ -37,7 +37,7 @@ def infinitive(st):
     if last in "қкп": return st[:-1] + {"қ": "ғ", "к": "г", "п": "б"}[last] + "у"  # шық- шығу, тап- табу
     return st + "у"
 VERB = re.compile(r"<(v|vaux|vbser)>")
-UNKNOWN = {"сапарлас": "таныс", "айтылым": "ауысым", "жазылым": "ауысым", "субтитр": "дәптер", "томаға": "бала", "тұғыр": "қатар", "шырға": "бала", "бүркітші": "әнші", "қабаттас": "таныс", "дереккөз": "сөз", "іс-шара": "бала", "қонақжайлық": "артықшылық", "қонақжайлығ": "артықшылығ", "уәж": "әзіл", "табло": "кино", "тыңдарман": "орман", "режиссёр": "дәптер", "костюм": "фильм", "кітапқұмар": "базар", "қолшам": "шам", "текемет": "билет", "күздеу": "көктеу", "тұсаукесер": "дәптер", "тұсау": "тау", "жеңге": "кесе", "шілдехана": "бала", "қонақасы": "қозы", "қонақкәде": "кесе", "үлкендік": "көлік", "сүйінші": "әнші", "слайд": "сайт", "қымбатшылық": "артықшылық", "фонарь": "өзен", "бейнеқоңырау": "қоңырау", "қолданба": "бала", "тойхана": "бала", "шамадан": "қазан", "құрылысшы": "балықшы", "жақпа": "бала", "таблетка": "бала", "кептеліс": "жеміс", "каталог": "аналог"}
+UNKNOWN = {"сапарлас": "таныс", "айтылым": "ауысым", "жазылым": "ауысым", "субтитр": "дәптер", "томаға": "бала", "тұғыр": "қатар", "шырға": "бала", "бүркітші": "әнші", "дереккөз": "сөз", "іс-шара": "бала", "қонақжайлық": "артықшылық", "қонақжайлығ": "артықшылығ", "уәж": "әзіл", "табло": "кино", "тыңдарман": "орман", "режиссёр": "дәптер", "костюм": "фильм", "кітапқұмар": "базар", "қолшам": "шам", "текемет": "билет", "күздеу": "көктеу", "тұсаукесер": "дәптер", "тұсау": "тау", "жеңге": "кесе", "шілдехана": "бала", "қонақасы": "қозы", "қонақкәде": "кесе", "үлкендік": "көлік", "сүйінші": "әнші", "слайд": "сайт", "қымбатшылық": "артықшылық", "фонарь": "өзен", "бейнеқоңырау": "қоңырау", "қолданба": "бала", "тойхана": "бала", "шамадан": "қазан", "құрылысшы": "балықшы", "жақпа": "бала", "таблетка": "бала", "кептеліс": "жеміс", "каталог": "аналог"}
 EXACT = {"фестивалі": ("фестиваль", ["n", "px3sp", "nom"]), "қашаннан": ("қашан", ["prn", "abl"])}
 UNKNOWN_VERBS = {"сұхбаттас": "таныс", "қорытындыла": "байла", "бронда": "байла", "кешеуілде": "сөйле", "сендес": "кездес", "сіздес": "кездес", "сақтан": "қуан", "күтін": "киін"}
 def readings(tok):
@@ -231,7 +231,7 @@ def concepts_of(words, used):
         if "ifi" in g: add("past")
         if any(x.startswith("px") for x in g) and "ord" not in g: add("possessive")
         for t, n in (("loc", "locative"), ("dat", "dative"), ("abl", "ablative"), ("acc", "accusative"), ("gen", "genitive"), ("ins", "instrumental"), ("pl", "plural")):
-            if t in g and not (t == "pl" and (l == "жату" or LEVEL != "a1" and not re.search(r"[лдт][ае]р", low[i]))) and not (LEVEL != "a1" and (low[i] == "неге" or t == "loc" and (low[i] == "күнде" or "ger_past" in g))) and not (t == "pl" and g & {"aor", "ifi", "imp", "opt", "prs", "prn", "ord"}): add(n)
+            if t in g and not (t == "pl" and (l == "жату" or LEVEL != "a1" and not re.search(r"[лдт][ае]р", low[i]))) and not (LEVEL != "a1" and (low[i] == "неге" or t == "acc" and low[i] == "атты" and low[i + 1:i + 2] == ["адам"] or t == "loc" and (low[i] == "күнде" or "ger_past" in g))) and not (t == "pl" and g & {"aor", "ifi", "imp", "opt", "prs", "prn", "ord"}): add(n)
         if ("imp" in g and not (LEVEL != "a1" and low[i] in ("отыр", "тұр", "жатыр", "жүр") and not w.endswith("!"))) or ("opt" in g and "p1" not in g and not (LEVEL != "a1" and "p3" in g)): add(P("imperative"))
         if l in ("кім", "не", "қайда", "қайдан", "қашан", "қанша", "неше", "қандай", "қай", "неге", "қалай"): add("question")
         if l in ("үшін", "дейін", "кейін", "туралы", "соң", "сияқты"): add(P("postpositions"))
@@ -250,7 +250,7 @@ def concepts_of(words, used):
             if "comp" in G or l == "ең": x.append("kk-a2.compare")
             if "gna_cond" in G: x.append("kk-a2.if")
             if "fut_plan" in G: x.append("kk-a2.intend")
-            if l == "осы": continue
+            if l == "осы" or l is None and w[:1].isupper(): continue
             if "sim" in g: x.append("kk-a2.like")
             if l in ("сендер", "сіздер"): x.append("kk-a2.plural-you")
             if G & {"abe", "priv"} or (l and low[i].endswith(("сыз", "сіз")) and l != "сіз" and l not in ("сіздер",) and not g & {"p2", "px2sg"}): x.append("kk-a2.with-without")
@@ -269,7 +269,7 @@ def concepts_of(words, used):
             if l and {"ger", "loc"} <= G and low[i].endswith(("уда", "уде")): x.append("kk-b1.in-progress")
             if G & {"ger_past", "ger_impf"} and "acc" in G and any(y.startswith("px") for y in G): x.append("kk-b1.inside-question")
             if "advice" in G: x.append("kk-a2.should")
-            if "coop" in G or l in ("сендесу", "сіздесу"): x.append("kk-b1.each-other")
+            if "coop" in G and l not in ("жасау", "жетіспеу") or l in ("сендесу", "сіздесу"): x.append("kk-b1.each-other")
             if G & {"gpr_past", "gpr_impf"} and i and nxt and i + 1 < len(words) and "n" in {y for _, gg in readings(words[i + 1][0]) for y in gg} and not re.search(r"[.,!?]$", w): x.append("kk-b1.which-i")
             if l == "сонша": x.append("kk-b1.as-much")
             if l == "ойлау" and prev_l == "деу": x.append("kk-b1.i-think")
@@ -295,9 +295,9 @@ PATTERNS = json.load(open(f"{HERE}/levels.json", encoding="utf8")).get(LEVEL, {}
 
 # ---------- the literal line
 PP = dict(write="written", make="made", give="given", see="seen", take="taken", know="known", do="done", speak="spoken", eat="eaten", drink="drunk", sing="sung", forget="forgotten", forgive="forgiven", show="shown", choose="chosen", grow="grown", draw="drawn", steal="stolen", drive="driven", **{"break": "broken"})
-PAST = dict(strike="struck", blow="blew", bear="bore", drive="drove", hug="hugged", stop="stopped", chop="chopped", plan="planned", beg="begged", sew="sewed", forgive="forgave", steal="stole", freeze="froze", shine="shone", light="lit", learn="learned", grow="grew", keep="kept", become="became", hold="held", cut="cut", choose="chose", lose="lost", win="won", bring="brought", catch="caught", cost="cost", fall="fell", **{"break": "broke"}, hurt="hurt", hide="hid", build="built", show="showed", fight="fought", lead="led", let="let", sweep="swept", understand="understood", draw="drew", fly="flew", wake="woke", hang="hung", shake="shook", spend="spent", throw="threw", mean="meant", go="went", come="came", eat="ate", drink="drank", see="saw", buy="bought", read="read", write="wrote", speak="spoke", sleep="slept", give="gave", take="took", sit="sat", stand="stood", do="did", make="made", say="said", know="knew", get="got", swim="swam", sing="sang", leave="left", meet="met", find="found", hear="heard", run="ran", wear="wore", forget="forgot", be="was", teach="taught", feel="felt", send="sent", think="thought", pay="paid", sell="sold", tell="told", ride="rode", begin="began", put="put", live="lived", play="played", study="studied", lie="lay")
+PAST = dict(stick="stuck", spread="spread", sum="summed", shut="shut", strike="struck", blow="blew", bear="bore", drive="drove", hug="hugged", stop="stopped", chop="chopped", plan="planned", beg="begged", sew="sewed", forgive="forgave", steal="stole", freeze="froze", shine="shone", light="lit", learn="learned", grow="grew", keep="kept", become="became", hold="held", cut="cut", choose="chose", lose="lost", win="won", bring="brought", catch="caught", cost="cost", fall="fell", **{"break": "broke"}, hurt="hurt", hide="hid", build="built", show="showed", fight="fought", lead="led", let="let", sweep="swept", understand="understood", draw="drew", fly="flew", wake="woke", hang="hung", shake="shook", spend="spent", throw="threw", mean="meant", go="went", come="came", eat="ate", drink="drank", see="saw", buy="bought", read="read", write="wrote", speak="spoke", sleep="slept", give="gave", take="took", sit="sat", stand="stood", do="did", make="made", say="said", know="knew", get="got", swim="swam", sing="sang", leave="left", meet="met", find="found", hear="heard", run="ran", wear="wore", forget="forgot", be="was", teach="taught", feel="felt", send="sent", think="thought", pay="paid", sell="sold", tell="told", ride="rode", begin="began", put="put", live="lived", play="played", study="studied", lie="lay")
 S3 = lambda v: "has" if v == "have" else "is" if v == "be" else v + "es" if re.search(r"(s|sh|ch|x|o)$", v) else v[:-1] + "ies" if re.search(r"[^aeiou]y$", v) else v + "s"
-ING = dict(forget="forgetting", cut="cutting", chop="chopping", stop="stopping", plan="planning", hug="hugging", beg="begging", tie="tying", die="dying", win="winning", begin="beginning", sit="sitting", run="running", swim="swimming", put="putting", get="getting", lie="lying", be="being")
+ING = dict(sum="summing", spread="spreading", swap="swapping", forget="forgetting", cut="cutting", chop="chopping", stop="stopping", plan="planning", hug="hugging", beg="begging", tie="tying", die="dying", win="winning", begin="beginning", sit="sitting", run="running", swim="swimming", put="putting", get="getting", lie="lying", be="being")
 def ing(v): return ING.get(v) or (v[:-1] + "ing" if v.endswith("e") and not v.endswith("ee") else v + "ing")
 def past(v): return PAST.get(v) or (v + "d" if v.endswith("e") else v[:-1] + "ied" if re.search(r"[^aeiou]y$", v) else v + "ed")
 SUBJ = {("p1", "sg"): "I", ("p1", "pl"): "we", ("p2", "sg"): "you", ("p2", "pl"): "you"}

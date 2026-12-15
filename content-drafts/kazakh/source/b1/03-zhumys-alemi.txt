@@ -11,7 +11,7 @@ w сәйкес | suitable, according to | matching, suitable; according to; with
 w байланысу | to get in touch | to get in touch; to be connected
 p qurmetpen | құрметпен | yours sincerely | closes a formal letter, before the name
 p bos-oryn | бос орын | vacancy | a free place; a job that is open
-s Түйіндемеңізді поштаға жіберіңіз. | Send your CV by mail. (polite)
+s Түйіндемеңізді поштамен жіберіңіз. | Send your CV by mail. (polite)
 s Түйіндемеде тәжірибеңізді жазыңыз. | Write about your experience in the CV. (polite)
 s Бұл жұмысқа он үміткер бар. | There are ten candidates for this job.
 s Үміткер екі тіл білуі керек. | The candidate has to know two languages.
@@ -19,7 +19,7 @@ s Талаптар қандай? | What are the requirements?
 s Бұл талап маған қиын емес. | This requirement isn’t hard for me.
 s Қосымша мәлімет керек болса, хабарласыңыз. | If you need more information, get in touch. (polite)
 s Мәліметтерді тағы бір рет тексердім. | I checked the data once more.
-s Менің жоғары білімім бар. | I have a university degree.
+s Менің жоғары білімім бар. | I have a university degree. | l=my/high/my education/there is
 s Бұл білім маған жұмыста керек болады. | I’ll need this knowledge at work.
 s Сізге қай лауазым қызықты? | Which post interests you? (polite)
 s Бұл лауазым жақында босайды. | This post will soon be free.
@@ -111,7 +111,7 @@ s Бүгінгі күн тәртібінде үш тармақ бар. | There a
 s Күн тәртібі бәріне жіберілді. | The agenda was sent to everyone.
 s Жиналыстың күн тәртібі қандай? | What’s the agenda of the meeting?
 s Хаттаманы кім жазады? | Who’s writing the minutes?
-s Хаттамада бәрі анық жазылған. | Everything is written clearly in the minutes.
+s Хаттамада бәрі анық жазылған. | Everything is written clearly in the minutes. | l=at minutes/all/clear/written
 s Айтылғанды қорытайық. | Let’s sum up what’s been said.
 s Сөзімді қорытып айтсам, жоба дайын. | To sum up, the project is ready.
 s Бұл мәселе кеше шешілді. | This problem was solved yesterday.
@@ -125,7 +125,7 @@ s Жоспарды қысқаша айтып өтемін. | I’ll go briefly t
 s Екінші тармаққа көшейік. | Let’s move on to the second item.
 s Жиналыс жоспарды бекітті. | The meeting approved the plan.
 s Мерзімін бекітіп алайық. | Let’s fix the date.
-s Әрқайсымыз өз пікірімізді айттық. | Each of us gave an opinion.
+s Әрқайсымыз өз пікірімізді айттық. | Each of us gave an opinion. | l=each of us/self/our opinion/we said
 s Әрқайсысы бес минут сөйледі. | Each of them spoke for five minutes.
 s Енді дауыс беру керек. | Now we have to vote.
 s Дауыс беру қашан басталады? | When does the voting start?
@@ -150,12 +150,12 @@ s Оқымай, қол қоюға болмайды. | You mustn’t sign without
 s Салықты кім төлейді? | Who pays the tax?
 s Салық бәріне бірдей емес. | The tax isn’t the same for everyone.
 s Жыл соңында үстемақы берілді. | A bonus was paid at the end of the year.
-s Үстемақы туралы уәде болған еді. | There had been a promise about a bonus.
+s Үстемақы туралы уәде берілген еді. | A promise had been made about a bonus.
 s Сынақ мерзімі үш ай. | The trial period is three months.
 s Сынақтан сәтті өттім. | I passed the trial.
 s Сіздің демалуға құқығыңыз бар. | You have a right to rest. (polite)
 s Құқығыңды біл! | Know your rights!
-s Төлем картаға түседі. | The payment goes onto your card.
+s Төлем картаға түседі. | The payment goes onto your card. | l=payment/to card/comes down
 s Төлем неге кідірді? | Why was the payment late?
 s Айлығы аз болғандықтан, кетіп қалды. | She left because the pay was low.
 s Айлық он бесінде беріледі. | The monthly pay is given on the fifteenth.
@@ -170,7 +170,7 @@ l Дана | Көрсетші… Том, мынау не? «Тәжірибем: 
 l Том | Ой! Мысық пернетақтада ұйықтап жатқан еді! | Oh! The cat had been sleeping on the keyboard!
 l Дана | Алдымен тексеру керек еді! | You should have checked it first!
 l Том | Енді не істеймін? Олар мені ешқашан алмайды. | What do I do now? They’ll never take me.
-l Дана | Күте тұр, жауап келіпті. Оқиын ба? | Wait, there’s an answer. Shall I read it?
+l Дана | Күте тұр, жауап келді. Оқиын ба? | Wait, there’s an answer. Shall I read it?
 l Том | Оқы… | Read it…
 l Дана | «Құрметті Том! Түйіндемеңіз бізді күлдірді. Мысығыңызбен бірге сұхбатқа келіңіз. Біздің дүкен мысық тамағын сатады». | “Dear Tom! Your CV made us laugh. Come to an interview together with your cat. Our shop sells cat food.”
 l Том | Керемет! Бірақ енді мысыққа да келісімшарт керек пе? | Wonderful! But does the cat need a contract now too?
@@ -180,9 +180,9 @@ q What should Tom have done? | checked it before sending; written it in English;
 q What does the company do? | It sells cat food.; It sells laptops.; It teaches Kazakh.
 q Who is invited to the interview? | Tom and the cat; Tom and Dana; only the cat
 task zhumys-hat | Write a short letter for a job you’d like. Say which post you’re writing about, say what education and experience you have, say why you want this job, and close the letter politely.
-a say which post it is about | бос орын; лауазым; лауазымға; лауазымына; хабарландыру; хабарландыруды; орынға
-a say what education and experience you have | тәжірибем; білімім; бітірдім; істедім; болдым; жүрмін
-a say why you want the job | өйткені; себебі; сәйкес; қызықтырады; келеді
+a say which post it is about | бос орын; лауазым; лауазымға; лауазымы; лауазымына; хабарландыру; хабарландыруды; орынға; қызмет; қызметі; қызметіне; үміткермін; керек екенін; болғым келеді
+a say what education and experience you have | тәжірибем; тәжірибе; білімім; білім; бітірдім; бітіргенмін; оқыдым; оқығанмын; оқимын; істедім; істегенмін; істеймін; болдым; жүрмін
+a say why you want the job | өйткені; себебі; сондықтан; сәйкес; қызықтырады; қызығамын; ұнайды; жақсы көремін; келеді
 a close the letter politely | құрметпен; рақмет
 m Құрметті директор! Мен мұғалім лауазымына үміткермін. Жоғары білімім бар, бес жыл мектепте жұмыс істедім. Бұл жұмысты қалаймын, себебі ол менің мамандығыма сәйкес. Жауабыңызды күтемін. Құрметпен, Анна Браун.
 f Ертерек келу керек болды еді. | Ертерек келу керек еді. | Should have is керек еді, nothing between.
