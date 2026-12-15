@@ -8,11 +8,11 @@ lesson: un-film-bellissimo | Un film bellissimo | free
 + commedia (la) = comedy ; say kom-MEH-dya
 + emozionante [emozionante/emozionanti] = exciting, moving
 + finale (il) = ending ; il finale, masculine
-+ recitare [recito/reciti/recita/recitato] = to act ; stress on the first part: REH-chee-ta
++ recitare [recito/reciti/recita/recitato] = to act ; io recito, lei recita: say REH-chee-ta
 +p sottotitoli | con i sottotitoli | with subtitles | un film in italiano con i sottotitoli in inglese.
 + spettacolo (lo) = show, performance ; stress on the second part: spet-TA-ko-lo
 Il mio attore preferito è italiano. = My favourite actor is Italian. ~ Il mio>Mio ; attore
-Anna è un'attrice brava. = Anna is a good actress. ~ un'attrice>un attrice ; brava
+Elena è un'attrice bravissima. = Elena is a very good actress. ~ un'attrice>un attrice | è>sono ; bravissima
 La regista è giovane e brava. = The director is young and good. ; regista/pomeriggio/zaino/tavolo
 Chi è il regista di questo film? = Who's the director of this film? ; film
 Il mio personaggio preferito è il cane! = My favourite character is the dog! ; personaggio
@@ -38,7 +38,7 @@ concept: penso-che | Penso di partire. So che hai ragione: di + infinitive for y
 +p penso-di-si | penso di sì | I think so | The opposite: penso di no.
 + opinione (l'f) = opinion ; say o-pee-NYOH-neh
 + esagerare [esagero/esageri/esagera/esagerato] = to exaggerate, to go too far ; Non esagerare! ; say eh-za-jeh-RA-reh
-+ discutere [discuto/discuti/discute/discusso] = to discuss, to argue ; stress on the second part
++ discutere [discuto/discuti/discute/discusso] = to discuss, to argue ; say dis-KOO-teh-reh
 + falso [falso/falsa] = false
 + dubbio (il) = doubt ; senza dubbio = without a doubt
 + chiaro [chiaro/chiara] = clear; light (a colour) ; say KYA-ro
@@ -46,21 +46,21 @@ concept: penso-che | Penso di partire. So che hai ragione: di + infinitive for y
 Penso di partire domani. = I'm thinking of leaving tomorrow. ~ di partire>a partire ; partire
 So che hai ragione. = I know you're right. ~ che hai>di hai ; So/Posso/Vuole/Può
 Luca dice che il film è noioso. = Luca says the film is boring. ; film
-Su questo punto sono d'accordo. = I agree on this point. ~ sono d'accordo>ho d'accordo ; punto
+Su questo punto{|point} sono d'accordo. = I agree on this point. ~ sono d'accordo>ho d'accordo ; punto
 Sono d'accordo con te. = I agree with you. ~ con te>con ti ; te/tu/io/ti
-Non siamo sempre d'accordo, ma siamo amici. = We don't always agree, but we're friends. ~ ma siamo>ma abbiamo ; siamo/siete/sono/sei
+Non siamo sempre d'accordo, ma siamo amici. = We don't always agree, but we're friends. ~ siamo amici>siamo amico ; siamo/essere/stati/sei
 Verrà anche Sara? Penso di sì. = Is Sara coming too? I think so. ~ Penso di sì>Penso che sì ; Verrà/Venire/Venuto/Vengono
-Penso di sì, ma chiedo a Giulia. = I think so, but I'll ask Giulia. ; chiedo/chiedere/chiesto/chiede
+Penso di sì, ma chiedo a Giulia. = I think so, but I'll ask Giulia. ; chiedo
 Qual è la tua opinione? = What's your opinion? ~ Qual è>Quale sono ; opinione
 Ognuno ha la sua opinione. = Everyone has their own opinion. ~ la sua>sua ; opinione
-Non esagerare, sono solo due piatti! = Don't exaggerate, it's only two plates! ~ Non esagerare>Non esagera ; piatti
+Non esagerare, sono{|they are} solo due piatti! = Don't exaggerate, it's only two plates! ~ Non>No | piatti>piatto ; piatti
 Mio nonno esagera sempre. = My grandfather always exaggerates. ; esagera
-Discutiamo spesso di calcio. = We often discuss football. ; calcio/gola/febbre/tosse
+Discutiamo spesso di calcio. = We often discuss football. ~ di calcio>a calcio ; Discutiamo
 Abbiamo discusso tutta la sera. = We talked it over all evening. ~ discusso>discututo ; discusso
 Questa notizia è falsa! = This news is false! ; falsa
-È vero o falso? = Is it true or false? ; falso/chiaro/verde/lungo
-Ho un dubbio: è a destra o a sinistra? = I have a doubt: is it right or left? ; dubbio
-È il migliore, senza dubbio. = It's the best, without a doubt. ; dubbio/opinione/ricetta/scale
+È vero o falso? = Is it true or false? ~ vero>vera ; falso/chiaro/verde/lungo
+Ho un dubbio: è a destra o a sinistra? = I'm not sure: is it on the right or on the left? ; dubbio
+È il migliore{|best}, senza dubbio. = It's the best, without a doubt. ~ il migliore>il più migliore ; dubbio/chiaro/capisco/falsa
 Adesso è tutto chiaro. = Now everything is clear. ; chiaro
 Le istruzioni non sono chiare. = The instructions aren't clear. ; chiare
 Mi fai un esempio? = Will you give me an example? ; esempio
@@ -93,14 +93,14 @@ lesson: le-notizie-di-oggi | Le notizie di oggi | talk
 + pubblicità (la) = advertising, advert ; the same in the plural
 + canale (il) = channel; canal ; on television, and in Venice
 + evento (l'm) = event
-+ pubblicare [pubblico/pubblichi/pubblica/pubblicato] = to publish ; stress on the first part: PUB-blee-ka
++ pubblicare [pubblico/pubblichi/pubblica/pubblicato] = to publish ; io pubblico, lei pubblica: say PUB-blee-ka
 + riguardare [riguarda/riguardano] = to be about, to concern ; la notizia riguarda la scuola
 Il giornalista fa molte domande. = The journalist asks a lot of questions. ; giornalista/opinione/intervista/domanda
 Mia zia è una giornalista. = My aunt is a journalist. ; zia
 Leggo solo i titoli. = I only read the headlines. ; titoli
 Qual è il titolo del libro? = What's the title of the book? ~ Qual è>Quale sono ; titolo
 Ho letto un articolo interessante. = I read an interesting article. ; articolo
-L'articolo parla di Roma. = The article is about Rome. ~ parla di>parla da ; parla
+L'articolo parla di Roma. = The article is about Rome. ~ di Roma>del Roma ; parla
 I miei nonni guardano sempre il telegiornale. = My grandparents always watch the news. ; telegiornale
 Il telegiornale comincia alle otto. = The news starts at eight. ; telegiornale
 L'intervista con il regista è divertente. = The interview with the director is funny. ; divertente
@@ -109,50 +109,50 @@ Ho visto un'intervista con un'attrice famosa. = I saw an interview with a famous
 C'è troppa pubblicità! = There's too much advertising! ~ troppa>troppo ; pubblicità/sport/rumore/traffico
 Questa pubblicità mi fa ridere. = This advert makes me laugh. ; pubblicità/film/titolo/spettacolo
 Su quale canale c'è la partita? = Which channel is the match on? ; partita
-Cambia canale, per favore! = Change channel, please! ~ Cambia>Cambiate tu ; canale/intervista/mucca/zuppa
+Cambia canale, per favore! = Change channel, please! ~ per favore>per favori ; canale/mattina/insieme/vecchio
 Domenica c'è un evento in piazza. = On Sunday there's an event in the square. ; evento
 L'evento è gratuito per tutti. = The event is free for everyone. ; gratuito
 Hanno pubblicato la mia foto! = They've published my photo! ; pubblicato
-Il giornale pubblica le previsioni del tempo. = The newspaper publishes the weather forecast. ; pubblica
+Il giornale pubblica le previsioni del tempo{|weather}. = The newspaper publishes the weather forecast. ; pubblica
 La notizia riguarda la nostra scuola. = The news is about our school. ; riguarda
 L'articolo riguarda i mezzi pubblici. = The article is about public transport. ; riguarda
 
 lesson: sempre-online | Sempre online | things
-+ scaricare [scarico/scarichi/scarica/scaricato] = to download ; stress on the first part: SKA-ree-ka ^ an arrow pointing down into a phone
++ scaricare [scarico/scarichi/scarica/scaricato] = to download ; io scarico, lei scarica: say SKA-ree-ka ^ an arrow pointing down into a phone
 + condividere [condivido/condividi/condivide/condiviso] = to share ; con + dividere
 + commento (il) = comment ^ a speech bubble
 + profilo (il) = profile ; say pro-FEE-lo
 + schermo (lo) = screen ; sch sounds like sk: SKER-mo ^ a phone screen
 + collegarsi [collego/colleghi/collega/collegato/collegata] = to connect, to go online ; mi collego a internet
 + rete (la) = network; the internet ; say REH-teh
-+ cuffia [cuffie] (le) = headphones ; say KOOF-fyeh ^ a pair of headphones
++ cuffia [cuffia/cuffie] (la) = headphones ; say KOOF-fyeh ^ a pair of headphones
 + caricare [carico/carichi/carica/caricato] = to charge; to upload ; caricare il telefono ^ a phone with a charging cable
 + applicazione (l'f) = app ; everyone says l'app; say ap-plee-ka-TSYOH-neh ^ a phone with small square icons
 Ho scaricato un nuovo gioco. = I've downloaded a new game. ; scaricato
-Scarica il modulo dal sito. = Download the form from the website. ~ dal sito>del sito ; modulo
+Scarica il modulo dal sito. = Download the form from the website. ~ dal sito>da il sito ; modulo
 Condivido le foto con la mia famiglia. = I share the photos with my family. ~ con la mia>con mia ; foto
 Emma ha condiviso un articolo. = Emma shared an article. ~ condiviso>condividuto ; condiviso
 Ho letto tutti i commenti. = I've read all the comments. ; commenti
 Grazie per il tuo commento. = Thank you for your comment. ; commento
-Nel suo profilo c'è una foto del gatto. = There's a photo of the cat in his profile. ; profilo
+Sul suo profilo c'è una foto del gatto. = There's a photo of the cat on his profile. ~ Sul suo>Su il suo | del gatto>della gatto ; profilo
 Devo cambiare il mio profilo. = I have to change my profile. ~ cambiare>cambio ; profilo
 Lo schermo del telefono è rotto. = The phone screen is broken. ~ Lo schermo>Il schermo ; schermo
 Guardiamo troppo lo schermo. = We look at the screen too much. ; schermo
 Non riesco a collegarmi. = I can't connect. ~ a collegarmi>a collego ; collegarmi/collego/collega/collegato
-In treno mi collego sempre. = I always go online on the train. ; collego
-In montagna la rete non funziona. = There's no network in the mountains. ; rete
-Ho trovato la ricetta in rete. = I found the recipe online. ; ricetta
+In treno mi collego sempre. = I always go online on the train. ~ mi collego>si collego ; collego
+In montagna la rete non funziona. = In the mountains the internet doesn't work. ; rete
+Ho trovato la ricetta{|recipe} in rete. = I found the recipe online. ; ricetta
 Ascolto la musica con le cuffie. = I listen to music with headphones. ; cuffie
 Dove sono le mie cuffie? = Where are my headphones? ~ le mie>mie ; cuffie
 Devo caricare il telefono. = I have to charge my phone. ~ caricare>carico ; caricare
-Ho caricato le foto della festa. = I've uploaded the party photos. ; caricato
+Ho caricato{|uploaded} le foto della festa. = I've uploaded the party photos. ; caricato
 Questa applicazione è molto utile. = This app is very useful. ; applicazione
-Uso un'applicazione per imparare l'italiano. = I use an app to learn Italian. ~ per imparare>per imparo ; imparare
+Uso un'applicazione per imparare l'italiano. = I use an app to learn Italian. ~ un'applicazione>un applicazione ; imparare
 
 task: cosa-ne-pensi-del-film | A friend asks about a film or a series you've seen. Say its title or what it's about, say what you think of it and why, talk about an actor or character, and ask your friend's opinion.
 - say what it is: il film | la serie | una commedia | si chiama | il titolo | parla di | la storia
 - give your opinion: secondo me | mi è piaciuto | mi è piaciuta | penso | mi sembra | per me
 - say why: perché | la trama | il finale | emozionante | noioso | noiosa | divertente | troppo
 - talk about an actor or a character: attore | attrice | attori | personaggio | personaggi | recita
-- ask your friend's opinion: e tu | e secondo te | che ne pensi | che ne dici | ti è piaciuto | qual è la tua opinione
+- ask your friend's opinion: e tu | e secondo te | che ne pensi | che ne dici | cosa ne pensi | ti è piaciuto | ti è piaciuta | sei d'accordo | qual è la tua opinione
 model: Ieri ho visto una commedia italiana. Secondo me è bellissima, perché la trama è divertente e il finale è una sorpresa. L'attrice recita molto bene. E tu, che film hai visto? Qual è la tua opinione?

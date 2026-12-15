@@ -14,8 +14,8 @@ concept: ci | Vai al mare? Sì, ci vado domani: ci = there, for a place already 
 Ti piace il mare? Sì, ci vado ogni estate. = Do you like the sea? Yes, I go there every summer. ; mare
 Cagliari è bella: ci siamo stati in giugno. = Cagliari is lovely: we were there in June. ; stati
 La costa è bellissima. = The coast is beautiful. ; costa
-Abbiamo visto la costa dalla nave. = We saw the coast from the ship. ; costa
-Oggi le onde sono troppo alte. = The waves are too high today. ; onde
+La costa è bella: ci andiamo domani. = The coast is lovely: we're going there tomorrow. ~ ci andiamo>andiamo ci | La costa>Il costa ; costa #ci
+Oggi le onde sono troppo alte{|high}. = The waves are too high today. ; onde
 I bambini giocano con le onde. = The children are playing with the waves. ; onde
 Il gatto dorme su uno scoglio. = The cat is sleeping on a rock. ~ uno scoglio>un scoglio ; scoglio
 Gli scogli sono pericolosi. = The rocks are dangerous. ~ Gli scogli>I scogli ; scogli
@@ -25,12 +25,12 @@ L'asciugamano è pieno di sabbia. = The towel is full of sand. ; pieno
 Hai un asciugamano pulito? = Do you have a clean towel? ; asciugamano
 Metti la crema solare! = Put your sun cream on! ~ la crema solare>il crema solare ; Metti/Mangi/Vado/Beve
 Non trovo la crema solare. = I can't find the sun cream. ; trovo/trovare/trova/trovi
-Luca si è scottato la schiena. = Luca got a sunburnt back. ~ si è>si ha ; scottato
-Mi scotto sempre al sole. = I always get burnt in the sun. ; scotto
+Luca si{|himself} è scottato la schiena. = Luca got his back sunburnt. ~ si è>si ha ; scottato
+Mi scotto sempre al sole. = I always get burnt in the sun. ~ Mi scotto>Si scotto ; scotto
 Oggi non c'è una nuvola in cielo. = There isn't a cloud in the sky today. ; nuvola
 Quella nuvola sembra un coniglio! = That cloud looks like a rabbit! ; nuvola
-Guardiamo il tramonto sulla spiaggia. = We watch the sunset on the beach. ; tramonto
-Che bel tramonto! = What a beautiful sunset! ~ bel tramonto>bello tramonto ; tramonto
+Guardiamo il tramonto dalla spiaggia. = We watch the sunset from the beach. ~ dalla spiaggia>dal spiaggia | dalla>da la ; tramonto
+Che bel tramonto! Ci torniamo domani? = What a beautiful sunset! Shall we come back here tomorrow? ~ Ci torniamo>Torniamo ci | bel tramonto>bello tramonto ; tramonto #ci
 
 lesson: il-volo-e-in-ritardo | Il volo è in ritardo | travel
 + partenza (la) = departure ; say par-TEN-tsa
@@ -48,7 +48,7 @@ Prima della partenza devo chiamare Giulia. = Before I leave I have to call Giuli
 L'arrivo a Cagliari è alle nove. = Arrival in Cagliari is at nine. ~ a Cagliari>in Cagliari ; nove/pochi/anno/spesso
 Il suo arrivo è una sorpresa. = His arrival is a surprise. ~ Il suo>Suo ; arrivo
 Aspettiamo l'arrivo del treno. = We're waiting for the train to arrive. ; treno
-I passeggeri aspettano da due ore. = The passengers have been waiting for two hours. ~ da due>per due ; passeggeri
+I passeggeri aspettano da due ore. = The passengers have been waiting for two hours. ~ ore>ora | I passeggeri>Gli passeggeri ; passeggeri
 L'aereo è pieno di passeggeri. = The plane is full of passengers. ; pieno
 Hanno cancellato il nostro volo! = They've cancelled our flight! ; cancellato
 Il volo è cancellato per la nebbia. = The flight is cancelled because of the fog. ; volo
@@ -56,13 +56,13 @@ Vorrei un posto vicino al finestrino. = I'd like a seat by the window. ; finestr
 Dal finestrino vedo il mare. = From the window I can see the sea. ; finestrino
 L'aereo decolla fra dieci minuti. = The plane takes off in ten minutes. ; decolla
 L'aereo non può decollare con questo vento. = The plane can't take off in this wind. ~ decollare>decolla ; decollare
-Siamo atterrati alle otto. = We landed at eight. ~ Siamo atterrati>Siamo atterriti ; atterrati
+Siamo atterrati alle otto. = We landed at eight. ~ atterrati>atterrato | Siamo>Abbiamo ; atterrati
 L'aereo è appena atterrato. = The plane has just landed. ; atterrato
 Ecco la mia carta d'imbarco. = Here's my boarding pass. ~ la mia>il mio ; mia
 Ho la carta d'imbarco sul telefono. = I've got my boarding pass on my phone. ; telefono
-L'uscita è la numero dodici. = It's gate number twelve. ; numero
+L'uscita è la numero dodici. = It's gate number twelve. ~ la numero>la numera ; numero
 È questa la nostra uscita? = Is this our gate? ~ la nostra>nostra ; uscita
-Non trovo l'uscita! = I can't find the exit! ~ Non trovo>Non trovare ; trovo
+Non trovo l'uscita! = I can't find the exit! ; trovo
 Abbiamo perso la coincidenza! = We've missed the connection! ; coincidenza
 La coincidenza è al binario tre. = The connection is at platform three. ; coincidenza
 
@@ -74,7 +74,7 @@ Emma: Sì, ho tutto. Guarda, l'uscita è la numero sette. = Yes, I've got everyt
 Impiegata: Signore e signori, il volo per Cagliari è in ritardo. = Ladies and gentlemen, the flight to Cagliari is delayed.
 Paolo: Di quanto? = By how much?
 Impiegata: Di tre ore, mi dispiace. C'è molto vento. = By three hours, I'm sorry. It's very windy.
-Paolo: Tre ore! Cosa facciamo per tre ore? = Three hours! What do we do for three hours?
+Paolo: Tre ore! Cosa facciamo per tre ore? = Three hours! What are we going to do for three hours?
 Emma: Facciamo la nostra spiaggia qui! = Let's make our beach here!
 Paolo: Qui? All'aeroporto? = Here? At the airport?
 Emma: Sì! Ecco l'asciugamano, il libro e gli occhiali da sole. = Yes! Here's the towel, the book and the sunglasses.
@@ -91,7 +91,7 @@ lesson: una-camera-con-vista | Una camera con vista | travel
 + matrimoniale [matrimoniale/matrimoniali] = double (room, bed) ; for a couple; say ma-tree-mo-NYA-leh
 +p mezza-pensione | mezza pensione | half board | Breakfast and one meal. Say MED-dza pen-SYOH-neh.
 +p aria-condizionata | aria condizionata | air conditioning | Say A-rya kon-dee-tsyo-NA-ta.
-+ lenzuolo [lenzuola] (le) = sheet ; one is il lenzuolo, two are le lenzuola; say len-TSWO-la ^ a bed with white sheets
++ lenzuolo [lenzuolo/lenzuola] (il) = sheet ; one is il lenzuolo, two are le lenzuola; say len-TSWO-la ^ a bed with white sheets
 + rubinetto (il) = tap ^ a dripping tap
 + zanzara (la) = mosquito ; say dzan-DZA-ra ^ a mosquito
 +p piano-terra | piano terra | ground floor | al piano terra = on the ground floor.
@@ -99,7 +99,7 @@ lesson: una-camera-con-vista | Una camera con vista | travel
 Avete una camera disponibile? = Do you have a room available? ; disponibile
 Non ci sono posti disponibili. = There are no places available. ~ Non ci sono>Non c'è ; posti/posto/treno/albergo
 Vorrei confermare la prenotazione. = I'd like to confirm the booking. ~ confermare>confermo ; prenotazione
-Ha confermato per due persone? = Did you confirm for two people? ~ due persone>due persona ; confermato
+Ha confermato per due persone? = Did you confirm for two people? ~ confermato>confermare | persone>persona ; confermato
 Una camera matrimoniale con bagno, per favore. = A double room with a bathroom, please. ; camera
 Il letto matrimoniale è molto comodo. = The double bed is very comfortable. ; matrimoniale
 Preferiamo la mezza pensione. = We prefer half board. ~ la mezza>il mezza ; Preferiamo/Viene/Sei/Esce
@@ -108,13 +108,13 @@ C'è l'aria condizionata in camera? = Is there air conditioning in the room? ~ C
 L'aria condizionata non funziona. = The air conditioning isn't working. ; funziona
 Le lenzuola non sono pulite. = The sheets aren't clean. ~ Le lenzuola>I lenzuoli ; lenzuola/letto/letti/cuscini
 Può cambiare le lenzuola? = Can you change the sheets? ~ le lenzuola>i lenzuola ; cambiare
-Il rubinetto del bagno è rotto. = The bathroom tap is broken. ~ è rotto>ha rotto ; rubinetto
+Il rubinetto del bagno è rotto. = The bathroom tap is broken. ~ rotto>rotta | Il rubinetto>La rubinetto ; rubinetto
 Chiudi bene il rubinetto! = Turn the tap off properly! ; rubinetto
 C'era una zanzara in camera. = There was a mosquito in the room. ; zanzara
 Questa zanzara non mi piace! = I don't like this mosquito! ; zanzara
 La colazione è al piano terra. = Breakfast is on the ground floor. ; colazione
 La nostra camera era al piano terra. = Our room was on the ground floor. ; camera
-I clienti si lamentano del rumore. = The customers are complaining about the noise. ~ del rumore>il rumore ; lamentano
+I clienti si{|themselves} lamentano del rumore. = The guests are complaining about the noise. ~ del rumore>il rumore ; lamentano
 Non mi lamento, la camera è bella. = I'm not complaining, the room is nice. ; lamento
 
 lesson: una-vacanza-indimenticabile | Indimenticabile! | travel
@@ -133,7 +133,7 @@ Il panorama era più bello al tramonto. = The view was more beautiful at sunset.
 È stata una vacanza indimenticabile. = It was an unforgettable holiday. ~ È stata>Ha stata ; vacanza
 Sono giorni indimenticabili. = These are unforgettable days. ; indimenticabili
 Come sei abbronzata! = You're so tanned! ~ sei>hai ; abbronzata
-Marco è tornato tutto abbronzato. = Marco came back with a great tan. ~ è tornato>ha tornato ; abbronzato
+Marco è tornato tutto{|all} abbronzato. = Marco came back with a great tan. ~ è tornato>ha tornato ; abbronzato
 Leggere al mare è rilassante. = Reading by the sea is relaxing. ~ Leggere>Leggo ; rilassante
 Cerco una musica più rilassante. = I'm looking for more relaxing music. ; musica
 La visita al museo è stata interessante. = The visit to the museum was interesting. ~ è stata>ha stata ; visita
@@ -147,11 +147,12 @@ Ho chiacchierato con il barista. = I chatted with the barista. ; chiacchierato
 Il ristorante è stato una delusione. = The restaurant was a disappointment. ; delusione
 Che delusione! Il museo è chiuso. = What a disappointment! The museum is closed. ; museo
 Il paesaggio è molto verde in primavera. = The landscape is very green in spring. ; paesaggio
-Mi piace il paesaggio della Sardegna. = I like the Sardinian landscape. ; paesaggio
+Mi è piaciuto il paesaggio della Sardegna. = I liked the Sardinian landscape. ~ Mi è>Mi ha | il paesaggio>la paesaggio ; paesaggio
 
 task: racconta-la-vacanza | Tell a friend about a holiday by the sea. Say where you went and for how long, what the hotel was like, one problem you had, and what you liked best.
-- say where you went: sono andato | sono andata | siamo andati | siamo andate | sono stato | sono stata
+- say where you went: sono andato | sono andata | siamo andati | siamo andate | sono stato | sono stata | siamo stati | siamo state
+- say for how long: giorni | settimana | settimane | un mese
 - say what the hotel or room was like: l'albergo era | la camera era | l'hotel era | dormivamo | c'era
-- tell one problem: in ritardo | rotto | non funzionava | mi sono scottato | mi sono scottata | zanzare | zanzara | ha piovuto | pioveva
-- say what you liked best: mi è piaciuto | mi è piaciuta | bellissimo | bellissima | indimenticabile | il più bello
+- tell one problem: in ritardo | rotto | non funzionava | mi sono scottato | mi sono scottata | zanzare | zanzara | ha piovuto | rotta | cancellato | rumore | non c'era
+- say what you liked best: mi è piaciuto | mi è piaciuta | mi sono piaciuti | mi sono piaciute | mi piaceva | bellissimo | bellissima | indimenticabile | il più bello
 model: In agosto siamo andati in Sardegna per una settimana. La camera era piccola, ma c'era un panorama stupendo. L'aria condizionata non funzionava e il volo era in ritardo. Mi è piaciuto molto il mare: è stata una vacanza indimenticabile!

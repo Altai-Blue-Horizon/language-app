@@ -38,12 +38,12 @@ const pp = (base) => {
   const [head, ...rest] = base.split(" ");
   const done = EN_PP[base] ?? (EN_PP[head] ? [EN_PP[head], ...rest].join(" ") : null);
   if (done) return done;
-  const past = /e$/.test(head) ? `${head}d` : /[^aeiou]y$/.test(head) ? `${head.slice(0, -1)}ied` : /^(stop|plan|chat|drop|prefer|travel|admit|permit|slip|regret|hug)$/.test(head) ? `${head}${head.at(-1)}ed` : `${head}ed`;
+  const past = /e$/.test(head) ? `${head}d` : /[^aeiou]y$/.test(head) ? `${head.slice(0, -1)}ied` : /^(stop|plan|chat|drop|prefer|travel|admit|permit|slip|regret|hug|cancel|enrol)$/.test(head) ? `${head}${head.at(-1)}ed` : `${head}ed`;
   return [past, ...rest].join(" ");
 };
 const ing = (base) => {
   const [head, ...rest] = base.split(" ");
-  const form = /ie$/.test(head) ? `${head.slice(0, -2)}ying` : /[^eoy]e$/.test(head) && head !== "be" ? `${head.slice(0, -1)}ing` : /^(stop|plan|chat|drop|swim|run|get|put|cut|sit|win|begin|travel|let|quit|forget|slip|hug)$/.test(head) ? `${head}${head.at(-1)}ing` : `${head}ing`;
+  const form = /ie$/.test(head) ? `${head.slice(0, -2)}ying` : /[^eoy]e$/.test(head) && head !== "be" ? `${head.slice(0, -1)}ing` : /^(stop|plan|chat|drop|swim|run|get|put|cut|sit|win|begin|travel|let|quit|forget|slip|hug|cancel|enrol)$/.test(head) ? `${head}${head.at(-1)}ing` : `${head}ing`;
   return [form, ...rest].join(" ");
 };
 const third = (base) => {

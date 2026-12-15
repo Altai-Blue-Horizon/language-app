@@ -14,7 +14,7 @@ concept: comparativo | Torino è più grande di Trento: più … di, meno … di
 Torino è più grande di Trento. = Turin is bigger than Trento. ~ di Trento>che Trento | è più>ha più ; grande
 La mia camera è meno luminosa della cucina. = My room is less bright than the kitchen. ~ della cucina>che la cucina ; luminosa
 Qui il caffè è migliore. = The coffee is better here. ~ è migliore>è più migliore ; migliore/migliori/buoni/tanti
-Conosco un posto migliore. = I know a better place. ; posto
+Conosco un posto{|place} migliore. = I know a better place. ; posto
 Questa sedia è molto comoda. = This chair is very comfortable. ; comoda
 L'autobus è più comodo della macchina. = The bus is more convenient than the car. ~ della macchina>che la macchina ; comodo
 Il vecchio divano era scomodo. = The old sofa was uncomfortable. ; scomodo
@@ -23,13 +23,13 @@ La mia strada è silenziosa di notte. = My street is quiet at night. ; silenzios
 Cerchiamo un appartamento silenzioso. = We're looking for a quiet flat. ; silenzioso
 È una zona tranquilla, vicino al fiume. = It's a quiet area, near the river. ; zona
 In questa zona ci sono molti bar. = There are lots of cafés in this area. ; zona
-Yuki abita in periferia. = Yuki lives on the outskirts. ~ in periferia>a periferia ; periferia/museo/stazione/ufficio
+Yuki abita in periferia. = Yuki lives on the outskirts. ~ in periferia>a periferia ; periferia/supermercato/ponte/museo
 La periferia è più economica del centro. = The outskirts are cheaper than the centre. ~ del centro>che il centro ; periferia
 Ho una coinquilina giapponese. = I have a Japanese flatmate. ; coinquilina
 Il mio coinquilino cucina molto bene. = My flatmate cooks very well. ; coinquilino
 Emma si trasferisce a Torino. = Emma is moving to Turin. ; trasferisce
-Ci siamo trasferiti in primavera. = We moved in the spring. ~ Ci siamo>Ci abbiamo ; trasferiti
-Non c'è spazio per l'armadio. = There's no room for the wardrobe. ~ Non c'è>Non ci sono ; spazio/stanza/parete/camera
+Ci{|ourselves} siamo trasferiti in primavera. = We moved in the spring. ~ Ci siamo>Ci abbiamo ; trasferiti
+Non c'è spazio per l'armadio. = There's no room for the wardrobe. ~ Non c'è>Non ci sono ; spazio/scale/strade/finestre
 Nel nuovo appartamento abbiamo più spazio. = We have more space in the new flat. ; spazio/stanza/sedia/finestra
 
 lesson: due-appartamenti | Due appartamenti | home
@@ -37,7 +37,7 @@ lesson: due-appartamenti | Due appartamenti | home
 + differenza (la) = difference ; say deef-feh-REN-tsa
 + ingresso (l'm) = entrance, hall ^ a hall with coats on hooks
 + corridoio (il) = corridor ; say kor-ree-DOH-yo ^ a long corridor with doors
-+ scala [scale] (le) = stairs ; fare le scale = to take the stairs; one ladder is una scala ^ a staircase
++ scala [scala/scale] (la) = stairs ; fare le scale = to take the stairs; one ladder is una scala ^ a staircase
 + tetto (il) = roof ^ a red tiled roof with a cat on it
 + mobile (il) = piece of furniture ; i mobili = the furniture; stress on the first part: MOH-bee-leh
 + arredato [arredato/arredata] = furnished
@@ -50,7 +50,7 @@ C'è una grande differenza di prezzo. = There's a big difference in price. ; dif
 Il nostro ingresso è piccolo, ma carino. = Our hall is small, but pretty. ; ingresso
 Le chiavi sono nell'ingresso. = The keys are in the hall. ; chiavi
 Il corridoio è lungo e buio. = The corridor is long and dark. ; corridoio
-Il bagno è dopo il corridoio. = The bathroom is after the corridor. ; corridoio
+Il bagno è prima del corridoio. = The bathroom is before the corridor. ~ del corridoio>il corridoio | è>sono ; corridoio
 Non c'è l'ascensore, facciamo le scale. = There's no lift, we take the stairs. ~ le scale>i scale ; scale
 Le scale sono molto vecchie. = The stairs are very old. ; scale
 C'è un gatto sul tetto! = There's a cat on the roof! ; tetto
@@ -106,10 +106,10 @@ Puoi raggiungere il centro in dieci minuti. = You can reach the centre in ten mi
 Abbiamo raggiunto il lago a piedi. = We reached the lake on foot. ~ raggiunto>raggiungiuto ; raggiunto
 Rispetto a Milano, qui è più tranquillo. = Compared with Milan, it's quieter here. ; tranquillo
 È piccola rispetto alla vecchia casa. = It's small compared with the old house. ; casa
-Vado al lavoro sulla pista ciclabile. = I go to work on the cycle path. ; lavoro
+Vado al lavoro in bicicletta sulla pista ciclabile. = I cycle to work on the cycle path. ~ al lavoro>a il lavoro | in bicicletta>in la bicicletta ; lavoro
 C'è una pista ciclabile lungo{lungo|along} il fiume. = There's a cycle path along the river. ; fiume
 Il parcheggio è dietro la chiesa. = The car park is behind the church. ; parcheggio
-Non trovo mai parcheggio in centro. = I never find a parking space in the centre. ; parcheggio/strada/macchina/piazza
+Non trovo mai parcheggio{|parking space} in centro. = I never find a parking space in the centre. ; parcheggio/strada/macchina/piazza
 Con i mezzi pubblici spendo meno. = With public transport I spend less. ~ Con i>Coni ; spendo
 I mezzi pubblici qui funzionano bene. = Public transport works well here. ~ funzionano bene>funziona bene ; funzionano
 
@@ -121,7 +121,7 @@ lesson: scegliamo-questa | Scegliamo questa! | home
 + conveniente [conveniente/convenienti] = good value ; not convenient! That's comodo
 + compreso [compreso/compresa] = included ; bollette comprese = bills included
 + dividere [divido/dividi/divide/diviso] = to share, to divide ; stress on the second part: dee-VEE-deh-reh; ho diviso
-+ spesa [spese] (le) = expense ; le spese = the costs; fare la spesa = to do the food shopping
++ spesa [spesa/spese] (la) = expense ; le spese = the costs; fare la spesa = to do the food shopping
 + convincere [convinco/convinci/convince/convinto] = to convince ; say kon-VEEN-cheh-reh
 + abituarsi [abituo/abitui/abitua/abituato/abituata] = to get used to ; abituarsi a: mi abituo al freddo
 Non so decidere! = I can't decide! ~ decidere>decido ; decidere
@@ -130,7 +130,7 @@ Domani firmiamo il contratto. = Tomorrow we sign the contract. ; contratto
 Il contratto è per due anni. = The contract is for two years. ; contratto
 La proprietaria abita al primo piano. = The landlady lives on the first floor. ; proprietaria
 Ho parlato con il proprietario. = I've spoken to the landlord. ; proprietario
-È l'appartamento più costoso. = It's the most expensive flat. ; costoso
+Questo appartamento è più costoso. = This flat is more expensive. ~ costoso>costosa | è>sono ; costoso
 I mobili nuovi sono troppo costosi. = New furniture is too expensive. ~ troppo>troppi ; costosi
 Il prezzo è molto conveniente. = The price is very good value. ; conveniente
 È più conveniente comprare al mercato. = It's better value to buy at the market. ~ comprare>compra ; comprare
@@ -142,12 +142,13 @@ Dividiamo le spese della casa. = We share the household expenses. ; spese
 Ho molte spese questo mese. = I have a lot of expenses this month. ; spese
 Emma ha convinto Yuki. = Emma convinced Yuki. ~ convinto>convinciuto ; convinto
 Non mi convince questa zona. = I'm not sure about this area. ; zona
-Mi abituo piano al rumore. = I'm slowly getting used to the noise. ~ al rumore>il rumore ; abituo
+Mi abituo piano{|slowly} piano{|slowly} al rumore. = I'm slowly getting used to the noise. ~ Mi abituo>Si abituo | al rumore>il rumore ; abituo
 Ti sei abituata alla nuova casa? = Have you got used to the new house? ~ Ti sei>Ti hai ; abituata
 
 task: quale-casa | You've seen two flats with a friend, one in the centre and one on the outskirts. Compare them, name an advantage and a disadvantage, and say which one you choose.
-- compare them: più | meno | migliore | simile
+- compare them: più | meno | migliore | meglio | simile
 - say where they are: in centro | in periferia
-- name an advantage or a disadvantage: vantaggio | svantaggio | comodo | scomodo | rumoroso | silenzioso | economico | economica | costoso | costosa
-- say which one you choose: scelgo | preferisco | ho deciso | per me
+- name an advantage or a disadvantage: vantaggio | svantaggio | comodo | scomodo | comoda | scomoda | conveniente | problema
+- say why: rumoroso | rumorosa | silenzioso | silenziosa | economico | economica | costoso | costosa | tranquillo | tranquilla | luminoso | luminosa
+- say which one you choose: scelgo | scegliamo | prendo | abbiamo deciso | preferisco | ho deciso | per me
 model: L'appartamento in centro è più comodo, ma è meno luminoso e costa molto. L'appartamento in periferia è più grande e più silenzioso. Lo svantaggio è il viaggio in autobus. Ho deciso: scelgo la periferia!

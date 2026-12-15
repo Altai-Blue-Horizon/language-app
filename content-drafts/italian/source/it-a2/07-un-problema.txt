@@ -12,11 +12,11 @@ concept: che | la giacca che ho comprato = the jacket (that) I bought. che never
 + garanzia (la) = guarantee ; say ga-ran-TSEE-a
 + reparto (il) = department (in a shop) ; il reparto scarpe = the shoe department
 La giacca che ho comprato è troppo stretta. = The jacket I bought is too tight. ~ che ho>chi ho ; stretta
-Il ragazzo che lavora qui è gentile. = The boy who works here is kind. ~ che lavora>chi lavora ; lavora
+Il ragazzo che lavora qui è gentile. = The young man who works here is kind. ~ che lavora>chi lavora ; lavora
 Questo maglione ha un difetto. = This jumper has a fault. ; difetto
 Il difetto è nella manica. = The fault is in the sleeve. ; difetto
 C'è una macchia sulla camicia. = There's a stain on the shirt. ; macchia
-Questa macchia non va via. = This stain won't come out. ; macchia
+Questa macchia non va via{|away}. = This stain won't come out. ; macchia
 Manca un bottone! = There's a button missing! ; bottone
 Ho perso un bottone del cappotto. = I've lost a button off my coat. ; bottone
 Le maniche sono troppo lunghe. = The sleeves are too long. ; maniche
@@ -27,7 +27,7 @@ Preferisco le magliette di cotone. = I prefer cotton T-shirts. ; cotone/miele/gh
 I calzini che porto sono di cotone. = The socks I'm wearing are cotton. ~ che porto>chi porto ; calzini
 Posso avere un rimborso? = Can I have a refund? ~ avere>ho ; rimborso
 Il rimborso arriva in una settimana. = The refund arrives within a week. ; rimborso
-L'orologio è in garanzia per due anni. = The watch is under guarantee for two years. ; garanzia/sabbia/cucina/settimana
+L'orologio è in garanzia per due anni. = The watch is under guarantee for two years. ; garanzia/sabbia/finestra/settimana
 La garanzia è nella scatola. = The guarantee is in the box. ; garanzia
 Il reparto scarpe è al secondo piano. = The shoe department is on the second floor. ; reparto
 Il reparto borse è chiuso. = The bag department is closed. ; reparto
@@ -52,9 +52,9 @@ Un barattolo di marmellata, per favore. = A jar of jam, please. ; barattolo
 Il barattolo è vuoto, chi ha mangiato il miele? = The jar is empty, who's eaten the honey? ; barattolo
 Vuole un sacchetto? = Would you like a bag? ; sacchetto
 Metto il pane nel sacchetto. = I'm putting the bread in the bag. ; sacchetto
-Oggi le scarpe sono in offerta. = Shoes are on offer today. ; offerta/zona/scuola/spiaggia
+Oggi le scarpe sono in offerta. = Shoes are on offer today. ; offerta/penna/scuola/finestra
 Questa offerta finisce domani. = This offer ends tomorrow. ; offerta
-Il secondo caffè è gratis! = The second coffee is free! ; gratis/spesso/ieri/lontano
+Il secondo caffè è gratis! = The second coffee is free! ; gratis/ieri/costosa/gratuita
 Il museo è gratis la prima domenica del mese. = The museum is free on the first Sunday of the month. ; domenica
 Due pizze bastano per tutti? = Are two pizzas enough for everyone? ~ bastano>basta ; bastano/basta/mangiano/serve
 Mi basta un bicchiere, grazie. = One glass is enough for me, thanks. ~ Mi basta>Io basta ; bicchiere
@@ -74,8 +74,7 @@ Marco: Un altro, grazie. Mi piace la lana, è calda. = Another one, thanks. I li
 Commessa: Di questo colore ne abbiamo solo uno. = We only have one in this colour.
 Marco: Va benissimo, lo provo. Emma, come mi sta? = That's fine, I'll try it on. Emma, how does it look?
 Emma: Bene! Le maniche sono giuste, ma... Marco, manca un bottone! = Good! The sleeves are right, but... Marco, there's a button missing!
-Marco: Non ci credo! = I don't believe it!
-Marco: Anche questo va in garanzia! = This one's going back under guarantee too!
+Marco: Non ci credo! Anche questo ha un difetto! = I don't believe it! This one has a fault too!
 Emma: Povero Marco! Compriamo un gelato? = Poor Marco! Shall we buy an ice cream?
 ? What is wrong with the first jumper? | there's a stain | *one sleeve is longer | it's too small
 ? What does Marco ask for? | his money back | nothing | *another jumper
@@ -109,7 +108,7 @@ Ho cliccato, ma non è successo niente. = I clicked, but nothing happened. ~ è 
 Ho dimenticato la password. = I've forgotten the password. ; password/numero/codice/indirizzo
 Scrivi qui la tua nuova password. = Write your new password here. ; password/messaggio/nome/cognome
 Per ordinare devi registrarti sul sito. = To order you have to register on the site. ~ devi registrarti>devi registri ; sito
-Si è registrata ieri. = She signed up yesterday. ~ Si è>Si ha ; registrata
+Si{|herself} è registrata ieri. = She signed up yesterday. ~ Si è>Si ha ; registrata
 Il pacco arriva fra una settimana. = The parcel arrives in a week's time. ~ arriva>arrivano ; pacco
 Fra una settimana sono in vacanza. = In a week's time I'm on holiday. ~ Fra una settimana>Dentro una settimana ; vacanza/finestra/lettera/mela
 
@@ -136,10 +135,10 @@ Impossibile! Ero qui ieri. = Impossible! I was here yesterday. ~ Ero qui>Avevo q
 Per me è impossibile decidere. = For me it's impossible to decide. ~ decidere>decido ; impossibile
 Dobbiamo risolvere questo problema. = We have to solve this problem. ~ risolvere>risolviamo ; risolvere
 Il problema è risolto, grazie! = The problem is solved, thank you! ; problema
-Al posto del rimborso vorrei un'altra{altro|another} borsa. = Instead of the refund I'd like another bag. ; rimborso
+Al posto del rimborso vorrei un'altra{altro|another} borsa. = Instead of a refund I'd like another bag. ; rimborso
 Prendo il tè al posto del caffè. = I'll have tea instead of coffee. ; caffè
-Emma è soddisfatta del nuovo telefono. = Emma is pleased with her new phone. ~ del nuovo>con il nuovo del ; soddisfatta
-È soddisfatto, signore? = Are you satisfied, sir? ; soddisfatto
+Emma è soddisfatta del nuovo telefono. = Emma is pleased with her new phone. ~ soddisfatta>soddisfatto | è>ha ; soddisfatta
+È soddisfatto, signore{|sir}? = Are you satisfied, sir? ; soddisfatto
 Vorrei parlare con il direttore. = I'd like to speak to the manager. ~ parlare>parlo ; direttore
 La direttrice non c'è oggi. = The manager isn't in today. ; direttrice
 Ho telefonato al negozio. = I phoned the shop. ~ Ho telefonato>Sono telefonato ; telefonato
@@ -148,7 +147,8 @@ Le{gli|to her} telefono domani, va bene? = I'll phone her tomorrow, all right? ~
 
 task: in-negozio-con-un-problema | You bought a jacket yesterday and there's a problem with it. Greet the shop assistant, say what you bought and when, explain the problem, and say what you want.
 - greet politely: buongiorno | buonasera | mi può aiutare | scusi
-- say what you bought and when: ho comprato | che ho comprato
-- explain the problem: c'è un problema | manca un bottone | macchia | difetto | è troppo | è rotta | non funziona
+- say what you bought: ho comprato
+- say when: ieri | lunedì | martedì | sabato | scorsa | scorso | fa | stamattina
+- explain the problem: c'è un problema | manca un bottone | macchia | difetto | è troppo | è stretta | è rotta | è rotto | manica
 - say what you want: rimborso | cambiare | cambiarla | un'altra giacca | un'altra
 model: Buongiorno, mi può aiutare? Ieri ho comprato questa giacca, ma c'è un problema: manca un bottone e una manica è più lunga. Ecco lo scontrino. È possibile avere un rimborso?
