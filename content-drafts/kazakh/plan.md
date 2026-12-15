@@ -4,9 +4,9 @@
 | --- | --- | --- | --- | --- | --- |
 | A1 | 15 | 63 | 633 (577 words, 31 phrases, 25 ideas) | 690 | written |
 | A2 | 12 | 60 | 689 (637 words, 8 phrases, 44 ideas) | 1,270 | written |
-| B1 | 15 | 75 | 799 (750 words, 21 phrases, 28 ideas) | 2,040 | written |
+| B1 | 15 | 75 | 799 (749 words, 22 phrases, 28 ideas) | 2,040 | written |
 
-In all: 42 units, 198 lessons, 1,964 words and 60 phrases, about 4,000 sentences, 42 stories, 44 tasks.
+In all: 42 units, 198 lessons, 1,963 words and 61 phrases, about 4,000 sentences, 42 stories, 44 tasks.
 
 Each unit has 4 or 5 lessons of 8–12 new items, a story, a speaking task that also works in writing, a speed round and one unit test at the end.
 Our running total of words and phrases (608, 1,253, 2,024) ends a little below the official one at each level.
@@ -602,7 +602,7 @@ Story: *Том көрген фильм*. Task: Tell a friend about a film or a b
 
 | Lesson | Idea | New words and phrases |
 | --- | --- | --- |
-| Бөлме жоқ па? | Someone, something: біреу, бір нәрсе | алдын ала, брондау, шатасу, әкімші, растама, тіркелген, түсінбеушілік, қонақжайлық, қосымшасыз |
+| Бөлме жоқ па? | Someone, something: біреу, бір нәрсе | қосымша төлемсіз, алдын ала, брондау, шатасу, әкімші, растама, тіркелген, түсінбеушілік, қонақжайлық |
 | Рейс кешікті | – | кейінге қалдыру, әуежай, кешеуілдеу, ақпарат, өтемақы, табло, шыдам, отырғызу, белгісіздік, мұндайда |
 | Шағым айту | Should have: -у керек еді | қызмет көрсету, шағымдану, тазалық, басшы, ұят, уәж, қанағат, бұзылу, жуырда, сыпайылық |
 | Көмек керек болса | – | арыз, жазбаша, куә, елшілік, көшірме, шығын, өтеу, ұмытшақ, құжатсыз, бөлімше |
@@ -633,7 +633,7 @@ Story: *Ауылдағы «барыс»*. Task: You’ve heard a piece of news. 
 | Қала қызметтері | – | әкімдік, мекеме, қоғамдық, жүргінші, төлқұжат, рәсімдеу, онлайн, қызметші, ұйым, теміржол |
 | Еріктілер | – | қайырымдылық, қарт, баспана, үлес, қамқорлық, мұқтаж, ақысыз, жәрмеңке, игі, іс |
 | Қаланың тілдері | As much as: қанша … сонша | сонша, көптілді, мемлекеттік, ресми, екпін, түсінісу, диалект, сөздік, екітілді, мақал |
-| Ортақ ережелер | – | айыппұл, тұрақ, шектеу, белгіленген, ескертпе, қабаттас, кедергі, мүше, бағыну, өзара |
+| Ортақ ережелер | – | айыппұл, тұрақ, шектеу, белгіленген, ескертпе, көпқабатты, кедергі, мүше, бағыну, өзара |
 | Өзгеріс керек | – | бастама, өзгеріс, дамыту, қаржы, жетіспеу, жақсарту, қалалық, алаңқай, белсенді |
 
 Story: *Екі орындық*. Task: Write to your city or village with an idea. Say who you are, say what is missing or wrong, say what you suggest, and say how people can help.

@@ -1,6 +1,6 @@
 # unit tabigat | Табиғат және біз
 == aral | Арал теңізі | nature | -
-c kk-b1.in-progress | What is going on, in news and reports: -уда, -уде: Теңіз қайтуда, the sea is coming back; қала өсуде, the city is growing.
+c kk-b1.in-progress | What is going on, in news and reports: -уда, -уде: Теңіз толуда, the sea is filling; қала өсуде, the city is growing.
 w тартылу | to recede | of water, to go down, to draw back
 w кебу | to dry up | to dry up, to dry
 w шөл | desert | desert; thirst: шөлдеу, to be thirsty
@@ -94,7 +94,7 @@ s Қоқыс жануарларға зиян келтіреді. | Rubbish harms
 s Бұдан ешкімге зиян жоқ. | There’s no harm in this for anyone.
 s Бұл бояу балаларға зиянды. | This paint is harmful to children. | l=this/paint/to children/harmful
 s Пластик табиғатқа зиянды. | Plastic is harmful to nature.
-s Орманға қоқыс тастамау керек. | One shouldn’t leave rubbish in the forest.
+s Орманға қоқыс тастамау керек. | One shouldn’t leave rubbish in the forest. | l=to forest/rubbish/not to throw/need
 s Қоқыс үйіндісі ауылдың шетінде еді. | The rubbish tip was at the edge of the village.
 s Үйіндінің орнына саябақ жасалды. | A park was made in place of the tip.
 s Еріктілер жағаны тазалады. | Volunteers cleaned the shore.
@@ -132,8 +132,8 @@ s Аңшы қасқырдың ізін көрді. | The hunter saw the tracks o
 s Аң аулауға тыйым салу керек пе? | Should hunting be forbidden?
 s Тыйым салу оңай, түсіндіру қиын. | Forbidding is easy, explaining is hard.
 s Қорық болмаса, киік қалмас еді. | If there were no reserve, there would be no saiga left. | w=Қорық болмаса, киік қалмайды еді.; Қорық болмаса, киік қалмас едік. | l=nature reserve/if there isn’t/saiga/wouldn’t stay/was
-s Уақытым болса, ерікті болар едім. | If I had time, I’d be a volunteer.
-s Заң болмаса, аң азаяр еді. | If there were no law, there’d be fewer wild animals.
+s Уақытым болса, ерікті болар едім. | If I had time, I’d be a volunteer. | l=my time/if is/volunteer/would be/I was
+s Заң болмаса, аң азаяр еді. | If there were no law, there’d be fewer wild animals. | l=law/if there isn’t/wild animal/would decrease/was
 == klimat | Климат | nature | -
 w климат | climate | climate
 w жылыну | to get warmer | to get warmer, from жылы, warm
@@ -161,7 +161,7 @@ s Қар бір күнде еріп кетті. | The snow melted in a day.
 s Күн энергиясы қымбат емес. | Solar energy isn’t expensive. | l=sun/its energy/expensive/not
 s Бұл шам энергияны аз қолданады. | This lamp uses little energy.
 s Қандай шара қолданамыз? | What measures shall we take?
-s Шара ерте қолданылса, апат болмас еді. | If steps had been taken early, there would have been no disaster.
+s Шара ерте қолданылса, апат болмас еді. | If steps had been taken early, there would have been no disaster. | l=measure/early/if is used/disaster/wouldn’t be/was
 s Бұл — жаһандық мәселе. | It’s a global problem.
 s Жаһандық жылыну бәрімізге қатысты. | Global warming concerns all of us.
 s Баға төмендеді ме? | Has the price come down?

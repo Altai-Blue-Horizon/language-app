@@ -1062,7 +1062,6 @@
    "topic": "people",
    "concepts": [
     "kk-a2.has-done",
-    "kk-a2.with-without",
     "question"
    ],
    "text": "Сіз қайда туғансыз?",
@@ -12960,7 +12959,6 @@
    "id": "as-uide-16",
    "topic": "food",
    "concepts": [
-    "kk-a2.like",
     "genitive",
     "possessive",
     "question"
@@ -16330,8 +16328,8 @@
    "concepts": [
     "dative",
     "kk-a1.place-words",
-    "ability",
-    "possessive"
+    "possessive",
+    "locative"
    ],
    "text": "Жолға шығу алдында бата аламыз.",
    "means": "Before a journey we receive a blessing.",
@@ -16616,7 +16614,6 @@
    "id": "as-uide-83",
    "topic": "people",
    "concepts": [
-    "kk-a2.and-then",
     "kk-a2.said-that",
     "past",
     "possessive"
@@ -17872,7 +17869,6 @@
    "id": "dukender-10",
    "topic": "things",
    "concepts": [
-    "kk-a2.like",
     "question"
    ],
    "text": "Бұл қандай мата?",
@@ -18640,6 +18636,122 @@
    "id": "dukender-24",
    "topic": "things",
    "concepts": [
+    "kk-a2.like",
+    "accusative",
+    "present-future"
+   ],
+   "text": "Ол қазақшаны судай біледі.",
+   "means": "She speaks Kazakh fluently.",
+   "words": [
+    [
+     "Ол",
+     "ол"
+    ],
+    [
+     "қазақшаны",
+     "қазақша"
+    ],
+    [
+     "судай",
+     "су"
+    ],
+    [
+     "біледі",
+     "білу"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "she"
+    ],
+    [
+     "Kazakh"
+    ],
+    [
+     "like water"
+    ],
+    [
+     "knows"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Ол қазақшаны судай білемін.",
+    "Ол қазақшані судай біледі."
+   ],
+   "gap": {
+    "index": 3,
+    "options": [
+     "біледі",
+     "білемін",
+     "білесің",
+     "білады"
+    ]
+   }
+  },
+  {
+   "id": "dukender-25",
+   "topic": "things",
+   "concepts": [
+    "kk-a2.like",
+    "possessive"
+   ],
+   "text": "Көйлегің аспандай көк екен.",
+   "means": "Your dress is as blue as the sky.",
+   "words": [
+    [
+     "Көйлегің",
+     "көйлек"
+    ],
+    [
+     "аспандай",
+     "аспан"
+    ],
+    [
+     "көк",
+     "көк"
+    ],
+    [
+     "екен",
+     "екен"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "your dress"
+    ],
+    [
+     "like sky"
+    ],
+    [
+     "blue"
+    ],
+    [
+     "it turns out"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Көйлегың аспандай көк екен.",
+    "Көйлегің аспандей көк екен."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "көк",
+     "көктің",
+     "көкке"
+    ]
+   }
+  },
+  {
+   "id": "dukender-26",
+   "topic": "things",
+   "concepts": [
     "past",
     "genitive",
     "possessive"
@@ -18695,7 +18807,7 @@
    }
   },
   {
-   "id": "dukender-25",
+   "id": "dukender-27",
    "topic": "things",
    "concepts": [
     "dative",
@@ -18754,7 +18866,7 @@
    }
   },
   {
-   "id": "dukender-26",
+   "id": "dukender-28",
    "topic": "things",
    "concepts": [
     "kk-a1.numbers",
@@ -18804,7 +18916,7 @@
    }
   },
   {
-   "id": "dukender-27",
+   "id": "dukender-29",
    "topic": "things",
    "concepts": [
     "accusative",
@@ -18854,7 +18966,7 @@
    }
   },
   {
-   "id": "dukender-28",
+   "id": "dukender-30",
    "topic": "things",
    "concepts": [
     "dative",
@@ -18912,7 +19024,7 @@
    }
   },
   {
-   "id": "dukender-29",
+   "id": "dukender-31",
    "topic": "things",
    "concepts": [
     "instrumental",
@@ -18962,7 +19074,7 @@
    }
   },
   {
-   "id": "dukender-30",
+   "id": "dukender-32",
    "topic": "things",
    "concepts": [
     "past",
@@ -19013,7 +19125,7 @@
    }
   },
   {
-   "id": "dukender-31",
+   "id": "dukender-33",
    "topic": "things",
    "concepts": [
     "possessive",
@@ -19071,7 +19183,7 @@
    }
   },
   {
-   "id": "dukender-32",
+   "id": "dukender-34",
    "topic": "things",
    "concepts": [
     "dative",
@@ -19128,7 +19240,7 @@
    }
   },
   {
-   "id": "dukender-33",
+   "id": "dukender-35",
    "topic": "things",
    "concepts": [
     "kk-a2.is-done",
@@ -19187,7 +19299,7 @@
    }
   },
   {
-   "id": "dukender-34",
+   "id": "dukender-36",
    "topic": "things",
    "concepts": [
     "possessive",
@@ -19238,7 +19350,7 @@
    }
   },
   {
-   "id": "dukender-35",
+   "id": "dukender-37",
    "topic": "things",
    "concepts": [
     "accusative",
@@ -19282,7 +19394,7 @@
    }
   },
   {
-   "id": "dukender-36",
+   "id": "dukender-38",
    "topic": "things",
    "concepts": [
     "accusative",
@@ -19334,7 +19446,7 @@
    }
   },
   {
-   "id": "dukender-37",
+   "id": "dukender-39",
    "topic": "things",
    "concepts": [
     "kk-a2.compare"
@@ -19391,7 +19503,7 @@
    }
   },
   {
-   "id": "dukender-38",
+   "id": "dukender-40",
    "topic": "things",
    "concepts": [
     "accusative",
@@ -19442,7 +19554,7 @@
    }
   },
   {
-   "id": "dukender-39",
+   "id": "dukender-41",
    "topic": "things",
    "concepts": [
     "kk-a1.verb-last"
@@ -19498,7 +19610,7 @@
    }
   },
   {
-   "id": "dukender-40",
+   "id": "dukender-42",
    "topic": "things",
    "concepts": [
     "past",
@@ -19549,7 +19661,7 @@
    }
   },
   {
-   "id": "dukender-41",
+   "id": "dukender-43",
    "topic": "talk",
    "concepts": [
     "kk-a2.compare",
@@ -19602,7 +19714,7 @@
    }
   },
   {
-   "id": "dukender-42",
+   "id": "dukender-44",
    "topic": "talk",
    "concepts": [
     "negation"
@@ -19660,10 +19772,9 @@
    }
   },
   {
-   "id": "dukender-43",
+   "id": "dukender-45",
    "topic": "talk",
    "concepts": [
-    "kk-a2.like",
     "genitive",
     "possessive",
     "question"
@@ -19712,7 +19823,7 @@
    }
   },
   {
-   "id": "dukender-44",
+   "id": "dukender-46",
    "topic": "talk",
    "concepts": [
     "genitive",
@@ -19762,7 +19873,7 @@
    }
   },
   {
-   "id": "dukender-45",
+   "id": "dukender-47",
    "topic": "talk",
    "concepts": [
     "dative"
@@ -19825,7 +19936,7 @@
    }
   },
   {
-   "id": "dukender-46",
+   "id": "dukender-48",
    "topic": "talk",
    "concepts": [
     "copula"
@@ -19874,7 +19985,7 @@
    }
   },
   {
-   "id": "dukender-47",
+   "id": "dukender-49",
    "topic": "talk",
    "concepts": [
     "kk-a2.has-done",
@@ -19944,7 +20055,7 @@
    }
   },
   {
-   "id": "dukender-48",
+   "id": "dukender-50",
    "topic": "talk",
    "concepts": [
     "dative"
@@ -19999,7 +20110,7 @@
    }
   },
   {
-   "id": "dukender-49",
+   "id": "dukender-51",
    "topic": "talk",
    "concepts": [
     "possessive",
@@ -20051,7 +20162,7 @@
    }
   },
   {
-   "id": "dukender-50",
+   "id": "dukender-52",
    "topic": "talk",
    "concepts": [
     "negation"
@@ -20100,7 +20211,7 @@
    }
   },
   {
-   "id": "dukender-51",
+   "id": "dukender-53",
    "topic": "talk",
    "concepts": [
     "kk-a2.compare",
@@ -20143,7 +20254,7 @@
    }
   },
   {
-   "id": "dukender-52",
+   "id": "dukender-54",
    "topic": "talk",
    "concepts": [
     "copula"
@@ -20205,7 +20316,7 @@
    }
   },
   {
-   "id": "dukender-53",
+   "id": "dukender-55",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -20269,7 +20380,7 @@
    }
   },
   {
-   "id": "dukender-54",
+   "id": "dukender-56",
    "topic": "talk",
    "concepts": [
     "possessive",
@@ -20320,7 +20431,7 @@
    }
   },
   {
-   "id": "dukender-55",
+   "id": "dukender-57",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -20372,7 +20483,7 @@
    }
   },
   {
-   "id": "dukender-56",
+   "id": "dukender-58",
    "topic": "talk",
    "concepts": [
     "possessive",
@@ -20423,7 +20534,7 @@
    }
   },
   {
-   "id": "dukender-57",
+   "id": "dukender-59",
    "topic": "talk",
    "concepts": [
     "possessive"
@@ -20479,7 +20590,7 @@
    }
   },
   {
-   "id": "dukender-58",
+   "id": "dukender-60",
    "topic": "talk",
    "concepts": [
     "dative",
@@ -20530,7 +20641,7 @@
    }
   },
   {
-   "id": "dukender-59",
+   "id": "dukender-61",
    "topic": "talk",
    "concepts": [
     "possessive",
@@ -20593,7 +20704,7 @@
    }
   },
   {
-   "id": "dukender-60",
+   "id": "dukender-62",
    "topic": "talk",
    "concepts": [
     "present-future",
@@ -20663,7 +20774,7 @@
    }
   },
   {
-   "id": "dukender-61",
+   "id": "dukender-63",
    "topic": "talk",
    "concepts": [
     "kk-a2.compare",
@@ -20722,7 +20833,7 @@
    }
   },
   {
-   "id": "dukender-62",
+   "id": "dukender-64",
    "topic": "talk",
    "concepts": [],
    "chunks": [
@@ -20780,11 +20891,10 @@
    }
   },
   {
-   "id": "dukender-63",
+   "id": "dukender-65",
    "topic": "money",
    "concepts": [
     "kk-a2.has-done",
-    "ability",
     "locative",
     "bar-zhoq"
    ],
@@ -20846,7 +20956,7 @@
    }
   },
   {
-   "id": "dukender-64",
+   "id": "dukender-66",
    "topic": "money",
    "concepts": [
     "possessive",
@@ -20905,7 +21015,7 @@
    }
   },
   {
-   "id": "dukender-65",
+   "id": "dukender-67",
    "topic": "money",
    "concepts": [
     "kk-a2.helpers",
@@ -20962,7 +21072,7 @@
    }
   },
   {
-   "id": "dukender-66",
+   "id": "dukender-68",
    "topic": "money",
    "concepts": [
     "past",
@@ -21013,7 +21123,7 @@
    }
   },
   {
-   "id": "dukender-67",
+   "id": "dukender-69",
    "topic": "money",
    "concepts": [
     "kk-a1.imperative",
@@ -21063,7 +21173,7 @@
    }
   },
   {
-   "id": "dukender-68",
+   "id": "dukender-70",
    "topic": "money",
    "concepts": [
     "accusative",
@@ -21115,7 +21225,7 @@
    }
   },
   {
-   "id": "dukender-69",
+   "id": "dukender-71",
    "topic": "money",
    "concepts": [
     "kk-a2.with-without",
@@ -21167,7 +21277,7 @@
    }
   },
   {
-   "id": "dukender-70",
+   "id": "dukender-72",
    "topic": "money",
    "concepts": [
     "accusative",
@@ -21218,7 +21328,7 @@
    }
   },
   {
-   "id": "dukender-71",
+   "id": "dukender-73",
    "topic": "money",
    "concepts": [
     "accusative",
@@ -21271,7 +21381,7 @@
    }
   },
   {
-   "id": "dukender-72",
+   "id": "dukender-74",
    "topic": "money",
    "concepts": [
     "genitive",
@@ -21322,7 +21432,7 @@
    }
   },
   {
-   "id": "dukender-73",
+   "id": "dukender-75",
    "topic": "money",
    "concepts": [
     "accusative",
@@ -21373,7 +21483,7 @@
    }
   },
   {
-   "id": "dukender-74",
+   "id": "dukender-76",
    "topic": "money",
    "concepts": [
     "kk-a2.helpers",
@@ -21438,7 +21548,7 @@
    }
   },
   {
-   "id": "dukender-75",
+   "id": "dukender-77",
    "topic": "money",
    "concepts": [
     "accusative",
@@ -21497,7 +21607,7 @@
    }
   },
   {
-   "id": "dukender-76",
+   "id": "dukender-78",
    "topic": "money",
    "concepts": [
     "locative",
@@ -21540,7 +21650,7 @@
    }
   },
   {
-   "id": "dukender-77",
+   "id": "dukender-79",
    "topic": "money",
    "concepts": [
     "negation"
@@ -21596,10 +21706,9 @@
    }
   },
   {
-   "id": "dukender-78",
+   "id": "dukender-80",
    "topic": "money",
    "concepts": [
-    "kk-a2.like",
     "genitive",
     "possessive",
     "question"
@@ -21648,7 +21757,7 @@
    }
   },
   {
-   "id": "dukender-79",
+   "id": "dukender-81",
    "topic": "money",
    "concepts": [
     "accusative",
@@ -21693,7 +21802,7 @@
    }
   },
   {
-   "id": "dukender-80",
+   "id": "dukender-82",
    "topic": "money",
    "concepts": [
     "dative",
@@ -21743,7 +21852,7 @@
    }
   },
   {
-   "id": "dukender-81",
+   "id": "dukender-83",
    "topic": "money",
    "concepts": [
     "kk-a2.has-done",
@@ -21800,7 +21909,7 @@
    }
   },
   {
-   "id": "dukender-82",
+   "id": "dukender-84",
    "topic": "money",
    "concepts": [
     "negation"
@@ -21849,7 +21958,7 @@
    }
   },
   {
-   "id": "dukender-83",
+   "id": "dukender-85",
    "topic": "money",
    "concepts": [
     "question"
@@ -21892,7 +22001,7 @@
    }
   },
   {
-   "id": "dukender-84",
+   "id": "dukender-86",
    "topic": "money",
    "concepts": [
     "dative",
@@ -21963,7 +22072,7 @@
    }
   },
   {
-   "id": "dukender-85",
+   "id": "dukender-87",
    "topic": "money",
    "concepts": [
     "present-future"
@@ -22019,7 +22128,7 @@
    }
   },
   {
-   "id": "dukender-86",
+   "id": "dukender-88",
    "topic": "money",
    "concepts": [
     "kk-a2.helpers",
@@ -22071,7 +22180,7 @@
    }
   },
   {
-   "id": "dukender-87",
+   "id": "dukender-89",
    "topic": "money",
    "concepts": [
     "past"
@@ -22120,7 +22229,7 @@
    }
   },
   {
-   "id": "dukender-88",
+   "id": "dukender-90",
    "topic": "money",
    "concepts": [
     "dative",
@@ -22193,7 +22302,7 @@
    }
   },
   {
-   "id": "dukender-89",
+   "id": "dukender-91",
    "topic": "money",
    "concepts": [
     "possessive"
@@ -22235,7 +22344,7 @@
    }
   },
   {
-   "id": "dukender-90",
+   "id": "dukender-92",
    "topic": "money",
    "concepts": [
     "kk-a2.compare",
@@ -22293,7 +22402,7 @@
    }
   },
   {
-   "id": "dukender-91",
+   "id": "dukender-93",
    "topic": "money",
    "concepts": [
     "present-continuous",
@@ -22357,7 +22466,7 @@
    }
   },
   {
-   "id": "dukender-92",
+   "id": "dukender-94",
    "topic": "money",
    "concepts": [
     "accusative",
@@ -22409,7 +22518,7 @@
    }
   },
   {
-   "id": "dukender-93",
+   "id": "dukender-95",
    "topic": "money",
    "concepts": [
     "locative",
@@ -22460,7 +22569,7 @@
    }
   },
   {
-   "id": "dukender-94",
+   "id": "dukender-96",
    "topic": "money",
    "concepts": [
     "copula"
@@ -22502,7 +22611,7 @@
    }
   },
   {
-   "id": "dukender-95",
+   "id": "dukender-97",
    "topic": "money",
    "concepts": [
     "dative",
@@ -22554,7 +22663,7 @@
    }
   },
   {
-   "id": "dukender-96",
+   "id": "dukender-98",
    "topic": "money",
    "concepts": [
     "dative",
@@ -22612,7 +22721,7 @@
    }
   },
   {
-   "id": "dukender-97",
+   "id": "dukender-99",
    "topic": "money",
    "concepts": [
     "accusative",
@@ -22663,7 +22772,7 @@
    }
   },
   {
-   "id": "dukender-98",
+   "id": "dukender-100",
    "topic": "money",
    "concepts": [
     "kk-a2.is-done",
@@ -22722,7 +22831,7 @@
    }
   },
   {
-   "id": "dukender-99",
+   "id": "dukender-101",
    "topic": "money",
    "concepts": [
     "present-future"
@@ -22771,7 +22880,7 @@
    }
   },
   {
-   "id": "dukender-100",
+   "id": "dukender-102",
    "topic": "money",
    "concepts": [
     "dative",
@@ -22822,7 +22931,7 @@
    }
   },
   {
-   "id": "dukender-101",
+   "id": "dukender-103",
    "topic": "money",
    "concepts": [
     "genitive",
@@ -22879,7 +22988,7 @@
    }
   },
   {
-   "id": "dukender-102",
+   "id": "dukender-104",
    "topic": "money",
    "concepts": [
     "bar-zhoq"
@@ -22935,7 +23044,7 @@
    }
   },
   {
-   "id": "dukender-103",
+   "id": "dukender-105",
    "topic": "money",
    "concepts": [
     "kk-a1.place-words",
@@ -22994,7 +23103,7 @@
    }
   },
   {
-   "id": "dukender-104",
+   "id": "dukender-106",
    "topic": "money",
    "concepts": [
     "dative",
@@ -23047,7 +23156,7 @@
    }
   },
   {
-   "id": "dukender-105",
+   "id": "dukender-107",
    "topic": "money",
    "concepts": [
     "accusative",
@@ -23090,7 +23199,7 @@
    }
   },
   {
-   "id": "dukender-106",
+   "id": "dukender-108",
    "topic": "money",
    "concepts": [
     "kk-a2.habit",
@@ -24851,7 +24960,7 @@
      "minute"
     ],
     [
-     "lives"
+     "stands"
     ]
    ],
    "english": null,
@@ -27190,7 +27299,6 @@
    "id": "zhol-75",
    "topic": "travel",
    "concepts": [
-    "kk-a2.like",
     "genitive",
     "possessive",
     "question"
@@ -28502,7 +28610,6 @@
    "id": "zhol-99",
    "topic": "travel",
    "concepts": [
-    "kk-a2.like",
     "possessive",
     "question"
    ],
@@ -32833,13 +32940,13 @@
      "but"
     ],
     [
-     "him/her"
+     "it"
     ],
     [
      "sea"
     ],
     [
-     "says"
+     "they say"
     ]
    ],
    "english": null,
@@ -33333,7 +33440,7 @@
    "punct": ".",
    "literal": [
     [
-     "shoes"
+     "in my shoes"
     ],
     [
      "sand"
@@ -33569,6 +33676,7 @@
    "id": "auyl-80",
    "topic": "nature",
    "concepts": [
+    "kk-a2.with-without",
     "copula",
     "bar-zhoq"
    ],
@@ -37502,7 +37610,6 @@
    "id": "oqu-43",
    "topic": "school",
    "concepts": [
-    "kk-a2.like",
     "genitive",
     "possessive",
     "question"
@@ -37711,8 +37818,8 @@
     "index": 3,
     "options": [
      "тиіс",
-     "тиісті",
-     "тиис"
+     "тиис",
+     "тиіспін"
     ]
    }
   },
@@ -40494,7 +40601,7 @@
    "id": "oqu-100",
    "topic": "school",
    "concepts": [
-    "kk-a2.and-then",
+    "kk-a2.helpers",
     "accusative",
     "past",
     "kk-a1.numbers"
@@ -41181,7 +41288,6 @@
    "id": "zhumys-izdeu-3",
    "topic": "work",
    "concepts": [
-    "kk-a2.and-then",
     "past",
     "locative"
    ],
@@ -41659,7 +41765,6 @@
    "id": "zhumys-izdeu-12",
    "topic": "work",
    "concepts": [
-    "kk-a2.like",
     "possessive",
     "question"
    ],
@@ -42169,7 +42274,6 @@
    "id": "zhumys-izdeu-21",
    "topic": "work",
    "concepts": [
-    "kk-a2.like",
     "possessive",
     "question"
    ],
@@ -44103,7 +44207,6 @@
    "id": "zhumys-izdeu-56",
    "topic": "work",
    "concepts": [
-    "kk-a2.like",
     "possessive",
     "question"
    ],
@@ -44650,7 +44753,6 @@
    "id": "zhumys-izdeu-66",
    "topic": "work",
    "concepts": [
-    "kk-a2.like",
     "possessive",
     "plural",
     "question"
@@ -45216,7 +45318,6 @@
    "id": "zhumys-izdeu-77",
    "topic": "work",
    "concepts": [
-    "kk-a2.and-then",
     "kk-a2.said-that",
     "past",
     "present-future"
@@ -47565,7 +47666,7 @@
    "id": "dariger-7",
    "topic": "body",
    "concepts": [
-    "kk-a2.with-without"
+    "copula"
    ],
    "text": "Сақтандырусыз дәрігер қымбат.",
    "means": "Without insurance a doctor is expensive.",
@@ -49391,9 +49492,9 @@
    "topic": "body",
    "concepts": [
     "kk-a2.may-it",
-    "kk-a2.and-then",
     "kk-a2.said-that",
-    "past"
+    "past",
+    "possessive"
    ],
    "text": "Аяғым мұздамасын деп шұлық кидім.",
    "means": "I put on socks so that my feet wouldn’t get cold.",
@@ -50731,7 +50832,6 @@
    "id": "dariger-66",
    "topic": "body",
    "concepts": [
-    "kk-a2.like",
     "possessive",
     "question"
    ],
@@ -50942,7 +51042,6 @@
    "id": "dariger-70",
    "topic": "body",
    "concepts": [
-    "kk-a2.has-done",
     "kk-a2.should",
     "locative"
    ],
@@ -50999,7 +51098,6 @@
    "id": "dariger-71",
    "topic": "body",
    "concepts": [
-    "kk-a2.has-done",
     "kk-a2.should",
     "negation"
    ],
@@ -51056,7 +51154,6 @@
    "id": "dariger-72",
    "topic": "body",
    "concepts": [
-    "kk-a2.has-done",
     "kk-a2.should"
    ],
    "text": "Көбірек қозғалған жөн.",
@@ -51596,7 +51693,6 @@
    "id": "dariger-83",
    "topic": "body",
    "concepts": [
-    "kk-a2.has-done",
     "kk-a2.should",
     "accusative"
    ],
@@ -56646,11 +56742,11 @@
     "Бул әнді білесің бе?"
    ],
    "gap": {
-    "index": 2,
+    "index": 1,
     "options": [
-     "білесің",
-     "біласың",
-     "білесін"
+     "әнді",
+     "әнге",
+     "әннің"
     ]
    }
   },
@@ -56712,11 +56808,11 @@
     "Апам ескі әндерді жаксы көреді."
    ],
    "gap": {
-    "index": 2,
+    "index": 0,
     "options": [
-     "әндерді",
-     "әндерге",
-     "әндердің"
+     "Апам",
+     "Апамды",
+     "Апамның"
     ]
    }
   },
@@ -60769,7 +60865,6 @@
    "id": "internet-40",
    "topic": "talk",
    "concepts": [
-    "kk-a2.and-then",
     "kk-a2.said-that",
     "past",
     "present-future"
@@ -62983,7 +63078,7 @@
    "id": "internet-80",
    "topic": "free",
    "concepts": [
-    "kk-a2.and-then",
+    "kk-a2.helpers",
     "accusative",
     "past",
     "possessive"
@@ -63339,7 +63434,7 @@
    "id": "internet-87",
    "topic": "things",
    "concepts": [
-    "kk-a2.and-then",
+    "kk-a2.helpers",
     "accusative",
     "kk-a1.imperative"
    ],
@@ -65284,7 +65379,7 @@
      "sleeping"
     ],
     [
-     "lay"
+     "being"
     ],
     [
      "probably"
@@ -65572,7 +65667,7 @@
    "id": "altai-23",
    "topic": "travel",
    "concepts": [
-    "kk-a2.has-done",
+    "kk-a2.after-doing",
     "dative",
     "past",
     "kk-a1.postpositions"
@@ -65704,7 +65799,7 @@
    "id": "altai-25",
    "topic": "travel",
    "concepts": [
-    "kk-a2.has-done",
+    "kk-a2.after-doing",
     "past",
     "kk-a1.postpositions"
    ],
@@ -66317,7 +66412,7 @@
    "topic": "travel",
    "concepts": [
     "kk-a2.helpers",
-    "kk-a2.has-done",
+    "kk-a2.after-doing",
     "past",
     "kk-a1.postpositions"
    ],
@@ -67072,7 +67167,6 @@
    "id": "altai-50",
    "topic": "nature",
    "concepts": [
-    "kk-a2.like",
     "question",
     "genitive",
     "possessive"
@@ -67851,7 +67945,6 @@
    "id": "altai-64",
    "topic": "travel",
    "concepts": [
-    "kk-a2.and-then",
     "kk-a2.said-that",
     "past"
    ],
@@ -68898,10 +68991,10 @@
    "id": "altai-83",
    "topic": "travel",
    "concepts": [
-    "kk-a2.and-then",
     "kk-a2.said-that",
     "past",
-    "kk-a1.imperative"
+    "kk-a1.imperative",
+    "kk-a1.numbers"
    ],
    "text": "«Құтқарыңыздар!» деп айқайлады бір адам.",
    "means": "“Help!” somebody shouted.",
@@ -72111,9 +72204,11 @@
     "dukender-37",
     "dukender-38",
     "dukender-39",
+    "dukender-40",
+    "dukender-41",
     "dukender-21",
     "dukender-22",
-    "dukender-40"
+    "dukender-42"
    ]
   },
   {
@@ -72205,18 +72300,16 @@
     "line": "To weigh two things: Қайсысы жақсырақ? Which is better? Меніңше, мынау жақсырақ. Екеуі бірдей, both are the same."
    },
    "items": [
-    "dukender-41",
-    "dukender-42",
     "dukender-43",
     "dukender-44",
-    "dukender-46",
     "dukender-45",
-    "dukender-47",
+    "dukender-46",
     "dukender-48",
-    "dukender-50",
+    "dukender-47",
     "dukender-49",
-    "dukender-51",
+    "dukender-50",
     "dukender-52",
+    "dukender-51",
     "dukender-53",
     "dukender-54",
     "dukender-55",
@@ -72226,7 +72319,9 @@
     "dukender-59",
     "dukender-60",
     "dukender-61",
-    "dukender-62"
+    "dukender-62",
+    "dukender-63",
+    "dukender-64"
    ]
   },
   {
@@ -72334,8 +72429,6 @@
    "phrases": [],
    "concept": null,
    "items": [
-    "dukender-63",
-    "dukender-64",
     "dukender-65",
     "dukender-66",
     "dukender-67",
@@ -72358,7 +72451,9 @@
     "dukender-84",
     "dukender-85",
     "dukender-86",
-    "dukender-87"
+    "dukender-87",
+    "dukender-88",
+    "dukender-89"
    ]
   },
   {
@@ -72453,25 +72548,25 @@
    "phrases": [],
    "concept": null,
    "items": [
-    "dukender-89",
-    "dukender-88",
-    "dukender-90",
     "dukender-91",
-    "dukender-93",
+    "dukender-90",
     "dukender-92",
+    "dukender-93",
     "dukender-95",
     "dukender-94",
+    "dukender-97",
     "dukender-96",
     "dukender-98",
-    "dukender-97",
-    "dukender-99",
     "dukender-100",
+    "dukender-99",
     "dukender-101",
     "dukender-102",
     "dukender-103",
     "dukender-104",
     "dukender-105",
-    "dukender-106"
+    "dukender-106",
+    "dukender-107",
+    "dukender-108"
    ]
   },
   {
@@ -81579,10 +81674,12 @@
       "туған қалам",
       "туған ауылым",
       "дүниеге келдім",
+      "дүниеге келгенмін",
       "туғанмын",
       "тудым",
       "туылдым",
-      "туылғанмын"
+      "туылғанмын",
+      "туып"
      ]
     },
     {
@@ -81684,6 +81781,7 @@
     {
      "says": "introduce yourself",
      "accept": [
+      "мен анна",
       "есімім",
       "атым",
       "аннамын",
@@ -81691,6 +81789,8 @@
       "көршілеріңізбін",
       "көршіңіз",
       "көршілеріңіз",
+      "көршіңмін",
+      "көршімін",
       "танысайық"
      ]
     },
@@ -81794,10 +81894,13 @@
       "алдымен/сосын/қуыр/қайнат/араластыр/қос",
       "сал/құй/тура/кес/иле/пісір",
       "қуырыңыз/қайнатыңыз/араластырыңыз/қосыңыз/салыңыз/құйыңыз",
-      "тураңыз/кесіңіз/илеңіз/пісіріңіз/қуырамыз/қайнатамыз",
-      "араластырамыз/қосамыз/саламыз/құямыз/тураймыз/кесеміз",
-      "илейміз/пісіреміз/қуырып/қайнатып/араластырып/қосып",
-      "салып/құйып/турап/кесіп/илеп/пісіріп"
+      "тураңыз/кесіңіз/илеңіз/пісіріңіз/қуырасың/қайнатасың",
+      "араластырасың/қосасың/саласың/құясың/турайсың/кесесің",
+      "илейсің/пісіресің/қуырамыз/қайнатамыз/араластырамыз/қосамыз",
+      "саламыз/құямыз/тураймыз/кесеміз/илейміз/пісіреміз",
+      "қуырып/қайнатып/араластырып/қосып/салып/құйып",
+      "турап/кесіп/илеп/пісіріп/қуыру/қайнату",
+      "араластыру/турау/кесу/илеу/пісіру"
      ]
     },
     {
@@ -81913,35 +82016,18 @@
     {
      "says": "say what is wrong",
      "accept": [
-      "ақау",
-      "ақауы",
-      "сынып",
-      "сынды",
-      "сынған",
-      "бұзылып",
-      "бұзылды",
-      "бұзылған",
-      "істемейді",
-      "істемей",
-      "қосылмайды",
-      "қосылмай"
+      "ақау/ақауы/сынып/сынды/сынған/бұзылып",
+      "бұзылды/бұзылған/істемейді/істемей/қосылмайды/қосылмай",
+      "өшіп/өшеді/зарядталмайды/зарядталмай"
      ]
     },
     {
      "says": "ask for an exchange or your money",
      "accept": [
-      "ауыстырып",
-      "ауыстыра",
-      "ауыстыруға",
-      "ауыстырыңыз",
-      "ауыстырыңызшы",
-      "ауыстырғым",
-      "қайтарып",
-      "қайтара",
-      "қайтаруға",
-      "қайтарыңыз",
-      "қайтарыңызшы",
-      "қайтарғым"
+      "басқа телефон",
+      "ауыстырып/ауыстыра/ауыстыруға/ауыстырыңыз/ауыстырыңызшы/ауыстырғым",
+      "ауыстырсам/ауыстырасыз/ауыстырайын/қайтарып/қайтара/қайтаруға",
+      "қайтарыңыз/қайтарыңызшы/қайтарғым/қайтарсам/қайтарасыз"
      ]
     }
    ],
@@ -82024,6 +82110,7 @@
       "қашан",
       "нешеде",
       "қай уақытта",
+      "қай сағатта",
       "қай кезде",
       "қаншада"
      ]
@@ -82046,7 +82133,8 @@
       "платформаға",
       "платформада",
       "платформасы",
-      "қай жолдан"
+      "қай жолдан",
+      "қай жолда"
      ]
     },
     {
@@ -82137,9 +82225,13 @@
      "says": "say where you lived before",
      "accept": [
       "тұратынмын",
+      "тұратынбыз",
       "тұрдым",
+      "тұрдық",
       "тұрғанмын",
+      "тұрғанбыз",
       "өстім",
+      "өстік",
       "өскенмін"
      ]
     },
@@ -82158,7 +82250,7 @@
       "таза емес",
       "кемшілігі/кемшілік/бірақ/шулы/шу/кептеліс",
       "қымбат/алыс/қиын/суық/ыстық/аз",
-      "жоқ"
+      "жоқ/жаман/нашар"
      ]
     },
     {
@@ -82271,10 +82363,13 @@
     {
      "says": "say what you plan",
      "accept": [
-      "жоспарым/мақсатым/келеді/бармақшымын/оқымақшымын/тапсырмақшымын",
-      "алмақшымын/болмақшымын/қалмақшымын/жаттамақшымын/сөйлемекшімін/істемекшімін",
-      "бітірмекшімін/көрмекшімін/үйренбекшімін/жазбақшымын/түспекшімін/көшпекшімін",
-      "кетпекшімін/айтпақшымын/таппақшымын/ашпақшымын/жасамақшымын/бастамақшымын"
+      "жоспарым/мақсатым/келеді/барамын/түсемін/бітіремін",
+      "боламын/бастаймын/көшемін/келесі/болашақта/жазда",
+      "күзде/қыста/көктемде/ертең/бармақшымын/оқымақшымын",
+      "тапсырмақшымын/алмақшымын/болмақшымын/қалмақшымын/жаттамақшымын/сөйлемекшімін",
+      "істемекшімін/бітірмекшімін/көрмекшімін/үйренбекшімін/жазбақшымын/түспекшімін",
+      "көшпекшімін/кетпекшімін/айтпақшымын/таппақшымын/ашпақшымын/жасамақшымын",
+      "бастамақшымын/бармақпын/оқымақпын/болмақпын/түспекпін"
      ]
     }
    ],
@@ -82356,26 +82451,25 @@
     {
      "says": "say what you do now",
      "accept": [
-      "қазір",
-      "жүрмін",
-      "істеймін",
-      "оқимын",
-      "мұғаліммін",
-      "студентпін",
-      "оқушымын",
-      "айналысамын"
+      "қазір/жүрмін/істеймін/оқимын/мұғаліммін/студентпін",
+      "оқушымын/айналысамын/аудармашымын/дәрігермін/мейірбикемін/инженермін",
+      "сатушымын/жүргізушімін/аспазбын/даяшымын/бағдарламашымын/құрылысшымын",
+      "жұмыссызбын/зейнеткермін"
      ]
     },
     {
      "says": "say what experience you have",
      "accept": [
       "тәжірибем",
+      "тәжірибе",
       "болдым",
       "істедім",
       "болғанмын",
       "істегенмін",
       "басқардым",
-      "ұйымдастырдым"
+      "басқарғанмын",
+      "ұйымдастырдым",
+      "ұйымдастырғанмын"
      ]
     },
     {
@@ -82383,7 +82477,8 @@
      "accept": [
       "күшті/сенімді/сенімдімін/еңбекқор/еңбекқормын/жауапты",
       "жауаптымын/ынталы/ынталымын/мықты/мықтымын/қасиетім",
-      "үйренемін/мейірімді/мейірімдімін/ақылды/ақылдымын/жақсы"
+      "үйренемін/мейірімді/мейірімдімін/ақылды/ақылдымын/жақсы",
+      "адал/адалмын/батыл/батылмын"
      ]
     }
    ],
@@ -82624,16 +82719,15 @@
     {
      "says": "ask for advice",
      "accept": [
-      "кеңес",
-      "кеңесіңіз",
       "не істеуім",
       "не істеймін",
       "не істейін",
+      "не істесем",
+      "не ұсынасыз",
+      "не көмектеседі",
       "қандай дәрі",
-      "керек",
-      "жөн",
       "бола ма",
-      "ішейін"
+      "кеңес/кеңесіңіз/керек/жөн/ішейін"
      ]
     }
    ],
@@ -82736,6 +82830,7 @@
       "бол",
       "болсын",
       "болыңыз",
+      "болыңдар",
       "болыңыздар",
       "болайық",
       "тілеймін",
@@ -82859,38 +82954,35 @@
       "үйде ме",
       "бар ма",
       "бос па",
-      "қайда",
-      "керек",
-      "сөйлесейін",
-      "сөйлессем",
-      "сөйлесуге бола ма",
+      "осында ма",
       "сөйлескім келеді",
-      "шақырыңызшы",
-      "шақырып беріңізші",
-      "шақырып жіберіңізші"
+      "қайда/керек/сөйлесейін/сөйлессем/сөйлесуге/шақырыңызшы",
+      "шақырыңыз/шақырып/шақыра/шақырасыз"
      ]
     },
     {
      "says": "leave a message",
      "accept": [
       "хабар/хабарлама/сағат/ертең/кешке/кейін",
-      "күтемін/келемін/кешігемін/келсін/хабарлассын/хабарласамын",
-      "шалсын/шаламын/соқсын"
+      "күтемін/келемін/кешігемін/келсін/хабарлассын/хабарласса",
+      "хабарласамын/шалсын/шаламын/соқсын/соғамын"
      ]
     },
     {
      "says": "ask them to pass it on",
      "accept": [
-      "айтып қойыңызшы",
-      "айтып қойыңыз",
-      "айтып қойшы",
-      "айтып қоясыз ба",
-      "айтып жіберіңізші",
-      "айтып жіберші",
-      "айта аласыз ба",
-      "айтасыз ба",
-      "жеткізіп қойыңызшы",
-      "айтыңызшы/жеткізіңізші/айтыңыз/жеткізіңіз/айтшы"
+      "айтыңызшы",
+      "айтыңыз",
+      "айтшы",
+      "айтып",
+      "айта",
+      "айтасыз",
+      "жеткізіңізші",
+      "жеткізіңіз",
+      "жеткізіп",
+      "жеткізе",
+      "жеткізесіз",
+      "жеткізші"
      ]
     }
    ],
@@ -82993,8 +83085,9 @@
      "says": "name a problem or a surprise",
      "accept": [
       "бірақ/адасып/адастық/адастым/жоғалттым/жоғалтты",
-      "жоғалттық/жоғалды/жоғалып/ұмытып/ұмыттым/ұмыттық",
-      "бұзылды/сынды/үзілді/кідірді/кешікті/кешіктік",
+      "жоғалттық/жоғалтып/жоғалды/жоғалып/ұмытып/ұмыттым",
+      "ұмыттық/бұзылды/бұзылып/сынды/сынып/үзілді",
+      "үзіліп/кідірді/кідіріп/кешікті/кешіктік/кешігіп",
       "құлап/құладым/қорықтым/қорықтық/шаршадық/шаршадым",
       "ауырып/ауырдым/ауырды/жаңбыр/тұман/қасқыр",
       "қасқырдың/аю/кенет"

@@ -54,7 +54,7 @@ s Жолға назар аудар. | Pay attention to the road. | l=to road/att
 s Назарыңызға рақмет! | Thank you for your attention! (polite)
 s Пойыз екінші платформаға келеді. | The train is arriving at platform two.
 s Платформада адам көп. | There are a lot of people on the platform.
-s Бұл бекетте пойыз екі минут тұрады. | The train stands at this station for two minutes.
+s Бұл бекетте пойыз екі минут тұрады. | The train stands at this station for two minutes. | l=this/at station/train/two/minute/stands
 s Келесі бекет — Түркістан. | The next station is Turkistan.
 s Пойыз тоқтағанда, түсіңіз. | Get off when the train stops. (polite) | w=Пойыз тоқтаған, түсіңіз.; Пойыз тоқтағанда, түсіңыз.
 s Автобус мұнда тоқтамайды. | The bus doesn’t stop here.
@@ -192,9 +192,9 @@ q What present had Anna bought? | a teapot; a bowl; a book
 q Why were the suitcases mixed up? | They looked alike.; They had no handles.; Anna was late.
 q What is the old man doing? | drinking tea from the teapot; reading her books; eating her qurt
 task zhol-vokzal | You’re at a railway station in Kazakhstan. Ask when the next train to Aral leaves, ask for a ticket, ask which platform it leaves from, and thank the clerk.
-a ask about the next train | келесі пойыз; қашан; нешеде; қай уақытта; қай кезде; қаншада
+a ask about the next train | келесі пойыз; қашан; нешеде; қай уақытта; қай сағатта; қай кезде; қаншада
 a ask for a ticket | билет; билетті; билеті; билетін; билеттер
-a ask which platform | платформа; платформадан; платформаға; платформада; платформасы; қай жолдан
+a ask which platform | платформа; платформадан; платформаға; платформада; платформасы; қай жолдан; қай жолда
 a thank the clerk | рақмет; рахмет; алғыс
 m Сәлеметсіз бе! Аралға келесі пойыз қашан? Маған бір билет беріңізші, төменгі орын. Қай платформадан кетеді? Рақмет!
 f Астанадан арқылы бардық. | Астана арқылы бардық. | Арқылы stands after the plain word, with no ending.

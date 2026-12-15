@@ -19,7 +19,7 @@ s Тәуекел! Қазір бастаймыз. | Let’s go for it! We’ll st
 s Жаңа іс тәуекелсіз болмайды. | There’s no new venture without risk.
 s Алдымен бір мақсат белгіле. | Set yourself one goal first.
 s Біз кездесу күнін белгіледік. | We’ve set the day of the meeting. | l=we/meeting/its day/we set
-s Мүмкіншілік болса, тағы келемін. | If there’s a possibility, I’ll come again.
+s Мүмкіншілік болса, тағы келемін. | If I get the chance, I’ll come again.
 s Мүмкіншілігімізге қарай көмектесеміз. | We’ll help as far as we can.
 s Ол — ісіне берілген адам. | She’s devoted to her work.
 s Бізге берілген уақыт аз. | The time given to us is short. | l=to us/given/time/little
@@ -44,10 +44,10 @@ w аралау | to travel around | to go around, to visit one place after anoth
 w мұхит | ocean | ocean
 w сенімсіздік | lack of confidence | lack of confidence; also distrust
 w шексіз | endless | endless, from шек, limit
-s Қазақстанға қайта барсам екен! | If only I could go to Kazakhstan again!
-s Ертең қар жауса екен! | If only it would snow tomorrow! | w=Ертең қар жауса еді екен!; Ертең қар жауды екен!
-s Сені тағы көрсем екен! | If only I could see you again!
-s Ол уақытында келсе екен! | If only he would come on time!
+s Қазақстанға қайта барсам екен! | If only I could go to Kazakhstan again! | l=to Kazakhstan/again/if I go/if only
+s Ертең қар жауса екен! | If only it would snow tomorrow! | w=Ертең қар жауса еді екен!; Ертең қар жауды екен! | l=tomorrow/snow/if falls/if only
+s Сені тағы көрсем екен! | If only I could see you again! | l=you/again/if I see/if only
+s Ол уақытында келсе екен! | If only he would come on time! | l=he/at its time/if comes/if only
 s Бала кезімде ұшуды армандадым. | As a child I dreamt of flying.
 s Не туралы армандайсың? | What do you dream about?
 s Оның қиялы бай. | She has a rich imagination.
@@ -175,7 +175,7 @@ q Who is waiting for Tom’s new hat? | the camel; Asan; the cat
 task bolashaq-hat | Write a letter to a friend you met while learning Kazakh. Greet him or her, say how you are and what has changed, tell a plan and a dream, and say goodbye warmly.
 a greet your friend | қадірлі; қымбатты; сәлем; құрметті
 a say how you are or what has changed | жақсымын; жақсы; жақсарды; аман; аманбыз; аман-есенмін; аман-есенбіз; өзгерді; өзгеріс; өзгерістер; жүрмін; жатырмын; сөйлей; сөйлеймін; түсінемін; үйрендім; бастадым; көштім; бітірдім; болдым; таптым; түстім; бақыттымын
-a tell a plan | жоспарым; жоспарлап; бармақшымын; бармақпын; барамын; оқымақшымын; оқимын; үйренбекшімін; үйренемін; тапсырмақпын; тапсырмақшымын; көшпекшімін; жасамақшымын; бастамақшымын; келмекшімін; келемін; мақсатым; келесі; ниетім
+a tell a plan | жоспарым; жоспарлап; бармақшымын; бармақпын; барамын; оқымақшымын; оқимын; үйренбекшімін; үйренемін; тапсырмақпын; тапсырмақшымын; көшпекшімін; жасамақшымын; бастамақшымын; келмекшімін; келемін; мақсатым; келесі; ниетім; жоспар; жоспарлаймын; барғым; қайтқым; оқығым; үйренгім; тұрғым; аламын; жазыламын; көшемін; бастаймын; істеймін; тапсырамын; келгім; келмекпін; жазда; күзде; қыста; көктемде
 a tell a dream | арманым; армандаймын; екен; барар едім; келеді
 a say goodbye warmly | кездескенше; көріскенше; жолыққанша; сау бол; сау болыңыз; аман бол; қош бол; сағындым; сағынып; күтемін; тілеймін; құшақтаймын; сәлем айт
 m Қадірлі Дана! Мен жақсымын, жаңа жұмыс бастадым. Келесі жылы Өлгийге бармақшымын. Арманым — бүркіт тойын өз көзіммен көру. Жауабыңды асыға күтемін. Кездескенше!

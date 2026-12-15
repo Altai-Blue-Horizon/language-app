@@ -15,8 +15,8 @@ s Бүгін қандай жаңалық бар? | What’s the news today?
 s Жаңалықты радиодан естідім. | I heard the news on the radio.
 s Қалада жаңа мектеп ашылмақ. | A new school is to open in the city. | l=at city/new/school/is to open
 s Көпір құрылысы күзде бітпек. | The construction of the bridge is to finish in autumn. | l=bridge/its construction/in autumn/is to finish
-s Концерт алаңда өтпек. | The concert is to take place on the square.
-s Сабақ ертең басталмақ. | The lesson is to begin tomorrow.
+s Концерт алаңда өтпек. | The concert is to take place on the square. | l=concert/at square/is to take place
+s Сабақ ертең басталмақ. | The lesson is to begin tomorrow. | l=lesson/tomorrow/is to begin
 s Баспасөз бұл туралы көп жазды. | The press wrote a lot about this.
 s Баспасөзде түрлі пікір бар. | There are various opinions in the press.
 s Мектеп директоры жаңа ереже туралы мәлімдеді. | The head of the school made a statement about the new rule.
@@ -95,7 +95,7 @@ s Баламалы жоспарымыз бар ма? | Do we have an alternative
 s Кей жерде қар жауады. | It will snow in some places.
 s Кей адамдар суықты жақсы көреді. | Some people like the cold.
 s Айналма жолмен жүріңіздер. | Take the detour. (polite) | l=going round/with road/go
-s Айналма жол отыз минут ұзағырақ. | The detour is thirty minutes longer.
+s Айналма жол отыз минутқа ұзағырақ. | The detour is thirty minutes longer.
 s Мен күніне орта есеппен бес шақырым жүремін. | On average I walk five kilometres a day.
 s Орта есеппен айына екі кітап оқимын. | I read two books a month on average.
 == tilshi | Тілшінің сұрақтары | talk | -

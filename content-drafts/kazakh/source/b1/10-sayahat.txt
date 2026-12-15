@@ -19,7 +19,7 @@ s Шатасып кеттім, қайта айтыңызшы. | I’ve got confu
 s Әкімшіні шақырыңызшы. | Please call the receptionist. (polite)
 s Әкімші кешірім сұрады. | The receptionist apologised.
 s Менде растама бар. | I have a confirmation.
-s Растама поштаңызға келеді. | The confirmation will come to your mail. (polite)
+s Растама поштаңызға келеді. | The confirmation will come to your email. (polite)
 s Сіз бұл қонақүйде тіркелгенсіз бе? | Are you registered at this hotel? (polite) | l=you/this/at hotel/you are registered/(question)
 s Бұл нөмір басқа адамға тіркелген. | This number is registered to another person.
 s Біреу менің бөлмемде тұр! | Somebody is in my room! | l=somebody/my/at my room/stands
@@ -50,7 +50,7 @@ s Пойыз үш сағатқа кешеуілдеді. | The train was three h
 s Ақпаратты қайдан алуға болады? | Where can one get information?
 s Бұл ақпарат сенімді ме? | Is this information reliable?
 s Сізге өтемақы төленеді. | You’ll be paid compensation. (polite)
-s Өтемақы алу үшін форма толтырдым. | I filled in a form to get compensation. | l=compensation/to take/for/form/I filled in
+s Өтемақы алу үшін форма толтырдым. | I filled in a form to get compensation. | g=Өтемақы: Өтемақының; Отемақы | l=compensation/to take/for/form/I filled in
 s Таблода біздің рейс жоқ. | Our flight isn’t on the board.
 s Таблоға қарап тұр, мен су әкелейін. | Keep an eye on the board, I’ll bring some water.
 s Шыдамым бітті! | I’ve run out of patience!
@@ -176,10 +176,10 @@ q Who is in Tom’s room? | Dana; the receptionist; nobody
 q Why did Dana get the room? | The receptionist got mixed up.; She paid for it.; She had a key.
 q What does the hotel offer? | a second room free; a free breakfast; compensation in money
 task sayahat-shagym | Your hotel room isn’t what you booked. Say what you booked, say what is wrong, say politely what should be done, and react to the answer.
-a say what you booked | брондаған; брондадым; брондадық; брондап; тапсырыс; растама; растамам
-a say what is wrong | бірақ; жоқ; емес; бұзылған; бұзылып; бұзылды; лас; суық; ыстық; шу; шулы; кішкентай; ескі; істемейді; істемей; нашар; қате; шатасып
-a say what should be done | ауыстырып; ауыстыруға; ауыстыру; ауыстырыңызшы; керек; беріңізші; берсеңіз; бересіз бе; бере аласыз ба; болар еді; бола ма; тазалап; тазалаңызшы; жөндеп; жөндеңізші; қайтарып; қайтарыңызшы; шешіңізші; сұраймын
-a react to the answer | рақмет; жарайды; келістік; келісемін; келіспеймін; түсіндім; түсінікті; жақсы; күтемін
+a say what you booked | брондаған; брондадым; брондадық; брондап; тапсырыс; растама; растамам; алдым; алдық; алған; алғанмын; брондалған
+a say what is wrong | бірақ; жоқ; емес; бұзылған; бұзылып; бұзылды; лас; суық; ыстық; шу; шулы; кішкентай; ескі; істемейді; істемей; нашар; қате; шатасып; басқа; емеспін; дұрыс; тар; қараңғы; ұнамайды; ұнамады; қажет
+a say what should be done | ауыстырып; ауыстыруға; ауыстыру; ауыстырыңызшы; керек; беріңізші; берсеңіз; бересіз бе; бере аласыз ба; болар еді; бола ма; тазалап; тазалаңызшы; жөндеп; жөндеңізші; қайтарып; қайтарыңызшы; шешіңізші; сұраймын; ауыстыра; ауыстырсаңыз; ауыстырыңыз; беріңіз; бере; тазалаңыз; жөндеңіз; жөндетіп; қайтарыңыз; шешіп; өтінемін; мүмкін бе
+a react to the answer | рақмет; жарайды; келістік; келісемін; келіспеймін; түсіндім; түсінікті; жақсы; күтемін; түсінемін; өкінішті; тамаша; күтейін; күтейік; рахмет; болмайды; ризамын; ештеңе етпейді
 m Сәлеметсіз бе! Мен екі төсекті бөлме брондаған едім, бірақ мұнда бір төсек тұр. Бөлмені ауыстырып беріңізші. Бүгін болмаса, ертең бола ма? Жарайды, рақмет!
 f Ешкім келді. | Ешкім келмеді. | With ешкім and ештеңе the verb is negative too.
 f Бөлме таза болу керек еді. | Бөлме таза болуы керек еді. | When the room is the one that should, the verb takes -ы, -і: болуы керек.

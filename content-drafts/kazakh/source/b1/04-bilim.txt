@@ -25,7 +25,7 @@ s Ол химияға ерте қызыққан. | She became interested in chem
 s Аурудың себебін анықтау керек. | The cause of the illness has to be found out.
 s Ғалымдар судың қайдан келетінін анықтады. | The scientists found out where the water comes from.
 s Зерттеу екі елде жүргізілді. | The research was carried out in two countries.
-s Тәжірибе түнде жүргізіледі. | The experiment is carried out at night.
+s Тәжірибе түнде жүргізіледі. | The experiment is carried out at night. | l=experiment/at night/is carried out
 s Олар құстарды көктемде бақылайды. | They observe the birds in spring.
 s Дәрігер науқасты бақылап отыр. | The doctor is observing the patient.
 s Бұл — маңызды ғылыми жоба. | It’s an important scientific project.
@@ -45,8 +45,8 @@ w өндіру | to produce | to produce
 w біртіндеп | step by step | step by step, gradually
 s Шкафты өзім құрастырдым. | I put the wardrobe together myself.
 s Велосипед зауытта құрастырылады. | The bicycle is assembled at a factory.
-s Бір бөлшегі жоғалып қалған. | One part has gone missing.
-s Бұл сағат жүз бөлшектен тұрады. | This watch consists of a hundred parts.
+s Бір бөлшегі жоғалып қалған.{қалу} | One part has gone missing. | l=one/its part/getting lost/stayed
+s Бұл сағат жүз бөлшектен тұрады. | This watch consists of a hundred parts. | l=this/watch/hundred/from part/stands
 s Көпір темірден жасалған. | The bridge is made of iron.
 s Темір суда жүзбейді. | Iron doesn’t float in water.
 s Жүнді қалай өңдейді? | How is wool processed?
@@ -112,14 +112,14 @@ s Дәрістерді кейін де көруге болады. | You can also
 s Курста жүз тыңдаушы бар. | There are a hundred students on the course.
 s Тыңдаушылар сұрақтарын жазып жіберді. | The students sent in their questions.
 s Сіздің деңгейіңіз қандай? | What’s your level? (polite)
-s Менің қазақшам орта деңгейде. | My Kazakh is at intermediate level.
+s Менің қазақшам орта деңгейде. | My Kazakh is at intermediate level. | l=my/my Kazakh/middle/at level
 s Мұғалім жұмысымызды әділ бағалайды. | The teacher assesses our work fairly.
 s Уақытыңды бағала! | Value your time! | l=your time/value
 s Курстың соңында куәлік беріледі. | A certificate is given at the end of the course.
 s Куәлігімді алдым, қуаныштымын! | I’ve got my certificate, I’m so glad!
 s Өзіндік жұмысқа екі күн берілді. | Two days were given for independent work.
 s Оның өзіндік көзқарасы бар. | She has a view of her own.
-s Төрт сағат үзіліссіз оқыдық. | We studied for four hours without a break.
+s Төрт сағат үзіліссіз оқыдық. | We studied for four hours without a break. | l=four/hour/without a break/we studied
 s Үзіліссіз жұмыс істеу пайдалы емес. | Working without a break isn’t good for you.
 s Бұл сабақтар бәріне қолжетімді. | These lessons are accessible to everyone.
 s Кітаптар қолжетімді болсын! | May books be within everyone’s reach!
@@ -177,10 +177,10 @@ q What is the rope tied to? | the clock and the blanket; the door and the lamp; 
 q What happened the third time? | The cat climbed on the wardrobe.; The lamp fell.; The rope broke.
 q Who wakes Tom now? | the cat; the clock; Asel
 task bilim-tusindir | Explain to others how something works or is made, in a short talk. Open your talk, explain at least two steps in order, give an example, and close it.
-a open your talk | құрметті; баяндамам; баяндама; бүгін; тақырыбым; достар; туралы; сәлеметсіздер ме; сәлеметсіз бе
+a open your talk | құрметті; баяндамам; баяндама; бүгін; тақырыбым; достар; туралы; сәлеметсіздер ме; сәлеметсіз бе; баяндамамның; баяндамамды; тақырыбы; тыңдаушылар; сәлем
 a explain the steps in order | алдымен; біріншіден; екіншіден; бірінші; екінші; содан кейін; одан кейін; сосын; кейін
 a give an example | мысалы; мысал
 a close the talk | қорытындылай келе; соңында; рақмет; аяқтаймын
 m Сәлеметсіздер ме! Бүгінгі баяндамам құрт туралы. Алдымен сүт қайнатылады, содан кейін ол кептіріледі. Мысалы, менің әжем құртты күнге кептіреді. Қорытындылай келе, құрт — пайдалы тағам. Рақмет!
-f Бұл үй темірден жасады. | Бұл үй темірден жасалған. | When nobody is named, the verb takes -л after a vowel (жаса-л-ған), else -ыл, -іл.
+f Бұл үй темірден жасады. | Бұл үй темірден жасалған. | When nobody is named, the verb takes -л after a vowel (жаса-л-ған) and -ыл, -іл after a consonant (кес-іл-ген); if the stem has an л near its end, -н, -ын, -ін: байла-н-ған, ал-ын-ған.
 f Кітап оқуды арқылы үйрендім. | Кітап оқу арқылы үйрендім. | Арқылы stands after the plain -у form.

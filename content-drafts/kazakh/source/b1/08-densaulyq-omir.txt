@@ -34,8 +34,8 @@ s Мен әбден шаршадым. | I’m completely worn out.
 s Нан әбден пісті. | The bread is thoroughly baked.
 s Жүйкеңді сақта! | Take care of your nerves!
 s Музыка жүйкеге пайдалы. | Music is good for the nerves.
-s Ұйықтамайынша, сергімейсің. | Until you sleep, you won’t feel fresh.
-s Сұрамайынша, білмейсің. | Unless you ask, you won’t know.
+s Ұйықтамайынша, сергімейсің. | Until you sleep, you won’t feel fresh. | l=until you sleep/you don’t freshen up
+s Сұрамайынша, білмейсің. | Unless you ask, you won’t know. | l=unless you ask/you don’t know
 s Тамақ ішпей жұмысқа кеттім. | I left for work without eating. | l=food/not eating/to work/I left
 == tamaq-adeti | Тамақтану әдеті | food | -
 w сусын | drink | a drink; something against thirst
@@ -130,7 +130,7 @@ s Өміріне қауіп жоқ. | His life isn’t in danger.
 s Хирург сағат сегізде келеді. | The surgeon comes at eight.
 s Менің әпкем — хирург. | My older sister is a surgeon.
 == aqyl-kenes | Ақыл-кеңес | talk | -
-c kk-a2.should | Friendly advice: -сайшы, -сейші, why don’t you: Демалсайшы! Why don’t you rest! With сіз: демалсаңызшы. Stronger: -ған дұрыс.
+c kk-a2.should | Friendly advice: -сайшы, -сейші, why don’t you: Демалсайшы! Why don’t you rest! You will also hear демалсаңшы. With сіз: демалсаңызшы. Stronger: -ған дұрыс.
 w ақыл | mind, good advice | mind, sense; good advice: ақыл айту
 w салауатты | healthy | healthy, of a way of life: салауатты өмір салты
 w қалыптасу | to take shape | to take shape, to become a habit
@@ -181,9 +181,9 @@ q What does Asel advise? | to start with one rule; to run further; to give up
 q What is Apa’s rule? | open the window, breathe deeply, drink tea; eat no sugar; sleep until ten
 task densaulyq-kenes | A friend sleeps badly and is always tired. Show that you understand, give two pieces of advice, say what not to do, and wish him or her well.
 a show that you understand | түсінемін; түсініп; түсіндім; қиын; алаңдама; уайымдама; шаршап; шаршаған; шаршапсың; шаршадың; шаршағаныңды; қиналып; күйзеліс; ұйқысыздық
-a give advice | керек; жөн; дұрыс; демалсайшы; жатсайшы; көрсейші; жүрсейші; ішсейші; сөйлессейші; барсайшы; шықсайшы; ұйықтасайшы; жүгірсейші; сергісейші; тексерілсейші; кеңесім; пайдалы; демал; жат; ұйықта; жүр; серуенде; шынық
+a give advice | керек; жөн; дұрыс; демалсайшы; жатсайшы; көрсейші; жүрсейші; ішсейші; сөйлессейші; барсайшы; шықсайшы; ұйықтасайшы; жүгірсейші; сергісейші; тексерілсейші; кеңесім; пайдалы; демал; жат; ұйықта; жүр; серуенде; шынық; серуендесейші; демалсаңшы; жатсаңшы; барсаңшы; көрсеңші; жүрсеңші; ішсеңші; шықсаңшы; ұйықтасаңшы; тексерілсеңші; серуендесеңші
 a say what not to do | болмайды; қарама; ішпе; жеме; отырма; жатпа; алма; ойнама; қолданба; ұйықтама; шаршама; жұмыс істеме; пайдаланба; керек емес; тастау; қарамаған; ішпеген; жемеген; отырмаған
-a wish your friend well | болсын; тілеймін; жақсарады; жақсар; сау бол; аман бол; жақсы болады; жақсы ұйықта; тыныш ұйықта
+a wish your friend well | болсын; тілеймін; жақсарады; жақсар; сау бол; аман бол; жақсы болады; жақсы ұйықта; тыныш ұйықта; жақсарып
 m Сені түсінемін, ұйқысыздық — қиын нәрсе. Кешке далада серуендеген жөн, ерте жатсайшы. Жатар алдында телефонға қарама. Бәрі жақсы болады!
-f Демалсаңшы! | Демалсайшы! | To a friend: -сайшы, -сейші; to сіз: -саңызшы, -сеңізші.
+f Сіз демалсайшы! | Сіз демалсаңызшы! | -сайшы, -сейші is for a friend; with сіз say -саңызшы, -сеңізші.
 f Тамақ ішбей кетті. | Тамақ ішпей кетті. | After a hard sound -пай, -пей.

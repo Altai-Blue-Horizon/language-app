@@ -46,6 +46,8 @@ w үлгі | model | model, example, pattern
 s Бұл ноутбук кітаптай жұқа. | This laptop is as thin as a book. | w=Бұл ноутбук кітапдай жұқа.; Бұл ноутбук кітаптей жұқа.
 s Ноутбугім ескі, баяу жұмыс істейді. | My laptop is old, it works slowly.
 s Экраны қардай ақ болып қалды. | The screen has gone as white as snow.
+s Ол қазақшаны судай біледі. | She speaks Kazakh fluently. | l=she/Kazakh/like water/knows
+s Көйлегің аспандай көк екен. | Your dress is as blue as the sky.
 s Телефонның қуаты аз қалды. | The phone has little charge left.
 s Қуаты екі күнге жетеді. | The charge lasts two days.
 s Бір сағат жетеді. | An hour is enough.
@@ -186,8 +188,8 @@ q Who did Tom want to write to? | the shop; the post office; his neighbour
 q Where does the other buyer live? | in their street; in another city; in London
 task dukender-qaitaru | You bought a phone yesterday and it doesn’t work. In the shop, say when you bought it, say what’s wrong, and ask to exchange it or to get your money back.
 a say when you bought it | кеше
-a say what is wrong | ақау; ақауы; сынып; сынды; сынған; бұзылып; бұзылды; бұзылған; істемейді; істемей; қосылмайды; қосылмай
-a ask for an exchange or your money | ауыстырып; ауыстыра; ауыстыруға; ауыстырыңыз; ауыстырыңызшы; ауыстырғым; қайтарып; қайтара; қайтаруға; қайтарыңыз; қайтарыңызшы; қайтарғым
+a say what is wrong | ақау; ақауы; сынып; сынды; сынған; бұзылып; бұзылды; бұзылған; істемейді; істемей; қосылмайды; қосылмай; өшіп; өшеді; зарядталмайды; зарядталмай
+a ask for an exchange or your money | ауыстырып; ауыстыра; ауыстыруға; ауыстырыңыз; ауыстырыңызшы; ауыстырғым; ауыстырсам; ауыстырасыз; ауыстырайын; қайтарып; қайтара; қайтаруға; қайтарыңыз; қайтарыңызшы; қайтарғым; қайтарсам; қайтарасыз; басқа телефон
 m Сәлеметсіз бе! Мен кеше осы телефонды алдым, бірақ ол жұмыс істемейді. Түбіртегім бар. Ауыстырып беріңізші.
 f Бұл анау арзанырақ. | Бұл анадан арзанырақ. | The thing compared with takes -дан, -ден.
 f Мынау ең жақсырақ. | Мынау ең жақсы. | Ең stands with the plain word, without -рақ.

@@ -42,7 +42,7 @@
    "unit": "bilim",
    "wrong": "Бұл үй темірден жасады.",
    "right": "Бұл үй темірден жасалған.",
-   "reason": "When nobody is named, the verb takes -л after a vowel (жаса-л-ған), else -ыл, -іл."
+   "reason": "When nobody is named, the verb takes -л after a vowel (жаса-л-ған) and -ыл, -іл after a consonant (кес-іл-ген); if the stem has an л near its end, -н, -ын, -ін: байла-н-ған, ал-ын-ған."
   },
   {
    "unit": "bilim",
@@ -88,9 +88,9 @@
   },
   {
    "unit": "densaulyq-omir",
-   "wrong": "Демалсаңшы!",
-   "right": "Демалсайшы!",
-   "reason": "To a friend: -сайшы, -сейші; to сіз: -саңызшы, -сеңізші."
+   "wrong": "Сіз демалсайшы!",
+   "right": "Сіз демалсаңызшы!",
+   "reason": "-сайшы, -сейші is for a friend; with сіз say -саңызшы, -сеңізші."
   },
   {
    "unit": "densaulyq-omir",

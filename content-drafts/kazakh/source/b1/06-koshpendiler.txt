@@ -133,6 +133,8 @@ s «Қошқар мүйіз» — ең белгілі өрнек. | “Ram’s h
 s Қошқар бізге қарап тұр. | The ram is looking at us.
 s Ешкінің мүйізі үлкен. | The goat’s horns are big.
 s Мен шапанды апама тіктірдім. | I had my apa sew the chapan. | l=I/chapan/to my apa/I had sewn
+s Апам маған шапан тіктіріп берді. | My apa had a chapan made for me.
+s Біз жылы киініп, далаға шықтық. | We dressed warmly and went out.
 == qoloner | Қолөнер | work | -
 w қолөнер | handicraft | handicraft, from қол, hand, and өнер, art
 w ұста | smith | smith, craftsman: ағаш ұстасы, carpenter

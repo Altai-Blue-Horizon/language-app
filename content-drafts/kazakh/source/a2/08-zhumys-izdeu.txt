@@ -196,9 +196,9 @@ q Where is the job? | in a kindergarten; in a village; in a restaurant
 q Where are three of the children? | on top of the wardrobe; in the yard; at home
 task zhumys-suhbat | You’re at a short job interview in Kazakh. Introduce yourself, say what you do now, say what experience you have, and name one of your strong sides.
 a introduce yourself | есімім; атым; мен
-a say what you do now | қазір; жүрмін; істеймін; оқимын; мұғаліммін; студентпін; оқушымын; айналысамын
-a say what experience you have | тәжірибем; болдым; істедім; болғанмын; істегенмін; басқардым; ұйымдастырдым
-a name a strong side | күшті; сенімді; сенімдімін; еңбекқор; еңбекқормын; жауапты; жауаптымын; ынталы; ынталымын; мықты; мықтымын; қасиетім; үйренемін; мейірімді; мейірімдімін; ақылды; ақылдымын; жақсы
+a say what you do now | қазір; жүрмін; істеймін; оқимын; мұғаліммін; студентпін; оқушымын; айналысамын; аудармашымын; дәрігермін; мейірбикемін; инженермін; сатушымын; жүргізушімін; аспазбын; даяшымын; бағдарламашымын; құрылысшымын; жұмыссызбын; зейнеткермін
+a say what experience you have | тәжірибем; тәжірибе; болдым; істедім; болғанмын; істегенмін; басқардым; басқарғанмын; ұйымдастырдым; ұйымдастырғанмын
+a name a strong side | күшті; сенімді; сенімдімін; еңбекқор; еңбекқормын; жауапты; жауаптымын; ынталы; ынталымын; мықты; мықтымын; қасиетім; үйренемін; мейірімді; мейірімдімін; ақылды; ақылдымын; жақсы; адал; адалмын; батыл; батылмын
 m Сәлеметсіз бе! Менің есімім — Анна. Қазір мектепте жұмыс істеп жүрмін. Тәжірибем бар: бес жыл мұғалім болдым. Мен жауапты әрі еңбекқор адаммын.
 task zhumys-habar | Write a short message to your colleagues: greet them, say you’ll be late or can’t come, say why, and say when the meeting starts.
 a greet your colleagues | әріптестер; сәлеметсіздер ме; сәлеметсіз бе; сәлем; қайырлы таң; қайырлы күн

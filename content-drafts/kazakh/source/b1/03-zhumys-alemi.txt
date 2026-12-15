@@ -29,7 +29,7 @@ s Тәжірибем сіздің талаптарыңызға сәйкес. | M
 s Жоспарға сәйкес жұмыс мамырда басталады. | According to the plan the work starts in May.
 s Сіздермен қалай байланысуға болады? | How can I get in touch with you? (polite)
 s Менімен осы нөмір арқылы байланысыңыз. | Get in touch with me on this number. (polite)
-s Құрметпен, Анна Браун. | Yours sincerely, Anna Brown.
+s Құрметпен, Анна Браун. | Yours sincerely, Anna Brown. | l=yours sincerely/Anna/Brown
 s Хатты «құрметпен» деп бітіремін. | I end the letter with “yours sincerely”.
 s Сіздерде бос орын бар ма? | Do you have a vacancy? (polite)
 s Бос орын туралы хабарландыруды оқыдым. | I read the announcement of the vacancy.
@@ -180,10 +180,10 @@ q What should Tom have done? | checked it before sending; written it in English;
 q What does the company do? | It sells cat food.; It sells laptops.; It teaches Kazakh.
 q Who is invited to the interview? | Tom and the cat; Tom and Dana; only the cat
 task zhumys-hat | Write a short letter for a job you’d like. Say which post you’re writing about, say what education and experience you have, say why you want this job, and close the letter politely.
-a say which post it is about | бос орын; лауазым; лауазымға; лауазымы; лауазымына; хабарландыру; хабарландыруды; орынға; қызмет; қызметі; қызметіне; үміткермін; керек екенін; болғым келеді
+a say which post it is about | бос орын; лауазым; лауазымға; лауазымы; лауазымына; хабарландыру; хабарландыруды; орынға; қызмет; қызметі; қызметіне; үміткермін; керек екенін; болғым келеді; жұмысқа; жұмысы; керек деп
 a say what education and experience you have | тәжірибем; тәжірибе; білімім; білім; бітірдім; бітіргенмін; оқыдым; оқығанмын; оқимын; істедім; істегенмін; істеймін; болдым; жүрмін
-a say why you want the job | өйткені; себебі; сондықтан; сәйкес; қызықтырады; қызығамын; ұнайды; жақсы көремін; келеді
-a close the letter politely | құрметпен; рақмет
+a say why you want the job | өйткені; себебі; сондықтан; сәйкес; қызықтырады; қызығамын; ұнайды; жақсы көремін; келеді; қызықты; ұнатамын; қалаймын
+a close the letter politely | құрметпен; рақмет; күтемін
 m Құрметті директор! Мен мұғалім лауазымына үміткермін. Жоғары білімім бар, бес жыл мектепте жұмыс істедім. Бұл жұмысты қалаймын, себебі ол менің мамандығыма сәйкес. Жауабыңызды күтемін. Құрметпен, Анна Браун.
 f Ертерек келу керек болды еді. | Ертерек келу керек еді. | Should have is керек еді, nothing between.
 f Мен бұл жұмысқа қызықтырамын. | Бұл жұмыс мені қызықтырады. | Қызықтыру: the thing interests you; қызығу: you are interested in it.

@@ -173,7 +173,7 @@ q How many children were there at home? | seven; four; three
 q What did the student lose? | her notebook; her lamp; her hat
 q Who was the student? | Asan’s grandfather; Apa’s brother; her teacher
 task omirim-aityp | Tell a new friend about your life so far. Say where you were born, where you grew up or studied, and what work you have done or what you do now.
-a say where you were born | туған жерім; туған қалам; туған ауылым; дүниеге келдім; туғанмын; тудым; туылдым; туылғанмын
+a say where you were born | туған жерім; туған қалам; туған ауылым; дүниеге келдім; дүниеге келгенмін; туғанмын; тудым; туылдым; туылғанмын; туып
 a say where you grew up or studied | балалық шағым; балалық шағымда; өскенмін; өстім; оқыдым; оқығанмын; бітірдім; бітіргенмін; бітіріп; оқимын; оқып; түстім; курстамын
 a say what work you have done or do | істедім; істегенмін; істеймін; істеп; таптым; болдым; болғанмын; студентпін; зейнеткермін; оқушымын; аудармашымын; мұғаліммін; дәрігермін; мейірбикемін; инженермін; сатушымын; жүргізушімін; аспазбын; әншімін; суретшімін
 m Мен Лондонда туғанмын.{туу} Шағын қалада өскенмін.{өсу} Университетті бітіріп, аудармашы болдым. Қазір мектепте жұмыс істеймін.

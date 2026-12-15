@@ -189,7 +189,7 @@ q What does Dana do? | She teaches the dombyra.; She’s a doctor.; She’s a st
 q When does Apa want them to start? | tomorrow; today; next week
 task korshiler-tanysu | You’re Anna and you’ve just moved into a block of flats. Greet your neighbours, introduce yourself, apologise for the noise of the move, and invite them for tea.
 a greet them | сәлеметсіздер ме; сәлеметсіз бе; сәлем; қайырлы кеш; қайырлы таң; қайырлы күн
-a introduce yourself | есімім; атым; аннамын; көршіңізбін; көршілеріңізбін; көршіңіз; көршілеріңіз; танысайық
+a introduce yourself | мен анна; есімім; атым; аннамын; көршіңізбін; көршілеріңізбін; көршіңіз; көршілеріңіз; көршіңмін; көршімін; танысайық
 a apologise for the noise | кешіріңіздер; кешіріңіз; кешіріңдер; кешірім; ренжімеңіздер; ренжімеңіз
 a invite them for tea | шайға; шай
 m Сәлеметсіздер ме! Менің есімім — Анна. Мен жаңа көршіңізбін.{көрші} Шу үшін кешіріңіздер.{кешіру} Кешке шайға келіңіздер!

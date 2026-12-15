@@ -58,7 +58,7 @@ s Олар көшті, себебі жайылым аз болды. | They moved
 s Мен қазақша үйрендім, себебі әжем басқа тіл білмейтін. | I learned Kazakh because my grandmother knew no other language.
 s Көш таңертең жолға шықты. | The caravan set out in the morning.
 s Көштің алдында бір келін жүретін. | A young bride used to ride at the head of the caravan.
-s Көшудің негізгі себебі — жер. | The main reason for moving was land. | l=of moving/main/its reason/land
+s Көшудің негізгі себебі{себеп} — жер. | The main reason for moving was land. | l=of moving/main/its reason/land
 s Негізгі сұрақ — қашан көшеміз? | The main question is: when do we move?
 s Бұл өлкенің табиғаты тамаша. | Nature in this region is wonderful.
 s Ол туған{туған} өлкесін жиі еске алады. | He often thinks of the region where he was born.
@@ -81,7 +81,7 @@ w бейтаныс | unknown, stranger | unknown: бейтаныс адам, a s
 w қас | side | the place beside someone: менің қасымда, beside me
 w шамасы | probably | probably, it seems
 w ұқсау | to look like | to look like; with -ға: әкесіне ұқсайды
-s Бұл фото түсірілгенде, атам жиырма жаста еді. | When this photo was taken, my grandfather was twenty.
+s Бұл фото түсірілгенде, атам жиырма жаста еді. | When this photo was taken, my grandfather was twenty. | l=this/photo/when taken/my grandfather/twenty/at age/was
 s Ол кезде атам әлі үйленбеген еді. | At that time my grandfather hadn’t married yet. | l=that/at time/my grandfather/still/not got married/was
 s Біз келгенде, олар кетіп қалған еді. | When we came, they had already left. | w=Біз келгенде, олар кетіп қалады.; Біз келгенде, олар кетіп қалған едік. | l=we/when coming/they/leaving/stayed/was
 s Әжем ескі альбомын ашты. | My grandmother opened her old album.
@@ -198,9 +198,9 @@ q How did they find home? | They followed the camel.; A guide helped them.; They
 q What did the camel do afterwards? | It ate Apa’s hat.; It ran away.; It fell asleep.
 task tarih-otbasy | Tell the history of your family. Say where your grandparents or ancestors came from, say whether they moved and why, describe a memory or a photo, and say what your family has kept to this day.
 a say where they came from | атам; әжем; әкем; анам; ата-бабам; ата-бабаларым; ата-бабамыз; туған; туғандар; өскен; тұрған; келген; шыққан; әулетіміз
-a say whether they moved and why | көшкен; көшті; көшіп; көштік; көшпеген; көшпеді; қоныстанған; қоныстанды; тұрақтаған; тұрақтады; себебі; өйткені; сондықтан; болғандықтан
-a describe a memory or a photo | есімде; еске; фото; фотода; фотолар; сурет; суретте; суреттер; еді; альбом; альбомда; естелік; естелігім; айтатын
-a say what has been kept | сақтаймыз; сақтадық; сақталған; сақтап; сақтаған; дәстүр; дәстүріміз; дәстүрі; салт; салты; салтымыз; күнге дейін
+a say whether they moved and why | көшкен; көшті; көшіп; көштік; көшпеген; көшпеді; қоныстанған; қоныстанды; тұрақтаған; тұрақтады; себебі; өйткені; сондықтан; болғандықтан; келді; келіп; көшкен жоқ
+a describe a memory or a photo | есімде; еске; фото; фотода; фотолар; сурет; суретте; суреттер; еді; альбом; альбомда; естелік; естелігім; айтатын; альбомы; альбомын; суреті; суретін; фотосы; ескі сурет; ескі фото
+a say what has been kept | сақтаймыз; сақтадық; сақталған; сақтап; сақтаған; дәстүр; дәстүріміз; дәстүрі; салт; салты; салтымыз; күнге дейін; әлі; шежіре; шежіремізді; ұмытқан жоқпыз
 m Атам мен әжем Семейде туған.{туу} Олар Алматыға көшкен, себебі атам сол жерде жұмыс тапқан еді. Бізде бір ескі фото бар: атам жиырма жаста. Біз наурыз көже пісіру дәстүрін әлі сақтаймыз.
 f Мен келгенде, ол кетті еді. | Мен келгенде, ол кетіп қалған еді. | Had done is -ған еді or -ып еді, never -ды еді.
 f Жаңбыр жауды, себебі үйде қалдық. | Жаңбыр жауғандықтан, үйде қалдық. | Себебі opens the reason, not the result; -ғандықтан puts the reason first.

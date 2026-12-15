@@ -137,6 +137,8 @@ s Маған даланың кеңістігі ұнайды. | I like the open s
 s Ауылда кеңістік те, тыныштық та бар. | In the village there’s both space and quiet.
 s Бұл аудан балаларға қолайлы. | This district is suitable for children.
 s Сізге қай уақыт қолайлы? | What time suits you? (polite)
+s Ауыл қаладан тынышырақ. | The village is quieter than the city.
+s Қала ауылдан қымбатырақ. | The city is more expensive than the village.
 w сезіну | to feel | to feel: өзімді жақсы сезінемін
 s Өзіңізді қалай сезінесіз? | How do you feel? (polite)
 == zhelide-talqylau | Желідегі талқылау | talk | -
@@ -189,10 +191,10 @@ q Why can’t they go to the sea? | There’s no sea in Almaty.; It’s too cold
 q Who was reading the chat all along? | Apa; the teacher; Saken
 q What ends the argument? | Apa’s bauyrsaq; the weather; Dana’s map
 task pikir-qala-auyl | A friend says that life in a big city is better. Say what you think, give a reason for it, accept one point of your friend’s, and ask for his or her opinion.
-a say what you think | ойымша; меніңше; ойлаймын; есептеймін
-a give a reason | өйткені; себебі; сондықтан; мысалы; болғандықтан; тұрғандықтан
+a say what you think | ойымша; меніңше; ойлаймын; есептеймін; келіспеймін
+a give a reason | өйткені; себебі; сондықтан; мысалы; болғандықтан; тұрғандықтан; бір жағынан
 a accept a point of your friend’s | келісемін; дұрыс; рас; дегенмен; болғанымен; түсінемін; мойындаймын
-a ask for an opinion | пікірің; ойың; ойлайсың; пікіріңіз; ойыңыз; ойлайсыз; қалай; сеніңше; сіздіңше
+a ask for an opinion | пікірің; ойың; ойлайсың; пікіріңіз; ойыңыз; ойлайсыз; қалай; сеніңше; сіздіңше; не дейсің; не дейсіз; көзқарасың; көзқарасыңыз; келісесің; келісесіз
 m Менің ойымша, ауылда тұрған жақсы, өйткені ауасы таза. Дегенмен қалада жұмыс көп деген пікіріңмен келісемін. Ал сен қалай ойлайсың?
 f Мен бұл дұрыс ойлаймын. | Мен бұл дұрыс деп ойлаймын. | Between the opinion and ойлау stands деп.
 f Қымбат болғанымен, бірақ сапалы. | Қымбат болғанымен, сапалы. | -ғанымен already says although; бірақ is too much.

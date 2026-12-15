@@ -79,3 +79,8 @@ The first report of your share (`8-b1-r1-…md`) has been applied by script. Che
 Report must-fix points (learner taught something false, wrong or unnatural Kazakh, marked wrong for something right) and only the should-fix points that matter.
 Write every fix as `NN:LL → `new source line`` (the complete line, or only the `w=`, `g=` or `l=` part) with one code span per line number, and insertions as `after NN:LL add → …`, so they can be applied by script.
 Change no file except your report. End with a verdict: does an open point still block learning?
+
+## Final check
+
+Only the last changes and the whole as a product, not a full reading: the lines changed since commit `9be9809` in `source/a2` and `source/b1` (`git diff 9be9809 -- content-drafts/kazakh/source`), the ideas in `show.py`
+for those lines, the sample of A1 changes of the third round, the claims in `progress.md`, and whether `progress.md` is enough for a later chat to carry on.
