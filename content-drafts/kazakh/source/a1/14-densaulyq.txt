@@ -58,7 +58,7 @@ s Арқам ауырады. | My back hurts. | w=Арқам ауырамын.; 
 s Жөтелім жоқ, бірақ тамағым ауырады. | I don’t have a cough, but my throat hurts. | w=Жөтелім жоқ, бірақ тамағым ауырамын.; Жөтелім жоқ, бірақ тамақым ауырады. | l=my cough/there isn’t/but/my throat/hurts
 s Бұл жөтел тұмаудан. | This cough is from the flu. | w=Бұл жөтел тұмауға.; Бұл жөтел тұмаудын.
 s Дәріхана ашық, дәрі бар. | The pharmacy is open, there’s medicine.
-s Денсаулығы жақсы, ол сау. | His health is good, he’s well. | w=Денсаулықы жақсы, ол сау.; Денсаулығы жақсы, ол саумын.
+s Денсаулығы жақсы, ол сау. | His health is good, he’s well. | w=Денсаулықы жақсы, ол сау.; Денсаулығы жақсы, ол саумын. | l=his health/good/he/healthy
 == keregedi | Демалу керек | body | -
 c kk-a1.must | Need to and must is the verb in -у plus керек, and the person takes -ға, -ге: Маған демалу керек, I need to rest. Must not, not allowed is -уға, -уге болмайды: Ішуге болмайды.
 p bolmaidy | болмайды | you mustn’t, not allowed | Also simply no, that won’t do. The opposite, болады, means all right, you may.
@@ -73,7 +73,7 @@ w өмір | life | life
 w қалу | to stay | to stay, to remain
 s Маған демалу керек. | I need to rest. | w=Мен демалу керек.; Маған демаламын керек.
 s Саған ұйықтау керек. | You need to sleep. | w=Сен ұйықтау керексің.; Саған ұйықтайсың керек.
-s Сізге дәрі ішу керек. | You need to take medicine. (polite) | w=Сіз дәрі ішу керексіз бе.; Сізге дәрі ішесіз керек.
+s Сізге дәрі ішу керек. | You need to take medicine. (polite) | w=Сіз дәрі ішу керексіз бе.; Сізге дәрі ішесіз керек. | g=дәрі: дәрінің; дәріге
 s Күніне үш рет ішіңіз.{ішу} | Take it three times a day. (polite) | w=Күніне үш реттер ішіңіз.; Күніне үш рет ішсіз. | l=a day/three/time/drink
 s Тағы бір рет айтыңызшы. | Say it once more, please. (polite)
 s Бүгін үйде қалу керек. | Today you need to stay at home. | w=Бүгін үйде қаламын керек.; Бүгін үйге қалу керек.
@@ -145,7 +145,7 @@ q How many sweets a day does he eat? | ten; three; two
 q What does the doctor tell him to do? | drink more water; stay in bed; eat more honey
 task densaulyq-dariger | You don’t feel well and talk to a doctor. Say what hurts, say whether you have a temperature, and ask what you need to do or take.
 a say what hurts | ауырады
-a say if you have a temperature | қызу
+a say if you have a temperature | қызу; қызуым
 a ask what you need | керек; дәрі
 m Сәлеметсіз бе! Менің басым қатты ауырады. Қызу жоқ. Маған дәрі ішу керек пе?
 u алло | бар ма? | Answering the phone in Bayan-Ulgii: a literal borrowing of Mongolian байна уу. | docs/strategy.md (ABH team)

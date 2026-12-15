@@ -1,0 +1,189 @@
+# unit dukender | Сауда
+== kiim-olshem | Киім таңдау | things | -
+c kk-a2.compare | Than is -дан, -ден: Мынау анадан арзан, this one is cheaper than that. -рақ, -рек: somewhat more: арзанырақ, үлкенірек. Ең: the most.
+w етік | boots | boots
+w қолғап | gloves | gloves, mittens
+w шұлық | socks | socks
+w мынау | this one | this one here; мына is for before a word: мына етік
+w мата | cloth | cloth, material
+w жүн | wool | wool
+w сапа | quality | quality: сапасы жақсы, good quality; сапалы, of good quality
+w жеңілдік | discount | discount, from жеңіл, light
+w таңдау | to choose | to choose
+s Бұл етік анадан арзан. | These boots are cheaper than those. | w=Бұл етік анада арзан.; Бұл етік анаден арзан.
+s Қысқа етік керек. | I need boots for the winter.
+s Маған үлкенірек өлшем керек. | I need a bigger size. | w=Маған үлкенрақ өлшем керек.; Мені үлкенірек өлшем керек.
+s Ең арзан қолғап қанша тұрады? | How much are the cheapest gloves?
+s Далада суық, қолғабыңды ки! | It’s cold out, put on your gloves!
+s Жүн шұлық жылырақ. | Woollen socks are warmer.
+s Бір шұлығым қайда? | Where’s my other sock?
+s Мынау маған кішкентай. | This one is too small for me.
+s Қолғапты киіп көрейін. | Let me try on the gloves.
+s Бұл қандай мата? | What material is this?
+s Апам көйлекке әдемі мата алды. | My apa bought beautiful cloth for a dress.
+s Мынау жүн бе? | Is this wool?
+s Сапасы жақсы, бірақ қымбаттау. | The quality is good, but it’s rather expensive.
+s Сапа бағадан маңызды. | Quality matters more than price.
+s Бүгін жеңілдік бар ма? | Is there a discount today?
+s Он пайыз жеңілдік береміз. | We give a ten per cent discount.
+s Қай көйлекті таңдадың? | Which dress did you choose?
+s Түсін{түс} өзіңіз таңдаңыз. | Choose the colour yourself. (polite)
+w баға | price; mark | price; also a mark at school
+w пайыз | per cent | per cent
+s Бағасын айтыңызшы. | Tell me the price, please. (polite)
+s Елу пайыз дайын. | Fifty per cent is done.
+== tehnika | Телефон мен ноутбук | things | -
+c kk-a2.like | -дай, -дей, -тай, -тей: like, as … as: қардай ақ, white as snow; кітаптай, like a book.
+w ноутбук | laptop | laptop
+w қуат | power | power, energy; the charge of a phone
+w зарядтау | to charge | to charge a phone
+w құлаққап | headphones | headphones, from құлақ, ear, and қап, cover
+w жад | memory | memory: телефонның жады
+w салмақ | weight | weight
+w кепілдік | guarantee | guarantee, warranty
+w өшіру | to switch off | to switch off; to rub out
+w жұқа | thin | thin, of cloth, paper or bread
+w жұқа | thin | thin, of cloth, paper or bread
+w үлгі | model | model, example, pattern
+s Бұл ноутбук кітаптай жұқа. | This laptop is as thin as a book. | w=Бұл ноутбук кітапдай жұқа.; Бұл ноутбук кітаптей жұқа.
+s Ноутбугім ескі, баяу жұмыс істейді. | My laptop is old, it works slowly.
+s Экраны қардай ақ болып қалды. | The screen has gone as white as snow.
+s Телефонның қуаты аз қалды. | The phone has little charge left.
+s Қуаты екі күнге жетеді. | The charge lasts two days.
+s Бір сағат жетеді. | An hour is enough.
+s Телефонды зарядтау керек. | I need to charge my phone.
+s Мұнда зарядтауға бола ма? | Can I charge it here?
+s Құлаққаппен музыка тыңдаймын. | I listen to music with headphones.
+s Құлаққабым қайда қалды? | Where did I leave my headphones?
+s Жады қанша? | How much memory does it have?
+s Фотолар жадта сақталады. | The photos are kept in the memory.
+s Салмағы бір килодан аз. | It weighs less than a kilo.
+s Салмақ маған маңызды емес. | The weight doesn’t matter to me.
+s Кепілдік екі жылға беріледі. | There’s a two-year guarantee.
+s Кепілдігі бар ма? | Does it have a guarantee?
+s Телефонды өшіріңіз. | Switch off your phone. (polite)
+s Шамды өшіруді ұмытпа. | Don’t forget to switch off the light.
+s Бұл — ең жаңа үлгі. | This is the newest model.
+s Басқа үлгілерді көрсетіңізші. | Show me other models, please. (polite)
+s Бұл нан жұқа екен. | This bread is thin.
+w баяу | slowly | slow, slowly: баяу сөйлеңізші, please speak slowly
+w жету | to reach; to be enough | to reach, to arrive; to be enough: ақша жетеді, there’s enough money
+s Баяу сөйлеңізші, түсінбедім. | Speak slowly, please, I didn’t understand. (polite)
+== salystyru | Меніңше… | talk | -
+c kk-a2.compare | To weigh two things: Қайсысы жақсырақ? Which is better? Меніңше, мынау жақсырақ. Екеуі бірдей, both are the same.
+w сондай | such, so | such, like that; so: сондай әдемі!
+w мұндай | like this | like this, of this kind
+w пікір | opinion | opinion
+w айырмашылық | difference | difference
+w бірдей | the same | the same, equal
+w қайсы | which one | which one; mostly қайсысы, which of them
+w екеуі | both | the two of them, both
+w әлде | or | or, in a question: Шай ма, әлде су ма?
+p meninshe | меніңше | in my opinion | in my opinion; сеніңше in yours, сіздіңше, politely
+s Меніңше, қарасы жақсырақ. | In my opinion the black one is better. | w=Меніңше, қарасы жақсыдан.; Меніңше, қарасы жақсырек.
+s Меніңше, бұл дұрыс емес. | In my opinion that’s not right.
+s Сіздің пікіріңіз қандай? | What’s your opinion? (polite)
+s Менің пікірім басқа. | I have a different opinion.
+s Маған дәл сондай сөмке керек. | I need a bag exactly like that.
+s Бұл сондай дәмді! | This is so tasty!
+s Мен мұндай үлкен базар көрген емеспін. | I’ve never seen such a big market.
+s Мұндай киім жазға ыңғайлы. | Clothes like this are comfortable for summer.
+s Екеуінің айырмашылығы неде? | What’s the difference between the two?
+s Айырмашылық үлкен емес. | The difference isn’t big.
+s Екеуін де аламын. | I’ll take them both.
+s Екеуі бірдей тұрады. | Both cost the same.
+s Өлшемі бірдей, түсі басқа. | The size is the same, the colour is different.
+s Қайсысы сізге ұнайды? | Which one do you like? (polite)
+s Қызылы ма, әлде көгі ме? | The red one or the blue one?
+s Қазір барамыз ба, әлде ертең бе? | Are we going now or tomorrow?
+s Сенімен келісемін, мынау ыңғайлырақ. | I agree with you, this one is more comfortable.
+w дәл | exactly | exactly, precisely
+s Дәл осы үлгі маған ұнайды. | It’s exactly this model that I like.
+== qaitaru | Ауыстырып беріңізші | money | -
+w ақау | defect | defect, fault in a thing
+w сыну | to break | to break, of a hard thing: сынып қалды, it broke
+w түбіртек | receipt | receipt; in shops also чек
+w шағым | complaint | complaint
+w жөндеу | to repair | to repair
+w мәселе | problem, matter | problem, matter, question
+w себеп | reason | reason, cause
+w қарсы | against | against, opposite; with -ға: мен қарсы емеспін, I don’t mind
+w кінәлі | at fault | at fault, from кінә
+w сайын | every | stands after the word: күн сайын, every day; жыл сайын, every year
+s Кеше алған телефонда ақау бар. | The phone I bought yesterday has a defect.
+s Ақауы жоқ па, қараңызшы. | Please check that it has no defects. (polite)
+s Тәрелке жолда сынып қалды. | The plate broke on the way.
+s Телефонның экраны сынды. | The phone’s screen broke.
+s Абайла, шыны сынады! | Careful, the glass will break!
+s Түбіртегіңіз сақталды ма? | Have you kept your receipt? (polite)
+s Түбіртексіз ақша қайтармаймыз. | We don’t give money back without a receipt.
+s Менің шағымым бар. | I have a complaint.
+s Шағымды қайда жазамын? | Where do I write a complaint?
+s Етігімді жөндеп бере аласыз ба? | Can you repair my boots? (polite)
+s Ағам велосипедті өзі жөндеді. | My older brother repaired the bicycle himself.
+s Мәселе неде? | What’s the problem?
+s Бұл — үлкен мәселе емес. | It’s not a big problem.
+s Қайтарудың себебі қандай? | What’s the reason for the return?
+s Себебін түсінбеймін. | I don’t understand the reason.
+s Ауыстыруға қарсы емеспін. | I don’t mind an exchange.
+s Дүкен банкке қарсы тұр. | The shop is opposite the bank.
+s Сатушы кінәлі емес. | The shop assistant isn’t to blame.
+s Кім кінәлі? | Whose fault is it?
+s Мен бұл дүкенге күн сайын келемін. | I come to this shop every day.
+s Жыл сайын баға өседі. | Every year the prices go up.
+s Ақшамды қайтарып беріңізші. | Please give me my money back. (polite)
+w шыны | glass | glass
+s Шыны кесе сыйладық. | We gave a glass bowl as a present.
+== onlain | Интернеттен алу | money | -
+w тапсырыс | order | order: тапсырыс беру, to order
+w сайт | website | website
+w себет | basket | basket
+w тегін | free of charge | free of charge
+w пошта | post, mail | post, post office, mail
+w сәлемдеме | parcel | parcel, from сәлем, as it carried greetings
+w тауар | goods | goods, article
+w курьер | courier | courier
+w жеткізу | to deliver | to bring to its place, to deliver; to pass on words: сәлем жеткізу
+w растау | to confirm | to confirm
+s Кеше сайттан бір етікке тапсырыс бердім. | Yesterday I ordered some boots from a website.
+s Тапсырысыңыз дайын. | Your order is ready. (polite)
+s Бұл сайтта бәрі арзанырақ. | Everything is cheaper on this website.
+s Сайт бүгін жұмыс істемей тұр. | The website isn’t working today.
+s Тауарды себетке салыңыз. | Put the article in the basket. (polite)
+s Себетте не бар? | What’s in the basket?
+s Жеткізу тегін. | Delivery is free.
+s Анаңа сәлем жеткіз! | Say hello to your mother from me!
+s Мұражайға балалар тегін кіреді. | Children get into the museum free.
+s Сәлемдемені поштадан аламын. | I’ll collect the parcel from the post office.
+s Пошта сағат нешеде ашылады? | What time does the post office open?
+s Сәлемдеме ертең келеді. | The parcel is coming tomorrow.
+s Апама сәлемдеме жібердім. | I sent my apa a parcel.
+s Тауардың сапасы жақсы екен. | The goods turned out to be of good quality.
+s Бұл тауар қазір жоқ. | This article is not available at the moment.
+s Курьер есіктің алдында тұр. | The courier is at the door.
+s Курьерге мекенжайымды айттым. | I told the courier my address.
+s Тапсырысты растаңыз. | Confirm the order. (polite)
+s Мен келетін уақытты растадым. | I confirmed the time I’m coming.
+story eki-etik | Екі етік
+l Том | Асан, қара, интернеттен етік алдым! Елу пайыз жеңілдік! | Asan, look, I bought boots online! Fifty per cent off!
+l Асан | Керемет! Киіп көрдің бе? | Wonderful! Have you tried them on?
+l Том | Қазір киемін. Мынау — жақсы… Ал мынау… тар! | I’ll put them on now. This one’s fine… And this one… is tight!
+l Асан | Көрсетші. Том, екеуі де сол аяққа арналған!{арнау} | Show me. Tom, they’re both for the left foot!
+l Том | Не? Мүмкін емес! | What? Impossible!
+l Асан | Енді түсінемін, жеңілдік неге сондай үлкен болды. | Now I understand why the discount was so big.
+l Том | Дүкенге хат жазайық. «Құрметті дүкен, менде екі сол етік бар…» | Let’s write to the shop. “Dear shop, I have two left boots…”
+l Асан | Жауап келді: «Кешіріңіз! Бір адам екі оң етік алыпты. Ол да бізге хат жазды!» | An answer’s come: “We’re sorry! Somebody got two right boots. He’s written to us too!”
+l Том | Ол қай қалада тұрады екен? | I wonder which city he lives in?
+l Асан | Алматыда. Біздің көшеде! | In Almaty. In our street!
+g керемет | wonderful
+q What was wrong with Tom’s boots? | Both were for the left foot.; They were old.; They were too big.
+q How big was the discount? | fifty per cent; ten per cent; five per cent
+q What did Tom write to? | the shop; the post office; his neighbour
+q Where does the other buyer live? | in their street; in another city; in London
+task dukender-qaitaru | You bought a phone yesterday and it doesn’t work. In the shop, say when you bought it, say what’s wrong, and ask to exchange it or to get your money back.
+a say when you bought it | кеше
+a say what is wrong | ақау; ақауы; сынып; істемейді; қосылмайды
+a ask for an exchange or your money | ауыстырып; ауыстыра; ауыстыруға; қайтарып; қайтара; қайтаруға
+m Сәлеметсіз бе! Мен кеше осы телефонды алдым, бірақ ол жұмыс істемейді. Түбіртегім бар. Ауыстырып беріңізші.
+f Бұл арзанырақ анадан көп. | Бұл анадан арзанырақ. | The thing compared with comes first, with -дан, -ден.
+f Мынау ең жақсырақ. | Мынау ең жақсы. | Ең stands with the plain word, without -рақ.

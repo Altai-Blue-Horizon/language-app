@@ -244,6 +244,28 @@
     "after": [
      "locative"
     ]
+   },
+   "kk-a2.is-done": {
+    "name": "Is done, was made: -ыл, -ын",
+    "about": "-ыл, -іл, -л or -ын, -ін, -н on the verb leaves out who did it: жазу to write, жазылу to be written; жасалған made. Menus, signs and recipes are full of it.",
+    "after": [
+     "kk-a2.has-done"
+    ]
+   },
+   "kk-a2.like": {
+    "name": "Like, as … as: -дай",
+    "about": "-дай, -дей, -тай, -тей says like or as: таудай үлкен (as big as a mountain), қардай ақ (white as snow).",
+    "after": [
+     "kk-a2.compare"
+    ]
+   },
+   "kk-a2.plural-you": {
+    "name": "You, all of you: сендер, сіздер",
+    "about": "Сендер is several friends, сіздер several people you call сіз. The verb takes -сыңдар, -сіңдер or -сыздар, -сіздер: Сендер қайда барасыңдар? (Where are you all going?)",
+    "after": [
+     "copula",
+     "present-future"
+    ]
    }
   }
  }

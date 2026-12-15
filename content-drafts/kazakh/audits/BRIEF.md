@@ -35,3 +35,16 @@ Be concrete and complete. Do not list what is fine. Reply with the counts and th
 Another reviewer has read these units already (`3-a1-r1-…md`) and the writer has changed them and the build. Check that each must-fix was really fixed, then read
 everything again with fresh eyes. The dash is written right after the word before it (`Астана— қала.`) because a pack word can't hold a space: a known format gap,
 not a finding. Gap choices that are only misspelt are allowed. Also check that the units of your share cover their can-dos in `plan.md`.
+
+## Third round
+
+Two reviewers have read these units; the writer applied the second report (`4-a1-r2-…md`) and rewrote how the build makes gap choices, literal lines and ideas.
+So read with these questions only:
+
+1. Is each must-fix of the second report for your share really fixed?
+2. Every line of `show.py` for your share: is any GAP choice after the first right Kazakh that also says the English? Is any WRONG version right Kazakh saying the English? Is any literal line false?
+3. Are the lines that changed or are new (`git diff c3a70eb -- content-drafts/kazakh/source/a1`) right and natural Kazakh, and taught before they are used?
+4. Do the unit tasks accept what a learner of that unit would say? (`partsSaid` in `public/js/study/stop-rules.js`.)
+
+The English always stands beside the sentence in the gap game, so a choice that makes a sentence with another meaning is a should-fix, not a must-fix.
+Must-fix means: a learner would be taught something false, or be marked wrong for something right. Keep the report short.

@@ -1,0 +1,186 @@
+# unit as-uide | Асүйде
+== ne-kerek | Не керек? | food | -
+c kk-a2.in-order-to | What for: the verb in -у, then үшін: палау пісіру үшін, to cook pilaf; нан алу үшін, to buy bread.
+w ұн | flour | flour
+w пияз | onion | onion
+w тым | too | too, more than is good: тым ащы, too hot
+w қосу | to add; to switch on | to add; to switch on: шамды қос, switch on the light
+w тым | too | too, more than is good: тым ащы, too hot
+w қосу | to add; to switch on | to add; to switch on: шамды қос, switch on the light
+w бұрыш | pepper | pepper, the spice and the vegetable
+w қамыр | dough | dough
+w қаймақ | cream | sour cream, thick cream
+w қымыз | kumis | kumis, fermented mare’s milk, sour and fizzy; the summer drink of the steppe
+w дәм | taste | taste; дәмді, tasty, comes from it
+w жеткілікті | enough | enough
+w әкелу | to bring | to bring, from алып келу
+s Бауырсақ пісіру үшін ұн керек. | To make bauyrsaq you need flour. | w=Бауырсақ пісіру үшін ұнды керек.; Бауырсақ пісіру үшін ун керек.
+s Нан сатып алу үшін дүкенге бардым. | I went to the shop to buy bread.
+s Қазақша үйрену үшін Алматыға келдім. | I came to Almaty to learn Kazakh. | w=Қазақша үйрену үшін Алматыда келдім.; Қазақша үйрену үшін Алматыға келдің.
+s Үйде екі кило ұн бар. | There are two kilos of flour at home.
+s Палауға сәбіз бен пияз керек. | Pilaf needs carrots and onions.
+s Пияздан мен жиі жылаймын. | Onions often make me cry.
+s Бұрыш тым ащы. | The pepper is too hot.
+s Маған бұрыш беріңізші. | Pass me the pepper, please. (polite)
+s Қамыр дайын ба? | Is the dough ready?
+s Қамырға екі жұмыртқа керек. | The dough needs two eggs.
+s Нанды қаймақпен жеймін. | I eat bread with cream.
+s Қаймақ бар, бірақ сүт жоқ. | There’s cream, but there’s no milk.
+s Жазда біз қымыз ішеміз. | In summer we drink kumis.
+s Қымыздың дәмі қандай? | What does kumis taste like?
+s Дәмі жақсы, тұз жеткілікті. | It tastes good, there’s enough salt.
+s Бізге бір нан жеткілікті. | One loaf is enough for us.
+s Дүкеннен май әкелші! | Bring some butter from the shop, please!
+s Апам ауылдан ет әкелді. | My apa brought meat from the village.
+s Шай тым ыстық. | The tea is too hot.
+== palau-pisiremiz | Палау пісіреміз | food | -
+c kk-a2.and-then | In a recipe -ып, -іп joins the steps: Етті турап, қазанға саламыз. We cut the meat and put it in the pot.
+w алдымен | first of all | first of all, to begin with
+w турау | to chop | to chop, to cut into small pieces
+w қуыру | to fry | to fry
+w қайнату | to boil | to boil something; қайнау is to boil by itself
+w араластыру | to mix | to mix, to stir
+w құю | to pour | to pour
+w илеу | to knead | to knead
+w кесу | to cut | to cut
+w сосын | then | then, after that; short for содан соң
+s Алдымен қол жуамыз. | First of all we wash our hands.
+s Алдымен етті тура. | First chop the meat. | w=Алдымен етты тура.; Алдымен еттің тура.
+s Пиязды турап, майға салыңыз. | Chop the onion and put it in the oil. (polite) | w=Пиязды туріп, майға салыңыз.; Пиязды турап, майда салыңыз.
+s Етті пиязбен қуырамыз. | We fry the meat with the onion.
+s Картоп қуырып берейін бе? | Shall I fry you some potatoes?
+s Сүтті қайнату керек. | The milk has to be boiled.
+s Он минут қайнатыңыз. | Boil it for ten minutes. (polite)
+s Күрішті араластырма! | Don’t stir the rice!
+s Ұнды тұзбен араластырып, су қосамыз. | We mix the flour with salt and add water.
+s Қазанға су құйыңыз. | Pour water into the pot. (polite)
+s Кесеге шай құйып бер. | Pour the tea into the cup for me.
+s Апам қамыр илеп жатыр. | My apa is kneading dough.
+s Қамырды жақсы илеу керек. | The dough has to be kneaded well.
+s Нанды пышақпен кеспе. | Don’t cut the bread with a knife.
+s Қауынды{қауын} кесіп, дастарқанға қой.{қою} | Cut the melon and put it on the table.
+s Сосын тұз бен бұрыш қосыңыз. | Then add salt and pepper. (polite)
+s Сәбізді ұзын етіп тура.{турау} | Chop the carrots into long pieces.
+s Сосын бәрі дастарқанға отырды. | Then everyone sat down at the table.
+w қауын | melon | melon, long and sweet, grown in the south
+s Шымкенттің қауыны өте тәтті. | The melons of Shymkent are very sweet.
+== asui-zattary | Асүй заттары | home | -
+c kk-a2.helpers | -ып бер, do it for someone: ашып берші, open it for me. -ып көр, try it: жеп көр, try some.
+w таба | frying pan | frying pan
+w пеш | stove, oven | stove, oven
+w тоңазытқыш | fridge | fridge, from тоңазыту, to chill
+w шәйнек | teapot, kettle | teapot, kettle
+w қақпақ | lid | lid
+w сүлгі | towel | towel
+w ұстау | to hold | to hold, to keep hold of
+w қайнау | to boil | to boil: су қайнады, the water has boiled
+w абайлау | to be careful | to be careful: абайла! careful!
+s Мына сорпаны жеп көр. | Try this soup. | w=Мына сорпаны жеп көріп.; Мына сорпаға жеп көр.
+s Қақпақты ашып берші. | Open the lid for me, please.
+s Шәйнектің қақпағы қайда? | Where’s the lid of the teapot?
+s Табаға май салыңыз. | Put some oil in the pan. (polite)
+s Таба тым ыстық, ұстама! | The pan is too hot, don’t hold it!
+s Нан пеште пісіп жатыр. | The bread is baking in the oven.
+s Пешті қосып берші. | Switch on the oven for me, please.
+s Сүт тоңазытқышта тұр. | The milk is in the fridge.
+s Тоңазытқышта қаймақ қалды ма? | Is there any cream left in the fridge?
+s Шәйнек қайнады! | The kettle’s boiling!
+s Су қайнаса, күріш салыңыз. | When the water boils, put in the rice. (polite)
+s Таза сүлгі бар ма? | Is there a clean towel?
+s Сүлгіні терезенің жанына қой.{қою} | Put the towel by the window.
+s Кесені екі қолмен ұстаңыз. | Hold the bowl with both hands. (polite)
+s Абайлаңыз, шай ыстық! | Careful, the tea is hot! (polite)
+s Қоқысты терезеден тастама! | Don’t throw rubbish out of the window!
+s Абайла, тәрелкені тастама! | Careful, don’t drop the plate!
+w пісу | to cook, to ripen | to be cooked, to be ready; of fruit, to ripen. Пісіру is to cook something
+w тастау | to drop, to throw | to throw, to drop; to give something up
+s Алма пісті, жеп көріңіз! | The apples are ripe, try one! (polite)
+== qonaq-kutu | Қонақ күту | food | -
+c kk-a2.is-done | Was made: -ыл-, -ін- before the ending: жасалған, made; пісірілген, cooked. You’ll see it on menus; you don’t have to say it yet.
+w қонақжай | hospitable | hospitable, from қонақ, guest, and жай, place
+w құрмет | respect | respect, honour
+w көрсету | to show | to show
+w жасау | to make | to make
+w бешбармақ | beshbarmaq | boiled meat on wide pasta, with onion; “five fingers”, as it was eaten by hand
+w құрт | dried curd | small hard salty balls of dried curd
+w тою | to be full | to have eaten enough: тойдым, I’m full
+w сыйлау | to respect; to give | to respect; to give as a present
+w әдет | habit, custom | habit, custom: әдетте, usually
+s Қазақтар — қонақжай халық. | The Kazakhs are a hospitable people.
+s Бұл үй өте қонақжай екен! | What a hospitable home this is!
+s Қонаққа құрмет көрсетеміз. | We show respect to the guest. | w=Қонақты құрмет көрсетеміз.; Қонаққа құрмет көрсетеді біз.
+s Төр — құрметті қонақтың орны. | The place of honour is the seat of the respected guest.
+s Бұл — үлкен құрмет. | It’s a great honour.
+s Маған рецептіңізді көрсетіңізші. | Show me your recipe, please. (polite)
+s Құрт сүттен жасалады. | Qurt is made from milk.
+s Бұл кілем қолмен жасалған. | This carpet was made by hand.
+s Әжем құрт жасап жатыр. | My grandmother is making qurt.
+s Бешбармақ қамыр мен еттен жасалады. | Beshbarmaq is made of dough and meat.
+s Қонаққа бешбармақ пісірдік. | We cooked beshbarmaq for the guests.
+s Рақмет, тойдым! | Thank you, I’m full!
+s Балалар тойды{тою} ма? | Have the children had enough to eat?
+s Үлкендерді сыйлау — жақсы әдет. | Respecting your elders is a good custom.
+s Апам маған шапан сыйлады. | My apa gave me a chapan.
+s Менің әдетім — ерте тұру. | Getting up early is a habit of mine.
+w рецепт | recipe | recipe
+s Жаңа рецепт бойынша пісірдім. | I cooked it by a new recipe.
+w бойынша | according to | according to, by; stands after the word: жоспар бойынша, according to plan
+s Жоспар бойынша қонақтар кешке келеді. | According to plan the guests are coming in the evening.
+== bata | Бата | people | -
+w бата | blessing | a blessing given by an elder, after a meal or before a journey, with open palms
+w алақан | palm | palm of the hand
+w жаю | to spread | to spread out, to open: дастарқан жаю, to lay the table; алақан жаю, to open the palms
+w әумин | amen | amen; said by all at the end of a бата, passing the hands over the face
+w ырым | folk belief | a custom or belief about good and bad luck
+w табалдырық | threshold | threshold
+w басу | to press, to step on | to press; to step on something
+w төңкеру | to turn over | to turn upside down
+w үлкендер | elders | the older people, the elders
+w тыныштық | silence, peace | silence; peace, from тыныш, quiet
+s Атам бата берді. | My grandfather gave his blessing.
+s Жолға шығу алдында бата аламыз. | Before a journey we receive a blessing.
+s Бата берген кезде алақан жаямыз. | When a blessing is given we open our palms.
+s Алақаныңды көрсетші. | Show me your palm.
+s Анам дастарқан жайып жатыр. | My mother is laying the table.
+s Дастарқанды осы бөлмеге жайыңыз. | Lay the table in this room. (polite)
+s Бәрі «Әумин» деп айтты. | Everyone said “Amen”.
+s Әумин! Ас болсын! | Amen! Enjoy your meal!
+s Қазақтарда ырым көп. | The Kazakhs have many folk beliefs.
+s Бұл — ескі ырым. | This is an old belief.
+s Табалдырықты баспа! | Don’t step on the threshold!
+s Табалдырықта тұрмаңыз, кіріңіз. | Don’t stand on the threshold, come in. (polite)
+s Нанды төңкеруге болмайды. | You mustn’t turn bread upside down.
+s Кесесін төңкерсе, ол тойған.{тою} | If he turns his bowl over, he’s had enough.
+s Мына батырманы бас.{басу} | Press this button.
+s Үлкендер алдымен отырады. | The elders sit down first.
+s Үлкендерге орын беріңіз. | Give up your seat to the elders. (polite)
+s Үйде тыныштық болсын! | May there be peace in the home!
+s Тыныштық керек, нәресте ұйықтап жатыр. | We need quiet, the baby is sleeping.
+w деу | to say | to say; деп stands after the words said: «Әумин» деп айтты
+w батырма | button | button, the kind you press
+s Қызыл батырма қайда? | Where’s the red button?
+s «Келемін» деді. | “I’ll come,” she said.
+story tomnyn-palauy | Томның палауы
+l Том | Бүгін мен палау пісіремін! Рецептті Апа берді. | Today I’m cooking pilaf! Apa gave me the recipe.
+l Әсел | Жақсы! Мен көмектесейін бе? | Great! Shall I help?
+l Том | Жоқ, өзім. Алдымен етті қуырамын, сосын пияз бен сәбіз қосамын. | No, I’ll do it myself. First I fry the meat, then I add onion and carrots.
+l Әсел | Қақпақты жабуды ұмытпа! | Don’t forget to put the lid on!
+l Том | Дайын! Дәмін көріңіздер! | It’s ready! Have a taste!
+l Апа | Мм… Қызықты дәм. Том, сен бұған не қостың? | Mm… An interesting taste. Tom, what did you put in it?
+l Том | Бір қасық тұз… ақ қорапта тұрған. | A spoon of salt… it was in the white box.
+l Апа | Балам, ақ қорапта қант бар! | My child, there’s sugar in the white box!
+l Әсел | Тәтті палау! Біз мұны ешқашан жеген емеспіз. | Sweet pilaf! We’ve never eaten that before.
+l Апа | Ұялма, Том. Бір кесе шай құйып берші. Қантсыз! | Don’t be embarrassed, Tom. Pour me a cup of tea. Without sugar!
+g ұялу | to be embarrassed
+q Who gave Tom the recipe? | Apa; Asel; a shop
+q What did Tom put in by mistake? | sugar; flour; pepper
+q Where was it? | in the white box; in the fridge; in the teapot
+q What does Apa ask for? | tea without sugar; more pilaf; salt
+task asui-rezept | A friend wants to cook a dish you know. Say what it’s called or what is needed, give two or three steps, and invite him or her to taste it.
+a say what is needed | керек; жеткілікті
+a give the steps | алдымен; сосын; содан кейін; қуырыңыз; қайнатыңыз; араластырыңыз; қосыңыз; салыңыз
+a invite to taste | дәмін; жеп көр; жеп көріңіз; ас болсын
+m Палау пісіру үшін ет, күріш, сәбіз керек. Алдымен етті пиязбен қуырыңыз. Сосын күріш пен су қосыңыз. Дәмін көріңіз, ас болсын!
+f Нан алу үшінге бардым. | Нан алу үшін бардым. | Үшін takes no ending; the verb before it stays in -у.
+f Етті турап, қазанға салып. | Етті турап, қазанға саламыз. | Only the last verb closes the sentence, with its full ending.
+u қаймақ | өрөм | In Mongolia clotted cream from boiled milk is өрөм in Mongolian; Kazakhs in Bayan-Ulgii know the word. | to check

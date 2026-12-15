@@ -72,7 +72,7 @@ w билет | ticket | ticket; пойыз билеті, a train ticket. As an o
 w отыру | to sit; to get on | to sit; with a bus or taxi, to get on: автобусқа отырамын
 w жүру | to go, to run | to go, to move; of a bus or train, to run: Автобус жүреді. In questions -ды, -ді often drops: жүре ме? бара ма?
 s Мен жұмысқа автобуспен барамын. | I go to work by bus. | w=Мен жұмысқа автобусмен барамын.; Мен жұмыста автобуспен барамын.
-s Біз пойызбен барамыз. | We’re going by train. | w=Біз пойызпен барамыз.; Біз пойызбен барамын.
+s Біз пойызбен барамыз. | We’re going by train. | w=Біз пойызпен барамыз.; Біз пойызбен барамын. | g=пойызбен: пойыздың; пойызды
 s Немен барамыз: таксимен бе, автобуспен бе? | How shall we go: by taxi or by bus? | w=Немен барамыз: таксипен бе, автобусмен бе?; Немен барамын: таксимен ба, автобуспен ба?
 s Такси қымбат, автобус арзан. | A taxi is expensive, a bus is cheap.
 s Астанаға ұшақпен барамын. | I’m going to Astana by plane. | w=Астанада ұшақпен барамын.; Астанаға ұшақмен барамын. | l=to Astana/by plane/I go

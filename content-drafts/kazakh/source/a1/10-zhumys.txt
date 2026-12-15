@@ -88,7 +88,7 @@ s Мен сөздерді тез ұмытамын. | I forget words quickly. | w
 s Кітапты ашпаңыз, тыңдаңыз. | Don’t open the book, listen. (polite) | w=Кітапты ашмаңыз, тыңдаңыз.; Кітапты ашпаңыз, тыңдайсың.
 s Мұғалім сұрақты ақырын қайталайды. | The teacher repeats the question slowly. | w=Мұғалім сұрақты ақырын қайталаймын.; Мұғалім сұрақды ақырын қайталайды.
 s Дұрыс жауап қандай? | What’s the right answer?
-s Сыныпта ақырын сөйлейміз. | We speak quietly in the classroom.
+s Сыныпта ақырын сөйлейміз. | We speak quietly in the classroom. | l=at class/quietly/we speak
 == zhuze-alamyn | Жүзе аламын | free | -
 c ability | Can is the verb in -а, -е, -й plus алу with its ending: жүзе аламын I can swim, жүзе алмаймын I can’t. Оқу gives оқи: оқи аламын. It is mainly about being able.
 w жүзу | to swim | to swim
@@ -138,7 +138,7 @@ q What does Tom give Anna? | a pen; an exercise book; a horse
 q What are the two meanings of ат? | name and horse; friend and dog; pen and board
 q What can’t Tom do? | ride on his own name; read the board; speak English
 task zhumys-sabaq | In a language class you meet your teacher. Say what your job is or what you study, say one thing you can do, and ask the teacher to speak slowly.
-a say what you do | мамандығым; жұмыс істеймін; оқимын; жатырмын; үйренемін; студентпін; оқушымын; мұғаліммін; дәрігермін; инженермін; аспазбын; жүргізушімін
+a say what you do | мамандығым; жұмыс істеймін; оқимын; жатырмын; үйренемін; студентпін; оқушымын; мұғаліммін; дәрігермін; инженермін; аспазбын; жүргізушімін; сатушымын; әншімін; мейірбикемін; бастықпын
 a say something you can do | аламын
 a ask to speak slowly | ақырын; баяу
 m Менің мамандығым — инженер. Мен қазақша оқи аламын, бірақ аз түсінемін. Ақырын сөйлеңізші.

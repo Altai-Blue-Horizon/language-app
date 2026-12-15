@@ -143,8 +143,8 @@ q What does Apa see in the sky? | a little cloud; an eagle; the moon
 q What do they see beside the river? | horses; camels; a yurt
 q Why is Anna glad of Apa’s advice? | It starts to rain.; It snows.; She meets a friend.
 task aua-raiy-aityp | A friend in Kazakhstan asks about your country. Say what the weather is like today, what the winter or summer is like, and which season you like.
-a say what the weather is like today | бүгін
+a say what the weather is like today | бүгін; қазір; ауа райы; жауып тұр; соғып тұр
 a say what a season is like | қыста; жазда; көктемде; күзде; қыс; жаз
-a say which season you like | ұнайды
+a say which season you like | ұнайды; сүйікті
 m Бүгін бізде ауа райы жақсы, жылы. Қыста жиі жаңбыр жауады, қар аз. Маған жаз ұнайды.
 f Жазда біз тауда барамыз. | Жазда біз тауға барамыз. | Going somewhere takes -ға, -ге.

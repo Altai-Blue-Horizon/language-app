@@ -31,7 +31,7 @@ s Күресте күш керек. | In wrestling you need strength.
 s Менің күшім жоқ, шаршап отырмын. | I’ve got no strength, I’m tired. | w=Мен күшім жоқ, шаршап отырмын.; Менің күшім жоқ, шаршап отырсың.
 s Стадионда екі команда бар. | There are two teams at the stadium.
 s Доп менде, ойнаймыз! | I’ve got the ball, we’re going to play!
-s Күресте Асан жеңеді, шахматта — Әсел. | In wrestling Asan wins, in chess Asel. | w=Күресте Асан жеңемін, шахматта Әсел.; Күрестен Асан жеңеді, шахматда Әсел.
+s Күресте Асан жеңеді, шахматта — Әсел. | In wrestling Asan wins, in chess Asel. | w=Күресте Асан жеңемін, шахматта Әсел.; Күрестен Асан жеңеді, шахматда Әсел. | g=Күресте: Күреста; Күрестің
 s Жаттығу күш береді. | Exercise gives you strength. | w=Жаттығу күш беремін.; Жаттығу күш береды.
 == kinoga | Кино мен театр | free | ё э
 w кино | cinema; film | cinema; also film
@@ -155,9 +155,9 @@ q Why don’t they play football? | Anna can’t play.; It’s too late.; The st
 q What is the film about? | Kazakh wrestling; football; cooking pilaf
 q What does Asan want to do first? | eat; sleep; play football
 task bos-uaqyt-shaqyru | Invite a friend to do something at the weekend. Say what you like doing, ask if he or she wants to come, and say when.
-a say what you like or do | ұнайды; ойнаймын; қызығамын; серуендеймін
-a ask if he or she wants to come | келе ме; келеді ме; қосыласың ба; барғың; келесің бе
-a say when | сенбіде; жексенбіде; ертең; кешке; сағат
+a say what you like or do | ұнайды; ойнаймын; қызығамын; серуендеймін; саламын; көремін; оқимын; тыңдаймын; аулаймын; жүземін; билеймін; ойнағым; барғым; көргім; сүйікті
+a ask if he or she wants to come | келе ме; келеді ме; қосыласың ба; барғың; келесің бе; барасың ба; ойнайсың ба; кеттік
+a say when | сенбіде; жексенбіде; ертең; бүгін; кешке; сағат
 m Маған кино ұнайды. Сенбіде киноға барғың келе ме? Фильм сағат жетіде басталады.
 f Мен барғым келемін. | Менің барғым келеді. | The wish comes: келеді never changes; the ending -ғым shows whose wish it is.
 f Сен музыканы қызығасың ба? | Сен музыкаға қызығасың ба? | The thing you are interested in takes -ға, -ге.

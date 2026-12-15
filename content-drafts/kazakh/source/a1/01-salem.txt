@@ -21,9 +21,9 @@ s Мен емес, сен. | Not me, you. | w=Емес мен, сен. | g=ме�
 s Ата, нан! | Grandfather, some bread! | w=Ата, нән!; Ата, наан! | g=нан: нань; наан
 s Мама емес, ата. | Not mum, grandfather. | w=Емес мама, ата.
 s Мама, алма! | Mum, an apple! | w=Мама, әлма! | g=алма: алмаа; алмма
-s Асан, нан ал! | Asan, take some bread! | w=Асан, нән ал! | g=нан: нанға; нань
-s Әсел, алма ал! | Asel, take an apple! | g=алма: алмаға; алмаа
-s Сен ет ал, Асан. | You take some meat, Asan. | w=Сен эт ал, Асан. | g=ет: етке; эт
+s Асан, нан ал! | Asan, take some bread! | w=Асан, нән ал! | g=нан: нанға; нань | l=Asan/bread/take
+s Әсел, алма ал! | Asel, take an apple! | g=алма: алмаға; алмаа | l=Asel/apple/take
+s Сен ет ал, Асан. | You take some meat, Asan. | w=Сен эт ал, Асан. | g=ет: етке; эт | l=you/meat/take/Asan
 s Нан емес, ет. | Not bread, meat. | w=Емес нан, ет. | g=ет: эт; етт
 s Ет емес, алма. | Not meat, an apple. | w=Емес ет, алма.
 == qala | Қала | places | қ р
@@ -42,7 +42,7 @@ s Рақмет, Асан! | Thank you, Asan!
 s Астана — қала. | Astana is a city.
 s Арал — астана ма? | Is Aral the capital? | w=Ма Арал — астана?; Арал — астана ме?
 s Арал — қала, астана емес. | Aral is a town, not the capital. | w=Арал — қала, емес астана.; Арал — кала, астана емес.
-s Қар ақ. | Snow is white.
+s Қар ақ. | Snow is white. | g=ақ: ак; ақтың
 s Ақ қар, қара тас. | White snow, a black stone.
 s Қант ақ. | Sugar is white.
 s Нан ақ емес, қара. | The bread isn’t white, it’s black.
@@ -124,9 +124,9 @@ s Сен Асансың ба? | Are you Asan? | w=Сен Асансіз ба?; �
 s Бір қыз, екі бала. | One girl, two children.
 s Қызыл алма тәтті. | The red apple is sweet.
 s Қызыл балық, ақ терезе. | A red fish, a white window.
-s Балық ал, Әсел, балық тәтті. | Take some fish, Asel, the fish is tasty.
+s Балық ал, Әсел, балық тәтті. | Take some fish, Asel, the fish is tasty. | l=fish/take/Asel/fish/sweet
 s Сен қазақсың ба? | Are you Kazakh? | w=Сен қазақмын ба?; Сен қазақсың ма?
-s Қазақ тілі — тәтті тіл. | Kazakh is a sweet language.
+s Қазақ тілі — тәтті тіл. | Kazakh is a sweet language. | g=тіл: тил; тілге
 s Атың кім, бала? | What’s your name, child?
 s Мен Сәкенмін, атыңыз кім? | I’m Saken, what’s your name? (polite)
 s Әсел — қазақ, бірақ Анна қазақ емес. | Asel is Kazakh, but Anna isn’t.

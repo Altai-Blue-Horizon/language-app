@@ -18,11 +18,11 @@ s Қанша нан керек? | How much bread do we need? | g=Қанша: І�
 s Бұл қанша тұрады? | How much is this? | w=Бұл қанша тұрамын?; Бұл қайда қанша тұр ма?
 s Алма қанша тұрады? | How much are the apples?
 s Жүз теңге. | A hundred tenge. | g=теңге: теңгені; теңгенің
-s Алма жүз теңге тұрады. | The apples cost a hundred tenge. | l=apple/hundred/tenge/costs
+s Алма жүз теңге тұрады. | The apples cost a hundred tenge. | l=apple/hundred/tenge/costs | g=теңге: теңгенің; теңгені
 s Қарбыз бес жүз теңге. | The watermelon is five hundred tenge.
 s Бұл арзан. | This is cheap.
 s Бұл арзан ба? | Is this cheap? | w=Бұл арзан ма?; Бұл арзан па?
-s Жоқ, бұл өте қымбат. | No, this is very expensive.
+s Жоқ, бұл өте қымбат. | No, this is very expensive. | g=қымбат: кымбат; қымбаттың
 s Базарда жеміс арзан. | Fruit is cheap at the market.
 s Қанша теңге? | How many tenge?
 s Базарда не бар? | What is there at the market?
@@ -102,7 +102,7 @@ w біреу | one of them; someone | one (of them): Біреуі қанша? Al
 w тек | only | only
 s Бәрі қанша тұрады? | How much is it all together? | l=all of it/how much/costs
 s Бәрі екі мың теңге. | That’s two thousand tenge all together. | l=all of it/two/thousand/tenge
-s Қымбат емес пе? | Isn’t that expensive? | w=Қымбат емес бе?; Емес қымбат па?
+s Қымбат емес пе? | Isn’t that expensive? | w=Қымбат емес бе?; Емес қымбат па? | g=Қымбат: Кымбат; Қымбаттың
 s Қымбат емес, өте арзан! | It’s not expensive, it’s very cheap!
 s Жарайды, аламын. | All right, I’ll take it. | w=Жарайды, аласың.; Жарайды, алемін.
 s Жарайды, екі кило беріңізші. | All right, two kilos, please. (polite)
@@ -117,7 +117,7 @@ s Қарбыз өте ауыр! | The watermelon is very heavy!
 s Маған көмектесесің бе? | Will you help me? | w=Мен көмектесесің бе?; Маған көмектесесің ба?
 s Бұл сөмке қанша тұрады? | How much is this bag?
 s Жеңіл сөмке жақсы. | A light bag is a good thing.
-s Жеңіл сөмке бар ма? Біреуі бар. | Is there a light bag? There is one.
+s Жеңіл сөмке бар ма? Біреуі бар. | Is there a light bag? There is one. | l=light/bag/there is/(question)/one of them/there is
 s Жарайды, бәрі сізге! | All right, it’s all for you! (polite) | l=all right/all of it/to you
 story bazarda | Қарбыз
 l Анна | Сәлеметсіз бе, апа! Мына қарбыз қанша тұрады? | Hello, apa! How much is this watermelon here?
@@ -137,10 +137,10 @@ q Which watermelon do they buy? | the big one; the small one; none
 q How much does it cost? | eight hundred tenge; five hundred tenge; a thousand tenge
 q What does Apa give Anna for nothing? | an apple; a watermelon; a bag
 task bazar-satyp-alu | You’re at the market. Ask how much the apples are, say that’s expensive, then buy two kilos politely and ask what it all costs.
-a ask the price | қанша тұрады
-a say it’s expensive | қымбат
+a ask the price | қанша тұрады; алма қанша; қанша теңге
+a say it’s expensive | қымбат; арзан емес
 a ask for two kilos | екі кило
-a ask for the total | бәрі қанша
+a ask for the total | бәрі
 m Сәлеметсіз бе! Алма қанша тұрады? Өте қымбат! Жарайды, екі кило беріңізші. Бәрі қанша тұрады?
 u базар | зақы | Mongolian зах, market. | Turkic Studies Journal (ENU), borrowed words in the oral speech of Mongolian Kazakhs
 u дүкен | қоршо | Mongolian хоршоо, shop, cooperative. | Turkic Studies Journal (ENU), as above

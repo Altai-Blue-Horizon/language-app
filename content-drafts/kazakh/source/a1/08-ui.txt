@@ -114,7 +114,7 @@ s Мен пәтер жалға аламын. | I’m going to rent a flat. | w=�
 s Бұл пәтер бір айға қанша тұрады? | How much is this flat for a month?
 s Бір айда отыз күн бар. | There are thirty days in a month.
 s Бұл пәтерді жалға бересіз бе? | Do you rent this flat out? (polite) | w=Бұл пәтерді жалға бересіз ба?; Бұл пәтерті жалға бересіз бе?
-s Қонаққа — төр, балаға — кәмпит. | The place of honour for the guest, sweets for the child. | g=төр: төрді; төрдің
+s Қонаққа — төр, балаға — кәмпит. | The place of honour for the guest, sweets for the child. | g=төр: төрдің; төрге
 story zhana-pater | Жаңа пәтер
 l Гүлнар | Есік ашық, кіріңіз! Бұл — пәтер. | The door is open, come in! This is the flat. (polite)
 l Анна | Сәлеметсіз бе! Неше бөлме бар? | Hello! How many rooms are there?
@@ -133,8 +133,8 @@ q What can you see from the balcony? | the mountain; the market; the station
 q What is under the sofa? | a cat; the key; a pair of shoes
 task ui-sipattau | Describe your home to a Kazakh friend. Say how many rooms there are, say what one of them is like, and say where one thing is.
 a say how many rooms | бір бөлме; екі бөлме; үш бөлме; төрт бөлме; бес бөлме; бөлме бар; бөлмем бар
-a say what it is like | кең; кішкентай; үлкен; жылы; таза; тыныш; әдемі; жаңа; ескі
-a say where something is | үстінде; астында; жанында; ішінде; алдында; артында; арасында; бөлмеде; асүйде; жақта; үстелде; шкафта
+a say what it is like | кең; кішкентай; үлкен; жылы; суық; таза; тыныш; әдемі; жақсы; жаңа; ескі
+a say where something is | үстінде; астында; жанында; ішінде; алдында; артында; арасында; бөлмеде; асүйде; жақта; үстелде; шкафта; төсекте; диванда; балконда
 m Менің пәтерімде үш бөлме бар. Асүй кең, таза. Теледидар шкафтың жанында.
 u жалға беру | майлау | To rent out, in Bayan-Ulgii; in the standard майлау means to grease. | Bulletin of Karaganda University, Philology 3(115)/2024
 u шкаф | чүге | Mongolian шүүгээ. | Turkic Studies Journal (ENU), borrowed words in the oral speech of Mongolian Kazakhs

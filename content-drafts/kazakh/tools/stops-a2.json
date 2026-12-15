@@ -1,0 +1,26 @@
+{
+"omirim": {
+"story": "apanyn-omiri",
+"tasks": [
+"omirim-aityp"
+]
+},
+"korshiler": {
+"story": "shu",
+"tasks": [
+"korshiler-tanysu"
+]
+},
+"as-uide": {
+"story": "tomnyn-palauy",
+"tasks": [
+"asui-rezept"
+]
+},
+"dukender": {
+"story": "eki-etik",
+"tasks": [
+"dukender-qaitaru"
+]
+}
+}

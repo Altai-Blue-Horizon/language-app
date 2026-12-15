@@ -1,0 +1,54 @@
+{
+ "about": "Word types, and typical mistakes with a short reason (strategy, Feedback that explains): no pack field yet.",
+ "types": {},
+ "mistakes": [
+  {
+   "unit": "omirim",
+   "wrong": "Мен Таразда туған.",
+   "right": "Мен Таразда туғанмын.",
+   "reason": "In the life story the person ending stays: -мын, -сың, -быз."
+  },
+  {
+   "unit": "omirim",
+   "wrong": "Мектепті бітірдім, көшіп.",
+   "right": "Мектепті бітіріп, көштім.",
+   "reason": "The first action takes -ып, the last one the full ending."
+  },
+  {
+   "unit": "korshiler",
+   "wrong": "Мені ашуланба!",
+   "right": "Маған ашуланба!",
+   "reason": "With ашулану the person takes -ға, -ге."
+  },
+  {
+   "unit": "korshiler",
+   "wrong": "Сендер қайда барасың?",
+   "right": "Сендер қайда барасыңдар?",
+   "reason": "Several friends: the verb takes -сыңдар, -сіңдер."
+  },
+  {
+   "unit": "as-uide",
+   "wrong": "Нан алу үшінге бардым.",
+   "right": "Нан алу үшін бардым.",
+   "reason": "Үшін takes no ending; the verb before it stays in -у."
+  },
+  {
+   "unit": "as-uide",
+   "wrong": "Етті турап, қазанға салып.",
+   "right": "Етті турап, қазанға саламыз.",
+   "reason": "Only the last verb closes the sentence, with its full ending."
+  },
+  {
+   "unit": "dukender",
+   "wrong": "Бұл арзанырақ анадан көп.",
+   "right": "Бұл анадан арзанырақ.",
+   "reason": "The thing compared with comes first, with -дан, -ден."
+  },
+  {
+   "unit": "dukender",
+   "wrong": "Мынау ең жақсырақ.",
+   "right": "Мынау ең жақсы.",
+   "reason": "Ең stands with the plain word, without -рақ."
+  }
+ ]
+}

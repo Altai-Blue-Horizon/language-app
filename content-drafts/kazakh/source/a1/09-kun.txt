@@ -138,7 +138,7 @@ q Why does Asan suddenly hurry? | Anna is coming.; He is late for work.; The foo
 task kun-aityp-beru | Tell a friend about your usual day. Say when you wake up, what you do in the morning, and what you do in the evening.
 a say when you wake or get up | оянамын; тұрамын
 a say what you do in the morning | таңертең; таңғы ас; таңғы асты; таңғы астан; жуынамын; киінемін
-a say what you do in the evening | кешке; кешкі ас; кешкі асты; кешкі астан; жұмыстан кейін
+a say what you do in the evening | кешке; кешкі ас; кешкі асты; кешкі астан; жұмыстан кейін; түнде; ұйықтаймын
 m Әдетте мен сағат жетіде оянамын. Таңертең жуынамын, шай ішемін. Кешке кітап оқимын, музыка тыңдаймын.
 f Мен кітап оқу жатырмын. | Мен кітап оқып жатырмын. | Before жатыр the verb ends in -ып, -іп or -п, not -у.
 f Мен ешқашан ет жеймін. | Мен ешқашан ет жемеймін. | With ешқашан the verb is negative too.

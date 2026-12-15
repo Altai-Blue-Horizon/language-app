@@ -14,7 +14,7 @@ s Бойың қанша? | How tall are you? | w=Бойым қанша ма?; Б
 s Ол қандай адам? | What is he like?
 s Асанның бойы ұзын. | Asan is tall. | w=Асан бойы ұзын.; Асанның бой ұзын.
 s Менің бойым ұзын емес. | I’m not tall. | w=Мен бойым ұзын емес.; Менің бойың ұзын емес мін.
-s Анасының бойы қысқа. | Her mother is short.
+s Анасының бойы қысқа. | Her mother is short. | l=of his or her mother/its height/short
 s Әселдің шашы ұзын, қара. | Asel’s hair is long and black. | w=Әселнің шашы ұзын, қара.; Әселдің шаш ұзын, қара.
 s Сенің шашың қысқа ма, ұзын ба? | Is your hair short or long? | w=Сенің шашың қысқа ба, ұзын ма?; Сенің шашым қысқа ма, ұзын ба?
 s Аннаның көзі көк. | Anna’s eyes are blue. | w=Анна көзі көк.; Аннаның көз көк.
@@ -118,9 +118,9 @@ s Сұр мысық айнаға қарап отыр. | The grey cat is looking 
 s Ақшыл түс саған жарасады. | Light colours suit you.
 s Ақшыл көк көйлек бар ма? | Do you have a light blue dress?
 s Бір түймесі жоқ. | One of its buttons is missing.
-s Бұл күртенің түймелері үлкен. | This jacket’s buttons are big. | w=Бұл күрте түймелері үлкен.; Бұл күртенің түймелары үлкен.
+s Бұл күртенің түймелері үлкен. | This jacket’s buttons are big. | w=Бұл күртенің түймелер үлкен.; Бұл күртенің түймелары үлкен.
 s Бұл — саған сыйлық. | This is a present for you.
-s Анама сыйлық аламын. | I’ll buy my mother a present. | w=Анамға сыйлық аламын.; Анамды сыйлық аламын.
+s Анама сыйлық аламын. | I’ll buy my mother a present. | w=Анамға сыйлық аламын.; Анамды сыйлық аламын. | g=сыйлық: сыйлықтың; сыйлык
 s Бұл диван ыңғайлы. | This sofa is comfortable.
 s Ыңғайлы аяқ киім бар ма? | Do you have any comfortable shoes?
 s Қалың сұр пальто маған жарасады. | The thick grey coat suits me. | w=Қалың сұр пальто мен жарасамын.; Қалың сұр пальто маған жарасаді.
@@ -144,7 +144,7 @@ q What does Asan want to buy? | a jacket; a hat; shoes
 q Which colour doesn’t suit him? | grey; blue; red
 q What is wrong with the blue jacket? | A button is missing.; It’s too small.; It’s expensive.
 task adam-sipattau | Describe a friend or someone in your family. Say who it is, describe the hair, eyes or height, and say what he or she is like.
-a say who it is | бұл; менің
+a say who it is | бұл; менің; досым; досымның; анам; анамның; әкем; әкемнің; әжем; әжемнің; атам; атамның; апам; апамның; ағам; ағамның; әпкем; әпкемнің; інім; інімнің; қарындасым; қарындасымның
 a describe how he or she looks | шашы; көзі; бойы
 a say what he or she is like | мінезі; көңілді; ақылды; мейірімді; еңбекқор; ұялшақ; жалқау; мықты; қызықты
 m Бұл — менің досым Дана. Оның{ол} шашы ұзын, көзі қоңыр. Дана өте көңілді, ақылды.

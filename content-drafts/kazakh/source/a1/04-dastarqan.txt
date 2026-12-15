@@ -47,7 +47,7 @@ s Мәзірде палау, сорпа, пицца бар. | On the menu there�
 s Мен палау аламын. | I’ll have the pilaf. | w=Мен палау аласың.; Мен палау алемін.
 s Сіз не аласыз? | What will you have? (polite) | w=Сіз не аласың?; Сіз не алесіз?
 s Маған сорпа беріңізші. | Soup for me, please. (polite) | w=Мен сорпа беріңізші.; Маған сорпа бересіз бе ші. | g=сорпа: сорпаға; сорпаның
-s Бір салат, екі шай беріңізші. | One salad and two teas, please. (polite) | w=Бір салат, екі шайлар беріңізші.; Бір салат, екі шай берсіз.
+s Бір салат, екі шай беріңізші. | One salad and two teas, please. (polite) | w=Бір салат, екі шайлар беріңізші.; Бір салат, екі шай берсіз. | g=салат: салатқа; салаттың
 s Асан, нан берші. | Asan, pass the bread, please. | w=Асан, нан берсің.; Асан, нан беріңізші ме.
 s Анна пицца жейді, Асан палау жейді. | Anna will have pizza, Asan will have pilaf.
 s Салат ащы емес пе? | Isn’t the salad spicy? | w=Салат ащы емес бе?; Салат емес ащы ма? | g=Салат: Салатты; Салаттың
@@ -68,7 +68,7 @@ w бос | empty; free | empty; also free, not taken: Бұл орын бос п�
 s Маған қасық беріңізші. | A spoon for me, please. (polite) | w=Мені қасық беріңізші.; Маған касық беріңізші. | g=қасық: қасыққа; қасықтың
 s Саған шанышқы керек пе? | Do you need a fork? | w=Сен шанышқы керек пе?; Саған шанышқы керексің бе?
 s Оған{ол} қасық та, шанышқы да керек. | He needs both a spoon and a fork. | w=Ол қасық та, шанышқы да керек.; Оған қасық да, шанышқы та керек.
-s Сізге не керек? | What do you need? (polite) | w=Сіз не керексіз?; Сізға не керек?
+s Сізге не керек? | What do you need? (polite) | w=Сіз не керексіз?; Сізға не керек? | g=керек: керекке; кэрек
 s Маған пышақ керек. | I need a knife. | w=Мен пышақ керек.; Маған пышақ керекпін.
 s Әжеме шай беремін. | I’ll give my grandmother some tea. | w=Әжемге шай беремін.; Әжеме шай бересің.
 s Асанға тәрелке берші. | Give Asan a plate, please. | w=Асанге тәрелке берші.; Асан тәрелке берші ма. | g=тәрелке: тәрелкеге; тәрелкенің
@@ -132,8 +132,8 @@ q How many spoons does Asan want? | two; one; none
 task asqana-tapsyrys | You’re in a small canteen. Greet the waiter politely, ask for the menu, order one thing to eat and one to drink, and say you like the food.
 a greet politely | сәлеметсіз бе; қайырлы кеш; қайырлы таң
 a ask for the menu | мәзір; мәзірді
-a order something to eat and drink | беріңізші; беріңіз; аламын; жеймін; ішемін
-a say you like the food | ұнайды; дәмді
+a order something to eat and drink | беріңізші; беріңіз; өтінемін; аламын; жеймін; ішемін; сорпа керек; палау керек; пицца керек; салат керек; шай керек; су керек
+a say you like the food | ұнайды; дәмді; тәтті; тамақ жақсы; тамақ өте жақсы
 m Сәлеметсіз бе! Мәзір беріңізші. Маған бір сорпа, бір шай беріңізші. Рақмет, тамақ өте дәмді!
 u асхана | ғонзы | Mongolian гуанз, a small eating place. | Turkic Studies Journal (ENU), borrowed words in the oral speech of Mongolian Kazakhs
 u шанышқы | сере | Mongolian сэрээ, fork. | Turkic Studies Journal (ENU), as above

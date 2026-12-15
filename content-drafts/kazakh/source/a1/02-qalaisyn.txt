@@ -25,7 +25,7 @@ s Қой ақ, мысық қара. | The sheep is white, the cat is black.
 s Қара мысық, ақ қой. | A black cat, a white sheep.
 s Нан керек. | I need bread. | g=керек: керекке; кэрек
 s Он алма керек, рақмет. | I need ten apples, thank you. | g=керек: керекке; кэрек
-s Қазір керек емес. | I don’t need it now.
+s Қазір керек емес. | I don’t need it now. | g=керек: керекке; кэрек
 s Бір орын керек. | I need one seat.
 s Орын аз. | There’s little room.
 == qaidan | Қайдансың? | people | ж д
@@ -108,7 +108,7 @@ s Апа, шай ішесіз бе? Иә, рақмет. | Apa, will you have som
 s Апа кәмпит жемейді. | Apa doesn’t eat sweets.
 s Мен кітап оқимын. | I read books. | w=Мен кітап оқиды.; Мен кітап оқымын.
 s Сен не оқисың? | What do you read? | w=Сен не оқимын?; Сен не оқисің?
-s Асан кітап оқиды ма? | Does Asan read books? | l=Асан/book/reads/(question) | w=Асан кітап оқиды ме?; Асан ма кітап оқиды?
+s Асан кітап оқиды ма? | Does Asan read books? | l=Асан/book/reads/(question) | w=Асан кітап оқиды ме?; Асан ма кітап оқиды? | g=кітап: кітаптың; кітапқа
 s Жаңа мектеп, жаңа кітап. | A new school, a new book.
 s Мектеп жақсы, бірақ кітап аз. | The school is good, but there are few books. | g=Мектеп: Мектепті; Мектептің
 s Қазақ тілі қиын ба? | Is Kazakh difficult? | w=Қазақ тілі қиын ма?; Қазақ тілі ма қиын?

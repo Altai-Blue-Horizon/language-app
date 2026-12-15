@@ -129,7 +129,7 @@ q When do they decide to meet? | on Saturday at ten; on Friday evening; on Thurs
 q What does Anna say about Asan? | He gets up late.; He works too little.; He has no watch.
 task uaqyt-kezdesu | Arrange to meet a friend. Ask if he or she is free tomorrow, suggest a time, and say where.
 a ask about tomorrow | ертең
-a suggest a time | сағат
+a suggest a time | сағат; таңертең; түсте; кешке
 a say where | базарда; асханада; үйде; үйімде; мектепте; дүкенде; саябақта; кітапханада; вокзалда; қалада; мейрамханада
 a suggest meeting | кездесеміз; кездесейік; кездесу
 m Сәлем! Ертең бос уақытың бар ма? Сағат алтыда асханада кездесеміз бе?

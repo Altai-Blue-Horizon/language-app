@@ -186,14 +186,14 @@ q What can Anna do now? | speak Kazakh; ride a camel; train an eagle
 q What does she do tomorrow? | go back to Almaty; go to the festival; write to Tom
 task sapar-ashyq-hat | Write a postcard to a Kazakh friend from a trip. Greet him or her, say where you are or went, say one thing you did, and say how it was or how you feel.
 a greet | сәлем; қымбатты; сәлеметсіз бе
-a say where you are or went | өлгийдемін; алматыдамын; астанадамын; қазақстандамын; моңғолиядамын; тауда; ауылда; бардым; бардық; келдім; келдік
-a say one thing you did | көрдім; көрдік; бардық; бардым; жедім; іштім; қондық; тойладық; міндім; сатып алдым
-a say how it was or how you feel | болды; ұнады; бақыттымын; сағындым
+a say where you are or went | қазір; өлгийдемін; өлгийдеміз; алматыдамын; астанадамын; қазақстандамын; моңғолиядамын; ауылдамын; тауда; ауылда; бардым; бардық; келдім; келдік; болдым; болдық
+a say one thing you did | көрдім; көрдік; бардық; бардым; жедім; жедік; іштім; іштік; қондым; қондық; тойладым; тойладық; міндім; міндік; қатыстым; қатыстық; жүздім; жүздік; ойнадым; ойнадық; сатып алдым; сатып алдық
+a say how it was or how you feel | болды; ұнады; ұнаттым; бақыттымын; сағындым; шаршадым
 m Сәлем, Асан! Мен қазір Өлгийдемін. Кеше біз тауға бардық, бүркітті көрдік. Сапар қызықты болды! Сені сағындым.
-task sapar-anketa | You fill in a form at a hotel. Write your full name, your date of birth and your address.
-a write your full name | аты-жөні
-a write your date of birth | туған күні
-a write your address | мекенжайы
+task sapar-anketa | You fill in a form at a hotel. Write each heading in Kazakh and your answer after it: your full name, your date of birth and your address.
+a write your full name | аты-жөні; аты-жөнім; менің атым
+a write your date of birth | туған күні; туған күнім
+a write your address | мекенжайы; мекенжайым
 m Аты-жөні: Анна Браун. Туған{туу} күні: бесінші мамыр. Мекенжайы: Алматы, Гүл көшесі, он екі.
 f Кеше базарға барамын. | Кеше базарға бардым. | With кеше the verb is in the past: -дым, -дің.
 f Біз келдіміз. | Біз келдік. | In the past we ends in -қ or -к, not -мыз.

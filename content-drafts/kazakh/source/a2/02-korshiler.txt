@@ -1,0 +1,190 @@
+# unit korshiler | Достар мен көршілер
+== zhana-korshiler | Жаңа көршілер | people | -
+c kk-a2.plural-you | Several friends are сендер, several people you are polite to сіздер. The verb gets longer too: барасыңдар, барасыздар.
+w сендер | you (friends) | you, several friends
+w сіздер | you (several) | you, several people, politely
+w танысу | to get to know | to meet someone for the first time; with -мен: көршімен таныстым
+w есім | name | name, a little more formal than ат: Есіміңіз кім?
+w аула | courtyard | courtyard, the yard between blocks of flats
+w лифт | lift | lift, elevator
+w баспалдақ | stairs | stairs, step
+w кіреберіс | entrance | entrance, the door and stairs of a block: екінші кіреберіс
+w қатар | row; side by side | row, line; side by side
+p tanysqanyma | танысқаныма қуаныштымын | pleased to meet you | said after the names: Мен Аннамын. Танысқаныма қуаныштымын!
+s Сендер қай қабатта тұрасыңдар? | Which floor do you live on? | w=Сендер қай қабатта тұрасың?; Сендер қай қабатта тұрамыз?
+s Сендер студентсіңдер ме? | Are you students?
+s Сіздер қашан көштіңіздер? | When did you move in? (polite) | w=Сіздер қашан көштіңіз сен?; Сіздер қашан көштік?
+s Сіздер біздің жаңа көршілеріміз бе? | Are you our new neighbours? (polite)
+s Кеше жаңа көршімен таныстым. | Yesterday I met the new neighbour. | w=Кеше жаңа көршіні таныстым.; Кеше жаңа көршімен таныстың.
+s Танысайық, менің есімім — Анна. | Let’s get to know each other, my name is Anna.
+s Танысқаныма қуаныштымын! | Pleased to meet you!
+s Есіміңіз әдемі екен. | What a beautiful name you have! (polite)
+s Менің есімім — Дана, танысқаныма қуаныштымын. | My name is Dana, pleased to meet you.
+s Балалар аулада ойнап жүр. | The children are playing in the courtyard.
+s Аулада үлкен ағаш бар. | There’s a big tree in the courtyard.
+s Лифт жұмыс істемейді. | The lift isn’t working.
+s Лифтпен тоғызыншы қабатқа шығыңыз. | Take the lift to the ninth floor. (polite)
+s Баспалдақпен жүру пайдалы. | Taking the stairs is good for you.
+s Мысық баспалдақта отыр. | The cat is sitting on the stairs.
+s Біз екінші кіреберісте тұрамыз. | We live at the second entrance.
+s Кіреберістің кілті кімде? | Who has the key to the entrance?
+s Екі үй қатар тұр. | The two houses stand side by side.
+s Біз мектепте қатар отырдық. | We sat side by side at school.
+w екен | it turns out | added when you notice or have just learned something: Әдемі екен! How beautiful!
+s Ол да дәрігер екен. | It turns out he’s a doctor too.
+== rahmet-keshirim | Рақмет пен кешірім | talk | -
+c possessive | Our, your, their: -ымыз, -іміз our; -ларың, -лерің yours, all of you; олардың -лары, -лері their: үйіміз, балаларың, олардың балалары.
+w алғыс | thanks | thanks, gratitude: алғыс айту, to thank
+w кешіру | to forgive | to forgive; кешіріңіз, excuse me, comes from it
+w кешірім | pardon | pardon: кешірім сұраймын, I apologise
+w ренжу | to be hurt | to be hurt or upset with someone: ренжіме, don’t be upset
+w кінә | fault | fault: менің кінәм, it’s my fault
+w шу | noise | noise
+w мазалау | to disturb | to disturb, to bother
+w қайтару | to give back | to give back, to return something
+w уайымдау | to worry | to worry
+p oqasy-zhoq | оқасы жоқ | it’s nothing | answer to thanks or to an apology: never mind, you’re welcome
+s Көмегіңізге көп алғыс айтамын. | Thank you very much for your help. (polite)
+s Көршімізге алғыс хат жаздық. | We wrote our neighbour a thank-you note.
+s Мені кешір, ұмытып кеттім. | Forgive me, I forgot.
+s Мен оны кешірдім. | I forgave him. | w=Мен оған кешірдім.; Мен оны кешірдің.
+s Шу үшін кешірім сұраймыз. | We apologise for the noise.
+s Балаларымыз кешірім сұрады. | Our children apologised.
+s Ренжіме, мен әдейі емес! | Don’t be upset, I didn’t mean to!
+s Сен маған ренжідің бе? | Are you upset with me? | w=Сен мені ренжідің бе?; Сен маған ренжідім бе?
+s Бұл менің кінәм емес. | It isn’t my fault.
+s Кінә бізде, кешіріңіз. | The fault is ours, I’m sorry.
+s Түнде шу көп болды. | There was a lot of noise at night.
+s Сізді мазаласам, кешіріңіз. | Forgive me if I’m disturbing you. (polite)
+s Атаңды мазалама, ол ұйықтап жатыр. | Don’t disturb your grandfather, he’s sleeping.
+s Кітабыңды ертең қайтарамын. | I’ll give your book back tomorrow. | w=Кітабыңды ертең қайтамын.; Кітапыңды ертең қайтарамын.
+s Көршілеріміз кілтті қайтарды. | Our neighbours returned the key.
+s Уайымдама, бәрі жақсы болады. | Don’t worry, everything will be fine.
+s Анам біз үшін уайымдайды. | My mother worries about us.
+s Рақмет! — Оқасы жоқ. | Thank you! — You’re welcome.
+s Оқасы жоқ, уайымдамаңыз. | It’s nothing, don’t worry. (polite)
+w әдейі | on purpose | on purpose, specially: әдейі келдім, I came specially
+s Біз сіздерге әдейі келдік. | We came specially to see you. (polite)
+== quttyqtaimyz | Құттықтаймыз! | feelings | -
+c kk-a2.may-it | Wishes end in -сын, -сін: Бақытты болсын! May he be happy! Жолың болсын! May your road be good! To you it is бол, болыңыз.
+w құттықтау | to congratulate | to congratulate; with -мен, -пен for the reason: мерекемен құттықтаймын
+w бақыт | happiness | happiness; бақытты, happy, comes from it
+w сәттілік | good luck | good luck, success
+w тілеу | to wish | to wish someone something: бақыт тілеймін
+w нәресте | newborn baby | newborn baby
+w құрметті | dear, respected | dear, respected; opens a letter or a speech
+w арнау | to dedicate | to dedicate, to make specially for someone
+w шын | true, real | true, real; truth
+w көпшілік | many people | the public, many people, from көп
+s Сізді мерекемен құттықтаймын! | I congratulate you on the holiday! (polite) | w=Сізге мерекемен құттықтаймын!; Сізді мерекемен құттықтайсың!
+s Біз Асанды туған{туу} күнімен құттықтадық. | We wished Asan a happy birthday.
+s Бақытты болыңыздар!{болу} | Be happy! (several people, polite)
+s Үйлеріңде бақыт болсын! | May there be happiness in your home!
+s Сенің бақытың не? | What makes you happy?
+s Жаңа жолда сәттілік! | Good luck on your new road!
+s Жаңа жұмысыңа сәттілік тілеймін. | I wish you luck in your new job.
+s Саған денсаулық тілейміз. | We wish you good health. | w=Сені денсаулық тілейміз.; Саған денсаулық тілейсің.
+s Нәрестенің есімі кім? | What’s the baby’s name?
+s Нәресте ұзақ ұйықтады. | The baby slept for a long time.
+s Құрметті достар, қош келдіңіздер! | Dear friends, welcome! (polite)
+s Сәлеметсіздер ме, құрметті қонақтар! | Hello, dear guests! (polite)
+s Қош келдіңіздер, кіріңіздер! | Welcome, come in! (several people, polite)
+s Сәлеметсіздер ме! Бұл орын бос па? | Hello! Is this seat free? (to several people, polite)
+s Құрметті апа, рақмет сізге! | Dear apa, thank you! (polite)
+s Бұл өлеңді анама арнаймын. | I dedicate this poem to my mother.
+s Концерт мұғалімдерге арналған.{арнау} | The concert is for the teachers.
+s Бұл шын ба? | Is this true?
+s Ол — менің шын досым. | He’s my true friend.
+s Көпшілік бұл өлеңді біледі. | Most people know this poem.
+s Аулада көпшілік отыр. | There are a lot of people sitting in the courtyard.
+p salemetsizder | сәлеметсіздер ме | hello (to several people, polite) | to several people; сәлеметсіз бе is for one
+p qosh-keldiniz | қош келдіңіздер | welcome | to several guests; to one guest қош келдіңіз, to a friend қош келдің
+== koniil-kui | Көңіл күй | feelings | -
+w көңіл | mood, heart | mood, heart, feelings: көңіл күй, mood
+w күй | state; kui | state, condition; also a piece of music for the dombyra
+w ашулану | to get angry | to get angry; with -ға: маған ашуланба
+w қуаныш | joy | joy, from қуану, to be glad
+w зерігу | to be bored | to be bored
+w таңғалу | to be surprised | to be surprised; with -ға: бұған таңғалдым
+w жылау | to cry | to cry
+w жалғыз | alone, only | alone; only: жалғыз бала, an only child
+w сену | to believe | to believe, to trust; with -ға: саған сенемін
+w ғой | you know, after all | shows the other person knows it too: Айттым ғой! I told you!
+s Көңіл күйің қалай? | How’s your mood?
+s Бүгін көңіл күйім жақсы. | I’m in a good mood today.
+s Домбырамен күй тартады. | He plays a kui on the dombyra.
+s Маған ашуланба! | Don’t be angry with me! | w=Мені ашуланба!; Маған ашуланма!
+s Әкем кеше қатты ашуланды. | My father got very angry yesterday.
+s Бұл — біз үшін үлкен қуаныш. | It’s a great joy for us.
+s Қуаныштан билеп кетті. | She began to dance for joy.
+s Балалар үйде зерікті. | The children got bored at home.
+s Мұнда ешкім зерікпейді. | Nobody gets bored here.
+s Сен де таңғалдың ба? | Were you surprised too?
+s Бұл сөзге бәрі таңғалды. | Everyone was surprised at these words.
+s Нәресте неге жылап жатыр? | Why is the baby crying?
+s Жылама, бәрі жақсы. | Don’t cry, everything’s fine.
+s Ол үйде жалғыз қалды. | He stayed at home alone.
+s Сәкен — жалғыз бала. | Saken is an only child.
+s Мен саған сенемін. | I believe you. | w=Мен сені сенемін.; Мен саған сенесің.
+s Өз күшіңе сен!{сену} | Believe in your own strength!
+s Бұл оңай ғой! | But this is easy!
+s Сен оны танисың ғой. | You know him, don’t you?
+w мұнда | here | here, to this place
+w ешкім | nobody | nobody; the verb is in the negative too: ешкім келмеді, nobody came
+s Ешкім білмейді. | Nobody knows.
+s Мұнда кел! | Come here!
+== shaiga-keliniz | Шайға келіңіздер | free | -
+c kk-a2.lets | Let’s: барайық, кетейік, after a vowel ойнайық. Let me: көмектесейін. Negative: бармайық.
+w ұсыну | to offer, to suggest | to offer, to suggest
+w уәде | promise | promise: уәде беру, to promise
+w асығу | to hurry | to hurry; асықпа, take your time
+w кешігу | to be late | to be late: кешіктім, I’m late
+w рұқсат | permission | permission: рұқсат па? may I?
+w бастау | to begin | to begin something; басталу is to begin by itself: Сабақ басталды
+w сәл | a little | a little, a bit: сәл күте тұр, wait a moment
+w әңгіме | talk, story | talk, conversation; a story
+w қыдыру | to stroll, to visit | to go for a walk or a visit, for pleasure
+s Паркке барайық! | Let’s go to the park! | w=Паркке барамыз!; Паркте барайық!
+s Бүгін үйде қалайық.{қалу} | Let’s stay at home today.
+s Асықпайық, уақыт бар. | Let’s not hurry, there’s time.
+s Мен сізге көмектесейін. | Let me help you. (polite) | w=Мен сізді көмектесейін.; Мен сізге көмектесейік.
+s Шай ұсына аласыз ба? | Could you offer us some tea? (polite)
+s Ол жақсы идея ұсынды. | She suggested a good idea.
+s Мен саған уәде беремін. | I promise you.
+s Уәдеңді ұмытпа! | Don’t forget your promise!
+s Асығыңыз, автобус келді! | Hurry up, the bus is here! (polite)
+s Асанның досы сабаққа кешікті. | Asan’s friend was late for the lesson.
+s Кешіріңіз, сәл кешігемін. | Sorry, I’ll be a little late.
+s Кіруге рұқсат па? | May I come in?
+s Анам рұқсат берді. | My mother gave her permission.
+s Сабақты бастайық! | Let’s begin the lesson!
+s Сен баста, мен көмектесемін. | You start, I’ll help.
+s Сәл күтіңіз. | Wait a moment, please. (polite)
+s Көршілер шай ішіп, ұзақ әңгіме айтты. | The neighbours drank tea and talked for a long time.
+s Қызықты әңгіме екен! | What an interesting story!
+s Кешке қыдырып қайтайық. | Let’s go for a stroll this evening.
+s Біз апама қыдырып бардық. | We went to visit my apa.
+story shu | Түнгі шу
+l Дана | Сәлеметсіз бе! Мен сіздің жаңа көршіңізбін.{көрші} Есімім — Дана. | Hello! I’m your new neighbour. My name is Dana.
+l Апа | Танысқаныма қуаныштымын, Дана! Кіріңіз, шай ішейік. | Pleased to meet you, Dana! Come in, let’s have some tea.
+l Дана | Рақмет. Апа, кешіріңіз… Түнде сізден шу шықты. Бәрі жақсы ма? | Thank you. Apa, excuse me… There was noise from your flat at night. Is everything all right?
+l Апа | Шу? Бұл — Асан, домбыра тартып үйреніп жүр! | Noise? That’s Asan, he’s learning to play the dombyra!
+l Асан | Ой, кешіріңіз! Мен сізді мазаладым ғой. | Oh, I’m sorry! I disturbed you.
+l Дана | Оқасы жоқ. Бірақ ол күй емес, жылаған мысық сияқты болды! | Never mind. But it wasn’t a kui, it was like a crying cat!
+l Апа | Дұрыс айтасыз! Мен де солай ойладым. | You’re right! I thought so too.
+l Дана | Асан, мен домбырадан сабақ беремін. Сізге көмектесейін! | Asan, I give dombyra lessons. Let me help you!
+l Асан | Шын ба? Рақмет! Бүгін бастайық! | Really? Thank you! Let’s start today!
+l Апа | Жоқ, ертең. Бүгін мен ұйықтаймын! | No, tomorrow. Today I’m going to sleep!
+g солай | so, like that
+q Why did Dana come? | There was noise at night.; She had lost her cat.; She wanted some bread.
+q What was the noise? | Asan playing the dombyra; a cat; a film
+q What does Dana do? | She teaches the dombyra.; She’s a doctor.; She’s a student.
+q When does Apa want them to start? | tomorrow; today; next week
+task korshiler-tanysu | You’ve just moved into a block of flats. Greet your neighbours, introduce yourself, apologise for the noise of the move, and invite them for tea.
+a greet them | сәлеметсіздер ме; сәлеметсіз бе; қайырлы кеш
+a introduce yourself | есімім; атым; көршіңізбін; танысайық
+a apologise for the noise | кешіріңіздер; кешіріңіз; кешірім
+a invite them for tea | шайға; шай
+m Сәлеметсіздер ме! Менің есімім — Анна. Мен жаңа көршіңізбін.{көрші} Шу үшін кешіріңіздер.{кешіру} Кешке шайға келіңіздер!
+f Мені ашуланба! | Маған ашуланба! | With ашулану the person takes -ға, -ге.
+f Сендер қайда барасың? | Сендер қайда барасыңдар? | Several friends: the verb takes -сыңдар, -сіңдер.

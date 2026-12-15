@@ -111,8 +111,8 @@ s Мен бұл адамды танимын. | I know this person. | w=Мен б
 s Сіз студентсіз бе? | Are you a student? (polite) | w=Сіз студентсің бе?; Сіз студентсыз ба?
 s Бұл — оқушының{оқушы} кітабы. | This is the pupil’s book. | w=Бұл — оқушының кітап.; Бұл — оқушының кітапы.
 s Біз бірге тұрамыз. | We live together. | w=Біз бірге тұрамын.; Біз бірге тұрасыз.
-s Атам және әжем бірге тұрады. | My grandfather and my grandmother live together.
-s Дәрігер және мұғалім бірге шай ішеді. | The doctor and the teacher have tea together.
+s Атам және әжем бірге тұрады. | My grandfather and my grandmother live together. | l=my grandfather/and/my grandmother/together/live
+s Дәрігер және мұғалім бірге шай ішеді. | The doctor and the teacher have tea together. | l=doctor/and/teacher/together/tea/drink
 s Анам және әкем фотода. | My mother and my father are in the photo.
 story otbasy-foto | Бұл кім?
 l Анна | Әсел, бұл кім? | Asel, who’s this?
@@ -131,10 +131,10 @@ q What is Asel’s father’s job? | doctor; teacher; student
 q Who is next to little Asan in the photo? | a sheep; a dog; his grandfather
 q How many people live in Asel’s home? | ten; four; seven
 task otbasy-aityp | Show a friend a photo of your family. Say whether your family is big, name one person in it, say how old he or she is, and what he or she does.
-a say whether your family is big | отбасым; отбасы; отбасымыз
-a name one person | анам; әкем; атам; әжем; ағам; әпкем; інім; қарындасым; сіңлім; балам; ұлым; қызым
+a say whether your family is big | отбасым үлкен; отбасым өте үлкен; отбасым кішкентай; отбасы үлкен; отбасы өте үлкен; отбасы кішкентай; отбасымыз үлкен; отбасымыз өте үлкен; отбасымыз кішкентай; үлкен емес
+a name one person | анам; әкем; атам; әжем; апам; апа; ағам; әпкем; інім; қарындасым; сіңлім; балам; ұлым; қызым; досым; әсел; асан; анна
 a say the age | жаста
-a say what he or she does | жұмыс істейді; оқиды; дәрігер; мұғалім; студент; оқушы
+a say what he or she does | жұмыс істейді; жұмыс істемейді; оқиды; дәрігер; мұғалім; студент; оқушы
 m Менің отбасым үлкен. Бұл — менің әпкем. Ол отыз жаста. Ол мектепте жұмыс істейді.
 u мұғалім | бағшы | Mongolian багш; heard in everyday speech in Bayan-Ulgii. | Turkic Studies Journal (Eurasian National University): borrowed words in the oral speech of Mongolian Kazakhs
 u жұмыс істеу | жұмыстау | One verb instead of two words, used in Bayan-Ulgii. | Bulletin of Karaganda University, Philology 3(115)/2024
