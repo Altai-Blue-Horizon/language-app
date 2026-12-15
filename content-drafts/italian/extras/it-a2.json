@@ -32,18 +32,20 @@
    "lesson": "giocavo-in-cortile",
    "gap": [
     "pic-2",
-    "pic-15"
+    "pic-17"
    ],
    "whole": [
     "pic-2",
-    "pic-8",
-    "pic-15",
-    "pic-18",
-    "pic-19",
+    "pic-10",
+    "pic-17",
     "pic-20",
+    "pic-21",
     "pic-22",
-    "pic-33",
-    "pic-36",
+    "pic-23",
+    "pic-26",
+    "pic-39",
+    "pic-42",
+    "pic-43",
     "suc-21",
     "suc-25",
     "suc-28",
@@ -55,8 +57,10 @@
     "reg-31",
     "con-7",
     "pro-68",
-    "mar-57",
-    "mar-61"
+    "mar-60",
+    "mar-64",
+    "cer-40",
+    "fuo-15"
    ],
    "choices": [
     [
@@ -80,7 +84,8 @@
    ],
    "whole": [
     "pic-3",
-    "pic-53"
+    "pic-61",
+    "fut-79"
    ],
    "choices": [
     [
@@ -101,10 +106,12 @@
   "giocavo-in-cortile/w:cortile": {
    "lesson": "giocavo-in-cortile",
    "gap": [
-    "pic-4"
+    "pic-4",
+    "pic-5"
    ],
    "whole": [
-    "pic-4"
+    "pic-4",
+    "pic-5"
    ],
    "choices": [
     [
@@ -125,12 +132,12 @@
   "giocavo-in-cortile/w:palla": {
    "lesson": "giocavo-in-cortile",
    "gap": [
-    "pic-5",
-    "pic-6"
+    "pic-7",
+    "pic-8"
    ],
    "whole": [
-    "pic-5",
-    "pic-6"
+    "pic-7",
+    "pic-8"
    ],
    "choices": [
     [
@@ -151,10 +158,12 @@
   "giocavo-in-cortile/c:tutti-i-giorni": {
    "lesson": "giocavo-in-cortile",
    "phraseGap": [
-    "pic-7"
+    "pic-6",
+    "pic-9"
    ],
    "whole": [
-    "pic-7"
+    "pic-6",
+    "pic-9"
    ],
    "choices": [
     [
@@ -174,12 +183,12 @@
   "giocavo-in-cortile/w:giocattolo": {
    "lesson": "giocavo-in-cortile",
    "gap": [
-    "pic-8",
-    "pic-9"
+    "pic-10",
+    "pic-11"
    ],
    "whole": [
-    "pic-8",
-    "pic-9"
+    "pic-10",
+    "pic-11"
    ],
    "choices": [
     [
@@ -200,12 +209,12 @@
   "giocavo-in-cortile/w:fattoria": {
    "lesson": "giocavo-in-cortile",
    "gap": [
-    "pic-10",
-    "pic-11"
+    "pic-12",
+    "pic-13"
    ],
    "whole": [
-    "pic-10",
-    "pic-11"
+    "pic-12",
+    "pic-13"
    ],
    "choices": [
     [
@@ -226,11 +235,15 @@
   "giocavo-in-cortile/w:animale": {
    "lesson": "giocavo-in-cortile",
    "gap": [
-    "pic-12"
+    "pic-14",
+    "fuo-24"
    ],
    "whole": [
-    "pic-11",
-    "pic-12"
+    "pic-13",
+    "pic-14",
+    "fuo-24",
+    "fuo-56",
+    "fuo-57"
    ],
    "choices": [
     [
@@ -251,12 +264,12 @@
   "giocavo-in-cortile/w:ridere": {
    "lesson": "giocavo-in-cortile",
    "gap": [
-    "pic-13",
-    "pic-14"
+    "pic-15",
+    "pic-16"
    ],
    "whole": [
-    "pic-13",
-    "pic-14"
+    "pic-15",
+    "pic-16"
    ],
    "choices": [
     [
@@ -276,12 +289,12 @@
   "a-scuola-ero-bravo/w:maestro": {
    "lesson": "a-scuola-ero-bravo",
    "gap": [
-    "pic-16"
+    "pic-18"
    ],
    "whole": [
-    "pic-16",
-    "pic-22",
-    "pic-24"
+    "pic-18",
+    "pic-26",
+    "pic-28"
    ],
    "choices": [
     [
@@ -302,15 +315,17 @@
   "a-scuola-ero-bravo/w:essere": {
    "lesson": "a-scuola-ero-bravo",
    "gap": [
-    "pic-17",
-    "pic-23"
+    "pic-19",
+    "pic-27"
    ],
    "whole": [
-    "pic-17",
-    "pic-23",
-    "pic-24",
-    "pic-38",
-    "suc-67"
+    "pic-19",
+    "pic-27",
+    "pic-28",
+    "pic-45",
+    "suc-67",
+    "gir-55",
+    "cer-71"
    ],
    "choices": [
     [
@@ -330,12 +345,13 @@
   "a-scuola-ero-bravo/w:materia": {
    "lesson": "a-scuola-ero-bravo",
    "gap": [
-    "pic-18",
-    "pic-19"
+    "pic-20",
+    "pic-21"
    ],
    "whole": [
-    "pic-18",
-    "pic-19"
+    "pic-20",
+    "pic-21",
+    "cer-71"
    ],
    "choices": [
     [
@@ -355,10 +371,12 @@
   "a-scuola-ero-bravo/w:matematica": {
    "lesson": "a-scuola-ero-bravo",
    "gap": [
-    "pic-20"
+    "pic-22",
+    "pic-23"
    ],
    "whole": [
-    "pic-20"
+    "pic-22",
+    "pic-23"
    ],
    "choices": [
     [
@@ -379,10 +397,11 @@
   "a-scuola-ero-bravo/w:voto": {
    "lesson": "a-scuola-ero-bravo",
    "gap": [
-    "pic-21"
+    "pic-24"
    ],
    "whole": [
-    "pic-21"
+    "pic-24",
+    "pic-25"
    ],
    "choices": [
     [
@@ -403,12 +422,13 @@
   "a-scuola-ero-bravo/w:severo": {
    "lesson": "a-scuola-ero-bravo",
    "gap": [
-    "pic-22",
-    "pic-24"
+    "pic-26",
+    "pic-28"
    ],
    "whole": [
-    "pic-22",
-    "pic-24"
+    "pic-26",
+    "pic-28",
+    "cer-17"
    ],
    "choices": [
     [
@@ -428,10 +448,11 @@
   "a-scuola-ero-bravo/w:fare": {
    "lesson": "a-scuola-ero-bravo",
    "gap": [
-    "pic-25"
+    "pic-29"
    ],
    "whole": [
-    "pic-25"
+    "pic-29",
+    "pic-30"
    ],
    "choices": [
     [
@@ -451,12 +472,12 @@
   "a-scuola-ero-bravo/w:ricreazione": {
    "lesson": "a-scuola-ero-bravo",
    "gap": [
-    "pic-26",
-    "pic-27"
+    "pic-31",
+    "pic-32"
    ],
    "whole": [
-    "pic-26",
-    "pic-27"
+    "pic-31",
+    "pic-32"
    ],
    "choices": [
     [
@@ -477,10 +498,12 @@
   "a-scuola-ero-bravo/w:annoiarsi": {
    "lesson": "a-scuola-ero-bravo",
    "gap": [
-    "pic-28"
+    "pic-33",
+    "pic-34"
    ],
    "whole": [
-    "pic-28"
+    "pic-33",
+    "pic-34"
    ],
    "choices": [
     [
@@ -500,12 +523,12 @@
   "a-scuola-ero-bravo/c:andare-daccordo": {
    "lesson": "a-scuola-ero-bravo",
    "phraseGap": [
-    "pic-29",
-    "pic-30"
+    "pic-35",
+    "pic-36"
    ],
    "whole": [
-    "pic-29",
-    "pic-30"
+    "pic-35",
+    "pic-36"
    ],
    "choices": [
     [
@@ -513,24 +536,24 @@
      "don't mention it"
     ],
     [
-     "buon compleanno!",
-     "happy birthday!"
+     "raccolta differenziata",
+     "sorting rubbish for recycling"
     ],
     [
-     "piacere mio",
-     "the pleasure is mine"
+     "buon compleanno!",
+     "happy birthday!"
     ]
    ]
   },
   "una-volta/c:una-volta": {
    "lesson": "una-volta",
    "phraseGap": [
-    "pic-31",
-    "pic-32"
+    "pic-37",
+    "pic-38"
    ],
    "whole": [
-    "pic-31",
-    "pic-32"
+    "pic-37",
+    "pic-38"
    ],
    "choices": [
     [
@@ -542,22 +565,22 @@
      "soon, in a little while"
     ],
     [
-     "in stampatello",
-     "in block capitals"
+     "l'anno prossimo",
+     "next year"
     ]
    ]
   },
   "una-volta/w:quartiere": {
    "lesson": "una-volta",
    "gap": [
-    "pic-33",
-    "pic-34"
+    "pic-39",
+    "pic-40"
    ],
    "whole": [
-    "pic-33",
-    "pic-34",
-    "con-41",
-    "con-43"
+    "pic-39",
+    "pic-40",
+    "con-42",
+    "con-44"
    ],
    "choices": [
     [
@@ -578,12 +601,12 @@
   "una-volta/w:traffico": {
    "lesson": "una-volta",
    "gap": [
-    "pic-32",
-    "pic-35"
+    "pic-38",
+    "pic-41"
    ],
    "whole": [
-    "pic-32",
-    "pic-35"
+    "pic-38",
+    "pic-41"
    ],
    "choices": [
     [
@@ -604,10 +627,12 @@
   "una-volta/w:povero": {
    "lesson": "una-volta",
    "gap": [
-    "pic-36"
+    "pic-42",
+    "pic-43"
    ],
    "whole": [
-    "pic-36"
+    "pic-42",
+    "pic-43"
    ],
    "choices": [
     [
@@ -627,12 +652,12 @@
   "una-volta/w:ricco": {
    "lesson": "una-volta",
    "gap": [
-    "pic-37",
-    "pic-38"
+    "pic-44",
+    "pic-45"
    ],
    "whole": [
-    "pic-37",
-    "pic-38"
+    "pic-44",
+    "pic-45"
    ],
    "choices": [
     [
@@ -652,12 +677,12 @@
   "una-volta/w:diventare": {
    "lesson": "una-volta",
    "gap": [
-    "pic-39",
-    "pic-40"
+    "pic-46",
+    "pic-47"
    ],
    "whole": [
-    "pic-39",
-    "pic-40"
+    "pic-46",
+    "pic-47"
    ],
    "choices": [
     [
@@ -677,11 +702,11 @@
   "una-volta/w:moderno": {
    "lesson": "una-volta",
    "gap": [
-    "pic-41"
+    "pic-48"
    ],
    "whole": [
-    "pic-41",
-    "pic-43"
+    "pic-48",
+    "pic-50"
    ],
    "choices": [
     [
@@ -701,11 +726,11 @@
   "una-volta/w:palazzo": {
    "lesson": "una-volta",
    "gap": [
-    "pic-42"
+    "pic-49"
    ],
    "whole": [
-    "pic-42",
-    "pic-43"
+    "pic-49",
+    "pic-50"
    ],
    "choices": [
     [
@@ -726,12 +751,12 @@
   "una-volta/w:costruire": {
    "lesson": "una-volta",
    "gap": [
-    "pic-43",
-    "pic-44"
+    "pic-50",
+    "pic-51"
    ],
    "whole": [
-    "pic-43",
-    "pic-44"
+    "pic-50",
+    "pic-51"
    ],
    "choices": [
     [
@@ -751,10 +776,12 @@
   "una-volta/c:non-c-e-piu": {
    "lesson": "una-volta",
    "phraseGap": [
-    "pic-45"
+    "pic-52",
+    "pic-53"
    ],
    "whole": [
-    "pic-45"
+    "pic-52",
+    "pic-53"
    ],
    "choices": [
     [
@@ -762,24 +789,24 @@
      "once, in the past"
     ],
     [
-     "buonanotte",
-     "good night"
+     "un momento",
+     "one moment"
     ],
     [
-     "sono nato",
-     "I was born"
+     "buonanotte",
+     "good night"
     ]
    ]
   },
   "che-ricordi/w:ricordo": {
    "lesson": "che-ricordi",
    "gap": [
-    "pic-46",
-    "pic-47"
+    "pic-54",
+    "pic-55"
    ],
    "whole": [
-    "pic-46",
-    "pic-47"
+    "pic-54",
+    "pic-55"
    ],
    "choices": [
     [
@@ -799,12 +826,13 @@
   "che-ricordi/w:raccontare": {
    "lesson": "che-ricordi",
    "gap": [
-    "pic-48",
-    "pic-49"
+    "pic-56",
+    "pic-57"
    ],
    "whole": [
-    "pic-48",
-    "pic-49"
+    "pic-56",
+    "pic-57",
+    "pen-8"
    ],
    "choices": [
     [
@@ -824,16 +852,20 @@
   "che-ricordi/w:nonno": {
    "lesson": "che-ricordi",
    "gap": [
-    "pic-52",
-    "pic-53"
+    "pic-60",
+    "pic-61"
    ],
    "whole": [
-    "pic-48",
-    "pic-52",
-    "pic-53",
+    "pic-56",
+    "pic-60",
+    "pic-61",
     "suc-73",
-    "dot-62",
-    "reg-10"
+    "dot-63",
+    "reg-10",
+    "cer-28",
+    "tiv-58",
+    "pen-32",
+    "pen-49"
    ],
    "choices": [
     [
@@ -853,13 +885,13 @@
   "che-ricordi/c:mi-manca": {
    "lesson": "che-ricordi",
    "phraseGap": [
-    "pic-50",
-    "pic-51"
+    "pic-58",
+    "pic-59"
    ],
    "whole": [
-    "pic-50",
-    "pic-51",
-    "pic-61"
+    "pic-58",
+    "pic-59",
+    "pic-72"
    ],
    "choices": [
     [
@@ -879,12 +911,12 @@
   "che-ricordi/w:merenda": {
    "lesson": "che-ricordi",
    "gap": [
-    "pic-54",
-    "pic-55"
+    "pic-62",
+    "pic-63"
    ],
    "whole": [
-    "pic-54",
-    "pic-55"
+    "pic-62",
+    "pic-63"
    ],
    "choices": [
     [
@@ -905,12 +937,16 @@
   "che-ricordi/w:sogno": {
    "lesson": "che-ricordi",
    "gap": [
-    "pic-57",
-    "pic-58"
+    "pic-66",
+    "pic-67",
+    "fut-43",
+    "fut-85"
    ],
    "whole": [
-    "pic-57",
-    "pic-58"
+    "pic-66",
+    "pic-67",
+    "fut-43",
+    "fut-85"
    ],
    "choices": [
     [
@@ -931,10 +967,12 @@
   "che-ricordi/w:sognare": {
    "lesson": "che-ricordi",
    "gap": [
-    "pic-56"
+    "pic-64",
+    "pic-65"
    ],
    "whole": [
-    "pic-56"
+    "pic-64",
+    "pic-65"
    ],
    "choices": [
     [
@@ -954,10 +992,12 @@
   "che-ricordi/c:cartoni-animati": {
    "lesson": "che-ricordi",
    "phraseGap": [
-    "pic-59"
+    "pic-68",
+    "pic-69"
    ],
    "whole": [
-    "pic-59"
+    "pic-68",
+    "pic-69"
    ],
    "choices": [
     [
@@ -978,10 +1018,12 @@
   "che-ricordi/w:abitudine": {
    "lesson": "che-ricordi",
    "gap": [
-    "pic-60"
+    "pic-70",
+    "pic-71"
    ],
    "whole": [
-    "pic-60"
+    "pic-70",
+    "pic-71"
    ],
    "choices": [
     [
@@ -1001,12 +1043,12 @@
   "che-ricordi/w:soprattutto": {
    "lesson": "che-ricordi",
    "gap": [
-    "pic-61",
-    "pic-62"
+    "pic-72",
+    "pic-73"
    ],
    "whole": [
-    "pic-61",
-    "pic-62"
+    "pic-72",
+    "pic-73"
    ],
    "choices": [
     [
@@ -1084,7 +1126,7 @@
    "whole": [
     "suc-5",
     "suc-6",
-    "cuc-62",
+    "cuc-64",
     "pro-53"
    ],
    "choices": [
@@ -1112,9 +1154,9 @@
     "suc-3",
     "suc-4",
     "suc-45",
-    "con-48",
-    "con-78",
-    "mar-58"
+    "con-49",
+    "con-79",
+    "mar-61"
    ],
    "choices": [
     [
@@ -1141,7 +1183,8 @@
    "whole": [
     "suc-7",
     "suc-8",
-    "dot-57"
+    "dot-58",
+    "fuo-52"
    ],
    "choices": [
     [
@@ -1167,7 +1210,10 @@
    "whole": [
     "suc-9",
     "suc-10",
-    "mar-52"
+    "reg-47",
+    "mar-55",
+    "gir-12",
+    "pen-72"
    ],
    "choices": [
     [
@@ -1293,7 +1339,7 @@
    "whole": [
     "suc-18",
     "suc-34",
-    "mar-33"
+    "mar-35"
    ],
    "choices": [
     [
@@ -1393,16 +1439,16 @@
     "suc-25",
     "suc-26",
     "mar-11",
-    "mar-26"
+    "mar-27"
    ],
    "whole": [
     "suc-25",
     "suc-26",
-    "cuc-50",
-    "con-43",
+    "cuc-52",
+    "con-44",
     "pro-51",
     "mar-11",
-    "mar-26"
+    "mar-27"
    ],
    "choices": [
     [
@@ -1426,7 +1472,8 @@
    ],
    "whole": [
     "suc-27",
-    "pro-27"
+    "pro-27",
+    "fuo-14"
    ],
    "choices": [
     [
@@ -1451,7 +1498,8 @@
    ],
    "whole": [
     "suc-28",
-    "suc-29"
+    "suc-29",
+    "fuo-35"
    ],
    "choices": [
     [
@@ -1526,7 +1574,7 @@
    ],
    "whole": [
     "suc-36",
-    "dot-50"
+    "dot-51"
    ],
    "choices": [
     [
@@ -1576,7 +1624,9 @@
    ],
    "whole": [
     "suc-39",
-    "suc-40"
+    "suc-40",
+    "cer-34",
+    "cer-68"
    ],
    "choices": [
     [
@@ -1651,7 +1701,8 @@
    ],
    "whole": [
     "suc-45",
-    "suc-46"
+    "suc-46",
+    "pen-7"
    ],
    "choices": [
     [
@@ -1677,7 +1728,7 @@
    "whole": [
     "suc-47",
     "suc-48",
-    "mar-28"
+    "mar-29"
    ],
    "choices": [
     [
@@ -1706,7 +1757,7 @@
     "suc-49",
     "suc-50",
     "suc-64",
-    "cuc-43",
+    "cuc-45",
     "con-27"
    ],
    "choices": [
@@ -1758,7 +1809,8 @@
    ],
    "whole": [
     "suc-53",
-    "suc-54"
+    "suc-54",
+    "fut-9"
    ],
    "choices": [
     [
@@ -1780,12 +1832,12 @@
    "gap": [
     "suc-55",
     "suc-56",
-    "reg-45"
+    "reg-46"
    ],
    "whole": [
     "suc-55",
     "suc-56",
-    "reg-45"
+    "reg-46"
    ],
    "choices": [
     [
@@ -1809,7 +1861,8 @@
    ],
    "whole": [
     "suc-57",
-    "suc-58"
+    "suc-58",
+    "fuo-63"
    ],
    "choices": [
     [
@@ -2060,7 +2113,9 @@
    "whole": [
     "dot-1",
     "dot-2",
-    "dot-46"
+    "dot-39",
+    "dot-47",
+    "fuo-18"
    ],
    "choices": [
     [
@@ -2087,7 +2142,8 @@
     "dot-6",
     "dot-19",
     "dot-26",
-    "dot-43"
+    "dot-44",
+    "gir-47"
    ],
    "choices": [
     [
@@ -2110,14 +2166,15 @@
    "gap": [
     "dot-7",
     "dot-8",
-    "dot-40",
-    "dot-49"
+    "dot-41",
+    "dot-50"
    ],
    "whole": [
     "dot-7",
     "dot-8",
-    "dot-40",
-    "dot-49"
+    "dot-41",
+    "dot-50",
+    "fut-60"
    ],
    "choices": [
     [
@@ -2144,8 +2201,8 @@
    "whole": [
     "dot-9",
     "dot-10",
-    "dot-49",
-    "dot-79"
+    "dot-50",
+    "dot-80"
    ],
    "choices": [
     [
@@ -2275,7 +2332,8 @@
    ],
    "whole": [
     "dot-19",
-    "dot-20"
+    "dot-20",
+    "gir-79"
    ],
    "choices": [
     [
@@ -2297,11 +2355,13 @@
    "lesson": "prenda-questo",
    "gap": [
     "dot-26",
-    "dot-27"
+    "dot-27",
+    "pen-77"
    ],
    "whole": [
     "dot-26",
-    "dot-27"
+    "dot-27",
+    "pen-77"
    ],
    "choices": [
     [
@@ -2376,12 +2436,12 @@
    "gap": [
     "dot-30",
     "dot-31",
-    "dot-39"
+    "dot-40"
    ],
    "whole": [
     "dot-30",
     "dot-31",
-    "dot-39"
+    "dot-40"
    ],
    "choices": [
     [
@@ -2408,7 +2468,7 @@
    "whole": [
     "dot-32",
     "dot-33",
-    "dot-54"
+    "dot-55"
    ],
    "choices": [
     [
@@ -2434,7 +2494,8 @@
    ],
    "whole": [
     "dot-28",
-    "dot-34"
+    "dot-34",
+    "fuo-35"
    ],
    "choices": [
     [
@@ -2461,7 +2522,7 @@
    "whole": [
     "dot-35",
     "dot-36",
-    "cuc-34"
+    "cuc-36"
    ],
    "choices": [
     [
@@ -2481,10 +2542,12 @@
   "prenda-questo/w:pasto": {
    "lesson": "prenda-questo",
    "gap": [
-    "dot-38"
+    "dot-38",
+    "dot-39"
    ],
    "whole": [
-    "dot-38"
+    "dot-38",
+    "dot-39"
    ],
    "choices": [
     [
@@ -2505,13 +2568,17 @@
    "lesson": "prenda-questo",
    "phraseGap": [
     "dot-34",
-    "dot-39"
+    "dot-40"
    ],
    "whole": [
     "dot-34",
-    "dot-39"
+    "dot-40"
    ],
    "choices": [
+    [
+     "un momento",
+     "one moment"
+    ],
     [
      "per fortuna",
      "luckily"
@@ -2519,22 +2586,18 @@
     [
      "buonanotte",
      "good night"
-    ],
-    [
-     "al posto di",
-     "instead of"
     ]
    ]
   },
   "cosa-mi-consiglia/w:consiglio": {
    "lesson": "cosa-mi-consiglia",
    "gap": [
-    "dot-42",
-    "dot-43"
+    "dot-43",
+    "dot-44"
    ],
    "whole": [
-    "dot-42",
-    "dot-43"
+    "dot-43",
+    "dot-44"
    ],
    "choices": [
     [
@@ -2554,11 +2617,11 @@
   "cosa-mi-consiglia/w:consigliare": {
    "lesson": "cosa-mi-consiglia",
    "gap": [
-    "dot-41"
+    "dot-42"
    ],
    "whole": [
-    "dot-40",
-    "dot-41"
+    "dot-41",
+    "dot-42"
    ],
    "choices": [
     [
@@ -2578,11 +2641,11 @@
   "cosa-mi-consiglia/w:evitare": {
    "lesson": "cosa-mi-consiglia",
    "gap": [
-    "dot-45"
+    "dot-46"
    ],
    "whole": [
-    "dot-44",
-    "dot-45"
+    "dot-45",
+    "dot-46"
    ],
    "choices": [
     [
@@ -2602,11 +2665,13 @@
   "cosa-mi-consiglia/w:meglio": {
    "lesson": "cosa-mi-consiglia",
    "gap": [
-    "dot-46"
+    "dot-47"
    ],
    "whole": [
-    "dot-46",
-    "dot-47"
+    "dot-47",
+    "dot-48",
+    "fuo-18",
+    "fuo-80"
    ],
    "choices": [
     [
@@ -2626,11 +2691,11 @@
   "cosa-mi-consiglia/w:peggio": {
    "lesson": "cosa-mi-consiglia",
    "gap": [
-    "dot-48"
+    "dot-49"
    ],
    "whole": [
-    "dot-48",
-    "dot-49"
+    "dot-49",
+    "dot-50"
    ],
    "choices": [
     [
@@ -2650,11 +2715,11 @@
   "cosa-mi-consiglia/w:guarire": {
    "lesson": "cosa-mi-consiglia",
    "gap": [
-    "dot-51"
+    "dot-52"
    ],
    "whole": [
-    "dot-50",
-    "dot-51"
+    "dot-51",
+    "dot-52"
    ],
    "choices": [
     [
@@ -2674,12 +2739,12 @@
   "cosa-mi-consiglia/w:muovere": {
    "lesson": "cosa-mi-consiglia",
    "gap": [
-    "dot-52"
+    "dot-53"
    ],
    "whole": [
-    "dot-52",
     "dot-53",
-    "dot-55"
+    "dot-54",
+    "dot-56"
    ],
    "choices": [
     [
@@ -2699,12 +2764,12 @@
   "cosa-mi-consiglia/w:braccio": {
    "lesson": "cosa-mi-consiglia",
    "gap": [
-    "dot-54",
-    "dot-55"
+    "dot-55",
+    "dot-56"
    ],
    "whole": [
-    "dot-54",
-    "dot-55"
+    "dot-55",
+    "dot-56"
    ],
    "choices": [
     [
@@ -2725,12 +2790,12 @@
   "cosa-mi-consiglia/w:ginocchio": {
    "lesson": "cosa-mi-consiglia",
    "gap": [
-    "dot-56",
-    "dot-57"
+    "dot-57",
+    "dot-58"
    ],
    "whole": [
-    "dot-56",
-    "dot-57"
+    "dot-57",
+    "dot-58"
    ],
    "choices": [
     [
@@ -2751,12 +2816,12 @@
   "cosa-mi-consiglia/c:buona-guarigione": {
    "lesson": "cosa-mi-consiglia",
    "phraseGap": [
-    "dot-58",
-    "dot-59"
+    "dot-59",
+    "dot-60"
    ],
    "whole": [
-    "dot-58",
-    "dot-59"
+    "dot-59",
+    "dot-60"
    ],
    "choices": [
     [
@@ -2768,20 +2833,20 @@
      "as a little boy"
     ],
     [
-     "scusami!",
-     "I'm sorry!, forgive me!"
+     "borsa di studio",
+     "scholarship"
     ]
    ]
   },
   "una-vita-sana/w:salute": {
    "lesson": "una-vita-sana",
    "gap": [
-    "dot-60",
-    "dot-61"
+    "dot-61",
+    "dot-62"
    ],
    "whole": [
-    "dot-60",
-    "dot-61"
+    "dot-61",
+    "dot-62"
    ],
    "choices": [
     [
@@ -2801,12 +2866,13 @@
   "una-vita-sana/w:sano": {
    "lesson": "una-vita-sana",
    "gap": [
-    "dot-62",
-    "dot-63"
+    "dot-63",
+    "dot-64"
    ],
    "whole": [
-    "dot-62",
-    "dot-63"
+    "dot-63",
+    "dot-64",
+    "fuo-21"
    ],
    "choices": [
     [
@@ -2826,12 +2892,15 @@
   "una-vita-sana/w:camminare": {
    "lesson": "una-vita-sana",
    "gap": [
-    "dot-65"
+    "dot-66",
+    "gir-1"
    ],
    "whole": [
-    "dot-61",
-    "dot-64",
-    "dot-65"
+    "dot-62",
+    "dot-65",
+    "dot-66",
+    "gir-1",
+    "gir-13"
    ],
    "choices": [
     [
@@ -2852,12 +2921,12 @@
   "una-vita-sana/w:attività": {
    "lesson": "una-vita-sana",
    "gap": [
-    "dot-66",
-    "dot-67"
+    "dot-67",
+    "dot-68"
    ],
    "whole": [
-    "dot-66",
-    "dot-67"
+    "dot-67",
+    "dot-68"
    ],
    "choices": [
     [
@@ -2877,11 +2946,11 @@
   "una-vita-sana/w:almeno": {
    "lesson": "una-vita-sana",
    "gap": [
-    "dot-68"
+    "dot-69"
    ],
    "whole": [
-    "dot-68",
-    "dot-69"
+    "dot-69",
+    "dot-70"
    ],
    "choices": [
     [
@@ -2901,12 +2970,12 @@
   "una-vita-sana/w:energia": {
    "lesson": "una-vita-sana",
    "gap": [
-    "dot-70",
-    "dot-71"
+    "dot-71",
+    "dot-72"
    ],
    "whole": [
-    "dot-70",
-    "dot-71"
+    "dot-71",
+    "dot-72"
    ],
    "choices": [
     [
@@ -2926,12 +2995,12 @@
   "una-vita-sana/c:fare-ginnastica": {
    "lesson": "una-vita-sana",
    "phraseGap": [
-    "dot-72",
-    "dot-73"
+    "dot-73",
+    "dot-74"
    ],
    "whole": [
-    "dot-72",
-    "dot-73"
+    "dot-73",
+    "dot-74"
    ],
    "choices": [
     [
@@ -2939,24 +3008,24 @@
      "I don't believe it!"
     ],
     [
-     "e un quarto",
-     "quarter past"
+     "passare a prendere",
+     "to pick (someone) up"
     ],
     [
-     "venire a trovare",
-     "to come and visit (someone)"
+     "e un quarto",
+     "quarter past"
     ]
    ]
   },
   "una-vita-sana/w:rilassarsi": {
    "lesson": "una-vita-sana",
    "gap": [
-    "dot-74",
-    "dot-75"
+    "dot-75",
+    "dot-76"
    ],
    "whole": [
-    "dot-74",
-    "dot-75"
+    "dot-75",
+    "dot-76"
    ],
    "choices": [
     [
@@ -2976,11 +3045,11 @@
   "una-vita-sana/w:aria": {
    "lesson": "una-vita-sana",
    "gap": [
-    "dot-78"
+    "dot-79"
    ],
    "whole": [
-    "dot-76",
-    "dot-78"
+    "dot-77",
+    "dot-79"
    ],
    "choices": [
     [
@@ -3000,12 +3069,12 @@
   "una-vita-sana/w:respirare": {
    "lesson": "una-vita-sana",
    "gap": [
-    "dot-77",
-    "dot-79"
+    "dot-78",
+    "dot-80"
    ],
    "whole": [
-    "dot-77",
-    "dot-79"
+    "dot-78",
+    "dot-80"
    ],
    "choices": [
     [
@@ -3029,7 +3098,7 @@
    ],
    "whole": [
     "cuc-2",
-    "cuc-49"
+    "cuc-51"
    ],
    "choices": [
     [
@@ -3131,8 +3200,8 @@
    "whole": [
     "cuc-9",
     "cuc-10",
-    "cuc-26",
-    "cuc-48"
+    "cuc-28",
+    "cuc-50"
    ],
    "choices": [
     [
@@ -3207,12 +3276,12 @@
    "gap": [
     "cuc-15",
     "cuc-16",
-    "cuc-38"
+    "cuc-40"
    ],
    "whole": [
     "cuc-15",
     "cuc-16",
-    "cuc-38"
+    "cuc-40"
    ],
    "choices": [
     [
@@ -3259,10 +3328,14 @@
   "la-ricetta-del-pesto/w:pronto": {
    "lesson": "la-ricetta-del-pesto",
    "gap": [
-    "cuc-19"
+    "cuc-19",
+    "cuc-21",
+    "cuc-22"
    ],
    "whole": [
-    "cuc-19"
+    "cuc-19",
+    "cuc-21",
+    "cuc-22"
    ],
    "choices": [
     [
@@ -3282,11 +3355,11 @@
   "la-ricetta-del-pesto/w:assaggiare": {
    "lesson": "la-ricetta-del-pesto",
    "gap": [
-    "cuc-22"
+    "cuc-24"
    ],
    "whole": [
-    "cuc-21",
-    "cuc-22"
+    "cuc-23",
+    "cuc-24"
    ],
    "choices": [
     [
@@ -3306,12 +3379,12 @@
   "la-ricetta-del-pesto/w:bollire": {
    "lesson": "la-ricetta-del-pesto",
    "gap": [
-    "cuc-23",
-    "cuc-24"
+    "cuc-25",
+    "cuc-26"
    ],
    "whole": [
-    "cuc-23",
-    "cuc-24"
+    "cuc-25",
+    "cuc-26"
    ],
    "choices": [
     [
@@ -3332,12 +3405,12 @@
   "la-ricetta-del-pesto/w:fuoco": {
    "lesson": "la-ricetta-del-pesto",
    "gap": [
-    "cuc-25",
-    "cuc-26"
+    "cuc-27",
+    "cuc-28"
    ],
    "whole": [
-    "cuc-25",
-    "cuc-26"
+    "cuc-27",
+    "cuc-28"
    ],
    "choices": [
     [
@@ -3357,12 +3430,12 @@
   "la-ricetta-del-pesto/w:cotto": {
    "lesson": "la-ricetta-del-pesto",
    "gap": [
-    "cuc-27",
-    "cuc-28"
+    "cuc-29",
+    "cuc-30"
    ],
    "whole": [
-    "cuc-27",
-    "cuc-28"
+    "cuc-29",
+    "cuc-30"
    ],
    "choices": [
     [
@@ -3382,12 +3455,12 @@
   "la-ricetta-del-pesto/w:crudo": {
    "lesson": "la-ricetta-del-pesto",
    "gap": [
-    "cuc-29",
-    "cuc-30"
+    "cuc-31",
+    "cuc-32"
    ],
    "whole": [
-    "cuc-29",
-    "cuc-30"
+    "cuc-31",
+    "cuc-32"
    ],
    "choices": [
     [
@@ -3407,12 +3480,14 @@
   "la-ricetta-del-pesto/w:salato": {
    "lesson": "la-ricetta-del-pesto",
    "gap": [
-    "cuc-31",
-    "cuc-32"
+    "cuc-33",
+    "cuc-34",
+    "fuo-67"
    ],
    "whole": [
-    "cuc-31",
-    "cuc-32"
+    "cuc-33",
+    "cuc-34",
+    "fuo-67"
    ],
    "choices": [
     [
@@ -3432,12 +3507,12 @@
   "la-ricetta-del-pesto/w:noce": {
    "lesson": "la-ricetta-del-pesto",
    "gap": [
-    "cuc-33",
-    "cuc-34"
+    "cuc-35",
+    "cuc-36"
    ],
    "whole": [
-    "cuc-33",
-    "cuc-34"
+    "cuc-35",
+    "cuc-36"
    ],
    "choices": [
     [
@@ -3458,12 +3533,12 @@
   "la-ricetta-del-pesto/w:sapore": {
    "lesson": "la-ricetta-del-pesto",
    "gap": [
-    "cuc-35",
-    "cuc-36"
+    "cuc-37",
+    "cuc-38"
    ],
    "whole": [
-    "cuc-35",
-    "cuc-36"
+    "cuc-37",
+    "cuc-38"
    ],
    "choices": [
     [
@@ -3483,12 +3558,13 @@
   "la-ricetta-del-pesto/w:mancare": {
    "lesson": "la-ricetta-del-pesto",
    "gap": [
-    "cuc-37"
+    "cuc-39"
    ],
    "whole": [
-    "cuc-37",
-    "cuc-38",
-    "pro-7"
+    "cuc-39",
+    "cuc-40",
+    "pro-7",
+    "fuo-75"
    ],
    "choices": [
     [
@@ -3508,12 +3584,12 @@
   "non-toccare/w:toccare": {
    "lesson": "non-toccare",
    "gap": [
-    "cuc-40"
+    "cuc-42"
    ],
    "whole": [
-    "cuc-39",
-    "cuc-40",
-    "cuc-63"
+    "cuc-41",
+    "cuc-42",
+    "cuc-65"
    ],
    "choices": [
     [
@@ -3533,12 +3609,12 @@
   "non-toccare/w:bruciare": {
    "lesson": "non-toccare",
    "gap": [
-    "cuc-41",
-    "cuc-42"
+    "cuc-43",
+    "cuc-44"
    ],
    "whole": [
-    "cuc-41",
-    "cuc-42"
+    "cuc-43",
+    "cuc-44"
    ],
    "choices": [
     [
@@ -3559,12 +3635,12 @@
   "non-toccare/w:accendere": {
    "lesson": "non-toccare",
    "gap": [
-    "cuc-44"
+    "cuc-46"
    ],
    "whole": [
-    "cuc-43",
-    "cuc-44",
-    "con-37"
+    "cuc-45",
+    "cuc-46",
+    "con-38"
    ],
    "choices": [
     [
@@ -3585,12 +3661,13 @@
   "non-toccare/w:spegnere": {
    "lesson": "non-toccare",
    "gap": [
-    "cuc-46"
+    "cuc-48"
    ],
    "whole": [
-    "cuc-45",
-    "cuc-46",
-    "cuc-47"
+    "cuc-47",
+    "cuc-48",
+    "cuc-49",
+    "tiv-43"
    ],
    "choices": [
     [
@@ -3611,13 +3688,13 @@
   "non-toccare/c:fare-attenzione": {
    "lesson": "non-toccare",
    "phraseGap": [
-    "cuc-48",
-    "cuc-49"
+    "cuc-50",
+    "cuc-51"
    ],
    "whole": [
-    "cuc-48",
-    "cuc-49",
-    "reg-53"
+    "cuc-50",
+    "cuc-51",
+    "reg-55"
    ],
    "choices": [
     [
@@ -3637,13 +3714,13 @@
   "non-toccare/w:lavandino": {
    "lesson": "non-toccare",
    "gap": [
-    "cuc-50",
-    "cuc-51"
+    "cuc-52",
+    "cuc-53"
    ],
    "whole": [
-    "cuc-50",
-    "cuc-51",
-    "cuc-71"
+    "cuc-52",
+    "cuc-53",
+    "cuc-73"
    ],
    "choices": [
     [
@@ -3664,11 +3741,11 @@
   "non-toccare/w:asciugare": {
    "lesson": "non-toccare",
    "gap": [
-    "cuc-52"
+    "cuc-54"
    ],
    "whole": [
-    "cuc-52",
-    "cuc-53"
+    "cuc-54",
+    "cuc-55"
    ],
    "choices": [
     [
@@ -3688,12 +3765,12 @@
   "non-toccare/w:tovaglia": {
    "lesson": "non-toccare",
    "gap": [
-    "cuc-54",
-    "cuc-55"
+    "cuc-56",
+    "cuc-57"
    ],
    "whole": [
-    "cuc-54",
-    "cuc-55"
+    "cuc-56",
+    "cuc-57"
    ],
    "choices": [
     [
@@ -3714,12 +3791,12 @@
   "non-toccare/w:tovagliolo": {
    "lesson": "non-toccare",
    "gap": [
-    "cuc-56",
-    "cuc-57"
+    "cuc-58",
+    "cuc-59"
    ],
    "whole": [
-    "cuc-56",
-    "cuc-57"
+    "cuc-58",
+    "cuc-59"
    ],
    "choices": [
     [
@@ -3740,12 +3817,12 @@
   "non-toccare/w:apparecchiare": {
    "lesson": "non-toccare",
    "gap": [
-    "cuc-58",
-    "cuc-59"
+    "cuc-60",
+    "cuc-61"
    ],
    "whole": [
-    "cuc-58",
-    "cuc-59"
+    "cuc-60",
+    "cuc-61"
    ],
    "choices": [
     [
@@ -3765,13 +3842,13 @@
   "premi-qui/w:premere": {
    "lesson": "premi-qui",
    "gap": [
-    "cuc-62"
+    "cuc-64"
    ],
    "whole": [
-    "cuc-60",
-    "cuc-61",
     "cuc-62",
-    "cuc-67"
+    "cuc-63",
+    "cuc-64",
+    "cuc-69"
    ],
    "choices": [
     [
@@ -3792,14 +3869,14 @@
   "premi-qui/w:pulsante": {
    "lesson": "premi-qui",
    "gap": [
-    "cuc-61",
     "cuc-63",
+    "cuc-65",
     "pro-52"
    ],
    "whole": [
-    "cuc-61",
-    "cuc-62",
     "cuc-63",
+    "cuc-64",
+    "cuc-65",
     "pro-52"
    ],
    "choices": [
@@ -3821,12 +3898,13 @@
   "premi-qui/w:istruzione": {
    "lesson": "premi-qui",
    "gap": [
-    "cuc-64",
-    "cuc-65"
+    "cuc-66",
+    "cuc-67"
    ],
    "whole": [
-    "cuc-64",
-    "cuc-65"
+    "cuc-66",
+    "cuc-67",
+    "pen-40"
    ],
    "choices": [
     [
@@ -3847,16 +3925,20 @@
   "premi-qui/w:funzionare": {
    "lesson": "premi-qui",
    "gap": [
-    "cuc-66",
-    "con-59",
-    "mar-49"
+    "cuc-68",
+    "con-60",
+    "mar-52"
    ],
    "whole": [
-    "cuc-66",
-    "cuc-67",
-    "con-36",
-    "con-59",
-    "mar-49"
+    "cuc-68",
+    "cuc-69",
+    "con-37",
+    "con-60",
+    "mar-52",
+    "cer-46",
+    "cer-57",
+    "fut-22",
+    "pen-76"
    ],
    "choices": [
     [
@@ -3876,12 +3958,13 @@
   "premi-qui/w:buttare": {
    "lesson": "premi-qui",
    "gap": [
-    "cuc-69"
+    "cuc-71"
    ],
    "whole": [
-    "cuc-68",
-    "cuc-69",
-    "cuc-70"
+    "cuc-70",
+    "cuc-71",
+    "cuc-72",
+    "fuo-32"
    ],
    "choices": [
     [
@@ -3902,12 +3985,12 @@
   "premi-qui/w:spazzatura": {
    "lesson": "premi-qui",
    "gap": [
-    "cuc-70",
-    "cuc-71"
+    "cuc-72",
+    "cuc-73"
    ],
    "whole": [
-    "cuc-70",
-    "cuc-71"
+    "cuc-72",
+    "cuc-73"
    ],
    "choices": [
     [
@@ -3928,11 +4011,12 @@
   "premi-qui/w:riempire": {
    "lesson": "premi-qui",
    "gap": [
-    "cuc-73"
+    "cuc-75"
    ],
    "whole": [
-    "cuc-72",
-    "cuc-73"
+    "cuc-74",
+    "cuc-75",
+    "fuo-13"
    ],
    "choices": [
     [
@@ -3952,11 +4036,11 @@
   "premi-qui/w:scaldare": {
    "lesson": "premi-qui",
    "gap": [
-    "cuc-75"
+    "cuc-77"
    ],
    "whole": [
-    "cuc-74",
-    "cuc-75"
+    "cuc-76",
+    "cuc-77"
    ],
    "choices": [
     [
@@ -3976,12 +4060,12 @@
   "premi-qui/w:ghiaccio": {
    "lesson": "premi-qui",
    "gap": [
-    "cuc-76",
-    "cuc-77"
+    "cuc-78",
+    "cuc-79"
    ],
    "whole": [
-    "cuc-76",
-    "cuc-77"
+    "cuc-78",
+    "cuc-79"
    ],
    "choices": [
     [
@@ -4002,13 +4086,13 @@
   "premi-qui/w:frigo": {
    "lesson": "premi-qui",
    "gap": [
-    "cuc-78",
-    "cuc-79"
+    "cuc-80",
+    "cuc-81"
    ],
    "whole": [
-    "cuc-77",
-    "cuc-78",
-    "cuc-79"
+    "cuc-79",
+    "cuc-80",
+    "cuc-81"
    ],
    "choices": [
     [
@@ -4036,8 +4120,8 @@
     "reg-2",
     "reg-3",
     "reg-5",
-    "reg-65",
-    "pro-79"
+    "reg-68",
+    "pro-80"
    ],
    "choices": [
     [
@@ -4245,7 +4329,8 @@
    ],
    "whole": [
     "reg-17",
-    "reg-18"
+    "reg-18",
+    "pen-82"
    ],
    "choices": [
     [
@@ -4319,7 +4404,8 @@
    "whole": [
     "reg-36",
     "reg-37",
-    "reg-69"
+    "reg-72",
+    "tiv-52"
    ],
    "choices": [
     [
@@ -4406,8 +4492,8 @@
      "congratulations!"
     ],
     [
-     "crema solare",
-     "sun cream"
+     "di persona",
+     "in person"
     ]
    ]
   },
@@ -4538,10 +4624,12 @@
   "che-bel-pensiero/w:applauso": {
    "lesson": "che-bel-pensiero",
    "gap": [
-    "reg-40"
+    "reg-40",
+    "reg-41"
    ],
    "whole": [
-    "reg-40"
+    "reg-40",
+    "reg-41"
    ],
    "choices": [
     [
@@ -4562,13 +4650,13 @@
   "scusami/c:scusami": {
    "lesson": "scusami",
    "phraseGap": [
-    "reg-41",
-    "reg-42"
+    "reg-42",
+    "reg-43"
    ],
    "whole": [
-    "reg-41",
     "reg-42",
-    "reg-57"
+    "reg-43",
+    "reg-59"
    ],
    "choices": [
     [
@@ -4588,12 +4676,12 @@
   "scusami/c:non-fa-niente": {
    "lesson": "scusami",
    "phraseGap": [
-    "reg-43",
-    "reg-44"
+    "reg-44",
+    "reg-45"
    ],
    "whole": [
-    "reg-43",
-    "reg-44"
+    "reg-44",
+    "reg-45"
    ],
    "choices": [
     [
@@ -4613,10 +4701,12 @@
   "scusami/c:colpa-mia": {
    "lesson": "scusami",
    "phraseGap": [
-    "reg-45"
+    "reg-46",
+    "reg-47"
    ],
    "whole": [
-    "reg-45"
+    "reg-46",
+    "reg-47"
    ],
    "choices": [
     [
@@ -4636,12 +4726,12 @@
   "scusami/c:chiedere-scusa": {
    "lesson": "scusami",
    "phraseGap": [
-    "reg-46",
-    "reg-47"
+    "reg-48",
+    "reg-49"
    ],
    "whole": [
-    "reg-46",
-    "reg-47"
+    "reg-48",
+    "reg-49"
    ],
    "choices": [
     [
@@ -4661,11 +4751,11 @@
   "scusami/w:prestare": {
    "lesson": "scusami",
    "gap": [
-    "reg-49"
+    "reg-51"
    ],
    "whole": [
-    "reg-48",
-    "reg-49"
+    "reg-50",
+    "reg-51"
    ],
    "choices": [
     [
@@ -4685,11 +4775,11 @@
   "scusami/w:restituire": {
    "lesson": "scusami",
    "gap": [
-    "reg-51"
+    "reg-53"
    ],
    "whole": [
-    "reg-50",
-    "reg-51"
+    "reg-52",
+    "reg-53"
    ],
    "choices": [
     [
@@ -4709,12 +4799,13 @@
   "scusami/w:promettere": {
    "lesson": "scusami",
    "gap": [
-    "reg-52",
-    "reg-53"
+    "reg-54",
+    "reg-55"
    ],
    "whole": [
-    "reg-52",
-    "reg-53"
+    "reg-54",
+    "reg-55",
+    "fut-26"
    ],
    "choices": [
     [
@@ -4734,14 +4825,14 @@
   "scusami/w:litigare": {
    "lesson": "scusami",
    "gap": [
-    "reg-54",
-    "reg-55",
-    "reg-56"
+    "reg-56",
+    "reg-57",
+    "reg-58"
    ],
    "whole": [
-    "reg-54",
-    "reg-55",
-    "reg-56"
+    "reg-56",
+    "reg-57",
+    "reg-58"
    ],
    "choices": [
     [
@@ -4761,11 +4852,12 @@
   "scusami/w:sporcare": {
    "lesson": "scusami",
    "gap": [
-    "reg-57"
+    "reg-59"
    ],
    "whole": [
-    "reg-57",
-    "reg-58"
+    "reg-59",
+    "reg-60",
+    "fuo-12"
    ],
    "choices": [
     [
@@ -4785,10 +4877,12 @@
   "scusami/c:fare-pace": {
    "lesson": "scusami",
    "phraseGap": [
-    "reg-59"
+    "reg-61",
+    "reg-62"
    ],
    "whole": [
-    "reg-59"
+    "reg-61",
+    "reg-62"
    ],
    "choices": [
     [
@@ -4808,11 +4902,14 @@
   "secondo-te-le-piace/w:servire": {
    "lesson": "secondo-te-le-piace",
    "gap": [
-    "reg-60"
+    "reg-63"
    ],
    "whole": [
-    "reg-60",
-    "reg-61"
+    "reg-63",
+    "reg-64",
+    "gir-64",
+    "gir-67",
+    "cer-30"
    ],
    "choices": [
     [
@@ -4832,11 +4929,11 @@
   "secondo-te-le-piace/w:sembrare": {
    "lesson": "secondo-te-le-piace",
    "gap": [
-    "reg-62"
+    "reg-65"
    ],
    "whole": [
-    "reg-62",
-    "reg-63",
+    "reg-65",
+    "reg-66",
     "mar-18"
    ],
    "choices": [
@@ -4857,11 +4954,13 @@
   "secondo-te-le-piace/w:interessare": {
    "lesson": "secondo-te-le-piace",
    "gap": [
-    "reg-65"
+    "reg-68",
+    "cer-70"
    ],
    "whole": [
-    "reg-64",
-    "reg-65"
+    "reg-67",
+    "reg-68",
+    "cer-70"
    ],
    "choices": [
     [
@@ -4881,11 +4980,13 @@
   "secondo-te-le-piace/w:scegliere": {
    "lesson": "secondo-te-le-piace",
    "gap": [
-    "reg-67"
+    "reg-70",
+    "cer-73"
    ],
    "whole": [
-    "reg-66",
-    "reg-67"
+    "reg-69",
+    "reg-70",
+    "cer-73"
    ],
    "choices": [
     [
@@ -4905,12 +5006,12 @@
   "secondo-te-le-piace/w:indeciso": {
    "lesson": "secondo-te-le-piace",
    "gap": [
-    "reg-68",
-    "reg-69"
+    "reg-71",
+    "reg-72"
    ],
    "whole": [
-    "reg-68",
-    "reg-69"
+    "reg-71",
+    "reg-72"
    ],
    "choices": [
     [
@@ -4930,12 +5031,12 @@
   "secondo-te-le-piace/w:pratico": {
    "lesson": "secondo-te-le-piace",
    "gap": [
-    "reg-70",
-    "reg-71"
+    "reg-73",
+    "reg-74"
    ],
    "whole": [
-    "reg-70",
-    "reg-71"
+    "reg-73",
+    "reg-74"
    ],
    "choices": [
     [
@@ -4955,12 +5056,12 @@
   "secondo-te-le-piace/w:cuscino": {
    "lesson": "secondo-te-le-piace",
    "gap": [
-    "reg-66",
-    "reg-72"
+    "reg-69",
+    "reg-75"
    ],
    "whole": [
-    "reg-66",
-    "reg-72"
+    "reg-69",
+    "reg-75"
    ],
    "choices": [
     [
@@ -4981,12 +5082,12 @@
   "secondo-te-le-piace/w:coperta": {
    "lesson": "secondo-te-le-piace",
    "gap": [
-    "reg-73",
-    "reg-74"
+    "reg-76",
+    "reg-77"
    ],
    "whole": [
-    "reg-73",
-    "reg-74"
+    "reg-76",
+    "reg-77"
    ],
    "choices": [
     [
@@ -5007,12 +5108,12 @@
   "secondo-te-le-piace/w:tazza": {
    "lesson": "secondo-te-le-piace",
    "gap": [
-    "reg-75",
-    "reg-76"
+    "reg-78",
+    "reg-79"
    ],
    "whole": [
-    "reg-75",
-    "reg-76"
+    "reg-78",
+    "reg-79"
    ],
    "choices": [
     [
@@ -5033,11 +5134,11 @@
   "secondo-te-le-piace/w:qualità": {
    "lesson": "secondo-te-le-piace",
    "gap": [
-    "reg-77"
+    "reg-80"
    ],
    "whole": [
-    "reg-77",
-    "reg-78"
+    "reg-80",
+    "reg-81"
    ],
    "choices": [
     [
@@ -5061,7 +5162,8 @@
    ],
    "whole": [
     "con-3",
-    "con-4"
+    "con-4",
+    "pen-38"
    ],
    "choices": [
     [
@@ -5087,7 +5189,7 @@
    "whole": [
     "con-5",
     "con-6",
-    "mar-45"
+    "mar-48"
    ],
    "choices": [
     [
@@ -5159,12 +5261,13 @@
    "gap": [
     "con-11",
     "con-12",
-    "con-77"
+    "con-78"
    ],
    "whole": [
     "con-11",
     "con-12",
-    "con-77"
+    "con-78",
+    "fuo-59"
    ],
    "choices": [
     [
@@ -5189,7 +5292,8 @@
    ],
    "whole": [
     "con-13",
-    "con-14"
+    "con-14",
+    "cer-72"
    ],
    "choices": [
     [
@@ -5361,10 +5465,12 @@
   "due-appartamenti/w:corridoio": {
    "lesson": "due-appartamenti",
    "gap": [
-    "con-27"
+    "con-27",
+    "con-28"
    ],
    "whole": [
-    "con-27"
+    "con-27",
+    "con-28"
    ],
    "choices": [
     [
@@ -5385,12 +5491,12 @@
   "due-appartamenti/w:scala": {
    "lesson": "due-appartamenti",
    "gap": [
-    "con-28",
-    "con-29"
+    "con-29",
+    "con-30"
    ],
    "whole": [
-    "con-28",
-    "con-29"
+    "con-29",
+    "con-30"
    ],
    "choices": [
     [
@@ -5411,12 +5517,12 @@
   "due-appartamenti/w:tetto": {
    "lesson": "due-appartamenti",
    "gap": [
-    "con-30",
-    "con-31"
+    "con-31",
+    "con-32"
    ],
    "whole": [
-    "con-30",
-    "con-31"
+    "con-31",
+    "con-32"
    ],
    "choices": [
     [
@@ -5437,13 +5543,13 @@
   "due-appartamenti/w:mobile": {
    "lesson": "due-appartamenti",
    "gap": [
-    "con-32",
-    "con-33"
+    "con-33",
+    "con-34"
    ],
    "whole": [
-    "con-32",
     "con-33",
-    "con-67"
+    "con-34",
+    "con-68"
    ],
    "choices": [
     [
@@ -5463,12 +5569,12 @@
   "due-appartamenti/w:arredato": {
    "lesson": "due-appartamenti",
    "gap": [
-    "con-34",
-    "con-35"
+    "con-35",
+    "con-36"
    ],
    "whole": [
-    "con-34",
-    "con-35"
+    "con-35",
+    "con-36"
    ],
    "choices": [
     [
@@ -5488,12 +5594,12 @@
   "due-appartamenti/w:riscaldamento": {
    "lesson": "due-appartamenti",
    "gap": [
-    "con-36",
-    "con-37"
+    "con-37",
+    "con-38"
    ],
    "whole": [
-    "con-36",
-    "con-37"
+    "con-37",
+    "con-38"
    ],
    "choices": [
     [
@@ -5514,12 +5620,12 @@
   "due-appartamenti/w:bolletta": {
    "lesson": "due-appartamenti",
    "gap": [
-    "con-38",
-    "con-39"
+    "con-39",
+    "con-40"
    ],
    "whole": [
-    "con-38",
-    "con-39"
+    "con-39",
+    "con-40"
    ],
    "choices": [
     [
@@ -5540,11 +5646,11 @@
   "vantaggi-e-svantaggi/w:abitante": {
    "lesson": "vantaggi-e-svantaggi",
    "gap": [
-    "con-40"
+    "con-41"
    ],
    "whole": [
-    "con-40",
-    "con-41"
+    "con-41",
+    "con-42"
    ],
    "choices": [
     [
@@ -5564,12 +5670,12 @@
   "vantaggi-e-svantaggi/w:vivace": {
    "lesson": "vantaggi-e-svantaggi",
    "gap": [
-    "con-42",
-    "con-43"
+    "con-43",
+    "con-44"
    ],
    "whole": [
-    "con-42",
-    "con-43"
+    "con-43",
+    "con-44"
    ],
    "choices": [
     [
@@ -5589,13 +5695,14 @@
   "vantaggi-e-svantaggi/w:pericoloso": {
    "lesson": "vantaggi-e-svantaggi",
    "gap": [
-    "con-44",
-    "con-45"
+    "con-45",
+    "con-46"
    ],
    "whole": [
-    "con-44",
     "con-45",
-    "mar-8"
+    "con-46",
+    "mar-8",
+    "gir-10"
    ],
    "choices": [
     [
@@ -5615,12 +5722,12 @@
   "vantaggi-e-svantaggi/w:vantaggio": {
    "lesson": "vantaggi-e-svantaggi",
    "gap": [
-    "con-46",
-    "con-47"
+    "con-47",
+    "con-48"
    ],
    "whole": [
-    "con-46",
-    "con-47"
+    "con-47",
+    "con-48"
    ],
    "choices": [
     [
@@ -5640,12 +5747,12 @@
   "vantaggi-e-svantaggi/w:svantaggio": {
    "lesson": "vantaggi-e-svantaggi",
    "gap": [
-    "con-48",
-    "con-49"
+    "con-49",
+    "con-50"
    ],
    "whole": [
-    "con-48",
-    "con-49"
+    "con-49",
+    "con-50"
    ],
    "choices": [
     [
@@ -5665,11 +5772,11 @@
   "vantaggi-e-svantaggi/w:raggiungere": {
    "lesson": "vantaggi-e-svantaggi",
    "gap": [
-    "con-51"
+    "con-52"
    ],
    "whole": [
-    "con-50",
-    "con-51"
+    "con-51",
+    "con-52"
    ],
    "choices": [
     [
@@ -5689,12 +5796,12 @@
   "vantaggi-e-svantaggi/c:rispetto-a": {
    "lesson": "vantaggi-e-svantaggi",
    "phraseGap": [
-    "con-52",
-    "con-53"
+    "con-53",
+    "con-54"
    ],
    "whole": [
-    "con-52",
-    "con-53"
+    "con-53",
+    "con-54"
    ],
    "choices": [
     [
@@ -5714,12 +5821,12 @@
   "vantaggi-e-svantaggi/c:pista-ciclabile": {
    "lesson": "vantaggi-e-svantaggi",
    "phraseGap": [
-    "con-54",
-    "con-55"
+    "con-55",
+    "con-56"
    ],
    "whole": [
-    "con-54",
-    "con-55"
+    "con-55",
+    "con-56"
    ],
    "choices": [
     [
@@ -5740,12 +5847,12 @@
   "vantaggi-e-svantaggi/w:parcheggio": {
    "lesson": "vantaggi-e-svantaggi",
    "gap": [
-    "con-56",
-    "con-57"
+    "con-57",
+    "con-58"
    ],
    "whole": [
-    "con-56",
-    "con-57"
+    "con-57",
+    "con-58"
    ],
    "choices": [
     [
@@ -5766,12 +5873,13 @@
   "vantaggi-e-svantaggi/c:mezzi-pubblici": {
    "lesson": "vantaggi-e-svantaggi",
    "phraseGap": [
-    "con-58",
-    "con-59"
+    "con-59",
+    "con-60"
    ],
    "whole": [
-    "con-58",
-    "con-59"
+    "con-59",
+    "con-60",
+    "pen-63"
    ],
    "choices": [
     [
@@ -5783,21 +5891,22 @@
      "compared with"
     ],
     [
-     "fino a",
-     "as far as, until"
+     "cambiare idea",
+     "to change your mind"
     ]
    ]
   },
   "scegliamo-questa/w:decidere": {
    "lesson": "scegliamo-questa",
    "gap": [
-    "con-60",
-    "con-61"
+    "con-61",
+    "con-62"
    ],
    "whole": [
-    "con-60",
     "con-61",
-    "pro-69"
+    "con-62",
+    "pro-69",
+    "cer-24"
    ],
    "choices": [
     [
@@ -5817,12 +5926,12 @@
   "scegliamo-questa/w:contratto": {
    "lesson": "scegliamo-questa",
    "gap": [
-    "con-62",
-    "con-63"
+    "con-63",
+    "con-64"
    ],
    "whole": [
-    "con-62",
-    "con-63"
+    "con-63",
+    "con-64"
    ],
    "choices": [
     [
@@ -5843,12 +5952,12 @@
   "scegliamo-questa/w:proprietario": {
    "lesson": "scegliamo-questa",
    "gap": [
-    "con-64",
-    "con-65"
+    "con-65",
+    "con-66"
    ],
    "whole": [
-    "con-64",
-    "con-65"
+    "con-65",
+    "con-66"
    ],
    "choices": [
     [
@@ -5868,12 +5977,12 @@
   "scegliamo-questa/w:costoso": {
    "lesson": "scegliamo-questa",
    "gap": [
-    "con-66",
-    "con-67"
+    "con-67",
+    "con-68"
    ],
    "whole": [
-    "con-66",
-    "con-67"
+    "con-67",
+    "con-68"
    ],
    "choices": [
     [
@@ -5893,11 +6002,11 @@
   "scegliamo-questa/w:conveniente": {
    "lesson": "scegliamo-questa",
    "gap": [
-    "con-68"
+    "con-69"
    ],
    "whole": [
-    "con-68",
-    "con-69"
+    "con-69",
+    "con-70"
    ],
    "choices": [
     [
@@ -5917,13 +6026,13 @@
   "scegliamo-questa/w:compreso": {
    "lesson": "scegliamo-questa",
    "gap": [
-    "con-70",
-    "con-71"
+    "con-71",
+    "con-72"
    ],
    "whole": [
-    "con-70",
     "con-71",
-    "mar-47"
+    "con-72",
+    "mar-50"
    ],
    "choices": [
     [
@@ -5943,12 +6052,12 @@
   "scegliamo-questa/w:dividere": {
    "lesson": "scegliamo-questa",
    "gap": [
-    "con-73"
+    "con-74"
    ],
    "whole": [
-    "con-72",
     "con-73",
-    "con-74"
+    "con-74",
+    "con-75"
    ],
    "choices": [
     [
@@ -5968,13 +6077,13 @@
   "scegliamo-questa/w:spesa": {
    "lesson": "scegliamo-questa",
    "gap": [
-    "con-74",
-    "con-75"
+    "con-75",
+    "con-76"
    ],
    "whole": [
-    "con-70",
-    "con-74",
-    "con-75"
+    "con-71",
+    "con-75",
+    "con-76"
    ],
    "choices": [
     [
@@ -5994,11 +6103,11 @@
   "scegliamo-questa/w:convincere": {
    "lesson": "scegliamo-questa",
    "gap": [
-    "con-76"
+    "con-77"
    ],
    "whole": [
-    "con-76",
-    "con-77"
+    "con-77",
+    "con-78"
    ],
    "choices": [
     [
@@ -6018,12 +6127,12 @@
   "scegliamo-questa/w:abituarsi": {
    "lesson": "scegliamo-questa",
    "gap": [
-    "con-78",
-    "con-79"
+    "con-79",
+    "con-80"
    ],
    "whole": [
-    "con-78",
-    "con-79"
+    "con-79",
+    "con-80"
    ],
    "choices": [
     [
@@ -6328,11 +6437,13 @@
    "lesson": "quanti-ne-vuole",
    "gap": [
     "pro-26",
-    "pro-27"
+    "pro-27",
+    "fut-72"
    ],
    "whole": [
     "pro-26",
-    "pro-27"
+    "pro-27",
+    "fut-72"
    ],
    "choices": [
     [
@@ -6359,7 +6470,8 @@
    "whole": [
     "pro-28",
     "pro-29",
-    "pro-37"
+    "pro-37",
+    "fuo-31"
    ],
    "choices": [
     [
@@ -6409,7 +6521,8 @@
    ],
    "whole": [
     "pro-32",
-    "pro-33"
+    "pro-33",
+    "fut-36"
    ],
    "choices": [
     [
@@ -6433,7 +6546,8 @@
    ],
    "whole": [
     "pro-34",
-    "pro-35"
+    "pro-35",
+    "cer-68"
    ],
    "choices": [
     [
@@ -6458,7 +6572,8 @@
    ],
    "whole": [
     "pro-36",
-    "pro-37"
+    "pro-37",
+    "tiv-70"
    ],
    "choices": [
     [
@@ -6604,11 +6719,14 @@
    "lesson": "ordino-online",
    "gap": [
     "pro-48",
-    "pro-49"
+    "pro-49",
+    "pen-59"
    ],
    "whole": [
     "pro-48",
-    "pro-49"
+    "pro-49",
+    "gir-65",
+    "pen-59"
    ],
    "choices": [
     [
@@ -6771,8 +6889,8 @@
      "even if, although"
     ],
     [
-     "buona guarigione!",
-     "get well soon!"
+     "messaggio vocale",
+     "voice message"
     ]
    ]
   },
@@ -6785,7 +6903,7 @@
    "whole": [
     "pro-62",
     "pro-63",
-    "mar-58"
+    "mar-61"
    ],
    "choices": [
     [
@@ -6917,12 +7035,12 @@
      "can you help me?"
     ],
     [
-     "scusami!",
-     "I'm sorry!, forgive me!"
+     "giro del mondo",
+     "trip around the world"
     ],
     [
-     "andare d'accordo",
-     "to get on well"
+     "scusami!",
+     "I'm sorry!, forgive me!"
     ]
    ]
   },
@@ -6959,7 +7077,8 @@
    ],
    "whole": [
     "pro-76",
-    "pro-77"
+    "pro-77",
+    "cer-50"
    ],
    "choices": [
     [
@@ -6979,10 +7098,12 @@
   "mi-puo-aiutare/w:telefonare": {
    "lesson": "mi-puo-aiutare",
    "gap": [
-    "pro-78"
+    "pro-78",
+    "pro-79"
    ],
    "whole": [
-    "pro-78"
+    "pro-78",
+    "pro-79"
    ],
    "choices": [
     [
@@ -7146,8 +7267,8 @@
      "thanks for everything"
     ],
     [
-     "più piano",
-     "more slowly"
+     "lingua madre",
+     "native language, native speaker"
     ]
    ],
    "picture": "a tube of sun cream with a sun on it"
@@ -7212,7 +7333,7 @@
    "whole": [
     "mar-19",
     "mar-20",
-    "mar-61"
+    "mar-64"
    ],
    "choices": [
     [
@@ -7257,10 +7378,13 @@
   },
   "il-volo-e-in-ritardo/w:arrivo": {
    "lesson": "il-volo-e-in-ritardo",
-   "gap": [],
+   "gap": [
+    "mar-24"
+   ],
    "whole": [
     "mar-23",
-    "mar-24"
+    "mar-24",
+    "mar-25"
    ],
    "choices": [
     [
@@ -7280,11 +7404,11 @@
   "il-volo-e-in-ritardo/w:passeggero": {
    "lesson": "il-volo-e-in-ritardo",
    "gap": [
-    "mar-25"
+    "mar-26"
    ],
    "whole": [
-    "mar-25",
-    "mar-26"
+    "mar-26",
+    "mar-27"
    ],
    "choices": [
     [
@@ -7304,11 +7428,11 @@
   "il-volo-e-in-ritardo/w:cancellare": {
    "lesson": "il-volo-e-in-ritardo",
    "gap": [
-    "mar-27"
+    "mar-28"
    ],
    "whole": [
-    "mar-27",
-    "mar-28"
+    "mar-28",
+    "mar-29"
    ],
    "choices": [
     [
@@ -7328,12 +7452,12 @@
   "il-volo-e-in-ritardo/w:finestrino": {
    "lesson": "il-volo-e-in-ritardo",
    "gap": [
-    "mar-29",
-    "mar-30"
+    "mar-30",
+    "mar-31"
    ],
    "whole": [
-    "mar-29",
-    "mar-30"
+    "mar-30",
+    "mar-31"
    ],
    "choices": [
     [
@@ -7354,10 +7478,12 @@
   "il-volo-e-in-ritardo/w:decollare": {
    "lesson": "il-volo-e-in-ritardo",
    "gap": [
-    "mar-31"
+    "mar-32",
+    "mar-33"
    ],
    "whole": [
-    "mar-31"
+    "mar-32",
+    "mar-33"
    ],
    "choices": [
     [
@@ -7378,12 +7504,12 @@
   "il-volo-e-in-ritardo/w:atterrare": {
    "lesson": "il-volo-e-in-ritardo",
    "gap": [
-    "mar-32",
-    "mar-33"
+    "mar-34",
+    "mar-35"
    ],
    "whole": [
-    "mar-32",
-    "mar-33"
+    "mar-34",
+    "mar-35"
    ],
    "choices": [
     [
@@ -7404,12 +7530,12 @@
   "il-volo-e-in-ritardo/c:carta-d-imbarco": {
    "lesson": "il-volo-e-in-ritardo",
    "phraseGap": [
-    "mar-34",
-    "mar-35"
+    "mar-36",
+    "mar-37"
    ],
    "whole": [
-    "mar-34",
-    "mar-35"
+    "mar-36",
+    "mar-37"
    ],
    "choices": [
     [
@@ -7429,9 +7555,13 @@
   },
   "il-volo-e-in-ritardo/w:uscita": {
    "lesson": "il-volo-e-in-ritardo",
-   "gap": [],
+   "gap": [
+    "mar-39"
+   ],
    "whole": [
-    "mar-36"
+    "mar-38",
+    "mar-39",
+    "mar-40"
    ],
    "choices": [
     [
@@ -7452,12 +7582,12 @@
   "il-volo-e-in-ritardo/w:coincidenza": {
    "lesson": "il-volo-e-in-ritardo",
    "gap": [
-    "mar-38",
-    "mar-39"
+    "mar-41",
+    "mar-42"
    ],
    "whole": [
-    "mar-38",
-    "mar-39"
+    "mar-41",
+    "mar-42"
    ],
    "choices": [
     [
@@ -7477,11 +7607,11 @@
   "una-camera-con-vista/w:disponibile": {
    "lesson": "una-camera-con-vista",
    "gap": [
-    "mar-40"
+    "mar-43"
    ],
    "whole": [
-    "mar-40",
-    "mar-41"
+    "mar-43",
+    "mar-44"
    ],
    "choices": [
     [
@@ -7501,11 +7631,11 @@
   "una-camera-con-vista/w:confermare": {
    "lesson": "una-camera-con-vista",
    "gap": [
-    "mar-43"
+    "mar-46"
    ],
    "whole": [
-    "mar-42",
-    "mar-43"
+    "mar-45",
+    "mar-46"
    ],
    "choices": [
     [
@@ -7525,11 +7655,11 @@
   "una-camera-con-vista/w:matrimoniale": {
    "lesson": "una-camera-con-vista",
    "gap": [
-    "mar-45"
+    "mar-48"
    ],
    "whole": [
-    "mar-44",
-    "mar-45"
+    "mar-47",
+    "mar-48"
    ],
    "choices": [
     [
@@ -7549,12 +7679,12 @@
   "una-camera-con-vista/c:mezza-pensione": {
    "lesson": "una-camera-con-vista",
    "phraseGap": [
-    "mar-46",
-    "mar-47"
+    "mar-49",
+    "mar-50"
    ],
    "whole": [
-    "mar-46",
-    "mar-47"
+    "mar-49",
+    "mar-50"
    ],
    "choices": [
     [
@@ -7574,12 +7704,12 @@
   "una-camera-con-vista/c:aria-condizionata": {
    "lesson": "una-camera-con-vista",
    "phraseGap": [
-    "mar-48",
-    "mar-49"
+    "mar-51",
+    "mar-52"
    ],
    "whole": [
-    "mar-48",
-    "mar-49"
+    "mar-51",
+    "mar-52"
    ],
    "choices": [
     [
@@ -7599,11 +7729,11 @@
   "una-camera-con-vista/w:lenzuolo": {
    "lesson": "una-camera-con-vista",
    "gap": [
-    "mar-50"
+    "mar-53"
    ],
    "whole": [
-    "mar-50",
-    "mar-51"
+    "mar-53",
+    "mar-54"
    ],
    "choices": [
     [
@@ -7624,12 +7754,12 @@
   "una-camera-con-vista/w:rubinetto": {
    "lesson": "una-camera-con-vista",
    "gap": [
-    "mar-52",
-    "mar-53"
+    "mar-55",
+    "mar-56"
    ],
    "whole": [
-    "mar-52",
-    "mar-53"
+    "mar-55",
+    "mar-56"
    ],
    "choices": [
     [
@@ -7650,12 +7780,12 @@
   "una-camera-con-vista/w:zanzara": {
    "lesson": "una-camera-con-vista",
    "gap": [
-    "mar-54",
-    "mar-55"
+    "mar-57",
+    "mar-58"
    ],
    "whole": [
-    "mar-54",
-    "mar-55"
+    "mar-57",
+    "mar-58"
    ],
    "choices": [
     [
@@ -7676,12 +7806,12 @@
   "una-camera-con-vista/c:piano-terra": {
    "lesson": "una-camera-con-vista",
    "phraseGap": [
-    "mar-56",
-    "mar-57"
+    "mar-59",
+    "mar-60"
    ],
    "whole": [
-    "mar-56",
-    "mar-57"
+    "mar-59",
+    "mar-60"
    ],
    "choices": [
     [
@@ -7701,12 +7831,12 @@
   "una-camera-con-vista/w:lamentarsi": {
    "lesson": "una-camera-con-vista",
    "gap": [
-    "mar-58",
-    "mar-59"
+    "mar-61",
+    "mar-62"
    ],
    "whole": [
-    "mar-58",
-    "mar-59"
+    "mar-61",
+    "mar-62"
    ],
    "choices": [
     [
@@ -7726,12 +7856,12 @@
   "una-vacanza-indimenticabile/w:panorama": {
    "lesson": "una-vacanza-indimenticabile",
    "gap": [
-    "mar-60",
-    "mar-61"
+    "mar-63",
+    "mar-64"
    ],
    "whole": [
-    "mar-60",
-    "mar-61"
+    "mar-63",
+    "mar-64"
    ],
    "choices": [
     [
@@ -7752,11 +7882,11 @@
   "una-vacanza-indimenticabile/w:indimenticabile": {
    "lesson": "una-vacanza-indimenticabile",
    "gap": [
-    "mar-63"
+    "mar-66"
    ],
    "whole": [
-    "mar-62",
-    "mar-63"
+    "mar-65",
+    "mar-66"
    ],
    "choices": [
     [
@@ -7776,12 +7906,12 @@
   "una-vacanza-indimenticabile/w:abbronzato": {
    "lesson": "una-vacanza-indimenticabile",
    "gap": [
-    "mar-64",
-    "mar-65"
+    "mar-67",
+    "mar-68"
    ],
    "whole": [
-    "mar-64",
-    "mar-65"
+    "mar-67",
+    "mar-68"
    ],
    "choices": [
     [
@@ -7801,11 +7931,11 @@
   "una-vacanza-indimenticabile/w:rilassante": {
    "lesson": "una-vacanza-indimenticabile",
    "gap": [
-    "mar-66"
+    "mar-69"
    ],
    "whole": [
-    "mar-66",
-    "mar-67"
+    "mar-69",
+    "mar-70"
    ],
    "choices": [
     [
@@ -7825,12 +7955,12 @@
   "una-vacanza-indimenticabile/w:visita": {
    "lesson": "una-vacanza-indimenticabile",
    "gap": [
-    "mar-68",
-    "mar-69"
+    "mar-71",
+    "mar-72"
    ],
    "whole": [
-    "mar-68",
-    "mar-69"
+    "mar-71",
+    "mar-72"
    ],
    "choices": [
     [
@@ -7850,12 +7980,12 @@
   "una-vacanza-indimenticabile/w:tradizione": {
    "lesson": "una-vacanza-indimenticabile",
    "gap": [
-    "mar-70",
-    "mar-71"
+    "mar-73",
+    "mar-74"
    ],
    "whole": [
-    "mar-70",
-    "mar-71"
+    "mar-73",
+    "mar-74"
    ],
    "choices": [
     [
@@ -7875,12 +8005,12 @@
   "una-vacanza-indimenticabile/c:piatto-tipico": {
    "lesson": "una-vacanza-indimenticabile",
    "phraseGap": [
-    "mar-72",
-    "mar-73"
+    "mar-75",
+    "mar-76"
    ],
    "whole": [
-    "mar-72",
-    "mar-73"
+    "mar-75",
+    "mar-76"
    ],
    "choices": [
     [
@@ -7900,12 +8030,12 @@
   "una-vacanza-indimenticabile/w:chiacchierare": {
    "lesson": "una-vacanza-indimenticabile",
    "gap": [
-    "mar-74",
-    "mar-75"
+    "mar-77",
+    "mar-78"
    ],
    "whole": [
-    "mar-74",
-    "mar-75"
+    "mar-77",
+    "mar-78"
    ],
    "choices": [
     [
@@ -7925,11 +8055,11 @@
   "una-vacanza-indimenticabile/w:delusione": {
    "lesson": "una-vacanza-indimenticabile",
    "gap": [
-    "mar-76"
+    "mar-79"
    ],
    "whole": [
-    "mar-76",
-    "mar-77"
+    "mar-79",
+    "mar-80"
    ],
    "choices": [
     [
@@ -7949,12 +8079,12 @@
   "una-vacanza-indimenticabile/w:paesaggio": {
    "lesson": "una-vacanza-indimenticabile",
    "gap": [
-    "mar-78",
-    "mar-79"
+    "mar-81",
+    "mar-82"
    ],
    "whole": [
-    "mar-78",
-    "mar-79"
+    "mar-81",
+    "mar-82"
    ],
    "choices": [
     [
@@ -7971,6 +8101,5905 @@
     ]
    ],
    "picture": "hills, trees and a small house"
+  },
+  "qui-si-cammina/w:vietato": {
+   "lesson": "qui-si-cammina",
+   "gap": [
+    "gir-3"
+   ],
+   "whole": [
+    "gir-3",
+    "gir-4"
+   ],
+   "choices": [
+    [
+     "giapponese",
+     "Japanese"
+    ],
+    [
+     "pericoloso",
+     "dangerous"
+    ],
+    [
+     "russo",
+     "Russian"
+    ]
+   ],
+   "picture": "a round red no-entry sign"
+  },
+  "qui-si-cammina/w:cartello": {
+   "lesson": "qui-si-cammina",
+   "gap": [
+    "gir-5",
+    "gir-6",
+    "gir-15"
+   ],
+   "whole": [
+    "gir-5",
+    "gir-6",
+    "gir-15",
+    "gir-17",
+    "fuo-25"
+   ],
+   "choices": [
+    [
+     "semaforo",
+     "traffic lights"
+    ],
+    [
+     "marciapiede",
+     "pavement"
+    ],
+    [
+     "incrocio",
+     "crossroads"
+    ]
+   ],
+   "picture": "a road sign"
+  },
+  "qui-si-cammina/w:attraversare": {
+   "lesson": "qui-si-cammina",
+   "gap": [
+    "gir-8"
+   ],
+   "whole": [
+    "gir-7",
+    "gir-8"
+   ],
+   "choices": [
+    [
+     "indicare",
+     "to point to"
+    ],
+    [
+     "superare",
+     "to go past"
+    ],
+    [
+     "seguire",
+     "to follow"
+    ]
+   ],
+   "picture": "a person on a zebra crossing"
+  },
+  "qui-si-cammina/w:incrocio": {
+   "lesson": "qui-si-cammina",
+   "gap": [
+    "gir-10"
+   ],
+   "whole": [
+    "gir-9",
+    "gir-10"
+   ],
+   "choices": [
+    [
+     "semaforo",
+     "traffic lights"
+    ],
+    [
+     "marciapiede",
+     "pavement"
+    ],
+    [
+     "cartello",
+     "sign"
+    ]
+   ]
+  },
+  "qui-si-cammina/w:semaforo": {
+   "lesson": "qui-si-cammina",
+   "gap": [
+    "gir-12"
+   ],
+   "whole": [
+    "gir-8",
+    "gir-11",
+    "gir-12"
+   ],
+   "choices": [
+    [
+     "incrocio",
+     "crossroads"
+    ],
+    [
+     "cartello",
+     "sign"
+    ],
+    [
+     "marciapiede",
+     "pavement"
+    ]
+   ],
+   "picture": "traffic lights showing green"
+  },
+  "qui-si-cammina/w:marciapiede": {
+   "lesson": "qui-si-cammina",
+   "gap": [
+    "gir-13",
+    "gir-14"
+   ],
+   "whole": [
+    "gir-13",
+    "gir-14"
+   ],
+   "choices": [
+    [
+     "cartello",
+     "sign"
+    ],
+    [
+     "semaforo",
+     "traffic lights"
+    ],
+    [
+     "incrocio",
+     "crossroads"
+    ]
+   ]
+  },
+  "qui-si-cammina/w:seguire": {
+   "lesson": "qui-si-cammina",
+   "gap": [
+    "gir-16"
+   ],
+   "whole": [
+    "gir-15",
+    "gir-16"
+   ],
+   "choices": [
+    [
+     "indicare",
+     "to point to"
+    ],
+    [
+     "superare",
+     "to go past"
+    ],
+    [
+     "attraversare",
+     "to cross"
+    ]
+   ]
+  },
+  "qui-si-cammina/w:indicare": {
+   "lesson": "qui-si-cammina",
+   "gap": [
+    "gir-17",
+    "gir-18"
+   ],
+   "whole": [
+    "gir-17",
+    "gir-18"
+   ],
+   "choices": [
+    [
+     "seguire",
+     "to follow"
+    ],
+    [
+     "attraversare",
+     "to cross"
+    ],
+    [
+     "superare",
+     "to go past"
+    ]
+   ]
+  },
+  "qui-si-cammina/w:superare": {
+   "lesson": "qui-si-cammina",
+   "gap": [
+    "gir-20"
+   ],
+   "whole": [
+    "gir-19",
+    "gir-20"
+   ],
+   "choices": [
+    [
+     "seguire",
+     "to follow"
+    ],
+    [
+     "indicare",
+     "to point to"
+    ],
+    [
+     "attraversare",
+     "to cross"
+    ]
+   ]
+  },
+  "ci-vuole-pazienza/w:bisogna": {
+   "lesson": "ci-vuole-pazienza",
+   "gap": [
+    "gir-22"
+   ],
+   "whole": [
+    "gir-21",
+    "gir-22",
+    "cer-60",
+    "fuo-25"
+   ],
+   "choices": [
+    [
+     "ogni",
+     "every"
+    ],
+    [
+     "doppio",
+     "double"
+    ],
+    [
+     "singolo",
+     "single"
+    ]
+   ]
+  },
+  "ci-vuole-pazienza/c:ci-vuole": {
+   "lesson": "ci-vuole-pazienza",
+   "phraseGap": [
+    "gir-23",
+    "gir-24"
+   ],
+   "whole": [
+    "gir-23",
+    "gir-24",
+    "gir-76",
+    "cer-34",
+    "fuo-74"
+   ],
+   "choices": [
+    [
+     "fa bel tempo",
+     "the weather is nice"
+    ],
+    [
+     "mi sono divertito",
+     "I had fun"
+    ],
+    [
+     "senta",
+     "excuse me (to get attention)"
+    ]
+   ]
+  },
+  "ci-vuole-pazienza/c:ci-vogliono": {
+   "lesson": "ci-vuole-pazienza",
+   "phraseGap": [
+    "gir-25",
+    "gir-26"
+   ],
+   "whole": [
+    "gir-25",
+    "gir-26"
+   ],
+   "choices": [
+    [
+     "a piedi",
+     "on foot"
+    ],
+    [
+     "piatto tipico",
+     "local speciality"
+    ],
+    [
+     "grazie lo stesso",
+     "thanks anyway"
+    ]
+   ]
+  },
+  "ci-vuole-pazienza/w:abbonamento": {
+   "lesson": "ci-vuole-pazienza",
+   "gap": [
+    "gir-28",
+    "gir-29"
+   ],
+   "whole": [
+    "gir-27",
+    "gir-28",
+    "gir-29",
+    "gir-75",
+    "fut-71"
+   ],
+   "choices": [
+    [
+     "distributore",
+     "vending machine"
+    ],
+    [
+     "multa",
+     "fine"
+    ],
+    [
+     "rubinetto",
+     "tap"
+    ]
+   ],
+   "picture": "a travel card with a photo"
+  },
+  "ci-vuole-pazienza/w:valido": {
+   "lesson": "ci-vuole-pazienza",
+   "gap": [
+    "gir-30",
+    "gir-31"
+   ],
+   "whole": [
+    "gir-24",
+    "gir-30",
+    "gir-31"
+   ],
+   "choices": [
+    [
+     "ridotto",
+     "reduced"
+    ],
+    [
+     "incluso",
+     "included"
+    ],
+    [
+     "ultimo",
+     "last"
+    ]
+   ]
+  },
+  "ci-vuole-pazienza/w:timbrare": {
+   "lesson": "ci-vuole-pazienza",
+   "gap": [
+    "gir-21",
+    "gir-32"
+   ],
+   "whole": [
+    "gir-21",
+    "gir-32"
+   ],
+   "choices": [
+    [
+     "visitare",
+     "to visit"
+    ],
+    [
+     "sbagliare",
+     "to get wrong"
+    ],
+    [
+     "chiedere",
+     "to ask"
+    ]
+   ],
+   "picture": "a ticket going into a yellow machine"
+  },
+  "ci-vuole-pazienza/w:multa": {
+   "lesson": "ci-vuole-pazienza",
+   "gap": [
+    "gir-33",
+    "gir-34"
+   ],
+   "whole": [
+    "gir-33",
+    "gir-34"
+   ],
+   "choices": [
+    [
+     "distributore",
+     "vending machine"
+    ],
+    [
+     "abbonamento",
+     "season ticket"
+    ],
+    [
+     "nebbia",
+     "fog"
+    ]
+   ]
+  },
+  "ci-vuole-pazienza/w:controllore": {
+   "lesson": "ci-vuole-pazienza",
+   "gap": [
+    "gir-35",
+    "gir-36"
+   ],
+   "whole": [
+    "gir-35",
+    "gir-36"
+   ],
+   "choices": [
+    [
+     "multa",
+     "fine"
+    ],
+    [
+     "distributore",
+     "vending machine"
+    ],
+    [
+     "volo",
+     "flight"
+    ]
+   ],
+   "picture": "a person in uniform checking a ticket"
+  },
+  "ci-vuole-pazienza/w:ridotto": {
+   "lesson": "ci-vuole-pazienza",
+   "gap": [
+    "gir-37",
+    "gir-38"
+   ],
+   "whole": [
+    "gir-37",
+    "gir-38"
+   ],
+   "choices": [
+    [
+     "valido",
+     "valid"
+    ],
+    [
+     "buio",
+     "dark"
+    ],
+    [
+     "antico",
+     "ancient"
+    ]
+   ]
+  },
+  "ci-vuole-pazienza/w:distributore": {
+   "lesson": "ci-vuole-pazienza",
+   "gap": [
+    "gir-39",
+    "gir-40"
+   ],
+   "whole": [
+    "gir-39",
+    "gir-40"
+   ],
+   "choices": [
+    [
+     "abbonamento",
+     "season ticket"
+    ],
+    [
+     "multa",
+     "fine"
+    ],
+    [
+     "bagaglio",
+     "luggage"
+    ]
+   ],
+   "picture": "a ticket machine"
+  },
+  "sto-arrivando/w:perdersi": {
+   "lesson": "sto-arrivando",
+   "gap": [
+    "gir-44"
+   ],
+   "whole": [
+    "gir-44",
+    "gir-45"
+   ],
+   "choices": [
+    [
+     "richiamare",
+     "to call back"
+    ],
+    [
+     "avvicinarsi",
+     "to come closer"
+    ],
+    [
+     "mandare",
+     "to send"
+    ]
+   ]
+  },
+  "sto-arrivando/w:richiamare": {
+   "lesson": "sto-arrivando",
+   "gap": [
+    "gir-47"
+   ],
+   "whole": [
+    "gir-46",
+    "gir-47"
+   ],
+   "choices": [
+    [
+     "avvicinarsi",
+     "to come closer"
+    ],
+    [
+     "perdersi",
+     "to get lost"
+    ],
+    [
+     "cadere",
+     "to fall"
+    ]
+   ]
+  },
+  "sto-arrivando/c:non-c-e-campo": {
+   "lesson": "sto-arrivando",
+   "phraseGap": [
+    "gir-48",
+    "gir-49"
+   ],
+   "whole": [
+    "gir-48",
+    "gir-49"
+   ],
+   "choices": [
+    [
+     "un momento",
+     "one moment"
+    ],
+    [
+     "ti va",
+     "do you feel like"
+    ],
+    [
+     "pista ciclabile",
+     "cycle path"
+    ]
+   ]
+  },
+  "sto-arrivando/w:proprio": {
+   "lesson": "sto-arrivando",
+   "gap": [
+    "gir-51"
+   ],
+   "whole": [
+    "gir-50",
+    "gir-51",
+    "fuo-1"
+   ],
+   "choices": [
+    [
+     "laggiù",
+     "over there"
+    ],
+    [
+     "sì",
+     "yes"
+    ],
+    [
+     "bene",
+     "well"
+    ]
+   ]
+  },
+  "sto-arrivando/w:laggiù": {
+   "lesson": "sto-arrivando",
+   "gap": [
+    "gir-52"
+   ],
+   "whole": [
+    "gir-52",
+    "gir-53"
+   ],
+   "choices": [
+    [
+     "proprio",
+     "right"
+    ],
+    [
+     "anche",
+     "also"
+    ],
+    [
+     "non",
+     "not"
+    ]
+   ]
+  },
+  "sto-arrivando/w:indicazione": {
+   "lesson": "sto-arrivando",
+   "gap": [
+    "gir-54",
+    "gir-55"
+   ],
+   "whole": [
+    "gir-54",
+    "gir-55"
+   ],
+   "choices": [
+    [
+     "posizione",
+     "position"
+    ],
+    [
+     "cellulare",
+     "mobile phone"
+    ],
+    [
+     "cognome",
+     "surname"
+    ]
+   ]
+  },
+  "sto-arrivando/w:avvicinarsi": {
+   "lesson": "sto-arrivando",
+   "gap": [
+    "gir-56"
+   ],
+   "whole": [
+    "gir-56",
+    "gir-57"
+   ],
+   "choices": [
+    [
+     "perdersi",
+     "to get lost"
+    ],
+    [
+     "richiamare",
+     "to call back"
+    ],
+    [
+     "rompere",
+     "to break"
+    ]
+   ]
+  },
+  "sto-arrivando/c:un-momento": {
+   "lesson": "sto-arrivando",
+   "phraseGap": [
+    "gir-58",
+    "gir-59"
+   ],
+   "whole": [
+    "gir-58",
+    "gir-59"
+   ],
+   "choices": [
+    [
+     "non c'è campo",
+     "there's no signal"
+    ],
+    [
+     "grazie",
+     "thank you"
+    ],
+    [
+     "oggetti smarriti",
+     "lost property"
+    ]
+   ]
+  },
+  "sto-arrivando/w:posizione": {
+   "lesson": "sto-arrivando",
+   "gap": [
+    "gir-60",
+    "gir-61"
+   ],
+   "whole": [
+    "gir-60",
+    "gir-61"
+   ],
+   "choices": [
+    [
+     "indicazione",
+     "direction"
+    ],
+    [
+     "notizia",
+     "piece of news"
+    ],
+    [
+     "telefonata",
+     "phone call"
+    ]
+   ],
+   "picture": "a map pin on a phone"
+  },
+  "in-comune/w:comune": {
+   "lesson": "in-comune",
+   "gap": [
+    "gir-62"
+   ],
+   "whole": [
+    "gir-62",
+    "gir-63"
+   ],
+   "choices": [
+    [
+     "fotocopia",
+     "photocopy"
+    ],
+    [
+     "tessera",
+     "card"
+    ],
+    [
+     "certificato",
+     "certificate"
+    ]
+   ],
+   "picture": "a town hall with a clock and a flag"
+  },
+  "in-comune/w:certificato": {
+   "lesson": "in-comune",
+   "gap": [
+    "gir-64",
+    "gir-65"
+   ],
+   "whole": [
+    "gir-64",
+    "gir-65"
+   ],
+   "choices": [
+    [
+     "comune",
+     "town hall"
+    ],
+    [
+     "fotocopia",
+     "photocopy"
+    ],
+    [
+     "turno",
+     "turn"
+    ]
+   ]
+  },
+  "in-comune/w:fotocopia": {
+   "lesson": "in-comune",
+   "gap": [
+    "gir-66",
+    "gir-67"
+   ],
+   "whole": [
+    "gir-66",
+    "gir-67",
+    "cer-48"
+   ],
+   "choices": [
+    [
+     "comune",
+     "town hall"
+    ],
+    [
+     "turno",
+     "turn"
+    ],
+    [
+     "certificato",
+     "certificate"
+    ]
+   ]
+  },
+  "in-comune/w:ritirare": {
+   "lesson": "in-comune",
+   "gap": [
+    "gir-68",
+    "gir-69"
+   ],
+   "whole": [
+    "gir-68",
+    "gir-69"
+   ],
+   "choices": [
+    [
+     "scadere",
+     "to expire"
+    ],
+    [
+     "consegnare",
+     "to hand in"
+    ],
+    [
+     "rinnovare",
+     "to renew"
+    ]
+   ]
+  },
+  "in-comune/w:consegnare": {
+   "lesson": "in-comune",
+   "gap": [
+    "gir-71"
+   ],
+   "whole": [
+    "gir-70",
+    "gir-71"
+   ],
+   "choices": [
+    [
+     "scadere",
+     "to expire"
+    ],
+    [
+     "rinnovare",
+     "to renew"
+    ],
+    [
+     "ritirare",
+     "to pick up"
+    ]
+   ]
+  },
+  "in-comune/w:scadere": {
+   "lesson": "in-comune",
+   "gap": [
+    "gir-72",
+    "gir-73"
+   ],
+   "whole": [
+    "gir-72",
+    "gir-73"
+   ],
+   "choices": [
+    [
+     "rinnovare",
+     "to renew"
+    ],
+    [
+     "ritirare",
+     "to pick up"
+    ],
+    [
+     "consegnare",
+     "to hand in"
+    ]
+   ]
+  },
+  "in-comune/w:rinnovare": {
+   "lesson": "in-comune",
+   "gap": [
+    "gir-74",
+    "gir-75"
+   ],
+   "whole": [
+    "gir-74",
+    "gir-75"
+   ],
+   "choices": [
+    [
+     "consegnare",
+     "to hand in"
+    ],
+    [
+     "ritirare",
+     "to pick up"
+    ],
+    [
+     "scadere",
+     "to expire"
+    ]
+   ]
+  },
+  "in-comune/w:tessera": {
+   "lesson": "in-comune",
+   "gap": [
+    "gir-76"
+   ],
+   "whole": [
+    "gir-68",
+    "gir-73",
+    "gir-74",
+    "gir-76",
+    "fut-36"
+   ],
+   "choices": [
+    [
+     "fotocopia",
+     "photocopy"
+    ],
+    [
+     "turno",
+     "turn"
+    ],
+    [
+     "certificato",
+     "certificate"
+    ]
+   ],
+   "picture": "a library card"
+  },
+  "in-comune/w:turno": {
+   "lesson": "in-comune",
+   "gap": [
+    "gir-77",
+    "gir-78"
+   ],
+   "whole": [
+    "gir-77",
+    "gir-78"
+   ],
+   "choices": [
+    [
+     "tessera",
+     "card"
+    ],
+    [
+     "fotocopia",
+     "photocopy"
+    ],
+    [
+     "certificato",
+     "certificate"
+    ]
+   ]
+  },
+  "in-comune/w:necessario": {
+   "lesson": "in-comune",
+   "gap": [
+    "gir-79",
+    "gir-80"
+   ],
+   "whole": [
+    "gir-79",
+    "gir-80"
+   ],
+   "choices": [
+    [
+     "povero",
+     "poor"
+    ],
+    [
+     "straniero",
+     "foreign"
+    ],
+    [
+     "cinese",
+     "Chinese"
+    ]
+   ]
+  },
+  "il-colloquio/w:esperienza": {
+   "lesson": "il-colloquio",
+   "gap": [
+    "cer-1"
+   ],
+   "whole": [
+    "cer-1",
+    "cer-2"
+   ],
+   "choices": [
+    [
+     "azienda",
+     "company"
+    ],
+    [
+     "colloquio",
+     "interview"
+    ],
+    [
+     "stipendio",
+     "salary"
+    ]
+   ]
+  },
+  "il-colloquio/w:colloquio": {
+   "lesson": "il-colloquio",
+   "gap": [
+    "cer-3",
+    "cer-4"
+   ],
+   "whole": [
+    "cer-3",
+    "cer-4"
+   ],
+   "choices": [
+    [
+     "capo",
+     "boss"
+    ],
+    [
+     "curriculum",
+     "CV"
+    ],
+    [
+     "stipendio",
+     "salary"
+    ]
+   ],
+   "picture": "two people talking across a desk"
+  },
+  "il-colloquio/w:curriculum": {
+   "lesson": "il-colloquio",
+   "gap": [
+    "cer-5",
+    "cer-6"
+   ],
+   "whole": [
+    "cer-5",
+    "cer-6"
+   ],
+   "choices": [
+    [
+     "capo",
+     "boss"
+    ],
+    [
+     "azienda",
+     "company"
+    ],
+    [
+     "responsabile",
+     "person in charge"
+    ]
+   ],
+   "picture": "a sheet with a photo and a list"
+  },
+  "il-colloquio/w:azienda": {
+   "lesson": "il-colloquio",
+   "gap": [
+    "cer-7"
+   ],
+   "whole": [
+    "cer-7",
+    "cer-8"
+   ],
+   "choices": [
+    [
+     "responsabile",
+     "person in charge"
+    ],
+    [
+     "colloquio",
+     "interview"
+    ],
+    [
+     "curriculum",
+     "CV"
+    ]
+   ]
+  },
+  "il-colloquio/w:assumere": {
+   "lesson": "il-colloquio",
+   "gap": [
+    "cer-9",
+    "cer-10"
+   ],
+   "whole": [
+    "cer-9",
+    "cer-10",
+    "cer-77"
+   ],
+   "choices": [
+    [
+     "lavorare",
+     "to work"
+    ],
+    [
+     "fare",
+     "to do"
+    ],
+    [
+     "firmare",
+     "to sign"
+    ]
+   ]
+  },
+  "il-colloquio/w:stipendio": {
+   "lesson": "il-colloquio",
+   "gap": [
+    "cer-11",
+    "cer-12"
+   ],
+   "whole": [
+    "cer-11",
+    "cer-12"
+   ],
+   "choices": [
+    [
+     "esperienza",
+     "experience"
+    ],
+    [
+     "curriculum",
+     "CV"
+    ],
+    [
+     "azienda",
+     "company"
+    ]
+   ]
+  },
+  "il-colloquio/c:tempo-pieno": {
+   "lesson": "il-colloquio",
+   "phraseGap": [
+    "cer-13",
+    "cer-14"
+   ],
+   "whole": [
+    "cer-13",
+    "cer-14"
+   ],
+   "choices": [
+    [
+     "non mi piace",
+     "I don't like (it)"
+    ],
+    [
+     "cartoni animati",
+     "cartoons"
+    ],
+    [
+     "buon appetito",
+     "enjoy your meal"
+    ]
+   ]
+  },
+  "il-colloquio/w:part-time": {
+   "lesson": "il-colloquio",
+   "gap": [
+    "cer-15"
+   ],
+   "whole": [
+    "cer-15",
+    "cer-16"
+   ],
+   "choices": [
+    [
+     "il",
+     "the"
+    ],
+    [
+     "oggi",
+     "today"
+    ],
+    [
+     "con",
+     "with"
+    ]
+   ]
+  },
+  "il-colloquio/w:capo": {
+   "lesson": "il-colloquio",
+   "gap": [
+    "cer-17",
+    "cer-18",
+    "tiv-73"
+   ],
+   "whole": [
+    "cer-17",
+    "cer-18",
+    "cer-60",
+    "tiv-73"
+   ],
+   "choices": [
+    [
+     "stipendio",
+     "salary"
+    ],
+    [
+     "esperienza",
+     "experience"
+    ],
+    [
+     "azienda",
+     "company"
+    ]
+   ]
+  },
+  "il-colloquio/w:responsabile": {
+   "lesson": "il-colloquio",
+   "gap": [
+    "cer-19"
+   ],
+   "whole": [
+    "cer-19",
+    "cer-20"
+   ],
+   "choices": [
+    [
+     "azienda",
+     "company"
+    ],
+    [
+     "curriculum",
+     "CV"
+    ],
+    [
+     "esperienza",
+     "experience"
+    ]
+   ]
+  },
+  "so-usare-il-computer/w:usare": {
+   "lesson": "so-usare-il-computer",
+   "gap": [
+    "cer-22"
+   ],
+   "whole": [
+    "cer-21",
+    "cer-22",
+    "pen-83",
+    "fuo-30"
+   ],
+   "choices": [
+    [
+     "tradurre",
+     "to translate"
+    ],
+    [
+     "assumere",
+     "to hire"
+    ],
+    [
+     "lavorare",
+     "to work"
+    ]
+   ]
+  },
+  "so-usare-il-computer/w:capace": {
+   "lesson": "so-usare-il-computer",
+   "gap": [
+    "cer-23",
+    "cer-24"
+   ],
+   "whole": [
+    "cer-23",
+    "cer-24"
+   ],
+   "choices": [
+    [
+     "paziente",
+     "patient"
+    ],
+    [
+     "organizzato",
+     "organised"
+    ],
+    [
+     "puntuale",
+     "punctual"
+    ]
+   ]
+  },
+  "so-usare-il-computer/w:puntuale": {
+   "lesson": "so-usare-il-computer",
+   "gap": [
+    "cer-25"
+   ],
+   "whole": [
+    "cer-25",
+    "cer-26"
+   ],
+   "choices": [
+    [
+     "capace",
+     "able"
+    ],
+    [
+     "organizzato",
+     "organised"
+    ],
+    [
+     "preciso",
+     "precise"
+    ]
+   ]
+  },
+  "so-usare-il-computer/w:paziente": {
+   "lesson": "so-usare-il-computer",
+   "gap": [
+    "cer-27",
+    "cer-28"
+   ],
+   "whole": [
+    "cer-27",
+    "cer-28"
+   ],
+   "choices": [
+    [
+     "organizzato",
+     "organised"
+    ],
+    [
+     "capace",
+     "able"
+    ],
+    [
+     "puntuale",
+     "punctual"
+    ]
+   ]
+  },
+  "so-usare-il-computer/w:preciso": {
+   "lesson": "so-usare-il-computer",
+   "gap": [
+    "cer-29",
+    "cer-30"
+   ],
+   "whole": [
+    "cer-29",
+    "cer-30"
+   ],
+   "choices": [
+    [
+     "puntuale",
+     "punctual"
+    ],
+    [
+     "paziente",
+     "patient"
+    ],
+    [
+     "organizzato",
+     "organised"
+    ]
+   ]
+  },
+  "so-usare-il-computer/w:livello": {
+   "lesson": "so-usare-il-computer",
+   "gap": [
+    "cer-31",
+    "cer-32"
+   ],
+   "whole": [
+    "cer-31",
+    "cer-32"
+   ],
+   "choices": [
+    [
+     "patente",
+     "driving licence"
+    ],
+    [
+     "cuoco",
+     "cook"
+    ],
+    [
+     "impiegato",
+     "office worker"
+    ]
+   ]
+  },
+  "so-usare-il-computer/w:patente": {
+   "lesson": "so-usare-il-computer",
+   "gap": [
+    "cer-33",
+    "cer-34"
+   ],
+   "whole": [
+    "cer-33",
+    "cer-34"
+   ],
+   "choices": [
+    [
+     "livello",
+     "level"
+    ],
+    [
+     "esperienza",
+     "experience"
+    ],
+    [
+     "casa",
+     "house"
+    ]
+   ],
+   "picture": "a driving licence with a photo"
+  },
+  "so-usare-il-computer/c:lingua-madre": {
+   "lesson": "so-usare-il-computer",
+   "phraseGap": [
+    "cer-35",
+    "cer-36"
+   ],
+   "whole": [
+    "cer-35",
+    "cer-36"
+   ],
+   "choices": [
+    [
+     "non vedo l'ora!",
+     "I can't wait!"
+    ],
+    [
+     "mi dispiace",
+     "I'm sorry"
+    ],
+    [
+     "a che ora?",
+     "at what time?"
+    ]
+   ]
+  },
+  "so-usare-il-computer/w:tradurre": {
+   "lesson": "so-usare-il-computer",
+   "gap": [
+    "cer-37",
+    "cer-38"
+   ],
+   "whole": [
+    "cer-37",
+    "cer-38"
+   ],
+   "choices": [
+    [
+     "usare",
+     "to use"
+    ],
+    [
+     "fare",
+     "to do"
+    ],
+    [
+     "lavorare",
+     "to work"
+    ]
+   ]
+  },
+  "so-usare-il-computer/w:organizzato": {
+   "lesson": "so-usare-il-computer",
+   "gap": [
+    "cer-39",
+    "cer-40"
+   ],
+   "whole": [
+    "cer-39",
+    "cer-40"
+   ],
+   "choices": [
+    [
+     "capace",
+     "able"
+    ],
+    [
+     "preciso",
+     "precise"
+    ],
+    [
+     "paziente",
+     "patient"
+    ]
+   ]
+  },
+  "il-primo-giorno-di-lavoro/w:riunione": {
+   "lesson": "il-primo-giorno-di-lavoro",
+   "gap": [
+    "cer-41",
+    "cer-42"
+   ],
+   "whole": [
+    "cer-41",
+    "cer-42"
+   ],
+   "choices": [
+    [
+     "divisa",
+     "uniform"
+    ],
+    [
+     "permesso",
+     "permission"
+    ],
+    [
+     "stampante",
+     "printer"
+    ]
+   ],
+   "picture": "people around a table"
+  },
+  "il-primo-giorno-di-lavoro/c:pausa-pranzo": {
+   "lesson": "il-primo-giorno-di-lavoro",
+   "phraseGap": [
+    "cer-43",
+    "cer-44"
+   ],
+   "whole": [
+    "cer-43",
+    "cer-44"
+   ],
+   "choices": [
+    [
+     "quanto costa?",
+     "how much is it?"
+    ],
+    [
+     "mi chiamo",
+     "my name is"
+    ],
+    [
+     "crema solare",
+     "sun cream"
+    ]
+   ]
+  },
+  "il-primo-giorno-di-lavoro/w:stampante": {
+   "lesson": "il-primo-giorno-di-lavoro",
+   "gap": [
+    "cer-45",
+    "cer-46"
+   ],
+   "whole": [
+    "cer-45",
+    "cer-46"
+   ],
+   "choices": [
+    [
+     "permesso",
+     "permission"
+    ],
+    [
+     "riunione",
+     "meeting"
+    ],
+    [
+     "divisa",
+     "uniform"
+    ]
+   ],
+   "picture": "a printer with a sheet of paper coming out"
+  },
+  "il-primo-giorno-di-lavoro/w:stampare": {
+   "lesson": "il-primo-giorno-di-lavoro",
+   "gap": [
+    "cer-47",
+    "cer-48"
+   ],
+   "whole": [
+    "cer-47",
+    "cer-48"
+   ],
+   "choices": [
+    [
+     "accogliere",
+     "to welcome"
+    ],
+    [
+     "spiegare",
+     "to explain"
+    ],
+    [
+     "lavorare",
+     "to work"
+    ]
+   ]
+  },
+  "il-primo-giorno-di-lavoro/w:impegnato": {
+   "lesson": "il-primo-giorno-di-lavoro",
+   "gap": [
+    "cer-49",
+    "cer-50"
+   ],
+   "whole": [
+    "cer-49",
+    "cer-50"
+   ],
+   "choices": [
+    [
+     "occupato",
+     "taken"
+    ],
+    [
+     "preciso",
+     "precise"
+    ],
+    [
+     "paziente",
+     "patient"
+    ]
+   ]
+  },
+  "il-primo-giorno-di-lavoro/w:occupato": {
+   "lesson": "il-primo-giorno-di-lavoro",
+   "gap": [
+    "cer-51",
+    "cer-52"
+   ],
+   "whole": [
+    "cer-51",
+    "cer-52"
+   ],
+   "choices": [
+    [
+     "impegnato",
+     "busy"
+    ],
+    [
+     "organizzato",
+     "organised"
+    ],
+    [
+     "interessante",
+     "interesting"
+    ]
+   ]
+  },
+  "il-primo-giorno-di-lavoro/w:accogliere": {
+   "lesson": "il-primo-giorno-di-lavoro",
+   "gap": [
+    "cer-53",
+    "cer-54"
+   ],
+   "whole": [
+    "cer-53",
+    "cer-54"
+   ],
+   "choices": [
+    [
+     "stampare",
+     "to print"
+    ],
+    [
+     "spiegare",
+     "to explain"
+    ],
+    [
+     "assumere",
+     "to hire"
+    ]
+   ]
+  },
+  "il-primo-giorno-di-lavoro/w:divisa": {
+   "lesson": "il-primo-giorno-di-lavoro",
+   "gap": [
+    "cer-55",
+    "cer-56"
+   ],
+   "whole": [
+    "cer-55",
+    "cer-56"
+   ],
+   "choices": [
+    [
+     "riunione",
+     "meeting"
+    ],
+    [
+     "permesso",
+     "permission"
+    ],
+    [
+     "stampante",
+     "printer"
+    ]
+   ],
+   "picture": "a museum guard's uniform"
+  },
+  "il-primo-giorno-di-lavoro/w:spiegare": {
+   "lesson": "il-primo-giorno-di-lavoro",
+   "gap": [
+    "cer-57",
+    "cer-58"
+   ],
+   "whole": [
+    "cer-57",
+    "cer-58"
+   ],
+   "choices": [
+    [
+     "stampare",
+     "to print"
+    ],
+    [
+     "accogliere",
+     "to welcome"
+    ],
+    [
+     "assumere",
+     "to hire"
+    ]
+   ]
+  },
+  "il-primo-giorno-di-lavoro/w:permesso": {
+   "lesson": "il-primo-giorno-di-lavoro",
+   "gap": [
+    "cer-59",
+    "cer-60"
+   ],
+   "whole": [
+    "cer-59",
+    "cer-60"
+   ],
+   "choices": [
+    [
+     "divisa",
+     "uniform"
+    ],
+    [
+     "stampante",
+     "printer"
+    ],
+    [
+     "riunione",
+     "meeting"
+    ]
+   ]
+  },
+  "che-studi-hai-fatto/w:laurearsi": {
+   "lesson": "che-studi-hai-fatto",
+   "gap": [
+    "cer-61",
+    "cer-62"
+   ],
+   "whole": [
+    "cer-61",
+    "cer-62"
+   ],
+   "choices": [
+    [
+     "iscriversi",
+     "to enrol"
+    ],
+    [
+     "parlare",
+     "to speak"
+    ],
+    [
+     "ripetere",
+     "to repeat"
+    ]
+   ]
+  },
+  "che-studi-hai-fatto/w:iscriversi": {
+   "lesson": "che-studi-hai-fatto",
+   "gap": [
+    "cer-64"
+   ],
+   "whole": [
+    "cer-63",
+    "cer-64"
+   ],
+   "choices": [
+    [
+     "laurearsi",
+     "to graduate"
+    ],
+    [
+     "scrivere",
+     "to write"
+    ],
+    [
+     "parlare",
+     "to speak"
+    ]
+   ]
+  },
+  "che-studi-hai-fatto/w:liceo": {
+   "lesson": "che-studi-hai-fatto",
+   "gap": [
+    "cer-65",
+    "cer-66"
+   ],
+   "whole": [
+    "cer-65",
+    "cer-66"
+   ],
+   "choices": [
+    [
+     "economia",
+     "economics"
+    ],
+    [
+     "facoltà",
+     "faculty"
+    ],
+    [
+     "tirocinio",
+     "internship"
+    ]
+   ]
+  },
+  "che-studi-hai-fatto/w:diploma": {
+   "lesson": "che-studi-hai-fatto",
+   "gap": [
+    "cer-67",
+    "cer-68"
+   ],
+   "whole": [
+    "cer-67",
+    "cer-68"
+   ],
+   "choices": [
+    [
+     "scienza",
+     "science"
+    ],
+    [
+     "economia",
+     "economics"
+    ],
+    [
+     "tirocinio",
+     "internship"
+    ]
+   ],
+   "picture": "a rolled paper with a ribbon"
+  },
+  "che-studi-hai-fatto/w:economia": {
+   "lesson": "che-studi-hai-fatto",
+   "gap": [
+    "cer-69"
+   ],
+   "whole": [
+    "cer-69",
+    "cer-70"
+   ],
+   "choices": [
+    [
+     "tirocinio",
+     "internship"
+    ],
+    [
+     "scienza",
+     "science"
+    ],
+    [
+     "diploma",
+     "school-leaving certificate"
+    ]
+   ]
+  },
+  "che-studi-hai-fatto/w:scienza": {
+   "lesson": "che-studi-hai-fatto",
+   "gap": [
+    "cer-71"
+   ],
+   "whole": [
+    "cer-71",
+    "cer-72"
+   ],
+   "choices": [
+    [
+     "economia",
+     "economics"
+    ],
+    [
+     "diploma",
+     "school-leaving certificate"
+    ],
+    [
+     "facoltà",
+     "faculty"
+    ]
+   ]
+  },
+  "che-studi-hai-fatto/c:borsa-di-studio": {
+   "lesson": "che-studi-hai-fatto",
+   "phraseGap": [
+    "cer-74",
+    "cer-75"
+   ],
+   "whole": [
+    "cer-74",
+    "cer-75"
+   ],
+   "choices": [
+    [
+     "cambiare idea",
+     "to change your mind"
+    ],
+    [
+     "l'altro ieri",
+     "the day before yesterday"
+    ],
+    [
+     "mi fa male",
+     "it hurts (me)"
+    ]
+   ]
+  },
+  "che-studi-hai-fatto/w:tirocinio": {
+   "lesson": "che-studi-hai-fatto",
+   "gap": [
+    "cer-76",
+    "cer-77"
+   ],
+   "whole": [
+    "cer-76",
+    "cer-77"
+   ],
+   "choices": [
+    [
+     "facoltà",
+     "faculty"
+    ],
+    [
+     "scienza",
+     "science"
+    ],
+    [
+     "liceo",
+     "secondary school"
+    ]
+   ]
+  },
+  "che-studi-hai-fatto/c:cambiare-idea": {
+   "lesson": "che-studi-hai-fatto",
+   "phraseGap": [
+    "cer-78",
+    "cer-79"
+   ],
+   "whole": [
+    "cer-78",
+    "cer-79"
+   ],
+   "choices": [
+    [
+     "borsa di studio",
+     "scholarship"
+    ],
+    [
+     "chiedere scusa",
+     "to apologise"
+    ],
+    [
+     "a sinistra",
+     "on the left, to the left"
+    ]
+   ]
+  },
+  "che-studi-hai-fatto/w:facoltà": {
+   "lesson": "che-studi-hai-fatto",
+   "gap": [
+    "cer-72"
+   ],
+   "whole": [
+    "cer-72",
+    "cer-73"
+   ],
+   "choices": [
+    [
+     "scienza",
+     "science"
+    ],
+    [
+     "tirocinio",
+     "internship"
+    ],
+    [
+     "liceo",
+     "secondary school"
+    ]
+   ]
+  },
+  "partiremo-presto/w:essere": {
+   "lesson": "partiremo-presto",
+   "gap": [
+    "fut-5"
+   ],
+   "whole": [
+    "fut-5",
+    "fut-6",
+    "fut-29",
+    "fut-47",
+    "fut-51",
+    "fut-66"
+   ],
+   "choices": [
+    [
+     "scendere",
+     "to get off"
+    ],
+    [
+     "chiacchierare",
+     "to chat"
+    ],
+    [
+     "confermare",
+     "to confirm"
+    ]
+   ]
+  },
+  "partiremo-presto/c:l-anno-prossimo": {
+   "lesson": "partiremo-presto",
+   "phraseGap": [
+    "fut-7",
+    "fut-8"
+   ],
+   "whole": [
+    "fut-7",
+    "fut-8"
+   ],
+   "choices": [
+    [
+     "buonanotte",
+     "good night"
+    ],
+    [
+     "in orario",
+     "on time"
+    ],
+    [
+     "mi chiamo",
+     "my name is"
+    ]
+   ]
+  },
+  "partiremo-presto/w:confine": {
+   "lesson": "partiremo-presto",
+   "gap": [
+    "fut-9",
+    "fut-10"
+   ],
+   "whole": [
+    "fut-9",
+    "fut-10"
+   ],
+   "choices": [
+    [
+     "riva",
+     "shore"
+    ],
+    [
+     "funicolare",
+     "funicular railway"
+    ],
+    [
+     "cima",
+     "top"
+    ]
+   ]
+  },
+  "partiremo-presto/w:franco": {
+   "lesson": "partiremo-presto",
+   "gap": [
+    "fut-12"
+   ],
+   "whole": [
+    "fut-11",
+    "fut-12"
+   ],
+   "choices": [
+    [
+     "confine",
+     "border"
+    ],
+    [
+     "riva",
+     "shore"
+    ],
+    [
+     "traghetto",
+     "ferry"
+    ]
+   ],
+   "picture": "Swiss coins"
+  },
+  "partiremo-presto/w:traghetto": {
+   "lesson": "partiremo-presto",
+   "gap": [
+    "fut-13",
+    "fut-14"
+   ],
+   "whole": [
+    "fut-13",
+    "fut-14"
+   ],
+   "choices": [
+    [
+     "riva",
+     "shore"
+    ],
+    [
+     "franco",
+     "franc"
+    ],
+    [
+     "funicolare",
+     "funicular railway"
+    ]
+   ],
+   "picture": "a white ferry on a lake"
+  },
+  "partiremo-presto/w:riva": {
+   "lesson": "partiremo-presto",
+   "gap": [
+    "fut-15",
+    "fut-16"
+   ],
+   "whole": [
+    "fut-15",
+    "fut-16"
+   ],
+   "choices": [
+    [
+     "traghetto",
+     "ferry"
+    ],
+    [
+     "confine",
+     "border"
+    ],
+    [
+     "funicolare",
+     "funicular railway"
+    ]
+   ]
+  },
+  "partiremo-presto/w:cima": {
+   "lesson": "partiremo-presto",
+   "gap": [
+    "fut-17",
+    "fut-18"
+   ],
+   "whole": [
+    "fut-17",
+    "fut-18",
+    "fuo-7",
+    "fuo-78"
+   ],
+   "choices": [
+    [
+     "riva",
+     "shore"
+    ],
+    [
+     "funicolare",
+     "funicular railway"
+    ],
+    [
+     "franco",
+     "franc"
+    ]
+   ],
+   "picture": "the top of a mountain with a flag"
+  },
+  "partiremo-presto/w:svizzero": {
+   "lesson": "partiremo-presto",
+   "gap": [
+    "fut-19",
+    "fut-20"
+   ],
+   "whole": [
+    "fut-19",
+    "fut-20"
+   ],
+   "choices": [
+    [
+     "famoso",
+     "famous"
+    ],
+    [
+     "antico",
+     "ancient"
+    ],
+    [
+     "matrimoniale",
+     "double"
+    ]
+   ]
+  },
+  "partiremo-presto/w:funicolare": {
+   "lesson": "partiremo-presto",
+   "gap": [
+    "fut-21",
+    "fut-22"
+   ],
+   "whole": [
+    "fut-21",
+    "fut-22"
+   ],
+   "choices": [
+    [
+     "cima",
+     "top"
+    ],
+    [
+     "riva",
+     "shore"
+    ],
+    [
+     "confine",
+     "border"
+    ]
+   ],
+   "picture": "a small red train climbing a steep hill"
+  },
+  "andro-faro-vedro/w:andare": {
+   "lesson": "andro-faro-vedro",
+   "gap": [
+    "fut-23",
+    "fut-24"
+   ],
+   "whole": [
+    "fut-23",
+    "fut-24"
+   ],
+   "choices": [
+    [
+     "realizzare",
+     "to make  come true"
+    ],
+    [
+     "ballare",
+     "to dance"
+    ],
+    [
+     "cantare",
+     "to sing"
+    ]
+   ]
+  },
+  "andro-faro-vedro/w:fare": {
+   "lesson": "andro-faro-vedro",
+   "gap": [
+    "fut-25",
+    "fut-26"
+   ],
+   "whole": [
+    "fut-25",
+    "fut-26",
+    "fut-84"
+   ],
+   "choices": [
+    [
+     "realizzare",
+     "to make  come true"
+    ],
+    [
+     "cantare",
+     "to sing"
+    ],
+    [
+     "suonare",
+     "to play"
+    ]
+   ]
+  },
+  "andro-faro-vedro/w:avere": {
+   "lesson": "andro-faro-vedro",
+   "gap": [
+    "fut-27",
+    "fut-28"
+   ],
+   "whole": [
+    "fut-27",
+    "fut-28"
+   ],
+   "choices": [
+    [
+     "realizzare",
+     "to make  come true"
+    ],
+    [
+     "leggere",
+     "to read"
+    ],
+    [
+     "suonare",
+     "to play"
+    ]
+   ]
+  },
+  "andro-faro-vedro/w:vedere": {
+   "lesson": "andro-faro-vedro",
+   "gap": [
+    "fut-30"
+   ],
+   "whole": [
+    "fut-29",
+    "fut-30"
+   ],
+   "choices": [
+    [
+     "realizzare",
+     "to make  come true"
+    ],
+    [
+     "giocare",
+     "to play"
+    ],
+    [
+     "leggere",
+     "to read"
+    ]
+   ]
+  },
+  "andro-faro-vedro/w:venire": {
+   "lesson": "andro-faro-vedro",
+   "gap": [
+    "fut-32",
+    "fut-33",
+    "pen-27"
+   ],
+   "whole": [
+    "fut-32",
+    "fut-33",
+    "fut-39",
+    "tiv-62",
+    "pen-27"
+   ],
+   "choices": [
+    [
+     "leggere",
+     "to read"
+    ],
+    [
+     "disegnare",
+     "to draw"
+    ],
+    [
+     "ascoltare",
+     "to listen"
+    ]
+   ]
+  },
+  "andro-faro-vedro/w:potere": {
+   "lesson": "andro-faro-vedro",
+   "gap": [
+    "fut-34"
+   ],
+   "whole": [
+    "fut-34",
+    "fut-36"
+   ],
+   "choices": [
+    [
+     "realizzare",
+     "to make  come true"
+    ],
+    [
+     "cantare",
+     "to sing"
+    ],
+    [
+     "guardare",
+     "to watch"
+    ]
+   ]
+  },
+  "andro-faro-vedro/c:prima-o-poi": {
+   "lesson": "andro-faro-vedro",
+   "phraseGap": [
+    "fut-37",
+    "fut-38"
+   ],
+   "whole": [
+    "fut-37",
+    "fut-38"
+   ],
+   "choices": [
+    [
+     "congratulazioni!",
+     "congratulations!"
+    ],
+    [
+     "chi parla?",
+     "who's speaking?"
+    ],
+    [
+     "fino a",
+     "as far as, until"
+    ]
+   ]
+  },
+  "andro-faro-vedro/w:sicuramente": {
+   "lesson": "andro-faro-vedro",
+   "gap": [
+    "fut-39"
+   ],
+   "whole": [
+    "fut-39",
+    "fut-40"
+   ],
+   "choices": [
+    [
+     "probabilmente",
+     "probably"
+    ],
+    [
+     "volentieri",
+     "gladly"
+    ],
+    [
+     "certo",
+     "of course"
+    ]
+   ]
+  },
+  "andro-faro-vedro/w:probabilmente": {
+   "lesson": "andro-faro-vedro",
+   "gap": [
+    "fut-41",
+    "fut-42"
+   ],
+   "whole": [
+    "fut-41",
+    "fut-42"
+   ],
+   "choices": [
+    [
+     "sicuramente",
+     "certainly"
+    ],
+    [
+     "certo",
+     "of course"
+    ],
+    [
+     "volentieri",
+     "gladly"
+    ]
+   ]
+  },
+  "andro-faro-vedro/w:realizzare": {
+   "lesson": "andro-faro-vedro",
+   "gap": [
+    "fut-44"
+   ],
+   "whole": [
+    "fut-43",
+    "fut-44"
+   ],
+   "choices": [
+    [
+     "nuotare",
+     "to swim"
+    ],
+    [
+     "suonare",
+     "to play"
+    ],
+    [
+     "ascoltare",
+     "to listen"
+    ]
+   ]
+  },
+  "che-tempo-fara/w:previsione": {
+   "lesson": "che-tempo-fara",
+   "gap": [
+    "fut-45",
+    "fut-46"
+   ],
+   "whole": [
+    "fut-45",
+    "fut-46",
+    "pen-61"
+   ],
+   "choices": [
+    [
+     "temporale",
+     "thunderstorm"
+    ],
+    [
+     "temperatura",
+     "temperature"
+    ],
+    [
+     "natura",
+     "nature"
+    ]
+   ]
+  },
+  "che-tempo-fara/w:nuvoloso": {
+   "lesson": "che-tempo-fara",
+   "gap": [
+    "fut-47",
+    "fut-48"
+   ],
+   "whole": [
+    "fut-47",
+    "fut-48"
+   ],
+   "choices": [
+    [
+     "umido",
+     "damp"
+    ],
+    [
+     "fresco",
+     "cool"
+    ],
+    [
+     "impossibile",
+     "impossible"
+    ]
+   ]
+  },
+  "che-tempo-fara/w:temperatura": {
+   "lesson": "che-tempo-fara",
+   "gap": [
+    "fut-49",
+    "fut-50"
+   ],
+   "whole": [
+    "fut-49",
+    "fut-50",
+    "fut-54"
+   ],
+   "choices": [
+    [
+     "previsione",
+     "forecast"
+    ],
+    [
+     "temporale",
+     "thunderstorm"
+    ],
+    [
+     "mare",
+     "sea"
+    ]
+   ],
+   "picture": "a thermometer"
+  },
+  "che-tempo-fara/w:temporale": {
+   "lesson": "che-tempo-fara",
+   "gap": [
+    "fut-51",
+    "fut-52"
+   ],
+   "whole": [
+    "fut-51",
+    "fut-52"
+   ],
+   "choices": [
+    [
+     "previsione",
+     "forecast"
+    ],
+    [
+     "temperatura",
+     "temperature"
+    ],
+    [
+     "fiore",
+     "flower"
+    ]
+   ],
+   "picture": "a dark cloud with lightning"
+  },
+  "che-tempo-fara/w:aumentare": {
+   "lesson": "che-tempo-fara",
+   "gap": [
+    "fut-53",
+    "fut-54"
+   ],
+   "whole": [
+    "fut-53",
+    "fut-54"
+   ],
+   "choices": [
+    [
+     "peggiorare",
+     "to get worse"
+    ],
+    [
+     "smettere",
+     "to stop"
+    ],
+    [
+     "piovere",
+     "to rain"
+    ]
+   ]
+  },
+  "che-tempo-fara/w:smettere": {
+   "lesson": "che-tempo-fara",
+   "gap": [
+    "fut-56"
+   ],
+   "whole": [
+    "fut-55",
+    "fut-56"
+   ],
+   "choices": [
+    [
+     "peggiorare",
+     "to get worse"
+    ],
+    [
+     "aumentare",
+     "to go up"
+    ],
+    [
+     "nevicare",
+     "to snow"
+    ]
+   ]
+  },
+  "che-tempo-fara/w:migliorare": {
+   "lesson": "che-tempo-fara",
+   "gap": [
+    "fut-57",
+    "fut-58"
+   ],
+   "whole": [
+    "fut-57",
+    "fut-58"
+   ],
+   "choices": [
+    [
+     "aumentare",
+     "to go up"
+    ],
+    [
+     "smettere",
+     "to stop"
+    ],
+    [
+     "nevicare",
+     "to snow"
+    ]
+   ]
+  },
+  "che-tempo-fara/w:peggiorare": {
+   "lesson": "che-tempo-fara",
+   "gap": [
+    "fut-59",
+    "fut-60"
+   ],
+   "whole": [
+    "fut-59",
+    "fut-60"
+   ],
+   "choices": [
+    [
+     "aumentare",
+     "to go up"
+    ],
+    [
+     "smettere",
+     "to stop"
+    ],
+    [
+     "nevicare",
+     "to snow"
+    ]
+   ]
+  },
+  "che-tempo-fara/w:umido": {
+   "lesson": "che-tempo-fara",
+   "gap": [
+    "fut-61",
+    "fut-62",
+    "fuo-54"
+   ],
+   "whole": [
+    "fut-61",
+    "fut-62",
+    "fuo-54"
+   ],
+   "choices": [
+    [
+     "nuvoloso",
+     "cloudy"
+    ],
+    [
+     "fresco",
+     "cool"
+    ],
+    [
+     "grigio",
+     "grey"
+    ]
+   ]
+  },
+  "che-tempo-fara/w:altrimenti": {
+   "lesson": "che-tempo-fara",
+   "gap": [
+    "fut-63",
+    "fut-64"
+   ],
+   "whole": [
+    "fut-63",
+    "fut-64"
+   ],
+   "choices": [
+    [
+     "dodici",
+     "twelve"
+    ],
+    [
+     "ci",
+     "there"
+    ],
+    [
+     "meno",
+     "less"
+    ]
+   ]
+  },
+  "te-lo-prometto/w:futuro": {
+   "lesson": "te-lo-prometto",
+   "gap": [
+    "fut-66",
+    "fut-67"
+   ],
+   "whole": [
+    "fut-66",
+    "fut-67"
+   ],
+   "choices": [
+    [
+     "possibilità",
+     "possibility"
+    ],
+    [
+     "promessa",
+     "promise"
+    ],
+    [
+     "obiettivo",
+     "goal"
+    ]
+   ]
+  },
+  "te-lo-prometto/w:obiettivo": {
+   "lesson": "te-lo-prometto",
+   "gap": [
+    "fut-68",
+    "fut-69"
+   ],
+   "whole": [
+    "fut-68",
+    "fut-69"
+   ],
+   "choices": [
+    [
+     "futuro",
+     "future"
+    ],
+    [
+     "possibilità",
+     "possibility"
+    ],
+    [
+     "promessa",
+     "promise"
+    ]
+   ]
+  },
+  "te-lo-prometto/w:risparmiare": {
+   "lesson": "te-lo-prometto",
+   "gap": [
+    "fut-70",
+    "fut-71"
+   ],
+   "whole": [
+    "fut-70",
+    "fut-71"
+   ],
+   "choices": [
+    [
+     "crescere",
+     "to grow"
+    ],
+    [
+     "sposarsi",
+     "to get married"
+    ],
+    [
+     "mantenere",
+     "to keep"
+    ]
+   ],
+   "picture": "a coin going into a piggy bank"
+  },
+  "te-lo-prometto/w:riuscire": {
+   "lesson": "te-lo-prometto",
+   "gap": [
+    "fut-73"
+   ],
+   "whole": [
+    "fut-72",
+    "fut-73",
+    "pen-74"
+   ],
+   "choices": [
+    [
+     "risparmiare",
+     "to save"
+    ],
+    [
+     "mantenere",
+     "to keep"
+    ],
+    [
+     "crescere",
+     "to grow"
+    ]
+   ]
+  },
+  "te-lo-prometto/w:promessa": {
+   "lesson": "te-lo-prometto",
+   "gap": [
+    "fut-74",
+    "fut-75",
+    "fut-77"
+   ],
+   "whole": [
+    "fut-74",
+    "fut-75",
+    "fut-76",
+    "fut-77"
+   ],
+   "choices": [
+    [
+     "obiettivo",
+     "goal"
+    ],
+    [
+     "futuro",
+     "future"
+    ],
+    [
+     "possibilità",
+     "possibility"
+    ]
+   ]
+  },
+  "te-lo-prometto/w:mantenere": {
+   "lesson": "te-lo-prometto",
+   "gap": [
+    "fut-76"
+   ],
+   "whole": [
+    "fut-76",
+    "fut-77"
+   ],
+   "choices": [
+    [
+     "risparmiare",
+     "to save"
+    ],
+    [
+     "sposarsi",
+     "to get married"
+    ],
+    [
+     "riuscire",
+     "to manage"
+    ]
+   ]
+  },
+  "te-lo-prometto/w:crescere": {
+   "lesson": "te-lo-prometto",
+   "gap": [
+    "fut-78",
+    "fut-79"
+   ],
+   "whole": [
+    "fut-78",
+    "fut-79"
+   ],
+   "choices": [
+    [
+     "mantenere",
+     "to keep"
+    ],
+    [
+     "risparmiare",
+     "to save"
+    ],
+    [
+     "sposarsi",
+     "to get married"
+    ]
+   ]
+  },
+  "te-lo-prometto/w:sposarsi": {
+   "lesson": "te-lo-prometto",
+   "gap": [
+    "fut-80",
+    "fut-81"
+   ],
+   "whole": [
+    "fut-80",
+    "fut-81"
+   ],
+   "choices": [
+    [
+     "crescere",
+     "to grow"
+    ],
+    [
+     "mantenere",
+     "to keep"
+    ],
+    [
+     "risparmiare",
+     "to save"
+    ]
+   ]
+  },
+  "te-lo-prometto/w:possibilità": {
+   "lesson": "te-lo-prometto",
+   "gap": [
+    "fut-82",
+    "fut-83"
+   ],
+   "whole": [
+    "fut-82",
+    "fut-83"
+   ],
+   "choices": [
+    [
+     "obiettivo",
+     "goal"
+    ],
+    [
+     "futuro",
+     "future"
+    ],
+    [
+     "promessa",
+     "promise"
+    ]
+   ]
+  },
+  "te-lo-prometto/c:giro-del-mondo": {
+   "lesson": "te-lo-prometto",
+   "phraseGap": [
+    "fut-84",
+    "fut-85"
+   ],
+   "whole": [
+    "fut-84",
+    "fut-85"
+   ],
+   "choices": [
+    [
+     "non dovevi!",
+     "you shouldn't have!"
+    ],
+    [
+     "borsa di studio",
+     "scholarship"
+    ],
+    [
+     "scusami!",
+     "I'm sorry!, forgive me!"
+    ]
+   ],
+   "picture": "a globe with a dotted line around it"
+  },
+  "ti-va-un-gelato/c:ti-va": {
+   "lesson": "ti-va-un-gelato",
+   "phraseGap": [
+    "tiv-1",
+    "tiv-2"
+   ],
+   "whole": [
+    "tiv-1",
+    "tiv-2"
+   ],
+   "choices": [
+    [
+     "un'altra volta",
+     "another time"
+    ],
+    [
+     "passare a prendere",
+     "to pick (someone) up"
+    ],
+    [
+     "non vedo l'ora!",
+     "I can't wait!"
+    ]
+   ]
+  },
+  "ti-va-un-gelato/w:proporre": {
+   "lesson": "ti-va-un-gelato",
+   "gap": [
+    "tiv-4"
+   ],
+   "whole": [
+    "tiv-3",
+    "tiv-4"
+   ],
+   "choices": [
+    [
+     "rimandare",
+     "to put off"
+    ],
+    [
+     "liberarsi",
+     "to get free"
+    ],
+    [
+     "accettare",
+     "to accept"
+    ]
+   ]
+  },
+  "ti-va-un-gelato/w:impegno": {
+   "lesson": "ti-va-un-gelato",
+   "gap": [
+    "tiv-5",
+    "tiv-6"
+   ],
+   "whole": [
+    "tiv-5",
+    "tiv-6"
+   ],
+   "choices": [
+    [
+     "fumetto",
+     "comics"
+    ],
+    [
+     "hobby",
+     "hobby"
+    ],
+    [
+     "palestra",
+     "gym"
+    ]
+   ]
+  },
+  "ti-va-un-gelato/w:rimandare": {
+   "lesson": "ti-va-un-gelato",
+   "gap": [
+    "tiv-7",
+    "tiv-8"
+   ],
+   "whole": [
+    "tiv-7",
+    "tiv-8"
+   ],
+   "choices": [
+    [
+     "accettare",
+     "to accept"
+    ],
+    [
+     "liberarsi",
+     "to get free"
+    ],
+    [
+     "proporre",
+     "to suggest"
+    ]
+   ]
+  },
+  "ti-va-un-gelato/w:magari": {
+   "lesson": "ti-va-un-gelato",
+   "gap": [
+    "tiv-9"
+   ],
+   "whole": [
+    "tiv-9",
+    "tiv-10"
+   ],
+   "choices": [
+    [
+     "sicuramente",
+     "certainly"
+    ],
+    [
+     "volentieri",
+     "gladly"
+    ],
+    [
+     "finalmente",
+     "at last"
+    ]
+   ]
+  },
+  "ti-va-un-gelato/c:passare-a-prendere": {
+   "lesson": "ti-va-un-gelato",
+   "phraseGap": [
+    "tiv-11",
+    "tiv-12"
+   ],
+   "whole": [
+    "tiv-11",
+    "tiv-12"
+   ],
+   "choices": [
+    [
+     "un'altra volta",
+     "another time"
+    ],
+    [
+     "ti va",
+     "do you feel like"
+    ],
+    [
+     "non vedo l'ora!",
+     "I can't wait!"
+    ]
+   ]
+  },
+  "ti-va-un-gelato/c:non-vedo-l-ora": {
+   "lesson": "ti-va-un-gelato",
+   "phraseGap": [
+    "tiv-13",
+    "tiv-14"
+   ],
+   "whole": [
+    "tiv-13",
+    "tiv-14"
+   ],
+   "choices": [
+    [
+     "un'altra volta",
+     "another time"
+    ],
+    [
+     "ti va",
+     "do you feel like"
+    ],
+    [
+     "passare a prendere",
+     "to pick (someone) up"
+    ]
+   ]
+  },
+  "ti-va-un-gelato/c:un-altra-volta": {
+   "lesson": "ti-va-un-gelato",
+   "phraseGap": [
+    "tiv-15",
+    "tiv-16"
+   ],
+   "whole": [
+    "tiv-15",
+    "tiv-16"
+   ],
+   "choices": [
+    [
+     "non vedo l'ora!",
+     "I can't wait!"
+    ],
+    [
+     "passare a prendere",
+     "to pick (someone) up"
+    ],
+    [
+     "ti va",
+     "do you feel like"
+    ]
+   ]
+  },
+  "ti-va-un-gelato/w:accettare": {
+   "lesson": "ti-va-un-gelato",
+   "gap": [
+    "tiv-18"
+   ],
+   "whole": [
+    "tiv-17",
+    "tiv-18"
+   ],
+   "choices": [
+    [
+     "rimandare",
+     "to put off"
+    ],
+    [
+     "proporre",
+     "to suggest"
+    ],
+    [
+     "liberarsi",
+     "to get free"
+    ]
+   ]
+  },
+  "ti-va-un-gelato/w:liberarsi": {
+   "lesson": "ti-va-un-gelato",
+   "gap": [
+    "tiv-19",
+    "tiv-20"
+   ],
+   "whole": [
+    "tiv-19",
+    "tiv-20"
+   ],
+   "choices": [
+    [
+     "rimandare",
+     "to put off"
+    ],
+    [
+     "proporre",
+     "to suggest"
+    ],
+    [
+     "accettare",
+     "to accept"
+    ]
+   ]
+  },
+  "potresti-aiutarmi/w:potere": {
+   "lesson": "potresti-aiutarmi",
+   "gap": [
+    "tiv-24"
+   ],
+   "whole": [
+    "tiv-21",
+    "tiv-22",
+    "tiv-23",
+    "tiv-24",
+    "tiv-34",
+    "tiv-39"
+   ],
+   "choices": [
+    [
+     "disturbare",
+     "to disturb"
+    ],
+    [
+     "spostare",
+     "to move"
+    ],
+    [
+     "abbassare",
+     "to turn down"
+    ]
+   ]
+  },
+  "potresti-aiutarmi/w:dovere": {
+   "lesson": "potresti-aiutarmi",
+   "gap": [
+    "tiv-27"
+   ],
+   "whole": [
+    "tiv-25",
+    "tiv-26",
+    "tiv-27"
+   ],
+   "choices": [
+    [
+     "disturbare",
+     "to disturb"
+    ],
+    [
+     "spostare",
+     "to move"
+    ],
+    [
+     "abbassare",
+     "to turn down"
+    ]
+   ]
+  },
+  "potresti-aiutarmi/w:volere": {
+   "lesson": "potresti-aiutarmi",
+   "gap": [
+    "tiv-29"
+   ],
+   "whole": [
+    "tiv-28",
+    "tiv-29"
+   ],
+   "choices": [
+    [
+     "spostare",
+     "to move"
+    ],
+    [
+     "disturbare",
+     "to disturb"
+    ],
+    [
+     "abbassare",
+     "to turn down"
+    ]
+   ]
+  },
+  "potresti-aiutarmi/w:favore": {
+   "lesson": "potresti-aiutarmi",
+   "gap": [
+    "tiv-30",
+    "tiv-31"
+   ],
+   "whole": [
+    "tiv-30",
+    "tiv-31"
+   ],
+   "choices": [
+    [
+     "volume",
+     "volume"
+    ],
+    [
+     "gruppo",
+     "group"
+    ],
+    [
+     "messaggio",
+     "message"
+    ]
+   ]
+  },
+  "potresti-aiutarmi/w:spostare": {
+   "lesson": "potresti-aiutarmi",
+   "gap": [
+    "tiv-33"
+   ],
+   "whole": [
+    "tiv-32",
+    "tiv-33"
+   ],
+   "choices": [
+    [
+     "disturbare",
+     "to disturb"
+    ],
+    [
+     "abbassare",
+     "to turn down"
+    ],
+    [
+     "avvicinarsi",
+     "to come closer"
+    ]
+   ]
+  },
+  "potresti-aiutarmi/w:abbassare": {
+   "lesson": "potresti-aiutarmi",
+   "gap": [
+    "tiv-34"
+   ],
+   "whole": [
+    "tiv-34",
+    "tiv-35"
+   ],
+   "choices": [
+    [
+     "disturbare",
+     "to disturb"
+    ],
+    [
+     "spostare",
+     "to move"
+    ],
+    [
+     "richiamare",
+     "to call back"
+    ]
+   ]
+  },
+  "potresti-aiutarmi/w:volume": {
+   "lesson": "potresti-aiutarmi",
+   "gap": [
+    "tiv-35",
+    "tiv-36"
+   ],
+   "whole": [
+    "tiv-35",
+    "tiv-36"
+   ],
+   "choices": [
+    [
+     "favore",
+     "favour"
+    ],
+    [
+     "saluto",
+     "greeting"
+    ],
+    [
+     "notizia",
+     "piece of news"
+    ]
+   ]
+  },
+  "potresti-aiutarmi/w:disturbare": {
+   "lesson": "potresti-aiutarmi",
+   "gap": [
+    "tiv-37"
+   ],
+   "whole": [
+    "tiv-37",
+    "tiv-38"
+   ],
+   "choices": [
+    [
+     "spostare",
+     "to move"
+    ],
+    [
+     "abbassare",
+     "to turn down"
+    ],
+    [
+     "mandare",
+     "to send"
+    ]
+   ]
+  },
+  "potresti-aiutarmi/w:gentilmente": {
+   "lesson": "potresti-aiutarmi",
+   "gap": [
+    "tiv-40"
+   ],
+   "whole": [
+    "tiv-39",
+    "tiv-40"
+   ],
+   "choices": [
+    [
+     "qui",
+     "here"
+    ],
+    [
+     "benissimo",
+     "very well"
+    ],
+    [
+     "sì",
+     "yes"
+    ]
+   ]
+  },
+  "una-festa-all-aperto/w:palloncino": {
+   "lesson": "una-festa-all-aperto",
+   "gap": [
+    "tiv-41",
+    "tiv-42"
+   ],
+   "whole": [
+    "tiv-41",
+    "tiv-42"
+   ],
+   "choices": [
+    [
+     "patatina",
+     "crisp"
+    ],
+    [
+     "bibita",
+     "soft drink"
+    ],
+    [
+     "invitato",
+     "guest"
+    ]
+   ],
+   "picture": "three coloured balloons"
+  },
+  "una-festa-all-aperto/w:candelina": {
+   "lesson": "una-festa-all-aperto",
+   "gap": [
+    "tiv-43",
+    "tiv-44"
+   ],
+   "whole": [
+    "tiv-43",
+    "tiv-44"
+   ],
+   "choices": [
+    [
+     "invitato",
+     "guest"
+    ],
+    [
+     "palloncino",
+     "balloon"
+    ],
+    [
+     "bibita",
+     "soft drink"
+    ]
+   ],
+   "picture": "a cake with lit candles"
+  },
+  "una-festa-all-aperto/w:bibita": {
+   "lesson": "una-festa-all-aperto",
+   "gap": [
+    "tiv-45",
+    "tiv-46"
+   ],
+   "whole": [
+    "tiv-45",
+    "tiv-46"
+   ],
+   "choices": [
+    [
+     "invitato",
+     "guest"
+    ],
+    [
+     "candelina",
+     "candle"
+    ],
+    [
+     "palloncino",
+     "balloon"
+    ]
+   ],
+   "picture": "a glass of orangeade with a straw"
+  },
+  "una-festa-all-aperto/w:patatina": {
+   "lesson": "una-festa-all-aperto",
+   "gap": [
+    "tiv-47",
+    "tiv-48"
+   ],
+   "whole": [
+    "tiv-47",
+    "tiv-48"
+   ],
+   "choices": [
+    [
+     "invitato",
+     "guest"
+    ],
+    [
+     "palloncino",
+     "balloon"
+    ],
+    [
+     "bibita",
+     "soft drink"
+    ]
+   ],
+   "picture": "a bowl of crisps"
+  },
+  "una-festa-all-aperto/w:invitato": {
+   "lesson": "una-festa-all-aperto",
+   "gap": [
+    "tiv-50"
+   ],
+   "whole": [
+    "tiv-50",
+    "tiv-59"
+   ],
+   "choices": [
+    [
+     "bibita",
+     "soft drink"
+    ],
+    [
+     "candelina",
+     "candle"
+    ],
+    [
+     "patatina",
+     "crisp"
+    ]
+   ]
+  },
+  "una-festa-all-aperto/w:divertirsi": {
+   "lesson": "una-festa-all-aperto",
+   "gap": [
+    "tiv-51",
+    "tiv-52"
+   ],
+   "whole": [
+    "tiv-51",
+    "tiv-52"
+   ],
+   "choices": [
+    [
+     "salutare",
+     "to say hello or goodbye to"
+    ],
+    [
+     "presentare",
+     "to introduce"
+    ],
+    [
+     "sorridere",
+     "to smile"
+    ]
+   ]
+  },
+  "una-festa-all-aperto/w:presentare": {
+   "lesson": "una-festa-all-aperto",
+   "gap": [
+    "tiv-53",
+    "tiv-54"
+   ],
+   "whole": [
+    "tiv-53",
+    "tiv-54"
+   ],
+   "choices": [
+    [
+     "sorridere",
+     "to smile"
+    ],
+    [
+     "salutare",
+     "to say hello or goodbye to"
+    ],
+    [
+     "divertirsi",
+     "to have fun"
+    ]
+   ]
+  },
+  "una-festa-all-aperto/w:sorridere": {
+   "lesson": "una-festa-all-aperto",
+   "gap": [
+    "tiv-57"
+   ],
+   "whole": [
+    "tiv-55",
+    "tiv-57"
+   ],
+   "choices": [
+    [
+     "divertirsi",
+     "to have fun"
+    ],
+    [
+     "salutare",
+     "to say hello or goodbye to"
+    ],
+    [
+     "presentare",
+     "to introduce"
+    ]
+   ],
+   "picture": "a smiling face"
+  },
+  "una-festa-all-aperto/w:salutare": {
+   "lesson": "una-festa-all-aperto",
+   "gap": [
+    "tiv-58",
+    "tiv-59"
+   ],
+   "whole": [
+    "tiv-58",
+    "tiv-59"
+   ],
+   "choices": [
+    [
+     "sorridere",
+     "to smile"
+    ],
+    [
+     "divertirsi",
+     "to have fun"
+    ],
+    [
+     "presentare",
+     "to introduce"
+    ]
+   ]
+  },
+  "una-festa-all-aperto/c:all-aperto": {
+   "lesson": "una-festa-all-aperto",
+   "phraseGap": [
+    "tiv-60",
+    "tiv-61"
+   ],
+   "whole": [
+    "tiv-60",
+    "tiv-61"
+   ],
+   "choices": [
+    [
+     "piatto tipico",
+     "local speciality"
+    ],
+    [
+     "per fortuna",
+     "luckily"
+    ],
+    [
+     "ci sono",
+     "there are"
+    ]
+   ]
+  },
+  "ci-conto/w:invito": {
+   "lesson": "ci-conto",
+   "gap": [
+    "tiv-63"
+   ],
+   "whole": [
+    "tiv-62",
+    "tiv-63"
+   ],
+   "choices": [
+    [
+     "telefonata",
+     "phone call"
+    ],
+    [
+     "email",
+     "email"
+    ],
+    [
+     "posizione",
+     "position"
+    ]
+   ],
+   "picture": "a card saying \"Festa!\""
+  },
+  "ci-conto/w:dipendere": {
+   "lesson": "ci-conto",
+   "gap": [
+    "tiv-65"
+   ],
+   "whole": [
+    "tiv-64",
+    "tiv-65"
+   ],
+   "choices": [
+    [
+     "scherzare",
+     "to joke"
+    ],
+    [
+     "annullare",
+     "to cancel"
+    ],
+    [
+     "abbassare",
+     "to turn down"
+    ]
+   ]
+  },
+  "ci-conto/w:annullare": {
+   "lesson": "ci-conto",
+   "gap": [
+    "tiv-66",
+    "tiv-67"
+   ],
+   "whole": [
+    "tiv-66",
+    "tiv-67"
+   ],
+   "choices": [
+    [
+     "scherzare",
+     "to joke"
+    ],
+    [
+     "dipendere",
+     "to depend"
+    ],
+    [
+     "richiamare",
+     "to call back"
+    ]
+   ]
+  },
+  "ci-conto/w:altrettanto": {
+   "lesson": "ci-conto",
+   "gap": [
+    "tiv-68",
+    "tiv-69"
+   ],
+   "whole": [
+    "tiv-68",
+    "tiv-69"
+   ],
+   "choices": [
+    [
+     "ognuno",
+     "everyone"
+    ],
+    [
+     "proprio",
+     "right"
+    ],
+    [
+     "sì",
+     "yes"
+    ]
+   ]
+  },
+  "ci-conto/w:ognuno": {
+   "lesson": "ci-conto",
+   "gap": [
+    "tiv-70"
+   ],
+   "whole": [
+    "tiv-70",
+    "tiv-71",
+    "pen-30"
+   ],
+   "choices": [
+    [
+     "altrettanto",
+     "the same to you"
+    ],
+    [
+     "non",
+     "not"
+    ],
+    [
+     "bene",
+     "well"
+    ]
+   ]
+  },
+  "ci-conto/c:di-persona": {
+   "lesson": "ci-conto",
+   "phraseGap": [
+    "tiv-72",
+    "tiv-73"
+   ],
+   "whole": [
+    "tiv-72",
+    "tiv-73"
+   ],
+   "choices": [
+    [
+     "cari saluti",
+     "best wishes"
+    ],
+    [
+     "messaggio vocale",
+     "voice message"
+    ],
+    [
+     "buongiorno",
+     "Good morning"
+    ]
+   ]
+  },
+  "ci-conto/c:messaggio-vocale": {
+   "lesson": "ci-conto",
+   "phraseGap": [
+    "tiv-74",
+    "tiv-75"
+   ],
+   "whole": [
+    "tiv-74",
+    "tiv-75"
+   ],
+   "choices": [
+    [
+     "cari saluti",
+     "best wishes"
+    ],
+    [
+     "di persona",
+     "in person"
+    ],
+    [
+     "ti piace?",
+     "do you like (it)?"
+    ]
+   ]
+  },
+  "ci-conto/w:scherzare": {
+   "lesson": "ci-conto",
+   "gap": [
+    "tiv-76",
+    "tiv-77"
+   ],
+   "whole": [
+    "tiv-76",
+    "tiv-77"
+   ],
+   "choices": [
+    [
+     "annullare",
+     "to cancel"
+    ],
+    [
+     "dipendere",
+     "to depend"
+    ],
+    [
+     "chiamare",
+     "to call"
+    ]
+   ]
+  },
+  "ci-conto/c:cari-saluti": {
+   "lesson": "ci-conto",
+   "phraseGap": [
+    "tiv-78",
+    "tiv-79"
+   ],
+   "whole": [
+    "tiv-78",
+    "tiv-79"
+   ],
+   "choices": [
+    [
+     "di persona",
+     "in person"
+    ],
+    [
+     "messaggio vocale",
+     "voice message"
+    ],
+    [
+     "come sta?",
+     "how are you? (polite)"
+    ]
+   ]
+  },
+  "un-film-bellissimo/w:attore": {
+   "lesson": "un-film-bellissimo",
+   "gap": [
+    "pen-1"
+   ],
+   "whole": [
+    "pen-1",
+    "pen-2",
+    "pen-15",
+    "pen-53"
+   ],
+   "choices": [
+    [
+     "commedia",
+     "comedy"
+    ],
+    [
+     "trama",
+     "plot"
+    ],
+    [
+     "personaggio",
+     "character"
+    ]
+   ],
+   "picture": "a person on a stage in a spotlight"
+  },
+  "un-film-bellissimo/w:regista": {
+   "lesson": "un-film-bellissimo",
+   "gap": [
+    "pen-3"
+   ],
+   "whole": [
+    "pen-3",
+    "pen-4",
+    "pen-51"
+   ],
+   "choices": [
+    [
+     "spettacolo",
+     "show"
+    ],
+    [
+     "personaggio",
+     "character"
+    ],
+    [
+     "finale",
+     "ending"
+    ]
+   ],
+   "picture": "a person next to a film camera"
+  },
+  "un-film-bellissimo/w:personaggio": {
+   "lesson": "un-film-bellissimo",
+   "gap": [
+    "pen-5",
+    "pen-6"
+   ],
+   "whole": [
+    "pen-5",
+    "pen-6"
+   ],
+   "choices": [
+    [
+     "trama",
+     "plot"
+    ],
+    [
+     "attore",
+     "actor"
+    ],
+    [
+     "finale",
+     "ending"
+    ]
+   ]
+  },
+  "un-film-bellissimo/w:trama": {
+   "lesson": "un-film-bellissimo",
+   "gap": [
+    "pen-7",
+    "pen-8"
+   ],
+   "whole": [
+    "pen-7",
+    "pen-8"
+   ],
+   "choices": [
+    [
+     "regista",
+     "director"
+    ],
+    [
+     "commedia",
+     "comedy"
+    ],
+    [
+     "spettacolo",
+     "show"
+    ]
+   ]
+  },
+  "un-film-bellissimo/w:commedia": {
+   "lesson": "un-film-bellissimo",
+   "gap": [
+    "pen-9",
+    "pen-10"
+   ],
+   "whole": [
+    "pen-9",
+    "pen-10"
+   ],
+   "choices": [
+    [
+     "regista",
+     "director"
+    ],
+    [
+     "personaggio",
+     "character"
+    ],
+    [
+     "finale",
+     "ending"
+    ]
+   ]
+  },
+  "un-film-bellissimo/w:emozionante": {
+   "lesson": "un-film-bellissimo",
+   "gap": [
+    "pen-11",
+    "pen-12"
+   ],
+   "whole": [
+    "pen-11",
+    "pen-12"
+   ],
+   "choices": [
+    [
+     "preferito",
+     "favourite"
+    ],
+    [
+     "noioso",
+     "boring"
+    ],
+    [
+     "ridotto",
+     "reduced"
+    ]
+   ]
+  },
+  "un-film-bellissimo/w:finale": {
+   "lesson": "un-film-bellissimo",
+   "gap": [
+    "pen-13",
+    "pen-14"
+   ],
+   "whole": [
+    "pen-12",
+    "pen-13",
+    "pen-14"
+   ],
+   "choices": [
+    [
+     "trama",
+     "plot"
+    ],
+    [
+     "spettacolo",
+     "show"
+    ],
+    [
+     "commedia",
+     "comedy"
+    ]
+   ]
+  },
+  "un-film-bellissimo/w:recitare": {
+   "lesson": "un-film-bellissimo",
+   "gap": [
+    "pen-15",
+    "pen-16"
+   ],
+   "whole": [
+    "pen-15",
+    "pen-16"
+   ],
+   "choices": [
+    [
+     "sorridere",
+     "to smile"
+    ],
+    [
+     "suonare",
+     "to play"
+    ],
+    [
+     "potere",
+     "can"
+    ]
+   ]
+  },
+  "un-film-bellissimo/c:sottotitoli": {
+   "lesson": "un-film-bellissimo",
+   "phraseGap": [
+    "pen-17",
+    "pen-18"
+   ],
+   "whole": [
+    "pen-17",
+    "pen-18"
+   ],
+   "choices": [
+    [
+     "raccolta differenziata",
+     "sorting rubbish for recycling"
+    ],
+    [
+     "scusi",
+     "excuse me (polite)"
+    ],
+    [
+     "a sinistra",
+     "on the left, to the left"
+    ]
+   ]
+  },
+  "un-film-bellissimo/w:spettacolo": {
+   "lesson": "un-film-bellissimo",
+   "gap": [
+    "pen-19",
+    "pen-20"
+   ],
+   "whole": [
+    "pen-19",
+    "pen-20"
+   ],
+   "choices": [
+    [
+     "personaggio",
+     "character"
+    ],
+    [
+     "regista",
+     "director"
+    ],
+    [
+     "trama",
+     "plot"
+    ]
+   ]
+  },
+  "secondo-me-hai-ragione/c:essere-d-accordo": {
+   "lesson": "secondo-me-hai-ragione",
+   "phraseGap": [
+    "pen-24",
+    "pen-25"
+   ],
+   "whole": [
+    "pen-24",
+    "pen-25"
+   ],
+   "choices": [
+    [
+     "penso di sì",
+     "I think so"
+    ],
+    [
+     "congratulazioni!",
+     "congratulations!"
+    ],
+    [
+     "che tempo fa?",
+     "what's the weather like?"
+    ]
+   ]
+  },
+  "secondo-me-hai-ragione/c:penso-di-si": {
+   "lesson": "secondo-me-hai-ragione",
+   "phraseGap": [
+    "pen-27",
+    "pen-28"
+   ],
+   "whole": [
+    "pen-27",
+    "pen-28"
+   ],
+   "choices": [
+    [
+     "essere d'accordo",
+     "to agree"
+    ],
+    [
+     "vicino di casa",
+     "neighbour"
+    ],
+    [
+     "avere freddo",
+     "to feel cold"
+    ]
+   ]
+  },
+  "secondo-me-hai-ragione/w:opinione": {
+   "lesson": "secondo-me-hai-ragione",
+   "gap": [
+    "pen-29",
+    "pen-30"
+   ],
+   "whole": [
+    "pen-29",
+    "pen-30"
+   ],
+   "choices": [
+    [
+     "dubbio",
+     "doubt"
+    ],
+    [
+     "esempio",
+     "example"
+    ],
+    [
+     "telefonata",
+     "phone call"
+    ]
+   ]
+  },
+  "secondo-me-hai-ragione/w:esagerare": {
+   "lesson": "secondo-me-hai-ragione",
+   "gap": [
+    "pen-32"
+   ],
+   "whole": [
+    "pen-31",
+    "pen-32"
+   ],
+   "choices": [
+    [
+     "discutere",
+     "to discuss"
+    ],
+    [
+     "sperare",
+     "to hope"
+    ],
+    [
+     "chiamare",
+     "to call"
+    ]
+   ]
+  },
+  "secondo-me-hai-ragione/w:discutere": {
+   "lesson": "secondo-me-hai-ragione",
+   "gap": [
+    "pen-34"
+   ],
+   "whole": [
+    "pen-33",
+    "pen-34"
+   ],
+   "choices": [
+    [
+     "esagerare",
+     "to exaggerate"
+    ],
+    [
+     "mandare",
+     "to send"
+    ],
+    [
+     "sentire",
+     "to hear"
+    ]
+   ]
+  },
+  "secondo-me-hai-ragione/w:falso": {
+   "lesson": "secondo-me-hai-ragione",
+   "gap": [
+    "pen-35",
+    "pen-36"
+   ],
+   "whole": [
+    "pen-35",
+    "pen-36"
+   ],
+   "choices": [
+    [
+     "chiaro",
+     "clear"
+    ],
+    [
+     "tanto",
+     "so much"
+    ],
+    [
+     "molto",
+     "very"
+    ]
+   ]
+  },
+  "secondo-me-hai-ragione/w:dubbio": {
+   "lesson": "secondo-me-hai-ragione",
+   "gap": [
+    "pen-37",
+    "pen-38"
+   ],
+   "whole": [
+    "pen-37",
+    "pen-38"
+   ],
+   "choices": [
+    [
+     "esempio",
+     "example"
+    ],
+    [
+     "opinione",
+     "opinion"
+    ],
+    [
+     "cognome",
+     "surname"
+    ]
+   ]
+  },
+  "secondo-me-hai-ragione/w:chiaro": {
+   "lesson": "secondo-me-hai-ragione",
+   "gap": [
+    "pen-39",
+    "pen-40"
+   ],
+   "whole": [
+    "pen-39",
+    "pen-40"
+   ],
+   "choices": [
+    [
+     "falso",
+     "false"
+    ],
+    [
+     "sposato",
+     "married"
+    ],
+    [
+     "italiano",
+     "Italian"
+    ]
+   ]
+  },
+  "secondo-me-hai-ragione/w:esempio": {
+   "lesson": "secondo-me-hai-ragione",
+   "gap": [
+    "pen-41"
+   ],
+   "whole": [
+    "pen-41",
+    "pen-42"
+   ],
+   "choices": [
+    [
+     "dubbio",
+     "doubt"
+    ],
+    [
+     "opinione",
+     "opinion"
+    ],
+    [
+     "messaggio",
+     "message"
+    ]
+   ]
+  },
+  "le-notizie-di-oggi/w:giornalista": {
+   "lesson": "le-notizie-di-oggi",
+   "gap": [
+    "pen-43"
+   ],
+   "whole": [
+    "pen-43",
+    "pen-44"
+   ],
+   "choices": [
+    [
+     "articolo",
+     "article"
+    ],
+    [
+     "evento",
+     "event"
+    ],
+    [
+     "intervista",
+     "interview"
+    ]
+   ],
+   "picture": "a person with a microphone and a notebook"
+  },
+  "le-notizie-di-oggi/w:titolo": {
+   "lesson": "le-notizie-di-oggi",
+   "gap": [
+    "pen-45",
+    "pen-46"
+   ],
+   "whole": [
+    "pen-45",
+    "pen-46"
+   ],
+   "choices": [
+    [
+     "telegiornale",
+     "television news"
+    ],
+    [
+     "intervista",
+     "interview"
+    ],
+    [
+     "canale",
+     "channel"
+    ]
+   ]
+  },
+  "le-notizie-di-oggi/w:articolo": {
+   "lesson": "le-notizie-di-oggi",
+   "gap": [
+    "pen-47"
+   ],
+   "whole": [
+    "pen-47",
+    "pen-48",
+    "pen-63",
+    "pen-67"
+   ],
+   "choices": [
+    [
+     "evento",
+     "event"
+    ],
+    [
+     "giornalista",
+     "journalist"
+    ],
+    [
+     "titolo",
+     "title"
+    ]
+   ],
+   "picture": "a newspaper page with a photo"
+  },
+  "le-notizie-di-oggi/w:telegiornale": {
+   "lesson": "le-notizie-di-oggi",
+   "gap": [
+    "pen-49",
+    "pen-50"
+   ],
+   "whole": [
+    "pen-49",
+    "pen-50"
+   ],
+   "choices": [
+    [
+     "titolo",
+     "title"
+    ],
+    [
+     "evento",
+     "event"
+    ],
+    [
+     "giornalista",
+     "journalist"
+    ]
+   ],
+   "picture": "a newsreader on a television"
+  },
+  "le-notizie-di-oggi/w:intervista": {
+   "lesson": "le-notizie-di-oggi",
+   "gap": [
+    "pen-52"
+   ],
+   "whole": [
+    "pen-51",
+    "pen-52",
+    "pen-53"
+   ],
+   "choices": [
+    [
+     "evento",
+     "event"
+    ],
+    [
+     "titolo",
+     "title"
+    ],
+    [
+     "giornalista",
+     "journalist"
+    ]
+   ]
+  },
+  "le-notizie-di-oggi/w:pubblicità": {
+   "lesson": "le-notizie-di-oggi",
+   "gap": [
+    "pen-54",
+    "pen-55"
+   ],
+   "whole": [
+    "pen-54",
+    "pen-55"
+   ],
+   "choices": [
+    [
+     "giornalista",
+     "journalist"
+    ],
+    [
+     "telegiornale",
+     "television news"
+    ],
+    [
+     "canale",
+     "channel"
+    ]
+   ]
+  },
+  "le-notizie-di-oggi/w:canale": {
+   "lesson": "le-notizie-di-oggi",
+   "gap": [
+    "pen-57"
+   ],
+   "whole": [
+    "pen-56",
+    "pen-57"
+   ],
+   "choices": [
+    [
+     "intervista",
+     "interview"
+    ],
+    [
+     "titolo",
+     "title"
+    ],
+    [
+     "giornalista",
+     "journalist"
+    ]
+   ]
+  },
+  "le-notizie-di-oggi/w:evento": {
+   "lesson": "le-notizie-di-oggi",
+   "gap": [
+    "pen-58"
+   ],
+   "whole": [
+    "pen-58",
+    "pen-59"
+   ],
+   "choices": [
+    [
+     "articolo",
+     "article"
+    ],
+    [
+     "intervista",
+     "interview"
+    ],
+    [
+     "titolo",
+     "title"
+    ]
+   ]
+  },
+  "le-notizie-di-oggi/w:pubblicare": {
+   "lesson": "le-notizie-di-oggi",
+   "gap": [
+    "pen-60",
+    "pen-61"
+   ],
+   "whole": [
+    "pen-60",
+    "pen-61"
+   ],
+   "choices": [
+    [
+     "riguardare",
+     "to be about"
+    ],
+    [
+     "sentire",
+     "to hear"
+    ],
+    [
+     "abitare",
+     "to live"
+    ]
+   ]
+  },
+  "le-notizie-di-oggi/w:riguardare": {
+   "lesson": "le-notizie-di-oggi",
+   "gap": [
+    "pen-62",
+    "pen-63"
+   ],
+   "whole": [
+    "pen-62",
+    "pen-63"
+   ],
+   "choices": [
+    [
+     "pubblicare",
+     "to publish"
+    ],
+    [
+     "stare",
+     "to stay"
+    ],
+    [
+     "succedere",
+     "to happen"
+    ]
+   ]
+  },
+  "sempre-online/w:scaricare": {
+   "lesson": "sempre-online",
+   "gap": [
+    "pen-64"
+   ],
+   "whole": [
+    "pen-64",
+    "pen-65"
+   ],
+   "choices": [
+    [
+     "collegarsi",
+     "to connect"
+    ],
+    [
+     "condividere",
+     "to share"
+    ],
+    [
+     "caricare",
+     "to charge"
+    ]
+   ],
+   "picture": "an arrow pointing down into a phone"
+  },
+  "sempre-online/w:condividere": {
+   "lesson": "sempre-online",
+   "gap": [
+    "pen-67"
+   ],
+   "whole": [
+    "pen-66",
+    "pen-67"
+   ],
+   "choices": [
+    [
+     "caricare",
+     "to charge"
+    ],
+    [
+     "scaricare",
+     "to download"
+    ],
+    [
+     "collegarsi",
+     "to connect"
+    ]
+   ]
+  },
+  "sempre-online/w:commento": {
+   "lesson": "sempre-online",
+   "gap": [
+    "pen-68",
+    "pen-69"
+   ],
+   "whole": [
+    "pen-68",
+    "pen-69"
+   ],
+   "choices": [
+    [
+     "schermo",
+     "screen"
+    ],
+    [
+     "profilo",
+     "profile"
+    ],
+    [
+     "rete",
+     "network"
+    ]
+   ],
+   "picture": "a speech bubble"
+  },
+  "sempre-online/w:profilo": {
+   "lesson": "sempre-online",
+   "gap": [
+    "pen-70",
+    "pen-71"
+   ],
+   "whole": [
+    "pen-70",
+    "pen-71"
+   ],
+   "choices": [
+    [
+     "schermo",
+     "screen"
+    ],
+    [
+     "commento",
+     "comment"
+    ],
+    [
+     "applicazione",
+     "app"
+    ]
+   ]
+  },
+  "sempre-online/w:schermo": {
+   "lesson": "sempre-online",
+   "gap": [
+    "pen-72",
+    "pen-73"
+   ],
+   "whole": [
+    "pen-72",
+    "pen-73"
+   ],
+   "choices": [
+    [
+     "commento",
+     "comment"
+    ],
+    [
+     "rete",
+     "network"
+    ],
+    [
+     "applicazione",
+     "app"
+    ]
+   ],
+   "picture": "a phone screen"
+  },
+  "sempre-online/w:collegarsi": {
+   "lesson": "sempre-online",
+   "gap": [
+    "pen-74",
+    "pen-75"
+   ],
+   "whole": [
+    "pen-74",
+    "pen-75"
+   ],
+   "choices": [
+    [
+     "caricare",
+     "to charge"
+    ],
+    [
+     "scaricare",
+     "to download"
+    ],
+    [
+     "condividere",
+     "to share"
+    ]
+   ]
+  },
+  "sempre-online/w:rete": {
+   "lesson": "sempre-online",
+   "gap": [
+    "pen-76"
+   ],
+   "whole": [
+    "pen-76",
+    "pen-77"
+   ],
+   "choices": [
+    [
+     "applicazione",
+     "app"
+    ],
+    [
+     "cuffia",
+     "headphones"
+    ],
+    [
+     "profilo",
+     "profile"
+    ]
+   ]
+  },
+  "sempre-online/w:cuffia": {
+   "lesson": "sempre-online",
+   "gap": [
+    "pen-78",
+    "pen-79"
+   ],
+   "whole": [
+    "pen-78",
+    "pen-79"
+   ],
+   "choices": [
+    [
+     "schermo",
+     "screen"
+    ],
+    [
+     "rete",
+     "network"
+    ],
+    [
+     "commento",
+     "comment"
+    ]
+   ],
+   "picture": "a pair of headphones"
+  },
+  "sempre-online/w:caricare": {
+   "lesson": "sempre-online",
+   "gap": [
+    "pen-80",
+    "pen-81"
+   ],
+   "whole": [
+    "pen-80",
+    "pen-81"
+   ],
+   "choices": [
+    [
+     "collegarsi",
+     "to connect"
+    ],
+    [
+     "scaricare",
+     "to download"
+    ],
+    [
+     "condividere",
+     "to share"
+    ]
+   ],
+   "picture": "a phone with a charging cable"
+  },
+  "sempre-online/w:applicazione": {
+   "lesson": "sempre-online",
+   "gap": [
+    "pen-82"
+   ],
+   "whole": [
+    "pen-82",
+    "pen-83"
+   ],
+   "choices": [
+    [
+     "cuffia",
+     "headphones"
+    ],
+    [
+     "profilo",
+     "profile"
+    ],
+    [
+     "schermo",
+     "screen"
+    ]
+   ],
+   "picture": "a phone with small square icons"
+  },
+  "sul-sentiero/w:sentiero": {
+   "lesson": "sul-sentiero",
+   "gap": [
+    "fuo-1",
+    "fuo-2"
+   ],
+   "whole": [
+    "fuo-1",
+    "fuo-2"
+   ],
+   "choices": [
+    [
+     "borraccia",
+     "water bottle"
+    ],
+    [
+     "discesa",
+     "way down"
+    ],
+    [
+     "valle",
+     "valley"
+    ]
+   ],
+   "picture": "a path through a wood"
+  },
+  "sul-sentiero/w:salita": {
+   "lesson": "sul-sentiero",
+   "gap": [
+    "fuo-3"
+   ],
+   "whole": [
+    "fuo-3",
+    "fuo-4",
+    "fuo-5"
+   ],
+   "choices": [
+    [
+     "discesa",
+     "way down"
+    ],
+    [
+     "riposo",
+     "rest"
+    ],
+    [
+     "sentiero",
+     "path"
+    ]
+   ],
+   "picture": "a steep path going up"
+  },
+  "sul-sentiero/w:discesa": {
+   "lesson": "sul-sentiero",
+   "gap": [
+    "fuo-5",
+    "fuo-6"
+   ],
+   "whole": [
+    "fuo-5",
+    "fuo-6"
+   ],
+   "choices": [
+    [
+     "salita",
+     "climb"
+    ],
+    [
+     "borraccia",
+     "water bottle"
+    ],
+    [
+     "riposo",
+     "rest"
+    ]
+   ]
+  },
+  "sul-sentiero/w:valle": {
+   "lesson": "sul-sentiero",
+   "gap": [
+    "fuo-7",
+    "fuo-8"
+   ],
+   "whole": [
+    "fuo-7",
+    "fuo-8"
+   ],
+   "choices": [
+    [
+     "sentiero",
+     "path"
+    ],
+    [
+     "escursione",
+     "hike"
+    ],
+    [
+     "discesa",
+     "way down"
+    ]
+   ],
+   "picture": "a green valley between mountains"
+  },
+  "sul-sentiero/w:rifugio": {
+   "lesson": "sul-sentiero",
+   "gap": [
+    "fuo-9",
+    "fuo-10"
+   ],
+   "whole": [
+    "fuo-9",
+    "fuo-10",
+    "fuo-43"
+   ],
+   "choices": [
+    [
+     "borraccia",
+     "water bottle"
+    ],
+    [
+     "valle",
+     "valley"
+    ],
+    [
+     "scarpone",
+     "hiking boot"
+    ]
+   ],
+   "picture": "a wooden hut in the mountains"
+  },
+  "sul-sentiero/w:scarpone": {
+   "lesson": "sul-sentiero",
+   "gap": [
+    "fuo-11",
+    "fuo-12"
+   ],
+   "whole": [
+    "fuo-11",
+    "fuo-12"
+   ],
+   "choices": [
+    [
+     "escursione",
+     "hike"
+    ],
+    [
+     "discesa",
+     "way down"
+    ],
+    [
+     "salita",
+     "climb"
+    ]
+   ],
+   "picture": "a pair of hiking boots"
+  },
+  "sul-sentiero/w:borraccia": {
+   "lesson": "sul-sentiero",
+   "gap": [
+    "fuo-13",
+    "fuo-14"
+   ],
+   "whole": [
+    "fuo-13",
+    "fuo-14"
+   ],
+   "choices": [
+    [
+     "escursione",
+     "hike"
+    ],
+    [
+     "sentiero",
+     "path"
+    ],
+    [
+     "discesa",
+     "way down"
+    ]
+   ],
+   "picture": "a metal water bottle"
+  },
+  "sul-sentiero/w:faticoso": {
+   "lesson": "sul-sentiero",
+   "gap": [
+    "fuo-15",
+    "fuo-16"
+   ],
+   "whole": [
+    "fuo-15",
+    "fuo-16"
+   ],
+   "choices": [
+    [
+     "fresco",
+     "cool"
+    ],
+    [
+     "nuvoloso",
+     "cloudy"
+    ],
+    [
+     "umido",
+     "damp"
+    ]
+   ]
+  },
+  "sul-sentiero/w:riposo": {
+   "lesson": "sul-sentiero",
+   "gap": [
+    "fuo-17",
+    "fuo-18"
+   ],
+   "whole": [
+    "fuo-17",
+    "fuo-18"
+   ],
+   "choices": [
+    [
+     "discesa",
+     "way down"
+    ],
+    [
+     "rifugio",
+     "mountain hut"
+    ],
+    [
+     "valle",
+     "valley"
+    ]
+   ]
+  },
+  "sul-sentiero/w:escursione": {
+   "lesson": "sul-sentiero",
+   "gap": [
+    "fuo-19"
+   ],
+   "whole": [
+    "fuo-15",
+    "fuo-19",
+    "fuo-20"
+   ],
+   "choices": [
+    [
+     "borraccia",
+     "water bottle"
+    ],
+    [
+     "discesa",
+     "way down"
+    ],
+    [
+     "scarpone",
+     "hiking boot"
+    ]
+   ]
+  },
+  "rispettiamo-l-ambiente/w:ambiente": {
+   "lesson": "rispettiamo-l-ambiente",
+   "gap": [
+    "fuo-21"
+   ],
+   "whole": [
+    "fuo-21",
+    "fuo-22",
+    "fuo-23"
+   ],
+   "choices": [
+    [
+     "inquinamento",
+     "pollution"
+    ],
+    [
+     "vetro",
+     "glass"
+    ],
+    [
+     "rifiuto",
+     "waste"
+    ]
+   ]
+  },
+  "rispettiamo-l-ambiente/w:rispettare": {
+   "lesson": "rispettiamo-l-ambiente",
+   "gap": [
+    "fuo-25"
+   ],
+   "whole": [
+    "fuo-24",
+    "fuo-25"
+   ],
+   "choices": [
+    [
+     "sprecare",
+     "to waste"
+    ],
+    [
+     "riciclare",
+     "to recycle"
+    ],
+    [
+     "proteggere",
+     "to protect"
+    ]
+   ]
+  },
+  "rispettiamo-l-ambiente/w:rifiuto": {
+   "lesson": "rispettiamo-l-ambiente",
+   "gap": [
+    "fuo-26",
+    "fuo-27"
+   ],
+   "whole": [
+    "fuo-26",
+    "fuo-27"
+   ],
+   "choices": [
+    [
+     "ambiente",
+     "environment"
+    ],
+    [
+     "vetro",
+     "glass"
+    ],
+    [
+     "inquinamento",
+     "pollution"
+    ]
+   ]
+  },
+  "rispettiamo-l-ambiente/w:riciclare": {
+   "lesson": "rispettiamo-l-ambiente",
+   "gap": [
+    "fuo-28",
+    "fuo-29"
+   ],
+   "whole": [
+    "fuo-28",
+    "fuo-29"
+   ],
+   "choices": [
+    [
+     "proteggere",
+     "to protect"
+    ],
+    [
+     "rispettare",
+     "to respect"
+    ],
+    [
+     "sprecare",
+     "to waste"
+    ]
+   ],
+   "picture": "three arrows in a triangle"
+  },
+  "rispettiamo-l-ambiente/w:plastica": {
+   "lesson": "rispettiamo-l-ambiente",
+   "gap": [
+    "fuo-30",
+    "fuo-31"
+   ],
+   "whole": [
+    "fuo-30",
+    "fuo-31"
+   ],
+   "choices": [
+    [
+     "rifiuto",
+     "waste"
+    ],
+    [
+     "vetro",
+     "glass"
+    ],
+    [
+     "ambiente",
+     "environment"
+    ]
+   ],
+   "picture": "empty plastic bottles"
+  },
+  "rispettiamo-l-ambiente/w:vetro": {
+   "lesson": "rispettiamo-l-ambiente",
+   "gap": [
+    "fuo-32"
+   ],
+   "whole": [
+    "fuo-28",
+    "fuo-32",
+    "fuo-33"
+   ],
+   "choices": [
+    [
+     "inquinamento",
+     "pollution"
+    ],
+    [
+     "ambiente",
+     "environment"
+    ],
+    [
+     "rifiuto",
+     "waste"
+    ]
+   ],
+   "picture": "empty glass jars"
+  },
+  "rispettiamo-l-ambiente/w:proteggere": {
+   "lesson": "rispettiamo-l-ambiente",
+   "gap": [
+    "fuo-34",
+    "fuo-35"
+   ],
+   "whole": [
+    "fuo-34",
+    "fuo-35"
+   ],
+   "choices": [
+    [
+     "rispettare",
+     "to respect"
+    ],
+    [
+     "sprecare",
+     "to waste"
+    ],
+    [
+     "riciclare",
+     "to recycle"
+    ]
+   ]
+  },
+  "rispettiamo-l-ambiente/w:sprecare": {
+   "lesson": "rispettiamo-l-ambiente",
+   "gap": [
+    "fuo-36",
+    "fuo-37"
+   ],
+   "whole": [
+    "fuo-36",
+    "fuo-37"
+   ],
+   "choices": [
+    [
+     "proteggere",
+     "to protect"
+    ],
+    [
+     "riciclare",
+     "to recycle"
+    ],
+    [
+     "rispettare",
+     "to respect"
+    ]
+   ]
+  },
+  "rispettiamo-l-ambiente/w:inquinamento": {
+   "lesson": "rispettiamo-l-ambiente",
+   "gap": [
+    "fuo-38"
+   ],
+   "whole": [
+    "fuo-38",
+    "fuo-39"
+   ],
+   "choices": [
+    [
+     "plastica",
+     "plastic"
+    ],
+    [
+     "rifiuto",
+     "waste"
+    ],
+    [
+     "vetro",
+     "glass"
+    ]
+   ]
+  },
+  "rispettiamo-l-ambiente/c:raccolta-differenziata": {
+   "lesson": "rispettiamo-l-ambiente",
+   "phraseGap": [
+    "fuo-40",
+    "fuo-41"
+   ],
+   "whole": [
+    "fuo-40",
+    "fuo-41"
+   ],
+   "choices": [
+    [
+     "ciao a tutti",
+     "hi everyone"
+    ],
+    [
+     "mi manca",
+     "I miss"
+    ],
+    [
+     "andare a letto",
+     "to go to bed"
+    ]
+   ],
+   "picture": "three bins in different colours"
+  },
+  "animali-del-bosco/w:volpe": {
+   "lesson": "animali-del-bosco",
+   "gap": [
+    "fuo-42",
+    "fuo-43"
+   ],
+   "whole": [
+    "fuo-42",
+    "fuo-43"
+   ],
+   "choices": [
+    [
+     "foglia",
+     "leaf"
+    ],
+    [
+     "nido",
+     "nest"
+    ],
+    [
+     "aquila",
+     "eagle"
+    ]
+   ],
+   "picture": "a red fox"
+  },
+  "animali-del-bosco/w:farfalla": {
+   "lesson": "animali-del-bosco",
+   "gap": [
+    "fuo-44",
+    "fuo-45"
+   ],
+   "whole": [
+    "fuo-44",
+    "fuo-45"
+   ],
+   "choices": [
+    [
+     "volpe",
+     "fox"
+    ],
+    [
+     "foglia",
+     "leaf"
+    ],
+    [
+     "aquila",
+     "eagle"
+    ]
+   ],
+   "picture": "a blue butterfly"
+  },
+  "animali-del-bosco/w:ape": {
+   "lesson": "animali-del-bosco",
+   "gap": [
+    "fuo-47"
+   ],
+   "whole": [
+    "fuo-46",
+    "fuo-47"
+   ],
+   "choices": [
+    [
+     "nido",
+     "nest"
+    ],
+    [
+     "volpe",
+     "fox"
+    ],
+    [
+     "foglia",
+     "leaf"
+    ]
+   ],
+   "picture": "a bee on a flower"
+  },
+  "animali-del-bosco/w:aquila": {
+   "lesson": "animali-del-bosco",
+   "gap": [
+    "fuo-49"
+   ],
+   "whole": [
+    "fuo-48",
+    "fuo-49",
+    "fuo-50",
+    "fuo-59"
+   ],
+   "choices": [
+    [
+     "volpe",
+     "fox"
+    ],
+    [
+     "nido",
+     "nest"
+    ],
+    [
+     "erba",
+     "grass"
+    ]
+   ],
+   "picture": "an eagle flying over mountains"
+  },
+  "animali-del-bosco/w:foglia": {
+   "lesson": "animali-del-bosco",
+   "gap": [
+    "fuo-51",
+    "fuo-52"
+   ],
+   "whole": [
+    "fuo-51",
+    "fuo-52"
+   ],
+   "choices": [
+    [
+     "ape",
+     "bee"
+    ],
+    [
+     "volpe",
+     "fox"
+    ],
+    [
+     "nido",
+     "nest"
+    ]
+   ],
+   "picture": "a red autumn leaf"
+  },
+  "animali-del-bosco/w:erba": {
+   "lesson": "animali-del-bosco",
+   "gap": [
+    "fuo-53"
+   ],
+   "whole": [
+    "fuo-53",
+    "fuo-54",
+    "fuo-55"
+   ],
+   "choices": [
+    [
+     "farfalla",
+     "butterfly"
+    ],
+    [
+     "volpe",
+     "fox"
+    ],
+    [
+     "ape",
+     "bee"
+    ]
+   ],
+   "picture": "green grass"
+  },
+  "animali-del-bosco/w:selvatico": {
+   "lesson": "animali-del-bosco",
+   "gap": [
+    "fuo-56",
+    "fuo-57"
+   ],
+   "whole": [
+    "fuo-56",
+    "fuo-57"
+   ],
+   "choices": [
+    [
+     "raro",
+     "rare"
+    ],
+    [
+     "fresco",
+     "cool"
+    ],
+    [
+     "nuvoloso",
+     "cloudy"
+    ]
+   ]
+  },
+  "animali-del-bosco/w:raro": {
+   "lesson": "animali-del-bosco",
+   "gap": [
+    "fuo-58",
+    "fuo-59",
+    "fuo-71"
+   ],
+   "whole": [
+    "fuo-58",
+    "fuo-59",
+    "fuo-71"
+   ],
+   "choices": [
+    [
+     "selvatico",
+     "wild"
+    ],
+    [
+     "fresco",
+     "cool"
+    ],
+    [
+     "nuvoloso",
+     "cloudy"
+    ]
+   ]
+  },
+  "animali-del-bosco/w:volare": {
+   "lesson": "animali-del-bosco",
+   "gap": [
+    "fuo-46",
+    "fuo-60"
+   ],
+   "whole": [
+    "fuo-46",
+    "fuo-60"
+   ],
+   "choices": [
+    [
+     "proteggere",
+     "to protect"
+    ],
+    [
+     "rispettare",
+     "to respect"
+    ],
+    [
+     "smettere",
+     "to stop"
+    ]
+   ]
+  },
+  "animali-del-bosco/w:nido": {
+   "lesson": "animali-del-bosco",
+   "gap": [
+    "fuo-50",
+    "fuo-61"
+   ],
+   "whole": [
+    "fuo-50",
+    "fuo-61"
+   ],
+   "choices": [
+    [
+     "ape",
+     "bee"
+    ],
+    [
+     "foglia",
+     "leaf"
+    ],
+    [
+     "erba",
+     "grass"
+    ]
+   ],
+   "picture": "a nest with three eggs"
+  },
+  "un-anno-speciale/w:speciale": {
+   "lesson": "un-anno-speciale",
+   "gap": [
+    "fuo-62",
+    "fuo-63"
+   ],
+   "whole": [
+    "fuo-62",
+    "fuo-63"
+   ],
+   "choices": [
+    [
+     "fantastico",
+     "fantastic"
+    ],
+    [
+     "importante",
+     "important"
+    ],
+    [
+     "fortunato",
+     "lucky"
+    ]
+   ]
+  },
+  "un-anno-speciale/w:ormai": {
+   "lesson": "un-anno-speciale",
+   "gap": [
+    "fuo-64",
+    "fuo-65"
+   ],
+   "whole": [
+    "fuo-64",
+    "fuo-65"
+   ],
+   "choices": [
+    [
+     "finora",
+     "so far"
+    ],
+    [
+     "insomma",
+     "in short"
+    ],
+    [
+     "davvero",
+     "really"
+    ]
+   ]
+  },
+  "un-anno-speciale/w:insomma": {
+   "lesson": "un-anno-speciale",
+   "gap": [],
+   "whole": [
+    "fuo-66",
+    "fuo-67"
+   ],
+   "choices": [
+    [
+     "ormai",
+     "by now"
+    ],
+    [
+     "finora",
+     "so far"
+    ],
+    [
+     "vi",
+     "you"
+    ]
+   ]
+  },
+  "un-anno-speciale/w:finora": {
+   "lesson": "un-anno-speciale",
+   "gap": [
+    "fuo-68"
+   ],
+   "whole": [
+    "fuo-68",
+    "fuo-69"
+   ],
+   "choices": [
+    [
+     "ormai",
+     "by now"
+    ],
+    [
+     "insomma",
+     "in short"
+    ],
+    [
+     "soprattutto",
+     "above all"
+    ]
+   ]
+  },
+  "un-anno-speciale/w:amicizia": {
+   "lesson": "un-anno-speciale",
+   "gap": [
+    "fuo-70"
+   ],
+   "whole": [
+    "fuo-70",
+    "fuo-71"
+   ],
+   "choices": [
+    [
+     "coraggio",
+     "courage"
+    ],
+    [
+     "nostalgia",
+     "homesickness"
+    ],
+    [
+     "scherzo",
+     "joke"
+    ]
+   ]
+  },
+  "un-anno-speciale/w:nostalgia": {
+   "lesson": "un-anno-speciale",
+   "gap": [
+    "fuo-72"
+   ],
+   "whole": [
+    "fuo-72",
+    "fuo-73"
+   ],
+   "choices": [
+    [
+     "coraggio",
+     "courage"
+    ],
+    [
+     "amicizia",
+     "friendship"
+    ],
+    [
+     "scherzo",
+     "joke"
+    ]
+   ]
+  },
+  "un-anno-speciale/w:coraggio": {
+   "lesson": "un-anno-speciale",
+   "gap": [
+    "fuo-74"
+   ],
+   "whole": [
+    "fuo-74",
+    "fuo-75"
+   ],
+   "choices": [
+    [
+     "nostalgia",
+     "homesickness"
+    ],
+    [
+     "amicizia",
+     "friendship"
+    ],
+    [
+     "mondo",
+     "world"
+    ]
+   ]
+  },
+  "un-anno-speciale/c:sentirsi-a-casa": {
+   "lesson": "un-anno-speciale",
+   "phraseGap": [
+    "fuo-76",
+    "fuo-77"
+   ],
+   "whole": [
+    "fuo-76",
+    "fuo-77",
+    "fuo-81"
+   ],
+   "choices": [
+    [
+     "grazie a",
+     "thanks to"
+    ],
+    [
+     "vale la pena",
+     "it's worth it"
+    ],
+    [
+     "buone vacanze!",
+     "have a good holiday!"
+    ]
+   ]
+  },
+  "un-anno-speciale/c:vale-la-pena": {
+   "lesson": "un-anno-speciale",
+   "phraseGap": [
+    "fuo-78",
+    "fuo-79"
+   ],
+   "whole": [
+    "fuo-78",
+    "fuo-79"
+   ],
+   "choices": [
+    [
+     "sentirsi a casa",
+     "to feel at home"
+    ],
+    [
+     "grazie a",
+     "thanks to"
+    ],
+    [
+     "fare ginnastica",
+     "to do exercises, to work out"
+    ]
+   ]
+  },
+  "un-anno-speciale/c:grazie-a": {
+   "lesson": "un-anno-speciale",
+   "phraseGap": [
+    "fuo-80",
+    "fuo-81"
+   ],
+   "whole": [
+    "fuo-80",
+    "fuo-81"
+   ],
+   "choices": [
+    [
+     "vale la pena",
+     "it's worth it"
+    ],
+    [
+     "sentirsi a casa",
+     "to feel at home"
+    ],
+    [
+     "a tempo pieno",
+     "full-time"
+    ]
+   ]
   }
  }
 }

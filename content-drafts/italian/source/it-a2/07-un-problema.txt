@@ -27,7 +27,7 @@ Preferisco le magliette di cotone. = I prefer cotton T-shirts. ; cotone/miele/gh
 I calzini che porto sono di cotone. = The socks I'm wearing are cotton. ~ che porto>chi porto ; calzini
 Posso avere un rimborso? = Can I have a refund? ~ avere>ho ; rimborso
 Il rimborso arriva in una settimana. = The refund arrives within a week. ; rimborso
-L'orologio è in garanzia per due anni. = The watch is under guarantee for two years. ~ è in>ha in ; garanzia/sabbia/cucina/settimana
+L'orologio è in garanzia per due anni. = The watch is under guarantee for two years. ; garanzia/sabbia/cucina/settimana
 La garanzia è nella scatola. = The guarantee is in the box. ; garanzia
 Il reparto scarpe è al secondo piano. = The shoe department is on the second floor. ; reparto
 Il reparto borse è chiuso. = The bag department is closed. ; reparto
@@ -58,7 +58,7 @@ Il secondo caffè è gratis! = The second coffee is free! ; gratis/spesso/ieri/l
 Il museo è gratis la prima domenica del mese. = The museum is free on the first Sunday of the month. ; domenica
 Due pizze bastano per tutti? = Are two pizzas enough for everyone? ~ bastano>basta ; bastano/basta/mangiano/serve
 Mi basta un bicchiere, grazie. = One glass is enough for me, thanks. ~ Mi basta>Io basta ; bicchiere
-Vorrei qualcosa di caldo. = I'd like something hot. ~ di caldo>caldo il ; qualcosa/quando/quale/quanto
+Vorrei qualcosa di caldo. = I'd like something hot. ; qualcosa/quando/quale/quanto
 C'è qualcosa nel sacchetto. = There's something in the bag. ; qualcosa/molti/quali/pochi
 Alcuni negozi sono chiusi oggi. = Some shops are closed today. ; negozi
 Ho comprato alcune cose{cosa|things}. = I've bought a few things. ~ alcune>alcuni ; alcune/alcuni/molti/qualche
@@ -111,7 +111,7 @@ Scrivi qui la tua nuova password. = Write your new password here. ; password/mes
 Per ordinare devi registrarti sul sito. = To order you have to register on the site. ~ devi registrarti>devi registri ; sito
 Si è registrata ieri. = She signed up yesterday. ~ Si è>Si ha ; registrata
 Il pacco arriva fra una settimana. = The parcel arrives in a week's time. ~ arriva>arrivano ; pacco
-Fra una settimana sono in vacanza. = In a week's time I'm on holiday. ; vacanza/finestra/lettera/mela
+Fra una settimana sono in vacanza. = In a week's time I'm on holiday. ~ Fra una settimana>Dentro una settimana ; vacanza/finestra/lettera/mela
 
 lesson: mi-puo-aiutare | Mi può aiutare? | things
 +p mi-puo-aiutare | mi può aiutare? | can you help me? | Polite, in shops and offices. To a friend: mi puoi aiutare?
@@ -124,15 +124,15 @@ lesson: mi-puo-aiutare | Mi può aiutare? | things
 + soddisfatto [soddisfatto/soddisfatta] = satisfied, pleased ; soddisfatto di = pleased with
 + direttore [direttore/direttrice] (il) = manager, director
 + telefonare [telefono/telefoni/telefona/telefonato] = to phone ; telefonare a: gli telefono = I phone him; stress: teh-LEH-fo-no
-Mi può aiutare? Cerco il reparto scarpe. = Can you help me? I'm looking for the shoe department. ~ Cerco il>Cerco per il ; reparto
-Scusi, mi può aiutare con il carrello? = Excuse me, can you help me with the trolley? ~ con il>con al ; carrello
-Il cliente ha ragione. = The customer is right. ; cliente
+Mi può aiutare? Cerco il reparto scarpe. = Can you help me? I'm looking for the shoe department. ; reparto
+Scusi, mi può aiutare con il carrello? = Excuse me, can you help me with the trolley? ; carrello
+Il cliente ha ragione. = The customer is right. ~ ha ragione>è ragione ; cliente
 In negozio ci sono molti clienti. = There are lots of customers in the shop. ; clienti
 Potete riparare il mio telefono? = Can you repair my phone? ~ riparare>riparate ; riparare
 Mio padre ha riparato la bicicletta. = My father repaired the bike. ; riparato
 È possibile pagare con la carta? = Is it possible to pay by card? ~ pagare>pago ; possibile
 Non è possibile cambiare il biglietto. = It isn't possible to change the ticket. ; biglietto
-Impossibile! Ero qui ieri. = Impossible! I was here yesterday. ~ Ero qui>Sono qui stato ; qui/domani/mai/mentre
+Impossibile! Ero qui ieri. = Impossible! I was here yesterday. ~ Ero qui>Avevo qui ; qui/domani/mai/mentre
 Per me è impossibile decidere. = For me it's impossible to decide. ~ decidere>decido ; impossibile
 Dobbiamo risolvere questo problema. = We have to solve this problem. ~ risolvere>risolviamo ; risolvere
 Il problema è risolto, grazie! = The problem is solved, thank you! ; problema
@@ -143,6 +143,7 @@ Emma è soddisfatta del nuovo telefono. = Emma is pleased with her new phone. ~ 
 Vorrei parlare con il direttore. = I'd like to speak to the manager. ~ parlare>parlo ; direttore
 La direttrice non c'è oggi. = The manager isn't in today. ; direttrice
 Ho telefonato al negozio. = I phoned the shop. ~ Ho telefonato>Sono telefonato ; telefonato
+Posso telefonare a mia madre? = Can I phone my mother? ~ telefonare>telefono ; telefonare
 Le{gli|to her} telefono domani, va bene? = I'll phone her tomorrow, all right? ~ Le telefono>La telefono ; telefono
 
 task: in-negozio-con-un-problema | You bought a jacket yesterday and there's a problem with it. Greet the shop assistant, say what you bought and when, explain the problem, and say what you want.

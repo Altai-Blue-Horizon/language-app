@@ -1,0 +1,160 @@
+unit: cosa-farai | Cosa farai? | lugano | cerco-lavoro | fut | Talk about plans, promises and the weather to come
+
+lesson: partiremo-presto | Partiremo presto | travel
+concept: futuro | parlerò, leggerò, partirò = I will speak, read, leave. Parlare changes its a to e.
++ essere [sarò/sarai/sarà/saremo/sarete/saranno] = to be ; sarò = I'll be, sarai, sarà, saremo, sarete, saranno
++p l-anno-prossimo | l'anno prossimo | next year | la settimana prossima, il mese prossimo.
++ confine (il) = border
++ franco [franchi] (i) = franc ; In Ticino you pay in franchi: Switzerland's money ^ Swiss coins
++ traghetto (il) = ferry ; say tra-GET-to ^ a white ferry on a lake
++ riva (la) = shore, bank ; in riva al lago = by the lake
++ cima (la) = top, peak ; say CHEE-ma ^ the top of a mountain with a flag
++ svizzero [svizzero/svizzera] = Swiss ; la Svizzera = Switzerland; stress on the first part: ZVEET-tseh-ro
++ funicolare (la) = funicular railway ; say foo-nee-ko-LA-reh ^ a small red train climbing a steep hill
+Domani partiremo per Lugano. = Tomorrow we'll leave for Lugano. ; partiremo/partire/partito/partono
+A Lugano visiterò il centro. = In Lugano I'll visit the centre. ; visiterò/visitare/visitato/visiti
+Quando tornerai a casa? = When will you come home? ; tornerai/tornare/tornato/torno
+Emma prenderà il treno delle nove. = Emma will take the nine o'clock train. ; prenderà
+Domani sarà una bella giornata. = Tomorrow will be a lovely day. ; sarà/essere/siamo/sei
+Sarete stanchi dopo il viaggio! = You'll be tired after the journey! ; viaggio
+L'anno prossimo studierò il francese. = Next year I'll study French. ; studierò/studiato/studiare/studia
+L'anno prossimo abiteremo in Svizzera. = Next year we'll live in Switzerland. ~ in Svizzera>a Svizzera ; abiteremo
+Il treno si ferma al confine. = The train stops at the border. ; confine
+Il confine è vicino al lago. = The border is near the lake. ; confine
+A Lugano si paga in franchi. = In Lugano you pay in francs. ~ si paga>si paghi ; paga
+Quanti franchi costa il biglietto? = How many francs does the ticket cost? ; franchi
+Il traghetto partirà alle dieci. = The ferry will leave at ten. ; traghetto
+Prendiamo il traghetto fino all'isola. = We take the ferry to the island. ; traghetto
+Mangeremo un gelato in riva al lago. = We'll eat an ice cream by the lake. ; riva/pausa/fetta/lista
+La riva del lago è molto tranquilla. = The lake shore is very peaceful. ; riva
+Dalla cima si vede tutto il lago. = From the top you can see the whole lake. ~ si vede>si vedi ; cima
+Siamo arrivati in cima! = We've reached the top! ~ Siamo arrivati>Abbiamo arrivati ; cima/neve/classe/borsa
+Il cioccolato svizzero è famoso. = Swiss chocolate is famous. ; svizzero
+Ho una collega svizzera. = I have a Swiss colleague. ; svizzera
+Saliremo con la funicolare. = We'll go up on the funicular. ; funicolare
+La funicolare è vecchia, ma funziona bene. = The funicular is old, but it works well. ; funicolare
+
+lesson: andro-faro-vedro | Andrò, farò, vedrò | free
++ andare [andrò/andrai/andrà] = to go ; andrò = I'll go: andare loses its second a
++ fare [farò/farai/farà] = to do, to make ; farò = I'll do
++ avere [avrò/avrai/avrà] = to have ; avrò = I'll have: avere loses its second e
++ vedere [vedrò/vedrai/vedrà] = to see ; vedrò = I'll see. Vedremo! = We'll see!
++ venire [verrò/verrai/verrà] = to come ; verrò = I'll come, with a double r
++ potere [potrò/potrai/potrà] = can, to be able to ; potrò = I'll be able to
++p prima-o-poi | prima o poi | sooner or later | Prima o poi imparerò!
++ sicuramente = certainly, definitely ; from sicura + -mente
++ probabilmente = probably ; say pro-ba-beel-MEN-teh
++ realizzare [realizzo/realizzi/realizza/realizzato] = to make (a dream, a plan) come true ; say reh-a-leed-DZA-reh
+Sabato andrò al lago con Matteo. = On Saturday I'll go to the lake with Matteo. ; andrò/andare/andato/vai
+In estate Sara andrà in Giappone. = In summer Sara will go to Japan. ~ in Giappone>a Giappone ; andrà
+Cosa farai il fine settimana? = What will you do at the weekend? ~ farai>farerai ; farai/fatto/faccio/farò
+Farò tutto domani, prometto! = I'll do everything tomorrow, I promise! ; Farò/Fare/Fatto/Fanno
+Domani avrò più tempo. = I'll have more time tomorrow. ; avrò/avere/hanno/avuto
+Giulia avrà una casa al mare. = Giulia will have a house by the sea. ; avrà
+Vedrai, sarà una bella festa! = You'll see, it'll be a great party! ; festa
+Domani Emma vedrà il lago di Lugano. = Tomorrow Emma will see Lake Lugano. ; vedrà
+Vedremo i nostri amici a Natale. = We'll see our friends at Christmas. ~ i nostri>nostri ; Vedremo
+Verrai al concerto con noi? = Will you come to the concert with us? ; Verrai/Venire/Venuto/Vengono
+Giulia verrà in treno. = Giulia will come by train. ; verrà
+Potrò pagare domani? = Will I be able to pay tomorrow? ~ pagare>pago ; Potrò/Potete/Possono/Potrà
+Non potremo venire, mi dispiace. = We won't be able to come, I'm sorry. ~ venire>veniamo ; venire
+Con questa tessera potrai entrare gratis. = With this card you'll be able to get in free. ~ entrare>entri ; entrare
+Prima o poi comprerò una barca. = Sooner or later I'll buy a boat. ; barca
+Prima o poi Yuki tornerà a Tokyo. = Sooner or later Yuki will go back to Tokyo. ~ a Tokyo>in Tokyo ; tornerà
+Verrò sicuramente alla tua festa. = I'll definitely come to your party. ; sicuramente/ieri/molti/quale
+Il tuo regalo è sicuramente il più bello. = Your present is definitely the nicest. ; regalo
+Probabilmente domani pioverà. = It'll probably rain tomorrow. ; Probabilmente/Durante/Mentre/Alcuni
+Arriveremo probabilmente alle otto. = We'll probably arrive at eight. ~ alle otto>alla otto ; probabilmente/durante/quali/verso
+Realizzerai il tuo sogno! = You'll make your dream come true! ~ il tuo>tuo ; sogno
+Ho realizzato il mio progetto. = I've made my plan come true. ; realizzato
+
+story: in-cima | In cima
+Emma: Matteo, quando arriviamo? Sono stanca! = Matteo, when do we get there? I'm tired!
+Matteo: Presto! In cima ci sarà un panorama bellissimo. = Soon! There'll be a beautiful view at the top.
+Emma: E un bar? Ci sarà anche un bar? = And a café? Will there be a café too?
+Matteo: Probabilmente sì. Prenderemo una cioccolata calda. = Probably, yes. We'll have a hot chocolate.
+Emma: Vedremo il confine da lì? = Will we see the border from there?
+Matteo: Sicuramente! Vedrai l'Italia e la Svizzera insieme. = Definitely! You'll see Italy and Switzerland together.
+Emma: Che bello! L'anno prossimo tornerò con Yuki. = How lovely! Next year I'll come back with Yuki.
+Matteo: Potrete prendere anche il traghetto. = You'll be able to take the ferry too.
+Emma: Ecco, siamo in cima! Ma... dov'è il lago? = Here we are, at the top! But... where's the lake?
+Matteo: Dietro la nebbia. = Behind the fog.
+Emma: E l'Italia? = And Italy?
+Matteo: Dietro la nebbia. = Behind the fog.
+Emma: E il bar? = And the café?
+Matteo: Il bar è qui. Ma è chiuso! = The café is here. But it's closed!
+? What does Matteo promise at the top? | snow | *a beautiful view | a museum
+? What can they see from the top? | *only fog | Italy | the whole lake
+? What about the café? | it's full | there isn't one | *it's closed
+
+lesson: che-tempo-fara | Che tempo farà? | nature
++ previsione [previsioni] (le) = forecast ; le previsioni del tempo = the weather forecast; say preh-vee-ZYOH-nee
++ nuvoloso [nuvoloso/nuvolosa] = cloudy ; from nuvola
++ temperatura (la) = temperature ; say tem-peh-ra-TOO-ra ^ a thermometer
++ temporale (il) = thunderstorm ; say tem-po-RA-leh ^ a dark cloud with lightning
++ aumentare [aumento/aumenti/aumenta/aumentato] = to go up, to increase ; say ow-men-TA-reh
++ smettere [smetto/smetti/smette/smesso] = to stop (doing) ; smettere di + infinitive; Smettila! = Stop it!
++ migliorare [miglioro/migliori/migliora/migliorato] = to get better, to improve ; from migliore
++ peggiorare [peggioro/peggiori/peggiora/peggiorato] = to get worse ; from peggio
++ umido [umido/umida] = damp, humid ; stress on the first part: OO-mee-do
++ altrimenti = otherwise ; Corri, altrimenti perdi il treno!
+Hai visto le previsioni del tempo? = Have you seen the weather forecast? ; previsioni
+Le previsioni non sono buone. = The forecast isn't good. ; previsioni
+Domani sarà nuvoloso. = It will be cloudy tomorrow. ~ sarà>essere ; nuvoloso/lunghe/stanca/vuoti
+Il cielo è nuvoloso stamattina. = The sky is cloudy this morning. ; nuvoloso
+La temperatura scenderà a zero gradi. = The temperature will drop to zero degrees. ; temperatura
+Che temperatura c'è fuori? = What's the temperature outside? ~ c'è>ci sono ; temperatura/numero/albergo/posto
+Stasera ci sarà un temporale. = There'll be a thunderstorm tonight. ; temporale
+Il mio cane ha paura dei temporali. = My dog is scared of thunderstorms. ; temporali
+I prezzi aumentano ogni anno. = Prices go up every year. ; aumentano
+La temperatura è aumentata molto. = The temperature has gone up a lot. ; aumentata
+Quando smetterà di piovere? = When will it stop raining? ~ di piovere>a piovere ; piovere
+Ha smesso di nevicare. = It's stopped snowing. ~ di nevicare>a nevicare ; smesso
+Domani il tempo migliorerà. = Tomorrow the weather will improve. ; migliorerà
+Il mio italiano migliora piano piano. = My Italian is slowly getting better. ; migliora
+Il tempo peggiorerà nel fine settimana. = The weather will get worse at the weekend. ; peggiorerà
+La mia tosse peggiora di notte. = My cough gets worse at night. ; peggiora
+Qui l'estate è calda e umida. = Summer here is hot and humid. ; umida
+I vestiti sono ancora umidi. = The clothes are still damp. ; umidi
+Prendi la giacca, altrimenti avrai freddo. = Take your jacket, otherwise you'll be cold. ; altrimenti/mentre/verso/quale
+Usciamo adesso, altrimenti pioverà. = Let's go out now, otherwise it'll rain. ; altrimenti/durante/proprio/alcuni
+Se pioverà, resteremo a casa. = If it rains, we'll stay at home. ; Se/Di/Mentre/Durante
+
+lesson: te-lo-prometto | Prometto! | feelings
++ futuro (il) = future ; in futuro = in the future
++ obiettivo (l'm) = goal, aim ; say o-byet-TEE-vo
++ risparmiare [risparmio/risparmi/risparmia/risparmiato] = to save (money, time) ; say ree-spar-MYA-reh ^ a coin going into a piggy bank
++ riuscire [riesco/riesci/riesce/riuscito/riuscita] = to manage, to be able to ; riuscire a: non riesco a dormire = I can't sleep
++ promessa (la) = promise
++ mantenere [mantengo/mantieni/mantiene/mantenuto] = to keep (a promise), to maintain ; like tenere: io mantengo
++ crescere [cresco/cresci/cresce/cresciuto/cresciuta] = to grow, to grow up ; say KREH-sheh-reh
++ sposarsi [sposo/sposi/sposa/sposato/sposata] = to get married ; mi sposo = I'm getting married
++ possibilità (la) = possibility, chance ; the same in the plural
++p giro-del-mondo | giro del mondo | trip around the world | fare il giro del mondo. ^ a globe with a dotted line around it
+Come sarà il futuro? = What will the future be like? ~ il futuro>la futuro ; futuro
+In futuro vorrei vivere al mare. = In the future I'd like to live by the sea. ~ vivere>vivo ; futuro/zia/nave/ora
+Il mio obiettivo è parlare bene l'italiano. = My goal is to speak Italian well. ; obiettivo
+Abbiamo un obiettivo importante. = We have an important goal. ; obiettivo
+Risparmio un po' di soldi ogni mese. = I save a bit of money every month. ; Risparmio/Risparmiare/Risparmiato/Vivere
+Con l'abbonamento hai risparmiato molto. = You've saved a lot with the season ticket. ; risparmiato
+Non riesco ad aprire il barattolo. = I can't open the jar. ~ ad aprire>apro ; barattolo
+Sei riuscita a dormire? = Did you manage to sleep? ~ Sei riuscita>Hai riuscita ; riuscita
+È una promessa! = It's a promise! ; promessa
+Una promessa è importante. = A promise is important. ; promessa
+Marco mantiene sempre le promesse. = Marco always keeps his promises. ; mantiene
+Manterrò la mia promessa. = I'll keep my promise. ~ la mia>mia ; promessa
+Come sono cresciuti i tuoi figli! = How your children have grown! ~ i tuoi>tuoi ; cresciuti
+Sono cresciuta in campagna. = I grew up in the country. ~ in campagna>in la campagna ; cresciuta
+Mio cugino si sposa in maggio. = My cousin is getting married in May. ; sposa
+Si sono sposati a Verona. = They got married in Verona. ~ Si sono>Si hanno ; sposati
+C'è una possibilità di trovare posto? = Is there a chance of finding a seat? ~ C'è>Ci sono ; possibilità/vantaggio/problema/pensiero
+È una bella possibilità per te. = It's a great chance for you. ; possibilità/progetto/regalo/lavoro
+Un giorno farò il giro del mondo. = One day I'll travel around the world. ; giorno
+Il suo sogno è il giro del mondo. = His dream is a trip around the world. ~ Il suo>Suo ; sogno
+
+task: i-tuoi-progetti | Tell a friend about your plans for next year. Say where you'll go or live, what you'll do, what you'll probably not do, and make one promise.
+- say where you'll go or live: andrò | abiterò | viaggerò | partirò | tornerò | vivrò | resterò | sarò | visiterò
+- say what you'll do: farò | studierò | lavorerò | imparerò | comprerò | comincerò | cercherò
+- say what's less sure: probabilmente | forse | se
+- make a promise: prometto | promessa | ti scriverò | ti chiamerò | verrò
+model: L'anno prossimo andrò a Lugano per un mese. Studierò l'italiano e visiterò molti posti. Probabilmente non avrò molto tempo libero. Ma prometto una cosa: ti scriverò una cartolina da ogni città!

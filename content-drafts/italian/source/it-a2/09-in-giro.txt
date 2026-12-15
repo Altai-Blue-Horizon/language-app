@@ -1,0 +1,154 @@
+unit: in-giro | Come ci arrivo? | venezia | al-mare | gir | Get around a city, follow signs and rules, and deal with an office
+
+lesson: qui-si-cammina | Qui si cammina | places
+concept: si-impersonale | A Venezia si cammina molto: si + verb = people do, you do, one does.
++ vietato [vietato/vietata] = forbidden ; È vietato entrare = No entry; say vyeh-TA-to ^ a round red no-entry sign
++ cartello (il) = sign, notice ^ a road sign
++ attraversare [attraverso/attraversi/attraversa/attraversato] = to cross ^ a person on a zebra crossing
++ incrocio (l'm) = crossroads ; say een-KROH-cho
++ semaforo (il) = traffic lights ; stress on the second part: seh-MA-fo-ro ^ traffic lights showing green
++ marciapiede (il) = pavement ; say mar-cha-PYEH-deh; marciapiedi in the plural
++ seguire [seguo/segui/segue/seguito] = to follow ; say seh-GWEE-reh
++ indicare [indico/indichi/indica/indicato] = to point to, to show ; stress on the first part: EEN-dee-ka
++ superare [supero/superi/supera/superato] = to go past; to pass (an exam)
+A Venezia si cammina molto. = You walk a lot in Venice. ~ si cammina>si cammino ; cammina/cammino/camminare/camminavo
+Qui si mangia bene e si spende poco. = You eat well here and spend little. ~ si mangia>si mangi ; mangia/mangio/mangiare/mangi
+È vietato entrare in macchina. = Cars are not allowed in. ~ entrare>entra ; vietato
+Qui è vietato correre. = No running here. ~ correre>corre ; correre
+Il cartello è in inglese. = The sign is in English. ; cartello
+Hai visto quel cartello giallo? = Did you see that yellow sign? ; cartello
+Attraversi il ponte e giri a destra. = Cross the bridge and turn right. ~ il ponte>la ponte ; ponte
+Di solito attraversiamo la strada al semaforo. = We usually cross the road at the traffic lights. ; attraversiamo
+All'incrocio giri a sinistra. = At the crossroads turn left. ~ a sinistra>a sinistro ; giri
+Questo incrocio è pericoloso. = This crossroads is dangerous. ; incrocio
+Il semaforo è rosso, aspetta! = The light is red, wait! ; rosso
+Il semaforo è rotto. = The traffic lights are broken. ~ è rotto>ha rotto ; semaforo
+Cammina sul marciapiede! = Walk on the pavement! ; marciapiede
+Il marciapiede è molto stretto. = The pavement is very narrow. ; marciapiede
+Segua i cartelli per la stazione. = Follow the signs to the station. ~ Segua>Segui Lei ; cartelli
+Il cane mi segue sempre. = The dog always follows me. ; segue
+Il cartello indica il museo. = The sign points to the museum. ; indica
+Mi può indicare la fermata? = Can you show me where the stop is? ~ indicare>indica ; indicare
+Superi la chiesa, poi sempre dritto. = Go past the church, then straight on. ; chiesa
+Abbiamo superato la piazza? = Have we gone past the square? ; superato
+
+lesson: ci-vuole-pazienza | Bisogna timbrare! | travel
++ bisogna = you have to, one must ; never changes, with an infinitive: bisogna aspettare
++p ci-vuole | ci vuole | it takes, you need | With one thing or an amount of time: ci vuole un'ora, ci vuole il passaporto.
++p ci-vogliono | ci vogliono | it takes, you need (several) | With a plural: ci vogliono dieci minuti.
++ abbonamento (l'm) = season ticket, subscription ^ a travel card with a photo
++ valido [valido/valida] = valid ; stress on the first part: VA-lee-do
++ timbrare [timbro/timbri/timbra/timbrato] = to stamp, to validate (a ticket) ^ a ticket going into a yellow machine
++ multa (la) = fine ; prendere una multa = to get a fine
++ controllore (il) = ticket inspector ; say kon-trol-LOH-reh ^ a person in uniform checking a ticket
++ ridotto [ridotto/ridotta] = reduced ; biglietto ridotto = reduced fare
++ distributore (il) = vending machine, ticket machine ; say dee-stree-boo-TOH-reh ^ a ticket machine
+Bisogna timbrare il biglietto. = You have to stamp your ticket. ~ timbrare>timbra ; timbrare
+Bisogna aspettare qui? = Do we have to wait here? ~ aspettare>aspetto ; Bisogna/Vado/Trovi/Esci
+Ci vuole un anno per imparare. = It takes a year to learn. ~ per imparare>per imparo ; anno
+Ci vuole un documento valido. = You need a valid document. ~ Ci vuole>Ci vogliono ; documento
+Ci vogliono venti minuti in vaporetto. = It takes twenty minutes by water bus. ~ Ci vogliono>Ci vuole ; minuti/minuto/ora/settimana
+Per questa torta ci vogliono tre uova. = You need three eggs for this cake. ~ ci vogliono>ci vuole ; torta
+Ho l'abbonamento del tram. = I have a tram pass. ; tram
+Vorrei un abbonamento per una settimana. = I'd like a one-week pass. ; abbonamento
+Il mio abbonamento costa meno. = My season ticket costs less. ; abbonamento
+Questo biglietto non è più valido. = This ticket isn't valid any more. ; valido
+La mia carta d'identità è valida. = My identity card is valid. ; valida
+Ha timbrato il biglietto? = Have you stamped your ticket? ; timbrato
+Emma ha preso una multa sul tram. = Emma got a fine on the tram. ; multa
+La multa è di sessanta euro! = The fine is sixty euros! ; multa
+Il controllore chiede i biglietti. = The inspector asks for tickets. ; controllore
+Ecco il controllore, dov'è il tuo biglietto? = Here's the inspector, where's your ticket? ; controllore
+Un biglietto ridotto per studenti, per favore. = A reduced ticket for students, please. ; ridotto
+Con la carta il prezzo è ridotto. = With the card the price is reduced. ; ridotto
+Il distributore non prende le monete. = The machine doesn't take coins. ; distributore
+Compriamo i biglietti al distributore. = We buy the tickets from the machine. ; distributore
+
+story: persi-a-venezia | Persi a Venezia
+gloss: perso/persi = lost
+Ahmed: Emma, siamo già passati{passare|passed} da questo ponte. = Emma, we've already been over this bridge.
+Emma: No, questo è un altro ponte. Quello aveva un gatto! = No, this is a different bridge. That one had a cat!
+Ahmed: Il gatto è lì. Ci guarda. = The cat's over there. It's looking at us.
+Emma: Va bene, siamo persi. Scusi, signora, come si arriva al museo? = All right, we're lost. Excuse me, madam, how do you get to the museum?
+Signora: A piedi ci vogliono venti minuti. Attraversi il ponte e segua i cartelli gialli. = On foot it takes twenty minutes. Cross the bridge and follow the yellow signs.
+Ahmed: E in vaporetto? = And by water bus?
+Signora: Ci vuole meno tempo, ma bisogna timbrare il biglietto! = It takes less time, but you have to stamp your ticket!
+Emma: Grazie mille, signora. Ahmed, andiamo a piedi! = Thank you very much, madam. Ahmed, let's walk!
+Ahmed: Ecco un cartello giallo... e un altro! = Here's a yellow sign... and another one!
+Emma: Uno indica a destra, l'altro{altro|the other} indica a sinistra. = One points right, the other points left.
+Ahmed: E adesso? = Now what?
+Emma: Adesso seguiamo il gatto! = Now we follow the cat!
+? How do they know they are lost? | it's getting dark | *they see the same cat again | their map is wrong
+? How long does it take on foot? | an hour | ten minutes | *twenty minutes
+? What is the problem with the yellow signs? | *they point in different directions | they are too small | they are in English
+
+lesson: sto-arrivando | Sto arrivando! | talk
+concept: progressive | Sto arrivando = I'm on my way: stare + -ando (-are verbs) or -endo (the others), for right now.
++ perdersi [perdo/perdi/perde/perso/persa] = to get lost ; mi sono perso, mi sono persa = I'm lost
++ richiamare [richiamo/richiami/richiama/richiamato] = to call back ; say ree-kya-MA-reh
++p non-c-e-campo | non c'è campo | there's no signal | On a phone; also non ho campo.
++ proprio = right, exactly; really ; proprio qui = right here; stress on the first part
++ laggiù = over there, down there ; say laj-JOO
++ indicazione [indicazioni] (le) = direction ; chiedere indicazioni = to ask the way
++ avvicinarsi [avvicino/avvicini/avvicina/avvicinato/avvicinata] = to come closer ; from vicino
++p un-momento | un momento | one moment | Also un attimo.
++ posizione (la) = position, location ; Ti mando la posizione = I'll send you my location ^ a map pin on a phone
+Sto arrivando, aspettami{aspettare|wait for me}! = I'm on my way, wait for me! ~ Sto arrivando>Sono arrivando ; arrivando/arrivare/arrivi/arrivato
+Cosa stai facendo? = What are you doing? ~ stai facendo>stai fare ; facendo/fare/fatto/faccio
+Stiamo cercando il museo. = We're looking for the museum. ~ Stiamo cercando>Siamo cercando ; cercando/cercare/cerchi/cerco
+Mi sono persa, mi aiuti? = I'm lost, will you help me? ~ Mi sono>Mi ho ; persa
+Ci perdiamo sempre in questa città! = We always get lost in this city! ; città/treno/piano/orologio
+Ti richiamo fra cinque minuti. = I'll call you back in five minutes. ; minuti
+Ha richiamato il dottore? = Did the doctor call back? ; richiamato
+Non c'è campo, vado fuori. = There's no signal, I'm going outside. ; fuori/quale/fra/uno
+In metropolitana non c'è campo. = There's no signal on the underground. ~ non c'è>non ci sono ; metropolitana/matita/forchetta/cipolla
+Sono proprio davanti alla chiesa. = I'm right in front of the church. ; chiesa
+Il museo è proprio qui. = The museum is right here. ; proprio/mentre/mai/fra
+La fermata è laggiù, vicino al ponte. = The stop is over there, near the bridge. ; laggiù/mentre/spesso/ieri
+Vedi quella torre laggiù? = Can you see that tower over there? ; torre
+Chiediamo indicazioni al poliziotto. = Let's ask the police officer for directions. ; indicazioni/cucchiai/pasti/bottoni
+Le tue indicazioni erano giuste. = Your directions were right. ; indicazioni
+Il vaporetto si avvicina. = The water bus is coming closer. ; avvicina
+Non ti avvicinare a quel cane! = Don't go near that dog! ~ ti avvicinare>ti avvicina ; cane
+Un momento, sto scrivendo. = One moment, I'm writing. ; scrivendo/scrivere/scrivi/scritto
+Un momento, per favore, cerco il documento. = One moment, please, I'm looking for the document. ; documento
+Mi mandi la tua posizione? = Will you send me your location? ; posizione
+Ecco la mia posizione sulla mappa. = Here's my location on the map. ; posizione
+
+lesson: in-comune | In comune | places
++ comune (il) = town hall, local council ; also the town itself ^ a town hall with a clock and a flag
++ certificato (il) = certificate ; say cher-tee-fee-KA-to
++ fotocopia (la) = photocopy ; stress on the third part: fo-to-KO-pya
++ ritirare [ritiro/ritiri/ritira/ritirato] = to pick up, to collect
++ consegnare [consegno/consegni/consegna/consegnato] = to hand in, to deliver ; gn as in lasagne
++ scadere [scade/scadono/scaduto] = to expire ; Il passaporto scade a giugno
++ rinnovare [rinnovo/rinnovi/rinnova/rinnovato] = to renew
++ tessera (la) = card (membership, library) ; stress on the first part: TES-seh-ra ^ a library card
++ turno (il) = turn ; È il mio turno = It's my turn
++ necessario [necessario/necessaria] = necessary ; say neh-ches-SA-ryo
+Il comune apre alle nove. = The town hall opens at nine. ; comune
+Devo andare in comune per un documento. = I have to go to the town hall for a document. ~ andare>vado ; andare
+Mi serve un certificato di nascita. = I need a birth certificate. ~ di nascita>da nascita ; certificato
+Il certificato è gratuito. = The certificate is free. ; certificato
+Faccia una fotocopia del passaporto. = Make a photocopy of your passport. ~ Faccia>Fai Lei ; fotocopia
+Servono due fotocopie. = Two photocopies are needed. ~ Servono>Serve ; fotocopie
+Può ritirare la tessera lunedì. = You can collect the card on Monday. ~ ritirare>ritira ; ritirare
+Ho ritirato il pacco in posta. = I picked up the parcel at the post office. ; ritirato
+Consegni il modulo allo sportello tre. = Hand in the form at counter three. ~ Consegni>Consegna Lei ; modulo
+Emma ha consegnato tutti i documenti. = Emma handed in all the documents. ; consegnato
+Il mio passaporto scade in agosto. = My passport expires in August. ; scade
+La tessera è scaduta ieri. = The card expired yesterday. ~ è scaduta>ha scaduta ; scaduta
+Vorrei rinnovare la tessera. = I'd like to renew my card. ~ rinnovare>rinnovo ; rinnovare
+Ho rinnovato l'abbonamento. = I've renewed my season ticket. ; rinnovato
+Per la biblioteca ci vuole la tessera. = You need a card for the library. ; tessera
+Scusi, è il mio turno! = Excuse me, it's my turn! ~ il mio>mio ; turno
+Aspettiamo il nostro turno. = We're waiting for our turn. ; turno
+È necessario un appuntamento? = Is an appointment necessary? ; necessario
+La firma non è necessaria. = The signature isn't necessary. ; necessaria
+
+task: come-arrivo-da-te | A friend is coming to see you for the first time and calls from the station. Say how to get to your place, how long it takes, and where you are right now.
+- give directions: a destra | a sinistra | sempre dritto | attraversa | gira | segui | prendi
+- say how long it takes: ci vuole | ci vogliono | minuti
+- name a place on the way: ponte | semaforo | incrocio | piazza | chiesa | fermata | bar
+- say what you're doing or where you are: sto | ti aspetto | sono a casa | sono davanti
+model: Ciao! Prendi l'autobus numero cinque e scendi davanti alla chiesa. Poi attraversa il ponte e gira a destra al semaforo. Ci vogliono venti minuti. Io sto cucinando la cena. Ti aspetto!

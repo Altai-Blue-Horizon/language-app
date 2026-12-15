@@ -32,6 +32,17 @@ for (const [id, pack] of Object.entries(raw)) {
 }
 const places = read(join(root, `library/places/${plan.map}.json`)).places;
 const live = read(join(root, "library/courses/it.json"));
+// Units whose pack isn't written yet are planned only: checked without their lessons' content (ids, places, needs, the shape of the path).
+const written = (unit) => unit.path.every((stop) => { const ref = stop.lesson ?? stop.story ?? stop.speaking; return !ref || packs[ref.split("/")[0]]; });
+const planned = plan.units.filter((u) => !written(u));
+if (planned.length) {
+  const stand = {};
+  for (const u of planned) for (const stop of u.path) for (const [kind, key] of [["lesson", "lessons"], ["story", "stories"], ["speaking", "tasks"]]) if (stop[kind]) { const [p, id] = stop[kind].split("/"); ((stand[p] ??= { lessons: [], stories: [], tasks: [], items: [] })[key]).push({ id }); }
+  const { errors: shape } = checkCourse(plan, { places, packs: { ...packs, ...stand } });
+  say("planned units", shape.filter((e) => !/new items: a lesson has/.test(e.message)));
+  console.log(`planned only, content not written: ${planned.map((u) => u.id).join(", ")}`);
+  plan.units = plan.units.filter(written);
+}
 const { errors } = checkCourse(plan, { places, packs, everUsed: [...live.units.map((u) => u.id), ...(live.removed ?? [])] });
 say("course", errors);
 console.log(bad ? `${bad} problems` : `no problems: ${plan.units.length} units, ${Object.entries(packs).map(([id, p]) => `${id} ${p.lessons.length} lessons ${p.items.length} sentences`).join(", ")}`);

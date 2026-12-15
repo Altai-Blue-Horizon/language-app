@@ -43,6 +43,8 @@ lesson: la-ricetta-del-pesto | È pronto! | food
 + mancare [manca/mancano] = to be missing ; Manca il sale. = The salt is missing.
 La cena è pronta, venite! = Dinner's ready, come! ; pronta
 Il pranzo è pronto? = Is lunch ready? ~ è pronto>ha pronto ; pranzo
+Sei pronta? Andiamo! = Are you ready? Let's go! ~ Sei pronta>Hai pronta ; pronta
+I cornetti sono pronti. = The croissants are ready. ~ I cornetti>Gli cornetti ; pronti
 Assaggia questo formaggio! = Try this cheese! ; formaggio
 Hai assaggiato la mia torta? = Have you tried my cake? ; assaggiato
 L'acqua bolle, metti la pasta. = The water's boiling, put the pasta in. ; bolle/mangia/apre/beve
@@ -125,7 +127,7 @@ lesson: premi-qui | Premi qui | things
 + scaldare [scaldo/scaldi/scalda/scaldato] = to heat, to warm up
 + ghiaccio (il) = ice ; say GYAT-cho ^ three ice cubes in a glass
 + frigo (il) = fridge ; short for frigorifero, what everyone says ^ an open fridge
-Premi qui, per favore. = Press here, please. ~ Premi>Preme tu ; qui/ieri/spesso/quando
+Premi qui, per favore. = Press here, please. ~ Premi>Premere tu ; qui/ieri/spesso/quando
 Premi il pulsante verde. = Press the green button. ; pulsante
 Ho premuto il pulsante, ma non succede niente. = I pressed the button, but nothing happens. ~ Ho premuto>Ho premito ; premuto
 Non toccare quel pulsante! = Don't touch that button! ~ Non toccare>Non tocca ; pulsante
@@ -137,13 +139,13 @@ Non buttare la scatola! = Don't throw away the box! ~ Non buttare>Non butta ; sc
 Ho buttato le scarpe vecchie. = I've thrown away my old shoes. ; buttato
 Chi butta la spazzatura stasera? = Who's taking out the rubbish tonight? ; spazzatura
 La spazzatura è sotto il lavandino. = The rubbish is under the sink. ; spazzatura
-Riempi la bottiglia di acqua. = Fill the bottle with water. ~ di acqua>con acqua di ; bottiglia
+Riempi la bottiglia di acqua. = Fill the bottle with water. ; bottiglia
 Ho riempito due bicchieri. = I've filled two glasses. ~ bicchieri>bicchiere ; riempito
 Scalda il latte, ma non troppo. = Warm up the milk, but not too much. ; latte
 Luca scalda la zuppa per tutti. = Luca is warming up the soup for everyone. ; scalda
 Vorrei un'acqua senza ghiaccio. = I'd like a water without ice. ~ un'acqua>un acqua ; ghiaccio/mele/uova/pane
 Il ghiaccio è nel frigo. = The ice is in the fridge. ; ghiaccio
-Il pesce? Mettilo{mettere|put it} in frigo! = The fish? Put it in the fridge! ~ Mettilo>Lo metti tu ; frigo/città/vacanza/letto
+Il pesce? Mettilo{mettere|put it} in frigo! = The fish? Put it in the fridge! ; frigo/città/vacanza/letto
 Non c'è niente nel frigo. = There's nothing in the fridge. ; frigo
 Le mele? Tagliale e mettile nella torta. = The apples? Cut them and put them in the cake. ~ Tagliale>Le tagliare ; mele
 

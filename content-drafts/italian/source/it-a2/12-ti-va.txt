@@ -1,0 +1,153 @@
+unit: ti-va | Ti va di venire? | verona | cosa-farai | tiv | Invite people, accept, decline politely, ask a favour and write short notes
+
+lesson: ti-va-un-gelato | Ti va un gelato? | free
++p ti-va | ti va | do you feel like | Ti va un gelato?, or with di and an infinitive: Ti va di uscire? The answer: Sì, mi va!
++ proporre [propongo/proponi/propone/proposto] = to suggest, to propose ; an unusual verb: io propongo, ho proposto
++ impegno (l'm) = commitment, something to do ; Ho un impegno = I'm busy then; gn as in lasagne
++ rimandare [rimando/rimandi/rimanda/rimandato] = to put off, to postpone
++ magari = maybe; if only! ; Magari! on its own = I wish!
++p passare-a-prendere | passare a prendere | to pick (someone) up | Ti passo a prendere alle otto = I'll pick you up at eight.
++p non-vedo-l-ora | non vedo l'ora! | I can't wait! | Literally I don't see the hour. With di: non vedo l'ora di partire.
++p un-altra-volta | un'altra volta | another time | A kind way to say no today.
++ accettare [accetto/accetti/accetta/accettato] = to accept ; say at-chet-TA-reh
++ liberarsi [libero/liberi/libera/liberato/liberata] = to get free ; Se mi libero, vengo = If I can get away, I'll come
+Ti va un gelato in piazza? = Do you feel like an ice cream in the square? ~ Ti va>Tu va ; gelato
+Ti va di uscire stasera? = Do you feel like going out tonight? ~ di uscire>a uscire ; uscire
+Propongo una cena da me. = I suggest dinner at my place. ; cena
+Marco ha proposto un concerto. = Marco suggested a concert. ~ proposto>proponuto ; proposto
+Sabato ho già un impegno. = I'm already busy on Saturday. ; impegno
+Purtroppo ho molti impegni questa settimana. = Unfortunately I have a lot on this week. ; impegni
+Possiamo rimandare a domenica? = Can we put it off until Sunday? ~ rimandare>rimandiamo ; rimandare
+Hanno rimandato la partita. = They've postponed the match. ; rimandato
+Magari vengo più tardi. = Maybe I'll come later. ; Magari/Mentre/Durante/Alcuni
+Una settimana al mare? Magari! = A week by the sea? I wish! ; settimana
+Luca [passa a prendere|picks up]passare-a-prendere Giulia in macchina. = Luca is picking Giulia up in the car. ~ in macchina>in la macchina ; macchina/finestra/cucina/borsa
+Puoi passare a prendere mio fratello? = Can you pick up my brother? ~ passare a prendere>passi a prendere ; fratello
+Il concerto è domani, non vedo l'ora! = The concert is tomorrow, I can't wait! ; concerto
+Non vedo l'ora di partire. = I can't wait to leave. ~ di partire>a partire ; partire
+Oggi non posso, facciamo un'altra volta. = I can't today, let's do it another time. ; facciamo/fare/fatto/faceva
+Un'altra volta vengo volentieri! = I'd love to come another time! ; volentieri/ieri/molti/mentre
+Accettate la carta? = Do you take cards? ; carta
+Emma ha accettato il lavoro. = Emma accepted the job. ; accettato
+Se mi libero presto, ti chiamo. = If I get free early, I'll call you. ; libero
+Mi sono liberata, arrivo! = I'm free now, I'm coming! ~ Mi sono>Mi ho ; liberata
+
+lesson: potresti-aiutarmi | Potresti aiutarmi? | talk
+concept: condizionale | Potresti aiutarmi? Dovresti riposare: the polite, softer way to ask and to advise.
++ potere [potrei/potresti/potrebbe] = can, to be able to ; potrei = I could, potresti = you could, potrebbe = he, she could
++ dovere [dovrei/dovresti/dovrebbe] = to have to ; dovrei = I should, dovresti = you should
++ volere [vorresti/vorrebbe/vorremmo] = to want ; like vorrei: vorresti = you would like
++ favore (il) = favour ; Mi fai un favore? = Will you do me a favour?
++ spostare [sposto/sposti/sposta/spostato] = to move (something)
++ abbassare [abbasso/abbassi/abbassa/abbassato] = to turn down, to lower ; from basso
++ volume (il) = volume ; say vo-LOO-meh
++ disturbare [disturbo/disturbi/disturba/disturbato] = to disturb ; Ti disturbo? = Is this a bad time?
++ gentilmente = kindly ; Potrebbe gentilmente…? = Could you please…? (polite)
+Potresti aprire la finestra? = Could you open the window? ~ aprire>apri ; aprire
+Potrei avere un bicchiere di acqua? = Could I have a glass of water? ~ avere>ho ; avere
+Potrebbe parlare più piano, signora? = Could you speak more slowly, madam? ~ parlare>parla ; parlare
+Luca potrebbe venire in treno. = Luca could come by train. ; potrebbe
+Dovresti dormire di più. = You should sleep more. ~ dormire>dormi ; dormire
+Dovrei studiare, ma ho sonno. = I should study, but I'm sleepy. ~ studiare>studio ; studiare
+Mio fratello dovrebbe studiare di più. = My brother should study more. ; dovrebbe
+Vorresti venire a cena da noi? = Would you like to come to dinner at ours? ~ venire>vieni ; venire
+Yuki vorrebbe imparare a ballare. = Yuki would like to learn to dance. ~ imparare>impara ; vorrebbe/vorrei/volere/vorresti
+Mi faresti un favore? = Would you do me a favour? ; favore
+È solo un piccolo favore. = It's just a small favour. ; favore
+Mi aiuti a spostare il tavolo? = Will you help me move the table? ; tavolo
+Abbiamo spostato il divano. = We've moved the sofa. ; spostato
+Potresti abbassare la musica? = Could you turn the music down? ~ abbassare>abbassi ; abbassare
+Abbassa il volume, per favore! = Turn the volume down, please! ; volume
+Il volume della televisione è troppo alto. = The television is too loud. ; volume
+Scusa, ti disturbo? = Sorry, am I disturbing you? ; disturbo
+Non disturbare il gatto, dorme! = Don't disturb the cat, it's sleeping! ~ Non disturbare>Non disturba ; gatto
+Potrebbe gentilmente chiudere la porta? = Could you please close the door? ~ chiudere>chiude ; chiudere
+Il signore mi ha aiutato gentilmente. = The gentleman kindly helped me. ; gentilmente/mentre/ieri/durante
+
+story: un-favore | Un favore per Ahmed
+Ahmed: Ciao, Emma! Ti disturbo? = Hi, Emma! Am I disturbing you?
+Emma: No, no. Cosa succede? = No, no. What's up?
+Ahmed: Potresti farmi un favore? Parto per tre giorni. = Could you do me a favour? I'm going away for three days.
+Emma: Certo. Devo dare l'acqua alle piante? = Of course. Do I have to water your plants?
+Ahmed: Sì, ma non solo le piante. C'è anche Briciola{-}. = Yes, but not only the plants. There's Briciola too.
+Emma: Briciola{-}? Chi è Briciola{-}? = Briciola? Who's Briciola?
+Ahmed: Il mio coniglio! Dovresti dargli{dare|give him} una carota ogni sera. = My rabbit! You should give him a carrot every evening.
+Emma: Va bene. E poi? = All right. And then?
+Ahmed: Vorrebbe anche ascoltare un po' di musica. = He'd like to listen to a bit of music too.
+Emma: Musica? Davvero? = Music? Really?
+Ahmed: Sì, ma non troppo forte. Il volume deve essere basso. = Yes, but not too loud. The volume has to be low.
+Emma: E magari una telefonata prima di dormire? = And maybe a phone call before bed?
+Ahmed: Ecco, sì! Alle nove, per favore. Grazie, sei gentilissima! = There you go, yes! At nine, please. Thanks, you're very kind!
+? What is Ahmed asking for? | a lift to the station | *help with his plants and his rabbit | a music CD
+? What does Briciola eat in the evening? | an apple | bread | *a carrot
+? How should the music be? | *quiet | fast | loud
+
+lesson: una-festa-all-aperto | Una festa all'aperto | free
++ palloncino (il) = balloon ; say pal-lon-CHEE-no ^ three coloured balloons
++ candelina (la) = candle (on a cake) ; spegnere le candeline ^ a cake with lit candles
++ bibita (la) = soft drink ; stress on the first part: BEE-bee-ta ^ a glass of orangeade with a straw
++ patatina [patatine] (le) = crisp ; a small patata ^ a bowl of crisps
++ invitato [invitati] (gli) = guest (at a party)
++ divertirsi [diverto/diverti/diverte/divertito/divertita] = to have fun ; mi diverto = I'm having fun
++ presentare [presento/presenti/presenta/presentato] = to introduce ; Ti presento Sara = This is Sara
++ sorridere [sorrido/sorridi/sorride/sorriso] = to smile ; from ridere: sor-REE-deh-reh ^ a smiling face
++ salutare [saluto/saluti/saluta/salutato] = to say hello or goodbye to
++p all-aperto | all'aperto | outdoors | una festa all'aperto, mangiare all'aperto.
+Ho comprato molti palloncini rossi. = I've bought lots of red balloons. ; palloncini
+Il palloncino blu è per Davide. = The blue balloon is for Davide. ; palloncino
+Spegni le candeline! = Blow out the candles! ~ le candeline>i candeline ; candeline
+Quante candeline ci sono sulla torta? = How many candles are there on the cake? ; candeline
+Chi porta le bibite? = Who's bringing the drinks? ; bibite
+Vorrei una bibita fresca. = I'd like a cold drink. ; bibita
+Le patatine sono finite. = The crisps are finished. ~ sono finite>hanno finite ; patatine
+Non mangiare tutte le patatine! = Don't eat all the crisps! ~ Non mangiare>Non mangia ; patatine
+Ci sono trenta invitati. = There are thirty guests. ~ Ci sono>C'è ; invitati
+Gli invitati arrivano alle sette. = The guests arrive at seven. ~ Gli invitati>I invitati ; invitati
+Ci divertiamo sempre con Marco. = We always have fun with Marco. ; divertiamo
+Vi siete divertiti alla festa? = Did you have fun at the party? ~ Vi siete>Vi avete ; divertiti
+Ti presento mia sorella. = This is my sister. ; presento
+Mi ha presentato i suoi amici. = She introduced me to her friends. ~ i suoi>suoi ; presentato
+Sorridi, faccio una foto! = Smile, I'm taking a photo! ; foto/cappello/regalo/zaino
+Perché sorridi? = Why are you smiling? ~ Perché>Per che ; Perché/Chi/Quanti/Mentre
+Mia nipote sorride sempre. = My niece is always smiling. ; sorride
+Vado a salutare la nonna. = I'm going to say hello to Grandma. ~ a salutare>a saluto ; salutare
+Sara ha salutato tutti gli invitati. = Sara said goodbye to all the guests. ; salutato
+In estate mangiamo sempre all'aperto. = In summer we always eat outdoors. ; mangiamo
+La festa all'aperto è in giardino. = The outdoor party is in the garden. ; festa
+
+lesson: ci-conto | Grazie dell'invito! | talk
++ invito (l'm) = invitation ; stress on the second part: een-VEE-to; it looks like io invito ^ a card saying "Festa!"
++ dipendere [dipende] = to depend ; Dipende! = It depends!; dipende da
++ annullare [annullo/annulli/annulla/annullato] = to cancel, to call off ; hold the double n and l
++ altrettanto = the same to you ; Buon fine settimana! Altrettanto!
++ ognuno = everyone, each one ; say o-NYOO-no; with a singular verb
++p di-persona | di persona | in person | Ci vediamo di persona = We'll meet in person.
++p messaggio-vocale | messaggio vocale | voice message | Plural: messaggi vocali. Say mes-SAJ-jo vo-KA-leh.
++ scherzare [scherzo/scherzi/scherza/scherzato] = to joke ; sto scherzando = I'm only joking
++p cari-saluti | cari saluti | best wishes | At the end of a friendly letter or email.
+Grazie dell'invito, verrò volentieri! = Thanks for the invitation, I'd love to come! ; volentieri/mentre/ieri/durante
+Ho ricevuto un invito per sabato. = I've received an invitation for Saturday. ; invito
+Vieni al mare? Dipende dal tempo. = Are you coming to the sea? It depends on the weather. ~ dal tempo>del tempo ; tempo
+Il prezzo dipende dalla stagione. = The price depends on the season. ~ dalla stagione>della stagione ; dipende
+Abbiamo annullato la gita. = We've called off the trip. ; annullato
+Mi dispiace, devo annullare la cena. = I'm sorry, I have to cancel dinner. ~ annullare>annullo ; annullare
+Buone vacanze! Grazie, altrettanto! = Have a good holiday! Thanks, the same to you! ~ Buone>Buoni ; altrettanto/durante/mentre/quale
+Buona giornata! Altrettanto, signora! = Have a nice day! The same to you, madam! ~ Buona>Buono ; altrettanto/durante/mentre/quale
+Ognuno porta qualcosa da mangiare. = Everyone brings something to eat. ~ porta>portano ; Ognuno/Tutti/Alcuni/Molti
+Ognuno ha il suo posto. = Each person has their own place. ~ il suo>suo ; posto
+Vorrei ringraziarti di persona. = I'd like to thank you in person. ; ringraziarti/ringrazio/ringrazi/ringraziato
+Non conosco il capo di persona. = I don't know the boss personally. ; capo
+Ho ascoltato il tuo messaggio vocale. = I listened to your voice message. ~ il tuo>tuo ; ascoltato
+Mi mandi un messaggio vocale? = Will you send me a voice message? ; mandi
+Sto scherzando, vengo anche io! = I'm joking, I'm coming too! ~ Sto scherzando>Sto scherzare ; scherzando/scherza/scherzi/scherzo
+Mio zio scherza sempre. = My uncle is always joking. ; scherza
+Cari saluti da Verona, Emma. = Best wishes from Verona, Emma. ~ Cari saluti>Cari saluto ; da/fra/su/in
+Scrivo "cari saluti" alla fine della lettera. = I write "best wishes" at the end of the letter. ; lettera
+
+task: un-invito-per-te | Yuki invites you to an outdoor party on Saturday, but you already have something to do. Thank her, say you can't come and why, ask her politely for a favour, and suggest another time.
+- thank her: grazie | ti ringrazio
+- say you can't come: non posso | non potrò | purtroppo | mi dispiace
+- give a reason: ho un impegno | devo | lavoro | ho già | sarò | vado
+- ask a favour politely: potresti | potrei | mi faresti | mi fai | vorrei
+- suggest another time: un'altra volta | domenica | la settimana prossima | ti va | possiamo | magari
+model: Ciao, Yuki! Grazie dell'invito. Purtroppo sabato ho un impegno: devo lavorare. Potresti mandarmi una foto della festa? Ti va un caffè domenica? Cari saluti!

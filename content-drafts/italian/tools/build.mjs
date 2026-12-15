@@ -5,7 +5,7 @@
 import { readFileSync, writeFileSync, readdirSync, existsSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { bare, verbForms, nounForms, adjectiveForms, isVerb, shortGloss } from "./italian.mjs";
+import { bare, verbForms, pluralEn, nounForms, adjectiveForms, isVerb, shortGloss } from "./italian.mjs";
 import { maker } from "./choices.mjs";
 
 const here = dirname(fileURLToPath(import.meta.url));
@@ -52,6 +52,10 @@ const teach = (lemma, gloss, { article, forms = [] } = {}) => {
   const made = kind === "verb" ? verbForms(lemma, g) : kind === "noun" ? nounForms(lemma, g) : kind === "adjective" ? adjectiveForms(lemma, g) : [{ form: lemma, lemma, tense: "other", gloss: shortGloss(g), plain: shortGloss(g) }];
   made.forEach(addReading);
   if (kind === "noun" && forms.length > 1 && forms[1].endsWith("a")) adjectiveForms(lemma, g).filter((r) => r.tense === "adjective").forEach((r) => addReading({ ...r, tense: "noun", gloss: /[ie]$/.test(r.form) && !lemma.endsWith("e") ? nounForms(lemma, g).at(-1).gloss : shortGloss(g) }));
+  if (kind === "noun" && forms.length > 1 && !lemma.startsWith(forms[1].slice(0, -1))) nounForms(forms[1], g).forEach((r) => addReading({ ...r, lemma }));
+  else if (kind === "noun" && forms.length > 1 && forms[1].endsWith("a")) nounForms(forms[1], g).filter((r) => r.joined).forEach((r) => addReading({ ...r, lemma }));
+  const many = kind === "noun" && /^(i|gli|le)$/.test(article ?? "");
+  for (const f of forms) if (many && !(readings.get(f.toLocaleLowerCase()) ?? []).some((r) => r.lemma === lemma)) addReading({ form: f, lemma, tense: "noun", number: "p", gloss: pluralEn(shortGloss(g)), plain: pluralEn(shortGloss(g)) });
   for (const f of forms) if (!(readings.get(f.toLocaleLowerCase()) ?? []).some((r) => r.lemma === lemma)) addReading({ form: f, lemma, tense: kind === "verb" ? "present" : kind, gloss: shortGloss(g), plain: shortGloss(g) });
 };
 const tokensOf = (text) => text.split(/\s+/).map(bare).filter(Boolean);
@@ -80,6 +84,7 @@ const NAMES = new Set(meta.names);
 
 for (const [f, gloss, person] of [["c'era", "there was", 2], ["c'erano", "there were", 5], ["com'era", "how was", 2], ["com'erano", "how were", 5], ["dov'era", "where was", 2], ["dov'erano", "where were", 5], ["cos'era", "what was", 2], ["cos'è", "what is", 2], ["dov'è", "where is", 2], ["quant'è", "how much is", 2]]) addReading({ form: f, lemma: "essere", tense: f.endsWith("è") ? "present" : "imperfect", person: null, gloss, plain: gloss });
 
+for (const f of ["troppa", "troppi", "troppe"]) addReading({ form: f, lemma: "troppo", tense: "other", gloss: "too many", plain: "too many" });
 addReading({ form: "fra", lemma: "tra", tense: "other", gloss: "in", plain: "in" });
 addReading({ form: "quali", lemma: "quale", tense: "other", gloss: "which", plain: "which" });
 addReading({ form: "mal", lemma: "male", tense: "other", gloss: "ache", plain: "ache" });
@@ -96,7 +101,7 @@ const CLITICS = { mi: "me", ti: "you", lo: "it", la: "it", li: "them", le: "them
 const REFLEXIVE = { mi: "myself", ti: "yourself", si: "himself/herself", ci: "ourselves", vi: "yourselves" };
 
 /** One written sentence → its words, phrases and literal line. at: for messages; unit: for the order of grammar. */
-function parse(source, at) {
+function parse(source, at, en = "") {
   let text = source.trim();
   const notChunk = new Set();
   text = text.replace(/\s!([a-z0-9à-ù-]+)/gu, (_, id) => (notChunk.add(id), ""));
@@ -135,6 +140,9 @@ function parse(source, at) {
   tokens.forEach((t, i) => {
     if (t.chunk || t.fixed) return;
     if (t.lemma === undefined && isName(t.text)) { t.lemma = null; t.name = true; return; }
+    const nameAfter = /^(l'|d'|dell'|all'|dall'|nell'|sull')(\p{Lu}.*)$/iu.exec(t.text);
+    if (t.lemma === undefined && nameAfter && isName(nameAfter[2])) { t.lemma = null; t.name = true; return; }
+    if (b[i] === "fino" && t.lemma === undefined) { t.lemma = null; t.chunk = "fino-a"; t.head = true; t.said = "as far as"; chunks.push("fino-a"); return; }
     if (/^(oh|ah|eh|beh|mmm|ehm|uhm|uffa|wow)$/.test(b[i])) { t.lemma = null; t.fixed = true; return; }
     if (/^\d/.test(t.text)) { t.lemma = null; t.gloss ??= t.text.replace(/[.,!?]+$/, ""); return; }
     const all = readings.get(b[i]) ?? [];
@@ -160,6 +168,8 @@ function parse(source, at) {
       const known = top(firstCount.get(b[i]));
       if (known) options = [{ form: b[i], lemma: known, tense: "other", gloss: top(literalOf.get(`${b[i]}|${known}`)) ?? shortGloss(glossOf.get(known) ?? ""), plain: undefined }];
     }
+    const joined = !options.length && /^(l'|un'|dell'|all'|nell'|sull'|dall'|d'|quest'|quell')(.+)$/.exec(b[i]);
+    if (joined) options = (readings.get(joined[2]) ?? []).filter((x) => !x.joined && x.tense !== "noun").map((x) => ({ ...x, joined: joined[1], gloss: `${{ "l'": "the", "un'": "a", "dell'": "of the", "all'": "to the", "nell'": "in the", "sull'": "on the", "dall'": "from the", "d'": "of", "quest'": "this", "quell'": "that" }[joined[1]]} ${x.gloss}` }));
     if (!options.length) { problem(at, `"${t.text}" isn't a form of any word taught`); t.lemma = null; return; }
     // several readings: a noun after a determiner, else a verb; a tense whose unit has come; else what earlier sentences did
     const allowed = options.filter((x) => openTenses.has(x.tense) || firstCount.get(b[i])?.has(x.lemma));
@@ -187,6 +197,9 @@ function parse(source, at) {
       if (b[i] === "sei") r = options.find((x) => x.lemma === (next.some((x) => x.number === "p") ? "sei" : "essere")) ?? r;
       if (subject !== undefined) r = options.find((x) => x.lemma === r.lemma && finite(x) && x.person === subject && x.tense !== "polite" && x.tense !== "subjunctive") ?? r;
     }
+    // "Change channel!": an English sentence that opens with the bare verb is an instruction
+    const order = (i === 0 || /[.!?:,]$/.test(tokens[i - 1].text)) && all.find((x) => ["command", "polite"].includes(x.tense) && (openTenses.has(x.tense) || firstCount.has(b[i])) && x.plain && new RegExp(`(^|[.!?:,] )${x.plain.split(" ")[0]}\\b`, "i").test(en));
+    if (order && finite(r)) r = order;
     t.lemma = r.lemma;
     t.tense = r.tense;
     t.person = r.person;
@@ -196,14 +209,20 @@ function parse(source, at) {
     tenses.push(r.tense);
     if (t.gloss === undefined || t.gloss === "") {
       const prev = tokens[i - 1];
-      const said = prev && !/[.,!?:;]$/.test(prev.text) && (((prev.name || prev.tense === "noun") && [2, 5].includes(r.person)) || ["qual", "dove", "come", "quanto", "quando", "cosa"].includes(b[i - 1]) && r.lemma === "essere" || ["io", "tu", "lui", "lei", "noi", "voi", "loro", "che", "chi", "questo", "quello", "nessuno", "tutti", "qualcuno"].includes(b[i - 1]));
+      const said = prev && !/[.,!?:;]$/.test(prev.text) && (((prev.name || prev.tense === "noun") && [2, 5].includes(r.person)) || ["qual", "dove", "come", "quanto", "quando", "cosa"].includes(b[i - 1]) && r.lemma === "essere" || ["io", "tu", "lui", "lei", "noi", "voi", "loro", "che", "chi", "questo", "quello", "nessuno", "tutti", "qualcuno", "ognuno"].includes(b[i - 1]));
       const during = r.during && (b.includes("mentre") || tenses.filter((x) => x === "participle").length);
       const fromA1 = top(literalOf.get(`${b[i]}|${r.lemma}`));
       const verbal = r.person !== undefined && r.person !== null && kindOf.get(r.lemma) === "verb";
       t.gloss = verbal && r.tense !== "present" ? (said ? (during ? r.during : r.plain) : r.gloss.split(" ")[0] + " " + (during ? r.during : r.plain))
         : verbal ? (said ? r.plain : fromA1 && (fromA1.split(" ").length > 1 || r.person === 2) ? fromA1 : r.gloss) : fromA1 ?? r.gloss ?? "";
       if (["command", "polite"].includes(r.tense)) t.gloss = r.plain;
-      if (r.lemma === "essere" || ["piovere", "nevicare", "succedere", "costare"].includes(r.lemma)) t.gloss = t.gloss.replace(/^he\/she /, "it ");
+      if (b[i] === "sono" && r.lemma === "essere") { const plural = tokens.slice(0, i).some((x) => x.number === "p" && !x.agree) || ["loro", "tutti", "tutte"].includes(b[i - 1]); t.gloss = plural ? "are" : next.some((x) => x.number === "p" || (x.agree ?? []).every((a) => a[1] === "p") && x.agree) ? "they are" : "I am"; }
+      if (r.lemma === "bravo") t.gloss = "good";
+      if (b[i] === "che" && i > 0 && !/[.!?:]$/.test(tokens[i - 1].text)) t.gloss = "that";
+      if (b[i] === "si" && !tokens[i + 1]?.text.match(/rsi$/) && !next.some((x) => x.lemma.endsWith("rsi"))) t.gloss = "one";
+      if (b[i] === "a" || b[i] === "ad") t.gloss = tokens.slice(Math.max(0, i - 3), i).some((x) => /^(andare|venire|tornare|arrivare|salire|scrivere|telefonare|chiedere|dare|dire|mandare|regalare|simile|trasferirsi|piacere|prestare|spiegare|presentare|raccontare|promettere|mostrare|restituire|consegnare|parlare|credere|riuscire|cominciare|imparare|continuare|rispondere|invitare|raggiungere|allergico|riportare)$/.test(x.lemma ?? "")) || next.some((x) => x.tense === "infinitive") ? "to" : "at";
+      if (r.number === "sp" && ["le", "i", "gli", "due", "tre", "molte", "molti", "quante", "quanti", "mie", "miei"].includes(before ?? "")) t.gloss = pluralEn(shortGloss(glossOf.get(r.lemma) ?? t.gloss));
+      if (r.lemma === "essere" || ["servire", "bastare", "mancare", "interessare", "dipendere", "sembrare", "funzionare", "piovere", "nevicare", "succedere", "costare"].includes(r.lemma)) t.gloss = t.gloss.replace(/^he\/she /, "it ");
       if (r.lemma === "molto" && ["molto", "molta", "molti", "molte"].includes(b[i])) { const nx = next[0]; t.gloss = /i$|e$/.test(b[i]) ? "many" : nx && next.some((x) => x.tense === "adjective") && !/[.,!?]$/.test(t.text) || ["bene", "male", "presto", "tardi", "lontano", "vicino"].includes(b[i + 1]) ? "very" : next.some((x) => x.tense === "noun") ? "much" : "a lot"; }
       if (["pochi", "poche"].includes(b[i])) t.gloss = "few";
     }
@@ -211,6 +230,7 @@ function parse(source, at) {
   // a reflexive verb's pronoun, literally
   tokens.forEach((t, i) => { if (REFLEXIVE[b[i]] && tokens[i + 1]?.lemma?.endsWith("rsi") && !t.chunk) t.gloss = REFLEXIVE[b[i]]; });
   const words = tokens.map((t) => (t.lemma ? [t.text, t.lemma] : [t.text]));
+  tokens.forEach((t) => { if (t.gloss && !t.name && !/^(I\b|[A-Z][a-z]*day\b|Christmas|Easter|Italian|English|Irish|French|German|Spanish|Japanese|Chinese|Swiss|Russian|Egyptian|Italy|Japan|France|January|February|March|April|May|June|July|August|September|October|November|December|New Year|CV|Mr|Mrs|Dr)/.test(t.gloss)) t.gloss = t.gloss.replace(/^./u, (c) => c.toLocaleLowerCase()); });
   const literal = [];
   const moved = [];
   tokens.forEach((t, i) => {
@@ -372,7 +392,7 @@ for (const file of files) {
     } else if (lesson && !story && !task && (m = /^(.+?) = (.+?)(?: ~ (.+?))?(?: ; ([^;#]+?))?(?: #(.+))?$/.exec(line))) {
       const [, it, en, wrongs, gap, tags] = m;
       const other = /^(.*?)(?: @([fm])([sl]) (.+))$/.exec(en);
-      const p = parse(it, at);
+      const p = parse(it, at, other ? other[1] : en);
       const id = `${unit.prefix}-${++number}`;
       const [body, punct] = stripEnd(p.text);
       const words = p.words.map((w) => [...w]);

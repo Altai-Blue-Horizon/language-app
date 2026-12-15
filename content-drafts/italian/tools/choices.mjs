@@ -77,7 +77,7 @@ export function maker({ readings, seen, genderOf, kindOf, heavy, hash }) {
     if (t.tense === "adjective" || t.tense === "superlative") {
       if (!r.agree) return null;
       const anchored = tokens.some((x, k) => k < i + 2 && (x.tense === "noun"));
-      const clash = (x) => x.agree && !x.agree.some((a) => r.agree.some((b) => (anchored ? a === b : a[1] === b[1])));
+      const clash = (x) => !QUANTITY.has(x.lemma) && x.agree && !x.agree.some((a) => r.agree.some((b) => (anchored ? a === b : a[1] === b[1])));
       const bad = forms.filter((f) => { const all = allOf(f); return all.length && all.every((x) => x.tense === "adjective" && clash(x) && !heavy.has(x.lemma)); });
       return take(bad.filter((f) => allOf(f).some((x) => x.lemma === t.lemma)), order(bad, seed));
     }
@@ -116,7 +116,7 @@ export function maker({ readings, seen, genderOf, kindOf, heavy, hash }) {
       const readingOf = (x) => allOf(low(x.text)).find((y) => y.lemma === x.lemma && y.tense === x.tense);
       if (SPLIT[w] && next && !next.chunk && t.tense !== "noun" && (noun || after?.tense === "noun")) put("split", i, SPLIT[w]);
       if (SWAP[w] && noun && !readingOf(noun)?.joined && !BOTH.has(noun.lemma) && t.tense !== "noun" && noun.lemma !== "uovo" && !/^(mio|tuo|suo|nostro|vostro)$/.test(t.lemma ?? "")) put("article", i, SWAP[w]);
-      if (t.tense === "adjective" && /[oaie]$/.test(w)) {
+      if (t.tense === "adjective" && /[oaie]$/.test(w) && !QUANTITY.has(t.lemma)) {
         const r = readingOf(t);
         const near = tokens[i - 1]?.tense === "noun" || (noun && !BOTH.has(noun.lemma)) || (tokens.slice(0, i).some((x) => x.tense === "noun" && !BOTH.has(x.lemma)) && tokens.slice(0, i).some((x) => x.lemma === "essere"));
         const base = allOf(w).length;
@@ -145,6 +145,7 @@ export function maker({ readings, seen, genderOf, kindOf, heavy, hash }) {
       if ((/^(molti|molte|tanti|tante|pochi|poche|troppi|troppe|quanti|quante|alcuni|alcune)$/.test(w) || (t.lemma && /^(due|tre|quattro|cinque|sei|sette|otto|nove|dieci|venti|trenta|cento)$/.test(w))) && noun && readingOf(noun)?.number === "p") { const f = allOf(low(noun.text)).length && [...readings.entries()].find(([, rs]) => rs.some((x) => x.lemma === noun.lemma && x.tense === "noun" && x.number === "s" && !x.joined)); if (f) put("number", i + 1, f[0]); }
       if (t.tense === "infinitive" && tokens[i - 1] && ["potere", "volere", "dovere", "sapere"].includes(tokens[i - 1].lemma) && FINITE.has(tokens[i - 1].tense) && !allOf(w).some((x) => x.clitic)) { const f = [...readings.entries()].find(([form, rs]) => rs.some((x) => x.lemma === t.lemma && x.tense === "present" && x.person === (tokens[i - 1].person ?? 0)) && !form.includes("'")); if (f) put("modal", i, f[0]); }
       if (t.lemma === "lo" && next && FINITE.has(next.tense) && !next.chunk && !/[.,!?]$/.test(t.text) && !["ho", "hai", "ha", "abbiamo", "avete", "hanno"].includes(low(next.text))) put("clitic", i, `${strip(next.text).toLocaleLowerCase()} ${w}`, 2);
+      if (FINITE.has(t.tense) && !["command", "polite"].includes(t.tense) && kindOf.get(t.lemma) === "verb" && t.lemma !== "essere" && !t.lemma.endsWith("rsi") && !/\?/.test(text) && !["mi", "ti", "si", "ci", "vi", "lo", "la", "li", "le", "ne", "gli"].includes(low(tokens[i - 1]?.text ?? "")) && tokens.filter((x) => FINITE.has(x.tense)).length < 3) put("infinitive", i, t.lemma);
       if (["mi", "ti"].includes(w) && next && FINITE.has(next.tense) && !next.chunk && !/[.,!?]$/.test(t.text)) put("strong", i, { mi: "me", ti: "te" }[w]);
       if (w === "gli" && t.lemma === "gli" && next && FINITE.has(next.tense)) put("strong", i, "lui");
       if (w === "non" && next && !/[.,!?]$/.test(t.text)) put("non", i, "no");
@@ -153,12 +154,14 @@ export function maker({ readings, seen, genderOf, kindOf, heavy, hash }) {
       if (t.lemma === "avere" && { ho: 1, hai: 1, ha: 1, hanno: 1 }[w]) put("h", i, w.slice(1));
       if (t.name && PLACES.has(strip(t.text)) && low(tokens[i - 1]?.text ?? "") === "a" && !tokens[i - 1].chunk) put("city", i - 1, "in");
     });
-    const WEIGHT = { future: 0, aux: 0, clitic: 0, modal: 1, family: 1, person: 1, possessive: 2, agree: 2, number: 2, article: 3, split: 4, city: 5, strong: 3.5, accent: 5.5, h: 5.6, non: 6 };
+    const WEIGHT = { future: 0, aux: 0, clitic: 0, modal: 1, family: 1, person: 1, possessive: 2, agree: 2, number: 2, article: 3, split: 4, city: 5, strong: 3.5, accent: 5.5, h: 5.6, non: 6, infinitive: 6.5 };
     const out = [];
-    for (const [rule, w] of made.sort((a, b) => WEIGHT[a[0]] - WEIGHT[b[0]] || hash(seed + a[1]) - hash(seed + b[1]))) if (w !== text && !out.some((o) => o[0] === rule || o[1].toLocaleLowerCase() === w.toLocaleLowerCase())) out.push([rule, w]);
+    const firm = made.some(([rule]) => rule !== "infinitive") ? made.filter(([rule]) => rule !== "infinitive") : made;
+    for (const [rule, w] of firm.sort((a, b) => WEIGHT[a[0]] - WEIGHT[b[0]] || hash(seed + a[1]) - hash(seed + b[1]))) if (w !== text && !out.some((o) => o[0] === rule || o[1].toLocaleLowerCase() === w.toLocaleLowerCase())) out.push([rule, w]);
     return out.map((o) => o[1]);
   }
   return { choices, wrongs };
 }
+const QUANTITY = new Set("lo il uno mio tuo suo nostro vostro questo quello quanto quale alcuno tutto molto poco tanto altro troppo primo secondo terzo quarto quinto mezzo stesso".split(" "));
 const INTRANS = new Set("andare venire uscire tornare arrivare partire essere stare restare rimanere nascere morire entrare diventare cadere succedere piacere riuscire".split(" "));
 const PLACES = new Set("Roma Milano Torino Genova Venezia Verona Trieste Bologna Firenze Pisa Siena Perugia Napoli Bari Palermo Catania Cagliari Trento Ancona Lecce Lugano Bellinzona Dublino Londra Tokyo".split(" "));

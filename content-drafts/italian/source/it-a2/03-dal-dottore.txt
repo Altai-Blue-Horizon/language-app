@@ -61,6 +61,7 @@ Lei è allergico al latte? = Are you allergic to milk? ~ al latte>di latte ; all
 Mia sorella è allergica ai gatti. = My sister is allergic to cats. ; allergica
 Prenda lo sciroppo prima dei pasti. = Take the syrup before meals. ; pasti
 La colazione è il mio pasto preferito. = Breakfast is my favourite meal. ; pasto
+Dopo un pasto leggero mi sento bene. = After a light meal I feel good. ~ mi sento>sento ; pasto
 Prenda le pastiglie tre volte al giorno. = Take the tablets three times a day. ; pastiglie
 
 story: dal-dottor-ferri | Dal dottor Ferri
@@ -102,7 +103,7 @@ Eviti il latte per due giorni. = Avoid milk for two days. ~ Eviti>Evita Lei ; la
 Evito sempre il caffè la sera. = I always avoid coffee in the evening. ; Evito
 Oggi mi sento meglio. = I feel better today. ~ meglio>più bene ; meglio/domani/mentre/qui
 È meglio restare a letto. = It's better to stay in bed. ~ restare>resto ; restare
-Ieri stavo bene, oggi sto peggio. = Yesterday I was fine, today I'm worse. ~ peggio>più male di ; peggio/mentre/bello/ieri
+Ieri stavo bene, oggi sto peggio. = Yesterday I was fine, today I'm worse. ; peggio/mentre/bello/ieri
 Il raffreddore è peggio della tosse! = A cold is worse than a cough! ~ della tosse>che tosse ; tosse
 Con questa medicina guarisce subito. = With this medicine you'll get better right away. ; medicina
 Sono guarito in una settimana. = I got better in a week. ; guarito
@@ -130,7 +131,7 @@ La salute è molto importante. = Health is very important. ; salute
 Camminare fa bene alla salute. = Walking is good for your health. ~ alla salute>la salute ; salute
 Mia nonna ha una vita sana. = My grandmother has a healthy life. ~ sana>sano ; sana
 Un pranzo sano: verdura e pesce. = A healthy lunch: vegetables and fish. ; sano
-Cammino ogni giorno fino al lago. = I walk to the lake every day. ~ Cammino>Camminare io ; giorno
+Cammino ogni giorno fino al lago. = I walk to the lake every day. ; giorno
 Ieri ho camminato per tre ore. = Yesterday I walked for three hours. ~ tre ore>tre ora ; camminato
 Quale attività preferisci? = Which activity do you prefer? ~ Quale attività>Quala attività ; attività/numero/zaino/quaderno
 A scuola facciamo molte attività. = We do lots of activities at school. ~ molte>molti ; attività/libri/giorni/ragazzi

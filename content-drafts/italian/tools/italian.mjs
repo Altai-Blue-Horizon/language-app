@@ -10,7 +10,7 @@ const PRESENT = {
   uscire: "esco esci esce usciamo uscite escono", bere: "bevo bevi beve beviamo bevete bevono", potere: "posso puoi può possiamo potete possono",
   volere: "voglio vuoi vuole vogliamo volete vogliono", dovere: "devo devi deve dobbiamo dovete devono", sapere: "so sai sa sappiamo sapete sanno",
   tenere: "tengo tieni tiene teniamo tenete tengono", rimanere: "rimango rimani rimane rimaniamo rimanete rimangono", scegliere: "scelgo scegli sceglie scegliamo scegliete scelgono",
-  togliere: "tolgo togli toglie togliamo togliete tolgono", raccogliere: "raccolgo raccogli raccoglie raccogliamo raccogliete raccolgono", salire: "salgo sali sale saliamo salite salgono",
+  togliere: "tolgo togli toglie togliamo togliete tolgono", accogliere: "accolgo accogli accoglie accogliamo accogliete accolgono", sciogliere: "sciolgo sciogli scioglie sciogliamo sciogliete sciolgono", raccogliere: "raccolgo raccogli raccoglie raccogliamo raccogliete raccolgono", salire: "salgo sali sale saliamo salite salgono",
   spegnere: "spengo spegni spegne spegniamo spegnete spengono", sedersi: "siedo siedi siede sediamo sedete siedono", morire: "muoio muori muore moriamo morite muoiono",
   riuscire: "riesco riesci riesce riusciamo riuscite riescono", piacere: "piaccio piaci piace piacciamo piacete piacciono", proporre: "propongo proponi propone proponiamo proponete propongono",
   rifare: "rifaccio rifai rifà rifacciamo rifate rifanno", mantenere: "mantengo mantieni mantiene manteniamo mantenete mantengono", ottenere: "ottengo ottieni ottiene otteniamo ottenete ottengono",
@@ -25,7 +25,7 @@ const PART = {
   essere: "stato", fare: "fatto", dire: "detto", bere: "bevuto", vedere: "visto", leggere: "letto", scrivere: "scritto", prendere: "preso", mettere: "messo", chiudere: "chiuso", aprire: "aperto", spendere: "speso",
   perdere: "perso", chiedere: "chiesto", rispondere: "risposto", venire: "venuto", correre: "corso", scegliere: "scelto", rompere: "rotto", succedere: "successo", rimanere: "rimasto", vivere: "vissuto", nascere: "nato",
   morire: "morto", offrire: "offerto", decidere: "deciso", accendere: "acceso", spegnere: "spento", vincere: "vinto", piangere: "pianto", promettere: "promesso", permettere: "permesso", scendere: "sceso", conoscere: "conosciuto",
-  togliere: "tolto", raccogliere: "raccolto", ridere: "riso", sorridere: "sorriso", discutere: "discusso", smettere: "smesso", crescere: "cresciuto", muovere: "mosso", coprire: "coperto", scoprire: "scoperto", piacere: "piaciuto",
+  togliere: "tolto", raccogliere: "raccolto", accogliere: "accolto", ridere: "riso", sorridere: "sorriso", discutere: "discusso", smettere: "smesso", crescere: "cresciuto", muovere: "mosso", coprire: "coperto", scoprire: "scoperto", piacere: "piaciuto",
   rifare: "rifatto", proporre: "proposto", dipingere: "dipinto", condividere: "condiviso", iscriversi: "iscritto", soffrire: "sofferto", tradurre: "tradotto", produrre: "prodotto", friggere: "fritto", cuocere: "cotto", aggiungere: "aggiunto", raggiungere: "raggiunto", difendere: "difeso", descrivere: "descritto", correggere: "corretto", risolvere: "risolto", dividere: "diviso", chiudersi: "chiuso", mettersi: "messo", rompersi: "rotto", rivedere: "rivisto", convincere: "convinto", esprimere: "espresso", dipendere: "dipeso", deludere: "deluso", stringere: "stretto", interrompere: "interrotto", sciogliere: "sciolto", perdersi: "perso", ammettere: "ammesso", distruggere: "distrutto", costruire: "costruito", prendersi: "preso", sedersi: "seduto", riassumere: "riassunto", assumere: "assunto",
 };
 // Present subjunctive where it isn't the present's io form with -a: also the polite imperative.
@@ -58,7 +58,7 @@ export const enBase = (gloss) => {
   const m = /^to ([^,;(:]+)/.exec(gloss);
   return m ? m[1].trim() : null;
 };
-export const isVerb = (lemma, gloss) => /(are|ere|ire|rsi|rre)$/.test(lemma) && /^to /.test(gloss ?? "");
+export const isVerb = (lemma, gloss) => /^(potere|volere|dovere|sapere)$/.test(lemma) || (/(are|ere|ire|rsi|rre)$/.test(lemma) && /^to /.test(gloss ?? ""));
 
 const SUBJECTS = ["I", "you", "he/she", "we", "you", "they"];
 
@@ -116,6 +116,7 @@ export function verbForms(lemma, gloss) {
   add(gs ? `${gs.slice(0, -1)}endo` : kind === "are" ? `${stem}ando` : `${stem}endo`, "gerund", null, ing(base));
   // infinitive (a reflexive also as alzarmi, alzarti…)
   if (refl) for (const c of ["mi", "ti", "si", "ci", "vi"]) add(infinitive.slice(0, -1) + c, "infinitive", null, `to ${base}`);
+  if (refl) add(infinitive, "infinitive", null, `to ${base}`);
   else add(infinitive, "infinitive", null, `to ${base}`);
   // subjunctive, which is the polite imperative too
   const subj = pick(SUBJ)?.split(" ") ?? (() => {
@@ -141,7 +142,8 @@ export function verbForms(lemma, gloss) {
   return out;
 }
 
-const pluralEn = (g) => {
+export const pluralEn = (g) => {
+  if (/^(piece|pair|round) of /.test(g)) return g.replace(/^\w+/, (w) => `${w}s`);
   const irregular = { person: "people", man: "men", woman: "women", child: "children", foot: "feet", tooth: "teeth", knife: "knives", life: "lives", leaf: "leaves", half: "halves", mouse: "mice", news: "news", luggage: "luggage", advice: "advice", information: "information", furniture: "furniture", homework: "homework", shelf: "shelves", housewife: "housewives" };
   if (irregular[g]) return irregular[g];
   const [last, ...front] = g.split(" ").reverse();

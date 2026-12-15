@@ -1041,6 +1041,706 @@
      "test": true
     }
    ]
+  },
+  {
+   "id": "in-giro",
+   "title": "Come ci arrivo?",
+   "canDo": "Get around a city, follow signs and rules, and deal with an office",
+   "place": "venezia",
+   "needs": [
+    "al-mare"
+   ],
+   "path": [
+    {
+     "lesson": "it-a2/qui-si-cammina"
+    },
+    {
+     "lesson": "it-a2/ci-vuole-pazienza"
+    },
+    {
+     "story": "it-a2/persi-a-venezia"
+    },
+    {
+     "lesson": "it-a2/sto-arrivando"
+    },
+    {
+     "lesson": "it-a2/in-comune"
+    },
+    {
+     "speaking": "it-a2/come-arrivo-da-te"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "cerco-lavoro",
+   "title": "Cerco lavoro",
+   "canDo": "Talk about your studies, skills and experience, and apply for a job",
+   "place": "trieste",
+   "needs": [
+    "in-giro"
+   ],
+   "path": [
+    {
+     "lesson": "it-a2/il-colloquio"
+    },
+    {
+     "lesson": "it-a2/so-usare-il-computer"
+    },
+    {
+     "story": "it-a2/il-colloquio-di-emma"
+    },
+    {
+     "lesson": "it-a2/il-primo-giorno-di-lavoro"
+    },
+    {
+     "lesson": "it-a2/che-studi-hai-fatto"
+    },
+    {
+     "speaking": "it-a2/parla-di-te-al-colloquio"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "cosa-farai",
+   "title": "Cosa farai?",
+   "canDo": "Talk about plans, promises and the weather to come",
+   "place": "lugano",
+   "needs": [
+    "cerco-lavoro"
+   ],
+   "path": [
+    {
+     "lesson": "it-a2/partiremo-presto"
+    },
+    {
+     "lesson": "it-a2/andro-faro-vedro"
+    },
+    {
+     "story": "it-a2/in-cima"
+    },
+    {
+     "lesson": "it-a2/che-tempo-fara"
+    },
+    {
+     "lesson": "it-a2/te-lo-prometto"
+    },
+    {
+     "speaking": "it-a2/i-tuoi-progetti"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "ti-va",
+   "title": "Ti va di venire?",
+   "canDo": "Invite people, accept, decline politely, ask a favour and write short notes",
+   "place": "verona",
+   "needs": [
+    "cosa-farai"
+   ],
+   "path": [
+    {
+     "lesson": "it-a2/ti-va-un-gelato"
+    },
+    {
+     "lesson": "it-a2/potresti-aiutarmi"
+    },
+    {
+     "story": "it-a2/un-favore"
+    },
+    {
+     "lesson": "it-a2/una-festa-all-aperto"
+    },
+    {
+     "lesson": "it-a2/ci-conto"
+    },
+    {
+     "speaking": "it-a2/un-invito-per-te"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "che-ne-pensi",
+   "title": "Secondo me...",
+   "canDo": "Talk about films, news and life online, say what you think and why",
+   "place": "roma",
+   "needs": [
+    "ti-va"
+   ],
+   "path": [
+    {
+     "lesson": "it-a2/un-film-bellissimo"
+    },
+    {
+     "lesson": "it-a2/secondo-me-hai-ragione"
+    },
+    {
+     "story": "it-a2/dopo-il-cinema"
+    },
+    {
+     "lesson": "it-a2/le-notizie-di-oggi"
+    },
+    {
+     "lesson": "it-a2/sempre-online"
+    },
+    {
+     "speaking": "it-a2/cosa-ne-pensi-del-film"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "fuori-citta",
+   "title": "Fuori città",
+   "canDo": "Plan a day in nature, talk about looking after it, and sum up an experience",
+   "place": "trento",
+   "needs": [
+    "che-ne-pensi"
+   ],
+   "path": [
+    {
+     "lesson": "it-a2/sul-sentiero"
+    },
+    {
+     "lesson": "it-a2/rispettiamo-l-ambiente"
+    },
+    {
+     "story": "it-a2/la-volpe-e-il-panino"
+    },
+    {
+     "lesson": "it-a2/animali-del-bosco"
+    },
+    {
+     "lesson": "it-a2/un-anno-speciale"
+    },
+    {
+     "speaking": "it-a2/un-giorno-in-montagna"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "la-mia-storia",
+   "title": "La mia storia",
+   "canDo": "Tell the story of your life in order: what had happened before, what changed and how you felt",
+   "place": "perugia",
+   "needs": [
+    "fuori-citta"
+   ],
+   "path": [
+    {
+     "lesson": "it-b1/era-gia-partito"
+    },
+    {
+     "lesson": "it-b1/una-svolta"
+    },
+    {
+     "story": "it-b1/la-mia-storia-storia"
+    },
+    {
+     "lesson": "it-b1/ho-cominciato-a"
+    },
+    {
+     "lesson": "it-b1/guardando-indietro"
+    },
+    {
+     "speaking": "it-b1/la-mia-storia-racconta"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "che-carattere",
+   "title": "Che carattere!",
+   "canDo": "Describe people's character, talk about friendship and make up after an argument",
+   "place": "siena",
+   "needs": [
+    "la-mia-storia"
+   ],
+   "path": [
+    {
+     "lesson": "it-b1/pregi-e-difetti"
+    },
+    {
+     "lesson": "it-b1/un-amico-vero"
+    },
+    {
+     "story": "it-b1/che-carattere-storia"
+    },
+    {
+     "lesson": "it-b1/abbiamo-litigato"
+    },
+    {
+     "lesson": "it-b1/ci-siamo-chiariti"
+    },
+    {
+     "speaking": "it-b1/che-carattere-racconta"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "spero-che",
+   "title": "Spero che vada bene",
+   "canDo": "Say what you hope, think and doubt, and react to other people's news",
+   "place": "pisa",
+   "needs": [
+    "che-carattere"
+   ],
+   "path": [
+    {
+     "lesson": "it-b1/spero-che-sia-vero"
+    },
+    {
+     "lesson": "it-b1/credo-che-abbia-ragione"
+    },
+    {
+     "story": "it-b1/spero-che-storia"
+    },
+    {
+     "lesson": "it-b1/e-importante-che"
+    },
+    {
+     "lesson": "it-b1/prima-che-sia-tardi"
+    },
+    {
+     "speaking": "it-b1/spero-che-racconta"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "stare-bene",
+   "title": "Stare bene",
+   "canDo": "Talk about sleep, stress and habits, give advice and describe symptoms in some detail",
+   "place": "bologna",
+   "needs": [
+    "spero-che"
+   ],
+   "path": [
+    {
+     "lesson": "it-b1/sono-stressato"
+    },
+    {
+     "lesson": "it-b1/al-posto-tuo"
+    },
+    {
+     "story": "it-b1/stare-bene-storia"
+    },
+    {
+     "lesson": "it-b1/dallo-specialista"
+    },
+    {
+     "lesson": "it-b1/piccoli-cambiamenti"
+    },
+    {
+     "speaking": "it-b1/stare-bene-racconta"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "me-lo-presti",
+   "title": "Me lo presti?",
+   "canDo": "Borrow, lend and share with neighbours and friends, and politely refuse",
+   "place": "bari",
+   "needs": [
+    "stare-bene"
+   ],
+   "path": [
+    {
+     "lesson": "it-b1/te-lo-porto-domani"
+    },
+    {
+     "lesson": "it-b1/glielo-dico-io"
+    },
+    {
+     "story": "it-b1/me-lo-presti-storia"
+    },
+    {
+     "lesson": "it-b1/tra-vicini"
+    },
+    {
+     "lesson": "it-b1/scambio-di-favori"
+    },
+    {
+     "speaking": "it-b1/me-lo-presti-racconta"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "sapori-e-tradizioni",
+   "title": "Sapori e tradizioni",
+   "canDo": "Explain how a dish or a custom works and where it comes from",
+   "place": "catania",
+   "needs": [
+    "me-lo-presti"
+   ],
+   "path": [
+    {
+     "lesson": "it-b1/come-si-prepara"
+    },
+    {
+     "lesson": "it-b1/una-festa-di-paese"
+    },
+    {
+     "story": "it-b1/sapori-e-tradizioni-storia"
+    },
+    {
+     "lesson": "it-b1/da-dove-viene"
+    },
+    {
+     "lesson": "it-b1/cose-di-casa"
+    },
+    {
+     "speaking": "it-b1/sapori-e-tradizioni-racconta"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "un-guasto",
+   "title": "Un guasto",
+   "canDo": "Explain a technical problem, arrange a repair and write a formal complaint",
+   "place": "ancona",
+   "needs": [
+    "sapori-e-tradizioni"
+   ],
+   "path": [
+    {
+     "lesson": "it-b1/si-e-rotto-tutto"
+    },
+    {
+     "lesson": "it-b1/il-tecnico"
+    },
+    {
+     "story": "it-b1/un-guasto-storia"
+    },
+    {
+     "lesson": "it-b1/un-reclamo"
+    },
+    {
+     "lesson": "it-b1/al-servizio-clienti"
+    },
+    {
+     "speaking": "it-b1/un-guasto-racconta"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "la-candidatura",
+   "title": "La candidatura",
+   "canDo": "Write an application, present yourself at an interview and talk about working conditions",
+   "place": "milano",
+   "needs": [
+    "un-guasto"
+   ],
+   "path": [
+    {
+     "lesson": "it-b1/in-cui-lavoro"
+    },
+    {
+     "lesson": "it-b1/la-lettera"
+    },
+    {
+     "story": "it-b1/la-candidatura-storia"
+    },
+    {
+     "lesson": "it-b1/punti-di-forza"
+    },
+    {
+     "lesson": "it-b1/condizioni-di-lavoro"
+    },
+    {
+     "speaking": "it-b1/la-candidatura-racconta"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "studiare-perche",
+   "title": "Studiare, perché?",
+   "canDo": "Explain plans and choices about studying, with reasons and consequences",
+   "place": "torino",
+   "needs": [
+    "la-candidatura"
+   ],
+   "path": [
+    {
+     "lesson": "it-b1/chi-studia-impara"
+    },
+    {
+     "lesson": "it-b1/poiche-dato-che"
+    },
+    {
+     "story": "it-b1/studiare-perche-storia"
+    },
+    {
+     "lesson": "it-b1/l-esame"
+    },
+    {
+     "lesson": "it-b1/imparare-sempre"
+    },
+    {
+     "speaking": "it-b1/studiare-perche-racconta"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "hai-sentito",
+   "title": "Hai sentito?",
+   "canDo": "Report news and what other people said, and say how sure it is",
+   "place": "roma",
+   "needs": [
+    "studiare-perche"
+   ],
+   "path": [
+    {
+     "lesson": "it-b1/ha-detto-che"
+    },
+    {
+     "lesson": "it-b1/una-notizia-vera"
+    },
+    {
+     "story": "it-b1/hai-sentito-storia"
+    },
+    {
+     "lesson": "it-b1/ultime-notizie"
+    },
+    {
+     "lesson": "it-b1/il-mio-commento"
+    },
+    {
+     "speaking": "it-b1/hai-sentito-racconta"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "un-futuro-piu-verde",
+   "title": "Un futuro più verde",
+   "canDo": "Discuss everyday choices for the environment, compare solutions and give reasons",
+   "place": "trento",
+   "needs": [
+    "hai-sentito"
+   ],
+   "path": [
+    {
+     "lesson": "it-b1/se-tutti"
+    },
+    {
+     "lesson": "it-b1/si-potrebbe"
+    },
+    {
+     "story": "it-b1/un-futuro-piu-verde-storia"
+    },
+    {
+     "lesson": "it-b1/pro-e-contro"
+    },
+    {
+     "lesson": "it-b1/il-mio-quartiere-verde"
+    },
+    {
+     "speaking": "it-b1/un-futuro-piu-verde-racconta"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "un-imprevisto",
+   "title": "Un imprevisto",
+   "canDo": "Handle an unexpected problem when travelling and tell it as a story",
+   "place": "cagliari",
+   "needs": [
+    "un-futuro-piu-verde"
+   ],
+   "path": [
+    {
+     "lesson": "it-b1/il-bagaglio-smarrito"
+    },
+    {
+     "lesson": "it-b1/cambio-di-programma"
+    },
+    {
+     "story": "it-b1/un-imprevisto-storia"
+    },
+    {
+     "lesson": "it-b1/per-caso"
+    },
+    {
+     "lesson": "it-b1/e-finita-bene"
+    },
+    {
+     "speaking": "it-b1/un-imprevisto-racconta"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "arte-e-storie",
+   "title": "Arte e storie",
+   "canDo": "Talk about a book, a painting or a film in some detail and say what it made you feel",
+   "place": "firenze",
+   "needs": [
+    "un-imprevisto"
+   ],
+   "path": [
+    {
+     "lesson": "it-b1/davanti-al-quadro"
+    },
+    {
+     "lesson": "it-b1/un-libro-che-consiglio"
+    },
+    {
+     "story": "it-b1/arte-e-storie-storia"
+    },
+    {
+     "lesson": "it-b1/mi-ha-fatto-pensare"
+    },
+    {
+     "lesson": "it-b1/raccontami-una-storia"
+    },
+    {
+     "speaking": "it-b1/arte-e-storie-racconta"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "tra-due-culture",
+   "title": "Tra due culture",
+   "canDo": "Compare customs, help people understand each other and say goodbye",
+   "place": "bellinzona",
+   "needs": [
+    "arte-e-storie"
+   ],
+   "path": [
+    {
+     "lesson": "it-b1/usi-e-costumi"
+    },
+    {
+     "lesson": "it-b1/vuole-dire-che"
+    },
+    {
+     "story": "it-b1/tra-due-culture-storia"
+    },
+    {
+     "lesson": "it-b1/secondo-lui-secondo-lei"
+    },
+    {
+     "lesson": "it-b1/arrivederci-italia"
+    },
+    {
+     "speaking": "it-b1/tra-due-culture-racconta"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
   }
  ],
  "removed": []

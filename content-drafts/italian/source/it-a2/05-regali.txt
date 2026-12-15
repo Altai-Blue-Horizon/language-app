@@ -48,10 +48,10 @@ lesson: che-bel-pensiero | Che bel pensiero! | feelings
 Ti ringrazio per il regalo. = Thank you for the present. ~ Ti ringrazio>Ringrazio ti ; regalo
 Ha ringraziato tutti gli amici. = She thanked all her friends. ~ tutti gli>tutti i ; ringraziato
 Congratulazioni! Hai trovato un lavoro! = Congratulations! You've found a job! ; lavoro
-Congratulazioni per la laurea, Sara! = Congratulations on your degree, Sara! ~ per la>per il ; laurea
-Grazie di tutto, signora Conti! = Thanks for everything, Mrs Conti! ~ signora Conti>signore Conti la ; signora/zio/uomo/ragazzo
+Congratulazioni per la laurea, Sara! = Congratulations on your degree, Sara! ; laurea
+Grazie di tutto, signora Conti! = Thanks for everything, Mrs Conti! ~ signora Conti>la signora Conti ; signora/zio/uomo/ragazzo
 È stata una festa bellissima, grazie di tutto. = It was a wonderful party, thanks for everything. ~ È stata>Ha stata ; festa
-Un regalo per me? Non dovevi! = A present for me? You shouldn't have! ~ per me>per io ; regalo
+Un regalo per me? Non dovevi! = A present for me? You shouldn't have! ; regalo
 Non dovevi! È una collana bellissima. = You shouldn't have! It's a beautiful necklace. ; collana
 Grazie per i fiori, che bel pensiero! = Thank you for the flowers, how thoughtful! ~ bel pensiero>bello pensiero ; pensiero
 Il mio primo pensiero è per mia madre. = My first thought is for my mother. ; pensiero
@@ -65,6 +65,7 @@ Vi regaliamo due biglietti per il concerto. = We're giving you two tickets for t
 È una bella occasione per stare insieme. = It's a nice occasion to be together. ; occasione
 Non perdere questa occasione! = Don't miss this opportunity! ~ Non perdere>Non perdi ; occasione
 Un applauso per Sara! = A round of applause for Sara! ; applauso
+Dopo il concerto c'è stato un lungo applauso. = After the concert there was a long round of applause. ; applauso
 
 story: la-festa-di-laurea | La festa di laurea
 Emma: Marco, cosa regaliamo a Sara per la laurea? = Marco, what shall we give Sara for her degree?
@@ -96,11 +97,12 @@ lesson: scusami | Scusami! | feelings
 + litigare [litigo/litighi/litiga/litigato] = to argue ; stress on the first part: LEE-tee-ga
 + sporcare [sporco/sporchi/sporca/sporcato] = to get (something) dirty
 +p fare-pace | fare pace | to make up | After an argument: abbiamo fatto pace.
-Scusami, sono in ritardo! = I'm sorry, I'm late! ~ sono in>ho in ; sono/hai/è/siete
+Scusami, sono in ritardo! = I'm sorry, I'm late! ~ sono in ritardo>ho in ritardo ; sono/hai/è/siete
 Scusami, ho dimenticato il tuo compleanno. = I'm sorry, I forgot your birthday. ; compleanno
 Non fa niente, abbiamo tempo. = It doesn't matter, we have time. ~ Non fa niente>Fa niente non ; tempo/sedia/mesi/notte
 Hai perso il mio libro? Non fa niente. = You've lost my book? It doesn't matter. ; libro
 È colpa mia, ho sbagliato strada. = It's my fault, I took the wrong road. ; sbagliato
+Il bicchiere è rotto, è colpa mia. = The glass is broken, it's my fault. ; bicchiere
 Voglio chiedere scusa a Yuki. = I want to apologise to Yuki. ~ a Yuki>di Yuki ; Voglio/Mangio/Esco/Dormi
 Emma ha chiesto scusa a tutti. = Emma apologised to everyone. ~ ha chiesto>è chiesto ; tutti/quando/allora/sempre
 Mi presti la tua penna? = Can you lend me your pen? ; penna
@@ -111,10 +113,11 @@ Mia sorella mi ha promesso un gelato. = My sister promised me an ice cream. ~ ha
 Prometti di fare attenzione? = Do you promise to be careful? ~ di fare>a fare ; Prometti
 Io e mio fratello litighiamo spesso. = My brother and I often argue. ; litighiamo
 Ieri ho litigato con Marco. = Yesterday I argued with Marco. ; litigato
-Non litigate, per favore! = Don't argue, please! ~ Non litigate>Non litigare voi ; litigate/mangio/vado/bevi
+Non litigate, per favore! = Don't argue, please! ; litigate/mangio/vado/bevi
 Ho sporcato la tua maglietta, scusami! = I got your T-shirt dirty, I'm sorry! ; sporcato
 Non sporcare il divano! = Don't get the sofa dirty! ~ Non sporcare>Non sporca ; divano
 Abbiamo fatto pace con un gelato. = We made up over an ice cream. ~ Abbiamo fatto>Siamo fatto ; gelato
+Voglio fare pace con mia sorella. = I want to make up with my sister. ~ mia sorella>la mia sorella ; sorella
 
 lesson: secondo-te-le-piace | Le piace, secondo te? | things
 + servire [serve/servono] = to be needed, to be useful ; Mi serve una tazza = I need a cup
