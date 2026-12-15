@@ -22,8 +22,8 @@
   },
   {
    "unit": "otbasy",
-   "wrong": "Асан әкесі дәрігер.",
-   "right": "Асанның әкесі дәрігер.",
+   "wrong": "Асан әкесі — дәрігер.",
+   "right": "Асанның әкесі — дәрігер.",
    "reason": "The owner takes -ның, -нің, -дың, -дің, -тың, -тің."
   },
   {
@@ -130,9 +130,9 @@
   },
   {
    "unit": "bos-uaqyt",
-   "wrong": "Киноға барғың келеді ме?",
-   "right": "Киноға барғың келе ме?",
-   "reason": "Before ма, ме the -ді of he, she, it drops: келе ме, бара ма."
+   "wrong": "Сен музыканы қызығасың ба?",
+   "right": "Сен музыкаға қызығасың ба?",
+   "reason": "The thing you are interested in takes -ға, -ге."
   },
   {
    "unit": "aua-raiy",

@@ -13,16 +13,16 @@ w өтінемін | please | please; literally I ask. Often the ending -шы, -
 p as-bolsyn | ас болсын | enjoy your meal | Said to anyone eating; the answer is Рақмет
 s Дастарқанда не бар? | What’s on the table? | w=Дастарқанте не бар?; Дастарқан не бар ма?
 s Дастарқанда нан, май, ірімшік бар. | On the table there’s bread, butter and cheese.
-s Мен сүтпен шай ішемін. | I drink tea with milk. | w=Мен сүтмен шай ішемін.; Мен сүт шай ішесің.
-s Сүт керек пе? | Do you need milk? | w=Сүт керек ме?; Сүт керек бе?
+s Мен сүтпен шай ішемін. | I drink tea with milk. | w=Мен сүтмен шай ішемін.; Мен сүт шай ішесің. | g=сүтпен: сүттің; сүтке
+s Сүт керек пе? | Do you need milk? | w=Сүт керек ме?; Сүт керек бе? | g=Сүт: Сүттің; Сүть
 s Мен маймен нан жеймін. | I eat bread with butter. | w=Мен майпен нан жеймін.; Мен маймен нан жейсің.
 s Сен ірімшік жейсің бе? | Do you eat cheese? | w=Сен ірімшік жейсің ба?; Сен ірімшік жеймін бе?
 s Екі жұмыртқа, бір қияр. | Two eggs, one cucumber.
 s Інім жұмыртқа жемейді. | My younger brother doesn’t eat eggs.
-s Мен қияр жеймін, тұзбен. | I eat cucumber, with salt. | w=Мен қияр жеймін, тұзпен.; Мен қияр жеймін, тұзмен.
+s Мен қияр жеймін, тұзбен. | I eat cucumber, with salt. | w=Мен қияр жеймін, тұзпен.; Мен қияр жеймін, тұзмен. | g=тұзбен: тұздың; тұзға
 s Тұз бар ма? | Is there any salt? | w=Тұз бар ба?; Ма тұз бар?
 s Бұл ет ащы ма? | Is this meat spicy? | w=Бұл ет ащы ме?; Бұл ет ащы ба?
-s Ащы емес, тәтті. | It’s not bitter, it’s sweet.
+s Ащы емес, тәтті. | It’s not bitter, it’s sweet. | l=bitter/not/sweet
 s Су керек, өтінемін. | I need some water, please.
 s Бір шай, өтінемін. | One tea, please. | g=өтінемін: жеймін; ішеміз
 s Қайырлы кеш, ас болсын! | Good evening, enjoy your meal!
@@ -41,21 +41,21 @@ w алу | to take; to get | to take, to get, also to buy. Stem ал-: алам�
 s Палау бар ма? | Is there any pilaf? | w=Палау бар ба?; Ма палау бар?
 s Сәлеметсіз бе! Мәзір беріңізші. | Hello! The menu, please. (polite) | w=Сәлеметсіз бе! Мәзір берсіз.; Сәлеметсіз бе! Мәзір берамын ба.
 s Асханада тамақ жақсы. | The food at the canteen is good.
-s Бұл жаңа асхана ма? | Is this a new canteen?
+s Бұл жаңа асхана ма? | Is this a new canteen? | g=асхана: асхананы; асхананың
 s Мәзірде не бар? | What’s on the menu? | w=Мәзірте не бар?; Мәзір не бар ма?
-s Мәзірде палау, сорпа, пицца бар. | On the menu there’s pilaf, soup and pizza.
+s Мәзірде палау, сорпа, пицца бар. | On the menu there’s pilaf, soup and pizza. | w=Мәзірда палау, сорпа, пицца бар.; Мәзірте палау, сорпа, пицца бар.
 s Мен палау аламын. | I’ll have the pilaf. | w=Мен палау аласың.; Мен палау алемін.
 s Сіз не аласыз? | What will you have? (polite) | w=Сіз не аласың?; Сіз не алесіз?
-s Маған сорпа беріңізші. | Soup for me, please. (polite) | w=Мен сорпа беріңізші.; Маған сорпа бересіз бе ші.
+s Маған сорпа беріңізші. | Soup for me, please. (polite) | w=Мен сорпа беріңізші.; Маған сорпа бересіз бе ші. | g=сорпа: сорпаға; сорпаның
 s Бір салат, екі шай беріңізші. | One salad and two teas, please. (polite) | w=Бір салат, екі шайлар беріңізші.; Бір салат, екі шай берсіз.
 s Асан, нан берші. | Asan, pass the bread, please. | w=Асан, нан берсің.; Асан, нан беріңізші ме.
 s Анна пицца жейді, Асан палау жейді. | Anna will have pizza, Asan will have pilaf.
-s Салат ащы емес пе? | Isn’t the salad spicy? | w=Салат ащы емес бе?; Салат емес ащы ма?
+s Салат ащы емес пе? | Isn’t the salad spicy? | w=Салат ащы емес бе?; Салат емес ащы ма? | g=Салат: Салатты; Салаттың
 s Тамақ өте тәтті, рақмет! | The food is delicious, thank you!
 s Біз асханада тамақ жейміз. | We eat at the canteen. | w=Біз асханаде тамақ жейміз.; Біз асханада тамақ жеймін.
 s Пицца бар, салат жоқ. | There’s pizza, there’s no salad.
 == magan | Маған шай беріңізші | food | -
-c dative | To and for are one ending: -ға, -ге, after hard sounds -қа, -ке: Асанға to Asan. After my and your endings it is just -а, -е: әжеме, to my grandmother. Learn маған to me, саған to you, оған to him or her by heart.
+c dative | To and for are one ending: -ға, -ге, after hard sounds -қа, -ке: Асанға to Asan. After my (-м) and the friendly your (-ң) it is just -а, -е: әжеме, to my grandmother; the polite your takes -ға, -ге: анаңызға. Learn маған to me, саған to you, оған to him or her by heart.
 w кесе | tea bowl | the small round bowl tea is served in. Half full is a compliment: you’ll get fresh hot tea again and again.
 w қасық | spoon | spoon
 w шанышқы | fork | fork
@@ -65,15 +65,15 @@ w ыстық | hot | hot, of food, water or weather
 w суық | cold | cold
 w тағы | again, more | again; some more: Тағы шай ішесіз бе?
 w бос | empty; free | empty; also free, not taken: Бұл орын бос па?
-s Маған қасық беріңізші. | A spoon for me, please. (polite) | w=Мені қасық беріңізші.; Маған касық беріңізші.
+s Маған қасық беріңізші. | A spoon for me, please. (polite) | w=Мені қасық беріңізші.; Маған касық беріңізші. | g=қасық: қасыққа; қасықтың
 s Саған шанышқы керек пе? | Do you need a fork? | w=Сен шанышқы керек пе?; Саған шанышқы керексің бе?
 s Оған{ол} қасық та, шанышқы да керек. | He needs both a spoon and a fork. | w=Ол қасық та, шанышқы да керек.; Оған қасық да, шанышқы та керек.
 s Сізге не керек? | What do you need? (polite) | w=Сіз не керексіз?; Сізға не керек?
 s Маған пышақ керек. | I need a knife. | w=Мен пышақ керек.; Маған пышақ керекпін.
 s Әжеме шай беремін. | I’ll give my grandmother some tea. | w=Әжемге шай беремін.; Әжеме шай бересің.
-s Асанға тәрелке берші. | Give Asan a plate, please. | w=Асанге тәрелке берші.; Асан тәрелке берші ма.
+s Асанға тәрелке берші. | Give Asan a plate, please. | w=Асанге тәрелке берші.; Асан тәрелке берші ма. | g=тәрелке: тәрелкеге; тәрелкенің
 s Әселге тағы сорпа керек. | Asel needs some more soup. | w=Әселға тағы сорпа керек.; Әсел тағы сорпа керекпін.
-s Тағы шай ішесіз бе? | Will you have some more tea? (polite) | w=Тағы шай ішесіз ба?; Тағы шай ішеміз бе сіз?
+s Тағы шай ішесіз бе? | Will you have some more tea? (polite) | w=Тағы шай ішесіз ба?; Тағы шай ішесыз бе?
 s Шай ыстық па? | Is the tea hot? | w=Шай ыстық ба?; Шай ыстық пе?
 s Сорпа ыстық, су суық. | The soup is hot, the water is cold.
 s Суық су беріңізші. | Some cold water, please. (polite)
@@ -96,8 +96,8 @@ w күріш | rice | rice
 w сәбіз | carrot | carrot
 w ұнау | to please | to please: Маған ұнайды, I like it. The person who likes takes -ға, -ге: Асанға ұнайды. In questions -ды drops: ұнай ма?
 s Сәбіз тәтті. | Carrots are sweet.
-s Маған ұнайды! | I like it! | w=Мен ұнайды!; Маған ұнаймын!
-s Қарбыз маған ұнайды. | I like watermelon. | w=Қарбыз мен ұнайды.; Қарбыз маған ұнаймын.
+s Маған ұнайды! | I like it! | w=Мен ұнайды!; Маған ұнаймын! | l=to me/it pleases
+s Қарбыз маған ұнайды. | I like watermelon. | w=Қарбыз мен ұнайды.; Қарбыз маған ұнаймын. | l=watermelon/to me/it pleases
 s Саған жүзім ұнай ма? | Do you like grapes? | w=Сен жүзім ұнай ма?; Саған жүзім ұнайсың ба?
 s Бұл сорпа өте дәмді. | This soup is very tasty.
 s Дәмді ме? Иә, өте дәмді! | Is it tasty? Yes, very tasty!
@@ -120,7 +120,7 @@ l Айгүл | Иә, палауда ет көп. | Yes, there’s a lot of meat 
 l Анна | Мен ет жемеймін. Сізде не бар? | I don’t eat meat. What do you have?
 l Айгүл | Салат бар, пицца бар. Пицца сізге ұнай ма? | There’s salad, there’s pizza. Do you like pizza? (polite)
 l Анна | Иә, ұнайды. Бір пицца, бір салат беріңізші. | Yes, I do. One pizza and one salad, please.
-l Асан | Маған палау, сорпа, нан, жұмыртқа, тағы палау! | For me pilaf, soup, bread, egg, and more pilaf!
+l Асан | Маған палау, сорпа, нан, жұмыртқа, тағы палау! | For me pilaf, soup, bread, an egg, and more pilaf!
 l Айгүл | Бұл көп емес пе? | Isn’t that a lot?
 l Асан | Маған сіздің палауыңыз ұнайды. | I like your pilaf.
 l Анна | Асан, қасық керек пе? | Asan, do you need a spoon?
@@ -131,7 +131,7 @@ q What does Anna order? | a pizza and a salad; soup and bread; pilaf and tea
 q How many spoons does Asan want? | two; one; none
 task asqana-tapsyrys | You’re in a small canteen. Greet the waiter politely, ask for the menu, order one thing to eat and one to drink, and say you like the food.
 a greet politely | сәлеметсіз бе; қайырлы кеш; қайырлы таң
-a ask for the menu | мәзір беріңізші; мәзір беріңіз; мәзір бар ма; мәзір керек
+a ask for the menu | мәзір; мәзірді
 a order something to eat and drink | беріңізші; беріңіз; аламын; жеймін; ішемін
 a say you like the food | ұнайды; дәмді
 m Сәлеметсіз бе! Мәзір беріңізші. Маған бір сорпа, бір шай беріңізші. Рақмет, тамақ өте дәмді!

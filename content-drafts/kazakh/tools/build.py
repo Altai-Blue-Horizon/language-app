@@ -94,6 +94,7 @@ allgloss = {**prior.get("words", {}), **glossary}; allchunks = {**prior.get("chu
 
 # ---------- a sentence's words, headwords and phrases
 CHUNK = sorted(((re.findall(r"[\w-]+", c["text"].lower()), i) for i, c in allchunks.items()), key=lambda x: -len(x[0]))
+NUM = "бір екі үш төрт бес алты жеті сегіз тоғыз он жиырма отыз қырық елу алпыс жетпіс сексен тоқсан жүз мың".split()
 INFLECT = ("ayaq-kiim", "ashyq-hat", "qazaq-tili", "aua-raiy", "qazaqstan", "mongoliia", "baian-olgii")
 unnamed = {}
 def parse(text, at, known=None, extra=(), usable=None):
@@ -152,8 +153,9 @@ def parse(text, at, known=None, extra=(), usable=None):
         if "сіз" in low and low[i].endswith(("сіз", "сыз")) and low[i] != "сіз": tags = want("cop", "p2") or tags
         if nxt.startswith(("жатыр", "отыр", "тұр", "жүр")): tags = want("gna_perf") or tags
         if nxt in ("ма", "ме", "ба", "бе") or re.match(r"ал(а|м)", nxt): tags = want("gna_impf") or want("prc_impf") or tags
-        if prev and "gna_perf" in prev and re.match(r"(жатыр|отыр|тұр|жүр)", low[i]): tags = [x for x in (want("vaux") or tags) if x not in ("imp", "pl")] + ["progressive"]
-            if low[i] in ("жатыр", "отыр", "тұр", "жүр"): tags = ["progressive"]
+        if prev and "gna_perf" in prev and (aux := re.match(r"(жатыр|отыр|тұр|жүр)(мын|мін|сың|сің|сыз|сіз|мыз|міз)?$", low[i])):
+            tags = {"мын": ["p1", "sg"], "мін": ["p1", "sg"], "мыз": ["p1", "pl"], "міз": ["p1", "pl"], None: []}.get(aux.group(2), ["p2", "sg"]) + ["progressive"]
+        if lemma in NUM and low[i].endswith(("нші", "ншы")): tags = ["num", "ord"]
         for case in ("acc", "gen", "dat", "loc", "abl", "ins"):
             if lemma and not set(tags) & {"acc", "gen", "dat", "loc", "abl", "ins", "v", "vaux", "cop"}: tags = next((g for g in options_ if case in g and "n" in g), tags)
         if lemma is None and not set(tags) & {"cop"} and "сіз" in low and low[i].endswith(("сіз", "сыз")) and low[i] != "сіз": tags = ["cop", "p2", "frm", "sg"]
@@ -171,7 +173,7 @@ def concepts_of(words, used):
         if "progressive" in g: add("present-continuous"); continue
         if l == "ма": add("question")
         if l == "емес" or "neg" in g: add("negation")
-        if l in ("бар", "жоқ") and not (l == "жоқ" and i == 0): add("bar-zhoq")
+        if l in ("бар", "жоқ") and not (l == "жоқ" and (w.endswith(",") or i == 0)): add("bar-zhoq")
         if l == "жатыр" or (l in ("жату",) and "aor" in g): add("present-continuous")
         if l == "алу" and i and "prc_impf" in set(words[i - 1][2]) | {x for _, gg in readings(words[i - 1][0]) for x in gg}: add("ability")
         if "prc_vol" in g: add("want")
@@ -209,13 +211,12 @@ def concepts_of(words, used):
             if "caus" in G: x.append("kk-a2.have-done")
             if "attr" in G and "loc" in G: x.append("kk-a2.place-adjective")
         x = [y for y in dict.fromkeys(x) if y in PATTERNS]; c[:0] = x
-    if not c and not used: add(P("verb-last") if len(words) > 1 and not any("cop" in g for _, _, g in words) and all(w.endswith((",", ".", "!")) for w, _, _ in words[:-1]) else "copula" if not any(set(g) & {"aor", "ifi", "imp"} for _, _, g in words) else P("verb-last"))
+    if not c and not used: add("copula" if not any(set(g) & {"aor", "ifi", "imp"} for _, _, g in words) else P("verb-last"))
     first = ("accusative", "dative", "present-continuous", "want", "ability", "past", P("must"), P("place-words"))
     return sorted(c, key=lambda x: x not in first)[:4]
 P = lambda n: f"kk-a1.{n}"  # a pattern keeps the id of the level that taught it (copied into later packs)
 HELPERS = ("беру", "көру", "қою", "кету", "алу", "қалу", "жіберу", "болу", "келу")
 PATTERNS = json.load(open(f"{HERE}/levels.json", encoding="utf8")).get(LEVEL, {}).get("patterns", {})
-NUM = "бір екі үш төрт бес алты жеті сегіз тоғыз он жиырма отыз қырық елу алпыс жетпіс сексен тоқсан жүз мың".split()
 
 # ---------- the literal line
 PAST = dict(go="went", come="came", eat="ate", drink="drank", see="saw", buy="bought", read="read", write="wrote", speak="spoke", sleep="slept", give="gave", take="took", sit="sat", stand="stood", do="did", make="made", say="said", know="knew", get="got", swim="swam", sing="sang", leave="left", meet="met", find="found", hear="heard", run="ran", wear="wore", forget="forgot", be="was", teach="taught", feel="felt", send="sent", think="thought", pay="paid", sell="sold", tell="told", ride="rode", begin="began", put="put", live="lived", play="played", study="studied", lie="lay")
@@ -225,19 +226,29 @@ def ing(v): return ING.get(v) or (v[:-1] + "ing" if v.endswith("e") and not v.en
 def past(v): return PAST.get(v) or (v + "d" if v.endswith("e") else v[:-1] + "ied" if re.search(r"[^aeiou]y$", v) else v + "ed")
 SUBJ = {("p1", "sg"): "I", ("p1", "pl"): "we", ("p2", "sg"): "you", ("p2", "pl"): "you"}
 def short(g): return re.split(r"[,;(]", g)[0].strip()
+ENGLISH = {k: v for k, v in (x.split(":") for x in "ұлыбритания:Great Britain,петропавл:Petropavl,шымкент:Shymkent,алматы:Almaty,астана:Astana,лондон:London,тараз:Taraz,алтай:the Altai,өлгий:Ulgii,әсел:Asel,асан:Asan,анна:Anna,сәкен:Saken,арал:Aral,дана:Dana,том:Tom".split(","))}
 LIT = {"ол": "he/she", "мен": "I", "сен": "you", "сіз": "you", "біз": "we"}
 OBJ = {"ол": "him/her", "мен": "me", "біз": "us"}
 OWN = {"ол": "his/her", "мен": "my", "сен": "your", "сіз": "your", "біз": "our"}
 def literal(word, lemma, g, first=False, after="", plural=False):
     g0, g = g, set(g)
     if lemma == "ма": return "(question)"
-    if "progressive" in g: return {"p1sg": "I-am", "p1pl": "we-are", "p2sg": "you-are", "p2pl": "you-are"}.get((next((p for p in ("p1", "p2") if p in g), "") + ("pl" if "pl" in g0 and "p1" in g else "sg")), "is")
+    if "progressive" in g: return {"p1sg": "I-am", "p1pl": "we-are", "p2sg": "you-are", "p2pl": "you-are"}.get((next((p for p in ("p1", "p2") if p in g), "") + ("pl" if "pl" in g0 and "p1" in g else "sg")), "are" if plural else "is")
     chunk = next((x[6:] for x in g0 if x.startswith("chunk:")), None)
     if chunk in INFLECT:
         rest = bare(word)[len(allchunks[chunk]["text"].split()[-1]):]
         pre = next((p for r, p in ((r"^[нд][ыі]ң|^т[ыі]ң", "of "), (r"^[нд]?[дт]?[ае]н$", "from "), (r"^[дт][ае]", "in "), (r"^[ғгқк][ае]", "to ")) if re.match(r, rest)), "")
         return pre + allchunks[chunk]["en"].split(";")[0]
-    if lemma == "жоқ" and not first: return "there isn’t"
+    if lemma == "жоқ" and not word.endswith(",") and not first: return "there isn’t"
+    if lemma == "сатып": return "buying"
+    if not lemma:
+        name = next((n for n in ENGLISH if bare(word).startswith(n)), None)
+        if name:
+            rest = bare(word)[len(name):]
+            if re.match(r"(мын|мін|пын|пін|бын|бін)$", rest): return ENGLISH[name] + " I-am"
+            if re.match(r"(сың|сің|сыз|сіз)$", rest): return ENGLISH[name] + " you-are"
+            pre = next((p for r, p in ((r"^[нд][ыі]ң|^т[ыі]ң", "of "), (r"^[ндт][ае]н", "from "), (r"^[дт][ае]", "in "), (r"^[ғгқк][ае]", "to ")) if re.match(r, rest)), "")
+            return pre + ENGLISH[name] + (" I-am" if re.search(r"м[ыі]н$", rest) else "")
     if lemma == "апа": return next((p for c, p in (("dat", "to "), ("gen", "of ")) if c in g), "") + ("my apa" if "px1sg" in g else "Apa")
     if "ord" in g: return {"бір": "first", "екі": "second", "үш": "third", "төрт": "fourth", "бес": "fifth"}.get(lemma, short(allgloss[lemma]) + "th")
     if lemma == "алу" and after == "impf": return (f"{SUBJ.get((next((p for p in ('p1', 'p2') if p in g), ''), 'pl' if 'pl' in g0 and 'p1' in g else 'sg'), '')} can{'’t' if 'neg' in g else ''}").strip()
@@ -355,6 +366,7 @@ def cases(word, lemma, g):
                 if any(l == lemma and c in t and "cop" not in t and own == {x for x in t if x.startswith("px")} for l, t in readings(stem + e)): out.setdefault(c, stem + e)
         break
     return {c: f for c, f in out.items() if f != low}
+TIME = {"бүгін", "ертең", "кеше", "қазір", "кеш", "түн", "күн", "таңертең", "ерте"}
 def gap_for(words, s, fresh_first, sid):
     """Where the gap goes and its choices: the word the sentence is for, with forms that can't stand there."""
     if "g" in s:
@@ -369,15 +381,20 @@ def gap_for(words, s, fresh_first, sid):
     fresh = [i for i in cand if words[i][1] in fresh_first]
     i = min(fresh or cand, key=lambda j: (uses.get(("gap", words[j][1]), 0), -j)); opts = []
     t, l, g = words[i]; low = [bare(w) for w, _, _ in words]
-    subject = next((x for x in low[:i] if x in ("мен", "сен", "сіз", "біз", "ол", "олар")), None)
+    clause = max([j + 1 for j, (w, _, _) in enumerate(words[:i]) if w.endswith((",", ".", "?", "!", ":"))] or [0])
+    subject = next((x for x in low[clause:i] if x in ("мен", "сен", "сіз", "біз", "ол", "олар")), None)
     if l == "ма": opts = [x for x in ("ма", "ме", "ба", "бе", "па", "пе") if x != bare(t) and x in forms]
     elif fin(g):
         if subject: opts = [f for f, (ll, gg) in forms.items() if f not in low and ll == l and fin(gg) and persnum(gg) != persnum(g) and not (subject in ("ол", "олар") and persnum(gg)[0] == "p3") and not (subject == "сіз" and persnum(gg)[2])]
         opts = opts[:2] + [x for x in spoilt(t, l) if x not in opts]
     else:
-        f = cases(t, l, g); G = set(g); last = i == len(words) - 1; before = words[i + 1] if not last else None
+        f = cases(t, l, g); G = set(g); last = i == len(words) - 1
         now = next((c for c in ("loc", "dat", "abl", "ins", "gen", "acc") if c in G), "nom")
-        order = {"nom": ["acc", "dat"] if last or not (before and fin(before[2])) else ["gen", "dat"], "acc": ["dat", "gen"], "gen": ["acc", "dat"], "dat": ["acc", "gen"]}.get(now, ["acc", "gen"])
+        verb = next((gg for _, ll, gg in words[i + 1:i + 2] if ll and (fin(gg) or set(gg) & {"imp", "opt", "gna_perf", "gna_impf", "prc_impf", "prc_vol"})), None)
+        owned = not last and any(x.startswith("px") for x in words[i + 1][2])
+        # the object without its ending stands right before its verb, and somebody else is the one who does it
+        is_object = now == "nom" and verb and (subject or set(verb) & {"p1", "p2", "imp", "opt", "gna_perf", "gna_impf", "prc_impf", "prc_vol"} or any(not set(gg) & {"loc", "dat", "abl", "ins", "gen", "acc", "adv"} and "n" in gg for _, ll, gg in words[:i]))
+        order = {"nom": ["gen", "dat"] if is_object and l not in TIME else ["acc"] if last or owned else ["acc", "gen"], "acc": ["dat", "gen"], "gen": ["acc", "dat"], "dat": ["gen"], "ins": ["gen", "dat"]}.get(now, ["acc", "gen"])
         opts = [f[c] for c in order if c in f and f[c] not in low]
         if len(opts) < 2: opts += [x for x in spoilt(t, l) if x not in opts]
     uses[("gap", l)] = uses.get(("gap", l), 0) + 1
@@ -448,6 +465,8 @@ for u in units:
                     # a phrase is one chunk of the literal line
                     cid = next((c for c in used if re.findall(r"[\w-]+", allchunks[c]["text"].lower()) == [bare(w) for w, _, _ in words[k:k + len(re.findall(r'[\w-]+', allchunks[c]['text']))]]), None)
                     if cid: lit.append([allchunks[cid]["en"].split(";")[0].split(" (")[0]]); k += len(re.findall(r"[\w-]+", allchunks[cid]["text"]))
+                    elif next((x[6:] for x in words[k][2] if x.startswith("chunk:")), None) in INFLECT:
+                        n_ = len(re.findall(r"[\w-]+", allchunks[words[k][2][0][6:]]["text"])); lit.append([literal(*words[k + n_ - 1])]); k += n_
                     else:
                         nl = words[k + 1][1] if k + 1 < len(words) else None; pg = words[k - 1][2] if k else []
                         lit.append([literal(*words[k], first=k == 0, after="can" if nl == "алу" else "impf" if set(pg) & {"gna_impf", "prc_impf"} else "", plural="pl" in (words[0][2] if words else []) and "n" in words[0][2])]); k += 1
@@ -476,7 +495,7 @@ meta = json.load(open(f"{HERE}/levels.json", encoding="utf8"))[LEVEL]
 pack = dict(format="lexicommons-pack", version=2, id=f"kk-{LEVEL}", name=meta["name"], about=meta["about"], language="kk", topics=meta["topics"], words=glossary, chunks=chunks, patterns=meta["patterns"], items=items, lessons=lessons, units=[dict(id=u["id"], title=u["title"]) for u in units], stories=stories, tasks=tasks)
 pack = {k: pack[k] for k in ("format", "version", "id", "name", "about", "language")} | {"from": "en"} | {k: v for k, v in pack.items() if k not in ("format", "version", "id", "name", "about", "language")}
 json.dump(pack, open(f"{ROOT}/packs/kk-{LEVEL}.json", "w", encoding="utf8"), ensure_ascii=False, indent=1)
-json.dump({u["id"]: dict(story=u["stories"][0]["id"], task=u["tasks"][0]["id"]) for u in units}, open(f"{HERE}/stops-{LEVEL}.json", "w", encoding="utf8"), ensure_ascii=False, indent=0)
+json.dump({u["id"]: dict(story=u["stories"][0]["id"], tasks=[t["id"] for t in u["tasks"]]) for u in units}, open(f"{HERE}/stops-{LEVEL}.json", "w", encoding="utf8"), ensure_ascii=False, indent=0)
 L = {x["letter"]: x for x in json.load(open(f"{HERE}/letters.json", encoding="utf8"))}
 if script: json.dump(dict(about="Which letters each lesson teaches, before its words: no pack field holds them yet (progress.md, Format gaps). latin: the 2021 alphabet.", lessons=[dict(lesson=x["lesson"], letters=[L[c] for c in x["letters"]]) for x in script]), open(f"{ROOT}/extras/script-{LEVEL}.json", "w", encoding="utf8"), ensure_ascii=False, indent=1)
 json.dump(dict(about="Bayan-Ulgii forms: shown as a note and accepted as an answer, never taught (strategy, Content). source: where the form is documented, or \"to check\" with the ABH team.", variants=ulgii), open(f"{ROOT}/extras/ulgii-{LEVEL}.json", "w", encoding="utf8"), ensure_ascii=False, indent=1)

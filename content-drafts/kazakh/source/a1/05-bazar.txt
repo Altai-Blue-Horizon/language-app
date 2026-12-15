@@ -17,7 +17,7 @@ s Сексен екі, сексен бес. | Eighty-two, eighty-five.
 s Қанша нан керек? | How much bread do we need? | g=Қанша: Ішемін; Тұрасың
 s Бұл қанша тұрады? | How much is this? | w=Бұл қанша тұрамын?; Бұл қайда қанша тұр ма?
 s Алма қанша тұрады? | How much are the apples?
-s Жүз теңге. | A hundred tenge.
+s Жүз теңге. | A hundred tenge. | g=теңге: теңгені; теңгенің
 s Алма жүз теңге тұрады. | The apples cost a hundred tenge. | l=apple/hundred/tenge/costs
 s Қарбыз бес жүз теңге. | The watermelon is five hundred tenge.
 s Бұл арзан. | This is cheap.
@@ -37,7 +37,7 @@ s Жетпіс тоғыз, тоқсан тоғыз. | Seventy-nine, ninety-nine.
 w дүкен | shop | shop
 w сатып | (part of сатып алу) | Сатып алу is to buy, literally selling-take; сату alone is the opposite, to sell. In speech алу alone is often enough.
 w сату | to sell | to sell. Апа сүт сатады: Apa sells milk.
-w кило | kilo | kilo: екі кило алма, two kilos of apples
+w кило | kilo | kilo: екі кило алма, two kilos of apples. You also see келі, the Kazakh form.
 w литр | litre | litre
 w ақша | money | money
 w карта | card; map | bank card; also map
@@ -48,8 +48,8 @@ s Дүкен қайда? | Where’s the shop?
 s Дүкен ашық па? | Is the shop open? | w=Дүкен ашық ба?; Дүкен ашық пе?
 s Дүкен қазір жабық. | The shop is closed now.
 s Базар ашық, дүкен жабық. | The market is open, the shop is closed.
-s Мен сүт сатып аламын. | I’m going to buy milk. | w=Мен сүт сатып аласың.; Мен сүт алып сатып.
-s Біз базарда ет сатып аламыз. | We buy meat at the market. | w=Біз базарда ет сатып аламын.; Біз базарте ет сатып аламыз.
+s Мен сүт сатып аламын. | I’m going to buy milk. | w=Мен сүт сатып аласың.; Мен сүт алып сатып. | l=I/milk/buying/I take
+s Біз базарда ет сатып аламыз. | We buy meat at the market. | w=Біз базарда ет сатып аламын.; Біз базарте ет сатып аламыз. | l=we/at market/meat/buying/we take
 s Апа базарда сүт сатады. | Apa sells milk at the market.
 s Сіз не сатасыз? | What do you sell? (polite) | w=Сіз не сатасың?; Сіз не сатесіз?
 s Екі кило алма беріңізші. | Two kilos of apples, please. (polite)
@@ -58,13 +58,13 @@ s Бір литр сүт, өтінемін. | A litre of milk, please.
 s Маған екі литр су керек. | I need two litres of water.
 s Менде ақша аз. | I haven’t got much money. | w=Мен ақша аз.; Менде ақша азмын.
 s Менде карта бар, ақша жоқ. | I’ve got a card, I’ve got no cash.
-s Чек керек пе? | Do you need the receipt? | w=Чек керек ме?; Чек керек бе?
-s Чек беріңізші. | The receipt, please. (polite)
-s Карта керек пе? Жоқ, рақмет. | Do you need a card? No, thank you.
+s Чек керек пе? | Do you need the receipt? | w=Чек керек ме?; Чек керек бе? | g=Чек: Чекті; Чектің
+s Чек беріңізші. | The receipt, please. (polite) | g=Чек: Чекке; Чектің
+s Карта керек пе? Жоқ, рақмет. | Do you need a card? No, thank you. | g=Карта: Картаны; Картаның | l=card/need/(question)/no/thank you
 s Апам сүт, май, ірімшік сатады. | My grandmother sells milk, butter and cheese. | l=my grandmother/milk/butter/cheese/sells
-s Сүттің литрі төрт жүз теңге. | Milk is four hundred tenge a litre. | l=of milk/its litre/four/hundred/tenge
+s Сүттің литрі төрт жүз теңге. | Milk is four hundred tenge a litre. | l=of milk/its litre/four/hundred/tenge | g=литрі: литрін; литрім
 == myna | Мынаны аламын | things | -
-c accusative | When you mean a particular thing, the object takes -ны, -ні, -ды, -ді, -ты, -ті: Алманы аламын, I’ll take the apple. Without the ending it is any: Алма аламын, I’ll have an apple.
+c accusative | When you mean a particular thing, the object takes -ны, -ні after a vowel, -ты, -ті after a hard sound, -ды, -ді after the rest: Алманы аламын, I’ll take the apple. Without the ending it is any: Алма аламын, I’ll have an apple.
 w мына | this (here) | this one here, right beside you; stronger than бұл when you point
 w анау | that (over there) | that one over there
 w қандай | what kind of | what kind of, what … like: Қандай алма?
@@ -100,14 +100,14 @@ w ауыр | heavy | heavy; also hard, of a situation
 w жеңіл | light; easy | light, not heavy; also easy
 w біреу | one of them; someone | one (of them): Біреуі қанша? Also someone.
 w тек | only | only
-s Бәрі қанша тұрады? | How much is it all together?
-s Бәрі екі мың теңге. | That’s two thousand tenge all together.
+s Бәрі қанша тұрады? | How much is it all together? | l=all of it/how much/costs
+s Бәрі екі мың теңге. | That’s two thousand tenge all together. | l=all of it/two/thousand/tenge
 s Қымбат емес пе? | Isn’t that expensive? | w=Қымбат емес бе?; Емес қымбат па?
 s Қымбат емес, өте арзан! | It’s not expensive, it’s very cheap!
 s Жарайды, аламын. | All right, I’ll take it. | w=Жарайды, аласың.; Жарайды, алемін.
 s Жарайды, екі кило беріңізші. | All right, two kilos, please. (polite)
-s Біреуі қанша тұрады? | How much is one of them? | w=Біреуі қанша тұрасыз?; Біреуы қанша тұрады?
-s Біреуі жүз теңге. | They’re a hundred tenge each.
+s Біреуі қанша тұрады? | How much is one of them? | w=Біреуі қанша тұрасыз?; Біреуы қанша тұрады? | l=one of them/how much/costs
+s Біреуі жүз теңге. | They’re a hundred tenge each. | g=Біреуі: Біреуін; Біреуді | l=one of them/hundred/tenge
 s Менде тек мың теңге бар. | I’ve only got a thousand tenge. | w=Мен тек мың теңге бар.; Менде тек мың теңге бармын.
 s Тек бір алма керек. | I only need one apple.
 s Сөмкеңіз ауыр ма? | Is your bag heavy? (polite) | w=Сөмкеңіз ауыр ме?; Сөмкең ауыр ба?
@@ -118,7 +118,7 @@ s Маған көмектесесің бе? | Will you help me? | w=Мен кө�
 s Бұл сөмке қанша тұрады? | How much is this bag?
 s Жеңіл сөмке жақсы. | A light bag is a good thing.
 s Жеңіл сөмке бар ма? Біреуі бар. | Is there a light bag? There is one.
-s Жарайды, бәрі сізге! | All right, it’s all for you! (polite)
+s Жарайды, бәрі сізге! | All right, it’s all for you! (polite) | l=all right/all of it/to you
 story bazarda | Қарбыз
 l Анна | Сәлеметсіз бе, апа! Мына қарбыз қанша тұрады? | Hello, apa! How much is this watermelon here?
 l Айша апа | Сәлем, қызым! Бұл қарбыз бес жүз теңге. | Hello, my girl! This watermelon is five hundred tenge.
@@ -136,7 +136,7 @@ l Асан | Анна... Қарбыз өте ауыр! | Anna... The watermelon 
 q Which watermelon do they buy? | the big one; the small one; none
 q How much does it cost? | eight hundred tenge; five hundred tenge; a thousand tenge
 q What does Apa give Anna for nothing? | an apple; a watermelon; a bag
-task bazar-satyp-alu | You’re at the market. Ask how much the apples are, say that’s a lot, then buy two kilos politely and ask what it all costs.
+task bazar-satyp-alu | You’re at the market. Ask how much the apples are, say that’s expensive, then buy two kilos politely and ask what it all costs.
 a ask the price | қанша тұрады
 a say it’s expensive | қымбат
 a ask for two kilos | екі кило

@@ -26,7 +26,7 @@ s Саябақта кездесеміз бе? | Shall we meet in the park? | w=�
 s Қонақүй қымбат емес. | The hotel isn’t expensive.
 s Жаңа қонақүй қайда? | Where’s the new hotel?
 s Мейрамханада тамақ дәмді, бірақ қымбат. | The food at the restaurant is good, but expensive.
-s Бұл — жақсы мейрамхана. | This is a good restaurant.
+s Бұл — жақсы мейрамхана. | This is a good restaurant. | g=мейрамхана: мейрамхананы; мейрамхананың
 == qalai-baramyn | Қалай барамын? | travel | -
 p keshiriniz | кешіріңіз | excuse me, sorry | Polite, for stopping someone and for saying sorry. To a friend: кешір.
 w қалай | how | how
@@ -82,8 +82,8 @@ s Менің көлігім жоқ, жаяу барамын. | I don’t have a 
 s Базар жақын, жаяу барамыз. | The market is near, we’ll go on foot.
 s Аялдама қайда? | Where’s the bus stop?
 s Аялдама дүкенге жақын. | The stop is near the shop.
-s Бір билет беріңізші. | One ticket, please. (polite)
-s Пойыз билетін сатып аламын. | I’ll buy the train ticket. | w=Пойыз билетін сатып аласың.; Пойыз билетты сатып аламын.
+s Бір билет беріңізші. | One ticket, please. (polite) | g=билет: билеттің; билетке
+s Пойыз билетін сатып аламын. | I’ll buy the train ticket. | w=Пойыз билетін сатып аласың.; Пойыз билетты сатып аламын. | g=билетін: билеті; билетіне | l=train/its ticket/buying/I take
 s Мына жаққа отырыңыз. | Sit on this side, please. (polite) | w=Мына жақты отырыңыз.; Мына жаққа отырыңіз.
 s Вокзалда автобусқа отырамыз. | We get on the bus at the station. | w=Вокзалда автобусте отырамыз.; Вокзалға автобус отырамыз.
 s Бұл автобус саябаққа бара ма? | Does this bus go to the park? | w=Бұл автобус саябаққа бара ме?; Бұл автобус саябақта барасың ба?
@@ -128,7 +128,7 @@ l Анна | Оң жақта ма, сол жақта ма? | On the right or on 
 l Аға | Көше оң жақта, мұражай сол жақта. | The street is on the right, the museum is on the left.
 l Анна | Рақмет, аға. Мұражай қашан ашық? | Thank you, sir. When is the museum open?
 l Аға | Бүгін дүйсенбі ме? Дүйсенбіде мұражай жабық! | Is it Monday today? The museum is closed on Monday!
-l Анна | Жабық па? Жақсы, кітапхана бар ма? | Closed? All right, is there a library?
+l Анна | Жабық па? Жарайды, кітапхана бар ма? | Closed? All right, is there a library?
 l Аға | Иә, мен де кітапханаға барамын. Мен кітапханада жұмыс істеймін! | Yes, I’m going to the library too. I work at the library!
 l Анна | Өте жақсы! Астана туралы кітап бар ма? | Great! Is there a book about Astana?
 l Аға | Бар, көп! Ағылшынша да, қазақша да бар. | There is, lots! In English and in Kazakh too.

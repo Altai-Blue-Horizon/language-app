@@ -16,11 +16,11 @@ s Біздің пәтер үлкен емес. | Our flat isn’t big.
 s Пәтерде үш бөлме бар. | There are three rooms in the flat. | w=Пәтерде үш бөлмелер бар.; Пәтерда үш бөлме бар.
 s Бөлмелер кең, тыныш. | The rooms are spacious and quiet. | w=Бөлмелар кең, тыныш.; Бөлмедер кең, тыныш.
 s Бұл — асүй, бұл — жатын бөлме. | This is the kitchen, this is the bedroom.
-s Асүй кішкентай, бірақ жақсы. | The kitchen is small, but nice.
+s Асүй кішкентай, бірақ жақсы. | The kitchen is small, but nice. | g=Асүй: Асүйді; Асүйдің
 s Жатын бөлмеде екі терезе бар. | There are two windows in the bedroom.
 s Қонақтар қонақ бөлмеде отырады. | The guests sit in the living room. | w=Қонақтер қонақ бөлмеде отырады.; Қонақлар қонақ бөлмеде отырады.
 s Бүгін бізге қонақтар келеді. | Guests are coming to our place today. | w=Бүгін біз қонақтар келеді.; Бүгін бізге қонақдар келеді.
-s Біз үшінші қабатта тұрамыз. | We live on the third floor. | w=Біз үшінші қабатда тұрамыз.; Біз үш қабатта тұрамын.
+s Біз үшінші қабатта тұрамыз. | We live on the third floor. | w=Біз үшінші қабатда тұрамыз.; Біз үш қабатта тұрамын. | l=we/third/at floor/we live
 s Бесінші қабат тыныш. | The fifth floor is quiet.
 s Есік ашық, кіріңіз! | The door is open, come in! (polite)
 s Есік қайда? Оң жақта. | Where’s the door? On the right.
@@ -46,17 +46,17 @@ s Асүйде үстел, төрт орындық бар. | In the kitchen ther
 s Орындыққа отырыңыз. | Sit on the chair, please. (polite) | w=Орындықты отырыңыз.; Орындықға отырыңыз.
 s Менің төсегім жаңа. | My bed is new. | w=Менің төсекім жаңа.; Менің төсек жаңамын.
 s Төсекте екі көрпе бар. | There are two quilts on the bed.
-s Түнде суық, көрпе керек. | It’s cold at night, I need a quilt.
+s Түнде суық, көрпе керек. | It’s cold at night, I need a quilt. | g=көрпе: көрпені; көрпенің
 s Кітаптар шкафта. | The books are in the cupboard. | w=Кітаптер шкафта.; Кітаптар шкафда.
-s Шкаф өте ауыр. | The wardrobe is very heavy.
+s Шкаф өте ауыр. | The wardrobe is very heavy. | g=Шкаф: Шкафты; Шкафтың
 s Әжем диванда отырады. | My grandmother sits on the sofa.
 s Қонақ бөлмеде диван, кілем, теледидар бар. | In the living room there’s a sofa, a carpet and a television.
 s Бұл — әжемнің ескі кілемі. | This is my grandmother’s old carpet. | w=Бұл әжем ескі кілемі.; Бұл әжемдің ескі кілемі.
 s Біз кешке теледидар көреміз. | We watch television in the evening.
 s Үстелде шам бар. | There’s a lamp on the table.
-s Шам керек пе? | Do you need a lamp?
+s Шам керек пе? | Do you need a lamp? | g=Шам: Шамды; Шамның
 s Жиһаз дүкені қайда? | Where’s the furniture shop? | w=Жиһаз дүкен қайдамын?; Жиһаз дүкены қайда?
-s Үстел бар, орындық жоқ. | There’s a table, there are no chairs.
+s Үстел бар, орындық жоқ. | There’s a table, there are no chairs. | g=Үстел: Үстелді; Үстелдің
 == ustinde | Үстелдің үстінде | home | -
 c kk-a1.place-words | On, under and beside are nouns with an owner: үстелдің үстінде, at the top of the table, on it. Change only the word: астында under, жанында beside, ішінде inside.
 w үст | top (of) | its top: үстінде on, үстелдің үстінде on the table
@@ -114,7 +114,7 @@ s Мен пәтер жалға аламын. | I’m going to rent a flat. | w=�
 s Бұл пәтер бір айға қанша тұрады? | How much is this flat for a month?
 s Бір айда отыз күн бар. | There are thirty days in a month.
 s Бұл пәтерді жалға бересіз бе? | Do you rent this flat out? (polite) | w=Бұл пәтерді жалға бересіз ба?; Бұл пәтерті жалға бересіз бе?
-s Қонаққа — төр, балаға — кәмпит. | The place of honour for the guest, sweets for the child.
+s Қонаққа — төр, балаға — кәмпит. | The place of honour for the guest, sweets for the child. | g=төр: төрді; төрдің
 story zhana-pater | Жаңа пәтер
 l Гүлнар | Есік ашық, кіріңіз! Бұл — пәтер. | The door is open, come in! This is the flat. (polite)
 l Анна | Сәлеметсіз бе! Неше бөлме бар? | Hello! How many rooms are there?
@@ -132,9 +132,9 @@ q Where is the kitchen? | on the right; beside the balcony; on the left
 q What can you see from the balcony? | the mountain; the market; the station
 q What is under the sofa? | a cat; the key; a pair of shoes
 task ui-sipattau | Describe your home to a Kazakh friend. Say how many rooms there are, say what one of them is like, and say where one thing is.
-a say how many rooms | бөлме бар
+a say how many rooms | бір бөлме; екі бөлме; үш бөлме; төрт бөлме; бес бөлме; бөлме бар; бөлмем бар
 a say what it is like | кең; кішкентай; үлкен; жылы; таза; тыныш; әдемі; жаңа; ескі
-a say where something is | үстінде; астында; жанында; ішінде; алдында; артында; арасында; бөлмеде; асүйде; оң жақта; сол жақта
+a say where something is | үстінде; астында; жанында; ішінде; алдында; артында; арасында; бөлмеде; асүйде; жақта; үстелде; шкафта
 m Менің пәтерімде үш бөлме бар. Асүй кең, таза. Теледидар шкафтың жанында.
 u жалға беру | майлау | To rent out, in Bayan-Ulgii; in the standard майлау means to grease. | Bulletin of Karaganda University, Philology 3(115)/2024
 u шкаф | чүге | Mongolian шүүгээ. | Turkic Studies Journal (ENU), borrowed words in the oral speech of Mongolian Kazakhs

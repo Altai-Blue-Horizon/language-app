@@ -57,15 +57,15 @@ s Концерт билеті қымбат. | The concert ticket is expensive.
 s Бұл актёр маған ұнайды. | I like this actor.
 s Актёр өте мықты. | The actor is brilliant.
 s Үлкен экран, қызықты фильм. | A big screen, an interesting film.
-s Экранға қараңыз!{қарау} | Look at the screen! (polite) | w=Экранда қарасыз!; Экранге қараңыз!
+s Экранға қараңыз!{қарау} | Look at the screen! (polite) | w=Экранда қарасыз!; Экранге қараңыз! | g=Экранға: Экранге; Экранның
 s Футбол — менің сүйікті ойыным. | Football is my favourite game. | w=Футбол менің сүйікті ойының.; Футбол менің сүйікті ойинім.
 s Балалар қандай ойын ойнап жатыр? | What game are the children playing?
 s Бұл суретші Алматыда тұрады. | This artist lives in Almaty.
 s Мен сурет саламын. | I draw pictures. | w=Мен сурет саласың.; Мен сурет салемін.
 s Қарындасым сурет салып жатыр. | My younger sister is drawing. | w=Қарындасым сурет салып жатырмын.; Қарындасым сурет салу жатыр.
-s Мына суретке қараңыз.{қарау} | Look at this picture here. (polite)
+s Мына суретке қараңыз.{қарау} | Look at this picture here. (polite) | g=суретке: суретқа; суреттің
 s Суретші таудың суретін салады. | The artist paints a picture of the mountain. | w=Суретші таудың сурет салады.; Суретші таунің суретін салады.
-s Актёрлер{актёр} экранда өте әдемі. | The actors are very beautiful on the screen. | w=Актёрлар экранда өте әдемі.; Актёрлер экранде өте әдемі.
+s Актёрлер{актёр} экранда өте әдемі. | The actors are very beautiful on the screen. | w=Актёрлар экранда өте әдемі.; Актёрлер экранде өте әдемі. | l=actors/at screen/very/beautiful
 s Концертке екі билет беріңізші. | Two tickets for the concert, please. (polite) | w=Концертте екі билет беріңізші.; Концертке екі билеттер беріңізші.
 == kelgisi | Барғың келе ме? | free | -
 c want | I want to is the verb plus -ғым, -гім, -қым, -кім and келеді: барғым келеді, I want to go (literally my-going comes). Your wish is барғың, his or hers барғысы.
@@ -82,7 +82,7 @@ s Бұл фильм тамаша! | This film is wonderful!
 s Тамаша ойын! | A wonderful match!
 s Менің барғым келеді. | I want to go. | w=Мен барғым келемін.; Менің барғың келеді.
 s Менің шай ішкім келеді. | I want to drink tea. | w=Менің шай ішгім келеді.; Мен шай ішкім келемін.
-s Киноға барғың келе ме? | Do you want to go to the cinema? | w=Киноға барғым келе ме?; Киноға барғың келеді ме?
+s Киноға барғың келе ме? | Do you want to go to the cinema? | w=Киноға барғым келе ме?; Кинода барғың келе ме?
 s Қазақша сөйлегім келеді. | I want to speak Kazakh. | w=Қазақша сөйлеғым келеді.; Қазақша сөйлегім келемін.
 s Бізге келгіңіз келе ме? | Would you like to come to our place? (polite) | w=Бізге келгің келесіз бе?; Біз келгіңіз келе ме?
 s Жоқ, менің ұйықтағым келеді. | No, I want to sleep. | w=Жоқ, менің ұйықтағың келеді.; Жоқ, мен ұйықтағым келемін.
@@ -156,8 +156,8 @@ q What is the film about? | Kazakh wrestling; football; cooking pilaf
 q What does Asan want to do first? | eat; sleep; play football
 task bos-uaqyt-shaqyru | Invite a friend to do something at the weekend. Say what you like doing, ask if he or she wants to come, and say when.
 a say what you like or do | ұнайды; ойнаймын; қызығамын; серуендеймін
-a ask if he or she wants to come | келе ме; қосыласың ба; барғың; келесің бе
+a ask if he or she wants to come | келе ме; келеді ме; қосыласың ба; барғың; келесің бе
 a say when | сенбіде; жексенбіде; ертең; кешке; сағат
 m Маған кино ұнайды. Сенбіде киноға барғың келе ме? Фильм сағат жетіде басталады.
 f Мен барғым келемін. | Менің барғым келеді. | The wish comes: келеді never changes; the ending -ғым shows whose wish it is.
-f Киноға барғың келеді ме? | Киноға барғың келе ме? | Before ма, ме the -ді of he, she, it drops: келе ме, бара ма.
+f Сен музыканы қызығасың ба? | Сен музыкаға қызығасың ба? | The thing you are interested in takes -ға, -ге.

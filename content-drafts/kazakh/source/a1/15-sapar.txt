@@ -11,7 +11,7 @@ w ауыл | village | village, aul: once a group of yurts that moved together
 w ұнату | to like | to like; the thing liked is the object: Мен қаланы ұнаттым, I liked the city
 w машина | car | car; everyday word beside көлік
 w қону | to stay the night | to stay the night; of a bird, to land
-s Кеше біз Өлгийге келдік. | Yesterday we came to Ulgii. | w=Кеше біз Өлгийге келеміз.; Кеше біз Өлгийге келдім.
+s Кеше біз Өлгийге келдік. | Yesterday we came to Ulgii. | w=Кеше біз Өлгийге келеміз.; Кеше біз Өлгийге келдім. | l=yesterday/we/to Ulgii/we came
 s Мен кеше базарға бардым. | Yesterday I went to the market. | w=Мен кеше базарға барамын.; Мен кеше базарға бардық.
 s Сен кеше не істедің? | What did you do yesterday? | w=Сен кеше не істедім?; Сен кеше не істейсің ба?
 s Сіз қайда бардыңыз? | Where did you go? (polite) | w=Сіз қайда бардың?; Сіз қайда бардык?
@@ -26,8 +26,8 @@ s Сапар саған ұнады ма? | Did you like the journey? | w=Сап�
 s Мен бұл жолды ұнаттым. | I liked this road. | w=Мен бұл жолды ұнаттың.; Мен бұл жолны ұнаттым.
 s Біз машинамен бардық. | We went by car. | w=Біз машинабен бардық.; Біз машинамен бардым.
 s Машина ескі, бірақ мықты. | The car is old but strong.
-s Киіз үйде қондық. | We stayed the night in a yurt. | w=Киіз үйге қондым біз.; Киіз үйде қонамын біз кеше.
-s Біз бүгін түнде қонақүйде қонамыз. | Tonight we’ll stay at a hotel. | w=Біз бүгін түнде қонақүйде қонамын.; Біз бүгін түнде қонақүйге қонамыз ба.
+s Киіз үйде қондық. | We stayed the night in a yurt. | w=Киіз үйде қондік.; Киіз үйде қонтық.
+s Біз бүгін түнде қонақүйде қонамыз. | Tonight we’ll stay at a hotel. | w=Біз бүгін түнде қонақүйде қонамын.; Біз бүгін түнде қонақүйде қонемыз.
 s Кеше мен жұмысқа бармадым. | Yesterday I didn’t go to work. | w=Кеше мен жұмысқа барды жоқ.; Кеше мен жұмысқа бармаймын.
 s Бұрын бұл жолда машина аз болды. | Before, there were few cars on this road.
 s Өткен айда біз көлдің жанында қондық. | Last month we stayed the night beside the lake. | w=Өткен айда біз көлдің жанында қонамыз.; Өткен айда біз көлдің жанында қондым.
@@ -40,7 +40,7 @@ w туу | to be born | to be born: туған күн, birthday (literally born 
 w анкета | form | form, questionnaire
 w толтыру | to fill in | to fill in: анкетаны толтырыңыз
 w төлеу | to pay | to pay
-w азамат | citizen | citizen; also a fine young person
+w азамат | citizen | citizen: Ұлыбритания азаматы, a British citizen; also a fine young person
 w ел | country; people | country, also the people of it
 w виза | visa | visa
 s Аты-жөніңіз{аты-жөні} кім? | What’s your full name? (polite) | w=Аты-жөніңыз кім?; Аты-жөнің кімсіз?
@@ -53,20 +53,21 @@ s Анкетаны{анкета} дұрыс толтырдың ба? | Did you f
 s Аты-жөніңізді{аты-жөні} жазыңыз.{жазу} | Write your full name, please. (polite) | w=Аты-жөніңізны жазыңыз.; Аты-жөніңізді жазсыз.
 s Аты-жөні, мекенжайы, телефон нөмірі. | Full name, address, telephone number. | w=Аты-жөны, мекенжайы, телефон нөмірі.; Аты-жөні, мекенжайі, телефон нөмірі.
 s Мекенжайыңыз қандай? | What’s your address? (polite) | w=Мекенжайың қандайсыз?; Мекенжайіңіз қандай?
-s Туған{туу} күніңіз қашан? | When is your birthday? (polite) | w=Туған күніңыз қашан?; Туған күніңіз кім?
-s Менің туған{туу} күнім мамырда. | My birthday is in May. | w=Мен туған күнім мамырда.; Менің туған күнім мамырде.
-s Туған{туу} күніңізді жазыңыз.{жазу} | Write your date of birth, please. (polite) | w=Туған күніңізны жазыңыз.; Туған күніңізді жазасың.
+s Туған{туу} күніңіз қашан? | When is your birthday? (polite) | w=Туған күніңыз қашан?; Туған күніңіз кім? | l=born/your day/when
+s Менің туған{туу} күнім мамырда. | My birthday is in May. | w=Мен туған күнім мамырда.; Менің туған күнім мамырде. | l=my/born/my day/in May
+s Менің туған{туу} күнім бесінші мамырда. | My birthday is on the fifth of May. | w=Менің туған күнім бес мамырда.; Менің туған күнім бесінші мамырде. | l=my/born/my day/fifth/in May
+s Туған{туу} күніңізді жазыңыз.{жазу} | Write your date of birth, please. (polite) | w=Туған күніңізны жазыңыз.; Туған күніңізді жазасың. | l=born/your day/write
 s Қай елден келдіңіз? | What country did you come from? (polite) | w=Қай елге келдің сіз?; Қай елдан келдіңіз?
 s Менің елім алыс. | My country is far away.
-s Мен Ұлыбритания азаматымын.{азамат} | I’m a British citizen. | w=Мен Ұлыбритания азаматысың.; Мен Ұлыбритания азаматыбын.
+s Мен Ұлыбритания азаматымын.{азамат} | I’m a British citizen. | w=Мен Ұлыбритания азаматысың.; Мен Ұлыбритания азаматыбын. | l=I/of Great Britain/citizen I-am
 s Бұл елдің азаматтары{азамат} мейірімді. | The citizens of this country are kind. | w=Бұл ел азаматтары мейірімдімін.; Бұл елдің азаматлары мейірімді.
 s Виза керек пе? | Do you need a visa?
 s Визам бар. | I have a visa.
-s Қалай төлейсіз: картамен бе? | How will you pay: by card? (polite) | w=Қалай төлейсің сіз: картамен ба?; Қалай төлейсіз: картапен бе?
+s Қалай төлейсіз: картамен бе? | How will you pay: by card? (polite) | w=Қалай төлейсіз: картамен ба?; Қалай төлейсіз: картапен бе?
 s Мен ақшамен төледім. | I paid in cash. | w=Мен ақшапен төледім.; Мен ақшамен төледің.
 s Анкета{анкета} ағылшынша ма? | Is the form in English? | w=Анкета ағылшынша ба?; Анкета ағылшынша ме?
 s Сіз визаға қанша төледіңіз? | How much did you pay for the visa? (polite) | w=Сіз визада қанша төледіңіз?; Сіз визаға қанша төледің?
-s Мекенжайымды қазақша жаза аламын. | I can write my address in Kazakh. | w=Мекенжайымды қазақша жазу аламын.; Мекенжайымны қазақша жаза аламын.
+s Мекенжайымды қазақша жаза аламын. | I can write my address in Kazakh. | w=Мекенжайымды қазақша жазу аламын.; Мекенжайымны қазақша жаза аламын. | g=жаза: жазу; жазып
 == el-men-halyq | Ел мен халық | places | -
 p qazaqstan | Қазақстан | Kazakhstan | Names of countries have a capital letter and take endings like any noun: Қазақстанда, in Kazakhstan.
 p mongoliia | Моңғолия | Mongolia | In Mongolia: Моңғолияда
@@ -113,15 +114,15 @@ w көрші | neighbour | neighbour
 w туыс | relative | relative
 w тілек | wish | wish
 w бауырсақ | fried dough | small golden pieces of fried dough, piled on every festive table
-s Наурыз құтты болсын! | Happy Nauryz! | w=Наурыз кутты болсын!; Наурыз құтты болсин!
-s Туған{туу} күнің құтты болсын! | Happy birthday! | w=Туған күнің құтты болсин!; Туған күнің кұтты болсын!
-s Наурыз — көктем мерекесі. | Nauryz is a spring festival. | w=Наурыз көктем мерекесы.; Наурыз көктем мерекемін.
+s Наурыз құтты болсын! | Happy Nauryz! | w=Наурыз кутты болсын!; Наурыз құтты болсин! | l=Nauryz/may it be blessed
+s Туған{туу} күнің құтты болсын! | Happy birthday! | w=Туған күнің құтты болсин!; Туған күнің кұтты болсын! | l=born/your day/may it be blessed
+s Наурыз — көктем мерекесі. | Nauryz is a spring festival. | w=Наурыз көктем мерекесы.; Наурыз көктем мерекемін. | l=Nauryz/spring/its holiday
 s Мерекеде көршілер бірге шай ішеді. | At the festival neighbours drink tea together. | w=Мерекеда көршілер бірге шай ішеді.; Мерекеде көршілар бірге шай ішеді.
-s Біз Наурызды далада тойладық. | We celebrated Nauryz outdoors. | w=Біз Наурызны далада тойладық.; Біз Наурызды далада тойладым.
-s Сен туған{туу} күніңді қалай тойладың? | How did you celebrate your birthday? | w=Сен туған күніңді қалай тойладым?; Сен туған күніңні қалай тойладың?
+s Біз Наурызды далада тойладық. | We celebrated Nauryz outdoors. | w=Біз Наурызны далада тойладық.; Біз Наурызды далада тойладым. | l=we/Nauryz/outdoors/we celebrated
+s Сен туған{туу} күніңді қалай тойладың? | How did you celebrate your birthday? | w=Сен туған күніңді қалай тойладым?; Сен туған күніңні қалай тойладың? | l=you/born/your day/how/you celebrated
 s Сенбіде үлкен той болады. | On Saturday there will be a big feast.
 s Тойға туыстар келді. | The relatives came to the feast. | w=Тойда туыстар келдім.; Тойға туыслар келді.
-s Туыстарым Өлгийде тұрады. | My relatives live in Ulgii.
+s Туыстарым Өлгийде тұрады. | My relatives live in Ulgii. | l=my relatives/in Ulgii/they live
 s Көршіміз бауырсақ пісірді. | Our neighbour made bauyrsaq. | w=Көршіміз бауырсақ пісірдім.; Көршіміз бауырсақ пісірды. | l=our neighbour/fried dough/cooked
 s Бауырсақ өте дәмді болды! | The bauyrsaq was delicious!
 s Мен бүркітшіні{бүркітші} көрдім. | I saw the eagle hunter. | w=Мен бүркітшіні көрдік.; Мен бүркітшіді көрдім.
@@ -136,7 +137,7 @@ s Менің бір тілегім бар. | I have one wish. | w=Менің б�
 s Көршіме бауырсақ бердім. | I gave my neighbour some bauyrsaq. | w=Көршімге бауырсақ бердім.; Көршіме бауырсақ бердің мен.
 s Менің тілегім — жақсы денсаулық. | My wish is good health.
 s Туыстар мерекеде ұлттық ойын ойнайды. | The relatives play a national game at the festival.
-s Наурызды тойлау — әдемі дәстүр. | Celebrating Nauryz is a beautiful tradition.
+s Наурызды тойлау — әдемі дәстүр. | Celebrating Nauryz is a beautiful tradition. | l=Nauryz/to celebrate/beautiful/tradition
 == ashyq-hat | Ашық хат | talk | -
 p ashyq-hat | ашық хат | postcard | Literally open letter
 w сағыну | to miss (someone) | to miss: Сені сағындым, I miss you; Kazakh says it in the past
@@ -149,7 +150,7 @@ w арман | dream | dream, what you long for
 w ойлау | to think | to think
 w ой | thought | thought
 s Мен саған ашық хат жазып жатырмын. | I’m writing you a postcard. | w=Мен сені ашық хат жазып жатырмын.; Мен саған ашық хат жазу жатырмын.
-s Мен ашық хатты анама жібердім. | I sent the postcard to my mother. | w=Мен ашық хатты анамға жібердім.; Мен ашық хатты анама жібердің.
+s Мен ашық хатты анама жібердім. | I sent the postcard to my mother. | w=Мен ашық хатты анамға жібердім.; Мен ашық хатты анама жібердің. | l=I/postcard/to my mother/I sent
 s Маған сурет жібересің бе? | Will you send me a photo? | w=Мен сурет жібересің бе?; Маған сурет жібересің ба?
 s Қымбатты Әсел, қалайсың? | Dear Asel, how are you?
 s Қымбатты апа, сізді сағындым! | Dear apa, I miss you! (polite) | w=Қымбатты апа, сізге сағындым!; Қымбатты апа, сізді сағындың!
@@ -159,13 +160,13 @@ s Бақытты адам көп күледі. | A happy person laughs a lot.
 s Барлық достарым тойға келді. | All my friends came to the feast. | w=Барлық достарым тойға келдім.; Барлық дослар тойға келді.
 s Барлық терезелер ашық. | All the windows are open.
 s Анна кеше кетті. | Anna left yesterday. | w=Анна кеше кеттім.; Анна кеше кетты.
-s Ертең біз де кетеміз. | Tomorrow we’re leaving too. | w=Ертең біз де кеттік.; Ертең біз да кетеміз.
-s Менің арманым — Алтайды көру. | My dream is to see the Altai.
-s Бұл менің ескі арманым. | This is an old dream of mine.
+s Ертең біз де кетеміз. | Tomorrow we’re leaving too. | w=Ертең біз де кетемін.; Ертең біз да кетеміз.
+s Менің арманым — Алтайды көру. | My dream is to see the Altai. | l=my dream/the Altai/to see
+s Бұл — менің ескі арманым. | This is an old dream of mine.
 s Сен не ойлайсың? | What do you think? | w=Сен не ойлаймын?; Сен не ойлайсың ба?
 s Мен сен туралы жиі ойлаймын. | I often think about you. | w=Мен сен туралы жиі ойлайсың.; Мен туралы сен жиі ойлаймын.
 s Жақсы ой! | A good thought! | w=Жаксы ой!; Жақсы ойы!
-s Бұл өте қызықты ой. | That’s a very interesting thought.
+s Бұл — өте қызықты ой. | That’s a very interesting thought.
 s Қымбатты анам, мен қазір бақыттымын! | My dear mother, I’m happy now! | w=Қымбатты анам, мен қазір бақыттысың!; Қымбатты анам, мен қазір бақыттыбын!
 s Арманың не? | What’s your dream? | w=Арманың кімсің?; Арманын не?
 story olgiden-hat | Өлгийден хат
@@ -176,7 +177,7 @@ l Анна | Біз киіз үйде қондық. Түнде суық болд
 l Анна | Кеше үлкен мерекеге бардық. Мен бүркітші көрдім! | Yesterday we went to a big festival. I saw an eagle hunter!
 l Анна | Том түйеге мінді. Түйенің мінезі қиын! | Tom rode a camel. Camels have a difficult temper!
 l Анна | Түйе Томның қалпағын жеді. Біз көп күлдік. | The camel ate Tom’s hat. We laughed a lot.
-l Анна | Апа, мен енді қазақша сөйлей аламын! Бұл — сіздің көмегіңіз. | Apa, now I can speak Kazakh! That’s thanks to your help.
+l Анна | Апа, мен енді қазақша сөйлей аламын! Сізге көп рақмет! | Apa, now I can speak Kazakh! Thank you so much!
 l Анна | Сізді, Асанды, Әселді сағындым. Ертең мен Алматыға қайтамын. | I miss you, and Asan and Asel too. Tomorrow I’m going back to Almaty.
 l Анна | Сау болыңыз! Анна. | Goodbye! Anna.
 q Where did Anna sleep? | in a yurt; in a hotel; on a train
@@ -185,9 +186,14 @@ q What can Anna do now? | speak Kazakh; ride a camel; train an eagle
 q What does she do tomorrow? | go back to Almaty; go to the festival; write to Tom
 task sapar-ashyq-hat | Write a postcard to a Kazakh friend from a trip. Greet him or her, say where you are or went, say one thing you did, and say how it was or how you feel.
 a greet | сәлем; қымбатты; сәлеметсіз бе
-a say where you are or went | …дамын; …демін; …тамын; …темін; бардым; бардық; келдім; келдік
+a say where you are or went | өлгийдемін; алматыдамын; астанадамын; қазақстандамын; моңғолиядамын; тауда; ауылда; бардым; бардық; келдім; келдік
 a say one thing you did | көрдім; көрдік; бардық; бардым; жедім; іштім; қондық; тойладық; міндім; сатып алдым
 a say how it was or how you feel | болды; ұнады; бақыттымын; сағындым
 m Сәлем, Асан! Мен қазір Өлгийдемін. Кеше біз тауға бардық, бүркітті көрдік. Сапар қызықты болды! Сені сағындым.
+task sapar-anketa | You fill in a form at a hotel. Write your full name, your date of birth and your address.
+a write your full name | аты-жөні
+a write your date of birth | туған күні
+a write your address | мекенжайы
+m Аты-жөні: Анна Браун. Туған{туу} күні: бесінші мамыр. Мекенжайы: Алматы, Гүл көшесі, он екі.
 f Кеше базарға барамын. | Кеше базарға бардым. | With кеше the verb is in the past: -дым, -дің.
 f Біз келдіміз. | Біз келдік. | In the past we ends in -қ or -к, not -мыз.

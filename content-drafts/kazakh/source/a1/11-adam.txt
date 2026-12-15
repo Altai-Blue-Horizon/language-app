@@ -21,7 +21,7 @@ s Аннаның көзі көк. | Anna’s eyes are blue. | w=Анна көз�
 s Менің көзім қоңыр. | My eyes are brown. | w=Менің көзің қоңыр мін.; Мен көз қоңырмын.
 s Мысықтың көзі жасыл. | The cat’s eyes are green.
 s Атам жас емес, бірақ мықты. | My grandfather isn’t young, but he’s strong. | l=my grandfather/young/not/but/strong
-s Кәрі ит есіктің жанында жатыр. | The old dog is lying beside the door.
+s Кәрі ит есіктің жанында жатыр. | The old dog is lying beside the door. | l=old/dog/of door/at its side/lies
 s Кәрі мысық көп ұйықтайды. | The old cat sleeps a lot.
 s Бұл ер адам кім? | Who is this man?
 s Бұл әйел — біздің мұғалім. | This woman is our teacher.
@@ -50,15 +50,15 @@ s Мейірімді дәрігер маған көмектеседі. | The kin
 s Мысық жалқау, көп ұйықтайды. | The cat is lazy, it sleeps a lot.
 s Мен жалқау емеспін, шаршап отырмын! | I’m not lazy, I’m tired! | w=Мен жалқау емессің, шаршап отырмын!; Мен жалқау емеспін, шаршап отырсың!
 s Анам өте еңбекқор. | My mother is very hard-working.
-s Еңбекқор адам ерте тұрады. | A hard-working person gets up early.
+s Еңбекқор адам ерте тұрады. | A hard-working person gets up early. | l=hard-working/person/early/gets up
 s Кішкентай қарындасым ұялшақ. | My little sister is shy.
 s Ол ұялшақ, аз сөйлейді. | He’s shy, he doesn’t talk much.
-s Бұл өте қызықты кітап. | This is a very interesting book.
+s Бұл — өте қызықты кітап. | This is a very interesting book.
 s Біздің мұғалім — қызықты адам. | Our teacher is an interesting person.
 s Балалар көп күледі. | The children laugh a lot. | w=Балалар көп күлемін.; Балалар көп күледы.
 s Олар сені таниды. | They know you. | w=Олар сені танимын.; Олар саған таниды.
 s Сен әрқашан күлесің! | You’re always laughing! | w=Сен әрқашан күлемін!; Сен әрқашан күлесіз!
-s Сен — менің ең жақсы досымсың. | You’re my best friend. | w=Сен менің ең жақсы досыммын.; Сен менің ең жақсы досыңсың.
+s Сен менің ең жақсы досымсың. | You’re my best friend. | w=Сен менің ең жақсы досыммын.; Сен менің ең жақсы досыңсың.
 s Алматы — ең үлкен қала. | Almaty is the biggest city.
 s Еңбекқор бала, жалқау мысық. | A hard-working child, a lazy cat.
 s Көңілді ән! | A cheerful song!
@@ -87,7 +87,7 @@ s Мына күрте қанша тұрады? | How much is this jacket here?
 s Күртені аламын. | I’ll take the jacket. | w=Күртені аласың мен.; Күртеді аламын.
 s Атам ақ қалпақ киеді. | My grandfather wears a white hat.
 s Қалпағыңызды шешіңіз. | Take your hat off, please. (polite) | w=Қалпағыңызны шешіңіз.; Қалпақыңызды шешіңіз.
-s Біз аяқ киімді есіктің алдында шешеміз. | We take our shoes off at the door. | w=Біз аяқ киімні есіктің алдында шешеміз.; Біз аяқ киімді есіктің алдында шешемін.
+s Біз аяқ киімді есіктің алдында шешеміз. | We take our shoes off at the door. | w=Біз аяқ киімні есіктің алдында шешеміз.; Біз аяқ киімді есіктің алдында шешемін. | l=we/shoes/of door/at its front/we take off
 s Бұл шапан әдемі, қымбат. | This chapan is beautiful and expensive.
 s Бұл — атамның шапаны. | This is my grandfather’s chapan. | w=Бұл атам шапаны.; Бұл атамның шапан.
 s Қалың киім керек. | You need warm clothes.
@@ -112,9 +112,9 @@ s Басқа өлшем беріңізші. | Another size, please. (polite)
 s Бұл аяқ киім тар. | These shoes are tight.
 s Шалбар тар ма, кең бе? | Are the trousers tight or loose?
 s Айна қайда? | Where’s the mirror?
-s Айнаға қараңыз.{қарау} | Look in the mirror. (polite) | w=Айнада қарасыз.; Айнаге қараңыз.
+s Айнаға қараңыз.{қарау} | Look in the mirror. (polite) | w=Айнада қарасыз.; Айнаге қараңыз. | g=Айнаға: Айнаге; Айнаның
 s Маған сұр пальто ұнайды. | I like the grey coat.
-s Сұр мысық айнаға қарап отыр. | The grey cat is looking in the mirror.
+s Сұр мысық айнаға қарап отыр. | The grey cat is looking in the mirror. | l=grey/cat/to mirror/looking/is
 s Ақшыл түс саған жарасады. | Light colours suit you.
 s Ақшыл көк көйлек бар ма? | Do you have a light blue dress?
 s Бір түймесі жоқ. | One of its buttons is missing.

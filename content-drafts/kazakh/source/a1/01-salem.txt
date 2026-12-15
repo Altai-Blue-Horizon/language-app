@@ -21,9 +21,9 @@ s Мен емес, сен. | Not me, you. | w=Емес мен, сен. | g=ме�
 s Ата, нан! | Grandfather, some bread! | w=Ата, нән!; Ата, наан! | g=нан: нань; наан
 s Мама емес, ата. | Not mum, grandfather. | w=Емес мама, ата.
 s Мама, алма! | Mum, an apple! | w=Мама, әлма! | g=алма: алмаа; алмма
-s Асан, нан ал! | Asan, take some bread! | w=Асан, нән ал!
-s Әсел, алма ал! | Asel, take an apple!
-s Сен ет ал, Асан. | You take some meat, Asan. | w=Сен эт ал, Асан.
+s Асан, нан ал! | Asan, take some bread! | w=Асан, нән ал! | g=нан: нанға; нань
+s Әсел, алма ал! | Asel, take an apple! | g=алма: алмаға; алмаа
+s Сен ет ал, Асан. | You take some meat, Asan. | w=Сен эт ал, Асан. | g=ет: етке; эт
 s Нан емес, ет. | Not bread, meat. | w=Емес нан, ет. | g=ет: эт; етт
 s Ет емес, алма. | Not meat, an apple. | w=Емес ет, алма.
 == qala | Қала | places | қ р
@@ -36,7 +36,7 @@ w қара | black | black; the end is a little stronger. Қара нан is dar
 w қант | sugar | sugar, in lumps or loose
 w тас | stone | stone
 w ма | (makes a question) | makes a yes-or-no question. It stands after the word you ask about and is written apart: Нан қара ма? Its first sound and its vowel change to fit that word; after а it is ма.
-s Қар, қар! | Snow, snow! | w=Қар, кар!
+s Қар, қар! | Snow, snow! | w=Қар, кар! | g=қар: қарды; кар
 s Рақмет, мама! | Thank you, mum!
 s Рақмет, Асан! | Thank you, Asan!
 s Астана — қала. | Astana is a city.
@@ -46,8 +46,8 @@ s Қар ақ. | Snow is white.
 s Ақ қар, қара тас. | White snow, a black stone.
 s Қант ақ. | Sugar is white.
 s Нан ақ емес, қара. | The bread isn’t white, it’s black.
-s Қант емес, қар! | It’s not sugar, it’s snow!
-s Астана — қала ма? | Is Astana a city? | w=Ма Астана қала?; Астана қала ме?
+s Қант емес, қар! | It’s not sugar, it’s snow! | g=қар: қарды; кар
+s Астана — қала ма? | Is Astana a city? | w=Ма Астана — қала?; Астана — қала ме?
 s Нан қара ма? | Is the bread black? | w=Ма нан қара?; Нан қара ме?
 s Тас қара ма? | Is the stone black? | w=Ма тас қара?; Тас қара ме?
 s Тас қара емес, ақ. | The stone isn’t black, it’s white.
@@ -102,7 +102,7 @@ s Бес тас, екі терезе. | Five stones, two windows.
 s Бал тәтті. | Honey is sweet.
 s Бал тәтті, бірақ аз. | The honey is sweet, but there isn’t much.
 s Біз емес, сіз. | Not us, you. (polite)
-s Біз бес бала. | We’re five children.
+s Бес бала, бір ата. | Five children, one grandfather.
 s Бал — нан емес, бірақ тәтті. | Honey isn’t bread, but it’s sweet.
 == atym | Менің атым | talk | ы ң
 c vowel-harmony | An ending copies the vowels of its word. After а, о, ұ, ы it has ы or а: Асанмын, Асансың. After е, і, ә, ө, ү it has і or е: Әселмін, Әселсің.
@@ -139,7 +139,7 @@ l Ата | Сәлем, қызым! Сен кімсің? | Hi, my girl! Who are y
 l Анна | Менің атым Анна. Сіз кімсіз? | My name is Anna. Who are you? (polite)
 l Ата | Мен Сәкенмін, Сәкен ата. | I’m Saken, Grandpa Saken.
 l Асан | Сәлем, Анна! Мен Асанмын. | Hi, Anna! I’m Asan.
-l Анна | Сәлем, Асан! Сен бала емессің! | Hi, Asan! You’re not a child!
+l Анна | Сәлем, Асан! | Hi, Asan!
 l Ата | Анна, алма ал. Қызыл алма тәтті. | Anna, take an apple. The red apple is sweet.
 l Анна | Рақмет, ата! | Thank you, grandfather!
 l Ата | Асан, сен балық ал. Анна, балық тәтті ме? | Asan, you take some fish. Anna, is the fish tasty?
@@ -149,6 +149,6 @@ q What does Grandpa offer Anna first? | a red apple; a fish; sugar
 q Does Anna like the food? | yes, everything; no, nothing; only the bread
 task salem-tanys | You meet an older man at a friend’s home. Greet him politely, say your name, and ask his name.
 a greet him politely | сәлеметсіз бе
-a say your name | менің атым; мен …мін; мен …мын; атым
+a say your name | менің атым; атым; мен
 a ask his name politely | атыңыз кім; сіз кімсіз
 m Сәлеметсіз бе! Менің атым Анна. Атыңыз кім?

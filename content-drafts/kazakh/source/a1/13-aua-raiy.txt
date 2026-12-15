@@ -17,10 +17,10 @@ s Аспан көк. | The sky is blue.
 s Бүгін ауа райы қандай? | What’s the weather like today?
 s Ауа райы жақсы. | The weather is good.
 s Бүгін жылы, ертең суық. | It’s warm today, tomorrow will be cold.
-s Жаңбыр жауып{жауу} тұр. | It’s raining. | w=Жаңбыр жауіп тұр.; Жаңбыр жауып тұрмын.
-s Қар жауа ма? | Will it snow? | w=Қар жауа ме?; Қар жауады ма?
+s Жаңбыр жауып{жауу} тұр. | It’s raining. | w=Жаңбыр жауіп тұр.; Жаңбыр жауып тұрмын. | l=rain/falling/is
+s Қар жауа ма? | Will it snow? | w=Қар жауа ме?; Қар жауа ба?
 s Тауда қар көп жауады. | It snows a lot in the mountains. | w=Тауда қар көп жауамын.; Тауде қар көп жауады.
-s Жел соғып тұр. | The wind is blowing. | w=Жел соғіп тұр.; Жел соғып тұрмын.
+s Жел соғып тұр. | The wind is blowing. | w=Жел соғіп тұр.; Жел соғып тұрмын. | l=wind/blowing/is
 s Жел қатты, қалпақ жоқ. | The wind is strong, the hat is gone.
 s Қатты жел соғады. | A strong wind blows.
 s Аспан ашық, бұлт жоқ. | The sky is clear, there are no clouds.
@@ -76,6 +76,7 @@ s Қаңтар, ақпан, желтоқсан — қыс. | January, February a
 s Наурыз, сәуір, мамыр — көктем. | March, April and May are spring.
 s Маусым, шілде, тамыз — жаз. | June, July and August are summer.
 s Қыркүйек, қазан, қараша — күз. | September, October and November are autumn.
+s Бүгін бірінші мамыр. | Today is the first of May. | w=Бүгін бір мамыр.; Бүгін бірінші мамырмын.
 s Қаңтарда өте суық. | In January it’s very cold. | w=Қаңтарте өте суық.; Қаңтар өте суықпын.
 s Ақпанда қар көп. | In February there’s a lot of snow.
 s Мамырда күн жылы. | In May the weather is warm. | l=in May/sun/warm
@@ -106,7 +107,7 @@ w жануар | animal | animal
 s Анау — бүркіт! | That’s a golden eagle over there!
 s Далада жылқылар бар. | There are horses on the steppe. | w=Далада жылқылер бар.; Далаға жылқылар бармын.
 s Дала кең, аспан көк. | The steppe is wide, the sky is blue.
-s Далада суық, киініңіз! | It’s cold outside, put something on! (polite)
+s Далада суық, киініңіз! | It’s cold outside, put something on! (polite) | l=outdoors/cold/get dressed
 s Өзенде балық көп. | There are lots of fish in the river.
 s Өзеннің жанында киіз үй тұр. | There’s a yurt standing beside the river. | w=Өзендің жанында киіз үй тұр.; Өзеннің жанында киіз үй тұрмын. | l=of river/at its side/felt/house/stands
 s Біз көлде жүземіз. | We swim in the lake. | w=Біз көлда жүземіз.; Біз көлге жүземін.
@@ -115,11 +116,11 @@ s Орманда ағаш көп. | There are many trees in the forest.
 s Орманға барғың келе ме? | Do you want to go to the forest?
 s Түйе ыстықта жүре алады. | A camel can walk in the heat. | w=Түйе ыстықта жүру алады.; Түйе ыстықта жүре аламын.
 s Түйенің мінезі қиын. | A camel has a difficult temper.
-s Сиыр сүт береді. | A cow gives milk.
+s Сиыр сүт береді. | A cow gives milk. | g=сүт: сүттің; сүтке
 s Апамның үш сиыры бар. | Apa has three cows. | w=Апам үш сиыры бар.; Апамның үш сиырлары бар ма.
 s Бүркіт — мықты құс. | The golden eagle is a strong bird.
-s Бүркіт таудың үстінде ұшып жүр. | A golden eagle is flying over the mountain. | w=Бүркіт тауның үстінде ұшып жүр.; Бүркіт таудың үстінде ұшып жүрмін.
-s Құстар көлдің үстінде ұшып жүр. | Birds are flying over the lake. | w=Құслар көлдің үстінде ұшып жүр.; Құстар көлнің үстінде ұшып жүр.
+s Бүркіт таудың үстінде ұшып жүр. | A golden eagle is flying over the mountain. | w=Бүркіт тауның үстінде ұшып жүр.; Бүркіт таудың үстінде ұшып жүрмін. | l=golden eagle/of mountain/at its top/flying/is
+s Құстар көлдің үстінде ұшып жүр. | Birds are flying over the lake. | w=Құслар көлдің үстінде ұшып жүр.; Құстар көлнің үстінде ұшып жүр. | l=birds/of lake/at its top/flying/are
 s Қай жануар саған ұнайды? | Which animal do you like? | w=Қай жануар сен ұнайды?; Қай жануар саған ұнайсың?
 s Жылқы — ең ақылды жануар. | The horse is the cleverest animal.
 s Орманда құстар көп. | There are many birds in the forest. | w=Орманта құстар көп.; Орманда құслар көп.

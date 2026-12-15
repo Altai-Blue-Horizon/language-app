@@ -124,7 +124,7 @@ Story: *Сіз кімсіз?*. Task: You meet an older man at a friend’s home.
 | Кітап оқисың ба? | и п | Not | иә, ит, апа, кітап, мектеп, кәмпит, оқу, қиын, оңай |
 | Алматыда тұрамын | ұ ғ | In, at, on | бұл, тұру, білу, қазақша, ағылшынша, қайда, аға, ұл |
 
-Story: *Шай ішесіз бе?*. Task: You meet Asan, a student your age, at a friend’s home in Almaty. Greet him, ask how he is, say where you are from, and ask where he lives.
+Story: *Шай ішесіз бе?*. Task: You are from London. You meet Asan, a student your age, at a friend’s home in Almaty. Greet him, ask how he is, say where you are from, and ask where he lives.
 
 ### 3. Отбасы · Тараз
 
@@ -163,7 +163,7 @@ Story: *Асханада*. Task: You’re in a small canteen. Greet the waiter p
 | Мынаны аламын | – | The object | мына, анау, қандай, түс, көк, жасыл, сары, қалау |
 | Қымбат емес пе? | – | Questions | бәрі, жарайды, көмектесу, сөмке, ауыр, жеңіл, біреу, тек |
 
-Story: *Қарбыз*. Task: You’re at the market. Ask how much the apples are, say that’s a lot, then buy two kilos politely and ask what it all costs.
+Story: *Қарбыз*. Task: You’re at the market. Ask how much the apples are, say that’s expensive, then buy two kilos politely and ask what it all costs.
 
 ### 6. Сағат неше? · Қызылорда
 

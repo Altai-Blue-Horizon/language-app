@@ -49,8 +49,8 @@ s Қыста тұмау көп. | In winter there’s a lot of flu.
 s Жөтел бар, қызу жоқ. | There’s a cough, but no temperature.
 s Сізге дәрі беремін. | I’ll give you some medicine. (polite) | w=Сіз дәрі беремін.; Сізге дәрі бересің мен.
 s Дәріхана қайда? | Where’s the pharmacy?
-s Дәріні дәріханадан сатып аламын. | I’ll buy the medicine at the pharmacy. | w=Дәріні дәріханаға сатып аламын.; Дәріді дәріханадан сатып аламын.
-s Науқас төсекте жатыр. | The patient is lying in bed.
+s Дәріні дәріханадан сатып аламын. | I’ll buy the medicine at the pharmacy. | w=Дәріні дәріханаға сатып аламын.; Дәріді дәріханадан сатып аламын. | l=medicine/from pharmacy/buying/I take
+s Науқас төсекте жатыр. | The patient is lying in bed. | l=patient/on bed/lies
 s Мен саумын, рақмет! | I’m well, thank you! | w=Мен саубын, рақмет!; Мен саусың, рақмет!
 s Денсаулық — ең жақсы сыйлық. | Health is the best gift.
 s Денсаулығыңыз қалай? | How is your health? (polite) | w=Денсаулығың қалайсыз?; Денсаулықыңыз қалай?
@@ -74,7 +74,7 @@ w қалу | to stay | to stay, to remain
 s Маған демалу керек. | I need to rest. | w=Мен демалу керек.; Маған демаламын керек.
 s Саған ұйықтау керек. | You need to sleep. | w=Сен ұйықтау керексің.; Саған ұйықтайсың керек.
 s Сізге дәрі ішу керек. | You need to take medicine. (polite) | w=Сіз дәрі ішу керексіз бе.; Сізге дәрі ішесіз керек.
-s Күніне үш рет ішіңіз.{ішу} | Take it three times a day. (polite) | w=Күніне үш реттер ішіңіз.; Күніне үш рет ішсіз.
+s Күніне үш рет ішіңіз.{ішу} | Take it three times a day. (polite) | w=Күніне үш реттер ішіңіз.; Күніне үш рет ішсіз. | l=a day/three/time/drink
 s Тағы бір рет айтыңызшы. | Say it once more, please. (polite)
 s Бүгін үйде қалу керек. | Today you need to stay at home. | w=Бүгін үйде қаламын керек.; Бүгін үйге қалу керек.
 s Мен үйде қаламын.{қалу} | I’m staying at home. | w=Мен үйде қаласың.; Мен үйде қалемін.
@@ -110,8 +110,8 @@ s Алло, бұл кім? | Hello, who is this? | w=Алло, бұл кімсі
 s Қоңырау жоқ, хабар жоқ. | No calls, no news.
 s Маған көмек керек! | I need help! | w=Мен көмек керек!; Маған көмек керекпін!
 s Сізге көмек керек пе? | Do you need help? (polite)
-s Полицияның нөмірі — жүз екі. | The police number is 102. | w=Полиция нөмірі мін жүз екі.; Полициянің нөмірі жүз екі.
-s Полицияны шақырыңыз! | Call the police! (polite) | w=Полицияға шақырсыз!; Полицияны шақыріңіз! | l=police/call
+s Полицияның нөмірі — жүз екі. | The police number is 102. | w=Полицияның нөмір жүз екі.; Полициянің нөмірі жүз екі.
+s Полицияны шақырыңыз! | Call the police! (polite) | w=Полицияға шақырсыз!; Полицияны шақыріңіз! | l=police/call | g=шақырыңыз: шақыріңіз; шақырсыз
 s Сенің нөмірің қандай? | What’s your number?
 s Автобустың нөмірі он екі. | The bus is number twelve. | w=Автобус нөмірі он екімін.; Автобустың нөмір он екі ма.
 s Мен әрқашан кілтімді жоғалтамын. | I’m always losing my key. | w=Мен әрқашан кілтімді жоғалтасың.; Мен әрқашан кілтімні жоғалтамын.
@@ -126,7 +126,7 @@ s Алло, Асан, сен қайдасың?{қайда} | Hello, Asan, where 
 s Асаннан хабар бар. | There’s news from Asan. | w=Асандан хабар бар.; Асаннен хабар бар.
 s Бізге жақсы хабар бар. | There’s good news for us.
 s Кілтімді таба алмаймын. | I can’t find my key. | w=Кілтімді табу алмаймын.; Кілтімді тапа алмаймын.
-s Полиция көмекке келеді. | The police are coming to help. | w=Полиция көмекте келемін.; Полиция көмекге келеді.
+s Полиция көмекке келеді. | The police are coming to help. | w=Полиция көмекте келемін.; Полиция көмекге келеді. | g=көмекке: көмекге; көмектің
 story tis-auyrady | Тіс дәрігері
 l Дәрігер | Қайырлы таң! Не болды? | Good morning! What’s the matter?
 l Асан | Тісім қатты ауырады. Ұйықтай алмаймын. | My tooth hurts badly. I can’t sleep.

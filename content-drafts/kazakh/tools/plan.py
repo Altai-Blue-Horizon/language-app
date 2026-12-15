@@ -26,17 +26,17 @@ story = {s["id"]: s for s in pack["stories"]}; task = {t["id"]: t for t in pack[
 of = json.load(open(f"{HERE}/stops-a1.json", encoding="utf8"))  # unit → its story and task (written by build.py)
 uses = lambda lines: {x for l in lines for x in [w[1] for w in l["words"] if len(w) > 1] + ["c:" + c for c in l.get("chunks", [])]}
 for u in pack["units"]:
-    path, st, tk = [], story[of[u["id"]]["story"]], task[of[u["id"]]["task"]]
-    need = {"story": uses(st["lines"]) - set(st["glossed"]), "speaking": uses([tk["model"]])}
-    ref = {"story": st["id"], "speaking": tk["id"]}; left = ["story", "speaking"]
+    path, st = [], story[of[u["id"]]["story"]]
+    # the story and the unit's speaking tasks (nearly always one)
+    stops = [("story", st["id"], uses(st["lines"]) - set(st["glossed"]))] + [("speaking", t, uses([task[t]["model"]])) for t in of[u["id"]]["tasks"]]; left = list(stops)
     ls = [l for l in pack["lessons"] if l["unit"] == u["id"]]
     for n, l in enumerate(ls, 1):
         path.append({"lesson": f"kk-a1/{l['id']}"}); known |= {w["lemma"] for w in l["words"]} | {"c:" + p for p in l["phrases"]}
-        if n >= 2 and n < len(ls) or n == len(ls):
-            ready = [k for k in left if need[k] <= known]
-            # one of the two between lessons where its words allow (the strands mixed), the other later; both at the end otherwise
-            for kind in ready if n == len(ls) else ready[:1]: path.append({kind: f"kk-a1/{ref[kind]}"}); left.remove(kind)
-    assert not left, (u["id"], left, need["story"] - known)
+        if n >= 2:
+            ready = [x for x in left if x[2] <= known]
+            # one of them between lessons where its words allow (the strands mixed), the others later; all at the end otherwise
+            for x in ready if n == len(ls) else ready[:1]: path.append({x[0]: f"kk-a1/{x[1]}"}); left.remove(x)
+    assert not left, (u["id"], [(x[1], x[2] - known) for x in left])
     units.append(dict(id=u["id"], title=u["title"], canDo=A1[u["id"]][1], place=A1[u["id"]][0], needs=[prev] if prev else [], path=path + [{"speed": True}, {"test": True}])); prev = u["id"]
 for p in PLANNED:
     L = f"kk-{p['level']}"; i = p["id"]

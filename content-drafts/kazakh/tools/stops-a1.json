@@ -1,62 +1,93 @@
 {
 "salem": {
 "story": "salem-tanysu",
-"task": "salem-tanys"
+"tasks": [
+"salem-tanys"
+]
 },
 "qalaisyn": {
 "story": "apanyn-shaiy",
-"task": "qalaisyn-tanysu"
+"tasks": [
+"qalaisyn-tanysu"
+]
 },
 "otbasy": {
 "story": "otbasy-foto",
-"task": "otbasy-aityp"
+"tasks": [
+"otbasy-aityp"
+]
 },
 "dastarqan": {
 "story": "asqanada",
-"task": "asqana-tapsyrys"
+"tasks": [
+"asqana-tapsyrys"
+]
 },
 "bazar": {
 "story": "bazarda",
-"task": "bazar-satyp-alu"
+"tasks": [
+"bazar-satyp-alu"
+]
 },
 "uaqyt": {
 "story": "qashan-kezdesemiz",
-"task": "uaqyt-kezdesu"
+"tasks": [
+"uaqyt-kezdesu"
+]
 },
 "qalada": {
 "story": "murazhai-qaida",
-"task": "qala-zhol-surau"
+"tasks": [
+"qala-zhol-surau"
+]
 },
 "ui": {
 "story": "zhana-pater",
-"task": "ui-sipattau"
+"tasks": [
+"ui-sipattau"
+]
 },
 "kun": {
 "story": "asannyn-kuni",
-"task": "kun-aityp-beru"
+"tasks": [
+"kun-aityp-beru"
+]
 },
 "zhumys": {
 "story": "birinshi-sabaq",
-"task": "zhumys-sabaq"
+"tasks": [
+"zhumys-sabaq"
+]
 },
 "adam": {
 "story": "ainada-kim-bar",
-"task": "adam-sipattau"
+"tasks": [
+"adam-sipattau"
+]
 },
 "bos-uaqyt": {
 "story": "qaida-baramyz",
-"task": "bos-uaqyt-shaqyru"
+"tasks": [
+"bos-uaqyt-shaqyru"
+]
 },
 "aua-raiy": {
 "story": "zhanbyr",
-"task": "aua-raiy-aityp"
+"tasks": [
+"aua-raiy-aityp"
+]
 },
 "densaulyq": {
 "story": "tis-auyrady",
-"task": "densaulyq-dariger"
+"tasks": [
+"densaulyq-dariger"
+]
 },
 "sapar": {
 "story": "olgiden-hat",
-"task": "sapar-ashyq-hat"
+"tasks": [
+"sapar-ashyq-hat",
+"sapar-anketa"
+]
 }
 }

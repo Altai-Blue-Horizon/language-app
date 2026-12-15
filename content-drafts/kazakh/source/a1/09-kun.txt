@@ -9,14 +9,14 @@ w таңғы | morning (adj.) | of the morning; -ғы, -гі, -қы, -кі turns
 w түскі | midday (adj.) | of noon: түскі ас, lunch
 w кешкі | evening (adj.) | of the evening: кешкі ас, dinner
 w шамамен | about, roughly | about, roughly: шамамен сағат жетіде
-s Таңғы уақыт — жақсы уақыт. | Morning time is good time.
+s Таңғы уақыт — жақсы уақыт. | The morning is a good time.
 s Мен сағат жетіде оянамын. | I wake up at seven. | w=Мен сағат жетіда оянамын.; Мен сағат жетіде оянасың.
 s Сен қашан оянасың? | When do you wake up?
 s Содан кейін жуынамын. | Then I have a wash. | w=Содан кейін жуынасың.; Содан кейін жуынемін.
 s Жуынамын, киінемін, шай ішемін. | I wash, get dressed and drink tea. | w=Жуынамын, киінамын, шай ішемін.; Жуынасың, киінемін, шай ішемін.
 s Інім тез киінеді. | My younger brother gets dressed quickly. | w=Інім тез киінеміз.; Інім тез киінады.
-s Таңғы ас қашан? | When is breakfast?
-s Таңғы ас — нан, май, жұмыртқа. | Breakfast is bread, butter and an egg.
+s Таңғы ас қашан? | When is breakfast? | g=Таңғы: Таңгы; Танғы
+s Таңғы ас — нан, май, жұмыртқа. | Breakfast is bread, butter and an egg. | g=ас: асты; астың
 s Түскі ас сағат бірде. | Lunch is at one.
 s Түскі асты{ас} асханада ішемін. | I have lunch at the canteen. | w=Түскі асты асханада ішесің.; Түскі асды асханада ішемін.
 s Кешкі асты{ас} үйде ішеміз. | We have dinner at home.
@@ -52,7 +52,7 @@ s Жексенбіде біз демаламыз. | On Sunday we rest.
 s Сен үйге қашан қайтасың? | When do you go back home? | w=Сен үйде қашан қайтасың?; Сен үйге қашан қайтамын?
 s Жұмыстан кейін үйге қайтамын. | After work I go back home.
 s Кешке мен шаршаймын. | In the evening I get tired. | w=Кешке мен шаршайсың.; Кешке мен шаршамын ба.
-s Бірінші қабатта тұрамын, шаршамаймын. | I live on the first floor, I don’t get tired.
+s Бірінші қабатта тұрамын, шаршамаймын. | I live on the ground floor, I don’t get tired. | l=first/at floor/I live/I don’t get tired
 s Кейде мен түнде ұйықтамаймын. | Sometimes I don’t sleep at night. | w=Кейде мен түнде ұйықтамайсың.; Кейде мен түнде ұйықтамымын.
 s Мен ешқашан шаршамаймын! | I never get tired! | w=Мен ешқашан шаршаймын!; Мен ешқашан шаршамайсың!
 == ne-istep-zhatyrsyn | Не істеп жатырсың? | talk | -
@@ -73,19 +73,19 @@ s Мен кітап оқып жатырмын. | I’m reading a book. | w=Ме�
 s Мен хат жазып жатырмын. | I’m writing a letter. | w=Мен хат жазіп жатырмын.; Мен хат жазып жатырсың.
 s Сіз не жазып жатырсыз? | What are you writing? (polite) | w=Сіз не жазып жатырсың?; Сіз не жазу жатырсыз?
 s Анам тамақ пісіріп жатыр. | My mother is cooking. | w=Анам тамақ пісірып жатыр.; Анам тамақ пісіріп жатырмын.
-s Біз палау пісіріп жатырмыз. | We’re cooking pilaf. | w=Біз палау пісіріп жатырмын.; Біз палау пісіру жатырмыз.
-s Балалар ойнап жатыр. | The children are playing. | w=Балалар ойнаіп жатыр.; Балалар ойнап жатырмыз.
+s Біз палау пісіріп жатырмыз. | We’re cooking pilaf. | w=Біз палау пісіріп жатырмын.; Біз палау пісіру жатырмыз. | l=we/pilaf/cooking/we-are
+s Балалар ойнап жатыр. | The children are playing. | w=Балалар ойнаіп жатыр.; Балалар ойнап жатырмыз. | l=children/playing/are
 s Балалар үйдің артында ойнайды. | The children play behind the house.
 s Олар кім? | Who are they? | w=Олар кімсіз?; Оларды кім?
 s Мен музыка тыңдап жатырмын. | I’m listening to music. | w=Мен музыка тыңдып жатырмын.; Мен музыка тыңдап жатырсың.
 s Саған қандай музыка ұнайды? | What kind of music do you like?
-s Атам теледидар қарап отыр. | My grandfather is (sitting and) watching television. | w=Атам теледидар қарап отырмын.; Атам теледидар қараіп отыр.
+s Атам теледидар қарап отыр. | My grandfather is (sitting and) watching television. | w=Атам теледидар қарап отырмын.; Атам теледидар қараіп отыр. | l=my grandfather/television/watching/is
 s Сен қазақша сөйлейсің бе? | Do you speak Kazakh? | w=Сен қазақша сөйлейсің ба?; Сен қазақша сөйлеймін бе?
-s Олар қазақша сөйлеп жатыр. | They’re speaking Kazakh. | w=Олар қазақша сөйлеіп жатыр.; Олар қазақша сөйлеп жатырмыз.
+s Олар қазақша сөйлеп жатыр. | They’re speaking Kazakh. | w=Олар қазақша сөйлеіп жатыр.; Олар қазақша сөйлеп жатырмыз. | l=they/in Kazakh/speaking/are
 s Қазір жұмыс істеп жатырмын. | I’m working now.
 s Мысық төсекте жатыр. | The cat is lying on the bed. | l=cat/on bed/lies
 s Маған жиі хат жазасың ба? | Will you write to me often? | w=Маған жиі хат жазасың ма?; Мен жиі хат жазасың ба?
-s Анна хат оқып отыр. | Anna is (sitting and) reading a letter. | w=Анна хат оқып отырмын.; Анна хат оқу отыр.
+s Анна хат оқып отыр. | Anna is (sitting and) reading a letter. | w=Анна хат оқып отырмын.; Анна хат оқу отыр. | g=хат: хаттың; хатқа | l=Anna/letter/reading/is
 == ui-sharuasy | Үй шаруасы | home | -
 w жуу | to wash (things) | to wash (things): ыдыс жуамын
 w ыдыс | dishes | dishes, crockery
@@ -102,19 +102,19 @@ s Ыдыс таза ма? | Are the dishes clean?
 s Сен ыдыс жуасың, мен бөлме жинаймын. | You wash the dishes, I’ll tidy the room. | w=Сен ыдыс жуамын, мен бөлме жинайсың.; Сен ыдыс жуасың, мен бөлме жинайсың.
 s Бөлмеңді жинап жатырсың ба? | Are you tidying your room? | w=Бөлмеңді жинап жатырсың ма?; Бөлмеңні жинап жатырсың ба?
 s Қоқыс есіктің жанында. | The rubbish is beside the door.
-s Қоқысты кім жинайды? | Who collects the rubbish? | w=Қоқысды кім жинайды?; Қоқысты кім жинаймын?
+s Қоқысты кім жинайды? | Who collects the rubbish? | w=Қоқысды кім жинайды?; Қоқысты кім жинаймын? | l=rubbish/who/collects
 s Тамақ дайын, отырыңыз! | The food is ready, sit down! (polite)
 s Шай дайын ба? | Is the tea ready? | w=Шай дайын ма?; Шай дайын бе?
 s Әпкем кешкі ас дайындап жатыр. | My older sister is preparing dinner. | w=Әпкем кешкі ас дайындап жатырмын.; Әпкем кешкі ас дайындау жатыр.
 s Сенбіде қонақ шақырамыз. | On Saturday we’re inviting guests. | w=Сенбіде қонақ шақырамын біз.; Сенбіде қонақ шақыремыз.
 s Әжем бізді шайға шақырады. | My grandmother invites us to tea. | w=Әжем бізге шайда шақырады.; Әжем бізді шайға шақырамыз.
-s Інім бөлмесін өзі жинайды. | My younger brother tidies his room himself. | w=Інім бөлмесін өзім жинайды.; Інім бөлмесны өзі жинайды.
+s Інім бөлмесін өзі жинайды. | My younger brother tidies his room himself. | w=Інім бөлмесін өзім жинайды.; Інім бөлмесны өзі жинайды. | l=my younger brother/his room/himself/tidies
 s Мен өзім тамақ пісіремін. | I do the cooking myself. | w=Мен өзі тамақ пісіремін.; Мен өзім тамақ пісіресің.
 s Жұмысты қашан бітіресің? | When will you finish the work? | w=Жұмысты қашан бітіремін сен?; Жұмысды қашан бітіресің?
 s Жұмысты бітіремін, содан кейін демаламын. | I’ll finish the work, then I’ll rest. | w=Жұмысты бітіресің, содан кейін демаламын.; Жұмысты бітірамын, содан кейін демаламын.
 s Енді демаламыз! | Now we’ll rest!
 s Енді сен ойнайсың. | Now it’s your turn to play.
-s Әдетте қоқысты мен жинаймын. | I usually collect the rubbish. | w=Әдетте қоқысты мен жинайсың.; Әдетте қоқысны мен жинаймын.
+s Әдетте қоқысты мен жинаймын. | I usually collect the rubbish. | w=Әдетте қоқысты мен жинайсың.; Әдетте қоқысны мен жинаймын. | l=usually/rubbish/I/I collect
 s Таңғы асты{ас} әкем дайындайды.{дайындау} | My father prepares breakfast. | w=Таңғы асты әкем дайындаймын.; Таңғы асты әкем дайындайді.
 s Мен сені тыңдап отырмын. | I’m listening to you. | w=Мен сен тыңдап отырмын.; Мен сені тыңдап отырсың.
 s Мен жұмыстан үйге сағат алтыда қайтамын. | I get back home from work at six. | w=Мен жұмыстан үйде сағат алтыда қайтамын.; Мен жұмысқа үйге сағат алтыда қайтасың.
@@ -137,8 +137,8 @@ q Who is cooking? | Asel; Asan; Anna
 q Why does Asan suddenly hurry? | Anna is coming.; He is late for work.; The food is ready.
 task kun-aityp-beru | Tell a friend about your usual day. Say when you wake up, what you do in the morning, and what you do in the evening.
 a say when you wake or get up | оянамын; тұрамын
-a say what you do in the morning | таңертең; таңғы ас; жуынамын; киінемін
-a say what you do in the evening | кешке; кешкі ас; жұмыстан кейін
+a say what you do in the morning | таңертең; таңғы ас; таңғы асты; таңғы астан; жуынамын; киінемін
+a say what you do in the evening | кешке; кешкі ас; кешкі асты; кешкі астан; жұмыстан кейін
 m Әдетте мен сағат жетіде оянамын. Таңертең жуынамын, шай ішемін. Кешке кітап оқимын, музыка тыңдаймын.
 f Мен кітап оқу жатырмын. | Мен кітап оқып жатырмын. | Before жатыр the verb ends in -ып, -іп or -п, not -у.
 f Мен ешқашан ет жеймін. | Мен ешқашан ет жемеймін. | With ешқашан the verb is negative too.
