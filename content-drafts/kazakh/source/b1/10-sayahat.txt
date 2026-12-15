@@ -1,0 +1,181 @@
+# unit sayahat | Үлкен саяхат
+== brondau | Бөлме жоқ па? | travel | -
+c kk-b1.someone | Somebody, something, nobody, nothing: біреу, бір нәрсе, ешкім, ештеңе: Біреу менің бөлмемде тұр, somebody is in my room; Ештеңе болған жоқ, nothing happened.
+w брондау | to book | to book a room, a table or a seat
+w шатасу | to get mixed up | to get mixed up, to be confused
+w әкімші | receptionist | administrator; the person at the reception
+w растама | confirmation | confirmation, from растау
+w тіркелген | registered | registered, from тіркелу
+w түсінбеушілік | misunderstanding | misunderstanding
+w қонақжайлық | hospitality | hospitality, from қонақжай
+w қосымшасыз | without extra | without anything extra to pay
+p aldyn-ala | алдын ала | in advance | beforehand: алдын ала брондау
+s Мен бөлмені алдын ала брондадым. | I booked the room in advance.
+s Билетті алдын ала алған жөн. | It’s best to buy the ticket in advance.
+s Екі адамға үстел брондағым келеді. | I’d like to book a table for two.
+s Сіздің атыңызға бөлме жоқ. | There’s no room in your name. (polite)
+s Күндер шатасып кетіпті. | It turns out the dates got mixed up.
+s Шатасып кеттім, қайта айтыңызшы. | I’ve got confused, please say it again. (polite)
+s Әкімшіні шақырыңызшы. | Please call the receptionist. (polite)
+s Әкімші кешірім сұрады. | The receptionist apologised.
+s Менде растама бар. | I have a confirmation.
+s Растама поштаңызға келеді. | The confirmation will come to your mail. (polite)
+s Сіз бұл қонақүйде тіркелгенсіз бе? | Are you registered at this hotel? (polite)
+s Бұл нөмір басқа адамға тіркелген. | This number is registered to another person.
+s Біреу менің бөлмемде тұр! | Somebody is in my room!
+s Бұл түсінбеушілік тез шешілді. | This misunderstanding was soon cleared up.
+s Түсінбеушілік болса, бірден айтыңыз. | If there’s a misunderstanding, say so at once. (polite)
+s Қонақжайлық үшін рақмет! | Thank you for your hospitality!
+s Қазақ қонақжайлығы туралы көп естідім. | I’ve heard a lot about Kazakh hospitality.
+s Бөлмені қосымшасыз ауыстырып берді. | They changed the room at no extra cost.
+s Бағасы қосымшасыз отыз мың теңге. | The price is thirty thousand tenge with nothing extra.
+== keshigu | Рейс кешікті | travel | -
+w әуежай | airport | airport, from әуе, air, and жай, place
+w кешеуілдеу | to be delayed | to be delayed, to run late
+w ақпарат | information | information
+w өтемақы | compensation | compensation
+w табло | departures board | board with the times in a station or an airport
+w шыдам | patience | patience, from шыдау
+w отырғызу | to seat; to board | to seat someone; to let passengers board
+w белгісіздік | uncertainty | uncertainty, from белгісіз
+w мұндайда | at such times | at such times, in a case like this
+p keiinge-qaldyru | кейінге қалдыру | to postpone | literally to leave for later
+s Әуежайға екі сағат бұрын келдік. | We came to the airport two hours early.
+s Әуежайда адам көп екен. | There turned out to be a lot of people at the airport.
+s Рейс тұманға байланысты кешеуілдейді. | The flight will be delayed because of fog.
+s Пойыз үш сағатқа кешеуілдеді. | The train was three hours late.
+s Ақпаратты қайдан алуға болады? | Where can one get information?
+s Бұл ақпарат сенімді ме? | Is this information reliable?
+s Сізге өтемақы төленеді. | You’ll be paid compensation. (polite)
+s Өтемақы алу үшін форма толтырдым. | I filled in a form to get compensation.
+s Таблода біздің рейс жоқ. | Our flight isn’t on the board.
+s Таблоға қарап тұр, мен су әкелейін. | Keep an eye on the board, I’ll bring some water.
+s Шыдамым бітті! | I’ve run out of patience!
+s Шыдам керек, бәрі шешіледі. | We need patience, it’ll all be solved.
+s Отырғызу қашан басталады? | When does boarding start?
+s Бізді алдыңғы қатарға отырғызды. | They seated us in the front row.
+s Ең қиыны — белгісіздік. | The hardest part is the uncertainty.
+s Белгісіздік маған ұнамайды. | I don’t like uncertainty.
+s Мұндайда кітап көмектеседі. | At such times a book helps.
+s Мұндайда не істеу керек? | What should one do in such a case?
+s Жиналысты кейінге қалдыру керек. | The meeting has to be postponed.
+s Сапарды кейінге қалдыру оңай шешім емес. | Postponing the trip isn’t an easy decision.
+== shagym-aitu | Шағым айту | talk | -
+c kk-b1.should-have | A polite complaint says what should have been: Бөлме таза болуы керек еді, the room should have been clean.
+w шағымдану | to complain | to complain, from шағым
+w тазалық | cleanliness | cleanliness, from таза
+w басшы | manager, head | head, person in charge
+w ұят | shame | shame: ұят болды, that was embarrassing
+w уәж | argument, reason | reason given in an argument
+w қанағат | contentment | being content with what there is
+w бұзылу | to break down | to break down, to go bad
+w жуырда | soon, recently | soon; recently
+w сыпайылық | politeness | politeness, from сыпайы
+p qyzmet-korsetu | қызмет көрсету | service | serving customers
+s Біреуге шағымдану керек пе? | Do we have to complain to someone?
+s Ол ештеңеге шағымданбайды. | He never complains about anything.
+s Бөлменің тазалығы нашар. | The room isn’t clean.
+s Тазалық — денсаулықтың жартысы. | Cleanliness is half of health.
+s Басшыңызбен сөйлесуге бола ма? | May I speak to your manager? (polite)
+s Қонақүйдің басшысы өзі келді. | The head of the hotel came himself.
+s Бөлме таза болуы керек еді. | The room should have been clean.
+s Ой, қандай ұят болды! | Oh, how embarrassing!
+s Ұят емес пе? | Isn’t it a shame?
+s Оның уәжі дұрыс. | His reason is right.
+s Сіздің уәжіңізді түсіндім. | I’ve understood your reasons. (polite)
+s Қанағат — жақсы қасиет. | Being content with what you have is a good quality.
+s Оның қанағаты бар. | He’s content with what he has.
+s Тоңазытқыш кеше бұзылды. | The fridge broke down yesterday.
+s Лифт тағы бұзылып тұр. | The lift is out of order again.
+s Жуырда бәрін жөндейміз. | We’ll repair everything soon.
+s Біз жуырда ғана келдік. | We came only recently.
+s Сыпайылық шағымға да керек. | Even a complaint needs politeness.
+s Сыпайылығыңызға рақмет! | Thank you for your politeness! (polite)
+s Мұнда қызмет көрсету жақсы. | The service here is good.
+s Қызмет көрсету тегін емес. | The service isn’t free.
+== saqtandyru-politsiia | Көмек керек болса | talk | -
+w арыз | written statement | a written statement or complaint to an office
+w жазбаша | in writing | in writing, written
+w куә | witness | witness
+w елшілік | embassy | embassy
+w көшірме | copy | copy of a document, from көшіру
+w шығын | expense, loss | expense, loss
+w өтеу | to cover, to repay | to cover a cost, to repay
+w ұмытшақ | forgetful | forgetful, from ұмыту
+w құжатсыз | without documents | without documents
+w бөлімше | office, branch | branch or local office: полиция бөлімшесі
+s Паспортымды жоғалтып алдым. | I’ve lost my passport.
+s Полицияға арыз жаздым. | I wrote a statement for the police.
+s Арызда не жазу керек? | What has to be written in the statement?
+s Жауапты жазбаша беріңізші. | Please give the answer in writing. (polite)
+s Жазбаша емтихан ертең. | The written exam is tomorrow.
+s Куә болған адам бар ма? | Is there anyone who was a witness?
+s Екі куә бәрін көріпті. | Two witnesses saw everything, it turns out.
+s Елшілік қай көшеде? | Which street is the embassy in?
+s Елшілікке қоңырау шалыңыз. | Call the embassy. (polite)
+s Құжаттың көшірмесін сақтаңыз. | Keep a copy of the document. (polite)
+s Маған екі көшірме керек. | I need two copies.
+s Шығынды кім өтейді? | Who covers the cost?
+s Сақтандыру шығынның жартысын өтеді. | The insurance covered half the loss.
+s Шығын көп болған жоқ. | The loss wasn’t great.
+s Мен ұмытшақпын, бәрін жазып жүремін. | I’m forgetful, I write everything down.
+s Ұмытшақ Том кілтін тағы жоғалтты. | Forgetful Tom lost his key again.
+s Құжатсыз билет сатылмайды. | Tickets aren’t sold without documents.
+s Құжатсыз сапарға шықпаңыз. | Don’t travel without documents. (polite)
+s Бөлімше сағат алтыда жабылады. | The office closes at six.
+s Ең жақын бөлімше қайда? | Where’s the nearest office?
+== kenester | Көруге кеңес беремін | places | -
+w көрікті | beautiful, scenic | beautiful, scenic: көрікті жер
+w жергілікті | local | local
+w жайлы | comfortable | comfortable, cosy
+w турист | tourist | tourist
+w түсінік | idea, understanding | understanding, idea of something
+w бағалы | valuable | valuable, from баға
+w маусымдық | seasonal | seasonal
+w қызығушылық | interest | interest, from қызығу
+p mindetti-turde | міндетті түрде | without fail | definitely, without fail
+p kenes-beremin | кеңес беремін | I recommend | literally I give advice; with -ға: баруға кеңес беремін
+s Бұл көлге міндетті түрде барыңыз! | Be sure to go to this lake! (polite)
+s Мен міндетті түрде қайта келемін. | I’ll definitely come again.
+s Көктемде баруға кеңес беремін. | I recommend going in spring.
+s Мына кітапты оқуға кеңес беремін. | I recommend reading this book.
+s Алтайдың көрікті жерлері көп. | The Altai has many beautiful places.
+s Ең көрікті жол — өзен бойымен. | The most scenic road is along the river.
+s Жергілікті тағамды жеп көріңіз. | Try the local food. (polite)
+s Жергілікті тұрғындар жолды көрсетті. | The local people showed us the way.
+s Қонақүй қарапайым, бірақ жайлы. | The hotel is simple but comfortable.
+s Бұл орындық жайлы емес. | This chair isn’t comfortable.
+s Жазда мұнда турист көп. | There are many tourists here in summer.
+s Мен турист емеспін, осында тұрамын. | I’m not a tourist, I live here.
+s Бұл сапар маған ел туралы жақсы түсінік берді. | This trip gave me a good idea of the country.
+s Екі жақта түсінік болса, дау болмайды. | If both sides understand each other, there’s no argument.
+s Бұл — бағалы кеңес. | It’s a valuable piece of advice.
+s Мұражайдың ең бағалы заты осы. | This is the museum’s most valuable thing.
+s Бұл — маусымдық жұмыс. | It’s a seasonal job.
+s Маусымдық жеміс дәмдірек. | Seasonal fruit tastes better.
+s Тарихқа қызығушылығым бар. | I have an interest in history.
+s Сізде қызығушылық болса, көрсетейін. | If you’re interested, let me show you. (polite)
+story kimnin-bolmesi | Он екінші бөлме
+l Том | Сәлеметсіз бе! Мен бөлме брондаған едім. Есімім — Том. | Hello! I had booked a room. My name is Tom.
+l Әкімші | Бір минут… Том деген қонақ бір сағат бұрын келіп қойыпты! | One minute… A guest called Tom came an hour ago, it seems!
+l Том | Қалай? Том — мен ғой! Менде растама бар! | How? But I’m Tom! I have a confirmation!
+l Әкімші | Шынымен де. Кешіріңіз! Он екінші бөлмеге барып көрейік. | Really. I’m sorry! Let’s go and look at room twelve.
+l Том | Есіктің артында біреу ән айтып жатыр… Бұл ән маған таныс! | Somebody’s singing behind the door… I know that song!
+l Дана | Том! Сен де осы қонақүйде ме? | Tom! Are you at this hotel too?
+l Том | Дана! Менің бөлмемде не істеп отырсың? | Dana! What are you doing in my room?
+l Дана | Әкімші «Том досыңыз бұрын төлеп қойған» деді. Мен рақмет айттым! | The receptionist said “Your friend Tom has already paid”. I said thank you!
+l Әкімші | Ой, ұят болды! Мен шатасып кетіппін. Екінші бөлмені тегін береміз. | Oh, how embarrassing! I got mixed up. We’ll give you a second room free.
+l Том | Жарайды. Бірақ таңғы асты Дана төлейді! | All right. But Dana pays for breakfast!
+g таныс | familiar
+q What had Tom done in advance? | booked a room; sent his luggage; called Dana
+q Who is in Tom’s room? | Dana; the receptionist; nobody
+q Why did Dana get the room? | The receptionist got mixed up.; She paid for it.; She had a key.
+q What does the hotel offer? | a second room free; a free breakfast; compensation in money
+task sayahat-shagym | Your hotel room isn’t what you booked. Say what you booked, say what is wrong, say politely what should be done, and react to the answer.
+a say what you booked | брондаған; брондадым; брондап; растама; растамам
+a say what is wrong | бірақ; жоқ; бұзылған; бұзылып; лас; суық; шулы; кішкентай; істемейді; нашар; қате
+a say what should be done | ауыстырып; ауыстыруға; ауыстырыңызшы; керек; беріңізші; бола ма; тазалап; жөндеп; қайтарып; шешіңізші
+a react to the answer | рақмет; жарайды; келісемін; түсіндім; жақсы
+m Сәлеметсіз бе! Мен екі төсекті бөлме брондаған едім, бірақ мұнда бір төсек тұр. Бөлмені ауыстырып беріңізші. Бүгін болмаса, ертең бола ма? Жарайды, рақмет!
+f Ешкім келді. | Ешкім келмеді. | With ешкім and ештеңе the verb is negative too.
+f Бөлме таза болу керек еді. | Бөлме таза болуы керек еді. | When the room is the one that should, the verb takes -ы, -і: болуы керек.

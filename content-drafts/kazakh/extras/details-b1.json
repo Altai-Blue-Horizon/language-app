@@ -97,6 +97,30 @@
    "wrong": "Тамақ ішбей кетті.",
    "right": "Тамақ ішпей кетті.",
    "reason": "After a hard sound -пай, -пей."
+  },
+  {
+   "unit": "oner",
+   "wrong": "Ол қалаға келіпті ғой, мен көрдім.",
+   "right": "Ол қалаға келді, мен көрдім.",
+   "reason": "What you saw yourself takes -ды; -ыпты is for what you heard or found out."
+  },
+  {
+   "unit": "oner",
+   "wrong": "Фильм маған қызықты көрдім.",
+   "right": "Фильм маған қызықты болды.",
+   "reason": "The film was interesting to me: болды."
+  },
+  {
+   "unit": "sayahat",
+   "wrong": "Ешкім келді.",
+   "right": "Ешкім келмеді.",
+   "reason": "With ешкім and ештеңе the verb is negative too."
+  },
+  {
+   "unit": "sayahat",
+   "wrong": "Бөлме таза болу керек еді.",
+   "right": "Бөлме таза болуы керек еді.",
+   "reason": "When the room is the one that should, the verb takes -ы, -і: болуы керек."
   }
  ]
 }

@@ -81,7 +81,7 @@ w рейс | flight, run | a flight, or a run of a bus
 w көтеру | to lift | to lift, to carry
 w терминал | terminal | terminal
 s Пойыз келгенше, шай ішейік. | Let’s have tea until the train comes. | w=Пойыз келгенде дейін, шай ішейік.; Пойыз келгенша, шай ішейік.
-s Мен қайтқанша, осы жерде күт. | Wait here until I come back.
+s Мен қайтқанша, осы жерде күт. | Wait here until I come back. | l=I/until going back/this/at place/wait
 s Күту залы екінші қабатта. | The waiting room is on the second floor.
 s Залда орын жоқ. | There are no seats in the hall.
 s Кезек ұзын екен. | What a long queue!
@@ -133,7 +133,7 @@ s Бензин қалмады! | There’s no petrol left!
 s Бензин қайда сатылады? | Where do they sell petrol?
 s Дөңгелекті ауыстыру керек. | The wheel has to be changed.
 s Көліктің төрт дөңгелегі бар. | A car has four wheels.
-s Көлікті осы жерде тоқтатыңыз. | Stop the car here, please. (polite)
+s Көлікті осы жерде тоқтатыңыз. | Stop the car here, please. (polite) | l=car/this/at place/stop
 s Жаңбыр бізді тоқтатпайды. | Rain won’t stop us.
 s Сақ бол, жолда қар көп! | Be careful, there’s a lot of snow on the road!
 s Сақ жүргізуші асықпайды. | A careful driver doesn’t hurry.
@@ -190,10 +190,10 @@ q What present had Anna bought? | a teapot; a bowl; a book
 q Why were the suitcases mixed up? | They looked alike.; They had no handles.; Anna was late.
 q What is the old man doing? | drinking tea from the teapot; reading her books; eating her qurt
 task zhol-vokzal | You’re at a railway station in Kazakhstan. Ask when the next train to Aral leaves, ask for a ticket, ask which platform it leaves from, and thank the clerk.
-a ask about the next train | келесі пойыз; қашан; нешеде
+a ask about the next train | келесі пойыз; қашан; нешеде; қай уақытта; қай кезде; қаншада
 a ask for a ticket | билет; билетті; билеті; билетін; билеттер
 a ask which platform | платформа; платформадан; платформаға; платформада; платформасы; қай жолдан
-a thank the clerk | рақмет; рахмет
+a thank the clerk | рақмет; рахмет; алғыс
 m Сәлеметсіз бе! Аралға келесі пойыз қашан? Маған бір билет беріңізші, төменгі орын. Қай платформадан кетеді? Рақмет!
 f Астанадан арқылы бардық. | Астана арқылы бардық. | Арқылы stands after the plain word, with no ending.
 f Шамаданым жоғалтты. | Шамаданым жоғалды. | Жоғалу is to get lost, жоғалту to lose something.

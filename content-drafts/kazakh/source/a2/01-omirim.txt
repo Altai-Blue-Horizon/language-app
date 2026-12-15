@@ -26,7 +26,7 @@ s Ағам өткен жылы{жыл} үйленген. | My older brother got 
 s Досым жақында үйленеді. | My friend is getting married soon.
 s Атам — зейнеткер. | My grandfather is retired.
 s Зейнеткерлер таңертең серуендейді. | The pensioners go for a walk in the morning.
-s Отбасы — ең маңызды. | Family is the most important thing.
+s Ең маңыздысы — отбасы. | The most important thing is family.
 s Бұл — маңызды сұрақ. | This is an important question.
 s Бұл жерде көп адам тұрады. | A lot of people live in this place. | l=this/at place/many/person/live
 == oqu-zhyldary | Оқу жылдары | school | -
@@ -92,7 +92,7 @@ s Бұл — үш ұрпақтың үйі. | This is the house of three generati
 p esimde | есімде | I remember | literally in my mind: Ол күн есімде, I remember that day. Есіңде ме? Do you remember?
 s Ол күн есімде. | I remember that day.
 == zhumys-zholy | Жұмыс жолы | work | -
-c kk-a2.has-done | Not yet, never: -ған with емес, or -ма, -ме before it. Мен онда болған емеспін, I’ve never been there. Ол әлі келмеген, she hasn’t come yet.
+c kk-a2.has-done | Never is -ған with емес: Мен онда болған емеспін, I’ve never been there. Not yet is -ған with жоқ: Ол әлі келген жоқ, she hasn’t come yet.
 w зауыт | factory | factory, works
 w аудармашы | translator | translator, interpreter, from аудару, to translate, and -шы, the one who does it
 w аудару | to translate | to translate; to turn over: қазақшаға аудару, to translate into Kazakh
@@ -127,7 +127,7 @@ c kk-a2.place-adjective | -дағы, -дегі, -тағы, -тегі turn a plac
 w мекен | home place | a place to live, home: жаңа мекен, a new home
 w қорап | box | box
 w жүк | load, luggage | load, luggage
-w орналасу | to be located; to settle in | to be located; to settle in: Ауыл өзеннің жанында орналасқан.
+w орналасу | to be located; to settle in | to be located, with -да; to settle in, with -ға: Ауыл өзеннің жанында орналасқан. Бөлмеге орналастым.
 w шағын | small | small, of size: шағын пәтер, a small flat
 w ауыстыру | to change | to change or exchange something: пәтер ауыстыру, to change flats
 w қою | to put | to put, to place
@@ -136,11 +136,11 @@ s Біз жаңа мекенге көштік. | We moved to a new home. | w=Б�
 s Қорапта не бар? | What’s in the box?
 s Қораптарды терезенің жанына қойыңыз.{қою} | Put the boxes beside the window. (polite) | w=Қораптарды терезенің жанында қойыңыз.; Қорапдарды терезенің жанына қойыңыз.{қою}
 s Не етесің? | What can you do? (that’s how it is)
-s Кітапты осы жерге қой.{қою} | Put the book here.
+s Кітапты осы жерге қой.{қою} | Put the book here. | l=book/this/to place/put
 s Жүк көп, көмектесші! | There’s a lot of luggage, help please!
 s Жүкті бесінші қабатқа шығардық. | We took the load up to the fifth floor. | w=Жүкті бесінші қабатқа шығардым біз.; Жүкты бесінші қабатқа шығардық.
 s Үй өзеннің жанында орналасқан. | The house is located by the river. | w=Үй өзеннің жанында орналасқанмын.; Үй өзеннің жанында орналасген.
-s Мен жаңа бөлмеде орналастым. | I settled into the new room. | l=I/new/at room/I settled
+s Мен жаңа бөлмеге орналастым. | I settled into the new room. | l=I/new/to room/I settled
 s Бізде шағын, бірақ жарық пәтер бар. | We have a small but bright flat.
 s Жаңа мекенің ұнай ма? | Do you like your new home?
 s Қоқысты кім шығарады? | Who takes out the rubbish?
@@ -173,8 +173,8 @@ q How many children were there at home? | seven; four; three
 q What did the student lose? | her notebook; her lamp; her hat
 q Who was the student? | Asan’s grandfather; Apa’s brother; her teacher
 task omirim-aityp | Tell a new friend about your life so far. Say where you were born, where you grew up or studied, and what work you have done or what you do now.
-a say where you were born | туған жерім; туғанмын; тудым; туылдым; туылғанмын
-a say where you grew up or studied | балалық шағым; өскенмін; өстім; оқыдым; оқығанмын; бітірдім; бітіргенмін; бітіріп; оқимын; оқып; түстім
+a say where you were born | туған жерім; туған қалам; туған ауылым; дүниеге келдім; туғанмын; тудым; туылдым; туылғанмын
+a say where you grew up or studied | балалық шағым; балалық шағымда; өскенмін; өстім; оқыдым; оқығанмын; бітірдім; бітіргенмін; бітіріп; оқимын; оқып; түстім; курстамын
 a say what work you have done or do | істедім; істегенмін; істеймін; істеп; таптым; болдым; болғанмын; студентпін; зейнеткермін; оқушымын; аудармашымын; мұғаліммін; дәрігермін; мейірбикемін; инженермін; сатушымын; жүргізушімін; аспазбын; әншімін; суретшімін
 m Мен Лондонда туғанмын.{туу} Шағын қалада өскенмін.{өсу} Университетті бітіріп, аудармашы болдым. Қазір мектепте жұмыс істеймін.
 f Мен Таразда туған. | Мен Таразда туғанмын. | In the life story the person ending stays: -мын, -сың, -быз.

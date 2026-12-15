@@ -18,14 +18,14 @@ s Біз шатырда қонамыз. | We’ll sleep in a tent.
 s Арқан алдың ба? | Did you take a rope?
 s Шатырды арқанмен байла. | Tie the tent with a rope.
 s Қолшам шамаданның ішінде. | The torch is in the suitcase.
-s Түнде қолшам қажет. | At night you need a torch.
+s Түнде қолшам қажет. | At night you need a torch. | g=қажет: кажет; қажеттің
 s Тізім жасайық. | Let’s make a list.
 s Тізімде не жоқ? | What’s missing from the list?
 s Жолбасшымыз Алтайды жақсы біледі. | Our guide knows the Altai well.
 s Жолбасшысыз тауға шықпаңыз. | Don’t go into the mountains without a guide. (polite)
 s Бес күнге азық керек. | We need food for five days.
 s Азықты базардан алдық. | We bought the provisions at the market.
-s Қажет заттарды ғана ал. | Take only the things you need.
+s Қажет заттарды ғана ал. | Take only the things you need. | g=Қажет: Кажет; Қажеттің
 s Тауда суық шығар. | It’s probably cold in the mountains.
 s Том әлі ұйықтап жатқан шығар. | Tom is probably still asleep.
 s Ертең жолға шығармыз. | We’ll probably set out tomorrow. | w=Ертең жолға шығармын біз.; Ертең жолға шығерміз.
@@ -46,19 +46,19 @@ w ақырындап | gradually | slowly, bit by bit
 w тастақ | stony | stony, from тас, stone
 s Көпірден өткеннен кейін солға бұрылдық. | After crossing the bridge we turned left. | w=Көпірден өткеннен бұрын солға бұрылдық.; Көпірден өткенге кейін солға бұрылдық.
 s Шай ішкен соң жолға шықтық. | After tea we set out.
-s Жаңбырдан соң күн шықты. | After the rain the sun came out.
+s Жаңбырдан соң күн шықты. | After the rain the sun came out. | l=from rain/after/sun/came out
 s Асуға кешке жеттік. | We reached the pass in the evening.
 s Асуда қатты жел соқты. | A strong wind blew on the pass.
 s Соқпақ орманға кіреді. | The path goes into the forest.
-s Бұл соқпақ тар әрі тастақ. | This path is narrow and stony.
+s Бұл соқпақ тар әрі тастақ. | This path is narrow and stony. | l=this/path/narrow/and also/stony
 s Өзен бойымен жүрдік. | We walked along the river.
 s Жол бойымен ағаштар өседі. | Trees grow along the road.
 s Біз орманда адасып кеттік. | We lost our way in the forest. | l=we/at forest/getting lost/we left
 s Соқпақтан шықпа, адасасың. | Don’t leave the path, you’ll get lost. | l=from path/don’t go out/you get lost
-s Осы жерде тынығайық. | Let’s rest here.
+s Осы жерде тынығайық. | Let’s rest here. | l=this/at place/let us rest
 s Тынығып алған соң, қайта жүрдік. | When we’d had a rest, we went on.
 s Мынау — ең биік тау. | This is the highest mountain.
-s Биік жерде ауа салқын. | The air is cool high up.
+s Биік жерде ауа салқын. | The air is cool high up. | l=high/at place/air/cool
 s Тауға ақырындап көтерілдік. | We climbed the mountain slowly.
 s Құс жоғары көтерілді. | The bird rose high.
 s Ақырындап үйренесің. | You’ll learn bit by bit.
@@ -116,12 +116,12 @@ s Бала шатырға жасырынды. | The child hid in the tent.
 s Мен ағаштың артына жасырындым. | I hid behind a tree.
 s От жағып, шай қайнаттық. | We made a fire and boiled tea.
 s Алдымен от жақтық, сосын шай іштік. | First we made a fire, then we drank tea.
-s Қар жауып жатты, біз шатырда отырдық. | It was snowing and we sat in the tent.
+s Қар жауып жатты, біз шатырда отырдық. | It was snowing and we sat in the tent. | l=snow/falling/was/we/at tent/we sat
 s Отқа жақын отырма. | Don’t sit close to the fire.
 s Шамды кім жақты? | Who lit the lamp?
 s Кірпі шөптің ішінде отыр. | The hedgehog is sitting in the grass.
 s Кірпі түнде жүреді. | Hedgehogs go about at night.
-s Таңда қайта жолға шықтық. | At dawn we set out again.
+s Таңға жақын қайта жолға шықтық. | Towards dawn we set out again.
 s Таңға дейін отырдық. | We sat up until dawn.
 s Таң әдемі болды. | It was a beautiful dawn.
 s Ақыры үйге жеттік! | At last we’re home!
@@ -153,7 +153,7 @@ s Жалпы, сапар сәтті өтті. | On the whole the trip went well.
 s Жалпы жоспар дайын. | The general plan is ready.
 s Бұл — ұмытылмас сапар. | It’s an unforgettable journey.
 s Ұмытылмас күндер болды. | Those were unforgettable days.
-s Біз күнде таңертең көлге баратынбыз. | We used to go to the lake every morning.
+s Біз күнде таңертең көлге баратынбыз. | We used to go to the lake every morning. | l=we/every day/in the morning/to lake/we used to go
 s Мен досыммен мақтанамын. | I’m proud of my friend.
 s Көп мақтанба! | Don’t boast so much! | l=a lot/don’t boast
 s Күн сайын күнделік жаздым. | I wrote in my diary every day.
@@ -177,9 +177,9 @@ q Who went out of the tent? | Asel; Tom; the guide
 q What was the “bear”? | a hedgehog; a wolf; a deer
 q What was gone in the morning? | the bread; the tent; the torch
 task altai-sapar | Tell the story of a journey. Say where you went, say what happened first and what came next, name one problem or surprise, and say how it all was.
-a say where you went | бардым; бардық; шықтық; шықтым; жеттік; жеттім; келдік; келдім; көтерілдік; көтерілдім; болдық; болдым
+a say where you went | бардым; бардық; шықтық; шықтым; жеттік; жеттім; келдік; келдім; көтерілдік; көтерілдім; болдық; болдым; кеттік; кеттім; ұштық; ұштым; қондық; қондым; демалдық; демалдым; жүрдік; жүрдім
 a put the story in order | алдымен; сосын; сонда; содан кейін; кейін; соң; ақыры; соңында; кенет; бірінші; екінші
-a name a problem or a surprise | бірақ; адасып; адастық; адастым; жоғалттым; жоғалтты; жоғалттық; жоғалды; кідірді; кешікті; кешіктік; құлап; құладым; қорықтым; қорықтық; шаршадық; шаршадым; ауырып; ауырдым; жаңбыр; тұман; қасқыр; қасқырдың; аю; кенет
+a name a problem or a surprise | бірақ; адасып; адастық; адастым; жоғалттым; жоғалтты; жоғалттық; жоғалды; жоғалып; ұмытып; ұмыттым; ұмыттық; бұзылды; сынды; үзілді; кідірді; кешікті; кешіктік; құлап; құладым; қорықтым; қорықтық; шаршадық; шаршадым; ауырып; ауырдым; ауырды; жаңбыр; тұман; қасқыр; қасқырдың; аю; кенет
 a say how it was | болды; өтті; ұнады; ұмытылмас; тамаша; екен
 m Жазда біз Алтайға бардық. Алдымен көлдің бойымен жүрдік, сосын тауға көтерілдік. Кенет жаңбыр жауды, біз адасып кеттік. Ақыры жолбасшы бізді тапты. Сапар ұмытылмас болды!
 f Көпірден өткеннен соң кейін. | Көпірден өткеннен кейін. | One of the two is enough: -ғаннан кейін or -ған соң.

@@ -121,7 +121,7 @@ s Мына көріністі фотоға түсірейін. | Let me take a p
 s Жарнама тым көп. | There are too many adverts.
 s Бұл жарнамаға сенбе. | Don’t believe this advert.
 s Бұл ән қазір танымал. | This song is popular now.
-s Сәкен — танымал блогер. | Saken is a popular blogger.
+s Дана — танымал блогер. | Dana is a popular blogger.
 s Блогер болғың келе ме? | Do you want to be a blogger?
 s Менің сен сияқты блогер болғым келеді. | I want to be a blogger like you.
 s Дыбыс жазбасы жоғалып кетті. | The sound recording has got lost.
@@ -191,9 +191,9 @@ q What doesn’t the internet carry? | taste; sound; pictures
 q What should Asan do? | come himself; call again; send a photo
 task internet-qonyrau | You call a friend, but someone else answers. Say who you are, ask for your friend, leave a message (that you’ll call again, or that your friend should call you), and ask them to pass it on.
 a say who you are | атым; есімім; бұл; мен
-a ask for your friend | үйде ме; бар ма; бос па; қайда; керек; сөйлесуге бола ма; сөйлескім келеді; шақырыңызшы; шақырып беріңізші
-a leave a message | хабар; хабарлама; сағат; ертең; кешке; кейін; күтемін; келемін; кешігемін; келсін; хабарлассын; қоңырау шалсын; қоңырау шаламын
-a ask them to pass it on | айтыңызшы; айтып қойыңызшы; жеткізіңізші; айтып қойыңыз; айтыңыз; жеткізіңіз; айтып жіберіңізші; жеткізіп қойыңызшы; айтшы; айтып қойшы
+a ask for your friend | үйде ме; бар ма; бос па; қайда; керек; сөйлесейін; сөйлессем; сөйлесуге бола ма; сөйлескім келеді; шақырыңызшы; шақырып беріңізші; шақырып жіберіңізші
+a leave a message | хабар; хабарлама; сағат; ертең; кешке; кейін; күтемін; келемін; кешігемін; келсін; хабарлассын; хабарласамын; шалсын; шаламын; соқсын
+a ask them to pass it on | айтыңызшы; жеткізіңізші; айтыңыз; жеткізіңіз; айтшы; айтып қойыңызшы; айтып қойыңыз; айтып қойшы; айтып қоясыз ба; айтып жіберіңізші; айтып жіберші; айта аласыз ба; айтасыз ба; жеткізіп қойыңызшы
 m Алло, сәлеметсіз бе! Бұл — Анна. Дана үйде ме? Маған кешке қоңырау шалсын деп айтыңызшы. Рақмет!
 f Сізді жақсы естімеймін тұр. | Сізді жақсы естімей тұрмын. | The person goes on the last verb: естімей тұрмын.
 f Мен туралымен айт. | Мен туралы айт. | Туралы stands alone after its word.

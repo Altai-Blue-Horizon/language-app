@@ -37,7 +37,7 @@ c possessive | Our is -ымыз, -іміз: үйіміз, балаларымыз
 w алғыс | thanks | thanks, gratitude: алғыс айту, to thank
 w кешіру | to forgive | to forgive; кешіріңіз, excuse me, comes from it
 w кешірім | pardon | pardon: кешірім сұраймын, I apologise
-w ренжу | to be hurt | to be hurt or upset with someone: ренжіме, don’t be upset
+w ренжу | to be hurt | to be hurt or upset; with -ға: маған ренжіме, don’t be upset with me
 w кінә | fault | fault: менің кінәм, it’s my fault
 w үшін | for | for, for the sake of; stands after its word: біз үшін, for us
 w шу | noise | noise
@@ -75,7 +75,7 @@ w арнау | to dedicate | to dedicate, to make specially for someone
 w шын | true, real | true, real; truth
 w көпшілік | many people | the public, many people, from көп
 s Сізді мерекемен құттықтаймын! | I congratulate you on the holiday! (polite) | w=Сізге мерекемен құттықтаймын!; Сізді мерекемен құттықтайсың!
-s Біз Асанды туған{туу} күнімен құттықтадық. | We wished Asan a happy birthday.
+s Біз Асанды туған{туу} күнімен құттықтадық. | We wished Asan a happy birthday. | l=we/Asan/of birth/with his day/we congratulated
 s Бақытты болыңыздар!{болу} | Be happy! (several people, polite)
 s Үйлеріңде бақыт болсын! | May there be happiness in your home!
 s Сенің бақытың неде? | What makes you happy? | l=your/your happiness/in what
@@ -123,7 +123,7 @@ s Бұл сөзге бәрі таңғалды. | Everyone was surprised at these
 s Нәресте неге жылап жатыр? | Why is the baby crying?
 s Жылама, бәрі жақсы. | Don’t cry, everything’s fine.
 s Ол үйде жалғыз қалды. | He stayed at home alone.
-s Сәкен — жалғыз бала. | Saken is an only child.
+s Том — жалғыз бала. | Tom is an only child.
 s Мен саған сенемін. | I believe you. | w=Мен сені сенемін.; Мен саған сенесің.
 s Өз күшіңе сен!{сену} | Believe in your own strength!
 s Бұл оңай ғой! | But this is easy!
@@ -162,7 +162,7 @@ s Сабақты бастайық! | Let’s begin the lesson!
 s Сен баста{бастау}, мен көмектесемін. | You start, I’ll help. | l=you/begin/I/I help
 s Досыммен ұзақ сөйлестім. | I had a long talk with my friend.
 s Мен иттен қорқамын. | I’m afraid of dogs. | w=Мен итке қорқамын.; Мен иттен қорқамың.
-s Кейін сөйлесеміз бе? | Shall we talk later?
+s Кейін сөйлесеміз бе? | Shall we talk later? | l=later/we talk together/(question)
 s Қорықпа, ол жақсы ит. | Don’t be afraid, he’s a good dog.
 s Сәл күтіңіз. | Wait a moment, please. (polite)
 s Көршілер шай ішіп, әңгіме айтты. | The neighbours drank tea and told stories.
@@ -188,9 +188,9 @@ q What was the noise? | Asan playing the dombyra; a cat; a film
 q What does Dana do? | She teaches the dombyra.; She’s a doctor.; She’s a student.
 q When does Apa want them to start? | tomorrow; today; next week
 task korshiler-tanysu | You’re Anna and you’ve just moved into a block of flats. Greet your neighbours, introduce yourself, apologise for the noise of the move, and invite them for tea.
-a greet them | сәлеметсіздер ме; сәлеметсіз бе; қайырлы кеш; қайырлы таң; қайырлы күн
+a greet them | сәлеметсіздер ме; сәлеметсіз бе; сәлем; қайырлы кеш; қайырлы таң; қайырлы күн
 a introduce yourself | есімім; атым; аннамын; көршіңізбін; көршілеріңізбін; көршіңіз; көршілеріңіз; танысайық
-a apologise for the noise | кешіріңіздер; кешіріңіз; кешіріңдер; кешірім
+a apologise for the noise | кешіріңіздер; кешіріңіз; кешіріңдер; кешірім; ренжімеңіздер; ренжімеңіз
 a invite them for tea | шайға; шай
 m Сәлеметсіздер ме! Менің есімім — Анна. Мен жаңа көршіңізбін.{көрші} Шу үшін кешіріңіздер.{кешіру} Кешке шайға келіңіздер!
 f Мені ашуланба! | Маған ашуланба! | With ашулану the person takes -ға, -ге.

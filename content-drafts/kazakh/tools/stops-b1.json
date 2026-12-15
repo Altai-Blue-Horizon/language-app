@@ -46,5 +46,17 @@
 "tasks": [
 "densaulyq-kenes"
 ]
+},
+"oner": {
+"story": "fantastika-ma",
+"tasks": [
+"oner-film"
+]
+},
+"sayahat": {
+"story": "kimnin-bolmesi",
+"tasks": [
+"sayahat-shagym"
+]
 }
 }

@@ -93,7 +93,7 @@ s Қатысушылар залда күтіп отыр. | The participants are 
 s Күшті жағыңыз қандай? | What’s your strong side? (polite)
 s Бұл бала өте күшті. | This boy is very strong.
 s Әлсіз жағым — көп асығу. | My weak side is hurrying too much.
-s Ауырғаннан кейін ол әлсіз болып қалды. | After being ill she was weak.
+s Ауырғаннан кейін ол әлсіз болып қалды. | After being ill she was weak. | l=from having been ill/after/she/weak/being/stayed
 s Жақсы қасиеттерің көп. | You have many good qualities.
 s Ең маңызды қасиет — еңбекқор болу. | The most important quality is to be hard-working.
 s Сеніміңізге рақмет! | Thank you for your trust! (polite)
@@ -194,15 +194,15 @@ q Where is the job? | in a kindergarten; in a village; in a restaurant
 q Where are three of the children? | on top of the wardrobe; in the yard; at home
 task zhumys-suhbat | You’re at a short job interview in Kazakh. Introduce yourself, say what you do now, say what experience you have, and name one of your strong sides.
 a introduce yourself | есімім; атым; мен
-a say what you do now | қазір; жүрмін; істеймін; оқимын
+a say what you do now | қазір; жүрмін; істеймін; оқимын; мұғаліммін; студентпін; оқушымын; айналысамын
 a say what experience you have | тәжірибем; болдым; істедім; болғанмын; істегенмін; басқардым; ұйымдастырдым
-a name a strong side | күшті; сенімді; сенімдімін; еңбекқор; еңбекқормын; жауапты; жауаптымын; ынталы; ынталымын; мықты; мықтымын; қасиетім; үйренемін; мейірімді; мейірімдімін; ақылды; ақылдымын
+a name a strong side | күшті; сенімді; сенімдімін; еңбекқор; еңбекқормын; жауапты; жауаптымын; ынталы; ынталымын; мықты; мықтымын; қасиетім; үйренемін; мейірімді; мейірімдімін; ақылды; ақылдымын; жақсы
 m Сәлеметсіз бе! Менің есімім — Анна. Қазір мектепте жұмыс істеп жүрмін. Тәжірибем бар: бес жыл мұғалім болдым. Мен жауапты әрі еңбекқор адаммын.
 task zhumys-habar | Write a short message to your colleagues: greet them, say you’ll be late or can’t come, say why, and say when the meeting starts.
-a greet your colleagues | әріптестер; сәлеметсіздер ме; сәлем
-a say you’ll be late or can’t come | кешігемін; келе алмаймын; бара алмаймын
-a say why | себепті; өйткені; сондықтан
-a say when the meeting starts | жиналыс
+a greet your colleagues | әріптестер; сәлеметсіздер ме; сәлеметсіз бе; сәлем; қайырлы таң; қайырлы күн
+a say you’ll be late or can’t come | кешігемін; кешігіп; келмеймін; бармаймын; келе алмаймын; бара алмаймын; қатыса алмаймын
+a say why | себепті; өйткені; сондықтан; себебі; ауырып; ауырдым; сырқатпын
+a say when the meeting starts | жиналыс; жиналысымыз; басталады; бастаймыз
 m Құрметті әріптестер! Ауа райы себепті кешігемін. Жиналыс сағат он бірде басталады. Рақмет!
 f Мен спортты айналысамын. | Мен спортпен айналысамын. | Айналысу takes -мен, -бен, -пен.
 f Ол келемін айтты. | Ол «келемін» деп айтты. | Between the words said and айту stands деп.

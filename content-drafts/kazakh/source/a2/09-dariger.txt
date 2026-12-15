@@ -20,7 +20,7 @@ s Сақтандыруыңыз бар ма? | Do you have insurance? (polite)
 s Сақтандырусыз дәрігер қымбат. | Without insurance a doctor is expensive.
 s Тіркеу бірінші қабатта. | The registration desk is on the ground floor.
 s Тіркеуден сұраңыз. | Ask at the registration desk. (polite)
-s Қан тапсыру керек. | You need to give blood.
+s Қан тапсыру керек. | You need to give blood. | g=Қан: Кан; Қанның
 s Талдау ертең дайын болады. | The test will be ready tomorrow.
 s Қан талдауы жақсы. | The blood test is good.
 s Маман не деді? | What did the specialist say?
@@ -45,7 +45,7 @@ w қалтырау | to shiver | to shiver
 w тәбет | appetite | appetite
 w мұздау | to freeze | to get very cold, from мұз, ice
 w кеуде | chest | chest
-s Қай жеріңіз ауырады? | Where does it hurt? (polite)
+s Қай жеріңіз ауырады? | Where does it hurt? (polite) | l=which/your place/hurts
 s Тіземнің жоғарғы жағы ауырады. | The upper part of my knee hurts.
 s Тізем кеше ауыра бастады. | My knee began to hurt yesterday.
 s Иығым ауырып тұр. | My shoulder hurts.
@@ -65,7 +65,7 @@ s Суықтан қалтырадым. | I shivered with cold.
 s Тәбетім жоқ. | I have no appetite.
 s Тәбетіңіз қалай? | How’s your appetite? (polite)
 s Қолым мұздап кетті. | My hands are freezing.
-s Аяғым мұздамасын деп шұлық кидім. | I put on socks so that my feet wouldn’t get cold.
+s Аяғым мұздамасын деп шұлық кидім. | I put on socks so that my feet wouldn’t get cold. | l=my foot/let it not freeze/saying/socks/I put on
 s Кеудем ауырып, жөтеліп жүрмін. | My chest hurts and I’ve been coughing.
 s Кеудеңізді тыңдайын. | Let me listen to your chest. (polite)
 == darihanada | Дәріханада | body | -
@@ -133,7 +133,7 @@ s Дағдыны өзгерту қиын. | It’s hard to change a habit. | l=h
 s Тұзды азайтыңыз. | Cut down on salt. (polite) | l=salt/reduce
 s Жұмысты азайтқан жөн. | It would be best to work less.
 s Күтініңіз, әже! | Look after yourself, grandmother! (polite)
-s Ауырсаң, күтінуің керек. | If you’re ill, you need to look after yourself.
+s Ауырсаң, күтінуің керек. | If you’re ill, you need to look after yourself. | l=if you are ill/your to look after yourself/need
 s Суықтан сақтаныңыз. | Beware of the cold. (polite)
 s Ауырған адам күтінеді. | A sick person takes care of themselves. | l=fallen ill/person/looks after himself or herself
 s Тұмаудан қалай сақтанамыз? | How do we protect ourselves from flu?
@@ -191,9 +191,9 @@ q What had Asan planned for tomorrow? | football; a concert; a trip
 q What does Asan find harder than football? | helping his grandmother; reading; listening to music
 task dariger-keneh | You’re at the doctor’s. Say what hurts and since when, say whether you have a temperature or a cough, and ask for advice.
 a say what hurts | ауырады; ауыра; ауырып; ауырды; айналады; айналып
-a say since when | кеше; кешеден; бері; бүгін; күн; апта; таңертең
-a say whether you have a temperature or a cough | қызуым; қызу; жөтел; жөтелім; жөтеліп; жөтелемін; жөтелдім; жөтелмеймін
-a ask for advice | кеңес; кеңесіңіз; не істеуім; не істеймін; не істейін; керек; жөн; бола ма
+a say since when | кеше; кешеден; бері; бүгін; күн; апта; ай; түнде; түннен; таңертең; дүйсенбіден; сейсенбіден; сәрсенбіден; бейсенбіден; жұмадан; сенбіден; жексенбіден
+a say whether you have a temperature or a cough | қызуым; қызу; температурам; температура; жөтел; жөтелім; жөтеліп; жөтелемін; жөтелдім; жөтелмеймін
+a ask for advice | кеңес; кеңесіңіз; не істеуім; не істеймін; не істейін; қандай дәрі; керек; жөн; бола ма; ішейін
 m Сәлеметсіз бе! Кеше асқазаным ауыра бастады. Қызуым жоқ. Не істеуім керек?
 f Менің бас ауырады. | Менің басым ауырады. | The body part takes my: басым, тізем, қолым.
 f Мен демалған жөнмін. | Маған демалған жөн. | Жөн takes no person ending; who it is for takes -ға, -ге.

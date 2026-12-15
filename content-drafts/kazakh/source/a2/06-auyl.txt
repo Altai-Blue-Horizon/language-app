@@ -54,7 +54,7 @@ s Қойшы түнде де ұйықтамайды. | The shepherd doesn’t sl
 s Жазда отбасымыз жайлауға көшеді. | In summer our family moves to the summer pasture. | w=Жазда отбасымыз жайлауда көшеді.; Жазда отбасымыз жайлауға көшемін.
 s Жайлауда ауа салқын. | The air is cool on the summer pasture.
 s Кеше құлын туды. | A foal was born yesterday.
-s Кеше туған құлын қайда? | Where’s the foal that was born yesterday?
+s Кеше туған{туу} құлын қайда? | Where’s the foal that was born yesterday? | l=yesterday/was born/foal/where
 s Құлын анасының жанында жүр. | The foal is walking beside its mother.
 s Қозы кішкентай, бірақ тез жүгіреді. | The lamb is small, but it runs fast.
 s Апам сиыр сауып жатыр. | My apa is milking the cow.
@@ -118,7 +118,7 @@ s Арал — тұзды көл, бірақ оны теңіз дейді. | The
 s Теңіз суы тұзды болады. | Sea water is salty.
 s Жағада балалар ойнап жүр. | Children are playing on the shore.
 s Өзеннің екі жағасында ауыл бар. | There are villages on both banks of the river.
-s Бұл жер терең, абайла! | It’s deep here, be careful!
+s Бұл жер терең, абайла! | It’s deep here, be careful! | l=this/place/deep/be careful
 s Көл терең бе? | Is the lake deep?
 s Көлдің суы мөлдір. | The water of the lake is clear.
 s Таудан мөлдір су келеді. | Clear water comes from the mountains.
@@ -160,11 +160,11 @@ s Көптеген елде болдым. | I’ve been to many countries.
 s Ауылдың да артықшылығы бар. | The village has its advantages too.
 s Ең үлкен артықшылығы — таза ауа. | Its greatest advantage is clean air.
 s Кемшілігі неде? | What’s the disadvantage?
-s Әр жердің кемшілігі болады. | Every place has its disadvantages.
+s Әр жердің кемшілігі болады. | Every place has its disadvantages. | l=every/of place/its disadvantage/will be
 s Екі қаланы салыстырайық. | Let’s compare the two cities.
 s Мені ағаммен салыстырма! | Don’t compare me with my brother!
 s Ауылымыз көп өзгерді. | Our village has changed a lot.
-s Сен өзгермегенсің! | You haven’t changed!
+s Сен өзгермегенсің! | You haven’t changed! | l=you/you haven’t changed
 s Қалған ақшаны сақтадым. | I kept the rest of the money.
 s Қалғандары кейін келеді. | The rest will come later. | l=the rest of them/later/come
 s Жастар жұмыс іздеп кетеді. | The young people leave to look for work.
@@ -182,15 +182,16 @@ l Ата | Ал үйдің үстінде ше? | And on top of the house?
 l Том | Не? Ой, анау тұр! Ол қалай шықты? | What? Oh, there it is! How did it get up there?
 l Ата | Ол үнемі солай. Біз оны «бастық» дейміз. | It’s always like that. We call it “the boss”.
 l Том | Енді ол қалай түседі? | And how will it get down now?
-l Ата | Өзі түседі. Шелекке шөп сал. Бастықтың да асы керек! | It’ll come down by itself. Put some hay in the bucket. Even a boss needs his dinner!
+l Ата | Өзі түседі. Шелекке шөп сал. Бастыққа да ас керек! | It’ll come down by itself. Put some hay in the bucket. Even a boss needs his dinner!
+g солай | so, like that
 q How many goats were there in the morning? | fifteen; fourteen; five
 q Where was the goat? | on top of the house; in the barn; by the well
 q What do they call it? | the boss; the shepherd; the foal
 q How does it come down? | by itself, for some hay; Tom carries it; It jumps into the well.
 task auyl-qala | A Kazakh friend asks where life is better, in a city or in a village. Say where you lived before, name one good thing and one bad thing about it, and say where you’d like to live.
 a say where you lived before | тұратынмын; тұрдым; тұрғанмын; өстім; өскенмін
-a name a good thing | артықшылығы; жақсы; таза; тыныш; әдемі; қызықты; көбірек; мүмкіндік
+a name a good thing | артықшылығы; жақсы; таза; тыныш; әдемі; қызықты; көбірек; мүмкіндік; қонақжай; ыңғайлы; арзан; оңай; жақын; көп
 a name a bad thing | кемшілігі; кемшілік; бірақ; шулы; шу; кептеліс; қымбат; алыс; қиын; суық; ыстық; аз; жоқ; тыныш емес; таза емес
-a say where you want to live | келеді; ұнайды; қалаймын
+a say where you want to live | келеді; ұнайды; қалаймын; көшемін
 m Бұрын мен ауылда тұратынмын. Артықшылығы — таза ауа, ал кемшілігі — жұмыс аз. Қазір қалада тұрғым келеді.
 f Мен ауылда тұратын. | Мен ауылда тұратынмын. | With мен the ending -мын stays after -атын.

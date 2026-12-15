@@ -121,7 +121,7 @@ s Мақсатың бар ма? | Do you have a goal?
 s Бұл — қиын шешім. | It’s a hard decision.
 s Біз бірге шешім қабылдадық. | We made a decision together.
 s Мені университетке қабылдады! | The university has accepted me!
-s Әсел грант алды. | Asel won a scholarship.
+s Әсел грант алды. | Asel won a scholarship. | g=грант: гранттың; грантқа
 s Грантсыз оқу қымбат. | Studying without a grant is expensive. | l=without grant/to study/expensive
 s Шетелде оқығың келе ме? | Do you want to study abroad? | l=at abroad/your wish to study/comes/(question)
 s Шетелге шығу — менің арманым. | Going abroad is my dream.
@@ -161,7 +161,7 @@ s Алдымен тіркелу керек. | First you have to register.
 s Мен кеше сайтта тіркелдім. | I registered on the website yesterday.
 s Бұл роман қазақша жазылған. | This novel is written in Kazakh.
 s Романды бір күнде оқып шықтым. | I read the novel in one day.
-s Әжем ертегі айтатын. | My grandmother used to tell fairy tales.
+s Әжем ертегі айтатын. | My grandmother used to tell fairy tales. | g=ертегі: ертегінің; ертегіге
 s Аудармасы бар ма? | Is there a translation?
 s Аударма жақсы шықты. | The translation came out well.
 s Бұл романда үш жүз бет бар. | There are three hundred pages in this novel.
@@ -176,7 +176,7 @@ l Том | Асан, ертең тарихтан емтихан бар! Мен �
 l Асан | Уайымдама. Қайталасақ, бәрі сәтті болады. | Don’t worry. If we revise, it’ll all go well.
 l Том | Мен бүкіл оқулықты жаттап алмақшымын! | I’m planning to learn the whole textbook by heart!
 l Асан | Бір түнде ме? Үш жүз бет бар ғой! | In one night? There are three hundred pages!
-l Том | Сондықтан кофе ішіп, таңертеңге дейін оқимын. | So I’ll drink coffee and read until morning.
+l Том | Сондықтан кофе ішіп, таңертеңге дейін оқимын. | So I’ll drink coffee and study until morning.
 l Асан | (ертеңіне) Том, емтихан қалай өтті? | (the next day) Tom, how did the exam go?
 l Том | Білмеймін. Мен оны тапсырған жоқпын. | I don’t know. I didn’t take it.
 l Асан | Неге? | Why not?

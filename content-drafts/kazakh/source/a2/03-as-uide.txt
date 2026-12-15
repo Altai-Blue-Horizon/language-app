@@ -84,7 +84,7 @@ s Нан пеште пісіп жатыр. | The bread is baking in the oven.
 s Пешті қосып берші. | Switch on the oven for me, please. | l=oven/switching on/give
 s Сүт тоңазытқышта тұр. | The milk is in the fridge.
 s Тоңазытқышта қаймақ қалды ма? | Is there any cream left in the fridge?
-s Шәйнек қайнады! | The kettle’s boiling!
+s Шәйнек қайнады! | The kettle has boiled!
 s Су қайнаса, күріш салыңыз. | When the water boils, put in the rice. (polite) | l=water/if it boils/rice/put
 s Таза сүлгі бар ма? | Is there a clean towel?
 s Сүлгіні терезенің жанына қой.{қою} | Put the towel by the window.
@@ -96,7 +96,7 @@ w пісу | to cook, to ripen | to be cooked, to be ready; of fruit, to ripen. 
 w тастау | to throw, to give up | to throw, to throw away; to give something up
 s Алма пісті, жеп көріңіз! | The apples are ripe, try one! (polite) | l=apple/ripened/eating/see
 == qonaq-kutu | Қонақ күту | food | -
-c kk-a2.is-done | Was made: -ыл-, -ін- before the ending: жасалған, made; пісірілген, cooked. You’ll see it on menus; you don’t have to say it yet.
+c kk-a2.is-done | Was made: -ыл-, -іл-, after a vowel -л-, before the ending: пісірілген, cooked; жасалған, made. You’ll see it on menus; you don’t have to say it yet.
 w қонақжай | hospitable | hospitable, from қонақ, guest, and жай, place
 w құрмет | respect | respect, honour
 w көрсету | to show | to show
@@ -178,7 +178,7 @@ q Where was it? | in the white box; in the fridge; in the teapot
 q What does Apa ask for? | tea without sugar; more pilaf; salt
 task asui-rezept | A friend wants to cook a dish you know. Say what is needed for it, give two or three steps, and invite him or her to taste it.
 a say what is needed | керек; жеткілікті
-a give the steps | содан кейін; алдымен; сосын; қуыр; қайнат; араластыр; қос; сал; құй; тура; кес; қуырыңыз; қайнатыңыз; араластырыңыз; қосыңыз; салыңыз; құйыңыз; тураңыз; кесіңіз; қуырамыз; қайнатамыз; қосамыз; саламыз; турап; кесіп; қуырып
+a give the steps | содан кейін; алдымен; сосын; қуыр; қайнат; араластыр; қос; сал; құй; тура; кес; иле; пісір; қуырыңыз; қайнатыңыз; араластырыңыз; қосыңыз; салыңыз; құйыңыз; тураңыз; кесіңіз; илеңіз; пісіріңіз; қуырамыз; қайнатамыз; араластырамыз; қосамыз; саламыз; құямыз; тураймыз; кесеміз; илейміз; пісіреміз; қуырып; қайнатып; араластырып; қосып; салып; құйып; турап; кесіп; илеп; пісіріп
 a invite to taste | дәмін; жеп көр; жеп көрші; жеп көріңіз; жеп көріңізші; ас болсын
 m Палау пісіру үшін ет, күріш, сәбіз керек. Алдымен етті пиязбен қуыр. Сосын күріш пен су қос. Дәмін көр, ас болсын!
 f Нан алу үшінге бардым. | Нан алу үшін бардым. | Үшін takes no ending; the verb before it stays in -у.

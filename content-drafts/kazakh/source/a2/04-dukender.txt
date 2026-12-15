@@ -31,7 +31,7 @@ s Түсін{түс} өзіңіз таңдаңыз. | Choose the colour yourself
 w баға | price; mark | price; also a mark at school
 w пайыз | per cent | per cent
 s Бағасын айтыңызшы. | Tell me the price, please. (polite)
-s Елу пайыз дайын. | Fifty per cent is done.
+s Елу пайызы дайын. | Fifty per cent of it is done.
 == tehnika | Телефон мен ноутбук | things | -
 c kk-a2.like | -дай, -дей, -тай, -тей: like, as … as: қардай ақ, white as snow; кітаптай, like a book.
 w ноутбук | laptop | laptop
@@ -176,7 +176,7 @@ l Асан | Көрсетші. Том, екеуі де сол аяққа арн�
 l Том | Не? Мүмкін емес! | What? Impossible!
 l Асан | Енді түсіндім, жеңілдік неге сондай үлкен болды! | Now I understand why the discount was so big!
 l Том | Дүкенге хат жазайық. «Құрметті дүкен, менде екі сол етік бар…» | Let’s write to the shop. “Dear shop, I have two left boots…”
-l Асан | Жауап келді: «Кешіріңіз! Бір адам екі оң етік алыпты. Ол да бізге хат жазды!» | An answer’s come: “We’re sorry! Somebody got two right boots. He’s written to us too!”
+l Асан | Жауап келді: «Кешіріңіз! Бір адам екі оң етік алған. Ол да бізге хат жазды!» | An answer’s come: “We’re sorry! Somebody got two right boots. He’s written to us too!”
 l Том | Ол қай қалада тұрады екен? | I wonder which city he lives in?
 l Асан | Алматыда. Біздің көшеде! | In Almaty. In our street!
 g керемет | wonderful
@@ -186,7 +186,7 @@ q Who did Tom want to write to? | the shop; the post office; his neighbour
 q Where does the other buyer live? | in their street; in another city; in London
 task dukender-qaitaru | You bought a phone yesterday and it doesn’t work. In the shop, say when you bought it, say what’s wrong, and ask to exchange it or to get your money back.
 a say when you bought it | кеше
-a say what is wrong | ақау; ақауы; сынып; сынды; сынған; істемейді; істемей; қосылмайды; қосылмай
+a say what is wrong | ақау; ақауы; сынып; сынды; сынған; бұзылып; бұзылды; бұзылған; істемейді; істемей; қосылмайды; қосылмай
 a ask for an exchange or your money | ауыстырып; ауыстыра; ауыстыруға; ауыстырыңыз; ауыстырыңызшы; ауыстырғым; қайтарып; қайтара; қайтаруға; қайтарыңыз; қайтарыңызшы; қайтарғым
 m Сәлеметсіз бе! Мен кеше осы телефонды алдым, бірақ ол жұмыс істемейді. Түбіртегім бар. Ауыстырып беріңізші.
 f Бұл анау арзанырақ. | Бұл анадан арзанырақ. | The thing compared with takes -дан, -ден.
