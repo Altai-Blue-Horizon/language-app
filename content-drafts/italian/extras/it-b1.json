@@ -269,8 +269,8 @@
     "bene-4",
     "prest-38",
     "sapor-67",
-    "guast-58",
-    "impre-56",
+    "guast-60",
+    "impre-57",
     "cultu-10"
    ],
    "choices": [
@@ -447,13 +447,13 @@
    "lesson": "una-svolta",
    "gap": [
     "vita-39",
-    "impre-38"
+    "impre-39"
    ],
    "whole": [
     "vita-39",
     "verde-24",
-    "impre-20",
-    "impre-38",
+    "impre-21",
+    "impre-39",
     "arte-87"
    ],
    "choices": [
@@ -577,12 +577,12 @@
    "lesson": "ho-cominciato-a",
    "gap": [
     "vita-51",
-    "spero-82"
+    "spero-83"
    ],
    "whole": [
     "vita-50",
     "vita-51",
-    "spero-82",
+    "spero-83",
     "bene-84",
     "cultu-73"
    ],
@@ -839,7 +839,7 @@
    "whole": [
     "vita-70",
     "vita-72",
-    "impre-84"
+    "impre-85"
    ],
    "choices": [
     [
@@ -992,7 +992,7 @@
     "vita-84",
     "spero-34",
     "senti-9",
-    "impre-55"
+    "impre-56"
    ],
    "choices": [
     [
@@ -1553,7 +1553,7 @@
    "whole": [
     "carat-41",
     "carat-42",
-    "guast-18"
+    "guast-19"
    ],
    "choices": [
     [
@@ -1631,7 +1631,7 @@
    "whole": [
     "carat-49",
     "carat-50",
-    "studi-96"
+    "studi-97"
    ],
    "choices": [
     [
@@ -1683,7 +1683,7 @@
    "whole": [
     "carat-53",
     "carat-54",
-    "impre-77"
+    "impre-78"
    ],
    "choices": [
     [
@@ -2188,7 +2188,7 @@
     "spero-1",
     "spero-2",
     "spero-25",
-    "spero-72",
+    "spero-73",
     "verde-49",
     "cultu-73"
    ],
@@ -2201,7 +2201,7 @@
     "spero-29",
     "spero-35",
     "spero-41",
-    "spero-72",
+    "spero-73",
     "candi-48",
     "verde-49",
     "impre-19",
@@ -2776,10 +2776,12 @@
   "e-importante-che/w:fare": {
    "lesson": "e-importante-che",
    "gap": [
-    "spero-54"
+    "spero-54",
+    "spero-55"
    ],
    "whole": [
-    "spero-54"
+    "spero-54",
+    "spero-55"
    ],
    "choices": [
     [
@@ -2799,13 +2801,13 @@
   "e-importante-che/w:potere": {
    "lesson": "e-importante-che",
    "gap": [
-    "spero-55",
-    "spero-56"
+    "spero-56",
+    "spero-57"
    ],
    "whole": [
-    "spero-55",
     "spero-56",
-    "spero-59"
+    "spero-57",
+    "spero-60"
    ],
    "choices": [
     [
@@ -2825,12 +2827,12 @@
   "e-importante-che/w:venire": {
    "lesson": "e-importante-che",
    "gap": [
-    "spero-57",
-    "spero-58"
+    "spero-58",
+    "spero-59"
    ],
    "whole": [
-    "spero-57",
-    "spero-58"
+    "spero-58",
+    "spero-59"
    ],
    "choices": [
     [
@@ -2875,12 +2877,12 @@
   "e-importante-che/c:peccato-che": {
    "lesson": "e-importante-che",
    "phraseGap": [
-    "spero-59",
-    "spero-60"
+    "spero-60",
+    "spero-61"
    ],
    "whole": [
-    "spero-59",
-    "spero-60"
+    "spero-60",
+    "spero-61"
    ],
    "choices": [
     [
@@ -2900,12 +2902,12 @@
   "e-importante-che/c:e-ora-che": {
    "lesson": "e-importante-che",
    "phraseGap": [
-    "spero-61",
-    "spero-62"
+    "spero-62",
+    "spero-63"
    ],
    "whole": [
-    "spero-61",
-    "spero-62"
+    "spero-62",
+    "spero-63"
    ],
    "choices": [
     [
@@ -2925,12 +2927,12 @@
   "e-importante-che/w:giustizia": {
    "lesson": "e-importante-che",
    "gap": [
-    "spero-63",
-    "spero-64"
+    "spero-64",
+    "spero-65"
    ],
    "whole": [
-    "spero-63",
-    "spero-64"
+    "spero-64",
+    "spero-65"
    ],
    "choices": [
     [
@@ -2950,13 +2952,13 @@
   "e-importante-che/w:inutile": {
    "lesson": "e-importante-che",
    "gap": [
-    "spero-65",
-    "spero-66"
+    "spero-66",
+    "spero-67"
    ],
    "whole": [
-    "spero-65",
     "spero-66",
-    "spero-68"
+    "spero-67",
+    "spero-69"
    ],
    "choices": [
     [
@@ -2976,12 +2978,12 @@
   "e-importante-che/w:insistere": {
    "lesson": "e-importante-che",
    "gap": [
-    "spero-67",
-    "spero-68"
+    "spero-68",
+    "spero-69"
    ],
    "whole": [
-    "spero-67",
-    "spero-68"
+    "spero-68",
+    "spero-69"
    ],
    "choices": [
     [
@@ -3001,12 +3003,12 @@
   "e-importante-che/w:permettere": {
    "lesson": "e-importante-che",
    "gap": [
-    "spero-69",
-    "spero-70"
+    "spero-70",
+    "spero-71"
    ],
    "whole": [
-    "spero-69",
-    "spero-70"
+    "spero-70",
+    "spero-71"
    ],
    "choices": [
     [
@@ -3026,12 +3028,12 @@
   "prima-che-sia-tardi/c:a-patto-che": {
    "lesson": "prima-che-sia-tardi",
    "phraseGap": [
-    "spero-74",
-    "spero-75"
+    "spero-75",
+    "spero-76"
    ],
    "whole": [
-    "spero-74",
-    "spero-75"
+    "spero-75",
+    "spero-76"
    ],
    "choices": [
     [
@@ -3051,12 +3053,12 @@
   "prima-che-sia-tardi/w:approfittare": {
    "lesson": "prima-che-sia-tardi",
    "gap": [
-    "spero-76",
-    "spero-77"
+    "spero-77",
+    "spero-78"
    ],
    "whole": [
-    "spero-76",
-    "spero-77"
+    "spero-77",
+    "spero-78"
    ],
    "choices": [
     [
@@ -3076,12 +3078,12 @@
   "prima-che-sia-tardi/c:mettersi-d-accordo": {
    "lesson": "prima-che-sia-tardi",
    "phraseGap": [
-    "spero-78",
-    "spero-79"
+    "spero-79",
+    "spero-80"
    ],
    "whole": [
-    "spero-78",
-    "spero-79"
+    "spero-79",
+    "spero-80"
    ],
    "choices": [
     [
@@ -3101,12 +3103,12 @@
   "prima-che-sia-tardi/w:scadenza": {
    "lesson": "prima-che-sia-tardi",
    "gap": [
-    "spero-80",
-    "spero-81"
+    "spero-81",
+    "spero-82"
    ],
    "whole": [
-    "spero-80",
-    "spero-81"
+    "spero-81",
+    "spero-82"
    ],
    "choices": [
     [
@@ -3126,12 +3128,12 @@
   "prima-che-sia-tardi/c:in-tempo": {
    "lesson": "prima-che-sia-tardi",
    "phraseGap": [
-    "spero-82",
-    "spero-83"
+    "spero-83",
+    "spero-84"
    ],
    "whole": [
-    "spero-82",
-    "spero-83"
+    "spero-83",
+    "spero-84"
    ],
    "choices": [
     [
@@ -3151,12 +3153,12 @@
   "prima-che-sia-tardi/w:rimedio": {
    "lesson": "prima-che-sia-tardi",
    "gap": [
-    "spero-84",
-    "spero-85"
+    "spero-85",
+    "spero-86"
    ],
    "whole": [
-    "spero-84",
     "spero-85",
+    "spero-86",
     "verde-47"
    ],
    "choices": [
@@ -3177,12 +3179,12 @@
   "prima-che-sia-tardi/c:meglio-tardi-che-mai": {
    "lesson": "prima-che-sia-tardi",
    "phraseGap": [
-    "spero-86",
-    "spero-87"
+    "spero-87",
+    "spero-88"
    ],
    "whole": [
-    "spero-86",
-    "spero-87"
+    "spero-87",
+    "spero-88"
    ],
    "choices": [
     [
@@ -3202,12 +3204,12 @@
   "prima-che-sia-tardi/w:prepararsi": {
    "lesson": "prima-che-sia-tardi",
    "gap": [
-    "spero-88",
-    "spero-89"
+    "spero-89",
+    "spero-90"
    ],
    "whole": [
-    "spero-88",
-    "spero-89"
+    "spero-89",
+    "spero-90"
    ],
    "choices": [
     [
@@ -3227,12 +3229,12 @@
   "prima-che-sia-tardi/w:preparare": {
    "lesson": "prima-che-sia-tardi",
    "gap": [
-    "spero-90",
-    "spero-91"
+    "spero-91",
+    "spero-92"
    ],
    "whole": [
-    "spero-90",
-    "spero-91"
+    "spero-91",
+    "spero-92"
    ],
    "choices": [
     [
@@ -3252,11 +3254,11 @@
   "prima-che-sia-tardi/w:addio": {
    "lesson": "prima-che-sia-tardi",
    "gap": [
-    "spero-92"
+    "spero-93"
    ],
    "whole": [
-    "spero-92",
-    "spero-93"
+    "spero-93",
+    "spero-94"
    ],
    "choices": [
     [
@@ -3276,11 +3278,11 @@
   "prima-che-sia-tardi/w:sparire": {
    "lesson": "prima-che-sia-tardi",
    "gap": [
-    "spero-94"
+    "spero-95"
    ],
    "whole": [
-    "spero-94",
-    "spero-95"
+    "spero-95",
+    "spero-96"
    ],
    "choices": [
     [
@@ -3664,7 +3666,7 @@
     "bene-35",
     "bene-97",
     "sapor-4",
-    "guast-43",
+    "guast-45",
     "senti-86",
     "verde-47",
     "arte-51"
@@ -3994,7 +3996,7 @@
    "whole": [
     "bene-63",
     "bene-64",
-    "guast-27"
+    "guast-28"
    ],
    "choices": [
     [
@@ -4568,7 +4570,7 @@
    "whole": [
     "prest-15",
     "prest-16",
-    "guast-73",
+    "guast-75",
     "verde-15",
     "cultu-42"
    ],
@@ -4595,7 +4597,7 @@
    "whole": [
     "prest-17",
     "prest-18",
-    "guast-25"
+    "guast-26"
    ],
    "choices": [
     [
@@ -4677,7 +4679,7 @@
     "prest-71",
     "prest-83",
     "sapor-48",
-    "guast-14",
+    "guast-15",
     "cultu-17",
     "cultu-24"
    ],
@@ -4989,7 +4991,7 @@
     "prest-49",
     "prest-50",
     "senti-30",
-    "impre-92"
+    "impre-93"
    ],
    "choices": [
     [
@@ -5292,7 +5294,7 @@
    "whole": [
     "prest-78",
     "prest-79",
-    "guast-38"
+    "guast-40"
    ],
    "choices": [
     [
@@ -6071,14 +6073,14 @@
     "sapor-48",
     "sapor-49",
     "verde-64",
-    "impre-64",
+    "impre-65",
     "cultu-30"
    ],
    "whole": [
     "sapor-48",
     "sapor-49",
     "verde-64",
-    "impre-64",
+    "impre-65",
     "cultu-30"
    ],
    "choices": [
@@ -6154,12 +6156,12 @@
    "gap": [
     "sapor-55",
     "sapor-56",
-    "impre-66"
+    "impre-67"
    ],
    "whole": [
     "sapor-55",
     "sapor-56",
-    "impre-66"
+    "impre-67"
    ],
    "choices": [
     [
@@ -6719,7 +6721,7 @@
    "whole": [
     "guast-8",
     "guast-9",
-    "guast-45"
+    "guast-47"
    ],
    "choices": [
     [
@@ -6766,13 +6768,13 @@
   "si-e-rotto-tutto/w:togliere": {
    "lesson": "si-e-rotto-tutto",
    "gap": [
-    "guast-16",
-    "guast-17"
+    "guast-17",
+    "guast-18"
    ],
    "whole": [
-    "guast-13",
-    "guast-16",
-    "guast-17"
+    "guast-14",
+    "guast-17",
+    "guast-18"
    ],
    "choices": [
     [
@@ -6792,14 +6794,14 @@
   "si-e-rotto-tutto/w:presa": {
    "lesson": "si-e-rotto-tutto",
    "gap": [
-    "guast-14"
+    "guast-15"
    ],
    "whole": [
     "guast-12",
-    "guast-14",
-    "guast-25",
-    "guast-33",
-    "guast-34"
+    "guast-15",
+    "guast-26",
+    "guast-34",
+    "guast-35"
    ],
    "choices": [
     [
@@ -6820,11 +6822,13 @@
   "si-e-rotto-tutto/w:spina": {
    "lesson": "si-e-rotto-tutto",
    "gap": [
-    "guast-12"
+    "guast-12",
+    "guast-13"
    ],
    "whole": [
     "guast-12",
-    "guast-13"
+    "guast-13",
+    "guast-14"
    ],
    "choices": [
     [
@@ -6845,12 +6849,12 @@
   "si-e-rotto-tutto/w:attaccare": {
    "lesson": "si-e-rotto-tutto",
    "gap": [
-    "guast-18",
-    "guast-19"
+    "guast-19",
+    "guast-20"
    ],
    "whole": [
-    "guast-18",
-    "guast-19"
+    "guast-19",
+    "guast-20"
    ],
    "choices": [
     [
@@ -6870,13 +6874,13 @@
   "si-e-rotto-tutto/w:perdita": {
    "lesson": "si-e-rotto-tutto",
    "gap": [
-    "guast-20",
-    "guast-21"
+    "guast-21",
+    "guast-22"
    ],
    "whole": [
-    "guast-20",
     "guast-21",
-    "guast-31"
+    "guast-22",
+    "guast-32"
    ],
    "choices": [
     [
@@ -6896,12 +6900,12 @@
   "si-e-rotto-tutto/w:asciutto": {
    "lesson": "si-e-rotto-tutto",
    "gap": [
-    "guast-24",
-    "guast-25"
+    "guast-25",
+    "guast-26"
    ],
    "whole": [
-    "guast-24",
     "guast-25",
+    "guast-26",
     "verde-4"
    ],
    "choices": [
@@ -6922,13 +6926,13 @@
   "si-e-rotto-tutto/w:bagnato": {
    "lesson": "si-e-rotto-tutto",
    "gap": [
-    "guast-22",
     "guast-23",
+    "guast-24",
     "senti-44"
    ],
    "whole": [
-    "guast-22",
     "guast-23",
+    "guast-24",
     "senti-44"
    ],
    "choices": [
@@ -6950,12 +6954,12 @@
   "il-tecnico/w:tecnico": {
    "lesson": "il-tecnico",
    "gap": [
-    "guast-29",
-    "guast-30"
+    "guast-30",
+    "guast-31"
    ],
    "whole": [
-    "guast-29",
-    "guast-30"
+    "guast-30",
+    "guast-31"
    ],
    "choices": [
     [
@@ -6976,11 +6980,11 @@
   "il-tecnico/w:idraulico": {
    "lesson": "il-tecnico",
    "gap": [
-    "guast-32"
+    "guast-33"
    ],
    "whole": [
-    "guast-31",
-    "guast-32"
+    "guast-32",
+    "guast-33"
    ],
    "choices": [
     [
@@ -7001,11 +7005,11 @@
   "il-tecnico/w:elettricista": {
    "lesson": "il-tecnico",
    "gap": [
-    "guast-34"
+    "guast-35"
    ],
    "whole": [
-    "guast-33",
-    "guast-34"
+    "guast-34",
+    "guast-35"
    ],
    "choices": [
     [
@@ -7025,12 +7029,12 @@
   "il-tecnico/w:preventivo": {
    "lesson": "il-tecnico",
    "gap": [
-    "guast-35",
-    "guast-36"
+    "guast-36",
+    "guast-37"
    ],
    "whole": [
-    "guast-35",
-    "guast-36"
+    "guast-36",
+    "guast-37"
    ],
    "choices": [
     [
@@ -7050,10 +7054,12 @@
   "il-tecnico/c:pezzo-di-ricambio": {
    "lesson": "il-tecnico",
    "phraseGap": [
-    "guast-37"
+    "guast-38",
+    "guast-39"
    ],
    "whole": [
-    "guast-37"
+    "guast-38",
+    "guast-39"
    ],
    "choices": [
     [
@@ -7073,14 +7079,14 @@
   "il-tecnico/w:fattura": {
    "lesson": "il-tecnico",
    "gap": [
-    "guast-39",
-    "guast-40",
-    "guast-56"
+    "guast-41",
+    "guast-42",
+    "guast-58"
    ],
    "whole": [
-    "guast-39",
-    "guast-40",
-    "guast-56"
+    "guast-41",
+    "guast-42",
+    "guast-58"
    ],
    "choices": [
     [
@@ -7101,12 +7107,12 @@
   "il-tecnico/w:motore": {
    "lesson": "il-tecnico",
    "gap": [
-    "guast-41",
-    "guast-42"
+    "guast-43",
+    "guast-44"
    ],
    "whole": [
-    "guast-41",
-    "guast-42"
+    "guast-43",
+    "guast-44"
    ],
    "choices": [
     [
@@ -7126,12 +7132,13 @@
   "il-tecnico/w:meccanico": {
    "lesson": "il-tecnico",
    "gap": [
-    "guast-43",
-    "guast-44"
+    "guast-45",
+    "guast-46"
    ],
    "whole": [
-    "guast-43",
-    "guast-44"
+    "guast-39",
+    "guast-45",
+    "guast-46"
    ],
    "choices": [
     [
@@ -7152,12 +7159,12 @@
   "il-tecnico/w:sostituire": {
    "lesson": "il-tecnico",
    "gap": [
-    "guast-45",
-    "guast-46"
+    "guast-47",
+    "guast-48"
    ],
    "whole": [
-    "guast-45",
-    "guast-46"
+    "guast-47",
+    "guast-48"
    ],
    "choices": [
     [
@@ -7177,12 +7184,12 @@
   "il-tecnico/w:urgente": {
    "lesson": "il-tecnico",
    "gap": [
-    "guast-47",
-    "guast-48"
+    "guast-49",
+    "guast-50"
    ],
    "whole": [
-    "guast-47",
-    "guast-48"
+    "guast-49",
+    "guast-50"
    ],
    "choices": [
     [
@@ -7202,13 +7209,13 @@
   "il-tecnico/w:danno": {
    "lesson": "il-tecnico",
    "gap": [
-    "guast-49",
-    "guast-50"
+    "guast-51",
+    "guast-52"
    ],
    "whole": [
-    "guast-49",
-    "guast-50",
-    "guast-55"
+    "guast-51",
+    "guast-52",
+    "guast-57"
    ],
    "choices": [
     [
@@ -7228,12 +7235,12 @@
   "un-reclamo/w:reclamo": {
    "lesson": "un-reclamo",
    "gap": [
-    "guast-51",
-    "guast-52"
+    "guast-53",
+    "guast-54"
    ],
    "whole": [
-    "guast-51",
-    "guast-52"
+    "guast-53",
+    "guast-54"
    ],
    "choices": [
     [
@@ -7253,12 +7260,12 @@
   "un-reclamo/w:destinatario": {
    "lesson": "un-reclamo",
    "gap": [
-    "guast-53",
-    "guast-54"
+    "guast-55",
+    "guast-56"
    ],
    "whole": [
-    "guast-53",
-    "guast-54"
+    "guast-55",
+    "guast-56"
    ],
    "choices": [
     [
@@ -7278,12 +7285,12 @@
   "un-reclamo/c:in-allegato": {
    "lesson": "un-reclamo",
    "phraseGap": [
-    "guast-55",
-    "guast-56"
+    "guast-57",
+    "guast-58"
    ],
    "whole": [
-    "guast-55",
-    "guast-56"
+    "guast-57",
+    "guast-58"
    ],
    "choices": [
     [
@@ -7303,12 +7310,12 @@
   "un-reclamo/w:informare": {
    "lesson": "un-reclamo",
    "gap": [
-    "guast-57",
-    "guast-58"
+    "guast-59",
+    "guast-60"
    ],
    "whole": [
-    "guast-57",
-    "guast-58"
+    "guast-59",
+    "guast-60"
    ],
    "choices": [
     [
@@ -7328,12 +7335,12 @@
   "un-reclamo/c:in-attesa-di": {
    "lesson": "un-reclamo",
    "phraseGap": [
-    "guast-59",
-    "guast-60"
+    "guast-61",
+    "guast-62"
    ],
    "whole": [
-    "guast-59",
-    "guast-60",
+    "guast-61",
+    "guast-62",
     "candi-41"
    ],
    "choices": [
@@ -7354,12 +7361,12 @@
   "un-reclamo/c:distinti-saluti": {
    "lesson": "un-reclamo",
    "phraseGap": [
-    "guast-61",
-    "guast-62"
+    "guast-63",
+    "guast-64"
    ],
    "whole": [
-    "guast-61",
-    "guast-62"
+    "guast-63",
+    "guast-64"
    ],
    "choices": [
     [
@@ -7379,12 +7386,12 @@
   "un-reclamo/w:difettoso": {
    "lesson": "un-reclamo",
    "gap": [
-    "guast-63",
-    "guast-64"
+    "guast-65",
+    "guast-66"
    ],
    "whole": [
-    "guast-63",
-    "guast-64"
+    "guast-65",
+    "guast-66"
    ],
    "choices": [
     [
@@ -7404,12 +7411,12 @@
   "un-reclamo/w:acquisto": {
    "lesson": "un-reclamo",
    "gap": [
-    "guast-65",
-    "guast-66"
+    "guast-67",
+    "guast-68"
    ],
    "whole": [
-    "guast-65",
-    "guast-66"
+    "guast-67",
+    "guast-68"
    ],
    "choices": [
     [
@@ -7429,11 +7436,11 @@
   "un-reclamo/w:entro": {
    "lesson": "un-reclamo",
    "gap": [
-    "guast-67"
+    "guast-69"
    ],
    "whole": [
-    "guast-67",
-    "guast-68"
+    "guast-69",
+    "guast-70"
    ],
    "choices": [
     [
@@ -7453,12 +7460,12 @@
   "un-reclamo/w:richiesta": {
    "lesson": "un-reclamo",
    "gap": [
-    "guast-69",
-    "guast-70"
+    "guast-71",
+    "guast-72"
    ],
    "whole": [
-    "guast-69",
-    "guast-70"
+    "guast-71",
+    "guast-72"
    ],
    "choices": [
     [
@@ -7478,12 +7485,12 @@
   "un-reclamo/w:insoddisfatto": {
    "lesson": "un-reclamo",
    "gap": [
-    "guast-71",
-    "guast-72"
+    "guast-73",
+    "guast-74"
    ],
    "whole": [
-    "guast-71",
-    "guast-72"
+    "guast-73",
+    "guast-74"
    ],
    "choices": [
     [
@@ -7503,12 +7510,12 @@
   "al-servizio-clienti/c:servizio-clienti": {
    "lesson": "al-servizio-clienti",
    "phraseGap": [
-    "guast-75",
-    "guast-76"
+    "guast-77",
+    "guast-78"
    ],
    "whole": [
-    "guast-75",
-    "guast-76"
+    "guast-77",
+    "guast-78"
    ],
    "choices": [
     [
@@ -7528,12 +7535,12 @@
   "al-servizio-clienti/c:restare-in-linea": {
    "lesson": "al-servizio-clienti",
    "phraseGap": [
-    "guast-77",
-    "guast-78"
+    "guast-79",
+    "guast-80"
    ],
    "whole": [
-    "guast-77",
-    "guast-78"
+    "guast-79",
+    "guast-80"
    ],
    "choices": [
     [
@@ -7553,12 +7560,12 @@
   "al-servizio-clienti/w:pratica": {
    "lesson": "al-servizio-clienti",
    "gap": [
-    "guast-80",
-    "guast-81"
+    "guast-82",
+    "guast-83"
    ],
    "whole": [
-    "guast-80",
-    "guast-81"
+    "guast-82",
+    "guast-83"
    ],
    "choices": [
     [
@@ -7578,12 +7585,12 @@
   "al-servizio-clienti/w:verificare": {
    "lesson": "al-servizio-clienti",
    "gap": [
-    "guast-82",
-    "guast-83"
+    "guast-84",
+    "guast-85"
    ],
    "whole": [
-    "guast-82",
-    "guast-83"
+    "guast-84",
+    "guast-85"
    ],
    "choices": [
     [
@@ -7603,12 +7610,12 @@
   "al-servizio-clienti/w:ritardo": {
    "lesson": "al-servizio-clienti",
    "gap": [
-    "guast-84",
-    "guast-85"
+    "guast-86",
+    "guast-87"
    ],
    "whole": [
-    "guast-84",
-    "guast-85"
+    "guast-86",
+    "guast-87"
    ],
    "choices": [
     [
@@ -7628,12 +7635,12 @@
   "al-servizio-clienti/w:rimborsare": {
    "lesson": "al-servizio-clienti",
    "gap": [
-    "guast-86",
-    "guast-87"
+    "guast-88",
+    "guast-89"
    ],
    "whole": [
-    "guast-86",
-    "guast-87"
+    "guast-88",
+    "guast-89"
    ],
    "choices": [
     [
@@ -7653,12 +7660,12 @@
   "al-servizio-clienti/c:perdere-la-pazienza": {
    "lesson": "al-servizio-clienti",
    "phraseGap": [
-    "guast-88",
-    "guast-89"
+    "guast-90",
+    "guast-91"
    ],
    "whole": [
-    "guast-88",
-    "guast-89"
+    "guast-90",
+    "guast-91"
    ],
    "choices": [
     [
@@ -7678,12 +7685,12 @@
   "al-servizio-clienti/w:disagio": {
    "lesson": "al-servizio-clienti",
    "gap": [
-    "guast-90",
-    "guast-91"
+    "guast-92",
+    "guast-93"
    ],
    "whole": [
-    "guast-90",
-    "guast-91"
+    "guast-92",
+    "guast-93"
    ],
    "choices": [
     [
@@ -7703,12 +7710,12 @@
   "al-servizio-clienti/w:ottenere": {
    "lesson": "al-servizio-clienti",
    "gap": [
-    "guast-92",
-    "guast-93"
+    "guast-94",
+    "guast-95"
    ],
    "whole": [
-    "guast-92",
-    "guast-93"
+    "guast-94",
+    "guast-95"
    ],
    "choices": [
     [
@@ -7728,12 +7735,12 @@
   "al-servizio-clienti/w:pretendere": {
    "lesson": "al-servizio-clienti",
    "gap": [
-    "guast-94",
-    "guast-95"
+    "guast-96",
+    "guast-97"
    ],
    "whole": [
-    "guast-94",
-    "guast-95"
+    "guast-96",
+    "guast-97"
    ],
    "choices": [
     [
@@ -7753,12 +7760,12 @@
   "al-servizio-clienti/w:cortese": {
    "lesson": "al-servizio-clienti",
    "gap": [
-    "guast-96",
-    "guast-97"
+    "guast-98",
+    "guast-99"
    ],
    "whole": [
-    "guast-96",
-    "guast-97"
+    "guast-98",
+    "guast-99"
    ],
    "choices": [
     [
@@ -8016,7 +8023,7 @@
     "candi-7",
     "candi-20",
     "studi-51",
-    "studi-75",
+    "studi-76",
     "verde-20",
     "cultu-56"
    ],
@@ -8545,7 +8552,7 @@
    "whole": [
     "candi-65",
     "candi-66",
-    "studi-65"
+    "studi-66"
    ],
    "choices": [
     [
@@ -8875,7 +8882,7 @@
    "whole": [
     "candi-93",
     "candi-94",
-    "studi-76"
+    "studi-77"
    ],
    "choices": [
     [
@@ -9127,7 +9134,7 @@
    "whole": [
     "studi-22",
     "studi-23",
-    "studi-70"
+    "studi-71"
    ],
    "choices": [
     [
@@ -9301,7 +9308,7 @@
    "whole": [
     "studi-36",
     "studi-37",
-    "studi-77"
+    "studi-78"
    ],
    "choices": [
     [
@@ -9480,7 +9487,7 @@
    "whole": [
     "studi-53",
     "studi-54",
-    "studi-67"
+    "studi-68"
    ],
    "choices": [
     [
@@ -9598,10 +9605,12 @@
   "l-esame/c:va-tutto-liscio": {
    "lesson": "l-esame",
    "phraseGap": [
-    "studi-63"
+    "studi-63",
+    "studi-64"
    ],
    "whole": [
-    "studi-63"
+    "studi-63",
+    "studi-64"
    ],
    "choices": [
     [
@@ -9621,12 +9630,12 @@
   "l-esame/w:commissione": {
    "lesson": "l-esame",
    "gap": [
-    "studi-65",
-    "studi-66"
+    "studi-66",
+    "studi-67"
    ],
    "whole": [
-    "studi-65",
-    "studi-66"
+    "studi-66",
+    "studi-67"
    ],
    "choices": [
     [
@@ -9646,12 +9655,12 @@
   "l-esame/w:bloccarsi": {
    "lesson": "l-esame",
    "gap": [
-    "studi-67",
-    "studi-68"
+    "studi-68",
+    "studi-69"
    ],
    "whole": [
-    "studi-67",
-    "studi-68"
+    "studi-68",
+    "studi-69"
    ],
    "choices": [
     [
@@ -9672,12 +9681,12 @@
   "l-esame/w:copiare": {
    "lesson": "l-esame",
    "gap": [
-    "studi-69",
-    "studi-70"
+    "studi-70",
+    "studi-71"
    ],
    "whole": [
-    "studi-69",
-    "studi-70"
+    "studi-70",
+    "studi-71"
    ],
    "choices": [
     [
@@ -9698,12 +9707,12 @@
   "l-esame/w:merito": {
    "lesson": "l-esame",
    "gap": [
-    "studi-71",
-    "studi-72"
+    "studi-72",
+    "studi-73"
    ],
    "whole": [
-    "studi-71",
-    "studi-72"
+    "studi-72",
+    "studi-73"
    ],
    "choices": [
     [
@@ -9723,13 +9732,13 @@
   "imparare-sempre/w:formazione": {
    "lesson": "imparare-sempre",
    "gap": [
-    "studi-75",
-    "studi-76"
+    "studi-76",
+    "studi-77"
    ],
    "whole": [
-    "studi-75",
     "studi-76",
-    "studi-95"
+    "studi-77",
+    "studi-96"
    ],
    "choices": [
     [
@@ -9749,13 +9758,13 @@
   "imparare-sempre/w:pubblico": {
    "lesson": "imparare-sempre",
    "gap": [
-    "studi-77",
-    "studi-78"
+    "studi-78",
+    "studi-79"
    ],
    "whole": [
-    "studi-77",
     "studi-78",
-    "impre-92"
+    "studi-79",
+    "impre-93"
    ],
    "choices": [
     [
@@ -9775,12 +9784,12 @@
   "imparare-sempre/w:privato": {
    "lesson": "imparare-sempre",
    "gap": [
-    "studi-79",
-    "studi-80"
+    "studi-80",
+    "studi-81"
    ],
    "whole": [
-    "studi-79",
-    "studi-80"
+    "studi-80",
+    "studi-81"
    ],
    "choices": [
     [
@@ -9800,12 +9809,12 @@
   "imparare-sempre/w:crescita": {
    "lesson": "imparare-sempre",
    "gap": [
-    "studi-81",
-    "studi-82"
+    "studi-82",
+    "studi-83"
    ],
    "whole": [
-    "studi-81",
-    "studi-82"
+    "studi-82",
+    "studi-83"
    ],
    "choices": [
     [
@@ -9826,12 +9835,12 @@
   "imparare-sempre/w:stimolante": {
    "lesson": "imparare-sempre",
    "gap": [
-    "studi-83",
-    "studi-84"
+    "studi-84",
+    "studi-85"
    ],
    "whole": [
-    "studi-83",
-    "studi-84"
+    "studi-84",
+    "studi-85"
    ],
    "choices": [
     [
@@ -9851,12 +9860,12 @@
   "imparare-sempre/c:mettere-in-pratica": {
    "lesson": "imparare-sempre",
    "phraseGap": [
-    "studi-85",
-    "studi-86"
+    "studi-86",
+    "studi-87"
    ],
    "whole": [
-    "studi-85",
-    "studi-86"
+    "studi-86",
+    "studi-87"
    ],
    "choices": [
     [
@@ -9876,12 +9885,12 @@
   "imparare-sempre/c:a-distanza": {
    "lesson": "imparare-sempre",
    "phraseGap": [
-    "studi-87",
-    "studi-88"
+    "studi-88",
+    "studi-89"
    ],
    "whole": [
-    "studi-87",
-    "studi-88"
+    "studi-88",
+    "studi-89"
    ],
    "choices": [
     [
@@ -9901,11 +9910,11 @@
   "imparare-sempre/w:adulto": {
    "lesson": "imparare-sempre",
    "gap": [
-    "studi-89"
+    "studi-90"
    ],
    "whole": [
-    "studi-89",
-    "studi-90"
+    "studi-90",
+    "studi-91"
    ],
    "choices": [
     [
@@ -9925,12 +9934,12 @@
   "imparare-sempre/w:scopo": {
    "lesson": "imparare-sempre",
    "gap": [
-    "studi-91",
-    "studi-92"
+    "studi-92",
+    "studi-93"
    ],
    "whole": [
-    "studi-91",
-    "studi-92"
+    "studi-92",
+    "studi-93"
    ],
    "choices": [
     [
@@ -9950,12 +9959,12 @@
   "imparare-sempre/w:sforzo": {
    "lesson": "imparare-sempre",
    "gap": [
-    "studi-93",
-    "studi-94"
+    "studi-94",
+    "studi-95"
    ],
    "whole": [
-    "studi-93",
-    "studi-94"
+    "studi-94",
+    "studi-95"
    ],
    "choices": [
     [
@@ -9976,11 +9985,11 @@
   "imparare-sempre/w:continuo": {
    "lesson": "imparare-sempre",
    "gap": [
-    "studi-95"
+    "studi-96"
    ],
    "whole": [
-    "studi-95",
-    "studi-96"
+    "studi-96",
+    "studi-97"
    ],
    "choices": [
     [
@@ -11206,7 +11215,8 @@
    ],
    "whole": [
     "verde-13",
-    "verde-14"
+    "verde-14",
+    "verde-50"
    ],
    "choices": [
     [
@@ -12382,10 +12392,14 @@
   "il-bagaglio-smarrito/w:chiedersi": {
    "lesson": "il-bagaglio-smarrito",
    "gap": [
-    "impre-19"
+    "impre-19",
+    "impre-20",
+    "impre-21"
    ],
    "whole": [
-    "impre-19"
+    "impre-19",
+    "impre-20",
+    "impre-21"
    ],
    "choices": [
     [
@@ -12405,12 +12419,12 @@
   "il-bagaglio-smarrito/w:ritrovare": {
    "lesson": "il-bagaglio-smarrito",
    "gap": [
-    "impre-21",
-    "impre-22"
+    "impre-22",
+    "impre-23"
    ],
    "whole": [
-    "impre-21",
-    "impre-22"
+    "impre-22",
+    "impre-23"
    ],
    "choices": [
     [
@@ -12430,11 +12444,11 @@
   "il-bagaglio-smarrito/w:medio": {
    "lesson": "il-bagaglio-smarrito",
    "gap": [
-    "impre-24"
+    "impre-25"
    ],
    "whole": [
-    "impre-23",
-    "impre-24"
+    "impre-24",
+    "impre-25"
    ],
    "choices": [
     [
@@ -12454,12 +12468,12 @@
   "cambio-di-programma/c:cambio-di-programma": {
    "lesson": "cambio-di-programma",
    "phraseGap": [
-    "impre-27",
-    "impre-28"
+    "impre-28",
+    "impre-29"
    ],
    "whole": [
-    "impre-27",
-    "impre-28"
+    "impre-28",
+    "impre-29"
    ],
    "choices": [
     [
@@ -12479,11 +12493,11 @@
   "cambio-di-programma/w:sedersi": {
    "lesson": "cambio-di-programma",
    "gap": [
-    "impre-30"
+    "impre-31"
    ],
    "whole": [
-    "impre-29",
-    "impre-30"
+    "impre-30",
+    "impre-31"
    ],
    "choices": [
     [
@@ -12503,12 +12517,12 @@
   "cambio-di-programma/c:mare-mosso": {
    "lesson": "cambio-di-programma",
    "phraseGap": [
-    "impre-31",
-    "impre-32"
+    "impre-32",
+    "impre-33"
    ],
    "whole": [
-    "impre-31",
-    "impre-32"
+    "impre-32",
+    "impre-33"
    ],
    "choices": [
     [
@@ -12529,12 +12543,12 @@
   "cambio-di-programma/w:sospendere": {
    "lesson": "cambio-di-programma",
    "gap": [
-    "impre-33",
-    "impre-34"
+    "impre-34",
+    "impre-35"
    ],
    "whole": [
-    "impre-33",
-    "impre-34"
+    "impre-34",
+    "impre-35"
    ],
    "choices": [
     [
@@ -12554,11 +12568,11 @@
   "cambio-di-programma/w:alternativa": {
    "lesson": "cambio-di-programma",
    "gap": [
-    "impre-36"
+    "impre-37"
    ],
    "whole": [
-    "impre-35",
-    "impre-36"
+    "impre-36",
+    "impre-37"
    ],
    "choices": [
     [
@@ -12578,12 +12592,12 @@
   "cambio-di-programma/c:piuttosto-che": {
    "lesson": "cambio-di-programma",
    "phraseGap": [
-    "impre-37",
-    "impre-38"
+    "impre-38",
+    "impre-39"
    ],
    "whole": [
-    "impre-37",
-    "impre-38"
+    "impre-38",
+    "impre-39"
    ],
    "choices": [
     [
@@ -12603,12 +12617,12 @@
   "cambio-di-programma/w:arrangiarsi": {
    "lesson": "cambio-di-programma",
    "gap": [
-    "impre-39",
-    "impre-40"
+    "impre-40",
+    "impre-41"
    ],
    "whole": [
-    "impre-39",
-    "impre-40"
+    "impre-40",
+    "impre-41"
    ],
    "choices": [
     [
@@ -12628,11 +12642,11 @@
   "cambio-di-programma/w:alloggio": {
    "lesson": "cambio-di-programma",
    "gap": [
-    "impre-41"
+    "impre-42"
    ],
    "whole": [
-    "impre-41",
-    "impre-42"
+    "impre-42",
+    "impre-43"
    ],
    "choices": [
     [
@@ -12652,12 +12666,12 @@
   "cambio-di-programma/c:di-fretta": {
    "lesson": "cambio-di-programma",
    "phraseGap": [
-    "impre-43",
-    "impre-44"
+    "impre-44",
+    "impre-45"
    ],
    "whole": [
-    "impre-43",
-    "impre-44"
+    "impre-44",
+    "impre-45"
    ],
    "choices": [
     [
@@ -12677,13 +12691,13 @@
   "cambio-di-programma/w:villaggio": {
    "lesson": "cambio-di-programma",
    "gap": [
-    "impre-45",
-    "impre-46"
+    "impre-46",
+    "impre-47"
    ],
    "whole": [
-    "impre-45",
     "impre-46",
-    "impre-65"
+    "impre-47",
+    "impre-66"
    ],
    "choices": [
     [
@@ -12703,11 +12717,11 @@
   "cambio-di-programma/w:sosta": {
    "lesson": "cambio-di-programma",
    "gap": [
-    "impre-47"
+    "impre-48"
    ],
    "whole": [
-    "impre-47",
-    "impre-48"
+    "impre-48",
+    "impre-49"
    ],
    "choices": [
     [
@@ -12728,12 +12742,12 @@
   "per-caso/c:per-caso": {
    "lesson": "per-caso",
    "phraseGap": [
-    "impre-51",
-    "impre-52"
+    "impre-52",
+    "impre-53"
    ],
    "whole": [
-    "impre-51",
-    "impre-52"
+    "impre-52",
+    "impre-53"
    ],
    "choices": [
     [
@@ -12753,12 +12767,12 @@
   "per-caso/c:per-sbaglio": {
    "lesson": "per-caso",
    "phraseGap": [
-    "impre-53",
-    "impre-54"
+    "impre-54",
+    "impre-55"
    ],
    "whole": [
-    "impre-53",
-    "impre-54"
+    "impre-54",
+    "impre-55"
    ],
    "choices": [
     [
@@ -12778,12 +12792,12 @@
   "per-caso/w:accorgersi": {
    "lesson": "per-caso",
    "gap": [
-    "impre-55",
-    "impre-56"
+    "impre-56",
+    "impre-57"
    ],
    "whole": [
-    "impre-55",
-    "impre-56"
+    "impre-56",
+    "impre-57"
    ],
    "choices": [
     [
@@ -12803,11 +12817,11 @@
   "per-caso/w:sconosciuto": {
    "lesson": "per-caso",
    "gap": [
-    "impre-58"
+    "impre-59"
    ],
    "whole": [
-    "impre-57",
-    "impre-58"
+    "impre-58",
+    "impre-59"
    ],
    "choices": [
     [
@@ -12827,11 +12841,11 @@
   "per-caso/w:ospitalità": {
    "lesson": "per-caso",
    "gap": [
-    "impre-60"
+    "impre-61"
    ],
    "whole": [
-    "impre-59",
-    "impre-60"
+    "impre-60",
+    "impre-61"
    ],
    "choices": [
     [
@@ -12851,12 +12865,12 @@
   "per-caso/c:colpo-di-fortuna": {
    "lesson": "per-caso",
    "phraseGap": [
-    "impre-61",
-    "impre-62"
+    "impre-62",
+    "impre-63"
    ],
    "whole": [
-    "impre-61",
-    "impre-62"
+    "impre-62",
+    "impre-63"
    ],
    "choices": [
     [
@@ -12876,11 +12890,11 @@
   "per-caso/w:fortuna": {
    "lesson": "per-caso",
    "gap": [
-    "impre-63"
+    "impre-64"
    ],
    "whole": [
-    "impre-63",
-    "impre-64"
+    "impre-64",
+    "impre-65"
    ],
    "choices": [
     [
@@ -12901,11 +12915,11 @@
   "per-caso/w:passaggio": {
    "lesson": "per-caso",
    "gap": [
-    "impre-65"
+    "impre-66"
    ],
    "whole": [
-    "impre-65",
-    "impre-66"
+    "impre-66",
+    "impre-67"
    ],
    "choices": [
     [
@@ -12925,12 +12939,12 @@
   "per-caso/w:paura": {
    "lesson": "per-caso",
    "gap": [
-    "impre-67"
+    "impre-68"
    ],
    "whole": [
-    "impre-67",
     "impre-68",
-    "impre-90",
+    "impre-69",
+    "impre-91",
     "cultu-64"
    ],
    "choices": [
@@ -12951,11 +12965,11 @@
   "per-caso/w:salvare": {
    "lesson": "per-caso",
    "gap": [
-    "impre-69"
+    "impre-70"
    ],
    "whole": [
-    "impre-69",
-    "impre-70"
+    "impre-70",
+    "impre-71"
    ],
    "choices": [
     [
@@ -12976,12 +12990,12 @@
   "per-caso/w:benzina": {
    "lesson": "per-caso",
    "gap": [
-    "impre-71",
-    "impre-72"
+    "impre-72",
+    "impre-73"
    ],
    "whole": [
-    "impre-71",
-    "impre-72"
+    "impre-72",
+    "impre-73"
    ],
    "choices": [
     [
@@ -13002,11 +13016,11 @@
   "e-finita-bene/w:improvvisamente": {
    "lesson": "e-finita-bene",
    "gap": [
-    "impre-75"
+    "impre-76"
    ],
    "whole": [
-    "impre-75",
-    "impre-76"
+    "impre-76",
+    "impre-77"
    ],
    "choices": [
     [
@@ -13026,12 +13040,12 @@
   "e-finita-bene/w:spaventarsi": {
    "lesson": "e-finita-bene",
    "gap": [
-    "impre-77",
-    "impre-78"
+    "impre-78",
+    "impre-79"
    ],
    "whole": [
-    "impre-77",
-    "impre-78"
+    "impre-78",
+    "impre-79"
    ],
    "choices": [
     [
@@ -13051,12 +13065,12 @@
   "e-finita-bene/w:sollievo": {
    "lesson": "e-finita-bene",
    "gap": [
-    "impre-79",
-    "impre-80"
+    "impre-80",
+    "impre-81"
    ],
    "whole": [
-    "impre-79",
-    "impre-80"
+    "impre-80",
+    "impre-81"
    ],
    "choices": [
     [
@@ -13076,11 +13090,11 @@
   "e-finita-bene/w:scoppiare": {
    "lesson": "e-finita-bene",
    "gap": [
-    "impre-82"
+    "impre-83"
    ],
    "whole": [
-    "impre-81",
-    "impre-82"
+    "impre-82",
+    "impre-83"
    ],
    "choices": [
     [
@@ -13101,12 +13115,12 @@
   "e-finita-bene/c:a-un-certo-punto": {
    "lesson": "e-finita-bene",
    "phraseGap": [
-    "impre-83",
-    "impre-84"
+    "impre-84",
+    "impre-85"
    ],
    "whole": [
-    "impre-83",
-    "impre-84"
+    "impre-84",
+    "impre-85"
    ],
    "choices": [
     [
@@ -13126,12 +13140,12 @@
   "e-finita-bene/c:tutto-sommato": {
    "lesson": "e-finita-bene",
    "phraseGap": [
-    "impre-85",
-    "impre-86"
+    "impre-86",
+    "impre-87"
    ],
    "whole": [
-    "impre-85",
-    "impre-86"
+    "impre-86",
+    "impre-87"
    ],
    "choices": [
     [
@@ -13151,11 +13165,11 @@
   "e-finita-bene/w:respiro": {
    "lesson": "e-finita-bene",
    "gap": [
-    "impre-87"
+    "impre-88"
    ],
    "whole": [
-    "impre-87",
-    "impre-88"
+    "impre-88",
+    "impre-89"
    ],
    "choices": [
     [
@@ -13175,12 +13189,12 @@
   "e-finita-bene/w:fulmine": {
    "lesson": "e-finita-bene",
    "gap": [
-    "impre-89",
-    "impre-90"
+    "impre-90",
+    "impre-91"
    ],
    "whole": [
-    "impre-89",
-    "impre-90"
+    "impre-90",
+    "impre-91"
    ],
    "choices": [
     [
@@ -13201,12 +13215,12 @@
   "e-finita-bene/w:tremare": {
    "lesson": "e-finita-bene",
    "gap": [
-    "impre-91",
-    "impre-92"
+    "impre-92",
+    "impre-93"
    ],
    "whole": [
-    "impre-91",
-    "impre-92"
+    "impre-92",
+    "impre-93"
    ],
    "choices": [
     [
@@ -13227,12 +13241,12 @@
   "e-finita-bene/w:scuro": {
    "lesson": "e-finita-bene",
    "gap": [
-    "impre-93",
-    "impre-94"
+    "impre-94",
+    "impre-95"
    ],
    "whole": [
-    "impre-93",
-    "impre-94"
+    "impre-94",
+    "impre-95"
    ],
    "choices": [
     [
@@ -13252,11 +13266,11 @@
   "e-finita-bene/w:nemmeno": {
    "lesson": "e-finita-bene",
    "gap": [
-    "impre-95"
+    "impre-96"
    ],
    "whole": [
-    "impre-95",
-    "impre-96"
+    "impre-96",
+    "impre-97"
    ],
    "choices": [
     [

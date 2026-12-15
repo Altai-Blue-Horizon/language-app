@@ -124,6 +124,7 @@ Prima degli esami mi viene{venire} l'ansia. = I get nervous before exams. ~ Prim
 Per calmare l'ansia respiro a fondo{-|deeply}. = I breathe deeply to calm my nerves. ~ Per calmare>Per calmo ; respiro
 Ho passato l'esame al primo tentativo. = I passed the exam at the first attempt. ~ al primo>a il primo ; tentativo
 Dopo tre tentativi ce l'ha fatta{fare|managed it}. = After three tries she managed it. ~ tre tentativi>tre tentativo ; tentativi
+Per fortuna il trasloco [è andato tutto liscio|went smoothly]va-tutto-liscio. = Luckily the move went smoothly. ~ è andato>ha andato ; trasloco
 È andato tutto liscio, sono contenta! = It all went smoothly, I'm happy! ~ È andato>Ha andato ; contenta
 Non sempre va{andare|goes} tutto liscio{-|smooth}. = Things don't always go smoothly. ~ Non sempre>No sempre ; sempre/mai/niente/nessuno
 La commissione era gentile con i candidati. = The exam board was kind to the candidates. ~ era gentile>era gentili ; commissione

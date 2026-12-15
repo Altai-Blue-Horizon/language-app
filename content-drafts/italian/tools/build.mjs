@@ -5,7 +5,7 @@
 import { readFileSync, writeFileSync, readdirSync, existsSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { bare, ing, verbForms, pluralEn, nounForms, adjectiveForms, isVerb, shortGloss } from "./italian.mjs";
+import { bare, enBase, ing, pastEn, verbForms, pluralEn, nounForms, adjectiveForms, isVerb, shortGloss } from "./italian.mjs";
 import { maker } from "./choices.mjs";
 
 const here = dirname(fileURLToPath(import.meta.url));
@@ -110,6 +110,10 @@ const REFLEXIVE = { mi: "myself", ti: "yourself", si: "himself/herself", ci: "ou
 // Closer word-for-word lines ("I have begun to run", not "to to run"): rules made for B1
 const SUBJ = ["I ", "you ", "he/she ", "we ", "you ", "they "];
 const BETTER = packId === "it-b1" || Boolean(process.env.BETTER);
+// word-for-word lines put right by hand: "the sentence's opening words | word=gloss ; word=gloss"
+const mendedPath = join(draft, "source", packId, "literal.md");
+const MENDED = new Map((existsSync(mendedPath) ? readFileSync(mendedPath, "utf8") : "").split("\n").filter((l) => l.includes(" | ")).map((l) => { const [start, list] = l.split(" | "); return [start.trim(), { list: list.split(" ; ").map((x) => x.split("=").map((y) => y.trim())) }]; }));
+const thirdEn = (v) => (/(s|sh|ch|x|o)$/.test(v) ? `${v}es` : /[^aeiou]y$/.test(v) ? `${v.slice(0, -1)}ies` : `${v}s`);
 /** The word-for-word line, read once more as a whole: what one word alone can't know. */
 function closer(tokens, b, en, readings) {
   const is = (t, ...l) => l.includes(t?.lemma);
@@ -153,7 +157,7 @@ function closer(tokens, b, en, readings) {
       if (aux && /^been /.test(t.gloss)) t.gloss = t.gloss.slice(5);
       if (t.lemma?.endsWith("rsi")) for (let k = i - 1; k >= Math.max(0, i - 4); k--) if (REFLEXIVE[b[k]] && !tokens[k].chunk && is(tokens[k + 1], "essere")) tokens[k].gloss = REFLEXIVE[b[k]];
     }
-    const girls = { ragazza: "girl", ragazze: "girls", figlia: "daughter", figlie: "daughters", amiche: "friends", bambine: "little girls", cugina: "cousin" }[w];
+    const girls = { ragazza: "girl", ragazze: "girls", figlia: "daughter", figlie: "daughters", nonne: "grandmothers", amiche: "friends", bambine: "little girls", cugina: "cousin" }[w];
     if (girls) t.gloss = girls;
     if (w === "si" && !t.chunk) {
       const next = tokens[i + 1];
@@ -175,16 +179,54 @@ function closer(tokens, b, en, readings) {
     if (w === "di" && tokens.slice(0, i).some((x) => ["più", "meno"].includes(bare(x.text))) && /\bthan\b/.test(en)) t.gloss = "than";
     if (["posto", "posti"].includes(w) && /\bplaces?\b/.test(en)) t.gloss = w === "posti" ? "places" : "place";
     if (["che"].includes(w) && i === 0 && /^what an? /i.test(en)) t.gloss = "what a";
+    if (w === "la" && t.lemma === "lo" && /^La/.test(t.text) && /\byou\b/i.test(en)) t.gloss = "you";
+    if (w === "le" && (t.lemma === "lo" || t.lemma === "gli") && /^Le/.test(t.text) && /\byou\b/i.test(en)) t.gloss = "to you";
+    if (w === "ci" && !t.chunk && t.gloss !== "each other" && !tokens[i + 1]?.lemma?.endsWith("rsi") && t.gloss !== "ourselves" && /\bus\b|\bour\b/i.test(en) && !/\bthere\b/.test(en)) t.gloss = "us";
+    if (w === "venti") t.gloss = "twenty";
+    if (t.gloss === "piece of news" || t.gloss === "pieces of news") t.gloss = "news";
+    if (t.number === "sp" && t.tense === "noun" && !t.joined) { const many = pluralEn(t.gloss); if (many !== t.gloss && new RegExp(`\\b${many}\\b`, "i").test(en)) t.gloss = many; }
+    // which English preposition the sentence itself uses before the next word
+    if (["a", "ad", "da", "di", "in", "per"].includes(w) || ARTICULATED.has(w) && !(t.gloss ?? "").startsWith("some")) {
+      const root = /^a/.test(w) ? "a" : /^da/.test(w) ? "da" : /^(d|del)/.test(w) ? "di" : /^(in|n)/.test(w) ? "in" : /^su/.test(w) ? "su" : w === "per" ? "per" : null;
+      const can = { a: ["at", "to", "in", "on"], da: ["from", "by", "for", "since", "at"], di: ["of", "from", "about", "by"], in: ["in", "to", "on", "by", "at"], su: ["on", "about"], per: ["for", "because of", "through", "by"] }[root];
+      const ahead = tokens.slice(i + 1, i + 4).filter((x) => !["lo", "il", "uno"].includes(x.lemma) && !(x.lemma ?? "").match(/^(mio|tuo|suo|nostro|vostro)$/));
+      const key = ahead[0] && (ahead[0].gloss || (ahead[0].name ? ahead[0].text.replace(/[.,!?]+$/, "") : ""));
+      if (can && key && tokens[i + 1]?.tense !== "infinitive") {
+        const word = (Object.hasOwn(PLACE, key) ? PLACE[key] : key).split(" ").at(-1).replace(/[^\w']/g, "");
+        const m = word.length > 1 && new RegExp(`\\b(because of|at|to|in|on|from|by|for|since|of|about|through)\\s+(?:(?:the|a|an|my|your|his|her|its|our|their|this|that)\\s+)?${word}`, "i").exec(en);
+        if (m && can.includes(m[1].toLowerCase())) t.gloss = m[1].toLowerCase() + (/ the$/.test(t.gloss) || (ARTICULATED.has(w) && root !== null && w !== root) ? " the" : "");
+      }
+    }
+    // how things were: "he lived", "she was sleeping", and "used to" only where the sentence says so
+    if (t.tense === "imperfect" && /used to /.test(t.gloss) && !/used to|would /.test(en)) {
+      const base = t.gloss.replace(/^.*used to /, "");
+      const subj = /^(I|you|he\/she|he|she|it|we|they) /.exec(t.gloss)?.[1];
+      const doing = new RegExp(`\\b${ing(base).split(" ")[0]}\\b`).test(en);
+      const was = [0, 2].includes(t.person) ? "was" : "were";
+      t.gloss = `${subj ? `${subj} ` : ""}${doing ? `${was} ${ing(base)}` : pastEn(base)}`;
+    }
+    if (w === "non" && i > 0 && ["di", "per"].includes(b[i - 1]) && tokens[i + 1]?.tense === "infinitive") { t.gloss = "not"; tokens[i + 1].gloss = ing((enBase(`to ${tokens[i + 1].gloss.replace(/^to /, "")}`) ?? tokens[i + 1].gloss)); tokens[i + 1].kept = true; }
+    if (/^they /.test(t.gloss) && !/\bthey\b/i.test(en)) t.gloss = t.gloss.slice(5);
+    if (b[i - 1] === "si" && tokens[i - 1].gloss === "one" && [2, 5].includes(t.person)) {
+      const one = (readings.get(w) ?? []).find((r) => r.lemma === t.lemma && r.tense === t.tense && r.person === t.person);
+      const base = enBase(glossOf.get(t.lemma) ?? "");
+      if (t.tense === "present" && base && one) t.gloss = verbForms(t.lemma, `to ${t.gloss.replace(/^(he\/she|they|it|she|he) /, "").replace(/(es|s)$/, (x) => t.person === 2 ? x : x)}`).find(() => false) ?? (t.person === 5 && /^\w+/.test(t.gloss) ? t.gloss.replace(/^(they )?(\w+)/, (_, __, v) => thirdEn(v)) : t.gloss.replace(/^(he\/she|it|she|he) /, ""));
+      else t.gloss = t.gloss.replace(/^(he\/she|it|she|he|they) /, "");
+    }
+    if (["cosa", "chi", "che", "quanto", "come"].includes(b[i - 1]) && /^he\/she /.test(t.gloss) && !/\b(he|she)\b/i.test(en)) t.gloss = t.gloss.slice(7);
     // its subject stands before it, with "non" or a pronoun between
     if (/^he\/she /.test(t.gloss)) {
       let k = i - 1;
-      while (k >= 0 && (CLITICS[b[k]] || ["non", "me", "te", "ce", "ve", "glielo", "gliela", "gliene", "sempre", "già"].includes(b[k]) || REFLEXIVE[b[k]]) && tokens[k].tense !== "noun") k--;
+      while (k >= 0 && (CLITICS[b[k]] || ["non", "me", "te", "ce", "ve", "glielo", "gliela", "gliene", "sempre", "già", "ancora", "anche"].includes(b[k]) || REFLEXIVE[b[k]] || tokens[k].tense === "adjective" && k > 0 && tokens[k - 1].tense === "noun") && tokens[k].tense !== "noun") k--;
       if (k < i - 1 && k >= 0 && !/[.,!?:;]$/.test(tokens[k].text) && (tokens[k].name || tokens[k].tense === "noun" || ["qualcuno", "nessuno", "ognuno", "che", "chi", "questo", "tutto"].includes(b[k]))) t.gloss = t.gloss.slice(7);
+      else if (!/\b(he|she|it|you|him|her|his)\b/i.test(en)) t.gloss = t.gloss.slice(7);
       else if (/^It\b|, it\b/.test(en) && !/\b(he|she)\b/i.test(en)) t.gloss = t.gloss.replace(/^he\/she/, "it");
       else if (/\bshe\b/i.test(en) && !/\bhe\b/i.test(en)) t.gloss = t.gloss.replace(/^he\/she/, "she");
       else if (/\bhe\b/i.test(en) && !/\bshe\b/i.test(en)) t.gloss = t.gloss.replace(/^he\/she/, "he");
     }
   });
+  const mend = [...MENDED.entries()].find(([start]) => tokens.map((t) => t.text).join(" ").startsWith(start));
+  if (mend) { mend[1].used = true; for (const [word, gloss] of mend[1].list) { const k = tokens.findIndex((t, n) => b[n] === word && !t.mended); if (k < 0) problem("literal.txt", `${mend[0]}: no "${word}"`); else Object.assign(tokens[k], tokens[k].chunk ? { said: gloss } : { own: gloss }, { mended: true }); } }
   tokens.forEach((t) => { if (t.own) t.gloss = t.own; });
   for (let i = 1; i < tokens.length; i++) if (tokens[i].gloss && !tokens[i].own && /\bto$/.test(tokens[i - 1].gloss ?? "") && /^to /.test(tokens[i].gloss)) tokens[i].gloss = tokens[i].gloss.slice(3);
 }
@@ -248,13 +290,14 @@ function parse(source, at, en = "") {
     const nextVerb = next.some((r) => finite(r)) && !next.some((r) => r.tense === "noun" && !next.some((x) => x.tense !== "noun" && finite(x) && (b[i] === "lo" || b[i] === "mi" || b[i] === "ti")));
     const nextPron = ["lo", "la", "li", "le", "ne"].includes(b[i + 1]);
     if (!t.lemma && CLITICS[b[i]] && options.length > 1 || (!t.lemma && ["lo", "la", "li", "le", "gli"].includes(b[i]))) {
-      const asPronoun = (nextVerb || nextPron) && !/[.,!?]$/.test(t.text);
+      const nounNext = BETTER && next.some((r) => r.tense === "noun" && !r.joined) && !["non", "me", "te", "ce", "ve", "io", "tu", "noi", "chi", "se"].includes(before) && !["l'ho"].includes(b[i + 1]) && !/^(è|ha|sono)$/.test(b[i + 1]);
+      const asPronoun = (nextVerb || nextPron) && !nounNext && !/[.,!?]$/.test(t.text);
       const want = asPronoun ? (b[i] === "le" && t.gloss?.startsWith("to") ? "gli" : ["lo", "la", "li", "le"].includes(b[i]) ? "lo" : b[i] === "gli" ? "gli" : null) : "il";
       const found = options.filter((r) => r.lemma === want);
       if (found.length) options = found;
       if (asPronoun) t.gloss ??= b[i] === "li" || b[i] === "le" ? "them" : b[i] === "gli" ? "to him" : CLITICS[b[i]];
     }
-    if (!t.lemma && ARTICULATED.has(b[i]) && i < tokens.length - 1 && !/[.,!?]$/.test(t.text)) options = [ARTICULATED.get(b[i])];
+    if (!t.lemma && ARTICULATED.has(b[i]) && !(BETTER && b[i] === "dai" && ["mi", "ti", "ci", "gli", "le", "me", "non", "tu"].includes(before)) && i < tokens.length - 1 && !/[.,!?]$/.test(t.text)) options = [ARTICULATED.get(b[i])];
     if (!options.length && earlierPacks.length) {
       const known = top(firstCount.get(b[i]));
       if (known) options = [{ form: b[i], lemma: known, tense: "other", gloss: top(literalOf.get(`${b[i]}|${known}`)) ?? shortGloss(glossOf.get(known) ?? ""), plain: undefined }];
@@ -313,9 +356,9 @@ function parse(source, at, en = "") {
     if (BETTER && !t.lemma && r.tense === "noun" && !ARTICULATED.has(b[i])) {
       const verb = options.find((x) => finite(x) && x.person === 0) ?? options.find((x) => finite(x));
       const opens = i === 0 || /[.!?:]$/.test(tokens[i - 1].text);
-      if (verb && (opens && tokens.length > i + 1 && !/[.,!?:;]$/.test(t.text) || ["quando", "che", "se", "non", "mentre", "dove", "io", "mi", "ti", "ci", "vi", "lo"].includes(before))) r = verb;
+      if (verb && (opens && tokens.length > i + 1 && !/[.,!?:;]$/.test(t.text) || ["quando", "che", "se", "non", "mentre", "dove", "io", "mi", "ti", "ci", "vi", "lo", "si", "cui", "chi"].includes(before))) r = verb;
     }
-    if (BETTER && !t.lemma && finite(r) && ["molto", "poco", "tanto", "troppo", "con", "per", "senza", "di", "un", "il", "in"].includes(before) && options.some((x) => x.tense === "noun")) r = options.find((x) => x.tense === "noun");
+    if (BETTER && !t.lemma && finite(r) && ["molto", "poco", "tanto", "troppo", "con", "per", "senza", "di", "un", "il", "in", "sola", "nuova", "quante", "quanti"].includes(before) && options.some((x) => x.tense === "noun")) r = options.find((x) => x.tense === "noun");
     t.lemma = r.lemma;
     t.tense = r.tense;
     t.person = r.person;
@@ -694,6 +737,7 @@ if (process.env.MISSPELL && process.env.FREQ) {
   for (const i of pack.items) for (const [t, l] of i.words) { const w = bare(t); const m = /([bcdfglmnprstvz])\1/.exec(w); if (!l || !m || w.includes("'")) continue; const short = w.slice(0, m.index) + w.slice(m.index + 1); if (!real.has(short)) made[w] = short; }
   writeFileSync(misspeltPath, `${JSON.stringify(Object.fromEntries(Object.entries(made).sort()), null, 1)}\n`);
 }
+for (const [start, m] of MENDED) if (!m.used) problem("literal.md", `no sentence starts with: ${start}`);
 const fresh = pack.lessons.reduce((n, l) => n + l.words.length + l.phrases.length + (l.concept ? 1 : 0), 0);
 console.log(`${packId}: ${pack.units.length} units, ${pack.lessons.length} lessons, ${fresh} new items, ${pack.items.length} sentences, ${pack.stories.length} stories, ${pack.tasks.length} tasks`);
 if (notes.length) console.log(`\nTo look at (${notes.length}):\n  ${notes.join("\n  ")}`);

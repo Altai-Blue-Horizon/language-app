@@ -112,6 +112,7 @@ concept: congiuntivo-impersonale | è importante che tu venga; with nobody named
 È meglio che io vada a casa. = I'd better go home. ~ io vada>io vado ; vada/vado/vanno/andare
 Bisogna che i ragazzi vadano a scuola. = The kids have to go to school. ~ vadano>vanno ; vadano/vanno/andare/va
 È necessario che qualcuno faccia la spesa. = Somebody has to do the shopping. ~ faccia>fa ; qualcuno/qualcosa/alcuni/alcune
+È meglio che tu faccia una pausa. = You'd better take a break. ~ tu faccia>tu fai ; faccia/fai/fanno/fare
 Bisogna che i bambini facciano i compiti. = The children have to do their homework. ~ facciano>fanno ; facciano/fanno/fare/fa
 Spero che tu possa venire. = I hope you can come. ~ tu possa>tu puoi ; possa/puoi/potere/può
 È importante che tutti possano parlare. = It's important that everyone can speak. ~ possano>possono ; possano/possono/potere/può
