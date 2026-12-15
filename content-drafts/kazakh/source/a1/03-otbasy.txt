@@ -1,0 +1,140 @@
+# unit otbasy | Отбасы
+== otbasym | Менің отбасым | people | ү г
+c possessive | My, your, his are endings on the thing owned: анам my mother, анаң your mother, анаңыз your mother (polite). After a consonant: үйім, үйің, үйіңіз.
+w отбасы | family | family; literally the place by the fire
+w ана | mother | mother. With an ending: анам, my mother.
+w әке | father | father: әкем, my father
+w әже | grandmother | grandmother; many families say апа instead
+w іні | younger brother | younger brother. Kazakh has different words for older and younger: аға is older, іні is younger.
+w әпке | older sister | older sister
+w қарындас | younger sister (of a man) | a man’s younger sister; a woman calls hers сіңлі
+w сіңлі | younger sister (of a woman) | a woman’s younger sister; a man says қарындас
+w үй | house, home | house, home. ү is ee said with round lips, short.
+w үлкен | big; older | big, large; of people, older
+s Бұл — менің отбасым. | This is my family.
+s Менің отбасым үлкен. | My family is big.
+s Бұл — анам, бұл — әкем. | This is my mother, this is my father.
+s Менің анам Таразда тұрады. | My mother lives in Taraz. | w=Менің анам Таразта тұрады.; Менің анам Таразда тұрамын.
+s Сенің әкең қайда тұрады? | Where does your father live? | w=Сенің әкем қайда тұрады?; Сенің әкең қайда тұрасың?
+s Сіздің анаңыз қазақ па? | Is your mother Kazakh? (polite) | w=Сіздің анаң қазақ па?; Сіздің анаңыз қазақ ма?
+s Әжем шай ішеді. | My grandmother drinks tea.
+s Менің інім мектепте оқиды. | My younger brother goes to school. | w=Менің інің мектепте оқиды.; Менің інім мектепде оқиды.
+s Бұл — інім, ол бала. | This is my younger brother, he’s a child.
+s Менің әпкем Астанада тұрады. | My older sister lives in Astana. | w=Менің әпкең Астанада тұрады.; Менің әпкем Астанаде тұрады.
+s Әпкем ағылшынша жақсы біледі. | My older sister speaks English well.
+s Бұл — Асан, бұл — оның{ол} қарындасы. | This is Asan, this is his younger sister. | w=Бұл Асан, бұл оның қарындасым.; Бұл Асан, бұл оның қарындас.
+s Асан: Әсел — менің қарындасым. | Asan: Asel is my younger sister. | w=Асан: Әсел менің қарындасың.; Асан: Әсел менің карындасым.
+s Анна: Бұл — менің сіңлім. | Anna: This is my younger sister. | w=Анна: Бұл менің сіңлің.; Анна: Бұл менің сиңлім.
+s Сенің сіңлің кім? | Who is your younger sister? | w=Сенің сіңлім кім?; Сенің сіңлің кімсің?
+s Біздің үй үлкен. | Our house is big. | w=Біз үй үлкен.; Біздің уй үлкен.
+s Үлкен үй, жаңа терезе. | A big house, a new window.
+s Үйде кім бар? | Who’s at home? | w=Үйда кім бар?; Үй кім бар?
+== aga-ini | Ағаң бар ма? | people | ө
+c bar-zhoq | There is no verb for have. Say my-brother there-is: Менің ағам бар, I have an older brother. Жоқ says the opposite: Менің ағам жоқ.
+w үш | three | three
+w төрт | four | four; ө is like the German ö
+w алты | six | six; бес is five
+w жеті | seven | seven
+w сегіз | eight | eight
+w тоғыз | nine | nine; он is ten
+w неше | how many | how many, of things you can count. The noun stays singular: Неше бала?
+w көп | many, much | many, much, a lot; the opposite is аз
+s Бес, алты. | Five, six.
+s Алты мысық. | Six cats.
+s Менің ағам бар. | I have an older brother. | w=Менің аға бар.; Мен ағам бар.
+s Менің ағам жоқ. | I don’t have an older brother. | w=Менің ағам емес.; Мен ағам жоқ.
+s Сенің інің бар ма? | Do you have a younger brother? | w=Сенің інім бар ма?; Сенің інің бар ба?
+s Сіздің балаңыз бар ма? | Do you have a child? (polite) | w=Сіздің балаң бар ма?; Сіздің балаңыз бар ба?
+s Неше балаңыз бар? | How many children do you have? (polite) | w=Неше балаңыз бар ма?; Неше бала барсыз?
+s Менің үш балам бар. | I have three children. | w=Менің үш баламын бар.; Менің үш бала бармын.
+s Үш ұл, төрт қыз. | Three boys, four girls.
+s Әжемде төрт мысық бар. | My grandmother has four cats. | w=Әжем төрт мысық бар.; Әжемде төрт мысық бармын.
+s Алты қой, жеті ит. | Six sheep, seven dogs.
+s Бес, алты, жеті, сегіз. | Five, six, seven, eight.
+s Сегіз бала мектепте. | Eight children are at school.
+s Тоғыз кітап, он алма. | Nine books, ten apples.
+s Үйде тоғыз терезе бар. | There are nine windows in the house.
+s Сенде неше кітап бар? | How many books do you have? | w=Сен неше кітап бар?; Сенде неше кітап барсың?
+s Менде көп кітап бар. | I have a lot of books. | w=Мен көп кітап бар.; Менде көп кітап бармын.
+s Менің досым көп. | I have many friends. | w=Менің дос көп.; Мен досым көппін.
+== jasym | Неше жастасың? | people | -
+c kk-a1.numbers | Build numbers from left to right: он бір 11, жиырма бес 25, отыз тоғыз 39. The noun after a number stays singular.
+w жас | age; young | age, year of life; also young. Жиырма жастамын: I’m twenty (literally I’m at twenty age).
+w жиырма | twenty | twenty; say zhyir-MA
+w отыз | thirty | thirty
+w қырық | forty | forty
+w елу | fifty | fifty
+w өте | very | very, before the word it makes stronger
+w кішкентай | small, little | small, little
+w адам | person | person, human being
+s Сен неше жастасың? | How old are you? | w=Сен неше жассың?; Сен неше жастамын?
+s Сіз неше жастасыз? | How old are you? (polite) | w=Сіз неше жассыз?; Сіз неше жастасың?
+s Мен жиырма жастамын. | I’m twenty. | w=Мен жиырма жаспын.; Мен жиырма жастасың.
+s Мен жиырма бес жастамын. | I’m twenty-five. | w=Мен бес жиырма жастамын.; Мен жиырма бес жаспын.
+s Ағам отыз жаста. | My older brother is thirty.
+s Әпкем отыз төрт жаста. | My older sister is thirty-four.
+s Анам қырық алты жаста. | My mother is forty-six.
+s Әкем елу жаста. | My father is fifty.
+s Елу — көп, қырық — аз ба? | Fifty is a lot, is forty a little?
+s Сіңлім он бір жаста. | My younger sister is eleven.
+s Әжем өте жақсы адам. | My grandmother is a very good person.
+s Бұл үй өте үлкен. | This house is very big.
+s Бұл ит өте кішкентай. | This dog is very small.
+s Менің кішкентай інім бар. | I have a little younger brother. | w=Менің кішкентай іні бар.; Менің кішкентай інім бармын.
+s Бұл адам кім? | Who is this person?
+s Үйде неше адам бар? | How many people are there in the house? | w=Үйде неше адам бар ма?; Үйде неше адамбыз бар?
+s Қырық бес, елу екі. | Forty-five, fifty-two.
+== foto | Отбасы фотосы | work | ф
+c genitive | Of is -ның, -нің, -дың, -дің, -тың, -тің on the owner, and the thing owned takes -ы, -і, -сы, -сі: Асанның әкесі, Asan’s father.
+w фото | photo | photo, picture
+w жұмыс | work, job | work, job
+w істеу | to do | to do. Жұмыс істеу is to work: Мен мектепте жұмыс істеймін.
+w дәрігер | doctor | doctor
+w мұғалім | teacher | teacher; stress on the end, mu-gha-LIM
+w оқушы | pupil | pupil, schoolchild. -шы, -ші makes a person who does something: оқу, to study.
+w студент | student | student at a university
+w бірге | together | together
+w және | and | and, between words or whole sentences; a little formal. In speech people also join two nouns with мен, бен, пен: ата мен әже.
+s Бұл — отбасымның фотосы. | This is a photo of my family. | w=Бұл отбасым фото.; Бұл отбасымнің фотосы.
+s Әсел, бұл фото жаңа ма? | Asel, is this photo new?
+s Асанның әкесі — дәрігер. | Asan’s father is a doctor. | w=Асан әкесі дәрігер.; Асанның әке дәрігер.
+s Әселдің анасы — мұғалім. | Asel’s mother is a teacher. | w=Әселнің анасы мұғалім.; Әселдің ана мұғалім.
+s Мен дәрігермін, әпкем де дәрігер. | I’m a doctor, my older sister is a doctor too.
+s Мен мектепте жұмыс істеймін, мен мұғаліммін. | I work at a school, I’m a teacher. | w=Мен мектепте жұмыс істейсің, мен мұғаліммін.; Мен мектепте жұмыс істеймін, мен мұғалімпін.
+s Сен не істейсің? | What do you do? | w=Сен не істеймін?; Сен не істейсың?
+s Сіз қайда жұмыс істейсіз? | Where do you work? (polite) | w=Сіз қайда жұмыс істейсің?; Сіз қайдан жұмыс істейсіз бе?
+s Сізде жұмыс көп пе? | Do you have a lot of work? (polite) | w=Сіз жұмыс көп пе?; Сізде жұмыс көп бе?
+s Інім — оқушы, мен — студент. | My younger brother is a pupil, I’m a student.
+s Мен студентпін. | I’m a student. | w=Мен студентмін.; Мен студентсің.
+s Сіз студентсіз бе? | Are you a student? (polite) | w=Сіз студентсің бе?; Сіз студентсыз ба?
+s Бұл — оқушының{оқушы} кітабы. | This is the pupil’s book. | w=Бұл оқушы кітабы ма.; Бұл оқушының кітапы.
+s Біз бірге тұрамыз. | We live together. | w=Біз бірге тұрамын.; Біз бірге тұрасыз.
+s Атам және әжем бірге тұрады. | My grandfather and my grandmother live together.
+s Дәрігер және мұғалім бірге шай ішеді. | The doctor and the teacher are having tea together.
+s Анам және әкем фотода. | My mother and my father are in the photo.
+story otbasy-foto | Бұл кім?
+l Анна | Әсел, бұл кім? | Asel, who’s this?
+l Әсел | Бұл — менің әкем. Ол дәрігер. | This is my father. He’s a doctor.
+l Анна | Бұл кім? Сенің әпкең бе? | Who’s this? Your older sister?
+l Әсел | Жоқ, бұл — анам! Ол қырық жаста. | No, this is my mother! She’s forty.
+l Анна | Өте жас! Бұл бала кім? | So young! Who is this child?
+l Әсел | Бұл — Асан, ол кішкентай. | This is Asan, he’s little here.
+l Анна | Асан! Бұл қой кімнің қойы? | Asan! Whose sheep is this?
+l Әсел | Асанның қойы. Ол — Асанның жақсы досы. | Asan’s sheep. It’s Asan’s good friend.
+l Анна | Сенің отбасың үлкен бе? | Is your family big?
+l Әсел | Иә, үйде он адам бар. Сенің ағаң бар ма? | Yes, there are ten people at home. Do you have an older brother?
+l Анна | Жоқ, менің бір сіңлім бар. Ол Лондонда оқиды. | No, I have one younger sister. She studies in London.
+q Who looks very young in the photo? | Asel’s mother; Asel’s older sister; Anna’s younger sister
+q What is Asel’s father’s job? | doctor; teacher; student
+q Who is next to little Asan in the photo? | a sheep; a dog; his grandfather
+q How many people live in Asel’s home? | ten; four; seven
+task otbasy-aityp | Show a friend a photo of your family. Say whether your family is big, name one person in it, say how old he or she is, and what he or she does.
+a say whether your family is big | отбасым үлкен; отбасым өте үлкен; отбасым кішкентай
+a name one person | бұл …м; менің
+a say the age | жаста
+a say what he or she does | жұмыс істейді; оқиды; дәрігер; мұғалім; студент; оқушы
+m Менің отбасым үлкен. Бұл — менің әпкем. Ол отыз жаста. Ол мектепте жұмыс істейді.
+u мұғалім | бағшы | Mongolian багш; heard in everyday speech in Bayan-Ulgii. | Turkic Studies Journal (Eurasian National University): borrowed words in the oral speech of Mongolian Kazakhs
+u жұмыс істеу | жұмыстау | One verb instead of two words, used in Bayan-Ulgii. | Bulletin of Karaganda University, Philology 3(115)/2024
+f Мен ағам бар. | Менің ағам бар. | Have needs the owner with -ің: менің, сенің, оның.
+f Асан әкесі дәрігер. | Асанның әкесі дәрігер. | The owner takes -ның, -нің, -дың, -дің, -тың, -тің.

@@ -1,0 +1,1567 @@
+{
+ "format": "abh-course",
+ "version": 2,
+ "language": "kk",
+ "map": "kazakh",
+ "units": [
+  {
+   "id": "salem",
+   "title": "Сәлем!",
+   "canDo": "Greet people, say who you are, and ask someone’s name politely or as a friend",
+   "place": "almaty",
+   "needs": [],
+   "path": [
+    {
+     "lesson": "kk-a1/salem"
+    },
+    {
+     "lesson": "kk-a1/qala"
+    },
+    {
+     "lesson": "kk-a1/siz"
+    },
+    {
+     "lesson": "kk-a1/kim"
+    },
+    {
+     "lesson": "kk-a1/atym"
+    },
+    {
+     "story": "kk-a1/salem-tanysu"
+    },
+    {
+     "speaking": "kk-a1/salem-tanys"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "qalaisyn",
+   "title": "Қалайсың?",
+   "canDo": "Ask how people are, say where you’re from and live, and which languages you speak, with сен or сіз",
+   "place": "taldyqorgan",
+   "needs": [
+    "salem"
+   ],
+   "path": [
+    {
+     "lesson": "kk-a1/qalaisyn"
+    },
+    {
+     "lesson": "kk-a1/qaidan"
+    },
+    {
+     "lesson": "kk-a1/shai"
+    },
+    {
+     "lesson": "kk-a1/kitap"
+    },
+    {
+     "lesson": "kk-a1/turamyn"
+    },
+    {
+     "story": "kk-a1/apanyn-shaiy"
+    },
+    {
+     "speaking": "kk-a1/qalaisyn-tanysu"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "otbasy",
+   "title": "Отбасы",
+   "canDo": "Talk about your family: who they are, how old they are and what they do",
+   "place": "taraz",
+   "needs": [
+    "qalaisyn"
+   ],
+   "path": [
+    {
+     "lesson": "kk-a1/otbasym"
+    },
+    {
+     "lesson": "kk-a1/aga-ini"
+    },
+    {
+     "lesson": "kk-a1/jasym"
+    },
+    {
+     "lesson": "kk-a1/foto"
+    },
+    {
+     "story": "kk-a1/otbasy-foto"
+    },
+    {
+     "speaking": "kk-a1/otbasy-aityp"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "dastarqan",
+   "title": "Дастарқан",
+   "canDo": "Order food and drink politely, ask for things at the table and say what you like",
+   "place": "shymkent",
+   "needs": [
+    "otbasy"
+   ],
+   "path": [
+    {
+     "lesson": "kk-a1/dastarqanda"
+    },
+    {
+     "lesson": "kk-a1/asqana"
+    },
+    {
+     "lesson": "kk-a1/magan"
+    },
+    {
+     "lesson": "kk-a1/unaidy"
+    },
+    {
+     "story": "kk-a1/asqanada"
+    },
+    {
+     "speaking": "kk-a1/asqana-tapsyrys"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "bazar",
+   "title": "Базарда",
+   "canDo": "Shop at a market: ask prices, name colours and quantities, and buy or say no",
+   "place": "turkistan",
+   "needs": [
+    "dastarqan"
+   ],
+   "path": [
+    {
+     "lesson": "kk-a1/qansha-turady"
+    },
+    {
+     "lesson": "kk-a1/duken"
+    },
+    {
+     "lesson": "kk-a1/myna"
+    },
+    {
+     "lesson": "kk-a1/audarma"
+    },
+    {
+     "story": "kk-a1/bazarda"
+    },
+    {
+     "speaking": "kk-a1/bazar-satyp-alu"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "uaqyt",
+   "title": "Сағат неше?",
+   "canDo": "Tell the time, name the days and arrange to meet",
+   "place": "qyzylorda",
+   "needs": [
+    "bazar"
+   ],
+   "path": [
+    {
+     "lesson": "kk-a1/sagat-neshe"
+    },
+    {
+     "lesson": "kk-a1/apta"
+    },
+    {
+     "lesson": "kk-a1/qashan"
+    },
+    {
+     "lesson": "kk-a1/deiin-keiin"
+    },
+    {
+     "story": "kk-a1/qashan-kezdesemiz"
+    },
+    {
+     "speaking": "kk-a1/uaqyt-kezdesu"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "qalada",
+   "title": "Қалада",
+   "canDo": "Find places in a town, ask the way and use buses, trains and taxis",
+   "place": "astana",
+   "needs": [
+    "uaqyt"
+   ],
+   "path": [
+    {
+     "lesson": "kk-a1/kosheler"
+    },
+    {
+     "lesson": "kk-a1/qalai-baramyn"
+    },
+    {
+     "lesson": "kk-a1/kolik"
+    },
+    {
+     "lesson": "kk-a1/qalany-koru"
+    },
+    {
+     "story": "kk-a1/muzhai-qaida"
+    },
+    {
+     "speaking": "kk-a1/qala-zhol-surau"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "ui",
+   "title": "Біздің үй",
+   "canDo": "Describe a home and say where things are",
+   "place": "aqtobe",
+   "needs": [
+    "qalada"
+   ],
+   "path": [
+    {
+     "lesson": "kk-a1/pater"
+    },
+    {
+     "lesson": "kk-a1/zhihaz"
+    },
+    {
+     "lesson": "kk-a1/ustinde"
+    },
+    {
+     "lesson": "kk-a1/kiiz-ui"
+    },
+    {
+     "story": "kk-a1/zhana-pater"
+    },
+    {
+     "speaking": "kk-a1/ui-sipattau"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "kun",
+   "title": "Менің күнім",
+   "canDo": "Describe your day and say what you’re doing right now",
+   "place": "qostanai",
+   "needs": [
+    "ui"
+   ],
+   "path": [
+    {
+     "lesson": "kk-a1/tanerten"
+    },
+    {
+     "lesson": "kk-a1/adette"
+    },
+    {
+     "lesson": "kk-a1/ne-istep-zhatyrsyn"
+    },
+    {
+     "lesson": "kk-a1/ui-sharuasy"
+    },
+    {
+     "story": "kk-a1/asannyn-kuni"
+    },
+    {
+     "speaking": "kk-a1/kun-aityp-beru"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "zhumys",
+   "title": "Жұмыс пен оқу",
+   "canDo": "Say what your job is and what you can do, and follow a Kazakh lesson",
+   "place": "qaragandy",
+   "needs": [
+    "kun"
+   ],
+   "path": [
+    {
+     "lesson": "kk-a1/mamandyq"
+    },
+    {
+     "lesson": "kk-a1/synypta"
+    },
+    {
+     "lesson": "kk-a1/tusinbeimin"
+    },
+    {
+     "lesson": "kk-a1/zhuze-alamyn"
+    },
+    {
+     "story": "kk-a1/birinshi-sabaq"
+    },
+    {
+     "speaking": "kk-a1/zhumys-sabaq"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "adam",
+   "title": "Ол қандай?",
+   "canDo": "Describe people: how they look, what they’re like and what they wear",
+   "place": "pavlodar",
+   "needs": [
+    "zhumys"
+   ],
+   "path": [
+    {
+     "lesson": "kk-a1/ol-qandai"
+    },
+    {
+     "lesson": "kk-a1/minez"
+    },
+    {
+     "lesson": "kk-a1/kiim"
+    },
+    {
+     "lesson": "kk-a1/olshem"
+    },
+    {
+     "story": "kk-a1/ol-kim-edi"
+    },
+    {
+     "speaking": "kk-a1/adam-sipattau"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "bos-uaqyt",
+   "title": "Бос уақыт",
+   "canDo": "Talk about hobbies, say what you want to do, and invite someone",
+   "place": "petropavl",
+   "needs": [
+    "adam"
+   ],
+   "path": [
+    {
+     "lesson": "kk-a1/sport"
+    },
+    {
+     "lesson": "kk-a1/kinoga"
+    },
+    {
+     "lesson": "kk-a1/kelgisi"
+    },
+    {
+     "story": "kk-a1/kino-ma-kures-pe"
+    },
+    {
+     "lesson": "kk-a1/hobbi"
+    },
+    {
+     "speaking": "kk-a1/bos-uaqyt-shaqyru"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "aua-raiy",
+   "title": "Ауа райы",
+   "canDo": "Talk about the weather, the seasons, nature and animals",
+   "place": "semei",
+   "needs": [
+    "bos-uaqyt"
+   ],
+   "path": [
+    {
+     "lesson": "kk-a1/kun-raiy"
+    },
+    {
+     "lesson": "kk-a1/mezgil"
+    },
+    {
+     "lesson": "kk-a1/ailar"
+    },
+    {
+     "lesson": "kk-a1/dalada"
+    },
+    {
+     "story": "kk-a1/zhanbyr"
+    },
+    {
+     "speaking": "kk-a1/aua-raiy-aityp"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "densaulyq",
+   "title": "Денсаулық",
+   "canDo": "Say what hurts, ask for help and understand simple advice",
+   "place": "oskemen",
+   "needs": [
+    "aua-raiy"
+   ],
+   "path": [
+    {
+     "lesson": "kk-a1/dene"
+    },
+    {
+     "lesson": "kk-a1/auyrady"
+    },
+    {
+     "lesson": "kk-a1/keregedi"
+    },
+    {
+     "story": "kk-a1/tis-auyrady"
+    },
+    {
+     "lesson": "kk-a1/komek"
+    },
+    {
+     "speaking": "kk-a1/densaulyq-dariger"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "sapar",
+   "title": "Баян-Өлгийге сапар",
+   "canDo": "Say what you did on a trip, fill in a form, and write a short postcard",
+   "place": "olgii",
+   "needs": [
+    "densaulyq"
+   ],
+   "path": [
+    {
+     "lesson": "kk-a1/sapar"
+    },
+    {
+     "lesson": "kk-a1/qonaqui"
+    },
+    {
+     "lesson": "kk-a1/eldep"
+    },
+    {
+     "lesson": "kk-a1/nauryz"
+    },
+    {
+     "lesson": "kk-a1/ashyq-hat"
+    },
+    {
+     "story": "kk-a1/olgiden-hat"
+    },
+    {
+     "speaking": "kk-a1/sapar-ashyq-hat"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "omirim",
+   "title": "Менің өмірім",
+   "canDo": "Tell the story of your life so far: where you were born, studied and worked",
+   "place": "almaty",
+   "needs": [
+    "sapar"
+   ],
+   "path": [
+    {
+     "lesson": "kk-a2/omirim-1"
+    },
+    {
+     "lesson": "kk-a2/omirim-2"
+    },
+    {
+     "story": "kk-a2/omirim-story"
+    },
+    {
+     "lesson": "kk-a2/omirim-3"
+    },
+    {
+     "lesson": "kk-a2/omirim-4"
+    },
+    {
+     "speaking": "kk-a2/omirim-task"
+    },
+    {
+     "lesson": "kk-a2/omirim-5"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "korshiler",
+   "title": "Достар мен көршілер",
+   "canDo": "Meet neighbours, thank, apologise, congratulate and make small talk",
+   "place": "taldyqorgan",
+   "needs": [
+    "omirim"
+   ],
+   "path": [
+    {
+     "lesson": "kk-a2/korshiler-1"
+    },
+    {
+     "lesson": "kk-a2/korshiler-2"
+    },
+    {
+     "story": "kk-a2/korshiler-story"
+    },
+    {
+     "lesson": "kk-a2/korshiler-3"
+    },
+    {
+     "lesson": "kk-a2/korshiler-4"
+    },
+    {
+     "speaking": "kk-a2/korshiler-task"
+    },
+    {
+     "lesson": "kk-a2/korshiler-5"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "as-uide",
+   "title": "Ас үйде",
+   "canDo": "Follow and give a simple recipe, and host guests at a Kazakh table",
+   "place": "shymkent",
+   "needs": [
+    "korshiler"
+   ],
+   "path": [
+    {
+     "lesson": "kk-a2/as-uide-1"
+    },
+    {
+     "lesson": "kk-a2/as-uide-2"
+    },
+    {
+     "story": "kk-a2/as-uide-story"
+    },
+    {
+     "lesson": "kk-a2/as-uide-3"
+    },
+    {
+     "lesson": "kk-a2/as-uide-4"
+    },
+    {
+     "speaking": "kk-a2/as-uide-task"
+    },
+    {
+     "lesson": "kk-a2/as-uide-5"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "dukender",
+   "title": "Сауда",
+   "canDo": "Compare goods, return something and buy clothes or a phone",
+   "place": "turkistan",
+   "needs": [
+    "as-uide"
+   ],
+   "path": [
+    {
+     "lesson": "kk-a2/dukender-1"
+    },
+    {
+     "lesson": "kk-a2/dukender-2"
+    },
+    {
+     "story": "kk-a2/dukender-story"
+    },
+    {
+     "lesson": "kk-a2/dukender-3"
+    },
+    {
+     "lesson": "kk-a2/dukender-4"
+    },
+    {
+     "speaking": "kk-a2/dukender-task"
+    },
+    {
+     "lesson": "kk-a2/dukender-5"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "zhol",
+   "title": "Жолда",
+   "canDo": "Buy tickets, understand announcements and explain a route",
+   "place": "qyzylorda",
+   "needs": [
+    "dukender"
+   ],
+   "path": [
+    {
+     "lesson": "kk-a2/zhol-1"
+    },
+    {
+     "lesson": "kk-a2/zhol-2"
+    },
+    {
+     "story": "kk-a2/zhol-story"
+    },
+    {
+     "lesson": "kk-a2/zhol-3"
+    },
+    {
+     "lesson": "kk-a2/zhol-4"
+    },
+    {
+     "speaking": "kk-a2/zhol-task"
+    },
+    {
+     "lesson": "kk-a2/zhol-5"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "auyl",
+   "title": "Ауылда",
+   "canDo": "Describe a village, its animals and daily work, and compare it with a city",
+   "place": "aral",
+   "needs": [
+    "zhol"
+   ],
+   "path": [
+    {
+     "lesson": "kk-a2/auyl-1"
+    },
+    {
+     "lesson": "kk-a2/auyl-2"
+    },
+    {
+     "story": "kk-a2/auyl-story"
+    },
+    {
+     "lesson": "kk-a2/auyl-3"
+    },
+    {
+     "lesson": "kk-a2/auyl-4"
+    },
+    {
+     "speaking": "kk-a2/auyl-task"
+    },
+    {
+     "lesson": "kk-a2/auyl-5"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "oqu",
+   "title": "Оқу мен емтихан",
+   "canDo": "Talk about studying: subjects, exams, rules, plans",
+   "place": "aqtobe",
+   "needs": [
+    "auyl"
+   ],
+   "path": [
+    {
+     "lesson": "kk-a2/oqu-1"
+    },
+    {
+     "lesson": "kk-a2/oqu-2"
+    },
+    {
+     "story": "kk-a2/oqu-story"
+    },
+    {
+     "lesson": "kk-a2/oqu-3"
+    },
+    {
+     "lesson": "kk-a2/oqu-4"
+    },
+    {
+     "speaking": "kk-a2/oqu-task"
+    },
+    {
+     "lesson": "kk-a2/oqu-5"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "zhumys-izdeu",
+   "title": "Жұмыс іздеу",
+   "canDo": "Answer simple questions about your job and experience and write a short message at work",
+   "place": "qaragandy",
+   "needs": [
+    "oqu"
+   ],
+   "path": [
+    {
+     "lesson": "kk-a2/zhumys-izdeu-1"
+    },
+    {
+     "lesson": "kk-a2/zhumys-izdeu-2"
+    },
+    {
+     "story": "kk-a2/zhumys-izdeu-story"
+    },
+    {
+     "lesson": "kk-a2/zhumys-izdeu-3"
+    },
+    {
+     "lesson": "kk-a2/zhumys-izdeu-4"
+    },
+    {
+     "speaking": "kk-a2/zhumys-izdeu-task"
+    },
+    {
+     "lesson": "kk-a2/zhumys-izdeu-5"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "dariger",
+   "title": "Дәрігерде",
+   "canDo": "Make an appointment, describe an illness and understand advice",
+   "place": "oskemen",
+   "needs": [
+    "zhumys-izdeu"
+   ],
+   "path": [
+    {
+     "lesson": "kk-a2/dariger-1"
+    },
+    {
+     "lesson": "kk-a2/dariger-2"
+    },
+    {
+     "story": "kk-a2/dariger-story"
+    },
+    {
+     "lesson": "kk-a2/dariger-3"
+    },
+    {
+     "lesson": "kk-a2/dariger-4"
+    },
+    {
+     "speaking": "kk-a2/dariger-task"
+    },
+    {
+     "lesson": "kk-a2/dariger-5"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "mereke",
+   "title": "Той мен мереке",
+   "canDo": "Describe a celebration and what people do, give and say",
+   "place": "semei",
+   "needs": [
+    "dariger"
+   ],
+   "path": [
+    {
+     "lesson": "kk-a2/mereke-1"
+    },
+    {
+     "lesson": "kk-a2/mereke-2"
+    },
+    {
+     "story": "kk-a2/mereke-story"
+    },
+    {
+     "lesson": "kk-a2/mereke-3"
+    },
+    {
+     "lesson": "kk-a2/mereke-4"
+    },
+    {
+     "speaking": "kk-a2/mereke-task"
+    },
+    {
+     "lesson": "kk-a2/mereke-5"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "internet",
+   "title": "Телефон мен интернет",
+   "canDo": "Make phone calls, leave messages and arrange things online",
+   "place": "pavlodar",
+   "needs": [
+    "mereke"
+   ],
+   "path": [
+    {
+     "lesson": "kk-a2/internet-1"
+    },
+    {
+     "lesson": "kk-a2/internet-2"
+    },
+    {
+     "story": "kk-a2/internet-story"
+    },
+    {
+     "lesson": "kk-a2/internet-3"
+    },
+    {
+     "lesson": "kk-a2/internet-4"
+    },
+    {
+     "speaking": "kk-a2/internet-task"
+    },
+    {
+     "lesson": "kk-a2/internet-5"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "altai",
+   "title": "Алтай бойымен",
+   "canDo": "Tell the story of a journey: what happened, in order, and how it was",
+   "place": "katonqaragai",
+   "needs": [
+    "internet"
+   ],
+   "path": [
+    {
+     "lesson": "kk-a2/altai-1"
+    },
+    {
+     "lesson": "kk-a2/altai-2"
+    },
+    {
+     "story": "kk-a2/altai-story"
+    },
+    {
+     "lesson": "kk-a2/altai-3"
+    },
+    {
+     "lesson": "kk-a2/altai-4"
+    },
+    {
+     "speaking": "kk-a2/altai-task"
+    },
+    {
+     "lesson": "kk-a2/altai-5"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "tarih",
+   "title": "Отбасы тарихы",
+   "canDo": "Tell your family’s story, with causes and times",
+   "place": "olgii",
+   "needs": [
+    "altai"
+   ],
+   "path": [
+    {
+     "lesson": "kk-b1/tarih-1"
+    },
+    {
+     "lesson": "kk-b1/tarih-2"
+    },
+    {
+     "story": "kk-b1/tarih-story"
+    },
+    {
+     "lesson": "kk-b1/tarih-3"
+    },
+    {
+     "lesson": "kk-b1/tarih-4"
+    },
+    {
+     "speaking": "kk-b1/tarih-task"
+    },
+    {
+     "lesson": "kk-b1/tarih-5"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "pikir",
+   "title": "Менің ойымша",
+   "canDo": "Give opinions, agree and disagree politely, with reasons",
+   "place": "almaty",
+   "needs": [
+    "tarih"
+   ],
+   "path": [
+    {
+     "lesson": "kk-b1/pikir-1"
+    },
+    {
+     "lesson": "kk-b1/pikir-2"
+    },
+    {
+     "story": "kk-b1/pikir-story"
+    },
+    {
+     "lesson": "kk-b1/pikir-3"
+    },
+    {
+     "lesson": "kk-b1/pikir-4"
+    },
+    {
+     "speaking": "kk-b1/pikir-task"
+    },
+    {
+     "lesson": "kk-b1/pikir-5"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "zhumys-alemi",
+   "title": "Жұмыс әлемі",
+   "canDo": "Apply for a job and talk about duties and plans",
+   "place": "astana",
+   "needs": [
+    "pikir"
+   ],
+   "path": [
+    {
+     "lesson": "kk-b1/zhumys-alemi-1"
+    },
+    {
+     "lesson": "kk-b1/zhumys-alemi-2"
+    },
+    {
+     "story": "kk-b1/zhumys-alemi-story"
+    },
+    {
+     "lesson": "kk-b1/zhumys-alemi-3"
+    },
+    {
+     "lesson": "kk-b1/zhumys-alemi-4"
+    },
+    {
+     "speaking": "kk-b1/zhumys-alemi-task"
+    },
+    {
+     "lesson": "kk-b1/zhumys-alemi-5"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "bilim",
+   "title": "Білім мен ғылым",
+   "canDo": "Explain how something works and describe a course of study",
+   "place": "aqtobe",
+   "needs": [
+    "zhumys-alemi"
+   ],
+   "path": [
+    {
+     "lesson": "kk-b1/bilim-1"
+    },
+    {
+     "lesson": "kk-b1/bilim-2"
+    },
+    {
+     "story": "kk-b1/bilim-story"
+    },
+    {
+     "lesson": "kk-b1/bilim-3"
+    },
+    {
+     "lesson": "kk-b1/bilim-4"
+    },
+    {
+     "speaking": "kk-b1/bilim-task"
+    },
+    {
+     "lesson": "kk-b1/bilim-5"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "salt-dastur",
+   "title": "Салт-дәстүр",
+   "canDo": "Explain a custom: who does it, when and why",
+   "place": "turkistan",
+   "needs": [
+    "bilim"
+   ],
+   "path": [
+    {
+     "lesson": "kk-b1/salt-dastur-1"
+    },
+    {
+     "lesson": "kk-b1/salt-dastur-2"
+    },
+    {
+     "story": "kk-b1/salt-dastur-story"
+    },
+    {
+     "lesson": "kk-b1/salt-dastur-3"
+    },
+    {
+     "lesson": "kk-b1/salt-dastur-4"
+    },
+    {
+     "speaking": "kk-b1/salt-dastur-task"
+    },
+    {
+     "lesson": "kk-b1/salt-dastur-5"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "koshpendiler",
+   "title": "Көшпенділер",
+   "canDo": "Describe nomadic life then and now",
+   "place": "zhezqazgan",
+   "needs": [
+    "salt-dastur"
+   ],
+   "path": [
+    {
+     "lesson": "kk-b1/koshpendiler-1"
+    },
+    {
+     "lesson": "kk-b1/koshpendiler-2"
+    },
+    {
+     "story": "kk-b1/koshpendiler-story"
+    },
+    {
+     "lesson": "kk-b1/koshpendiler-3"
+    },
+    {
+     "lesson": "kk-b1/koshpendiler-4"
+    },
+    {
+     "speaking": "kk-b1/koshpendiler-task"
+    },
+    {
+     "lesson": "kk-b1/koshpendiler-5"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "tabigat",
+   "title": "Табиғат және біз",
+   "canDo": "Discuss nature and the environment and say what should be done",
+   "place": "balqash",
+   "needs": [
+    "koshpendiler"
+   ],
+   "path": [
+    {
+     "lesson": "kk-b1/tabigat-1"
+    },
+    {
+     "lesson": "kk-b1/tabigat-2"
+    },
+    {
+     "story": "kk-b1/tabigat-story"
+    },
+    {
+     "lesson": "kk-b1/tabigat-3"
+    },
+    {
+     "lesson": "kk-b1/tabigat-4"
+    },
+    {
+     "speaking": "kk-b1/tabigat-task"
+    },
+    {
+     "lesson": "kk-b1/tabigat-5"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "densaulyq-omir",
+   "title": "Салауатты өмір",
+   "canDo": "Give advice about health and habits",
+   "place": "burabai",
+   "needs": [
+    "tabigat"
+   ],
+   "path": [
+    {
+     "lesson": "kk-b1/densaulyq-omir-1"
+    },
+    {
+     "lesson": "kk-b1/densaulyq-omir-2"
+    },
+    {
+     "story": "kk-b1/densaulyq-omir-story"
+    },
+    {
+     "lesson": "kk-b1/densaulyq-omir-3"
+    },
+    {
+     "lesson": "kk-b1/densaulyq-omir-4"
+    },
+    {
+     "speaking": "kk-b1/densaulyq-omir-task"
+    },
+    {
+     "lesson": "kk-b1/densaulyq-omir-5"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "oner",
+   "title": "Өнер мен музыка",
+   "canDo": "Tell the plot of a book or film and say what you think of it",
+   "place": "semei",
+   "needs": [
+    "densaulyq-omir"
+   ],
+   "path": [
+    {
+     "lesson": "kk-b1/oner-1"
+    },
+    {
+     "lesson": "kk-b1/oner-2"
+    },
+    {
+     "story": "kk-b1/oner-story"
+    },
+    {
+     "lesson": "kk-b1/oner-3"
+    },
+    {
+     "lesson": "kk-b1/oner-4"
+    },
+    {
+     "speaking": "kk-b1/oner-task"
+    },
+    {
+     "lesson": "kk-b1/oner-5"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "sayahat",
+   "title": "Үлкен саяхат",
+   "canDo": "Deal with problems on a trip and make a complaint",
+   "place": "aqtau",
+   "needs": [
+    "oner"
+   ],
+   "path": [
+    {
+     "lesson": "kk-b1/sayahat-1"
+    },
+    {
+     "lesson": "kk-b1/sayahat-2"
+    },
+    {
+     "story": "kk-b1/sayahat-story"
+    },
+    {
+     "lesson": "kk-b1/sayahat-3"
+    },
+    {
+     "lesson": "kk-b1/sayahat-4"
+    },
+    {
+     "speaking": "kk-b1/sayahat-task"
+    },
+    {
+     "lesson": "kk-b1/sayahat-5"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "aqparat",
+   "title": "Жаңалықтар",
+   "canDo": "Understand the main points of simple news and retell them",
+   "place": "oral",
+   "needs": [
+    "sayahat"
+   ],
+   "path": [
+    {
+     "lesson": "kk-b1/aqparat-1"
+    },
+    {
+     "lesson": "kk-b1/aqparat-2"
+    },
+    {
+     "story": "kk-b1/aqparat-story"
+    },
+    {
+     "lesson": "kk-b1/aqparat-3"
+    },
+    {
+     "lesson": "kk-b1/aqparat-4"
+    },
+    {
+     "speaking": "kk-b1/aqparat-task"
+    },
+    {
+     "lesson": "kk-b1/aqparat-5"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "qogam",
+   "title": "Қоғам",
+   "canDo": "Talk about your town, its services and volunteering",
+   "place": "atyrau",
+   "needs": [
+    "aqparat"
+   ],
+   "path": [
+    {
+     "lesson": "kk-b1/qogam-1"
+    },
+    {
+     "lesson": "kk-b1/qogam-2"
+    },
+    {
+     "story": "kk-b1/qogam-story"
+    },
+    {
+     "lesson": "kk-b1/qogam-3"
+    },
+    {
+     "lesson": "kk-b1/qogam-4"
+    },
+    {
+     "speaking": "kk-b1/qogam-task"
+    },
+    {
+     "lesson": "kk-b1/qogam-5"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "anyz",
+   "title": "Аңыз бен ертегі",
+   "canDo": "Read and tell a simple tale",
+   "place": "kokshetau",
+   "needs": [
+    "qogam"
+   ],
+   "path": [
+    {
+     "lesson": "kk-b1/anyz-1"
+    },
+    {
+     "lesson": "kk-b1/anyz-2"
+    },
+    {
+     "story": "kk-b1/anyz-story"
+    },
+    {
+     "lesson": "kk-b1/anyz-3"
+    },
+    {
+     "lesson": "kk-b1/anyz-4"
+    },
+    {
+     "speaking": "kk-b1/anyz-task"
+    },
+    {
+     "lesson": "kk-b1/anyz-5"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "burkit",
+   "title": "Бүркітшілер елі",
+   "canDo": "Interview someone about their life and write it up",
+   "place": "sagsai",
+   "needs": [
+    "anyz"
+   ],
+   "path": [
+    {
+     "lesson": "kk-b1/burkit-1"
+    },
+    {
+     "lesson": "kk-b1/burkit-2"
+    },
+    {
+     "story": "kk-b1/burkit-story"
+    },
+    {
+     "lesson": "kk-b1/burkit-3"
+    },
+    {
+     "lesson": "kk-b1/burkit-4"
+    },
+    {
+     "speaking": "kk-b1/burkit-task"
+    },
+    {
+     "lesson": "kk-b1/burkit-5"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "bolashaq",
+   "title": "Болашақ",
+   "canDo": "Talk about dreams, hopes and plans, and write a personal letter",
+   "place": "olgii",
+   "needs": [
+    "burkit"
+   ],
+   "path": [
+    {
+     "lesson": "kk-b1/bolashaq-1"
+    },
+    {
+     "lesson": "kk-b1/bolashaq-2"
+    },
+    {
+     "story": "kk-b1/bolashaq-story"
+    },
+    {
+     "lesson": "kk-b1/bolashaq-3"
+    },
+    {
+     "lesson": "kk-b1/bolashaq-4"
+    },
+    {
+     "speaking": "kk-b1/bolashaq-task"
+    },
+    {
+     "lesson": "kk-b1/bolashaq-5"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  }
+ ],
+ "removed": []
+}

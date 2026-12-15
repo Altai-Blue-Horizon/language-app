@@ -1,0 +1,66 @@
+{
+ "a1": {
+  "name": "Kazakh A1",
+  "about": "Blue Horizon's own Kazakh course, A1: 15 units, from the first letters in Almaty to a journey to Bayan-Ulgii. The script is taught along the way, every word before a sentence uses it. Standard Kazakh; Bayan-Ulgii forms as notes.",
+  "topics": {
+   "talk": "Everyday talk",
+   "people": "People and family",
+   "food": "Food and drink",
+   "money": "Money and numbers",
+   "time": "Time and days",
+   "places": "Places",
+   "travel": "Travel",
+   "home": "Home",
+   "work": "Work",
+   "school": "School and languages",
+   "body": "Body and health",
+   "things": "Things and clothes",
+   "free": "Free time",
+   "nature": "Weather and nature",
+   "feelings": "Feelings"
+  },
+  "patterns": {
+   "kk-a1.verb-last": {
+    "name": "The verb comes last",
+    "about": "A Kazakh sentence ends with its verb: who, when, where, what, then the verb. Мен үйде шай ішемін: I at home tea drink. A question keeps the same order.",
+    "after": []
+   },
+   "kk-a1.imperative": {
+    "name": "Telling someone to do something",
+    "about": "The bare verb tells a friend to do it (кел: come), -ыңыз, -іңіз or -ңыз tells someone you call сіз (келіңіз: please come), and -ма, -ме before it says don’t (барма, бармаңыз).",
+    "after": [
+     "vowel-harmony"
+    ]
+   },
+   "kk-a1.postpositions": {
+    "name": "Little words that come after",
+    "about": "English puts for, until and after before the noun; Kazakh puts үшін, дейін and кейін after it: сіз үшін (for you), кешке дейін (until evening), сабақтан кейін (after the lesson).",
+    "after": [
+     "dative",
+     "ablative"
+    ]
+   },
+   "kk-a1.numbers": {
+    "name": "Numbers, and one thing after them",
+    "about": "After a number the noun stays as it is, with no plural ending: екі алма (two apples), он кітап (ten books). Numbers are built left to right: жиырма бес (twenty-five).",
+    "after": []
+   },
+   "kk-a1.place-words": {
+    "name": "On, under, beside: place words",
+    "about": "Where English has on, under and beside, Kazakh has a noun with an owner: үстелдің үстінде, at the table’s top. The owner takes -ның, -дың, -тың and the place word -ында, -інде.",
+    "after": [
+     "genitive",
+     "possessive",
+     "locative"
+    ]
+   },
+   "kk-a1.must": {
+    "name": "Need to, must not: керек, болмайды",
+    "about": "The verb in -у plus керек says need to or must, and the person takes -ға, -ге: Маған демалу керек (to-me rest necessary). -уға, -уге болмайды says it isn’t allowed: Ішуге болмайды (to-drink it won’t do).",
+    "after": [
+     "dative"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,151 @@
+# unit densaulyq | Денсаулық
+== dene | Дене | body | -
+w дене | body | body
+w бас | head | head; also the main thing or the beginning
+w қол | hand, arm | hand and arm
+w аяқ | foot, leg | foot and leg
+w құлақ | ear | ear
+w мұрын | nose | nose; with an ending the second vowel drops: мұрным, my nose
+w ауыз | mouth | mouth; with an ending the second vowel drops: аузым, my mouth
+w тіс | tooth | tooth
+w арқа | back | back
+w саусақ | finger | finger
+s Адамның екі қолы, екі аяғы бар. | A person has two arms and two legs. | w=Адам екі қолы, екі аяғы бар.; Адамның екі қолы, екі аяқы бар.
+s Бір қолда бес саусақ бар. | There are five fingers on one hand. | w=Бір қолда бес саусақтар бар.; Бір қолде бес саусақ бар.
+s Менің қолым суық. | My hands are cold.
+s Қолыңды жуасың ба? | Will you wash your hands? | w=Қолыңны жуасың ба?; Қолыңды жуасың ма?
+s Аузыңызды ашыңыз. | Open your mouth, please. (polite) | w=Ауызыңызны ашыңыз.; Аузыңызды ашсыз.
+s Мысықтың мұрны кішкентай. | The cat’s nose is small. | w=Мысықтың мұрыны кішкентай.; Мысық мұрны кішкентаймын.
+s Иттің құлағы ұзын. | The dog has long ears. | w=Иттің құлақы ұзын.; Ит құлағы ұзынмын.
+s Басыма қалпақ киемін. | I put a hat on my head. | w=Басымға қалпақ киемін.; Басыма қалпақ киесің мен.
+s Қыста мұрын қызыл, құлақ суық. | In winter your nose is red and your ears are cold.
+s Баланың екі тісі бар. | The child has two teeth. | w=Бала екі тісі барсың.; Баланың екі тіс барсыз.
+s Ауыз, мұрын, көз, құлақ — бетте. | The mouth, nose, eyes and ears are on the face.
+s Таңертең тісімді жуамын. | In the morning I brush my teeth. | w=Таңертең тісімні жуамын.; Таңертең тісімді жуасың.
+s Арқам суық, терезені жабасың ба? | My back is cold, will you close the window?
+s Спорт денеге жақсы. | Sport is good for the body. | w=Спорт денеда жақсымын.; Спорт денеға жақсы.
+s Дене, бас, арқа, қол, аяқ. | Body, head, back, arm, leg.
+s Ауыз ашық, көз жабық. | Mouth open, eyes closed.
+s Екі қолда он саусақ. | Ten fingers on two hands.
+== auyrady | Басым ауырады | body | -
+w ауыру | to hurt; to be ill | to hurt: Басым ауырады, my head hurts. Also to be ill, and illness.
+w қызу | fever; heat | fever, temperature
+w тұмау | flu, cold | flu, a bad cold
+w жөтел | cough | cough
+w дәрі | medicine | medicine
+w дәріхана | pharmacy | pharmacy
+w науқас | patient; ill | patient; ill
+w сау | healthy | healthy, well: Сау болыңыз! be healthy, goodbye
+w денсаулық | health | health
+p ne-boldy | не болды | what happened | What’s the matter? Literally what became.
+s Не болды? Басым ауырады. | What’s the matter? My head hurts. | w=Не болды? Басым ауырамын.; Не болды? Басым ауыреді.
+s Не болды, ата? Сіз науқассыз ба? | What’s the matter, grandfather? Are you ill? (polite) | w=Не болды, ата? Сіз науқассың ба?; Не болды, ата? Сіз науқассыз ма?
+s Тісім қатты ауырады. | My tooth hurts badly. | w=Тісім қатты ауырамын.; Мен тісім қатты ауырады мен.
+s Ата, аяғыңыз ауыра ма? | Grandfather, does your leg hurt? (polite) | w=Ата, аяғыңыз ауыра ме?; Ата, аяқыңыз ауыра ма?
+s Менде қызу бар. | I have a temperature. | w=Мен қызу бар.; Менде қызумын бар.
+s Қызуың бар ма? | Do you have a temperature?
+s Бұл тұмау ма? | Is this the flu?
+s Қыста тұмау көп. | In winter there’s a lot of flu.
+s Жөтел бар, қызу жоқ. | There’s a cough, but no temperature.
+s Сізге дәрі беремін. | I’ll give you some medicine. (polite) | w=Сіз дәрі беремін.; Сізге дәрі бересің мен.
+s Дәріхана қайда? | Where’s the pharmacy?
+s Дәріні дәріханадан сатып аламын. | I’ll buy the medicine at the pharmacy. | w=Дәріні дәріханаға сатып аламын.; Дәріді дәріханадан сатып аламын.
+s Науқас төсекте жатыр. | The patient is lying in bed.
+s Мен саумын, рақмет! | I’m well, thank you! | w=Мен саубын, рақмет!; Мен саусың, рақмет!
+s Денсаулық — ең жақсы сыйлық. | Health is the best gift.
+s Денсаулығыңыз қалай? | How is your health? (polite) | w=Денсаулығың қалайсыз?; Денсаулықыңыз қалай?
+s Арқам ауырады. | My back hurts. | w=Арқам ауырамын.; Арқамды ауырады.
+s Жөтелім жоқ, бірақ тамағым ауырады. | I don’t have a cough, but my throat hurts. | w=Жөтелім жоқ, бірақ тамағым ауырамын.; Жөтелім жоқ, бірақ тамақым ауырады.
+s Бұл жөтел тұмаудан. | This cough is from the flu. | w=Бұл жөтел тұмауға.; Бұл жөтел тұмаудын.
+s Дәріхана ашық, дәрі бар. | The pharmacy is open, there’s medicine.
+s Денсаулығы жақсы, ол сау. | His health is good, he’s well. | w=Денсаулықы жақсы, ол сау.; Денсаулығы жақсы, ол саумын.
+== keregedi | Демалу керек | body | -
+c kk-a1.must | Need to and must is the verb in -у plus керек, and the person takes -ға, -ге: Маған демалу керек, I need to rest. Must not, not allowed is -уға болмайды: Ішуге болмайды.
+p bolmaidy | болмайды | you mustn’t, not allowed | Also simply no, that won’t do. The opposite, болады, means all right, you may.
+w рет | time (occasion) | time, as in twice: екі рет
+w пайдалы | useful, good for you | useful, good for you
+w зиян | harm; harmful | harm, bad for you
+w көбірек | more | more: from көп; -рақ, -рек makes a comparison
+w азырақ | less | less: from аз
+w жүрек | heart | heart
+w зат | thing | thing
+w өмір | life | life
+w қалу | to stay | to stay, to remain
+s Маған демалу керек. | I need to rest. | w=Мен демалу керек.; Маған демаламын керек.
+s Саған ұйықтау керек. | You need to sleep. | w=Сен ұйықтау керексің.; Саған ұйықтайсың керек.
+s Сізге дәрі ішу керек. | You need to take medicine. (polite) | w=Сіз дәрі ішу керексіз бе.; Сізге дәрі ішесіз керек.
+s Бір күнде үш рет ішіңіз.{ішу} | Take it three times a day. (polite) | w=Бір күнде үш реттер ішіңіз.{ішу}; Бір күнде үш рет ішсіз.
+s Бір рет айтыңызшы. | Say it once, please. (polite)
+s Бүгін үйде қалу керек. | Today you need to stay at home. | w=Бүгін үйде қаламын керек.; Бүгін үйге қалу керек.
+s Мен үйде қаламын.{қалу} | I’m staying at home. | w=Мен үйде қаласың.; Мен үйде қалемін.
+s Бұл суды ішуге болмайды. | You mustn’t drink this water. | w=Бұл суды ішу болмаймын.; Бұл суды ішуға болмайды.
+s Мұражайда жүгіруге болмайды. | You mustn’t run in the museum. | w=Мұражайда жүгіруға болмайды.; Мұражайда жүгіру болмаймын.
+s Көкөніс пайдалы. | Vegetables are good for you.
+s Жаяу жүру пайдалы. | Going on foot is good for you.
+s Қант тіске зиян. | Sugar is bad for your teeth. | w=Қант тісге зиян.; Қант тісте зиянмын.
+s Кәмпит азырақ жеу керек. | You should eat fewer sweets.
+s Көбірек су ішіңіз.{ішу} | Drink more water. (polite)
+s Спорт жүрекке пайдалы. | Sport is good for the heart. | w=Спорт жүрекге пайдалы.; Спорт жүректе пайдалымын.
+s Менің жүрегім сау. | My heart is healthy. | w=Менің жүрекім сау.; Менің жүрегің саумын.
+s Бұл зат не? | What is this thing?
+s Маған көп зат керек емес. | I don’t need many things.
+s Өмір қызықты! | Life is interesting!
+s Далада өмір тыныш. | Life on the steppe is quiet.
+s Көбірек демалыңыз, азырақ жұмыс істеңіз. | Rest more and work less. (polite) | w=Көбірек демалсыз, азырақ жұмыс істеңіз.; Көбірек демалыңыз, азырақ жұмыс істесіз.
+s Бұл дәрі жүрекке зиян емес. | This medicine isn’t bad for the heart.
+s Науқасқа төсекте қалу керек. | The patient needs to stay in bed. | w=Науқас төсекте қаламын керек.; Науқасқа төсекке қалу керек.
+== komek | Көмектесіңізші! | talk | -
+w көмек | help | help
+w полиция | police | police; the number is 102 in Kazakhstan
+w нөмір | number | number, of a phone, room or bus
+w жоғалту | to lose | to lose (a thing)
+w табу | to find | to find. Stem тап-: табамын, with б between vowels.
+w іздеу | to look for | to look for, to search
+w қоңырау | call; bell | call, also bell: қоңырау шалу, to phone
+w шалу | to strike; to ring | in қоңырау шалу, to phone: the person called takes -ға, -ге
+w хабар | message, news | message, news
+s Бұл қоңырау кімнен? | Who is this call from? | w=Бұл қоңырау кімге ба?; Бұл қоңырау кімден?
+s Қоңырау жоқ, хабар жоқ. | No calls, no messages.
+s Маған көмек керек! | I need help! | w=Мен көмек керек!; Маған көмек керекпін!
+s Сізге көмек керек пе? | Do you need help? (polite)
+s Полицияның нөмірі — жүз екі. | The police number is 102. | w=Полиция нөмірі мін жүз екі.; Полициянің нөмірі жүз екі.
+s Полицияны шақырыңыз! | Call the police! (polite) | w=Полицияға шақырсыз!; Полицияны шақыріңіз!
+s Сенің нөмірің қандай? | What’s your number?
+s Автобустың нөмірі он екі. | The bus is number twelve. | w=Автобус нөмірі он екімін.; Автобустың нөмір он екі ма.
+s Мен әрқашан кілтімді жоғалтамын. | I’m always losing my key. | w=Мен әрқашан кілтімді жоғалтасың.; Мен әрқашан кілтімні жоғалтамын.
+s Сен көп зат жоғалтасың! | You lose a lot of things!
+s Не іздеп жатырсыз? | What are you looking for? (polite) | w=Не іздеп жатырсың сіз?; Не іздейіп жатырсыз?
+s Телефонымды іздеп жатырмын. | I’m looking for my phone. | w=Телефонымды іздеп жатырсың мен.; Телефонымны іздеп жатырмын.
+s Телефоныңызды қайдан табамыз? | Where will we find your phone? (polite) | w=Телефоныңызды қайда табамын біз?; Телефоныңызны қайдан табамыз?
+s Әрқашан диванның астынан табамын. | I always find it under the sofa. | w=Әрқашан диванның астына табамын.; Әрқашан диванның астынан тапамын.
+s Анама қоңырау шаламын. | I’m going to phone my mother. | w=Анамды қоңырау шаламын.; Анама қоңырау шаласың мен.
+s Маған кешке қоңырау шаласың ба? | Will you phone me this evening? | w=Мені кешке қоңырау шаласың ба?; Маған кешке қоңырау шаласың ма?
+s Асанға хабар жазамын. | I’ll write Asan a message.
+s Бізге жақсы хабар бар. | There’s good news for us.
+s Кілтімді таба алмаймын. | I can’t find my key. | w=Кілтімді табу алмаймын.; Кілтімді тапа алмаймын.
+s Полиция көмекке келеді. | The police are coming to help. | w=Полиция көмекте келемін.; Полиция көмекге келеді.
+story tis-auyrady | Тіс дәрігері
+l Дәрігер | Қайырлы таң! Не болды? | Good morning! What’s the matter?
+l Асан | Тісім қатты ауырады. Ұйықтай алмаймын. | My tooth hurts badly. I can’t sleep.
+l Дәрігер | Қызу бар ма? | Do you have a temperature?
+l Асан | Жоқ, қызу жоқ. | No, no temperature.
+l Дәрігер | Отырыңыз, аузыңызды ашыңыз. Сіз кәмпит көп жейсіз бе? | Sit down and open your mouth. Do you eat a lot of sweets? (polite)
+l Асан | Жоқ... Бір күнде он кәмпит. | No... Ten sweets a day.
+l Дәрігер | Он кәмпит?! Қант тіске зиян! Азырақ жеу керек. | Ten sweets?! Sugar is bad for your teeth! You should eat fewer.
+l Асан | Жарайды. Дәрі бересіз бе? | All right. Will you give me some medicine?
+l Дәрігер | Иә. Дәрі ішіңіз,{ішу} көбірек су ішіңіз.{ішу} Шай тәтті ме? | Yes. Take the medicine and drink more water. Is your tea sweet?
+l Асан | Шайға үш қасық қант саламын. | I put three spoons of sugar in my tea.
+l Дәрігер | Болмайды! | Not allowed!
+l Асан | Түсінемін... Өмір қиын! | I understand... Life is hard!
+q What hurts? | Asan’s tooth; Asan’s head; the doctor’s hand
+q How many sweets a day does he eat? | ten; three; two
+q What does the doctor tell him to do? | drink more water; stay in bed; eat more honey
+task densaulyq-dariger | You don’t feel well and talk to a doctor. Say what hurts, say whether you have a temperature, and ask what you need to do or take.
+a say what hurts | ауырады
+a say if you have a temperature | қызу
+a ask what you need | керек; дәрі
+m Сәлеметсіз бе! Менің басым қатты ауырады. Қызу жоқ. Маған дәрі ішу керек пе?
+u қоңырау шалу | звандау | Colloquial, from Russian звонить, heard in Kazakhstan; Bayan-Ulgii usage is open. | to check
+u алло | бар ма? | Answering the phone in Bayan-Ulgii: a literal borrowing of Mongolian байна уу. | docs/strategy.md (ABH team)
+f Мен демалу керек. | Маған демалу керек. | What is needed is needed to someone: маған, саған, сізге.
+f Басым ауырамын. | Басым ауырады. | The head hurts, not I: the verb stays in the he, she, it form.

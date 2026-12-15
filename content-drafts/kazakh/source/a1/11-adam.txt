@@ -1,0 +1,150 @@
+# unit adam | Ол қандай?
+== ol-qandai | Ол қандай адам? | people | -
+w бой | height | height, stature: бойы ұзын, tall
+w ұзын | long; tall | long; with бой, tall
+w қысқа | short | short, of things and hair; with бой, short in height
+w шаш | hair | hair
+w көз | eye | eye, eyes; Kazakh keeps pairs in the singular: көзі көк
+w қоңыр | brown | brown
+w кәрі | old (of people) | old, of people and animals; to a person’s face it isn’t polite
+w ер | man | man, male: ер адам
+w әйел | woman | woman; also wife
+w сияқты | like, similar to | like: әкем сияқты, like my father
+s Бойың қандай? | How tall are you? | w=Бойым қандай сен?; Бойын қандайсың?
+s Ол қандай адам? | What is he like?
+s Асанның бойы ұзын. | Asan is tall. | w=Асан бойы ұзын.; Асанның бой ұзын.
+s Менің бойым ұзын емес. | I’m not tall. | w=Мен бойым ұзын емес.; Менің бойың ұзын емес мін.
+s Анасының бойы қысқа. | Her mother is short.
+s Әселдің шашы ұзын, қара. | Asel’s hair is long and black. | w=Әселнің шашы ұзын, қара.; Әселдің шаш ұзын, қара.
+s Сенің шашың қысқа ма, ұзын ба? | Is your hair short or long? | w=Сенің шашың қысқа ба, ұзын ма?; Сенің шашым қысқа ма, ұзын ба?
+s Аннаның көзі көк. | Anna’s eyes are blue. | w=Анна көзі көк.; Аннаның көз көк.
+s Менің көзім қоңыр. | My eyes are brown. | w=Менің көзің қоңыр мін.; Мен көз қоңырмын.
+s Мысықтың көзі жасыл. | The cat’s eyes are green.
+s Атам кәрі, бірақ мықты. | My grandfather is old, but strong.
+s Кәрі ит есіктің жанында жатыр. | The old dog is lying beside the door.
+s Бұл ер адам кім? | Who is this man?
+s Бұл әйел — біздің мұғалім. | This woman is our teacher.
+s Анау әйелдің шашы сары. | That woman over there has fair hair. | w=Анау әйелнің шашы сары.; Анау әйелдің шаш сары.
+s Інім әкем сияқты. | My younger brother is like my father.
+s Сен анаң сияқтысың. | You’re like your mother. | w=Сен анам сияқтысың.; Сен анаң сияқтымын.
+s Ер адам қоңыр аттың жанында тұр. | The man is standing beside the brown horse. | w=Ер адам қоңыр аттің жанында тұр.; Ер адам қоңыр аттың жанында тұрмын.
+s Кәрі мейірбике жас дәрігерге көмектеседі. | The old nurse helps the young doctor.
+== minez | Мінезі қандай? | people | -
+w мінез | character | character, temper: мінезі жақсы, good-natured
+w көңілді | cheerful | cheerful, merry, fun
+w ақылды | clever | clever, intelligent; from ақыл, mind
+w мейірімді | kind | kind, warm-hearted
+w жалқау | lazy | lazy
+w еңбекқор | hard-working | hard-working
+w ұялшақ | shy | shy
+w қызықты | interesting | interesting
+w күлу | to laugh | to laugh
+w ең | most | the most: ең жақсы, the best; ең үлкен, the biggest
+s Оның{ол} мінезі қандай? | What is her character like? | w=Оның мінез қандай ма?; Ол мінезі қандай?
+s Әселдің мінезі жақсы. | Asel is good-natured.
+s Асан өте көңілді. | Asan is very cheerful.
+s Бұл бала ақылды. | This child is clever.
+s Менің әжем мейірімді адам. | My grandmother is a kind person.
+s Мейірімді дәрігер маған көмектеседі. | A kind doctor is helping me.
+s Мысық жалқау, көп ұйықтайды. | The cat is lazy, it sleeps a lot.
+s Мен жалқау емеспін, шаршап отырмын! | I’m not lazy, I’m tired! | w=Мен жалқау емессің, шаршап отырмын!; Мен жалқау емеспін, шаршап отырсың!
+s Анам өте еңбекқор. | My mother is very hard-working.
+s Еңбекқор адам ерте тұрады. | A hard-working person gets up early.
+s Кішкентай қарындасым ұялшақ. | My little sister is shy.
+s Ол ұялшақ, аз сөйлейді. | He’s shy, he doesn’t talk much.
+s Бұл өте қызықты кітап. | This is a very interesting book.
+s Біздің мұғалім — қызықты адам. | Our teacher is an interesting person.
+s Балалар көп күледі. | The children laugh a lot. | w=Балалар көп күлемін.; Балалар көп күледы.
+s Сен әрқашан күлесің! | You’re always laughing! | w=Сен әрқашан күлемін!; Сен әрқашан күлесіз!
+s Сен — менің ең жақсы досымсың. | You’re my best friend. | w=Сен менің ең жақсы досыммын.; Сен менің ең жақсы досыңсың.
+s Алматы — ең үлкен қала. | Almaty is the biggest city.
+s Еңбекқор бала, жалқау мысық. | A hard-working child, a lazy cat.
+s Көңілді ән! | A cheerful song!
+s Сіз өте ақылдысыз! | You’re very clever! (polite) | w=Сіз өте ақылдысың!; Сіз өте ақылдысіз!
+s Ұялшақ бала аз күледі. | The shy child doesn’t laugh much.
+== kiim | Киім | things | ю
+w киім | clothes | clothes; аяқ киім is shoes
+w көйлек | dress; shirt | dress; also shirt
+w шалбар | trousers | trousers; singular in Kazakh
+w пальто | coat | coat
+w күрте | jacket | jacket
+w қалпақ | hat | hat; the pointed felt one is айыр қалпақ
+w шапан | chapan | a long decorated robe. Guests of honour are given one and it is laid on their shoulders.
+w кию | to wear, to put on | to wear, to put on. ю is yu. Stem ки-: киемін, киесің.
+w шешу | to take off; to solve | to take off (clothes); also to solve, to decide
+w қалың | thick, warm | thick; of clothes, warm
+s Бұл киім жаңа ма? | Are these clothes new?
+s Киім шкафтың ішінде. | The clothes are in the wardrobe.
+s Мен қызыл көйлек киемін. | I’m going to wear a red dress. | w=Мен қызыл көйлек киесің.; Мен қызыл көйлек киамын.
+s Бұл көйлек саған ұнай ма? | Do you like this dress? | w=Бұл көйлек сен ұнай ма?; Бұл көйлек саған ұнайсың ба?
+s Асан көк шалбар киеді. | Asan wears blue trousers.
+s Шалбар ұзын, маған қысқа шалбар керек. | The trousers are long, I need short ones.
+s Қалың пальто киіңіз, суық. | Wear a warm coat, it’s cold. (polite) | w=Қалың пальто киесіз бе, суық.; Қалың пальто киыңыз, суық.
+s Менің пальтом{пальто} қайда? | Where’s my coat? | w=Менің пальто қайдамын?; Менің пальтоым қайда?
+s Мына күрте қанша тұрады? | How much is this jacket here?
+s Күртені аламын. | I’ll take the jacket. | w=Күртені аласың мен.; Күртеді аламын.
+s Атам ақ қалпақ киеді. | My grandfather wears a white hat.
+s Қалпақты шешіңіз. | Take your hat off, please. (polite) | w=Қалпақды шешіңіз.; Қалпақты шешсіз.
+s Аяқ киімді есіктің алдында шешеміз. | We take our shoes off at the door. | w=Аяқ киімні есіктің алдында шешеміз.; Аяқ киімді есіктің алдында шешемін біз.
+s Бұл шапан әдемі, қымбат. | This chapan is beautiful and expensive.
+s Бұл — атамның шапаны. | This is my grandfather’s chapan. | w=Бұл атам шапаны.; Бұл атамның шапан.
+s Қалың киім керек. | You need warm clothes.
+s Үйде күртемді шешемін. | At home I take off my jacket. | w=Үйде күртеңді шешемін мен.; Үйде күртемні шешемін.
+== olshem | Маған жараса ма? | things | -
+w өлшем | size | size, measure
+w жарасу | to suit | to suit; the person takes -ға, -ге: саған жарасады
+w басқа | other, another | other, another, different
+w тар | tight, narrow | tight, narrow; opposite кең
+w айна | mirror | mirror
+w сұр | grey | grey
+w ақшыл | light (in colour) | light-coloured, pale
+w түйме | button | button
+w сыйлық | present, gift | present, gift
+w ыңғайлы | comfortable, convenient | comfortable, convenient
+s Өлшеміңіз қандай? | What’s your size? (polite) | w=Өлшемің қандай сіз?; Өлшеміңіз қандай ма?
+s Бұл өлшем маған үлкен. | This size is too big for me. | w=Бұл өлшем мен үлкен.; Бұл өлшем маған үлкенмін.
+s Көйлек саған жарасады! | The dress suits you! | w=Көйлек сен жарасады!; Көйлек саған жарасасың!
+s Маған жараса ма? | Does it suit me? | w=Мен жараса ма?; Маған жараса ба?
+s Басқа түс бар ма? | Is there another colour?
+s Басқа өлшем беріңізші. | Another size, please. (polite)
+s Бұл аяқ киім тар. | These shoes are tight.
+s Шалбар тар ма, кең бе? | Are the trousers tight or loose?
+s Айна қайда? | Where’s the mirror?
+s Айнаға қараңыз.{қарау} | Look in the mirror. (polite) | w=Айнада қарасыз.; Айнаге қараңыз.
+s Маған сұр пальто ұнайды. | I like the grey coat.
+s Сұр мысық айнаға қарап отыр. | The grey cat is looking in the mirror.
+s Ақшыл түс саған жарасады. | Light colours suit you.
+s Ақшыл көк көйлек бар ма? | Do you have a light blue dress?
+s Бір түйме жоқ. | One button is missing.
+s Бұл күртенің түймелері үлкен. | This jacket’s buttons are big. | w=Бұл күрте түймелері үлкен.; Бұл күртенің түймелары үлкен.
+s Бұл — саған сыйлық. | This is a present for you.
+s Анама сыйлық керек. | I need a present for my mother. | w=Анамға сыйлық керек.; Анам сыйлық керекпін.
+s Бұл диван ыңғайлы. | This sofa is comfortable.
+s Ыңғайлы аяқ киім бар ма? | Do you have any comfortable shoes?
+s Қалың сұр пальто маған жарасады. | The thick grey coat suits me. | w=Қалың сұр пальто мен жарасамын.; Қалың сұр пальто маған жарасаді.
+s Тар көйлек ыңғайлы емес. | A tight dress isn’t comfortable.
+s Ақшыл киім, қара түйме. | Light clothes, black buttons.
+s Басқа айна бар ма? | Is there another mirror?
+story ol-kim-edi | Айнадағы адам
+l Сатушы | Сәлеметсіз бе! Сізге қалай көмектесе аламын? | Hello! How can I help you? (polite)
+l Асан | Маған күрте керек. Жылы, әдемі, арзан! | I need a jacket. Warm, smart and cheap!
+l Сатушы | Өлшеміңіз қандай? | What’s your size?
+l Асан | Білмеймін. Менің бойым ұзын. | I don’t know. I’m tall.
+l Сатушы | Мына күртені киіңіз. | Put on this jacket here.
+l Асан | Анна, маған жараса ма? | Anna, does it suit me?
+l Анна | Сұр түс саған жараспайды. Басқа түс бар ма? | Grey doesn’t suit you. Is there another colour?
+l Сатушы | Көк күрте бар. Айнаға қараңыз!{қарау} | There’s a blue jacket. Look in the mirror!
+l Асан | О! Бұл әдемі адам кім? | Oh! Who is this handsome person?
+l Анна | Бұл — ең ұялшақ адам, Асан! | That’s the shyest person, Asan!
+l Асан | Мен ұялшақ емеспін, көңілдімін! Күртені аламын. | I’m not shy, I’m cheerful! I’ll take the jacket.
+l Анна | Асан, күртенің бір түймесі жоқ! | Asan, one of the jacket’s buttons is missing!
+q What does Asan want to buy? | a jacket; a hat; shoes
+q Which colour doesn’t suit him? | grey; blue; red
+q What is wrong with the blue jacket? | A button is missing.; It’s too small.; It’s expensive.
+task adam-sipattau | Describe a friend or someone in your family. Say who it is, describe the hair, eyes or height, and say what he or she is like.
+a say who it is | бұл; менің
+a describe how he or she looks | шашы; көзі; бойы
+a say what he or she is like | мінезі; көңілді; ақылды; мейірімді; еңбекқор; ұялшақ; жалқау; мықты; қызықты
+m Бұл — менің досым Дана. Оның{ол} шашы ұзын, көзі қоңыр. Дана өте көңілді, ақылды.
+f Анна көзі көк. | Аннаның көзі көк. | The owner takes -ның, -нің and the thing owned -ы, -і.
+f Көйлек сен жарасады. | Көйлек саған жарасады. | It suits to someone: саған, маған, оған.

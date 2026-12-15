@@ -1,0 +1,137 @@
+# unit uaqyt | Сағат неше?
+== sagat-neshe | Сағат неше? | time | -
+p sagat-neshe | сағат неше | what time is it | Literally hour how-many. The answer: Сағат үш, it’s three o’clock.
+w сағат | hour; clock, watch | hour; also clock and watch. With the time it comes first: сағат бес, five o’clock.
+w минут | minute | minute
+w жарым | half past; and a half | and a half: сағат екі жарым, half past two
+w таңертең | in the morning | in the morning; literally at dawn tomorrow
+w түсте | at noon | at noon
+w кешке | in the evening | in the evening; from кеш, evening
+w түнде | at night | at night; from түн, night
+w уақыт | time | time
+s Сағат неше? Сағат үш. | What time is it? It’s three o’clock.
+s Қазір сағат неше? | What time is it now? | w=Қазір сағат неше ма?; Қазір неше сағат ба?
+s Қазір сағат бес жарым. | It’s half past five now.
+s Сағат сегіз жарым, тез! | It’s half past eight, quick!
+s Менің сағатым жоқ. | I don’t have a watch. | w=Мен сағатым жоқ.; Менің сағат жоқпын.
+s Он минут, жиырма минут. | Ten minutes, twenty minutes.
+s Бір сағат — алпыс минут. | An hour is sixty minutes.
+s Таңертең мен шай ішемін. | In the morning I drink tea.
+s Таңертең уақыт аз. | There’s little time in the morning.
+s Түсте біз асханада тамақ жейміз. | At noon we eat at the canteen.
+s Кешке мен кітап оқимын. | In the evening I read a book.
+s Кешке үйдесің бе? | Are you at home in the evening? | w=Кешке үйдесің ба?; Кешке үйдемін бе?
+s Түнде дүкен жабық. | At night the shop is closed.
+s Түсте де, кешке де жұмыс көп. | There’s a lot of work both at noon and in the evening.
+s Менде уақыт жоқ. | I haven’t got time. | w=Мен уақыт жоқ.; Менде уақыт емес.
+== apta | Апта | time | -
+w апта | week | week
+w күн | day; sun | day; also sun
+w дүйсенбі | Monday | Monday; days have no capital letter
+w сейсенбі | Tuesday | Tuesday
+w сәрсенбі | Wednesday | Wednesday
+w бейсенбі | Thursday | Thursday
+w жұма | Friday | Friday
+w сенбі | Saturday | Saturday
+w жексенбі | Sunday | Sunday
+w бүгін | today | today; often said with a g in the middle
+s Бүгін базар бар. | There’s a market today.
+s Бүгін бос емеспін. | I’m not free today. | w=Бүгін бос емессің мен.; Бүгін бос емесмін.
+s Бүгін қандай күн? | What day is it today?
+s Бүгін дүйсенбі. | Today is Monday.
+s Бүгін сенбі ме? | Is it Saturday today? | w=Бүгін сенбі ма?; Бүгін сенбі бе?
+s Бір аптада жеті күн бар. | There are seven days in a week. | w=Бір апта жеті күн бар.; Бір аптада жеті күндер бар.
+s Дүйсенбі, сейсенбі, сәрсенбі. | Monday, Tuesday, Wednesday.
+s Бейсенбі, жұма, сенбі, жексенбі. | Thursday, Friday, Saturday, Sunday.
+s Дүйсенбіде мен жұмыс істеймін. | On Monday I work. | w=Дүйсенбіда мен жұмыс істеймін.; Дүйсенбіде мен жұмыс істейді.
+s Сейсенбіде базар жабық. | The market is closed on Tuesday.
+s Сәрсенбіде бос уақытым бар. | I have free time on Wednesday.
+s Бейсенбіде сен қайдасың? | Where are you on Thursday? | w=Бейсенбіде сен қайдасыз?; Бейсенбіда сен қайдасың?
+s Жұмада жұмыс көп. | There’s a lot of work on Friday. | w=Жұмаде жұмыс көп.; Жұма жұмыс көппін.
+s Сенбіде біз бірге шай ішеміз. | On Saturday we have tea together.
+s Жексенбіде әжем үйде. | On Sunday my grandmother is at home.
+s Бүгін жұма, жұмыс аз. | Today is Friday, there’s little work.
+s Бұл апта өте ауыр. | This week is very hard.
+s Сейсенбі, сәрсенбі, бейсенбі — жұмыс. | Tuesday, Wednesday and Thursday are work.
+== qashan | Сабақ қашан? | school | -
+w қашан | when | when
+w ертең | tomorrow | tomorrow
+w ерте | early | early
+w кеш | late; evening | late; also evening
+w сабақ | lesson, class | lesson, class
+w басталу | to begin | to begin (by itself): Сабақ сағат онда{он} басталады
+w аяқталу | to end | to end, to finish (by itself)
+w кездесу | to meet | to meet (someone); also a meeting
+c kk-a1.verb-last | The order is when, where, what, verb: Мен ертең мектепте сабақ беремін. The verb closes the sentence, like a full stop.
+s Бүгін сабақ бар. | There’s a lesson today.
+s Сабақ қашан? | When is the lesson?
+s Сабақ қашан басталады? | When does the lesson begin? | w=Сабақ қашан басталамын?; Қашан басталады сабақ ма?
+s Сабақ сағат онда{он} басталады. | The lesson begins at ten. | w=Сабақ сағат он басталады.; Сабақ онда сағат басталамын.
+s Сабақ сағат он бірде аяқталады. | The lesson ends at eleven. | w=Сабақ сағат он бірда аяқталады.; Сабақ сағат он бір аяқталамын.
+s Жұмыс қашан аяқталады? | When does work end?
+s Ертең қандай күн? | What day is it tomorrow?
+s Ертең сабақ жоқ. | There’s no lesson tomorrow.
+s Ертең қашан кездесеміз? | When shall we meet tomorrow? | w=Ертең қашан кездесемін?; Ертең қашан кездесесіз ма?
+s Біз сағат бесте кездесеміз. | We’re meeting at five. | w=Біз сағат беста кездесеміз.; Біз сағат бес кездесемін.
+s Сағат алты — өте ерте. | Six o’clock is very early.
+s Сағат он бір — кеш емес пе? | Isn’t eleven o’clock late? | w=Сағат он бір кеш емес бе?; Сағат он бір емес кеш пе?
+s Бүгін сабақ ерте басталады. | Today the lesson begins early.
+s Сен кеш тұрасың, мен ерте тұрамын. | You get up late, I get up early. | w=Сен кеш тұрасың, мен ерте тұрасың.; Сен кеш тұрамын, мен ерте тұрамын.
+s Кешке бос емеспін, ертең кездесеміз. | I’m not free this evening, we’ll meet tomorrow. | w=Кешке бос емессің, ертең кездесеміз.; Кешке емес боспын, ертең кездесеміз.
+== deiin-keiin | Бестен кейін | time | -
+c kk-a1.postpositions | Until and after come behind the word: сағат беске дейін, until five; сағат бестен кейін, after five. Дейін wants -ға, -ге; кейін wants -дан, -ден.
+w дейін | until, up to | until, up to; after a word with -ға, -ге, -қа, -ке: кешке дейін
+w кейін | after, later | after, with -дан, -ден: сабақтан кейін; alone, later
+w бірінші | first | first. -ыншы, -інші makes a number an order: екінші, үшінші.
+w екінші | second | second
+w содан | from that; then | from that; содан кейін is after that, then
+w әр | every | every, each: әр күн, every day
+w бастап | from (a time) | starting from: сағат тоғыздан бастап, from nine
+w жақында | soon | soon; also recently
+w демалыс | rest, day off | rest, a day off, holiday: демалыс күні
+s Сағат беске дейін жұмыс істеймін. | I work until five. | w=Сағат бестен дейін жұмыс істеймін.; Дейін сағат беске жұмыс істеймін.
+s Дүкен сағат тоғыздан бастап ашық. | The shop is open from nine. | w=Дүкен сағат тоғызға бастап ашық.; Дүкен бастап сағат тоғыздан ашық.
+s Сабақтан кейін шай ішеміз. | After the lesson we’ll have tea. | w=Сабаққа кейін шай ішеміз.; Кейін сабақтан шай ішеміз.
+s Жұмыстан кейін бос емеспін. | I’m not free after work. | w=Жұмысқа кейін бос емеспін.; Жұмыстан кейін бос емессің.
+s Содан кейін базарда кездесеміз. | After that we’ll meet at the market.
+s Содан кейін үйде кітап оқимын. | Then I read a book at home.
+s Бірінші сабақ сағат тоғызда. | The first lesson is at nine.
+s Бірінші — сорпа, екінші — палау. | First, the soup; second, the pilaf.
+s Екінші сабақ қашан басталады? | When does the second lesson begin?
+s Мен әр күні{күн} ерте тұрамын. | I get up early every day. | w=Мен әр күні ерте тұрасың.; Мен әр күні ерте тұремін.
+s Әр сенбіде біз бірге тамақ жейміз. | Every Saturday we eat together.
+s Жақында демалыс! | The holidays are soon!
+s Демалыс күні мен кеш тұрамын. | On my day off I get up late. | w=Демалыс күн мен кеш тұрамын.; Демалыс күні мен кеш тұрады.
+s Жексенбі — демалыс күні. | Sunday is a day off.
+s Дүйсенбіден бастап ерте тұрамын. | From Monday on I’ll get up early. | w=Дүйсенбіге бастап ерте тұрамын.; Дүйсенбіден бастап ерте тұрасың.
+s Сабақ жақында аяқталады. | The lesson will end soon.
+s Асан кешке дейін мектепте. | Asan is at school until the evening. | w=Асан кештен дейін мектепте.; Асан дейін кешке мектепте.
+s Екінші сабақ сағат он жарымда. | The second lesson is at half past ten.
+s Түсте дүкен сағат екіге дейін жабық. | At noon the shop is closed until two.
+s Тек жексенбіде бос уақытым бар. | I only have free time on Sunday.
+story qashan-kezdesemiz | Қашан кездесеміз?
+l Анна | Сәлем, Асан! Ертең бос уақытың бар ма? | Hi, Asan! Do you have free time tomorrow?
+l Асан | Ертең қандай күн? | What day is it tomorrow?
+l Анна | Ертең сәрсенбі. | Tomorrow is Wednesday.
+l Асан | Жоқ, сәрсенбіде үш сабағым бар. | No, I have three lessons on Wednesday.
+l Анна | Сабақ қашан аяқталады? | When do the lessons end?
+l Асан | Сағат бесте. Содан кейін жұмыс істеймін. | At five. After that I work.
+l Анна | Бейсенбіде? | On Thursday?
+l Асан | Бейсенбіде де жұмыс көп. | There’s a lot of work on Thursday too.
+l Анна | Жұмада кешке дейін мен де бос емеспін. Сенбіде? | On Friday I’m not free until the evening either. On Saturday?
+l Асан | Сенбі — демалыс күні! Сағат онда{он} кездесеміз бе? | Saturday is a day off! Shall we meet at ten?
+l Анна | Өте жақсы! Қайда? | Very good! Where?
+l Асан | Базарда. Маған қарбыз ұнайды! | At the market. I like watermelon!
+l Анна | Асан, сағат оннан кейін емес, онда!{он} Сен әр күні кеш тұрасың! | Asan, at ten, not after ten! You get up late every day!
+q Why can’t Asan meet on Wednesday? | He has lessons and work.; It’s his day off.; He is at the market.
+q When do they decide to meet? | on Saturday at ten; on Friday evening; on Thursday after ten
+q What does Anna say about Asan? | He gets up late.; He works too little.; He has no watch.
+task uaqyt-kezdesu | Arrange to meet a friend. Ask if he or she is free tomorrow, suggest a day and a time, and say where.
+a ask about tomorrow | ертең
+a suggest a time | сағат
+a say where | базарда; асханада; үйде; мектепте; дүкенде
+a suggest meeting | кездесеміз
+m Сәлем! Ертең бос уақытың бар ма? Сағат алтыда асханада кездесеміз бе?
+u бүгін | бүйін | A spoken variant heard in several regions; whether it is usual in Bayan-Ulgii is open. | to check
+f Сабақтан дейін | Сабаққа дейін | Дейін wants -ға, -ге, -қа, -ке.
+f Сағат он басталады. | Сағат онда{он} басталады. | At a time takes -да, -де, -та, -те.

@@ -1,0 +1,161 @@
+# unit bos-uaqyt | Бос уақыт
+== sport | Спорт | free | -
+w спорт | sport | sport
+w футбол | football | football
+w команда | team | team
+w шахмат | chess | chess
+w жеңу | to win | to win, to beat
+w доп | ball | ball
+w стадион | stadium | stadium
+w жаттығу | exercise | exercise; also to train
+w күш | strength | strength, power
+w күрес | wrestling | wrestling; қазақ күресі, on horseback or on foot, is the national sport
+s Саған қандай спорт ұнайды? | What sport do you like? | w=Сен қандай спорт ұнайды?; Саған қандай спорт ұнайсың?
+s Мен футбол ойнаймын. | I play football. | w=Мен футбол ойнайсың.; Мен футбол ойнамын ба.
+s Футбол ойнай аласың ба? | Can you play football? | w=Футбол ойнау аласың ба?; Футбол ойнай аласың ма?
+s Біз стадионда футбол ойнаймыз. | We play football at the stadium. | w=Біз стадионте футбол ойнаймыз.; Біз стадионда футбол ойнаймын.
+s Стадион вокзалға жақын. | The stadium is near the station.
+s Біздің команда мықты. | Our team is strong.
+s Қандай команда жеңеді? | Which team will win? | w=Қандай команда жеңемін?; Қандай команда жеңады?
+s Бүгін біз жеңеміз! | Today we’ll win! | w=Бүгін біз жеңемін!; Бүгін біз жеңесіз!
+s Атам шахмат ойнайды. | My grandfather plays chess.
+s Шахматта мен әрқашан жеңемін. | I always win at chess. | w=Шахматда мен әрқашан жеңемін.; Шахматта мен әрқашан жеңесің.
+s Доп қайда? | Where’s the ball?
+s Доп көліктің астында. | The ball is under the car.
+s Әр күні{күн} жаттығу керек. | You need exercise every day.
+s Жаттығудан кейін су ішемін. | After exercise I drink water. | w=Жаттығуға кейін су ішемін.; Жаттығудан кейін су ішесің мен.
+s Күрес — қазақ спорты. | Wrestling is a Kazakh sport.
+s Күресте күш керек. | In wrestling you need strength.
+s Менде күш жоқ, шаршап отырмын. | I’ve got no strength, I’m tired. | w=Мен күш жоқ, шаршап отырмын.; Менде күш жоқ, шаршап отырсың.
+s Стадионда екі команда бар. | There are two teams at the stadium.
+s Доп менде, ойнаймыз! | I’ve got the ball, let’s play!
+s Күресте Асан жеңеді, шахматта — Әсел. | In wrestling Asan wins, in chess Asel. | w=Күресте Асан жеңемін, шахматта Әсел.; Күрестен Асан жеңеді, шахматда Әсел.
+s Жаттығу күш береді. | Exercise gives you strength. | w=Жаттығу күш беремін.; Жаттығу күш береды.
+== kinoga | Кино мен театр | free | ё э
+w кино | cinema; film | cinema; also film
+w фильм | film | film; the ь has no sound
+w театр | theatre | theatre
+w концерт | concert | concert
+w актёр | actor | actor; ё is yo, only in borrowed words
+w экран | screen | screen; э is e, only in borrowed words
+w сүйікті | favourite | favourite, beloved
+w ойын | game; play | game, match
+w суретші | artist, painter | artist, painter; from сурет, picture
+w сурет | picture | picture, drawing, photo: сурет салу, to draw
+w салу | to put; to draw | to put, to lay; with сурет, to draw or paint
+s Жаңа театр жақын. | The new theatre is near.
+s Театр сағат онға{он} дейін ашық. | The theatre is open until ten. | w=Театр сағат оннан дейін ашық.; Театр сағат онға кейін ашық.
+s Кешке кино көреміз. | We’re going to watch a film tonight.
+s Кино сағат жетіде басталады. | The film begins at seven.
+s Бұл фильм қызықты ма? | Is this film interesting? | w=Бұл фильм қызықты ба?; Бұл фильм қызықты ме?
+s Менің сүйікті фильмім ескі. | My favourite film is old. | w=Менің сүйікті фильм ескімін.; Мен сүйікті фильмім ескі.
+s Сенің сүйікті әншің кім? | Who’s your favourite singer? | w=Сенің сүйікті әншім кім?; Сен сүйікті әншің кім?
+s Театрда концерт бар. | There’s a concert at the theatre. | w=Театрте концерт бар.; Театр концерт бармын.
+s Концерт билеті қымбат. | The concert ticket is expensive.
+s Бұл актёр маған ұнайды. | I like this actor.
+s Актёр өте мықты. | The actor is brilliant.
+s Үлкен экран, қызықты фильм. | A big screen, an interesting film.
+s Экранға қараңыз!{қарау} | Look at the screen! (polite) | w=Экранда қарасыз!; Экранге қараңыз!
+s Футбол — менің сүйікті ойыным. | Football is my favourite game. | w=Футбол менің сүйікті ойының.; Футбол менің сүйікті ойинім.
+s Балалар қандай ойын ойнап жатыр? | What game are the children playing?
+s Бұл суретші Алматыда тұрады. | This artist lives in Almaty.
+s Мен сурет саламын. | I draw pictures. | w=Мен сурет саласың.; Мен сурет салемін.
+s Қарындасым сурет салып жатыр. | My younger sister is drawing. | w=Қарындасым сурет салып жатырмын.; Қарындасым сурет салу жатыр.
+s Мына суретке қараңыз.{қарау} | Look at this picture here. (polite)
+s Суретші тауды салады. | The artist paints the mountain.
+s Актёрлер{актёр} экранда өте әдемі. | The actors are very beautiful on the screen. | w=Актёрлар экранда өте әдемі.; Актёрлер экранде өте әдемі.
+s Концертке екі билет беріңізші. | Two tickets for the concert, please. (polite) | w=Концертте екі билет беріңізші.; Концертке екі билеттер беріңізші.
+== kelgisi | Барғың келе ме? | free | -
+c want | I want to is the verb plus -ғым, -гім, -қым, -кім and келеді: барғым келеді, I want to go (literally my-going comes). Your wish is барғың, his or hers барғысы.
+p zhur-kettik | жүр, кеттік | come on, let’s go | To friends. Literally go, we left! To several people or politely: жүріңіз.
+w мүмкін | maybe; possible | maybe, perhaps; possible: мүмкін емес, impossible
+w келісу | to agree | to agree
+w қуану | to be glad | to be glad
+w қосылу | to join | to join, to join in; the thing joined takes -ға, -ге
+w өкінішке | regret (to) | in өкінішке қарай, unfortunately
+w тамаша | wonderful | wonderful, great
+w идея | idea | idea
+w жоспар | plan | plan
+s Бұл фильм тамаша! | This film is wonderful!
+s Тамаша ойын! | A wonderful match!
+s Менің барғым келеді. | I want to go. | w=Мен барғым келемін.; Менің барғың келеді.
+s Менің шай ішкім келеді. | I want to drink tea. | w=Менің шай ішгім келеді.; Мен шай ішкім келемін.
+s Киноға барғың келе ме? | Do you want to go to the cinema? | w=Киноға барғым келе ме?; Киноға барғың келеді ме?
+s Қазақша сөйлегім келеді. | I want to speak Kazakh. | w=Қазақша сөйлеғым келеді.; Қазақша сөйлегім келемін.
+s Бізге келгіңіз келе ме? | Would you like to come to our place? (polite) | w=Бізге келгің келесіз бе?; Біз келгіңіз келе ме?
+s Жоқ, менің ұйықтағым келеді. | No, I want to sleep. | w=Жоқ, менің ұйықтағың келеді.; Жоқ, мен ұйықтағым келемін.
+s Жүр, кеттік! | Come on, let’s go! | w=Жур, кеттік!; Жүр, кеттик!
+s Фильм басталады, жүр, кеттік! | The film’s about to start, come on, let’s go!
+s Мүмкін, ертең барамын. | Maybe I’ll go tomorrow. | w=Мүмкін, ертең барасың мен.; Мумкін, ертең барамын.
+s Бүгін мүмкін емес. | Today it’s not possible.
+s Өкінішке қарай{қарау}, уақытым жоқ. | Unfortunately I haven’t got time. | l=unfortunately/my time/there isn’t | w=Өкінішке қарай, уақыт жоқпын.; Өкініште қарай, уақытым жоқ.
+s Өкінішке қарай{қарау}, бүгін жұмыс көп. | Unfortunately there’s a lot of work today. | l=unfortunately/today/work/a lot
+s Тамаша идея! | Great idea!
+s Сенің идеяң маған ұнайды. | I like your idea. | w=Сенің идеям маған ұнайды.; Сен идеяң мен ұнайды.
+s Сенбіде қандай жоспарың бар? | What plans do you have for Saturday? | w=Сенбіде қандай жоспарым бар ма?; Сенбіда қандай жоспарың бар?
+s Менің жоспарым жоқ. | I have no plans.
+s Бізге қосыласың ба? | Will you join us? | w=Біз қосыласың ба?; Бізге қосыласың ма?
+s Әрине, қосыламын! | Of course I’ll join you!
+s Келісесің{келісу} бе? Иә, келісемін.{келісу} | Do you agree? Yes, I agree. | w=Келісесің ба? Иә, келісемін.; Келісесің бе? Иә, келісесің.
+s Сен келесің, мен қуанамын! | You’re coming, I’m glad! | w=Сен келемін, мен қуанасың!; Сен келесің, мен қуанемін!
+s Мүмкін, олар{ол} да қосылады. | Maybe they’ll join us too.
+s Әжем сыйлыққа қуанады. | My grandmother will be glad of the present. | w=Әжем сыйлықта қуанамын.; Әжем сыйлықге қуанады.
+s Жақсы жоспар, келісемін!{келісу} | A good plan, I agree!
+== hobbi | Не істегенді ұнатасың? | free | -
+w саяхат | journey, trip | journey, trip, travel
+w велосипед | bicycle | bicycle
+w аулау | to hunt, to catch | to hunt, to catch: балық аулау, to fish
+w табиғат | nature | nature
+w тігу | to sew | to sew; also to put up (a yurt)
+w қызығу | to be interested | to be interested; the thing takes -ға, -ге
+w газет | newspaper | newspaper
+w журнал | magazine | magazine
+w интернет | internet | internet
+w ештеңе | nothing | nothing; the verb after it takes -ма, -ме too
+s Бос уақытыңда не істейсің? | What do you do in your free time? | w=Бос уақытымда не істейсің?; Бос уақытыңда не істеймін сен?
+s Бос уақытымда сурет саламын. | In my free time I draw.
+s Маған саяхат ұнайды. | I like travelling.
+s Біздің саяхат ертең басталады. | Our trip begins tomorrow.
+s Велосипедпен серуендейміз. | We go for rides on our bicycles. | w=Велосипедмен серуендейміз.; Велосипедпен серуендеймін біз.
+s Менің велосипедім ескі. | My bicycle is old.
+s Әкем балық аулайды. | My father goes fishing. | w=Әкем балық аулаймын.; Әкем балық аулейді.
+s Көпірден балық аулаймыз. | We fish from the bridge.
+s Маған табиғат ұнайды, тауға жиі барамын. | I like nature, I often go to the mountains.
+s Табиғат өте әдемі. | Nature is very beautiful.
+s Апам көйлек тігеді. | Apa sews dresses. | w=Апам көйлек тігемін.; Апам көйлек тікеді.
+s Әжем маған шапан тігіп жатыр. | My grandmother is sewing me a chapan. | w=Әжем мен шапан тігіп жатыр.; Әжем маған шапан тігіп жатырмын.
+s Сен музыкаға қызығасың ба? | Are you interested in music? | w=Сен музыканы қызығасың ба?; Сен музыкаға қызығамын ба?
+s Мен спортқа қызықпаймын. | I’m not interested in sport. | w=Мен спортқа қызықмаймын.; Мен спортта қызықпаймын.
+s Атам әр күні{күн} газет оқиды. | My grandfather reads the newspaper every day.
+s Бұл журнал қызықты. | This magazine is interesting.
+s Журналда әдемі суреттер бар. | There are beautiful pictures in the magazine. | w=Журналда әдемі суретлер бар.; Журналте әдемі суреттер бар.
+s Үйде интернет бар ма? | Is there internet at home?
+s Мен фильмді интернеттен көремін. | I watch the film on the internet. | w=Мен фильмді интернетден көремін.; Мен фильмні интернеттен көремін.
+s Жексенбіде ештеңе істемеймін. | On Sunday I do nothing. | w=Жексенбіде ештеңе істеймін.; Жексенбіде ештеңе істемейсің мен.
+s Мен ештеңе түсінбеймін! | I don’t understand anything! | w=Мен ештеңе түсінемін!; Мен ештеңе түсінмеймін!
+s Газетте, интернетте ештеңе жоқ. | There’s nothing in the newspaper or on the internet. | w=Газетте, интернетте ештеңе бармын.; Газетде, интернетте ештеңе жоқ.
+s Журналдан табиғат туралы оқимын. | I read about nature in the magazine. | w=Журналға табиғат туралы оқимын.; Журналдан туралы табиғат оқимын.
+s Велосипедке қызығасың ба? | Are you interested in bicycles? | w=Велосипедті қызығасың ба?; Велосипедке қызығасың ма?
+story kino-ma-kures-pe | Қайда барамыз?
+l Том | Анна, бүгін бос уақытың бар ма? | Anna, do you have free time today?
+l Анна | Иә. Қандай жоспарың бар? | Yes. What plans do you have?
+l Том | Менің футбол ойнағым келеді. Жүр, стадионға! | I want to play football. Come on, to the stadium!
+l Анна | Өкінішке қарай{қарау}, мен футбол ойнай алмаймын. Киноға барғың келе ме? | Unfortunately I can’t play football. Do you want to go to the cinema?
+l Том | Қандай фильм? | What film?
+l Анна | Қазақ күресі туралы. | It’s about Kazakh wrestling.
+l Том | Тамаша идея! Маған күрес ұнайды. | Great idea! I like wrestling.
+l Асан | Сәлем! Сендер{сен} қайда барасыңдар{бару}? | Hi! Where are you two going?
+l Анна | Киноға. Бізге қосыласың ба? | To the cinema. Will you join us?
+l Асан | Әрине! Бірақ менің тамақ ішкім келеді. Бірінші — палау, екінші — кино! | Of course! But I want to eat. First the pilaf, second the film!
+l Том | Асан, фильм жеті жарымда басталады! | Asan, the film begins at half past seven!
+l Асан | Қазір сағат алты. Жүр, кеттік! | It’s six o’clock now. Come on, let’s go!
+q Why don’t they play football? | Anna can’t play.; It’s too late.; The stadium is closed.
+q What is the film about? | Kazakh wrestling; football; cooking pilaf
+q What does Asan want to do first? | eat; sleep; play football
+task bos-uaqyt-shaqyru | Invite a friend to do something at the weekend. Say what you like doing, ask if he or she wants to come, and say when.
+a say what you like or do | ұнайды; ойнаймын; қызығамын; серуендеймін
+a ask if he or she wants to come | келе ме; қосыласың ба; барғың; келесің бе
+a say when | сенбіде; жексенбіде; ертең; кешке; сағат
+m Маған кино ұнайды. Сенбіде киноға барғың келе ме? Фильм сағат жетіде басталады.
+f Мен барғым келемін. | Менің барғым келеді. | The wish comes: келеді never changes; the ending -ғым shows whose wish it is.
+f Киноға барғың келеді ме? | Киноға барғың келе ме? | Before ма, ме the -ді of he, she, it drops: келе ме, бара ма.

@@ -1,0 +1,62 @@
+{
+"salem": {
+"story": "salem-tanysu",
+"task": "salem-tanys"
+},
+"qalaisyn": {
+"story": "apanyn-shaiy",
+"task": "qalaisyn-tanysu"
+},
+"otbasy": {
+"story": "otbasy-foto",
+"task": "otbasy-aityp"
+},
+"dastarqan": {
+"story": "asqanada",
+"task": "asqana-tapsyrys"
+},
+"bazar": {
+"story": "bazarda",
+"task": "bazar-satyp-alu"
+},
+"uaqyt": {
+"story": "qashan-kezdesemiz",
+"task": "uaqyt-kezdesu"
+},
+"qalada": {
+"story": "muzhai-qaida",
+"task": "qala-zhol-surau"
+},
+"ui": {
+"story": "zhana-pater",
+"task": "ui-sipattau"
+},
+"kun": {
+"story": "asannyn-kuni",
+"task": "kun-aityp-beru"
+},
+"zhumys": {
+"story": "birinshi-sabaq",
+"task": "zhumys-sabaq"
+},
+"adam": {
+"story": "ol-kim-edi",
+"task": "adam-sipattau"
+},
+"bos-uaqyt": {
+"story": "kino-ma-kures-pe",
+"task": "bos-uaqyt-shaqyru"
+},
+"aua-raiy": {
+"story": "zhanbyr",
+"task": "aua-raiy-aityp"
+},
+"densaulyq": {
+"story": "tis-auyrady",
+"task": "densaulyq-dariger"
+},
+"sapar": {
+"story": "olgiden-hat",
+"task": "sapar-ashyq-hat"
+}
+}

@@ -1,0 +1,338 @@
+[
+ {
+  "letter": "а",
+  "latin": "a",
+  "say": "a",
+  "sound": "like a in father",
+  "example": "ата",
+  "means": "grandfather"
+ },
+ {
+  "letter": "ә",
+  "latin": "ä",
+  "say": "ä",
+  "sound": "like a in cat",
+  "example": "сәлем",
+  "means": "hello"
+ },
+ {
+  "letter": "б",
+  "latin": "b",
+  "say": "b",
+  "sound": "b; between vowels softer, close to v",
+  "example": "бала",
+  "means": "child"
+ },
+ {
+  "letter": "в",
+  "latin": "v",
+  "say": "v",
+  "sound": "v, only in borrowed words",
+  "example": "вокзал",
+  "means": "railway station"
+ },
+ {
+  "letter": "г",
+  "latin": "g",
+  "say": "g",
+  "sound": "g, only with front vowels",
+  "example": "гүл",
+  "means": "flower"
+ },
+ {
+  "letter": "ғ",
+  "latin": "ğ",
+  "say": "gh",
+  "sound": "a soft gargled g, like a French r; only with back vowels",
+  "example": "тағы",
+  "means": "also, again"
+ },
+ {
+  "letter": "д",
+  "latin": "d",
+  "say": "d",
+  "sound": "d",
+  "example": "дос",
+  "means": "friend"
+ },
+ {
+  "letter": "е",
+  "latin": "e",
+  "say": "e",
+  "sound": "like e in bed; at the start of a word like ye in yes",
+  "example": "ет",
+  "means": "meat"
+ },
+ {
+  "letter": "ё",
+  "latin": "io",
+  "say": "yo",
+  "sound": "yo, only in borrowed words",
+  "example": "самолёт",
+  "means": "aeroplane"
+ },
+ {
+  "letter": "ж",
+  "latin": "j",
+  "say": "zh",
+  "sound": "like s in measure (in Bayan-Ulgii often like j in jam)",
+  "example": "жақсы",
+  "means": "good"
+ },
+ {
+  "letter": "з",
+  "latin": "z",
+  "say": "z",
+  "sound": "z",
+  "example": "қазір",
+  "means": "now"
+ },
+ {
+  "letter": "и",
+  "latin": "i",
+  "say": "iy",
+  "sound": "like ee in see",
+  "example": "иә",
+  "means": "yes"
+ },
+ {
+  "letter": "й",
+  "latin": "i",
+  "say": "y",
+  "sound": "like y in boy",
+  "example": "ай",
+  "means": "moon, month"
+ },
+ {
+  "letter": "к",
+  "latin": "k",
+  "say": "k",
+  "sound": "k, only with front vowels",
+  "example": "кім",
+  "means": "who"
+ },
+ {
+  "letter": "қ",
+  "latin": "q",
+  "say": "q",
+  "sound": "a k made far back in the throat; only with back vowels",
+  "example": "қала",
+  "means": "city"
+ },
+ {
+  "letter": "л",
+  "latin": "l",
+  "say": "l",
+  "sound": "l",
+  "example": "алма",
+  "means": "apple"
+ },
+ {
+  "letter": "м",
+  "latin": "m",
+  "say": "m",
+  "sound": "m",
+  "example": "мен",
+  "means": "I"
+ },
+ {
+  "letter": "н",
+  "latin": "n",
+  "say": "n",
+  "sound": "n",
+  "example": "нан",
+  "means": "bread"
+ },
+ {
+  "letter": "ң",
+  "latin": "ñ",
+  "say": "ng",
+  "sound": "like ng in sing, never at the start of a word",
+  "example": "таң",
+  "means": "dawn, morning"
+ },
+ {
+  "letter": "о",
+  "latin": "o",
+  "say": "o",
+  "sound": "like o in more; at the start of a word almost wo",
+  "example": "ол",
+  "means": "he, she, it"
+ },
+ {
+  "letter": "ө",
+  "latin": "ö",
+  "say": "ö",
+  "sound": "like the German ö, lips round; at the start of a word almost wö",
+  "example": "өте",
+  "means": "very"
+ },
+ {
+  "letter": "п",
+  "latin": "p",
+  "say": "p",
+  "sound": "p",
+  "example": "мектеп",
+  "means": "school"
+ },
+ {
+  "letter": "р",
+  "latin": "r",
+  "say": "r",
+  "sound": "a tapped r, as in Spanish pero",
+  "example": "рақмет",
+  "means": "thank you"
+ },
+ {
+  "letter": "с",
+  "latin": "s",
+  "say": "s",
+  "sound": "s",
+  "example": "сен",
+  "means": "you"
+ },
+ {
+  "letter": "т",
+  "latin": "t",
+  "say": "t",
+  "sound": "t",
+  "example": "тас",
+  "means": "stone"
+ },
+ {
+  "letter": "у",
+  "latin": "u",
+  "say": "w",
+  "sound": "w after a vowel (тау = taw); oo elsewhere (оқу)",
+  "example": "су",
+  "means": "water"
+ },
+ {
+  "letter": "ұ",
+  "latin": "ū",
+  "say": "u",
+  "sound": "a short u, like u in put",
+  "example": "бұл",
+  "means": "this"
+ },
+ {
+  "letter": "ү",
+  "latin": "ü",
+  "say": "ü",
+  "sound": "like the German ü, short, lips round",
+  "example": "үй",
+  "means": "house, home"
+ },
+ {
+  "letter": "ф",
+  "latin": "f",
+  "say": "f",
+  "sound": "f, only in borrowed words",
+  "example": "фильм",
+  "means": "film"
+ },
+ {
+  "letter": "х",
+  "latin": "h",
+  "say": "kh",
+  "sound": "like ch in Scottish loch",
+  "example": "халық",
+  "means": "people"
+ },
+ {
+  "letter": "һ",
+  "latin": "h",
+  "say": "h",
+  "sound": "a breathy h, in a few words",
+  "example": "гауһар",
+  "means": "diamond"
+ },
+ {
+  "letter": "ц",
+  "latin": "ts",
+  "say": "ts",
+  "sound": "ts, only in borrowed words",
+  "example": "цирк",
+  "means": "circus"
+ },
+ {
+  "letter": "ч",
+  "latin": "ch",
+  "say": "ch",
+  "sound": "like ch in church, only in borrowed words (in Bayan-Ulgii also where standard has ш)",
+  "example": "чемодан",
+  "means": "suitcase"
+ },
+ {
+  "letter": "ш",
+  "latin": "ş",
+  "say": "sh",
+  "sound": "like sh in ship",
+  "example": "шай",
+  "means": "tea"
+ },
+ {
+  "letter": "щ",
+  "latin": "ş",
+  "say": "sh",
+  "sound": "a long sh, in a few words",
+  "example": "ащы",
+  "means": "bitter, spicy"
+ },
+ {
+  "letter": "ъ",
+  "latin": "",
+  "say": "–",
+  "sound": "the hard sign: no sound, only in borrowed words",
+  "example": "объект",
+  "means": "object"
+ },
+ {
+  "letter": "ы",
+  "latin": "y",
+  "say": "y",
+  "sound": "a short dark vowel, like the a in about, further back",
+  "example": "қыз",
+  "means": "girl"
+ },
+ {
+  "letter": "і",
+  "latin": "ı",
+  "say": "i",
+  "sound": "a very short i, like i in bit",
+  "example": "тіл",
+  "means": "language"
+ },
+ {
+  "letter": "ь",
+  "latin": "",
+  "say": "–",
+  "sound": "the soft sign: no sound, only in borrowed words",
+  "example": "фильм",
+  "means": "film"
+ },
+ {
+  "letter": "э",
+  "latin": "e",
+  "say": "e",
+  "sound": "like e in bed, only in borrowed words",
+  "example": "экран",
+  "means": "screen"
+ },
+ {
+  "letter": "ю",
+  "latin": "iu",
+  "say": "yu",
+  "sound": "yu",
+  "example": "аю",
+  "means": "bear"
+ },
+ {
+  "letter": "я",
+  "latin": "ia",
+  "say": "ya",
+  "sound": "ya",
+  "example": "қияр",
+  "means": "cucumber"
+ }
+]

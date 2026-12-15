@@ -1,0 +1,145 @@
+# unit qalada | Қалада
+== kosheler | Көшеде | places | в
+w көше | street | street
+w вокзал | railway station | railway station; в is v, only in borrowed words
+w аурухана | hospital | hospital; -хана is a place: асхана, кітапхана
+w кітапхана | library | library
+w мұражай | museum | museum
+w саябақ | park | park; literally shade-garden
+w қонақүй | hotel | hotel; literally guest house. Also written қонақ үй.
+w банк | bank | bank
+w мейрамхана | restaurant | restaurant, smarter than асхана
+w әдемі | beautiful | beautiful, pretty
+s Бұл көше өте әдемі. | This street is very beautiful.
+s Вокзал қайда? | Where’s the railway station?
+s Мына көшеде не бар? | What is there on this street? | w=Мына көшеда не бар?; Мына көше не бар ма?
+s Бұл көшеде банк бар ма? | Is there a bank on this street? | w=Бұл көшеде банк бар ба?; Бұл көше банк бар ма?
+s Банк сағат алтыға дейін ашық. | The bank is open until six.
+s Аурухана жаңа, үлкен. | The hospital is new and big.
+s Дәрігер ауруханада жұмыс істейді. | The doctor works at the hospital.
+s Кітапханада кітап көп. | There are many books in the library. | w=Кітапханаде кітап көп.; Кітапхана кітап көппін.
+s Кітапхана жексенбіде жабық. | The library is closed on Sunday.
+s Мұражай қашан ашық? | When is the museum open?
+s Маған мұражай ұнайды. | I like the museum.
+s Саябақ әдемі, жасыл. | The park is beautiful and green.
+s Саябақта кездесеміз бе? | Shall we meet in the park? | w=Саябақда кездесеміз бе?; Саябақта кездесеміз ба?
+s Қонақүй қымбат емес. | The hotel isn’t expensive.
+s Жаңа қонақүй қайда? | Where’s the new hotel?
+s Мейрамханада тамақ дәмді, бірақ қымбат. | The food at the restaurant is good, but expensive.
+s Бұл — жақсы мейрамхана. | This is a good restaurant.
+== qalai-baramyn | Қалай барамын? | travel | -
+p keshiriniz | кешіріңіз | excuse me, sorry | Polite, for stopping someone and for saying sorry. To a friend: кешір.
+w қалай | how | how
+w бару | to go | to go; the place takes -ға, -ге: Базарға барамын
+w келу | to come | to come: Үйге келемін, I’ll come home
+w оң | right | right (side): оң жақта, on the right
+w сол | left; that | left (side): сол жақта, on the left; also that
+w жақ | side | side: оң жаққа, to the right
+w тура | straight | straight ahead; also exactly
+w жақын | near | near, close: -ға жақын, near to. Also a close relative.
+w алыс | far | far: -дан алыс, far from
+s Мен базарға барамын. | I’m going to the market. | w=Мен базарға барасың.; Мен базарге барамын.
+s Мектепке қалай барамын? | How do I get to school? | w=Мектепте қалай барамын?; Мектепке қалай барасың мен?
+s Бұл жақта не бар? | What’s on this side? | w=Бұл жақда не бар?; Бұл жақ не бар ма?
+s Оң жақ, сол жақ. | The right side, the left side.
+s Оң жақта не бар? | What’s on the right?
+s Біз тура барамыз. | We’re going straight ahead. | w=Біз тура барамын.; Біз тура баремыз.
+s Кешіріңіз, вокзал қайда? | Excuse me, where’s the railway station? (polite)
+s Кешіріңіз, банкке қалай барамын? | Excuse me, how do I get to the bank? (polite) | w=Кешіріңіз, банкте қалай барамын?; Кешіріңіз, банкке қалай барасың ба?
+s Сен қайда барасың? | Where are you going? | w=Сен қайдан барасың ба?; Сен қайда барамын?
+s Мектепке қалай барасың? | How do you get to school? | w=Мектепге қалай барасың?; Мектепте қалай барасың ба?
+s Асан сағат бесте үйге келеді. | Asan comes home at five. | w=Асан сағат бесте үйде келеді.; Асан сағат бесте үйға келеді.
+s Ертең бізге келесің бе? | Will you come to our place tomorrow? | w=Ертең біз келесің бе?; Ертең бізге келесің ба?
+s Мұражай оң жақта. | The museum is on the right. | w=Мұражай оң жақда.; Мұражай оң жаққа ма.
+s Қонақүй сол жақта, банк оң жақта. | The hotel is on the left, the bank is on the right.
+s Тура барыңыз.{бару} | Go straight ahead. (polite) | w=Тура барсыз.; Тура баріңіз.
+s Тура, содан кейін сол жаққа. | Straight on, then to the left. | w=Тура, содан кейін сол жақтан дейін.; Тура, содан кейін сол жақға.
+s Саябақ жақын ба? | Is the park near? | w=Саябақ жақын ма?; Саябақ жақын бе?
+s Біздің үй мектепке жақын. | Our house is near the school. | w=Біздің үй мектептен жақында.; Біздің үй мектепте жақын.
+s Вокзал қонақүйден алыс емес. | The station isn’t far from the hotel. | w=Вокзал қонақүйге алыс емес.; Вокзал қонақүйден емес алыс.
+s Аурухана өте алыс. | The hospital is very far.
+== kolik | Немен барамыз? | travel | -
+w автобус | bus | bus
+w такси | taxi | taxi
+w пойыз | train | train
+w ұшақ | plane | plane; from ұшу, to fly
+w көлік | car, vehicle | car, vehicle, transport. In speech машина is just as common.
+w жаяу | on foot | on foot
+w аялдама | bus stop | bus stop
+w билет | ticket | ticket
+w отыру | to sit; to get on | to sit; with a bus or taxi, to get on: автобусқа отырамын
+w жүру | to go, to run | to go, to move; of a bus or train, to run: Автобус жүреді
+s Мен жұмысқа автобуспен барамын. | I go to work by bus. | w=Мен жұмысқа автобусмен барамын.; Мен жұмыста автобуспен барамын.
+s Біз пойызбен барамыз. | We’re going by train. | w=Біз пойызпен барамыз.; Біз пойызбен барамын.
+s Немен барамыз: таксимен бе, автобуспен бе? | How shall we go: by taxi or by bus? | w=Немен барамыз: таксипен бе, автобусмен бе?; Немен барамын: таксимен ба, автобуспен ба?
+s Такси қымбат, автобус арзан. | A taxi is expensive, a bus is cheap.
+s Астанаға ұшақпен барамын. | I’m going to Astana by plane. | w=Астанада ұшақпен барамын.; Астанаға ұшақмен барамын.
+s Ұшақ билеті қанша тұрады? | How much is the plane ticket? | w=Ұшақ билет қанша тұрасыз?; Ұшақ билеты қанша тұрады?
+s Менің ағамның көлігі бар. | My older brother has a car. | w=Менің ағам көлігі бар.; Менің ағамның көлік бар.
+s Менің көлігім жоқ, жаяу барамын. | I don’t have a car, I go on foot. | w=Мен көлігім жоқ, жаяу барамын.; Менің көлігім жоқ, жаяу барасың.
+s Базар жақын, жаяу барамыз. | The market is near, we’ll go on foot.
+s Аялдама қайда? | Where’s the bus stop?
+s Аялдама дүкенге жақын. | The stop is near the shop.
+s Бір билет беріңізші. | One ticket, please. (polite)
+s Пойыз билетін сатып аламын. | I’ll buy the train ticket. | w=Пойыз билетін сатып аласың.; Пойыз билетты сатып аламын.
+s Мына жаққа отырыңыз. | Sit on this side, please. (polite) | w=Мына жақта отырсың.; Мына жаққа отырсыз.
+s Вокзалда автобусқа отырамыз. | We get on the bus at the station. | w=Вокзалда автобусте отырамыз.; Вокзалға автобус отырамыз.
+s Бұл автобус саябаққа бара ма? | Does this bus go to the park? | w=Бұл автобус саябаққа бара ме?; Бұл автобус саябақта барасың ба?
+s Түнде автобус жүрмейді. | There are no buses at night. | w=Түнде автобус жүрбейді.; Түнде автобус жүрмеймін.
+s Пойыз түнде жүреді. | The train runs at night.
+== qalany-koru | Қаланы көреміз | travel | -
+w көру | to see | to see; also to watch
+w күту | to wait | to wait; also to wait for, to expect
+w кіру | to enter, to come in | to come in, to enter: Кіріңіз! Come in!
+w шығу | to go out | to go out, to leave, to get off. Stem шық-: шығамын, шығасың, with ғ between vowels.
+w көпір | bridge | bridge
+w ескі | old (of things) | old, of things; an old person is кәрі or, politely, үлкен
+w орталық | centre | centre; қала орталығы, the city centre
+w туралы | about | about; it comes after its word: қала туралы
+w шетел | abroad | abroad, foreign country
+s Ескі қала, жаңа қала. | The old town, the new town.
+s Біз бүгін қаланы көреміз. | Today we’re going to see the city. | w=Біз бүгін қаланы көремін.; Біз бүгін қаламен көреміз.
+s Мен анау тауды көремін. | I can see that mountain over there. | w=Мен анау таудан көремін.; Мен анау тауды көресің.
+s Сені саябақта күтемін. | I’ll wait for you in the park. | w=Сен саябақта күтемін.; Сені саябақта күтесің.
+s Автобусты қайда күтеміз? | Where do we wait for the bus? | w=Автобусда қайда күтеміз?; Автобусты қайда күтемін бе?
+s Кіріңіз, отырыңыз! | Come in, sit down! (polite) | w=Кірсіз, отырсыз!; Кіріңіз, отыріңіз!
+s Мұражайға кіреміз бе? | Shall we go into the museum? | w=Мұражайда кіреміз бе?; Мұражайға кіреміз ба?
+s Үйден сағат сегізде шығамын. | I leave home at eight. | w=Үйге сағат сегізде шығамын.; Үйден сағат сегізде шықамын.
+s Бұл аялдамада шығамыз. | We get off at this stop. | w=Бұл аялдамада шығамын ба.; Бұл аялдамада шықамыз.
+s Ескі көпір өте әдемі. | The old bridge is very beautiful.
+s Көпірден кейін оң жаққа. | After the bridge, to the right. | w=Көпірге кейін оң жаққа.; Кейін көпірден оң жақта.
+s Бұл — қаланың{қала} орталығы. | This is the city centre. | w=Бұл қала орталық.; Бұл қаланың орталығ.
+s Орталықта ескі мұражай бар. | There’s an old museum in the centre.
+s Бұл кітап Астана туралы. | This book is about Astana. | w=Бұл кітап туралы Астана.; Бұл кітап Астанада туралы.
+s Мұражай туралы не білесіз? | What do you know about the museum? (polite) | w=Мұражай туралы не білесің сіз?; Туралы мұражай не білесіз ба?
+s Ағам шетелде тұрады. | My older brother lives abroad.
+s Шетелге ұшақпен барамыз. | We’re going abroad by plane. | w=Шетелде ұшақпен барамыз.; Шетелге ұшақмен барамыз.
+s Қала орталығында кітапхана бар. | There’s a library in the city centre. | w=Қала орталықында кітапхана бар.; Қала орталығынде кітапхана бар.
+s Сізді вокзалда күтеміз. | We’ll wait for you at the station. (polite) | w=Сізге вокзалда күтеміз.; Сізді вокзалда күтемін біз.
+story muzhai-qaida | Мұражай қайда?
+l Анна | Кешіріңіз, аға! Мұражайға қалай барамын? | Excuse me, sir! How do I get to the museum?
+l Аға | Мұражай жақын. Тура барыңыз,{бару} содан кейін оң жаққа. | The museum is near. Go straight ahead, then to the right.
+l Анна | Жаяу барамын ба? | Do I go on foot?
+l Аға | Иә, жаяу он минут. Көпірді көресіз, мұражай сол жақта. | Yes, ten minutes on foot. You’ll see a bridge, the museum is on the left.
+l Анна | Оң жақта ма, сол жақта ма? | On the right or on the left?
+l Аға | Көше оң жақта, мұражай сол жақта. | The street is on the right, the museum is on the left.
+l Анна | Рақмет, аға. Мұражай қашан ашық? | Thank you, sir. When is the museum open?
+l Аға | Бүгін дүйсенбі ме? Дүйсенбіде мұражай жабық! | Is it Monday today? The museum is closed on Monday!
+l Анна | Жабық па? Жақсы, кітапхана бар ма? | Closed? All right, is there a library?
+l Аға | Иә, мен де кітапханаға барамын. Мен кітапханада жұмыс істеймін! | Yes, I’m going to the library too. I work at the library!
+l Анна | Өте жақсы! Астана туралы кітап бар ма? | Great! Is there a book about Astana?
+l Аға | Бар, көп! Ағылшынша да, қазақша да бар. | There is, lots! In English and in Kazakh too.
+q How far is the museum on foot? | ten minutes; half an hour; five minutes
+q Why can’t Anna visit the museum? | It’s closed on Monday.; It’s too far.; She has no ticket.
+q Where does the man work? | at the library; at the museum; at the station
+task qala-zhol-surau | In Astana you stop a stranger. Say excuse me, ask how to get to the railway station, ask whether it is far, and thank him or her.
+a say excuse me | кешіріңіз
+a ask the way | қалай барамын; қайда
+a ask if it is far or near | алыс; жақын
+a say thank you | рақмет; рахмет
+m Кешіріңіз, вокзалға қалай барамын? Вокзал алыс па? Рақмет, сау болыңыз!
+u аурухана | доктырхана | Also емілгі, after Mongolian эмнэлэг. | Bulletin of Karaganda University, Philology 3(115)/2024
+u қонақүй | будыл | Mongolian буудал. | Turkic Studies Journal (ENU), borrowed words in the oral speech of Mongolian Kazakhs
+u көлік | машина | машина is everyday in Kazakhstan too and is accepted everywhere. | common usage; to check for Bayan-Ulgii
+f Банкте қалай барамын? | Банкке қалай барамын? | Going to a place takes -ға, -ге, -қа, -ке; being there takes -да, -де.
+f Мен үйден шықамын. | Мен үйден шығамын. | Between vowels қ softens to ғ: шық-, шығамын.

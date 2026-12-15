@@ -1,0 +1,168 @@
+{
+ "about": "Word types, and typical mistakes with a short reason (strategy, Feedback that explains): no pack field yet.",
+ "types": {},
+ "mistakes": [
+  {
+   "unit": "qalaisyn",
+   "wrong": "Мен Алматыде тұрамын.",
+   "right": "Мен Алматыда тұрамын.",
+   "reason": "Алматы ends in a back vowel (ы), so the ending is -да."
+  },
+  {
+   "unit": "qalaisyn",
+   "wrong": "Сен қайда тұрады?",
+   "right": "Сен қайда тұрасың?",
+   "reason": "With сен the verb ends in -сың."
+  },
+  {
+   "unit": "otbasy",
+   "wrong": "Мен ағам бар.",
+   "right": "Менің ағам бар.",
+   "reason": "Have needs the owner with -ің: менің, сенің, оның."
+  },
+  {
+   "unit": "otbasy",
+   "wrong": "Асан әкесі дәрігер.",
+   "right": "Асанның әкесі дәрігер.",
+   "reason": "The owner takes -ның, -нің, -дың, -дің, -тың, -тің."
+  },
+  {
+   "unit": "dastarqan",
+   "wrong": "Мен пышақ керек.",
+   "right": "Маған пышақ керек.",
+   "reason": "What is needed is needed to someone: маған, саған, сізге."
+  },
+  {
+   "unit": "dastarqan",
+   "wrong": "Мен жүзім ұнайды.",
+   "right": "Маған жүзім ұнайды.",
+   "reason": "The person who likes takes -ға, -ге: маған."
+  },
+  {
+   "unit": "bazar",
+   "wrong": "Мен алманы аламын?",
+   "right": "Мен алма аламын.",
+   "reason": "Without -ны it is any apple; with -ны a particular one."
+  },
+  {
+   "unit": "bazar",
+   "wrong": "Апа, сіз көмектесемін.",
+   "right": "Апа, сізге көмектесемін.",
+   "reason": "The person you help takes -ға, -ге."
+  },
+  {
+   "unit": "uaqyt",
+   "wrong": "Сабақтан дейін",
+   "right": "Сабаққа дейін",
+   "reason": "Дейін wants -ға, -ге, -қа, -ке."
+  },
+  {
+   "unit": "uaqyt",
+   "wrong": "Сағат он басталады.",
+   "right": "Сағат онда{он} басталады.",
+   "reason": "At a time takes -да, -де, -та, -те."
+  },
+  {
+   "unit": "qalada",
+   "wrong": "Банкте қалай барамын?",
+   "right": "Банкке қалай барамын?",
+   "reason": "Going to a place takes -ға, -ге, -қа, -ке; being there takes -да, -де."
+  },
+  {
+   "unit": "qalada",
+   "wrong": "Мен үйден шықамын.",
+   "right": "Мен үйден шығамын.",
+   "reason": "Between vowels қ softens to ғ: шық-, шығамын."
+  },
+  {
+   "unit": "ui",
+   "wrong": "Үш бөлмелер бар.",
+   "right": "Үш бөлме бар.",
+   "reason": "After a number the noun stays singular."
+  },
+  {
+   "unit": "ui",
+   "wrong": "Кілт үстел үстінде.",
+   "right": "Кілт үстелдің үстінде.",
+   "reason": "The careful form gives the owner its ending; without it the phrase is also heard."
+  },
+  {
+   "unit": "kun",
+   "wrong": "Мен кітап оқу жатырмын.",
+   "right": "Мен кітап оқып жатырмын.",
+   "reason": "Before жатыр the verb ends in -ып, -іп or -п, not -у."
+  },
+  {
+   "unit": "kun",
+   "wrong": "Мен ешқашан ет жеймін.",
+   "right": "Мен ешқашан ет жемеймін.",
+   "reason": "With ешқашан the verb is negative too."
+  },
+  {
+   "unit": "zhumys",
+   "wrong": "Мұғалімге сұраймын.",
+   "right": "Мұғалімнен сұраймын.",
+   "reason": "You ask from someone: -дан, -ден, -нан, -нен."
+  },
+  {
+   "unit": "zhumys",
+   "wrong": "Мен жүзу аламын.",
+   "right": "Мен жүзе аламын.",
+   "reason": "Before алу the verb takes -а, -е or -й."
+  },
+  {
+   "unit": "adam",
+   "wrong": "Анна көзі көк.",
+   "right": "Аннаның көзі көк.",
+   "reason": "The owner takes -ның, -нің and the thing owned -ы, -і."
+  },
+  {
+   "unit": "adam",
+   "wrong": "Көйлек сен жарасады.",
+   "right": "Көйлек саған жарасады.",
+   "reason": "It suits to someone: саған, маған, оған."
+  },
+  {
+   "unit": "bos-uaqyt",
+   "wrong": "Мен барғым келемін.",
+   "right": "Менің барғым келеді.",
+   "reason": "The wish comes: келеді never changes; the ending -ғым shows whose wish it is."
+  },
+  {
+   "unit": "bos-uaqyt",
+   "wrong": "Киноға барғың келеді ме?",
+   "right": "Киноға барғың келе ме?",
+   "reason": "Before ма, ме the -ді of he, she, it drops: келе ме, бара ма."
+  },
+  {
+   "unit": "aua-raiy",
+   "wrong": "Жазда біз тауда барамыз.",
+   "right": "Жазда біз тауға барамыз.",
+   "reason": "Going somewhere takes -ға, -ге."
+  },
+  {
+   "unit": "densaulyq",
+   "wrong": "Мен демалу керек.",
+   "right": "Маған демалу керек.",
+   "reason": "What is needed is needed to someone: маған, саған, сізге."
+  },
+  {
+   "unit": "densaulyq",
+   "wrong": "Басым ауырамын.",
+   "right": "Басым ауырады.",
+   "reason": "The head hurts, not I: the verb stays in the he, she, it form."
+  },
+  {
+   "unit": "sapar",
+   "wrong": "Кеше базарға барамын.",
+   "right": "Кеше базарға бардым.",
+   "reason": "With кеше the verb is in the past: -дым, -дің."
+  },
+  {
+   "unit": "sapar",
+   "wrong": "Біз келдіміз.",
+   "right": "Біз келдік.",
+   "reason": "In the past we ends in -қ or -к, not -мыз."
+  }
+ ]
+}

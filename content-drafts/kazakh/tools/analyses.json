@@ -1,0 +1,8627 @@
+{
+"Актёр": [],
+"Актёрлер": [],
+"Алматы": [
+"Алматы<np><top><attr>",
+"Алматы<np><top><nom>",
+"Алматы<np><top><nom>+е<cop><aor><p3><pl>",
+"Алматы<np><top><nom>+е<cop><aor><p3><sg>"
+],
+"Алматыда": [
+"Алматы<np><top><loc>",
+"Алматы<np><top><loc>+е<cop><aor><p3><pl>",
+"Алматы<np><top><loc>+е<cop><aor><p3><sg>"
+],
+"Алматыдан": [
+"Алматы<np><top><abl>",
+"Алматы<np><top><abl>+е<cop><aor><p3><pl>",
+"Алматы<np><top><abl>+е<cop><aor><p3><sg>"
+],
+"Алматыданмын": [
+"Алматы<np><top><abl>+е<cop><aor><p1><sg>"
+],
+"Алматыға": [
+"Алматы<np><top><dat>"
+],
+"Алтайды": [
+"Алтай<np><ant><m><acc>",
+"Алтай<np><top><acc>"
+],
+"Англия": [
+"Англия<np><top><attr>",
+"Англия<np><top><nom>",
+"Англия<np><top><nom>+е<cop><aor><p3><pl>",
+"Англия<np><top><nom>+е<cop><aor><p3><sg>"
+],
+"Анкета": [],
+"Анкетаны": [],
+"Анна": [
+"Анна<np><ant><f><nom>",
+"Анна<np><ant><f><nom>+е<cop><aor><p3><pl>",
+"Анна<np><ant><f><nom>+е<cop><aor><p3><sg>"
+],
+"Аннаның": [
+"Анна<np><ant><f><gen>"
+],
+"Асанды": [
+"Асан<np><ant><m>+лы<post>",
+"Асан<np><ant><m><acc>"
+],
+"Асанмын": [
+"Асан<np><ant><m><nom>+е<cop><aor><p1><sg>"
+],
+"Асанның": [
+"Асан<np><ant><m><gen>"
+],
+"Асансың": [
+"Асан<np><ant><m><nom>+е<cop><aor><p2><sg>"
+],
+"Асанға": [
+"Асан<np><ant><m><dat>"
+],
+"Аты-жөні": [],
+"Аты-жөніңіз": [],
+"Аты-жөніңізді": [],
+"Баян-Өлгий": [],
+"Баян-Өлгийде": [],
+"Баян-Өлгийдемін": [],
+"Баян-Өлгийдің": [],
+"Лондонда": [
+"Лондон<np><top><loc>",
+"Лондон<np><top><loc>+е<cop><aor><p3><pl>",
+"Лондон<np><top><loc>+е<cop><aor><p3><sg>"
+],
+"Лондоннан": [
+"Лондон<np><top><abl>",
+"Лондон<np><top><abl>+е<cop><aor><p3><pl>",
+"Лондон<np><top><abl>+е<cop><aor><p3><sg>"
+],
+"Лондоннанмын": [
+"Лондон<np><top><abl>+е<cop><aor><p1><sg>"
+],
+"Мейірбике": [],
+"Моңғолия": [
+"Моңғолия<np><top><attr>",
+"Моңғолия<np><top><nom>",
+"Моңғолия<np><top><nom>+е<cop><aor><p3><pl>",
+"Моңғолия<np><top><nom>+е<cop><aor><p3><sg>"
+],
+"Моңғолияның": [
+"Моңғолия<np><top><gen>"
+],
+"Сәкен": [
+"Сәкен<np><ant><m><nom>",
+"Сәкен<np><ant><m><nom>+е<cop><aor><p3><pl>",
+"Сәкен<np><ant><m><nom>+е<cop><aor><p3><sg>"
+],
+"Сәкенмін": [
+"Сәкен<np><ant><m><nom>+е<cop><aor><p1><sg>"
+],
+"Таразда": [
+"Тараз<np><top><loc>",
+"Тараз<np><top><loc>+е<cop><aor><p3><pl>",
+"Тараз<np><top><loc>+е<cop><aor><p3><sg>"
+],
+"а": [
+"а<ij>"
+],
+"автобус": [
+"автобус<n><attr>",
+"автобус<n><nom>",
+"автобус<n><nom>+е<cop><aor><p3><pl>",
+"автобус<n><nom>+е<cop><aor><p3><sg>"
+],
+"автобуспен": [
+"автобус<n><ins>"
+],
+"автобусты": [
+"автобус<n>+лы<post>",
+"автобус<n><acc>"
+],
+"автобустың": [
+"автобус<n><gen>"
+],
+"автобусқа": [
+"автобус<n><dat>"
+],
+"автобұс": [],
+"автөбус": [],
+"ага": [],
+"агаш": [],
+"агылшынша": [],
+"адам": [
+"ада<n><px1sg><nom>",
+"ада<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"ада<n><px1sg><nom>+е<cop><aor><p3><sg>",
+"адам<n><attr>",
+"адам<n><nom>",
+"адам<n><nom>+е<cop><aor><p3><pl>",
+"адам<n><nom>+е<cop><aor><p3><sg>"
+],
+"адамның": [
+"ада<n><px1sg><gen>",
+"адам<n><gen>"
+],
+"адемі": [],
+"адетте": [],
+"ажем": [],
+"аз": [
+"аз<adj>",
+"аз<adj>+е<cop><aor><p3><pl>",
+"аз<adj>+е<cop><aor><p3><sg>",
+"аз<adj><advl>",
+"аз<adj><subst><nom>",
+"аз<adj><subst><nom>+е<cop><aor><p3><pl>",
+"аз<adj><subst><nom>+е<cop><aor><p3><sg>",
+"аз<adv>",
+"аз<n><attr>",
+"аз<n><nom>",
+"аз<n><nom>+е<cop><aor><p3><pl>",
+"аз<n><nom>+е<cop><aor><p3><sg>",
+"аз<v><iv><imp><p2><sg>"
+],
+"азаматтары": [
+"азамат<n><pl><px3sp><nom>",
+"азамат<n><pl><px3sp><nom>+е<cop><aor><p3><pl>",
+"азамат<n><pl><px3sp><nom>+е<cop><aor><p3><sg>"
+],
+"азаматымын": [],
+"азырак": [],
+"азырақ": [
+"аз<adj><comp>",
+"аз<adj><comp>+е<cop><aor><p3><pl>",
+"аз<adj><comp>+е<cop><aor><p3><sg>",
+"аз<adj><comp><advl>",
+"аз<adj><comp><subst><nom>",
+"аз<adj><comp><subst><nom>+е<cop><aor><p3><pl>",
+"аз<adj><comp><subst><nom>+е<cop><aor><p3><sg>",
+"азырақ<det><qnt>"
+],
+"айга": [],
+"айге": [],
+"айда": [
+"ай<n><loc>",
+"ай<n><loc>+е<cop><aor><p3><pl>",
+"ай<n><loc>+е<cop><aor><p3><sg>",
+"айда<v><tv><imp><p2><sg>"
+],
+"айде": [],
+"айды": [
+"ай<n><acc>"
+],
+"айел": [],
+"аймағы": [
+"аймақ<n><px3sp><nom>",
+"аймақ<n><px3sp><nom>+е<cop><aor><p3><pl>",
+"аймақ<n><px3sp><nom>+е<cop><aor><p3><sg>"
+],
+"аймақта": [
+"аймақ<n><loc>",
+"аймақ<n><loc>+е<cop><aor><p3><pl>",
+"аймақ<n><loc>+е<cop><aor><p3><sg>"
+],
+"айна": [
+"айна<n><attr>",
+"айна<n><nom>",
+"айна<n><nom>+е<cop><aor><p3><pl>",
+"айна<n><nom>+е<cop><aor><p3><sg>"
+],
+"айнага": [],
+"айнаге": [],
+"айнаға": [
+"айна<n><dat>"
+],
+"айнақа": [],
+"айта": [
+"айт<v><iv><gna_impf>",
+"айт<v><iv><prc_impf>",
+"айт<v><tv><gna_impf>",
+"айт<v><tv><prc_impf>"
+],
+"айтасыз": [
+"айт<v><iv><aor><p2><frm><sg>",
+"айт<v><tv><aor><p2><frm><sg>"
+],
+"айтынызшы": [],
+"айтыңызшы": [
+"айт<v><iv><imp><p2><frm><sg>+шы<emph>",
+"айт<v><tv><imp><p2><frm><sg>+шы<emph>"
+],
+"айтіңізші": [],
+"айға": [
+"ай<n><dat>"
+],
+"айқа": [],
+"ак": [],
+"акем": [],
+"акпан": [],
+"акпанда": [],
+"актёр": [],
+"актёрлер": [],
+"акша": [],
+"акшыл": [],
+"акылды": [],
+"акырын": [],
+"ал": [
+"ал<cnjcoo>",
+"ал<v><tv><imp><p2><sg>",
+"ал<vaux><imp><p2><sg>"
+],
+"ала": [
+"ал<v><tv><gna_impf>",
+"ал<v><tv><prc_impf>",
+"ал<vaux><gna_impf>",
+"ал<vaux><prc_impf>",
+"ала<adj>",
+"ала<adj>+е<cop><aor><p3><pl>",
+"ала<adj>+е<cop><aor><p3><sg>",
+"ала<adj><subst><nom>",
+"ала<adj><subst><nom>+е<cop><aor><p3><pl>",
+"ала<adj><subst><nom>+е<cop><aor><p3><sg>"
+],
+"алады": [
+"ал<v><tv><aor><p3><pl>",
+"ал<v><tv><aor><p3><sg>",
+"ал<vaux><aor><p3><pl>",
+"ал<vaux><aor><p3><sg>"
+],
+"аламыз": [
+"ал<v><tv><aor><p1><pl>",
+"ал<vaux><aor><p1><pl>",
+"ала<adj>+е<cop><aor><p1><pl>",
+"ала<adj><subst><nom>+е<cop><aor><p1><pl>",
+"ала<adj><subst><px1pl><nom>",
+"ала<adj><subst><px1pl><nom>+е<cop><aor><p3><pl>",
+"ала<adj><subst><px1pl><nom>+е<cop><aor><p3><sg>"
+],
+"аламын": [
+"ал<v><tv><aor><p1><sg>",
+"ал<vaux><aor><p1><sg>",
+"ала<adj>+е<cop><aor><p1><sg>",
+"ала<adj><subst><nom>+е<cop><aor><p1><sg>"
+],
+"аласыз": [
+"ал<v><tv><aor><p2><frm><sg>",
+"ал<vaux><aor><p2><frm><sg>",
+"ала<adj>+е<cop><aor><p2><frm><sg>",
+"ала<adj><subst>+сыз<post>",
+"ала<adj><subst><nom>+е<cop><aor><p2><frm><sg>"
+],
+"аласың": [
+"ал<v><tv><aor><p2><sg>",
+"ал<vaux><aor><p2><sg>",
+"ала<adj>+е<cop><aor><p2><sg>",
+"ала<adj><subst><nom>+е<cop><aor><p2><sg>"
+],
+"алдында": [
+"алд<n><px3sp><loc>",
+"алд<n><px3sp><loc>+е<cop><aor><p3><pl>",
+"алд<n><px3sp><loc>+е<cop><aor><p3><sg>",
+"алдында<adv>"
+],
+"алдінде": [],
+"алемін": [],
+"алис": [],
+"алма": [
+"ал<v><tv><neg><imp><p2><sg>",
+"ал<vaux><neg><imp><p2><sg>",
+"алма<n><attr>",
+"алма<n><nom>",
+"алма<n><nom>+е<cop><aor><p3><pl>",
+"алма<n><nom>+е<cop><aor><p3><sg>"
+],
+"алмайды": [
+"ал<v><tv><neg><aor><p3><pl>",
+"ал<v><tv><neg><aor><p3><sg>",
+"ал<vaux><neg><aor><p3><pl>",
+"ал<vaux><neg><aor><p3><sg>"
+],
+"алмаймын": [
+"ал<v><tv><neg><aor><p1><sg>",
+"ал<vaux><neg><aor><p1><sg>"
+],
+"алманы": [
+"алма<n><acc>"
+],
+"алмати": [],
+"алматида": [],
+"алматы": [],
+"алматыда": [],
+"алматыдан": [],
+"алматыданмын": [],
+"алматыға": [],
+"алпис": [],
+"алпыс": [
+"алпыс<num>",
+"алпыс<num><subst><nom>",
+"алпыс<num><subst><nom>+е<cop><aor><p3><pl>",
+"алпыс<num><subst><nom>+е<cop><aor><p3><sg>"
+],
+"алтайди": [],
+"алтайды": [],
+"алти": [],
+"алты": [
+"алты<num>",
+"алты<num><subst><nom>",
+"алты<num><subst><nom>+е<cop><aor><p3><pl>",
+"алты<num><subst><nom>+е<cop><aor><p3><sg>"
+],
+"алтыга": [],
+"алтыге": [],
+"алтыда": [
+"алты<num><subst><loc>",
+"алты<num><subst><loc>+е<cop><aor><p3><pl>",
+"алты<num><subst><loc>+е<cop><aor><p3><sg>"
+],
+"алтыға": [
+"алты<num><subst><dat>"
+],
+"алтықа": [],
+"алыныз": [],
+"алыс": [
+"ал<v><tv><coop><imp><p2><sg>",
+"алыс<adj>",
+"алыс<adj>+е<cop><aor><p3><pl>",
+"алыс<adj>+е<cop><aor><p3><sg>",
+"алыс<adj><advl>",
+"алыс<adj><subst><nom>",
+"алыс<adj><subst><nom>+е<cop><aor><p3><pl>",
+"алыс<adj><subst><nom>+е<cop><aor><p3><sg>",
+"алыс<adv>",
+"алыс<n><attr>",
+"алыс<n><nom>",
+"алыс<n><nom>+е<cop><aor><p3><pl>",
+"алыс<n><nom>+е<cop><aor><p3><sg>",
+"алыс<v><iv><imp><p2><sg>"
+],
+"алыңыз": [
+"ал<v><tv><imp><p2><frm><sg>",
+"ал<vaux><imp><p2><frm><sg>"
+],
+"аліңіз": [],
+"ан": [],
+"анам": [
+"ана<n><px1sg><nom>",
+"ана<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"ана<n><px1sg><nom>+е<cop><aor><p3><sg>"
+],
+"анама": [
+"ана<n><px1sg><dat>"
+],
+"анасы": [
+"ана<n><px3sp><nom>",
+"ана<n><px3sp><nom>+е<cop><aor><p3><pl>",
+"ана<n><px3sp><nom>+е<cop><aor><p3><sg>"
+],
+"анасының": [
+"ана<n><px3sp><gen>"
+],
+"анау": [
+"анау<det><dem>"
+],
+"анаң": [
+"ана<n><px2sg><nom>",
+"ана<n><px2sg><nom>+е<cop><aor><p3><pl>",
+"ана<n><px2sg><nom>+е<cop><aor><p3><sg>"
+],
+"анаңыз": [
+"ана<n><px2sg><frm><nom>",
+"ана<n><px2sg><frm><nom>+е<cop><aor><p3><pl>",
+"ана<n><px2sg><frm><nom>+е<cop><aor><p3><sg>"
+],
+"анаұ": [],
+"англия": [],
+"анкета": [],
+"анкетаны": [],
+"анна": [],
+"аннаның": [],
+"апа": [
+"апа<n><attr>",
+"апа<n><nom>",
+"апа<n><nom>+е<cop><aor><p3><pl>",
+"апа<n><nom>+е<cop><aor><p3><sg>"
+],
+"апам": [
+"апа<n><px1sg><nom>",
+"апа<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"апа<n><px1sg><nom>+е<cop><aor><p3><sg>"
+],
+"апамның": [
+"апа<n><px1sg><gen>"
+],
+"апкем": [],
+"апта": [
+"апта<n><attr>",
+"апта<n><nom>",
+"апта<n><nom>+е<cop><aor><p3><pl>",
+"апта<n><nom>+е<cop><aor><p3><sg>"
+],
+"аптада": [
+"апта<n><loc>",
+"апта<n><loc>+е<cop><aor><p3><pl>",
+"апта<n><loc>+е<cop><aor><p3><sg>"
+],
+"ар": [
+"ар<n><attr>",
+"ар<n><nom>",
+"ар<n><nom>+е<cop><aor><p3><pl>",
+"ар<n><nom>+е<cop><aor><p3><sg>"
+],
+"арал": [
+"арал<n><attr>",
+"арал<n><nom>",
+"арал<n><nom>+е<cop><aor><p3><pl>",
+"арал<n><nom>+е<cop><aor><p3><sg>"
+],
+"арасында": [
+"ара<adj><subst><px3sp><loc>",
+"ара<adj><subst><px3sp><loc>+е<cop><aor><p3><pl>",
+"ара<adj><subst><px3sp><loc>+е<cop><aor><p3><sg>",
+"ара<n><px3sp><loc>",
+"ара<n><px3sp><loc>+е<cop><aor><p3><pl>",
+"ара<n><px3sp><loc>+е<cop><aor><p3><sg>",
+"арасында<adv>"
+],
+"арасінде": [],
+"арзан": [
+"арзан<adj>",
+"арзан<adj>+е<cop><aor><p3><pl>",
+"арзан<adj>+е<cop><aor><p3><sg>",
+"арзан<adj><advl>",
+"арзан<adj><subst><nom>",
+"арзан<adj><subst><nom>+е<cop><aor><p3><pl>",
+"арзан<adj><subst><nom>+е<cop><aor><p3><sg>",
+"арзан<adv>"
+],
+"арине": [],
+"арка": [
+"арка<n><attr>",
+"арка<n><nom>",
+"арка<n><nom>+е<cop><aor><p3><pl>",
+"арка<n><nom>+е<cop><aor><p3><sg>"
+],
+"аркам": [
+"арка<n><px1sg><nom>",
+"арка<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"арка<n><px1sg><nom>+е<cop><aor><p3><sg>"
+],
+"арманым": [
+"арман<n><px1sg><nom>",
+"арман<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"арман<n><px1sg><nom>+е<cop><aor><p3><sg>"
+],
+"арманын": [
+"арман<n><px3sp><acc>"
+],
+"арманың": [
+"арман<n><px2sg><nom>",
+"арман<n><px2sg><nom>+е<cop><aor><p3><pl>",
+"арман<n><px2sg><nom>+е<cop><aor><p3><sg>"
+],
+"арманім": [],
+"арманің": [],
+"артында": [
+"арт<n><px3sp><loc>",
+"арт<n><px3sp><loc>+е<cop><aor><p3><pl>",
+"арт<n><px3sp><loc>+е<cop><aor><p3><sg>",
+"артында<adv>"
+],
+"артінде": [],
+"арқа": [
+"арқа<n><attr>",
+"арқа<n><nom>",
+"арқа<n><nom>+е<cop><aor><p3><pl>",
+"арқа<n><nom>+е<cop><aor><p3><sg>"
+],
+"арқам": [
+"арқа<n><px1sg><nom>",
+"арқа<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"арқа<n><px1sg><nom>+е<cop><aor><p3><sg>"
+],
+"арқашан": [],
+"ас": [
+"ас<n><attr>",
+"ас<n><nom>",
+"ас<n><nom>+е<cop><aor><p3><pl>",
+"ас<n><nom>+е<cop><aor><p3><sg>",
+"ас<v><iv><imp><p2><sg>",
+"ас<v><tv><imp><p2><sg>",
+"аст<n><nom>",
+"аст<n><nom>+е<cop><aor><p3><pl>",
+"аст<n><nom>+е<cop><aor><p3><sg>"
+],
+"асан": [
+"ас<v><iv><opt><p1><sg>",
+"ас<v><tv><opt><p1><sg>"
+],
+"асанды": [],
+"асанмын": [],
+"асанның": [],
+"асансың": [],
+"асанға": [],
+"асды": [],
+"асел": [],
+"аселдің": [],
+"аселмін": [],
+"аспаз": [
+"аспаз<n><attr>",
+"аспаз<n><nom>",
+"аспаз<n><nom>+е<cop><aor><p3><pl>",
+"аспаз<n><nom>+е<cop><aor><p3><sg>"
+],
+"аспазбын": [
+"аспаз<n><nom>+е<cop><aor><p1><sg>"
+],
+"аспан": [
+"аспан<n><attr>",
+"аспан<n><nom>",
+"аспан<n><nom>+е<cop><aor><p3><pl>",
+"аспан<n><nom>+е<cop><aor><p3><sg>"
+],
+"аспанда": [
+"аспан<n><loc>",
+"аспан<n><loc>+е<cop><aor><p3><pl>",
+"аспан<n><loc>+е<cop><aor><p3><sg>",
+"аспанда<v><iv><imp><p2><sg>"
+],
+"астан": [
+"ас<n><abl>",
+"ас<n><abl>+е<cop><aor><p3><pl>",
+"ас<n><abl>+е<cop><aor><p3><sg>",
+"аст<n><abl>",
+"аст<n><abl>+е<cop><aor><p3><pl>",
+"аст<n><abl>+е<cop><aor><p3><sg>"
+],
+"астана": [
+"астана<n><attr>",
+"астана<n><nom>",
+"астана<n><nom>+е<cop><aor><p3><pl>",
+"астана<n><nom>+е<cop><aor><p3><sg>"
+],
+"астанада": [
+"астана<n><loc>",
+"астана<n><loc>+е<cop><aor><p3><pl>",
+"астана<n><loc>+е<cop><aor><p3><sg>"
+],
+"астанаға": [
+"астана<n><dat>"
+],
+"асты": [
+"ас<n>+лы<post>",
+"ас<n><acc>",
+"ас<v><iv><ifi><p3><pl>",
+"ас<v><iv><ifi><p3><sg>",
+"ас<v><tv><ifi><p3><pl>",
+"ас<v><tv><ifi><p3><sg>",
+"аст<n>+лы<post>",
+"аст<n><acc>",
+"аст<n><px3sp><nom>",
+"аст<n><px3sp><nom>+е<cop><aor><p3><pl>",
+"аст<n><px3sp><nom>+е<cop><aor><p3><sg>",
+"асты<n><attr>",
+"асты<n><nom>",
+"асты<n><nom>+е<cop><aor><p3><pl>",
+"асты<n><nom>+е<cop><aor><p3><sg>"
+],
+"астынан": [
+"аст<n><px3sp><abl>",
+"аст<n><px3sp><abl>+е<cop><aor><p3><pl>",
+"аст<n><px3sp><abl>+е<cop><aor><p3><sg>",
+"астынан<adv>"
+],
+"астында": [
+"аст<n><px3sp><loc>",
+"аст<n><px3sp><loc>+е<cop><aor><p3><pl>",
+"аст<n><px3sp><loc>+е<cop><aor><p3><sg>",
+"астында<adv>"
+],
+"асті": [],
+"астінде": [],
+"асуй": [],
+"асхана": [
+"асхана<n><attr>",
+"асхана<n><nom>",
+"асхана<n><nom>+е<cop><aor><p3><pl>",
+"асхана<n><nom>+е<cop><aor><p3><sg>"
+],
+"асханада": [
+"асхана<n><loc>",
+"асхана<n><loc>+е<cop><aor><p3><pl>",
+"асхана<n><loc>+е<cop><aor><p3><sg>"
+],
+"асханаде": [],
+"асханата": [],
+"асқа": [
+"ас<n><dat>",
+"аст<n><dat>"
+],
+"асүй": [
+"асүй<n><attr>",
+"асүй<n><nom>",
+"асүй<n><nom>+е<cop><aor><p3><pl>",
+"асүй<n><nom>+е<cop><aor><p3><sg>"
+],
+"асүйде": [
+"асүй<n><loc>",
+"асүй<n><loc>+е<cop><aor><p3><pl>",
+"асүй<n><loc>+е<cop><aor><p3><sg>"
+],
+"ат": [
+"ат<n><attr>",
+"ат<n><nom>",
+"ат<n><nom>+е<cop><aor><p3><pl>",
+"ат<n><nom>+е<cop><aor><p3><sg>",
+"ат<v><tv><imp><p2><sg>"
+],
+"ата": [
+"ат<v><tv><gna_impf>",
+"ат<v><tv><prc_impf>",
+"ата<n><attr>",
+"ата<n><nom>",
+"ата<n><nom>+е<cop><aor><p3><pl>",
+"ата<n><nom>+е<cop><aor><p3><sg>",
+"ата<v><tv><imp><p2><sg>"
+],
+"атам": [
+"ат<v><tv><aor><p1><sg>",
+"ата<n><px1sg><nom>",
+"ата<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"ата<n><px1sg><nom>+е<cop><aor><p3><sg>",
+"атасы<n><px1sg><nom>",
+"атасы<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"атасы<n><px1sg><nom>+е<cop><aor><p3><sg>"
+],
+"атамның": [
+"ата<n><px1sg><gen>",
+"атасы<n><px1sg><gen>"
+],
+"атим": [],
+"атиң": [],
+"атиңыз": [],
+"аттың": [
+"ат<n><gen>",
+"ат<v><tv><ifi><p2><sg>",
+"атты<n><px2sg><nom>",
+"атты<n><px2sg><nom>+е<cop><aor><p3><pl>",
+"атты<n><px2sg><nom>+е<cop><aor><p3><sg>"
+],
+"аты-жоні": [],
+"аты-жөни": [],
+"аты-жөні": [],
+"аты-жөніңіз": [],
+"аты-жөніңізді": [],
+"атын": [
+"ат<n><px3sp><acc>"
+],
+"атыныз": [],
+"атың": [
+"ат<n><px2sg><nom>",
+"ат<n><px2sg><nom>+е<cop><aor><p3><pl>",
+"ат<n><px2sg><nom>+е<cop><aor><p3><sg>",
+"ат<v><tv><imp><p2><frm><sg>",
+"аты<n><px2sg><nom>",
+"аты<n><px2sg><nom>+е<cop><aor><p3><pl>",
+"аты<n><px2sg><nom>+е<cop><aor><p3><sg>"
+],
+"атқа": [
+"ат<n><dat>"
+],
+"аузыңызды": [
+"аузы<n><px2sg><frm><acc>",
+"ауыз<n><px2sg><frm><acc>"
+],
+"ауиз": [],
+"ауир": [],
+"аулайды": [
+"аула<v><tv><aor><p3><pl>",
+"аула<v><tv><aor><p3><sg>"
+],
+"аулаймыз": [
+"аула<v><tv><aor><p1><pl>"
+],
+"аулайміз": [],
+"аурухана": [
+"аурухана<n><attr>",
+"аурухана<n><nom>",
+"аурухана<n><nom>+е<cop><aor><p3><pl>",
+"аурухана<n><nom>+е<cop><aor><p3><sg>"
+],
+"ауруханада": [
+"аурухана<n><loc>",
+"аурухана<n><loc>+е<cop><aor><p3><pl>",
+"аурухана<n><loc>+е<cop><aor><p3><sg>"
+],
+"ауруханаде": [],
+"ауруханата": [],
+"ауыз": [
+"ауыз<n><attr>",
+"ауыз<n><nom>",
+"ауыз<n><nom>+е<cop><aor><p3><pl>",
+"ауыз<n><nom>+е<cop><aor><p3><sg>"
+],
+"ауылда": [
+"ауыл<n><loc>",
+"ауыл<n><loc>+е<cop><aor><p3><pl>",
+"ауыл<n><loc>+е<cop><aor><p3><sg>"
+],
+"ауылде": [],
+"ауылдын": [],
+"ауылдың": [
+"ауыл<n><gen>",
+"ауылды<adj><subst><px2sg><nom>",
+"ауылды<adj><subst><px2sg><nom>+е<cop><aor><p3><pl>",
+"ауылды<adj><subst><px2sg><nom>+е<cop><aor><p3><sg>"
+],
+"ауылдің": [],
+"ауылта": [],
+"ауылтың": [],
+"ауыр": [
+"ауыр<adj>",
+"ауыр<adj>+е<cop><aor><p3><pl>",
+"ауыр<adj>+е<cop><aor><p3><sg>",
+"ауыр<adv>",
+"ауыр<n><attr>",
+"ауыр<n><nom>",
+"ауыр<n><nom>+е<cop><aor><p3><pl>",
+"ауыр<n><nom>+е<cop><aor><p3><sg>",
+"ауыр<v><iv><imp><p2><sg>"
+],
+"ауыра": [
+"ауыр<v><iv><gna_impf>",
+"ауыр<v><iv><prc_impf>"
+],
+"ауырады": [
+"ауыр<v><iv><aor><p3><pl>",
+"ауыр<v><iv><aor><p3><sg>"
+],
+"ашпаңыз": [
+"аш<v><tv><neg><imp><p2><frm><sg>"
+],
+"ашыныз": [],
+"ашық": [
+"ашық<adj>",
+"ашық<adj>+е<cop><aor><p3><pl>",
+"ашық<adj>+е<cop><aor><p3><sg>",
+"ашық<adj><advl>",
+"ашық<adj><subst><nom>",
+"ашық<adj><subst><nom>+е<cop><aor><p3><pl>",
+"ашық<adj><subst><nom>+е<cop><aor><p3><sg>",
+"ашық<adv>",
+"ашық<n><attr>",
+"ашық<n><nom>",
+"ашық<n><nom>+е<cop><aor><p3><pl>",
+"ашық<n><nom>+е<cop><aor><p3><sg>",
+"ашық<v><iv><imp><p2><sg>"
+],
+"ашыңыз": [
+"аш<adj><subst><px2sg><frm><nom>",
+"аш<adj><subst><px2sg><frm><nom>+е<cop><aor><p3><pl>",
+"аш<adj><subst><px2sg><frm><nom>+е<cop><aor><p3><sg>",
+"аш<n><px2sg><frm><nom>",
+"аш<n><px2sg><frm><nom>+е<cop><aor><p3><pl>",
+"аш<n><px2sg><frm><nom>+е<cop><aor><p3><sg>",
+"аш<v><tv><imp><p2><frm><sg>"
+],
+"ашіңіз": [],
+"ащи": [],
+"ащы": [
+"ащы<adj>",
+"ащы<adj>+е<cop><aor><p3><pl>",
+"ащы<adj>+е<cop><aor><p3><sg>",
+"ащы<adj><subst><nom>",
+"ащы<adj><subst><nom>+е<cop><aor><p3><pl>",
+"ащы<adj><subst><nom>+е<cop><aor><p3><sg>",
+"ащы<adv>"
+],
+"аякталады": [],
+"аялдама": [
+"аялда<v><iv><neg><imp><p2><sg>",
+"аялдама<n><attr>",
+"аялдама<n><nom>",
+"аялдама<n><nom>+е<cop><aor><p3><pl>",
+"аялдама<n><nom>+е<cop><aor><p3><sg>"
+],
+"аялдамада": [
+"аялдама<n><loc>",
+"аялдама<n><loc>+е<cop><aor><p3><pl>",
+"аялдама<n><loc>+е<cop><aor><p3><sg>"
+],
+"аяғы": [
+"аяқ<n><px3sp><nom>",
+"аяқ<n><px3sp><nom>+е<cop><aor><p3><pl>",
+"аяқ<n><px3sp><nom>+е<cop><aor><p3><sg>"
+],
+"аяғыңыз": [
+"ая<v><tv><prc_vol><p2><frm><sg>",
+"аяқ<n><px2sg><frm><nom>",
+"аяқ<n><px2sg><frm><nom>+е<cop><aor><p3><pl>",
+"аяқ<n><px2sg><frm><nom>+е<cop><aor><p3><sg>"
+],
+"аяқ": [
+"аяқ<n><attr>",
+"аяқ<n><nom>",
+"аяқ<n><nom>+е<cop><aor><p3><pl>",
+"аяқ<n><nom>+е<cop><aor><p3><sg>"
+],
+"аяқталады": [
+"аяқта<v><tv><pass><aor><p3><pl>",
+"аяқта<v><tv><pass><aor><p3><sg>",
+"аяқтал<v><iv><aor><p3><pl>",
+"аяқтал<v><iv><aor><p3><sg>"
+],
+"аяқталеді": [],
+"аға": [
+"аға<n><attr>",
+"аға<n><nom>",
+"аға<n><nom>+е<cop><aor><p3><pl>",
+"аға<n><nom>+е<cop><aor><p3><sg>",
+"ақ<v><iv><gna_impf>",
+"ақ<v><iv><prc_impf>"
+],
+"ағам": [
+"аға<n><px1sg><nom>",
+"аға<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"аға<n><px1sg><nom>+е<cop><aor><p3><sg>",
+"ақ<v><iv><aor><p1><sg>"
+],
+"ағамның": [
+"аға<n><px1sg><gen>"
+],
+"ағаш": [
+"ағаш<adj>",
+"ағаш<adj>+е<cop><aor><p3><pl>",
+"ағаш<adj>+е<cop><aor><p3><sg>",
+"ағаш<n><attr>",
+"ағаш<n><nom>",
+"ағаш<n><nom>+е<cop><aor><p3><pl>",
+"ағаш<n><nom>+е<cop><aor><p3><sg>"
+],
+"ағаштың": [
+"ағаш<n><gen>",
+"ағашты<adj><subst><px2sg><nom>",
+"ағашты<adj><subst><px2sg><nom>+е<cop><aor><p3><pl>",
+"ағашты<adj><subst><px2sg><nom>+е<cop><aor><p3><sg>"
+],
+"ағаң": [
+"аға<n><px2sg><nom>",
+"аға<n><px2sg><nom>+е<cop><aor><p3><pl>",
+"аға<n><px2sg><nom>+е<cop><aor><p3><sg>"
+],
+"ағылшынша": [
+"Ағылшын<n><equ>",
+"Ағылшын<n><equ>+е<cop><aor><p3><pl>",
+"Ағылшын<n><equ>+е<cop><aor><p3><sg>",
+"ағылшын<adj><subst><equ>",
+"ағылшын<adj><subst><equ>+е<cop><aor><p3><pl>",
+"ағылшын<adj><subst><equ>+е<cop><aor><p3><sg>",
+"ағылшын<n><equ>",
+"ағылшын<n><equ>+е<cop><aor><p3><pl>",
+"ағылшын<n><equ>+е<cop><aor><p3><sg>",
+"ағылшынша<adv>",
+"ағылшынша<n><attr>",
+"ағылшынша<n><nom>",
+"ағылшынша<n><nom>+е<cop><aor><p3><pl>",
+"ағылшынша<n><nom>+е<cop><aor><p3><sg>"
+],
+"ақ": [
+"ақ<adj>",
+"ақ<adj>+е<cop><aor><p3><pl>",
+"ақ<adj>+е<cop><aor><p3><sg>",
+"ақ<adj><subst><nom>",
+"ақ<adj><subst><nom>+е<cop><aor><p3><pl>",
+"ақ<adj><subst><nom>+е<cop><aor><p3><sg>",
+"ақ<v><iv><imp><p2><sg>"
+],
+"ақпан": [
+"ақпан<n><attr>",
+"ақпан<n><nom>",
+"ақпан<n><nom>+е<cop><aor><p3><pl>",
+"ақпан<n><nom>+е<cop><aor><p3><sg>"
+],
+"ақпанда": [
+"ақпан<n><loc>",
+"ақпан<n><loc>+е<cop><aor><p3><pl>",
+"ақпан<n><loc>+е<cop><aor><p3><sg>"
+],
+"ақпанде": [],
+"ақпаннан": [
+"ақпан<n><abl>",
+"ақпан<n><abl>+е<cop><aor><p3><pl>",
+"ақпан<n><abl>+е<cop><aor><p3><sg>"
+],
+"ақпанта": [],
+"ақша": [
+"ақ<adj><subst><equ>",
+"ақ<adj><subst><equ>+е<cop><aor><p3><pl>",
+"ақ<adj><subst><equ>+е<cop><aor><p3><sg>",
+"ақша<n><attr>",
+"ақша<n><nom>",
+"ақша<n><nom>+е<cop><aor><p3><pl>",
+"ақша<n><nom>+е<cop><aor><p3><sg>"
+],
+"ақшамен": [
+"ақша<n><ins>"
+],
+"ақшыл": [
+"ақшыл<adj>",
+"ақшыл<adj>+е<cop><aor><p3><pl>",
+"ақшыл<adj>+е<cop><aor><p3><sg>",
+"ақшыл<adj><subst><nom>",
+"ақшыл<adj><subst><nom>+е<cop><aor><p3><pl>",
+"ақшыл<adj><subst><nom>+е<cop><aor><p3><sg>"
+],
+"ақылды": [
+"ақыл<n>+лы<post>",
+"ақыл<n><acc>",
+"ақылды<adj>",
+"ақылды<adj>+е<cop><aor><p3><pl>",
+"ақылды<adj>+е<cop><aor><p3><sg>",
+"ақылды<adj><advl>",
+"ақылды<adj><subst><nom>",
+"ақылды<adj><subst><nom>+е<cop><aor><p3><pl>",
+"ақылды<adj><subst><nom>+е<cop><aor><p3><sg>",
+"ақылды<adv>",
+"ақылды<n><attr>",
+"ақылды<n><nom>",
+"ақылды<n><nom>+е<cop><aor><p3><pl>",
+"ақылды<n><nom>+е<cop><aor><p3><sg>"
+],
+"ақылдысыз": [
+"ақылды<adj>+е<cop><aor><p2><frm><sg>",
+"ақылды<adj><subst>+сыз<post>",
+"ақылды<adj><subst><nom>+е<cop><aor><p2><frm><sg>",
+"ақылды<n>+сыз<post>",
+"ақылды<n><nom>+е<cop><aor><p2><frm><sg>"
+],
+"ақырын": [
+"ақыр<n><px3sp><acc>",
+"ақырын<adj>",
+"ақырын<adj>+е<cop><aor><p3><pl>",
+"ақырын<adj>+е<cop><aor><p3><sg>",
+"ақырын<adj><advl>",
+"ақырын<adj><subst><nom>",
+"ақырын<adj><subst><nom>+е<cop><aor><p3><pl>",
+"ақырын<adj><subst><nom>+е<cop><aor><p3><sg>",
+"ақырын<adv>"
+],
+"аұрухана": [],
+"аұыз": [],
+"аұыр": [],
+"ба": [
+"ма<qst>"
+],
+"базар": [
+"базар<n><attr>",
+"базар<n><nom>",
+"базар<n><nom>+е<cop><aor><p3><pl>",
+"базар<n><nom>+е<cop><aor><p3><sg>"
+],
+"базарда": [
+"базар<n><loc>",
+"базар<n><loc>+е<cop><aor><p3><pl>",
+"базар<n><loc>+е<cop><aor><p3><sg>"
+],
+"базарде": [],
+"базарта": [],
+"базарға": [
+"базар<n><dat>"
+],
+"бакытты": [],
+"бал": [
+"бал<n><attr>",
+"бал<n><nom>",
+"бал<n><nom>+е<cop><aor><p3><pl>",
+"бал<n><nom>+е<cop><aor><p3><sg>"
+],
+"бала": [
+"бала<n><attr>",
+"бала<n><nom>",
+"бала<n><nom>+е<cop><aor><p3><pl>",
+"бала<n><nom>+е<cop><aor><p3><sg>",
+"бала<v><iv><imp><p2><sg>"
+],
+"балага": [],
+"балаге": [],
+"баладар": [],
+"балалар": [
+"бала<n><pl><nom>",
+"бала<n><pl><nom>+е<cop><aor><p3><pl>",
+"бала<n><pl><nom>+е<cop><aor><p3><sg>",
+"балалар<n><attr>",
+"балалар<n><nom>",
+"балалар<n><nom>+е<cop><aor><p3><pl>",
+"балалар<n><nom>+е<cop><aor><p3><sg>"
+],
+"балалер": [],
+"балам": [
+"бала<n><px1sg><nom>",
+"бала<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"бала<n><px1sg><nom>+е<cop><aor><p3><sg>"
+],
+"баланың": [
+"бала<n><gen>"
+],
+"балаға": [
+"бала<n><dat>"
+],
+"балақа": [],
+"балаңыз": [
+"бала<n><px2sg><frm><nom>",
+"бала<n><px2sg><frm><nom>+е<cop><aor><p3><pl>",
+"бала<n><px2sg><frm><nom>+е<cop><aor><p3><sg>",
+"бала<v><iv><imp><p2><frm><sg>"
+],
+"балкон": [
+"балкон<n><attr>",
+"балкон<n><nom>",
+"балкон<n><nom>+е<cop><aor><p3><pl>",
+"балкон<n><nom>+е<cop><aor><p3><sg>"
+],
+"балконнан": [
+"балкон<n><abl>",
+"балкон<n><abl>+е<cop><aor><p3><pl>",
+"балкон<n><abl>+е<cop><aor><p3><sg>"
+],
+"балконға": [
+"балкон<n><dat>"
+],
+"балкөн": [],
+"балык": [],
+"балық": [
+"балық<n><attr>",
+"балық<n><nom>",
+"балық<n><nom>+е<cop><aor><p3><pl>",
+"балық<n><nom>+е<cop><aor><p3><sg>"
+],
+"банк": [
+"банк<n><attr>",
+"банк<n><nom>",
+"банк<n><nom>+е<cop><aor><p3><pl>",
+"банк<n><nom>+е<cop><aor><p3><sg>"
+],
+"банкке": [
+"банк<n><dat>"
+],
+"бар": [
+"бар<adj>",
+"бар<adj>+е<cop><aor><p3><pl>",
+"бар<adj>+е<cop><aor><p3><sg>",
+"бар<adj><subst><nom>",
+"бар<adj><subst><nom>+е<cop><aor><p3><pl>",
+"бар<adj><subst><nom>+е<cop><aor><p3><sg>",
+"бар<det><qnt>",
+"бар<n><attr>",
+"бар<n><nom>",
+"бар<n><nom>+е<cop><aor><p3><pl>",
+"бар<n><nom>+е<cop><aor><p3><sg>",
+"бар<v><iv><imp><p2><sg>"
+],
+"бара": [
+"бар<v><iv><gna_impf>",
+"бар<v><iv><prc_impf>"
+],
+"барамыз": [
+"бар<v><iv><aor><p1><pl>"
+],
+"барамын": [
+"бар<v><iv><aor><p1><sg>"
+],
+"барасың": [
+"бар<v><iv><aor><p2><sg>"
+],
+"барасыңдар": [
+"бар<v><iv><aor><p2><pl>"
+],
+"баргың": [],
+"баргің": [],
+"бардым": [
+"бар<v><iv><ifi><p1><sg>"
+],
+"бардық": [
+"бар<v><iv><ifi><p1><pl>"
+],
+"бардыңыз": [
+"бар<v><iv><ifi><p2><frm><sg>"
+],
+"бареміз": [],
+"баремін": [],
+"барлык": [],
+"барлық": [
+"барлық<adj>",
+"барлық<adj>+е<cop><aor><p3><pl>",
+"барлық<adj>+е<cop><aor><p3><sg>",
+"барлық<adj><advl>",
+"барлық<adj><subst><nom>",
+"барлық<adj><subst><nom>+е<cop><aor><p3><pl>",
+"барлық<adj><subst><nom>+е<cop><aor><p3><sg>",
+"барлық<adv>",
+"барлық<det><qnt>",
+"барлық<prn><qnt><nom>",
+"барлық<v><iv><imp><p2><sg>"
+],
+"бармадым": [
+"бар<v><iv><neg><ifi><p1><sg>"
+],
+"барыңыз": [
+"бар<adj><subst><px2sg><frm><nom>",
+"бар<adj><subst><px2sg><frm><nom>+е<cop><aor><p3><pl>",
+"бар<adj><subst><px2sg><frm><nom>+е<cop><aor><p3><sg>",
+"бар<n><px2sg><frm><nom>",
+"бар<n><px2sg><frm><nom>+е<cop><aor><p3><pl>",
+"бар<n><px2sg><frm><nom>+е<cop><aor><p3><sg>",
+"бар<v><iv><imp><p2><frm><sg>",
+"бары<n><px2sg><frm><nom>",
+"бары<n><px2sg><frm><nom>+е<cop><aor><p3><pl>",
+"бары<n><px2sg><frm><nom>+е<cop><aor><p3><sg>"
+],
+"барі": [],
+"барғым": [
+"бар<v><iv><prc_vol><p1><sg>"
+],
+"барғын": [],
+"барғың": [
+"бар<v><iv><prc_vol><p2><sg>"
+],
+"барқың": [],
+"бас": [
+"бас<adj>",
+"бас<adj>+е<cop><aor><p3><pl>",
+"бас<adj>+е<cop><aor><p3><sg>",
+"бас<adj><subst><nom>",
+"бас<adj><subst><nom>+е<cop><aor><p3><pl>",
+"бас<adj><subst><nom>+е<cop><aor><p3><sg>",
+"бас<n><attr>",
+"бас<n><nom>",
+"бас<n><nom>+е<cop><aor><p3><pl>",
+"бас<n><nom>+е<cop><aor><p3><sg>",
+"бас<v><iv><imp><p2><sg>",
+"бас<v><tv><imp><p2><sg>"
+],
+"баска": [],
+"басталады": [
+"баста<v><tv><pass><aor><p3><pl>",
+"баста<v><tv><pass><aor><p3><sg>",
+"бастал<v><iv><aor><p3><pl>",
+"бастал<v><iv><aor><p3><sg>",
+"бастал<v><tv><aor><p3><pl>",
+"бастал<v><tv><aor><p3><sg>"
+],
+"басталеді": [],
+"бастап": [
+"баста<v><tv><gna_perf>",
+"баста<v><tv><prc_perf>",
+"баста<vaux><gna_perf>",
+"баста<vaux><prc_perf>"
+],
+"бастык": [],
+"бастық": [
+"бас<v><iv><ifi><p1><pl>",
+"бас<v><tv><ifi><p1><pl>",
+"бастық<n><attr>",
+"бастық<n><nom>",
+"бастық<n><nom>+е<cop><aor><p3><pl>",
+"бастық<n><nom>+е<cop><aor><p3><sg>"
+],
+"бастықты": [
+"бастық<n>+лы<post>",
+"бастық<n><acc>"
+],
+"басым": [
+"бас<adj><subst><px1sg><nom>",
+"бас<adj><subst><px1sg><nom>+е<cop><aor><p3><pl>",
+"бас<adj><subst><px1sg><nom>+е<cop><aor><p3><sg>",
+"бас<n><px1sg><nom>",
+"бас<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"бас<n><px1sg><nom>+е<cop><aor><p3><sg>",
+"басым<adj>",
+"басым<adj>+е<cop><aor><p3><pl>",
+"басым<adj>+е<cop><aor><p3><sg>"
+],
+"басыма": [
+"бас<adj><subst><px1sg><dat>",
+"бас<n><px1sg><dat>"
+],
+"басқа": [
+"бас<adj><subst><dat>",
+"бас<n><dat>",
+"басқа<adj>",
+"басқа<adj>+е<cop><aor><p3><pl>",
+"басқа<adj>+е<cop><aor><p3><sg>",
+"басқа<adj><advl>",
+"басқа<adj><subst><nom>",
+"басқа<adj><subst><nom>+е<cop><aor><p3><pl>",
+"басқа<adj><subst><nom>+е<cop><aor><p3><sg>",
+"басқа<adv>",
+"басқа<det><ind>",
+"басқа<post>",
+"басқа<prn><ind><nom>",
+"басқа<prn><ind><nom>+е<cop><aor><p3><pl>",
+"басқа<prn><ind><nom>+е<cop><aor><p3><sg>"
+],
+"батыс": [
+"бат<v><iv><coop><imp><p2><sg>",
+"батыс<adj>",
+"батыс<adj>+е<cop><aor><p3><pl>",
+"батыс<adj>+е<cop><aor><p3><sg>",
+"батыс<adj><subst><nom>",
+"батыс<adj><subst><nom>+е<cop><aor><p3><pl>",
+"батыс<adj><subst><nom>+е<cop><aor><p3><sg>",
+"батыс<n><attr>",
+"батыс<n><nom>",
+"батыс<n><nom>+е<cop><aor><p3><pl>",
+"батыс<n><nom>+е<cop><aor><p3><sg>"
+],
+"батыста": [
+"батыс<adj><subst><loc>",
+"батыс<adj><subst><loc>+е<cop><aor><p3><pl>",
+"батыс<adj><subst><loc>+е<cop><aor><p3><sg>",
+"батыс<n><loc>",
+"батыс<n><loc>+е<cop><aor><p3><pl>",
+"батыс<n><loc>+е<cop><aor><p3><sg>"
+],
+"батысында": [
+"батыс<adj><subst><px3sp><loc>",
+"батыс<adj><subst><px3sp><loc>+е<cop><aor><p3><pl>",
+"батыс<adj><subst><px3sp><loc>+е<cop><aor><p3><sg>",
+"батыс<n><px3sp><loc>",
+"батыс<n><px3sp><loc>+е<cop><aor><p3><pl>",
+"батыс<n><px3sp><loc>+е<cop><aor><p3><sg>"
+],
+"бауырсак": [],
+"бауырсақ": [
+"бауырсақ<n><attr>",
+"бауырсақ<n><nom>",
+"бауырсақ<n><nom>+е<cop><aor><p3><pl>",
+"бауырсақ<n><nom>+е<cop><aor><p3><sg>"
+],
+"баян-өлгий": [],
+"баян-өлгийде": [],
+"баян-өлгийдемін": [],
+"баян-өлгийдің": [],
+"бақытты": [
+"бақыт<n>+лы<post>",
+"бақыт<n><acc>",
+"бақытты<adj>",
+"бақытты<adj>+е<cop><aor><p3><pl>",
+"бақытты<adj>+е<cop><aor><p3><sg>",
+"бақытты<adj><advl>",
+"бақытты<adj><subst><nom>",
+"бақытты<adj><subst><nom>+е<cop><aor><p3><pl>",
+"бақытты<adj><subst><nom>+е<cop><aor><p3><sg>",
+"бақытты<n><attr>",
+"бақытты<n><nom>",
+"бақытты<n><nom>+е<cop><aor><p3><pl>",
+"бақытты<n><nom>+е<cop><aor><p3><sg>"
+],
+"бақыттымын": [
+"бақытты<adj>+е<cop><aor><p1><sg>",
+"бақытты<adj><subst><nom>+е<cop><aor><p1><sg>",
+"бақытты<n><nom>+е<cop><aor><p1><sg>"
+],
+"бе": [
+"ма<qst>"
+],
+"бейсенби": [],
+"бейсенбі": [
+"бейсенбі<n><attr>",
+"бейсенбі<n><nom>",
+"бейсенбі<n><nom>+е<cop><aor><p3><pl>",
+"бейсенбі<n><nom>+е<cop><aor><p3><sg>"
+],
+"бейсенбіде": [
+"бейсенбі<n><loc>",
+"бейсенбі<n><loc>+е<cop><aor><p3><pl>",
+"бейсенбі<n><loc>+е<cop><aor><p3><sg>"
+],
+"берады": [],
+"бердім": [
+"бер<v><iv><ifi><p1><sg>",
+"бер<v><tv><ifi><p1><sg>",
+"бер<vaux><ifi><p1><sg>"
+],
+"береди": [],
+"береді": [
+"бер<v><iv><aor><p3><pl>",
+"бер<v><iv><aor><p3><sg>",
+"бер<v><tv><aor><p3><pl>",
+"бер<v><tv><aor><p3><sg>",
+"бер<vaux><aor><p3><pl>",
+"бер<vaux><aor><p3><sg>"
+],
+"беремін": [
+"бер<v><iv><aor><p1><sg>",
+"бер<v><tv><aor><p1><sg>",
+"бер<vaux><aor><p1><sg>"
+],
+"бересіз": [
+"бер<v><iv><aor><p2><frm><sg>",
+"бер<v><tv><aor><p2><frm><sg>",
+"бер<vaux><aor><p2><frm><sg>"
+],
+"бересің": [
+"бер<v><iv><aor><p2><sg>",
+"бер<v><tv><aor><p2><sg>",
+"бер<vaux><aor><p2><sg>"
+],
+"бериңізші": [],
+"берші": [
+"бер<v><iv><imp><p2><sg>+шы<emph>",
+"бер<v><tv><imp><p2><sg>+шы<emph>",
+"бер<vaux><imp><p2><sg>+шы<emph>"
+],
+"берыңызшы": [],
+"берінізші": [],
+"беріңізші": [
+"бер<v><iv><imp><p2><frm><sg>+шы<emph>",
+"бер<v><tv><imp><p2><frm><sg>+шы<emph>",
+"бер<vaux><imp><p2><frm><sg>+шы<emph>",
+"бері<n><px2sg><frm><nom>+е<cop><aor><p3><pl>+шы<emph>",
+"бері<n><px2sg><frm><nom>+е<cop><aor><p3><sg>+шы<emph>",
+"бері<n><px2sg><frm><nom>+шы<emph>"
+],
+"бес": [
+"бес<num>",
+"бес<num><subst><nom>",
+"бес<num><subst><nom>+е<cop><aor><p3><pl>",
+"бес<num><subst><nom>+е<cop><aor><p3><sg>"
+],
+"беске": [
+"бес<num><subst><dat>"
+],
+"бесте": [
+"бес<num><subst><loc>",
+"бес<num><subst><loc>+е<cop><aor><p3><pl>",
+"бес<num><subst><loc>+е<cop><aor><p3><sg>"
+],
+"бесінші": [
+"бес<num><ord>",
+"бес<num><ord><subst><nom>",
+"бес<num><ord><subst><nom>+е<cop><aor><p3><pl>",
+"бес<num><ord><subst><nom>+е<cop><aor><p3><sg>",
+"бес<num><subst><px3sp><nom>+е<cop><aor><p3><pl>+шы<emph>",
+"бес<num><subst><px3sp><nom>+е<cop><aor><p3><sg>+шы<emph>",
+"бес<num><subst><px3sp><nom>+шы<emph>"
+],
+"бетте": [
+"бет<n><loc>",
+"бет<n><loc>+е<cop><aor><p3><pl>",
+"бет<n><loc>+е<cop><aor><p3><sg>",
+"бетте<v><iv><imp><p2><sg>"
+],
+"бетті": [
+"бет<n>+лы<post>",
+"бет<n><acc>",
+"бет<v><iv><ifi><p3><pl>",
+"бет<v><iv><ifi><p3><sg>"
+],
+"биз": [],
+"бизге": [],
+"биздің": [],
+"билей": [
+"биле<v><iv><gna_impf>",
+"биле<v><iv><prc_impf>",
+"биле<v><tv><gna_impf>",
+"биле<v><tv><prc_impf>"
+],
+"билемін": [],
+"билеп": [
+"биле<v><iv><gna_perf>",
+"биле<v><iv><prc_perf>",
+"биле<v><tv><gna_perf>",
+"биле<v><tv><prc_perf>"
+],
+"билет": [
+"билет<adj>",
+"билет<adj>+е<cop><aor><p3><pl>",
+"билет<adj>+е<cop><aor><p3><sg>",
+"билет<adj><advl>",
+"билет<adj><subst><nom>",
+"билет<adj><subst><nom>+е<cop><aor><p3><pl>",
+"билет<adj><subst><nom>+е<cop><aor><p3><sg>",
+"билет<n><attr>",
+"билет<n><nom>",
+"билет<n><nom>+е<cop><aor><p3><pl>",
+"билет<n><nom>+е<cop><aor><p3><sg>"
+],
+"билети": [],
+"билеті": [
+"билет<adj><subst><px3sp><nom>",
+"билет<adj><subst><px3sp><nom>+е<cop><aor><p3><pl>",
+"билет<adj><subst><px3sp><nom>+е<cop><aor><p3><sg>",
+"билет<n><px3sp><nom>",
+"билет<n><px3sp><nom>+е<cop><aor><p3><pl>",
+"билет<n><px3sp><nom>+е<cop><aor><p3><sg>"
+],
+"билетін": [
+"билет<adj><subst><px3sp><acc>",
+"билет<n><px3sp><acc>"
+],
+"билэй": [],
+"билэт": [],
+"бир": [],
+"бирақ": [],
+"бирге": [],
+"биреуі": [],
+"бирінші": [],
+"бойи": [],
+"бойы": [
+"бой<n><px3sp><nom>",
+"бой<n><px3sp><nom>+е<cop><aor><p3><pl>",
+"бой<n><px3sp><nom>+е<cop><aor><p3><sg>",
+"бойы<n><attr>",
+"бойы<n><nom>",
+"бойы<n><nom>+е<cop><aor><p3><pl>",
+"бойы<n><nom>+е<cop><aor><p3><sg>",
+"бойы<post>"
+],
+"бойым": [
+"бой<n><px1sg><nom>",
+"бой<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"бой<n><px1sg><nom>+е<cop><aor><p3><sg>",
+"бойы<n><px1sg><nom>",
+"бойы<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"бойы<n><px1sg><nom>+е<cop><aor><p3><sg>"
+],
+"бойың": [
+"бой<n><px2sg><nom>",
+"бой<n><px2sg><nom>+е<cop><aor><p3><pl>",
+"бой<n><px2sg><nom>+е<cop><aor><p3><sg>",
+"бойы<n><px2sg><nom>",
+"бойы<n><px2sg><nom>+е<cop><aor><p3><pl>",
+"бойы<n><px2sg><nom>+е<cop><aor><p3><sg>"
+],
+"болады": [
+"бол<v><iv><aor><p3><pl>",
+"бол<v><iv><aor><p3><sg>",
+"бол<vaux><aor><p3><pl>",
+"бол<vaux><aor><p3><sg>"
+],
+"боласың": [
+"бол<v><iv><aor><p2><sg>",
+"бол<vaux><aor><p2><sg>"
+],
+"болды": [
+"бол<v><iv><ifi><p3><pl>",
+"бол<v><iv><ifi><p3><sg>",
+"бол<vaux><ifi><p3><pl>",
+"бол<vaux><ifi><p3><sg>"
+],
+"болдық": [
+"бол<v><iv><ifi><p1><pl>",
+"бол<vaux><ifi><p1><pl>"
+],
+"болиңыз": [],
+"болме": [],
+"болмеде": [],
+"болсин": [],
+"болыныз": [],
+"бос": [
+"бос<adj>",
+"бос<adj>+е<cop><aor><p3><pl>",
+"бос<adj>+е<cop><aor><p3><sg>",
+"бос<adj><advl>",
+"бос<adj><subst><nom>",
+"бос<adj><subst><nom>+е<cop><aor><p3><pl>",
+"бос<adj><subst><nom>+е<cop><aor><p3><sg>",
+"бос<n><attr>",
+"бос<n><nom>",
+"бос<n><nom>+е<cop><aor><p3><pl>",
+"бос<n><nom>+е<cop><aor><p3><sg>",
+"бос<v><iv><imp><p2><sg>"
+],
+"бугін": [],
+"бул": [],
+"булт": [],
+"буркіт": [],
+"бурын": [],
+"бэс": [],
+"біз": [
+"біз<prn><pers><p1><pl><nom>",
+"біз<prn><pers><p1><pl><nom>+е<cop><aor><p3><pl>",
+"біз<prn><pers><p1><pl><nom>+е<cop><aor><p3><sg>"
+],
+"бізге": [
+"біз<prn><pers><p1><pl><dat>"
+],
+"бізде": [
+"біз<prn><pers><p1><pl><loc>",
+"біз<prn><pers><p1><pl><loc>+е<cop><aor><p3><pl>",
+"біз<prn><pers><p1><pl><loc>+е<cop><aor><p3><sg>"
+],
+"біздың": [],
+"бізді": [
+"біз<prn><pers><p1><pl><acc>"
+],
+"біздін": [],
+"біздің": [
+"біз<prn><pers><p1><pl><gen>"
+],
+"бізке": [],
+"бізтің": [],
+"бізға": [],
+"біламын": [],
+"біледі": [
+"біл<v><tv><aor><p3><pl>",
+"біл<v><tv><aor><p3><sg>"
+],
+"білемін": [
+"біл<v><tv><aor><p1><sg>"
+],
+"білесіз": [
+"біл<v><tv><aor><p2><frm><sg>"
+],
+"білесің": [
+"біл<v><tv><aor><p2><sg>"
+],
+"білмеймін": [
+"біл<v><tv><neg><aor><p1><sg>"
+],
+"бір": [
+"бір<det><ind>",
+"бір<num>",
+"бір<num><subst><nom>",
+"бір<num><subst><nom>+е<cop><aor><p3><pl>",
+"бір<num><subst><nom>+е<cop><aor><p3><sg>"
+],
+"бірак": [],
+"бірақ": [
+"бірақ<cnjcoo>"
+],
+"бірге": [
+"бір<num><subst><dat>",
+"бірге<adv>"
+],
+"бірде": [
+"бір<num><subst><loc>",
+"бір<num><subst><loc>+е<cop><aor><p3><pl>",
+"бір<num><subst><loc>+е<cop><aor><p3><sg>",
+"бірде<adv>"
+],
+"біреуі": [
+"біреу<num><coll><subst><px3sp><nom>",
+"біреу<num><coll><subst><px3sp><nom>+е<cop><aor><p3><pl>",
+"біреу<num><coll><subst><px3sp><nom>+е<cop><aor><p3><sg>",
+"біреу<prn><qnt><px3sp><nom>"
+],
+"біреуін": [
+"біреу<num><coll><subst><px3sp><acc>",
+"біреу<prn><qnt><px3sp><acc>"
+],
+"бірінші": [
+"бір<num><ord>",
+"бір<num><ord><subst><nom>",
+"бір<num><ord><subst><nom>+е<cop><aor><p3><pl>",
+"бір<num><ord><subst><nom>+е<cop><aor><p3><sg>",
+"бір<num><subst><px3sp><nom>+е<cop><aor><p3><pl>+шы<emph>",
+"бір<num><subst><px3sp><nom>+е<cop><aor><p3><sg>+шы<emph>",
+"бір<num><subst><px3sp><nom>+шы<emph>",
+"бірінші<adj>",
+"бірінші<adj>+е<cop><aor><p3><pl>",
+"бірінші<adj>+е<cop><aor><p3><sg>",
+"бірінші<adj><advl>",
+"бірінші<adj><subst><nom>",
+"бірінші<adj><subst><nom>+е<cop><aor><p3><pl>",
+"бірінші<adj><subst><nom>+е<cop><aor><p3><sg>"
+],
+"бітіремін": [
+"бітір<v><tv><aor><p1><sg>",
+"бітір<vaux><aor><p1><sg>"
+],
+"бітіресің": [
+"бітір<v><tv><aor><p2><sg>",
+"бітір<vaux><aor><p2><sg>"
+],
+"бүгин": [],
+"бүгін": [
+"бүгін<adv>",
+"бүгін<n><attr>",
+"бүгін<n><nom>",
+"бүгін<n><nom>+е<cop><aor><p3><pl>",
+"бүгін<n><nom>+е<cop><aor><p3><sg>"
+],
+"бүркит": [],
+"бүркіт": [
+"бүркіт<n><attr>",
+"бүркіт<n><nom>",
+"бүркіт<n><nom>+е<cop><aor><p3><pl>",
+"бүркіт<n><nom>+е<cop><aor><p3><sg>"
+],
+"бүркітті": [
+"бүркіт<n>+лы<post>",
+"бүркіт<n><acc>"
+],
+"бүркітші": [
+"бүркіт<n><nom>+е<cop><aor><p3><pl>+шы<emph>",
+"бүркіт<n><nom>+е<cop><aor><p3><sg>+шы<emph>",
+"бүркіт<n><nom>+шы<emph>"
+],
+"бүркітшіні": [],
+"бұл": [
+"бұл<det><dem>",
+"бұл<prn><dem><nom>",
+"бұл<prn><dem><nom>+е<cop><aor><p3><pl>",
+"бұл<prn><dem><nom>+е<cop><aor><p3><sg>"
+],
+"бұлт": [
+"бұлт<n><attr>",
+"бұлт<n><nom>",
+"бұлт<n><nom>+е<cop><aor><p3><pl>",
+"бұлт<n><nom>+е<cop><aor><p3><sg>"
+],
+"бұлттар": [
+"бұлт<n><pl><nom>",
+"бұлт<n><pl><nom>+е<cop><aor><p3><pl>",
+"бұлт<n><pl><nom>+е<cop><aor><p3><sg>"
+],
+"бұлтты": [
+"бұлт<n>+лы<post>",
+"бұлт<n><acc>",
+"бұлтты<adj>",
+"бұлтты<adj>+е<cop><aor><p3><pl>",
+"бұлтты<adj>+е<cop><aor><p3><sg>",
+"бұлтты<adj><advl>",
+"бұлтты<adj><subst><nom>",
+"бұлтты<adj><subst><nom>+е<cop><aor><p3><pl>",
+"бұлтты<adj><subst><nom>+е<cop><aor><p3><sg>"
+],
+"бұлттың": [
+"бұлт<n><gen>",
+"бұлтты<adj><subst><px2sg><nom>",
+"бұлтты<adj><subst><px2sg><nom>+е<cop><aor><p3><pl>",
+"бұлтты<adj><subst><px2sg><nom>+е<cop><aor><p3><sg>"
+],
+"бұрын": [
+"бұрын<adv>",
+"бұрын<post>"
+],
+"бәзар": [],
+"бәл": [],
+"бәла": [],
+"бәлкон": [],
+"бәнк": [],
+"бәр": [],
+"бәри": [],
+"бәрі": [
+"бәрі<prn><qnt><px3sp><nom>"
+],
+"бәс": [],
+"бөйы": [],
+"бөлме": [
+"бөл<v><tv><neg><imp><p2><sg>",
+"бөлме<n><attr>",
+"бөлме<n><nom>",
+"бөлме<n><nom>+е<cop><aor><p3><pl>",
+"бөлме<n><nom>+е<cop><aor><p3><sg>"
+],
+"бөлмеда": [],
+"бөлмеде": [
+"бөлме<n><loc>",
+"бөлме<n><loc>+е<cop><aor><p3><pl>",
+"бөлме<n><loc>+е<cop><aor><p3><sg>"
+],
+"бөлмеден": [
+"бөлме<n><abl>",
+"бөлме<n><abl>+е<cop><aor><p3><pl>",
+"бөлме<n><abl>+е<cop><aor><p3><sg>"
+],
+"бөлмелер": [
+"бөлме<n><pl><nom>",
+"бөлме<n><pl><nom>+е<cop><aor><p3><pl>",
+"бөлме<n><pl><nom>+е<cop><aor><p3><sg>"
+],
+"бөлмесін": [
+"бөл<v><tv><neg><ger_fut><px3sp><acc>",
+"бөл<v><tv><neg><gpr_fut><subst><px3sp><acc>",
+"бөл<v><tv><neg><opt><p3><pl>",
+"бөл<v><tv><neg><opt><p3><sg>",
+"бөлме<n><px3sp><acc>"
+],
+"бөлмете": [],
+"бөлмеңді": [
+"бөлме<n><px2sg><acc>"
+],
+"бөлсын": [],
+"бөлыңыз": [],
+"бөс": [],
+"велосипедим": [],
+"велосипедке": [
+"велосипед<n><dat>"
+],
+"велосипедпен": [
+"велосипед<n><ins>"
+],
+"велосипедым": [],
+"велосипедім": [
+"велосипед<n><px1sg><nom>",
+"велосипед<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"велосипед<n><px1sg><nom>+е<cop><aor><p3><sg>"
+],
+"виза": [
+"виза<n><attr>",
+"виза<n><nom>",
+"виза<n><nom>+е<cop><aor><p3><pl>",
+"виза<n><nom>+е<cop><aor><p3><sg>"
+],
+"визам": [
+"виза<n><px1sg><nom>",
+"виза<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"виза<n><px1sg><nom>+е<cop><aor><p3><sg>"
+],
+"визаға": [
+"виза<n><dat>"
+],
+"визә": [],
+"визәм": [],
+"вокзал": [
+"вокзал<n><attr>",
+"вокзал<n><nom>",
+"вокзал<n><nom>+е<cop><aor><p3><pl>",
+"вокзал<n><nom>+е<cop><aor><p3><sg>"
+],
+"вокзалга": [],
+"вокзалге": [],
+"вокзалда": [
+"вокзал<n><loc>",
+"вокзал<n><loc>+е<cop><aor><p3><pl>",
+"вокзал<n><loc>+е<cop><aor><p3><sg>"
+],
+"вокзалдын": [],
+"вокзалдың": [
+"вокзал<n><gen>"
+],
+"вокзалдің": [],
+"вокзалтың": [],
+"вокзалға": [
+"вокзал<n><dat>"
+],
+"вокзалқа": [],
+"вокзәл": [],
+"вөкзал": [],
+"газет": [
+"газет<n><attr>",
+"газет<n><nom>",
+"газет<n><nom>+е<cop><aor><p3><pl>",
+"газет<n><nom>+е<cop><aor><p3><sg>"
+],
+"газетте": [
+"газет<n><loc>",
+"газет<n><loc>+е<cop><aor><p3><pl>",
+"газет<n><loc>+е<cop><aor><p3><sg>"
+],
+"газэт": [],
+"градус": [
+"градус<n><attr>",
+"градус<n><nom>",
+"градус<n><nom>+е<cop><aor><p3><pl>",
+"градус<n><nom>+е<cop><aor><p3><sg>"
+],
+"градұс": [],
+"грәдус": [],
+"гул": [],
+"гулдер": [],
+"гүл": [
+"гүл<n><attr>",
+"гүл<n><nom>",
+"гүл<n><nom>+е<cop><aor><p3><pl>",
+"гүл<n><nom>+е<cop><aor><p3><sg>"
+],
+"гүлдар": [],
+"гүлдер": [
+"гүл<n><pl><nom>",
+"гүл<n><pl><nom>+е<cop><aor><p3><pl>",
+"гүл<n><pl><nom>+е<cop><aor><p3><sg>",
+"гүлде<v><iv><fut><p3><pl>",
+"гүлде<v><iv><fut><p3><sg>",
+"гүлде<v><iv><gpr_fut>",
+"гүлде<v><iv><gpr_fut><subst><nom>"
+],
+"гүлтер": [],
+"гәзет": [],
+"да": [
+"да<cnjcoo>",
+"да<postadv>"
+],
+"дайин": [],
+"дайын": [
+"дайын<adj>",
+"дайын<adj>+е<cop><aor><p3><pl>",
+"дайын<adj>+е<cop><aor><p3><sg>",
+"дайын<adj><subst><nom>",
+"дайын<adj><subst><nom>+е<cop><aor><p3><pl>",
+"дайын<adj><subst><nom>+е<cop><aor><p3><sg>"
+],
+"дайындайды": [
+"дайын<adj><subst><sim><acc>",
+"дайында<v><tv><aor><p3><pl>",
+"дайында<v><tv><aor><p3><sg>"
+],
+"дайындап": [
+"дайында<v><tv><gna_perf>",
+"дайында<v><tv><prc_perf>"
+],
+"дала": [
+"дала<n><attr>",
+"дала<n><nom>",
+"дала<n><nom>+е<cop><aor><p3><pl>",
+"дала<n><nom>+е<cop><aor><p3><sg>"
+],
+"далада": [
+"дала<n><loc>",
+"дала<n><loc>+е<cop><aor><p3><pl>",
+"дала<n><loc>+е<cop><aor><p3><sg>"
+],
+"даладе": [],
+"далата": [],
+"дамді": [],
+"дана": [
+"дана<adj>",
+"дана<adj>+е<cop><aor><p3><pl>",
+"дана<adj>+е<cop><aor><p3><sg>",
+"дана<adj><advl>",
+"дана<adj><subst><nom>",
+"дана<adj><subst><nom>+е<cop><aor><p3><pl>",
+"дана<adj><subst><nom>+е<cop><aor><p3><sg>",
+"дана<n><attr>",
+"дана<n><nom>",
+"дана<n><nom>+е<cop><aor><p3><pl>",
+"дана<n><nom>+е<cop><aor><p3><sg>"
+],
+"даптер": [],
+"дарі": [],
+"дарігер": [],
+"дарігермін": [],
+"даріхана": [],
+"дастарканда": [],
+"дастарқанда": [
+"дастарқан<n><loc>",
+"дастарқан<n><loc>+е<cop><aor><p3><pl>",
+"дастарқан<n><loc>+е<cop><aor><p3><sg>"
+],
+"дастарқанде": [],
+"дастарқанта": [],
+"дастүр": [],
+"дастүрі": [],
+"де": [
+"да<cnjcoo>",
+"да<postadv>",
+"де<v><tv><imp><p2><sg>"
+],
+"дейин": [],
+"дейін": [
+"де<v><tv><opt><p1><sg>",
+"дейін<adv>",
+"дейін<post>"
+],
+"демаламыз": [
+"демал<v><iv><aor><p1><pl>"
+],
+"демаламын": [
+"демал<v><iv><aor><p1><sg>"
+],
+"демалеміз": [],
+"демалис": [],
+"демалу": [
+"демал<v><iv><ger><nom>"
+],
+"демалып": [
+"демал<v><iv><gna_perf>",
+"демал<v><iv><prc_perf>"
+],
+"демалыс": [
+"демал<v><iv><coop><imp><p2><sg>",
+"демалыс<adj>",
+"демалыс<adj>+е<cop><aor><p3><pl>",
+"демалыс<adj>+е<cop><aor><p3><sg>",
+"демалыс<adj><advl>",
+"демалыс<adj><subst><nom>",
+"демалыс<adj><subst><nom>+е<cop><aor><p3><pl>",
+"демалыс<adj><subst><nom>+е<cop><aor><p3><sg>",
+"демалыс<n><attr>",
+"демалыс<n><nom>",
+"демалыс<n><nom>+е<cop><aor><p3><pl>",
+"демалыс<n><nom>+е<cop><aor><p3><sg>"
+],
+"демалыңыз": [
+"демал<v><iv><imp><p2><frm><sg>"
+],
+"демәлыс": [],
+"дене": [
+"дене<n><attr>",
+"дене<n><nom>",
+"дене<n><nom>+е<cop><aor><p3><pl>",
+"дене<n><nom>+е<cop><aor><p3><sg>"
+],
+"денеге": [
+"дене<n><dat>"
+],
+"денсаулык": [],
+"денсаулығы": [
+"денсаулық<n><px3sp><nom>",
+"денсаулық<n><px3sp><nom>+е<cop><aor><p3><pl>",
+"денсаулық<n><px3sp><nom>+е<cop><aor><p3><sg>"
+],
+"денсаулығыңыз": [
+"денсаулық<n><px2sg><frm><nom>",
+"денсаулық<n><px2sg><frm><nom>+е<cop><aor><p3><pl>",
+"денсаулық<n><px2sg><frm><nom>+е<cop><aor><p3><sg>"
+],
+"денсаулық": [
+"денсаулық<n><attr>",
+"денсаулық<n><nom>",
+"денсаулық<n><nom>+е<cop><aor><p3><pl>",
+"денсаулық<n><nom>+е<cop><aor><p3><sg>"
+],
+"диван": [
+"диван<n><attr>",
+"диван<n><nom>",
+"диван<n><nom>+е<cop><aor><p3><pl>",
+"диван<n><nom>+е<cop><aor><p3><sg>"
+],
+"диванда": [
+"диван<n><loc>",
+"диван<n><loc>+е<cop><aor><p3><pl>",
+"диван<n><loc>+е<cop><aor><p3><sg>"
+],
+"диванде": [],
+"дивандың": [],
+"диваннын": [],
+"диванның": [
+"диван<n><gen>"
+],
+"диваннің": [],
+"диванта": [],
+"дивән": [],
+"домбира": [],
+"домбыра": [
+"домбыра<n><attr>",
+"домбыра<n><nom>",
+"домбыра<n><nom>+е<cop><aor><p3><pl>",
+"домбыра<n><nom>+е<cop><aor><p3><sg>"
+],
+"домбырә": [],
+"доп": [
+"доп<n><attr>",
+"доп<n><nom>",
+"доп<n><nom>+е<cop><aor><p3><pl>",
+"доп<n><nom>+е<cop><aor><p3><sg>"
+],
+"дос": [
+"дос<n><attr>",
+"дос<n><nom>",
+"дос<n><nom>+е<cop><aor><p3><pl>",
+"дос<n><nom>+е<cop><aor><p3><sg>"
+],
+"достарым": [
+"дос<n><pl><px1sg><nom>",
+"дос<n><pl><px1sg><nom>+е<cop><aor><p3><pl>",
+"дос<n><pl><px1sg><nom>+е<cop><aor><p3><sg>"
+],
+"досы": [
+"дос<n><px3sp><nom>",
+"дос<n><px3sp><nom>+е<cop><aor><p3><pl>",
+"дос<n><px3sp><nom>+е<cop><aor><p3><sg>"
+],
+"досым": [
+"дос<n><px1sg><nom>",
+"дос<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"дос<n><px1sg><nom>+е<cop><aor><p3><sg>"
+],
+"досымсың": [
+"дос<n><px1sg><nom>+е<cop><aor><p2><sg>"
+],
+"дуйсенбі": [],
+"дукен": [],
+"дукенге": [],
+"дурыс": [],
+"дэмалыс": [],
+"дэне": [],
+"дүйсенби": [],
+"дүйсенбі": [
+"дүйсенбі<n><attr>",
+"дүйсенбі<n><nom>",
+"дүйсенбі<n><nom>+е<cop><aor><p3><pl>",
+"дүйсенбі<n><nom>+е<cop><aor><p3><sg>"
+],
+"дүйсенбіде": [
+"дүйсенбі<n><loc>",
+"дүйсенбі<n><loc>+е<cop><aor><p3><pl>",
+"дүйсенбі<n><loc>+е<cop><aor><p3><sg>"
+],
+"дүйсенбіден": [
+"дүйсенбі<n><abl>",
+"дүйсенбі<n><abl>+е<cop><aor><p3><pl>",
+"дүйсенбі<n><abl>+е<cop><aor><p3><sg>"
+],
+"дүкен": [
+"дүкен<n><attr>",
+"дүкен<n><nom>",
+"дүкен<n><nom>+е<cop><aor><p3><pl>",
+"дүкен<n><nom>+е<cop><aor><p3><sg>"
+],
+"дүкенге": [
+"дүкен<n><dat>"
+],
+"дүкенде": [
+"дүкен<n><loc>",
+"дүкен<n><loc>+е<cop><aor><p3><pl>",
+"дүкен<n><loc>+е<cop><aor><p3><sg>"
+],
+"дүкенке": [],
+"дүкеннің": [
+"дүкен<n><gen>"
+],
+"дүкені": [
+"дүкен<n><px3sp><nom>",
+"дүкен<n><px3sp><nom>+е<cop><aor><p3><pl>",
+"дүкен<n><px3sp><nom>+е<cop><aor><p3><sg>"
+],
+"дүкенға": [],
+"дұрыс": [
+"дұрыс<adj>",
+"дұрыс<adj>+е<cop><aor><p3><pl>",
+"дұрыс<adj>+е<cop><aor><p3><sg>",
+"дұрыс<adj><advl>",
+"дұрыс<adj><subst><nom>",
+"дұрыс<adj><subst><nom>+е<cop><aor><p3><pl>",
+"дұрыс<adj><subst><nom>+е<cop><aor><p3><sg>",
+"дұрыс<adv>",
+"дұрыс<ij>",
+"дұрыс<n><attr>",
+"дұрыс<n><nom>",
+"дұрыс<n><nom>+е<cop><aor><p3><pl>",
+"дұрыс<n><nom>+е<cop><aor><p3><sg>"
+],
+"дәйын": [],
+"дәла": [],
+"дәмди": [],
+"дәмді": [
+"дәм<n>+лы<post>",
+"дәм<n><acc>",
+"дәмді<adj>",
+"дәмді<adj>+е<cop><aor><p3><pl>",
+"дәмді<adj>+е<cop><aor><p3><sg>",
+"дәмді<adj><advl>",
+"дәмді<adj><subst><nom>",
+"дәмді<adj><subst><nom>+е<cop><aor><p3><pl>",
+"дәмді<adj><subst><nom>+е<cop><aor><p3><sg>",
+"дәмді<adv>"
+],
+"дәптер": [
+"дәптер<n><attr>",
+"дәптер<n><nom>",
+"дәптер<n><nom>+е<cop><aor><p3><pl>",
+"дәптер<n><nom>+е<cop><aor><p3><sg>"
+],
+"дәптерге": [
+"дәптер<n><dat>"
+],
+"дәптеріңізді": [
+"дәптер<n><px2sg><frm><acc>"
+],
+"дәри": [],
+"дәригер": [],
+"дәригермін": [],
+"дәрихана": [],
+"дәрі": [
+"дәрі<n><attr>",
+"дәрі<n><nom>",
+"дәрі<n><nom>+е<cop><aor><p3><pl>",
+"дәрі<n><nom>+е<cop><aor><p3><sg>"
+],
+"дәрігер": [
+"дәрігер<n><attr>",
+"дәрігер<n><nom>",
+"дәрігер<n><nom>+е<cop><aor><p3><pl>",
+"дәрігер<n><nom>+е<cop><aor><p3><sg>"
+],
+"дәрігерге": [
+"дәрігер<n><dat>"
+],
+"дәрігерден": [
+"дәрігер<n><abl>",
+"дәрігер<n><abl>+е<cop><aor><p3><pl>",
+"дәрігер<n><abl>+е<cop><aor><p3><sg>"
+],
+"дәрігермын": [],
+"дәрігермін": [
+"дәрігер<n><nom>+е<cop><aor><p1><sg>"
+],
+"дәрігерпін": [],
+"дәріні": [
+"дәрі<n><acc>"
+],
+"дәріхана": [
+"дәріхана<n><attr>",
+"дәріхана<n><nom>",
+"дәріхана<n><nom>+е<cop><aor><p3><pl>",
+"дәріхана<n><nom>+е<cop><aor><p3><sg>"
+],
+"дәріханадан": [
+"дәріхана<n><abl>",
+"дәріхана<n><abl>+е<cop><aor><p3><pl>",
+"дәріхана<n><abl>+е<cop><aor><p3><sg>"
+],
+"дәстур": [],
+"дәстурі": [],
+"дәстүр": [
+"дәстүр<n><attr>",
+"дәстүр<n><nom>",
+"дәстүр<n><nom>+е<cop><aor><p3><pl>",
+"дәстүр<n><nom>+е<cop><aor><p3><sg>"
+],
+"дәстүри": [],
+"дәстүрі": [
+"дәстүр<n><px3sp><nom>",
+"дәстүр<n><px3sp><nom>+е<cop><aor><p3><pl>",
+"дәстүр<n><px3sp><nom>+е<cop><aor><p3><sg>"
+],
+"дөмбыра": [],
+"дөп": [],
+"дөс": [],
+"еки": [],
+"екинші": [],
+"екі": [
+"екі<num>",
+"екі<num><subst><nom>",
+"екі<num><subst><nom>+е<cop><aor><p3><pl>",
+"екі<num><subst><nom>+е<cop><aor><p3><sg>"
+],
+"екіге": [
+"екі<num><subst><dat>"
+],
+"екінші": [
+"екі<num><ord>",
+"екі<num><ord><subst><nom>",
+"екі<num><ord><subst><nom>+е<cop><aor><p3><pl>",
+"екі<num><ord><subst><nom>+е<cop><aor><p3><sg>",
+"екінші<adj>",
+"екінші<adj>+е<cop><aor><p3><pl>",
+"екінші<adj>+е<cop><aor><p3><sg>",
+"екінші<adj><advl>",
+"екінші<adj><subst><nom>",
+"екінші<adj><subst><nom>+е<cop><aor><p3><pl>",
+"екінші<adj><subst><nom>+е<cop><aor><p3><sg>"
+],
+"ел": [
+"ел<n><attr>",
+"ел<n><nom>",
+"ел<n><nom>+е<cop><aor><p3><pl>",
+"ел<n><nom>+е<cop><aor><p3><sg>"
+],
+"елден": [
+"ел<n><abl>",
+"ел<n><abl>+е<cop><aor><p3><pl>",
+"ел<n><abl>+е<cop><aor><p3><sg>"
+],
+"елдің": [
+"ел<n><gen>",
+"елді<adj><subst><px2sg><nom>",
+"елді<adj><subst><px2sg><nom>+е<cop><aor><p3><pl>",
+"елді<adj><subst><px2sg><nom>+е<cop><aor><p3><sg>"
+],
+"елим": [],
+"елу": [
+"елу<n><attr>",
+"елу<n><nom>",
+"елу<n><nom>+е<cop><aor><p3><pl>",
+"елу<n><nom>+е<cop><aor><p3><sg>",
+"елу<num>",
+"елу<num><subst><nom>",
+"елу<num><subst><nom>+е<cop><aor><p3><pl>",
+"елу<num><subst><nom>+е<cop><aor><p3><sg>"
+],
+"елым": [],
+"елім": [
+"ел<n><px1sg><nom>",
+"ел<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"ел<n><px1sg><nom>+е<cop><aor><p3><sg>"
+],
+"елұ": [],
+"емес": [
+"е<cop><neg><aor><p3><pl>",
+"е<cop><neg><aor><p3><sg>"
+],
+"емеспін": [
+"е<cop><neg><aor><p1><sg>"
+],
+"емессіз": [
+"е<cop><neg><aor><p2><frm><sg>"
+],
+"емессің": [
+"е<cop><neg><aor><p2><sg>"
+],
+"ен": [
+"ен<n><attr>",
+"ен<n><nom>",
+"ен<n><nom>+е<cop><aor><p3><pl>",
+"ен<n><nom>+е<cop><aor><p3><sg>",
+"ен<v><iv><imp><p2><sg>"
+],
+"енбекқор": [],
+"енди": [],
+"енді": [
+"ен<n>+лы<post>",
+"ен<n><acc>",
+"ен<v><iv><ifi><p3><pl>",
+"ен<v><iv><ifi><p3><sg>",
+"енді<adv>"
+],
+"ер": [
+"ер<adj>",
+"ер<adj>+е<cop><aor><p3><pl>",
+"ер<adj>+е<cop><aor><p3><sg>",
+"ер<adj><advl>",
+"ер<adj><subst><nom>",
+"ер<adj><subst><nom>+е<cop><aor><p3><pl>",
+"ер<adj><subst><nom>+е<cop><aor><p3><sg>",
+"ер<n><attr>",
+"ер<n><nom>",
+"ер<n><nom>+е<cop><aor><p3><pl>",
+"ер<n><nom>+е<cop><aor><p3><sg>",
+"ер<v><iv><imp><p2><sg>"
+],
+"ерте": [
+"ерт<v><tv><gna_impf>",
+"ерт<v><tv><prc_impf>",
+"ерте<adj>",
+"ерте<adj>+е<cop><aor><p3><pl>",
+"ерте<adj>+е<cop><aor><p3><sg>",
+"ерте<adj><advl>",
+"ерте<adj><subst><nom>",
+"ерте<adj><subst><nom>+е<cop><aor><p3><pl>",
+"ерте<adj><subst><nom>+е<cop><aor><p3><sg>",
+"ерте<adv>"
+],
+"ертен": [
+"ерт<v><tv><opt><p1><sg>",
+"ертен<adv>"
+],
+"ертең": [
+"ерте<adj><subst><px2sg><nom>",
+"ерте<adj><subst><px2sg><nom>+е<cop><aor><p3><pl>",
+"ерте<adj><subst><px2sg><nom>+е<cop><aor><p3><sg>",
+"ертең<adv>",
+"ертең<n><attr>",
+"ертең<n><nom>",
+"ертең<n><nom>+е<cop><aor><p3><pl>",
+"ертең<n><nom>+е<cop><aor><p3><sg>"
+],
+"есик": [],
+"есиктің": [],
+"ески": [],
+"ескі": [
+"ескі<adj>",
+"ескі<adj>+е<cop><aor><p3><pl>",
+"ескі<adj>+е<cop><aor><p3><sg>",
+"ескі<adj><advl>",
+"ескі<adj><subst><nom>",
+"ескі<adj><subst><nom>+е<cop><aor><p3><pl>",
+"ескі<adj><subst><nom>+е<cop><aor><p3><sg>",
+"ескі<n><attr>",
+"ескі<n><nom>",
+"ескі<n><nom>+е<cop><aor><p3><pl>",
+"ескі<n><nom>+е<cop><aor><p3><sg>"
+],
+"есік": [
+"есік<n><attr>",
+"есік<n><nom>",
+"есік<n><nom>+е<cop><aor><p3><pl>",
+"есік<n><nom>+е<cop><aor><p3><sg>"
+],
+"есікдің": [],
+"есіктың": [],
+"есікті": [
+"есік<n>+лы<post>",
+"есік<n><acc>"
+],
+"есіктін": [],
+"есіктің": [
+"есік<n><gen>"
+],
+"ет": [
+"ет<n><attr>",
+"ет<n><nom>",
+"ет<n><nom>+е<cop><aor><p3><pl>",
+"ет<n><nom>+е<cop><aor><p3><sg>",
+"ет<v><tv><imp><p2><sg>",
+"ет<vaux><imp><p2><sg>"
+],
+"ештеңе": [
+"ештеңе<prn><neg><nom>",
+"ештеңе<prn><neg><nom>+е<cop><aor><p3><pl>",
+"ештеңе<prn><neg><nom>+е<cop><aor><p3><sg>"
+],
+"ешқашан": [
+"ешқашан<adv>"
+],
+"ең": [
+"ең<adv>"
+],
+"еңбеккор": [],
+"еңбекқор": [
+"еңбекқор<adj>",
+"еңбекқор<adj>+е<cop><aor><p3><pl>",
+"еңбекқор<adj>+е<cop><aor><p3><sg>",
+"еңбекқор<adj><advl>",
+"еңбекқор<adj><subst><nom>",
+"еңбекқор<adj><subst><nom>+е<cop><aor><p3><pl>",
+"еңбекқор<adj><subst><nom>+е<cop><aor><p3><sg>",
+"еңбекқор<n><attr>",
+"еңбекқор<n><nom>",
+"еңбекқор<n><nom>+е<cop><aor><p3><pl>",
+"еңбекқор<n><nom>+е<cop><aor><p3><sg>"
+],
+"жабамын": [
+"жап<v><tv><aor><p1><sg>"
+],
+"жабасын": [],
+"жабасың": [
+"жап<v><tv><aor><p2><sg>"
+],
+"жабесің": [],
+"жабык": [],
+"жабық": [
+"жабық<adj>",
+"жабық<adj>+е<cop><aor><p3><pl>",
+"жабық<adj>+е<cop><aor><p3><sg>",
+"жабық<adj><advl>",
+"жабық<adj><subst><nom>",
+"жабық<adj><subst><nom>+е<cop><aor><p3><pl>",
+"жабық<adj><subst><nom>+е<cop><aor><p3><sg>",
+"жабық<v><iv><imp><p2><sg>"
+],
+"жаз": [
+"жаз<n><attr>",
+"жаз<n><nom>",
+"жаз<n><nom>+е<cop><aor><p3><pl>",
+"жаз<n><nom>+е<cop><aor><p3><sg>",
+"жаз<v><tv><imp><p2><sg>"
+],
+"жаза": [
+"жаз<v><tv><gna_impf>",
+"жаз<v><tv><prc_impf>",
+"жаза<n><attr>",
+"жаза<n><nom>",
+"жаза<n><nom>+е<cop><aor><p3><pl>",
+"жаза<n><nom>+е<cop><aor><p3><sg>"
+],
+"жазады": [
+"жаз<v><tv><aor><p3><pl>",
+"жаз<v><tv><aor><p3><sg>"
+],
+"жазамын": [
+"жаз<v><tv><aor><p1><sg>",
+"жаза<n><nom>+е<cop><aor><p1><sg>"
+],
+"жазасың": [
+"жаз<v><tv><aor><p2><sg>",
+"жаза<n><nom>+е<cop><aor><p2><sg>"
+],
+"жазда": [
+"жаз<n><loc>",
+"жаз<n><loc>+е<cop><aor><p3><pl>",
+"жаз<n><loc>+е<cop><aor><p3><sg>",
+"жазда<vaux><imp><p2><sg>"
+],
+"жазде": [],
+"жаземін": [],
+"жазта": [],
+"жазып": [
+"жаз<v><tv><gna_perf>",
+"жаз<v><tv><prc_perf>"
+],
+"жазыңыз": [
+"жаз<n><px2sg><frm><nom>",
+"жаз<n><px2sg><frm><nom>+е<cop><aor><p3><pl>",
+"жаз<n><px2sg><frm><nom>+е<cop><aor><p3><sg>",
+"жаз<v><tv><imp><p2><frm><sg>"
+],
+"жак": [],
+"жаксы": [],
+"жакта": [],
+"жакын": [],
+"жакында": [],
+"жалкау": [],
+"жалға": [
+"жал<n><dat>",
+"жалға<v><tv><imp><p2><sg>"
+],
+"жалқау": [
+"жалқау<n><attr>",
+"жалқау<n><nom>",
+"жалқау<n><nom>+е<cop><aor><p3><pl>",
+"жалқау<n><nom>+е<cop><aor><p3><sg>"
+],
+"жаман": [
+"жаман<adj>",
+"жаман<adj>+е<cop><aor><p3><pl>",
+"жаман<adj>+е<cop><aor><p3><sg>",
+"жаман<adj><advl>",
+"жаман<adj><subst><nom>",
+"жаман<adj><subst><nom>+е<cop><aor><p3><pl>",
+"жаман<adj><subst><nom>+е<cop><aor><p3><sg>",
+"жаман<adv>",
+"жаман<n><attr>",
+"жаман<n><nom>",
+"жаман<n><nom>+е<cop><aor><p3><pl>",
+"жаман<n><nom>+е<cop><aor><p3><sg>"
+],
+"жана": [
+"жан<v><iv><gna_impf>",
+"жан<v><iv><prc_impf>",
+"жана<v><iv><imp><p2><sg>"
+],
+"жанбыр": [],
+"жане": [],
+"жануар": [
+"жануар<n><attr>",
+"жануар<n><nom>",
+"жануар<n><nom>+е<cop><aor><p3><pl>",
+"жануар<n><nom>+е<cop><aor><p3><sg>"
+],
+"жануардары": [],
+"жануарлары": [
+"жануар<n><pl><px3sp><nom>",
+"жануар<n><pl><px3sp><nom>+е<cop><aor><p3><pl>",
+"жануар<n><pl><px3sp><nom>+е<cop><aor><p3><sg>"
+],
+"жануарлері": [],
+"жанымда": [
+"жан<n><px1sg><loc>",
+"жан<n><px1sg><loc>+е<cop><aor><p3><pl>",
+"жан<n><px1sg><loc>+е<cop><aor><p3><sg>"
+],
+"жанында": [
+"жан<n><px3sp><loc>",
+"жан<n><px3sp><loc>+е<cop><aor><p3><pl>",
+"жан<n><px3sp><loc>+е<cop><aor><p3><sg>",
+"жанында<adv>"
+],
+"жанінде": [],
+"жанұар": [],
+"жапырактар": [],
+"жапырағы": [
+"жапырақ<n><px3sp><nom>",
+"жапырақ<n><px3sp><nom>+е<cop><aor><p3><pl>",
+"жапырақ<n><px3sp><nom>+е<cop><aor><p3><sg>"
+],
+"жапырақдар": [],
+"жапырақтар": [
+"жапырақ<n><pl><nom>",
+"жапырақ<n><pl><nom>+е<cop><aor><p3><pl>",
+"жапырақ<n><pl><nom>+е<cop><aor><p3><sg>"
+],
+"жапырақтер": [],
+"жарайди": [],
+"жарайды": [
+"жара<v><iv><aor><p3><pl>",
+"жара<v><iv><aor><p3><sg>",
+"жарайды<ij>"
+],
+"жараса": [
+"жара<v><iv><coop><gna_impf>",
+"жара<v><iv><coop><prc_impf>",
+"жара<v><iv><gna_cond><p3><pl>",
+"жара<v><iv><gna_cond><p3><sg>",
+"жара<v><iv><prc_cond><p3><pl>",
+"жара<v><iv><prc_cond><p3><sg>",
+"жарас<v><iv><gna_impf>",
+"жарас<v><iv><prc_impf>"
+],
+"жарасады": [
+"жара<v><iv><coop><aor><p3><pl>",
+"жара<v><iv><coop><aor><p3><sg>",
+"жарас<v><iv><aor><p3><pl>",
+"жарас<v><iv><aor><p3><sg>"
+],
+"жараседі": [],
+"жараспайды": [
+"жара<v><iv><coop><neg><aor><p3><pl>",
+"жара<v><iv><coop><neg><aor><p3><sg>",
+"жарас<v><iv><neg><aor><p3><pl>",
+"жарас<v><iv><neg><aor><p3><sg>"
+],
+"жарим": [],
+"жарым": [
+"жар<n><px1sg><nom>",
+"жар<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"жар<n><px1sg><nom>+е<cop><aor><p3><sg>",
+"жарым<adj>",
+"жарым<adj>+е<cop><aor><p3><pl>",
+"жарым<adj>+е<cop><aor><p3><sg>",
+"жарым<adj><subst><nom>",
+"жарым<adj><subst><nom>+е<cop><aor><p3><pl>",
+"жарым<adj><subst><nom>+е<cop><aor><p3><sg>",
+"жарым<n><attr>",
+"жарым<n><nom>",
+"жарым<n><nom>+е<cop><aor><p3><pl>",
+"жарым<n><nom>+е<cop><aor><p3><sg>"
+],
+"жарымда": [
+"жар<n><px1sg><loc>",
+"жар<n><px1sg><loc>+е<cop><aor><p3><pl>",
+"жар<n><px1sg><loc>+е<cop><aor><p3><sg>",
+"жарым<adj><subst><loc>",
+"жарым<adj><subst><loc>+е<cop><aor><p3><pl>",
+"жарым<adj><subst><loc>+е<cop><aor><p3><sg>",
+"жарым<n><loc>",
+"жарым<n><loc>+е<cop><aor><p3><pl>",
+"жарым<n><loc>+е<cop><aor><p3><sg>"
+],
+"жарымде": [],
+"жарымта": [],
+"жас": [
+"жас<adj>",
+"жас<adj>+е<cop><aor><p3><pl>",
+"жас<adj>+е<cop><aor><p3><sg>",
+"жас<adj><subst><nom>",
+"жас<adj><subst><nom>+е<cop><aor><p3><pl>",
+"жас<adj><subst><nom>+е<cop><aor><p3><sg>",
+"жас<adv>",
+"жас<n><attr>",
+"жас<n><nom>",
+"жас<n><nom>+е<cop><aor><p3><pl>",
+"жас<n><nom>+е<cop><aor><p3><sg>"
+],
+"жасда": [],
+"жасил": [],
+"жаста": [
+"жас<adj><subst><loc>",
+"жас<adj><subst><loc>+е<cop><aor><p3><pl>",
+"жас<adj><subst><loc>+е<cop><aor><p3><sg>",
+"жас<n><loc>",
+"жас<n><loc>+е<cop><aor><p3><pl>",
+"жас<n><loc>+е<cop><aor><p3><sg>",
+"жаста<v><tv><imp><p2><sg>"
+],
+"жастамын": [
+"жас<adj><subst><loc>+е<cop><aor><p1><sg>",
+"жас<n><loc>+е<cop><aor><p1><sg>"
+],
+"жастасыз": [
+"жас<adj><subst><loc>+е<cop><aor><p2><frm><sg>",
+"жас<n><loc>+е<cop><aor><p2><frm><sg>"
+],
+"жастасың": [
+"жас<adj><subst><loc>+е<cop><aor><p2><sg>",
+"жас<n><loc>+е<cop><aor><p2><sg>",
+"жаста<v><tv><coop><imp><p2><frm><sg>",
+"жастас<n><px2sg><nom>",
+"жастас<n><px2sg><nom>+е<cop><aor><p3><pl>",
+"жастас<n><px2sg><nom>+е<cop><aor><p3><sg>"
+],
+"жасте": [],
+"жасыл": [
+"жасыл<adj>",
+"жасыл<adj>+е<cop><aor><p3><pl>",
+"жасыл<adj>+е<cop><aor><p3><sg>",
+"жасыл<adj><subst><nom>",
+"жасыл<adj><subst><nom>+е<cop><aor><p3><pl>",
+"жасыл<adj><subst><nom>+е<cop><aor><p3><sg>"
+],
+"жатин": [],
+"жаттыгу": [],
+"жаттығу": [
+"жаттығу<n><attr>",
+"жаттығу<n><nom>",
+"жаттығу<n><nom>+е<cop><aor><p3><pl>",
+"жаттығу<n><nom>+е<cop><aor><p3><sg>",
+"жаттық<v><iv><ger><nom>"
+],
+"жаттығудан": [
+"жаттығу<n><abl>",
+"жаттығу<n><abl>+е<cop><aor><p3><pl>",
+"жаттығу<n><abl>+е<cop><aor><p3><sg>",
+"жаттық<v><iv><ger><abl>"
+],
+"жатын": [
+"жат<n><px3sp><acc>",
+"жатын<n><attr>",
+"жатын<n><nom>",
+"жатын<n><nom>+е<cop><aor><p3><pl>",
+"жатын<n><nom>+е<cop><aor><p3><sg>"
+],
+"жатыр": [
+"жат<vaux><pres><p3><pl>",
+"жат<vaux><pres><p3><sg>",
+"жатыр<adj>",
+"жатыр<adj>+е<cop><aor><p3><pl>",
+"жатыр<adj>+е<cop><aor><p3><sg>",
+"жатыр<adj><advl>",
+"жатыр<adj><subst><nom>",
+"жатыр<adj><subst><nom>+е<cop><aor><p3><pl>",
+"жатыр<adj><subst><nom>+е<cop><aor><p3><sg>",
+"жатыр<vaux><imp><p2><sg>"
+],
+"жатырмыз": [
+"жат<vaux><pres><p1><pl>",
+"жатыр<adj>+е<cop><aor><p1><pl>",
+"жатыр<adj><subst><nom>+е<cop><aor><p1><pl>"
+],
+"жатырмын": [
+"жат<vaux><pres><p1><sg>",
+"жатыр<adj>+е<cop><aor><p1><sg>",
+"жатыр<adj><subst><nom>+е<cop><aor><p1><sg>"
+],
+"жатырсыз": [
+"жат<vaux><pres><p2><frm><sg>",
+"жатыр<adj>+е<cop><aor><p2><frm><sg>",
+"жатыр<adj><subst>+сыз<post>",
+"жатыр<adj><subst><nom>+е<cop><aor><p2><frm><sg>"
+],
+"жатырсың": [
+"жат<vaux><pres><p2><sg>",
+"жатыр<adj>+е<cop><aor><p2><sg>",
+"жатыр<adj><subst><nom>+е<cop><aor><p2><sg>"
+],
+"жатір": [],
+"жатірмін": [],
+"жауа": [
+"жау<v><iv><gna_impf>",
+"жау<v><iv><prc_impf>"
+],
+"жауады": [
+"жау<v><iv><aor><p3><pl>",
+"жау<v><iv><aor><p3><sg>"
+],
+"жауап": [
+"жауап<adj>",
+"жауап<adj>+е<cop><aor><p3><pl>",
+"жауап<adj>+е<cop><aor><p3><sg>",
+"жауап<adj><advl>",
+"жауап<adj><subst><nom>",
+"жауап<adj><subst><nom>+е<cop><aor><p3><pl>",
+"жауап<adj><subst><nom>+е<cop><aor><p3><sg>",
+"жауап<n><attr>",
+"жауап<n><nom>",
+"жауап<n><nom>+е<cop><aor><p3><pl>",
+"жауап<n><nom>+е<cop><aor><p3><sg>"
+],
+"жауып": [
+"жап<v><tv><gna_perf>",
+"жап<v><tv><prc_perf>",
+"жау<v><iv><gna_perf>",
+"жау<v><iv><prc_perf>"
+],
+"жаяу": [
+"жаяу<adj>",
+"жаяу<adj>+е<cop><aor><p3><pl>",
+"жаяу<adj>+е<cop><aor><p3><sg>",
+"жаяу<adv>",
+"жаяу<n><attr>",
+"жаяу<n><nom>",
+"жаяу<n><nom>+е<cop><aor><p3><pl>",
+"жаяу<n><nom>+е<cop><aor><p3><sg>"
+],
+"жаяұ": [],
+"жақ": [
+"жақ<n><attr>",
+"жақ<n><nom>",
+"жақ<n><nom>+е<cop><aor><p3><pl>",
+"жақ<n><nom>+е<cop><aor><p3><sg>",
+"жақ<v><iv><imp><p2><sg>",
+"жақ<v><tv><imp><p2><sg>"
+],
+"жақда": [],
+"жақсы": [
+"жақсы<adj>",
+"жақсы<adj>+е<cop><aor><p3><pl>",
+"жақсы<adj>+е<cop><aor><p3><sg>",
+"жақсы<adj><advl>",
+"жақсы<adj><subst><nom>",
+"жақсы<adj><subst><nom>+е<cop><aor><p3><pl>",
+"жақсы<adj><subst><nom>+е<cop><aor><p3><sg>",
+"жақсы<adv>"
+],
+"жақсымын": [
+"жақсы<adj>+е<cop><aor><p1><sg>",
+"жақсы<adj><subst><nom>+е<cop><aor><p1><sg>"
+],
+"жақта": [
+"жақ<n><loc>",
+"жақ<n><loc>+е<cop><aor><p3><pl>",
+"жақ<n><loc>+е<cop><aor><p3><sg>",
+"жақта<v><tv><imp><p2><sg>"
+],
+"жақте": [],
+"жақын": [
+"жақын<adj>",
+"жақын<adj>+е<cop><aor><p3><pl>",
+"жақын<adj>+е<cop><aor><p3><sg>",
+"жақын<adj><advl>",
+"жақын<adj><subst><nom>",
+"жақын<adj><subst><nom>+е<cop><aor><p3><pl>",
+"жақын<adj><subst><nom>+е<cop><aor><p3><sg>",
+"жақын<adv>",
+"жақын<n><attr>",
+"жақын<n><nom>",
+"жақын<n><nom>+е<cop><aor><p3><pl>",
+"жақын<n><nom>+е<cop><aor><p3><sg>",
+"жақын<post>"
+],
+"жақында": [
+"жақын<adj><subst><loc>",
+"жақын<adj><subst><loc>+е<cop><aor><p3><pl>",
+"жақын<adj><subst><loc>+е<cop><aor><p3><sg>",
+"жақын<n><loc>",
+"жақын<n><loc>+е<cop><aor><p3><pl>",
+"жақын<n><loc>+е<cop><aor><p3><sg>",
+"жақында<adv>",
+"жақында<v><iv><imp><p2><sg>"
+],
+"жаққа": [
+"жақ<n><dat>"
+],
+"жаңа": [
+"жаңа<adj>",
+"жаңа<adj>+е<cop><aor><p3><pl>",
+"жаңа<adj>+е<cop><aor><p3><sg>",
+"жаңа<adj><advl>",
+"жаңа<adj><subst><nom>",
+"жаңа<adj><subst><nom>+е<cop><aor><p3><pl>",
+"жаңа<adj><subst><nom>+е<cop><aor><p3><sg>",
+"жаңа<adv>"
+],
+"жаңбыр": [
+"жаңбыр<n><attr>",
+"жаңбыр<n><nom>",
+"жаңбыр<n><nom>+е<cop><aor><p3><pl>",
+"жаңбыр<n><nom>+е<cop><aor><p3><sg>"
+],
+"жаңбырда": [
+"жаңбыр<n><loc>",
+"жаңбыр<n><loc>+е<cop><aor><p3><pl>",
+"жаңбыр<n><loc>+е<cop><aor><p3><sg>"
+],
+"жеді": [
+"же<v><tv><ifi><p3><pl>",
+"же<v><tv><ifi><p3><sg>"
+],
+"жейді": [
+"же<v><tv><aor><p3><pl>",
+"же<v><tv><aor><p3><sg>"
+],
+"жейміз": [
+"же<v><tv><aor><p1><pl>"
+],
+"жеймін": [
+"же<v><tv><aor><p1><sg>"
+],
+"жейсіз": [
+"же<v><tv><aor><p2><frm><sg>"
+],
+"жейсің": [
+"же<v><tv><aor><p2><sg>"
+],
+"жексенби": [],
+"жексенбиде": [],
+"жексенбі": [
+"жексенбі<n><attr>",
+"жексенбі<n><nom>",
+"жексенбі<n><nom>+е<cop><aor><p3><pl>",
+"жексенбі<n><nom>+е<cop><aor><p3><sg>"
+],
+"жексенбіда": [],
+"жексенбіде": [
+"жексенбі<n><loc>",
+"жексенбі<n><loc>+е<cop><aor><p3><pl>",
+"жексенбі<n><loc>+е<cop><aor><p3><sg>"
+],
+"жексенбіте": [],
+"жел": [
+"же<v><tv><pass><imp><p2><sg>",
+"жел<n><attr>",
+"жел<n><nom>",
+"жел<n><nom>+е<cop><aor><p3><pl>",
+"жел<n><nom>+е<cop><aor><p3><sg>",
+"жел<v><tv><imp><p2><sg>"
+],
+"желтоксан": [],
+"желтоксанда": [],
+"желтоқсан": [
+"желтоқсан<n><attr>",
+"желтоқсан<n><nom>",
+"желтоқсан<n><nom>+е<cop><aor><p3><pl>",
+"желтоқсан<n><nom>+е<cop><aor><p3><sg>"
+],
+"желтоқсанда": [
+"желтоқсан<n><loc>",
+"желтоқсан<n><loc>+е<cop><aor><p3><pl>",
+"желтоқсан<n><loc>+е<cop><aor><p3><sg>"
+],
+"желтоқсанде": [],
+"желтоқсанта": [],
+"жемайды": [],
+"жемейди": [],
+"жемейді": [
+"же<v><tv><neg><aor><p3><pl>",
+"же<v><tv><neg><aor><p3><sg>"
+],
+"жемеймін": [
+"же<v><tv><neg><aor><p1><sg>"
+],
+"жемейсіз": [
+"же<v><tv><neg><aor><p2><frm><sg>"
+],
+"жемейсің": [
+"же<v><tv><neg><aor><p2><sg>"
+],
+"жемис": [],
+"жеміс": [
+"жеміс<n><attr>",
+"жеміс<n><nom>",
+"жеміс<n><nom>+е<cop><aor><p3><pl>",
+"жеміс<n><nom>+е<cop><aor><p3><sg>"
+],
+"женіл": [],
+"жепейді": [],
+"жети": [],
+"жетпис": [],
+"жетпіс": [
+"жетпіс<num>",
+"жетпіс<num><subst><nom>",
+"жетпіс<num><subst><nom>+е<cop><aor><p3><pl>",
+"жетпіс<num><subst><nom>+е<cop><aor><p3><sg>"
+],
+"жеті": [
+"жеті<num>",
+"жеті<num><subst><nom>",
+"жеті<num><subst><nom>+е<cop><aor><p3><pl>",
+"жеті<num><subst><nom>+е<cop><aor><p3><sg>"
+],
+"жетіде": [
+"жеті<num><subst><loc>",
+"жеті<num><subst><loc>+е<cop><aor><p3><pl>",
+"жеті<num><subst><loc>+е<cop><aor><p3><sg>"
+],
+"жеу": [
+"же<v><tv><ger><nom>"
+],
+"жеңеді": [
+"жең<v><tv><aor><p3><pl>",
+"жең<v><tv><aor><p3><sg>"
+],
+"жеңеміз": [
+"жең<v><tv><aor><p1><pl>"
+],
+"жеңемін": [
+"жең<v><tv><aor><p1><sg>"
+],
+"жеңил": [],
+"жеңіл": [
+"жең<v><tv><pass><imp><p2><sg>",
+"жеңіл<adj>",
+"жеңіл<adj>+е<cop><aor><p3><pl>",
+"жеңіл<adj>+е<cop><aor><p3><sg>",
+"жеңіл<adj><advl>",
+"жеңіл<adj><subst><nom>",
+"жеңіл<adj><subst><nom>+е<cop><aor><p3><pl>",
+"жеңіл<adj><subst><nom>+е<cop><aor><p3><sg>",
+"жеңіл<adv>",
+"жеңіл<v><iv><imp><p2><sg>"
+],
+"жии": [],
+"жиирма": [],
+"жил": [],
+"жилы": [],
+"жинайды": [
+"жина<v><tv><aor><p3><pl>",
+"жина<v><tv><aor><p3><sg>"
+],
+"жинаймын": [
+"жина<v><tv><aor><p1><sg>"
+],
+"жинайсың": [
+"жина<v><tv><aor><p2><sg>"
+],
+"жинап": [
+"жина<v><tv><gna_perf>",
+"жина<v><tv><prc_perf>"
+],
+"жиырма": [
+"жиырма<num>",
+"жиырма<num><subst><nom>",
+"жиырма<num><subst><nom>+е<cop><aor><p3><pl>",
+"жиырма<num><subst><nom>+е<cop><aor><p3><sg>"
+],
+"жиырмә": [],
+"жиі": [
+"жиі<adj>",
+"жиі<adj>+е<cop><aor><p3><pl>",
+"жиі<adj>+е<cop><aor><p3><sg>",
+"жиі<adj><advl>",
+"жиі<adj><subst><nom>",
+"жиі<adj><subst><nom>+е<cop><aor><p3><pl>",
+"жиі<adj><subst><nom>+е<cop><aor><p3><sg>",
+"жиі<adv>"
+],
+"жиһаз": [
+"жиһаз<n><attr>",
+"жиһаз<n><nom>",
+"жиһаз<n><nom>+е<cop><aor><p3><pl>",
+"жиһаз<n><nom>+е<cop><aor><p3><sg>"
+],
+"жиһәз": [],
+"жогалтасың": [],
+"жок": [],
+"жол": [
+"жол<adj>",
+"жол<adj>+е<cop><aor><p3><pl>",
+"жол<adj>+е<cop><aor><p3><sg>",
+"жол<adj><advl>",
+"жол<adj><subst><nom>",
+"жол<adj><subst><nom>+е<cop><aor><p3><pl>",
+"жол<adj><subst><nom>+е<cop><aor><p3><sg>",
+"жол<n><attr>",
+"жол<n><nom>",
+"жол<n><nom>+е<cop><aor><p3><pl>",
+"жол<n><nom>+е<cop><aor><p3><sg>"
+],
+"жолда": [
+"жол<adj><subst><loc>",
+"жол<adj><subst><loc>+е<cop><aor><p3><pl>",
+"жол<adj><subst><loc>+е<cop><aor><p3><sg>",
+"жол<n><loc>",
+"жол<n><loc>+е<cop><aor><p3><pl>",
+"жол<n><loc>+е<cop><aor><p3><sg>",
+"жолда<adv>",
+"жолда<v><tv><imp><p2><sg>"
+],
+"жолды": [
+"жол<adj><subst>+лы<post>",
+"жол<adj><subst><acc>",
+"жол<n>+лы<post>",
+"жол<n><acc>"
+],
+"жоспар": [
+"жоспар<n><attr>",
+"жоспар<n><nom>",
+"жоспар<n><nom>+е<cop><aor><p3><pl>",
+"жоспар<n><nom>+е<cop><aor><p3><sg>"
+],
+"жоспарым": [
+"жоспар<n><px1sg><nom>",
+"жоспар<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"жоспар<n><px1sg><nom>+е<cop><aor><p3><sg>"
+],
+"жоспарың": [
+"жоспар<n><px2sg><nom>",
+"жоспар<n><px2sg><nom>+е<cop><aor><p3><pl>",
+"жоспар<n><px2sg><nom>+е<cop><aor><p3><sg>"
+],
+"жоспарім": [],
+"жоспәр": [],
+"жотел": [],
+"жоғалтамын": [
+"жоғалт<v><tv><aor><p1><sg>"
+],
+"жоғалтасын": [],
+"жоғалтасың": [
+"жоғалт<v><tv><aor><p2><sg>"
+],
+"жоғалтесің": [],
+"жоқ": [
+"жоқ<adj>",
+"жоқ<adj>+е<cop><aor><p3><pl>",
+"жоқ<adj>+е<cop><aor><p3><sg>",
+"жоқ<adj><subst><nom>",
+"жоқ<adj><subst><nom>+е<cop><aor><p3><pl>",
+"жоқ<adj><subst><nom>+е<cop><aor><p3><sg>",
+"жоқ<ij>"
+],
+"жуады": [
+"жу<v><tv><aor><p3><pl>",
+"жу<v><tv><aor><p3><sg>"
+],
+"жуамын": [
+"жу<v><tv><aor><p1><sg>"
+],
+"жуасың": [
+"жу<v><tv><aor><p2><sg>",
+"жуас<n><px2sg><nom>",
+"жуас<n><px2sg><nom>+е<cop><aor><p3><pl>",
+"жуас<n><px2sg><nom>+е<cop><aor><p3><sg>"
+],
+"жугіреді": [],
+"жуз": [],
+"жузім": [],
+"жума": [
+"жу<v><tv><neg><imp><p2><sg>"
+],
+"жумыртқа": [],
+"жумыс": [],
+"жумыстан": [],
+"жумысқа": [],
+"жургізуші": [],
+"журеді": [],
+"журекке": [],
+"журнал": [
+"журнал<n><attr>",
+"журнал<n><nom>",
+"журнал<n><nom>+е<cop><aor><p3><pl>",
+"журнал<n><nom>+е<cop><aor><p3><sg>"
+],
+"журналда": [
+"журнал<n><loc>",
+"журнал<n><loc>+е<cop><aor><p3><pl>",
+"журнал<n><loc>+е<cop><aor><p3><sg>"
+],
+"журналдан": [
+"журнал<n><abl>",
+"журнал<n><abl>+е<cop><aor><p3><pl>",
+"журнал<n><abl>+е<cop><aor><p3><sg>"
+],
+"журнәл": [],
+"жуынады": [
+"жуын<v><iv><aor><p3><pl>",
+"жуын<v><iv><aor><p3><sg>"
+],
+"жуынамын": [
+"жуын<v><iv><aor><p1><sg>"
+],
+"жуып": [
+"жу<v><tv><gna_perf>",
+"жу<v><tv><prc_perf>",
+"жуы<v><iv><gna_perf>",
+"жуы<v><iv><prc_perf>"
+],
+"жыл": [
+"жыл<n><attr>",
+"жыл<n><nom>",
+"жыл<n><nom>+е<cop><aor><p3><pl>",
+"жыл<n><nom>+е<cop><aor><p3><sg>"
+],
+"жылда": [
+"жыл<n><loc>",
+"жыл<n><loc>+е<cop><aor><p3><pl>",
+"жыл<n><loc>+е<cop><aor><p3><sg>"
+],
+"жылкы": [],
+"жылы": [
+"жыл<n><px3sp><nom>",
+"жыл<n><px3sp><nom>+е<cop><aor><p3><pl>",
+"жыл<n><px3sp><nom>+е<cop><aor><p3><sg>",
+"жылы<adj>",
+"жылы<adj>+е<cop><aor><p3><pl>",
+"жылы<adj>+е<cop><aor><p3><sg>",
+"жылы<adj><advl>",
+"жылы<adj><subst><nom>",
+"жылы<adj><subst><nom>+е<cop><aor><p3><pl>",
+"жылы<adj><subst><nom>+е<cop><aor><p3><sg>",
+"жылы<adv>"
+],
+"жылқы": [
+"жылқы<n><attr>",
+"жылқы<n><nom>",
+"жылқы<n><nom>+е<cop><aor><p3><pl>",
+"жылқы<n><nom>+е<cop><aor><p3><sg>"
+],
+"жылқылар": [
+"жылқы<n><pl><nom>",
+"жылқы<n><pl><nom>+е<cop><aor><p3><pl>",
+"жылқы<n><pl><nom>+е<cop><aor><p3><sg>"
+],
+"жэл": [],
+"жібердім": [
+"жібер<v><tv><ifi><p1><sg>",
+"жібер<vaux><ifi><p1><sg>"
+],
+"жібересің": [
+"жібер<v><tv><aor><p2><sg>",
+"жібер<vaux><aor><p2><sg>"
+],
+"жүгиреді": [],
+"жүгірады": [],
+"жүгіре": [
+"жүгір<v><iv><gna_impf>",
+"жүгір<v><iv><prc_impf>",
+"жүгіре<adv>"
+],
+"жүгіреді": [
+"жүгір<v><iv><aor><p3><pl>",
+"жүгір<v><iv><aor><p3><sg>"
+],
+"жүгіруге": [
+"жүгір<v><iv><ger><dat>"
+],
+"жүз": [
+"жүз<n><attr>",
+"жүз<n><nom>",
+"жүз<n><nom>+е<cop><aor><p3><pl>",
+"жүз<n><nom>+е<cop><aor><p3><sg>",
+"жүз<num>",
+"жүз<num><subst><nom>",
+"жүз<num><subst><nom>+е<cop><aor><p3><pl>",
+"жүз<num><subst><nom>+е<cop><aor><p3><sg>",
+"жүз<v><iv><imp><p2><sg>"
+],
+"жүзе": [
+"жүз<v><iv><gna_impf>",
+"жүз<v><iv><prc_impf>",
+"жүзе<n><attr>",
+"жүзе<n><nom>",
+"жүзе<n><nom>+е<cop><aor><p3><pl>",
+"жүзе<n><nom>+е<cop><aor><p3><sg>"
+],
+"жүземіз": [
+"жүз<v><iv><aor><p1><pl>",
+"жүзе<n><nom>+е<cop><aor><p1><pl>",
+"жүзе<n><px1pl><nom>",
+"жүзе<n><px1pl><nom>+е<cop><aor><p3><pl>",
+"жүзе<n><px1pl><nom>+е<cop><aor><p3><sg>"
+],
+"жүзим": [],
+"жүзім": [
+"жүз<n><px1sg><nom>",
+"жүз<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"жүз<n><px1sg><nom>+е<cop><aor><p3><sg>",
+"жүз<num><subst><px1sg><nom>",
+"жүз<num><subst><px1sg><nom>+е<cop><aor><p3><pl>",
+"жүз<num><subst><px1sg><nom>+е<cop><aor><p3><sg>",
+"жүзім<n><attr>",
+"жүзім<n><nom>",
+"жүзім<n><nom>+е<cop><aor><p3><pl>",
+"жүзім<n><nom>+е<cop><aor><p3><sg>"
+],
+"жүр": [
+"жүр<v><iv><imp><p2><sg>",
+"жүр<vaux><imp><p2><sg>",
+"жүр<vaux><pres><p3><pl>",
+"жүр<vaux><pres><p3><sg>"
+],
+"жүрады": [],
+"жүргизуші": [],
+"жүргізуші": [
+"жүргіз<v><tv><ger><nom>+шы<emph>",
+"жүргіз<v><tv><gpr_pot>",
+"жүргіз<v><tv><gpr_pot><subst><nom>",
+"жүргізуші<n><attr>",
+"жүргізуші<n><nom>",
+"жүргізуші<n><nom>+е<cop><aor><p3><pl>",
+"жүргізуші<n><nom>+е<cop><aor><p3><sg>"
+],
+"жүргізушісі": [
+"жүргіз<v><tv><gpr_pot><subst><px3sp><nom>",
+"жүргізуші<n><px3sp><nom>",
+"жүргізуші<n><px3sp><nom>+е<cop><aor><p3><pl>",
+"жүргізуші<n><px3sp><nom>+е<cop><aor><p3><sg>"
+],
+"жүрегім": [
+"жүрек<n><px1sg><nom>",
+"жүрек<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"жүрек<n><px1sg><nom>+е<cop><aor><p3><sg>"
+],
+"жүреди": [],
+"жүреді": [
+"жүр<v><iv><aor><p3><pl>",
+"жүр<v><iv><aor><p3><sg>",
+"жүр<vaux><aor><p3><pl>",
+"жүр<vaux><aor><p3><sg>"
+],
+"жүрекге": [],
+"жүрекке": [
+"жүрек<n><dat>"
+],
+"жүрекқа": [],
+"жүрмейді": [
+"жүр<v><iv><neg><aor><p3><pl>",
+"жүр<v><iv><neg><aor><p3><sg>",
+"жүр<vaux><neg><aor><p3><pl>",
+"жүр<vaux><neg><aor><p3><sg>"
+],
+"жүру": [
+"жүр<v><iv><ger><nom>",
+"жүр<vaux><ger><nom>",
+"жүру<n><attr>",
+"жүру<n><nom>",
+"жүру<n><nom>+е<cop><aor><p3><pl>",
+"жүру<n><nom>+е<cop><aor><p3><sg>"
+],
+"жұма": [
+"жұм<v><tv><gna_impf>",
+"жұм<v><tv><prc_impf>",
+"жұма<n><attr>",
+"жұма<n><nom>",
+"жұма<n><nom>+е<cop><aor><p3><pl>",
+"жұма<n><nom>+е<cop><aor><p3><sg>"
+],
+"жұмада": [
+"жұма<n><loc>",
+"жұма<n><loc>+е<cop><aor><p3><pl>",
+"жұма<n><loc>+е<cop><aor><p3><sg>"
+],
+"жұмыртка": [],
+"жұмыртқа": [
+"жұмыртқа<n><attr>",
+"жұмыртқа<n><nom>",
+"жұмыртқа<n><nom>+е<cop><aor><p3><pl>",
+"жұмыртқа<n><nom>+е<cop><aor><p3><sg>"
+],
+"жұмыс": [
+"жұм<v><tv><coop><imp><p2><sg>",
+"жұмыс<n><attr>",
+"жұмыс<n><nom>",
+"жұмыс<n><nom>+е<cop><aor><p3><pl>",
+"жұмыс<n><nom>+е<cop><aor><p3><sg>"
+],
+"жұмысдан": [],
+"жұмыска": [],
+"жұмыске": [],
+"жұмыстан": [
+"жұмыс<n><abl>",
+"жұмыс<n><abl>+е<cop><aor><p3><pl>",
+"жұмыс<n><abl>+е<cop><aor><p3><sg>"
+],
+"жұмыстен": [],
+"жұмысты": [
+"жұм<v><tv><coop><ifi><p3><pl>",
+"жұм<v><tv><coop><ifi><p3><sg>",
+"жұмыс<n>+лы<post>",
+"жұмыс<n><acc>"
+],
+"жұмысға": [],
+"жұмысқа": [
+"жұмыс<n><dat>"
+],
+"жұрнал": [],
+"жәман": [],
+"және": [
+"және<cnjcoo>"
+],
+"жәнуар": [],
+"жәрайды": [],
+"жәрым": [],
+"жәсыл": [],
+"жәтын": [],
+"жәяу": [],
+"жөл": [],
+"жөспар": [],
+"жөтел": [
+"жөтел<n><attr>",
+"жөтел<n><nom>",
+"жөтел<n><nom>+е<cop><aor><p3><pl>",
+"жөтел<n><nom>+е<cop><aor><p3><sg>",
+"жөтел<v><iv><imp><p2><sg>"
+],
+"жөтелім": [
+"жөтел<n><px1sg><nom>",
+"жөтел<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"жөтел<n><px1sg><nom>+е<cop><aor><p3><sg>"
+],
+"зат": [
+"зат<n><attr>",
+"зат<n><nom>",
+"зат<n><nom>+е<cop><aor><p3><pl>",
+"зат<n><nom>+е<cop><aor><p3><sg>"
+],
+"зиян": [
+"зиян<n><attr>",
+"зиян<n><nom>",
+"зиян<n><nom>+е<cop><aor><p3><pl>",
+"зиян<n><nom>+е<cop><aor><p3><sg>"
+],
+"зәт": [],
+"идея": [
+"идея<n><attr>",
+"идея<n><nom>",
+"идея<n><nom>+е<cop><aor><p3><pl>",
+"идея<n><nom>+е<cop><aor><p3><sg>"
+],
+"идеяң": [
+"идея<n><px2sg><nom>",
+"идея<n><px2sg><nom>+е<cop><aor><p3><pl>",
+"идея<n><px2sg><nom>+е<cop><aor><p3><sg>"
+],
+"идыс": [],
+"идэя": [],
+"инженер": [
+"инженер<n><attr>",
+"инженер<n><nom>",
+"инженер<n><nom>+е<cop><aor><p3><pl>",
+"инженер<n><nom>+е<cop><aor><p3><sg>"
+],
+"инженермін": [
+"инженер<n><nom>+е<cop><aor><p1><sg>"
+],
+"интернет": [
+"интернет<n><attr>",
+"интернет<n><nom>",
+"интернет<n><nom>+е<cop><aor><p3><pl>",
+"интернет<n><nom>+е<cop><aor><p3><sg>"
+],
+"интернетте": [
+"интернет<n><loc>",
+"интернет<n><loc>+е<cop><aor><p3><pl>",
+"интернет<n><loc>+е<cop><aor><p3><sg>"
+],
+"интернеттен": [
+"интернет<n><abl>",
+"интернет<n><abl>+е<cop><aor><p3><pl>",
+"интернет<n><abl>+е<cop><aor><p3><sg>"
+],
+"интэрнет": [],
+"инім": [
+"инь<n><px1sg><nom>",
+"инь<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"инь<n><px1sg><nom>+е<cop><aor><p3><sg>"
+],
+"ирімшік": [],
+"ит": [
+"ит<n><attr>",
+"ит<n><nom>",
+"ит<n><nom>+е<cop><aor><p3><pl>",
+"ит<n><nom>+е<cop><aor><p3><sg>"
+],
+"итдер": [],
+"иттар": [],
+"иттер": [
+"ит<n><pl><nom>",
+"ит<n><pl><nom>+е<cop><aor><p3><pl>",
+"ит<n><pl><nom>+е<cop><aor><p3><sg>"
+],
+"иттің": [
+"ит<n><gen>"
+],
+"ишеді": [],
+"ишемін": [],
+"ишесіз": [],
+"ишіңіз": [
+"иші<n><px2sg><frm><nom>",
+"иші<n><px2sg><frm><nom>+е<cop><aor><p3><pl>",
+"иші<n><px2sg><frm><nom>+е<cop><aor><p3><sg>"
+],
+"кабат": [],
+"кабатта": [],
+"казанда": [],
+"казақ": [
+"қазақ<n><attr>",
+"қазақ<n><nom>",
+"қазақ<n><nom>+е<cop><aor><p3><pl>",
+"қазақ<n><nom>+е<cop><aor><p3><sg>"
+],
+"казақстан": [],
+"казақша": [
+"қазақ<n><equ>",
+"қазақ<n><equ>+е<cop><aor><p3><pl>",
+"қазақ<n><equ>+е<cop><aor><p3><sg>"
+],
+"казір": [],
+"кайда": [],
+"кайтамын": [],
+"кайырлы": [],
+"кала": [],
+"калайсыз": [],
+"калайсың": [],
+"калам": [],
+"калпақ": [],
+"калың": [],
+"кампит": [],
+"кандай": [],
+"кант": [],
+"канша": [],
+"кар": [],
+"кара": [],
+"карай": [],
+"караша": [],
+"карашада": [],
+"караңыз": [],
+"карбыз": [],
+"карта": [
+"карта<n><attr>",
+"карта<n><nom>",
+"карта<n><nom>+е<cop><aor><p3><pl>",
+"карта<n><nom>+е<cop><aor><p3><sg>"
+],
+"картамен": [
+"карта<n><ins>"
+],
+"картоп": [
+"картоп<n><attr>",
+"картоп<n><nom>",
+"картоп<n><nom>+е<cop><aor><p3><pl>",
+"картоп<n><nom>+е<cop><aor><p3><sg>"
+],
+"картөп": [],
+"карындасым": [],
+"карі": [],
+"касық": [],
+"кате": [],
+"катты": [],
+"кашан": [],
+"каңтар": [
+"қаңтар<n><attr>",
+"қаңтар<n><nom>",
+"қаңтар<n><nom>+е<cop><aor><p3><pl>",
+"қаңтар<n><nom>+е<cop><aor><p3><sg>"
+],
+"каңтарда": [
+"қаңтар<n><loc>",
+"қаңтар<n><loc>+е<cop><aor><p3><pl>",
+"қаңтар<n><loc>+е<cop><aor><p3><sg>"
+],
+"кездесеміз": [
+"кездес<v><iv><aor><p1><pl>"
+],
+"кейде": [
+"кей<prn><ind><loc>",
+"кей<prn><ind><loc>+е<cop><aor><p3><pl>",
+"кей<prn><ind><loc>+е<cop><aor><p3><sg>",
+"кейде<adv>"
+],
+"кейин": [],
+"кейін": [
+"кейін<adv>",
+"кейін<n><attr>",
+"кейін<n><nom>",
+"кейін<n><nom>+е<cop><aor><p3><pl>",
+"кейін<n><nom>+е<cop><aor><p3><sg>",
+"кейін<post>"
+],
+"келгіңіз": [
+"кел<v><iv><prc_vol><p2><frm><sg>",
+"кел<vaux><prc_vol><p2><frm><sg>"
+],
+"келді": [
+"кел<v><iv><ifi><p3><pl>",
+"кел<v><iv><ifi><p3><sg>",
+"кел<vaux><ifi><p3><pl>",
+"кел<vaux><ifi><p3><sg>"
+],
+"келдік": [
+"кел<v><iv><ifi><p1><pl>",
+"кел<vaux><ifi><p1><pl>"
+],
+"келдіңіз": [
+"кел<v><iv><ifi><p2><frm><sg>",
+"кел<vaux><ifi><p2><frm><sg>"
+],
+"келе": [
+"кел<v><iv><gna_impf>",
+"кел<v><iv><prc_impf>",
+"кел<vaux><gna_impf>",
+"кел<vaux><prc_impf>"
+],
+"келеді": [
+"кел<v><iv><aor><p3><pl>",
+"кел<v><iv><aor><p3><sg>",
+"кел<vaux><aor><p3><pl>",
+"кел<vaux><aor><p3><sg>"
+],
+"келесің": [
+"кел<v><iv><aor><p2><sg>",
+"кел<vaux><aor><p2><sg>",
+"келесі<adj><subst><px2sg><nom>",
+"келесі<adj><subst><px2sg><nom>+е<cop><aor><p3><pl>",
+"келесі<adj><subst><px2sg><nom>+е<cop><aor><p3><sg>"
+],
+"келисемін": [],
+"келісамын": [],
+"келісемін": [
+"кел<v><iv><coop><aor><p1><sg>",
+"келіс<v><iv><aor><p1><sg>"
+],
+"келісесің": [
+"кел<v><iv><coop><aor><p2><sg>",
+"келіс<v><iv><aor><p2><sg>"
+],
+"кен": [
+"кен<n><attr>",
+"кен<n><nom>",
+"кен<n><nom>+е<cop><aor><p3><pl>",
+"кен<n><nom>+е<cop><aor><p3><sg>"
+],
+"керек": [
+"керек<adj>",
+"керек<adj>+е<cop><aor><p3><pl>",
+"керек<adj>+е<cop><aor><p3><sg>",
+"керек<adj><subst><nom>",
+"керек<adj><subst><nom>+е<cop><aor><p3><pl>",
+"керек<adj><subst><nom>+е<cop><aor><p3><sg>",
+"керек<n><attr>",
+"керек<n><nom>",
+"керек<n><nom>+е<cop><aor><p3><pl>",
+"керек<n><nom>+е<cop><aor><p3><sg>"
+],
+"кесе": [
+"кес<v><tv><gna_impf>",
+"кес<v><tv><prc_impf>",
+"кесе<adv>",
+"кесе<n><attr>",
+"кесе<n><nom>",
+"кесе<n><nom>+е<cop><aor><p3><pl>",
+"кесе<n><nom>+е<cop><aor><p3><sg>"
+],
+"кесені": [
+"кесе<n><acc>"
+],
+"кетеміз": [
+"кет<v><iv><aor><p1><pl>",
+"кет<v><tv><aor><p1><pl>",
+"кет<vaux><aor><p1><pl>"
+],
+"кеттик": [],
+"кетті": [
+"кет<v><iv><ifi><p3><pl>",
+"кет<v><iv><ifi><p3><sg>",
+"кет<v><tv><ifi><p3><pl>",
+"кет<v><tv><ifi><p3><sg>",
+"кет<vaux><ifi><p3><pl>",
+"кет<vaux><ifi><p3><sg>"
+],
+"кеш": [
+"кеш<adj>",
+"кеш<adj>+е<cop><aor><p3><pl>",
+"кеш<adj>+е<cop><aor><p3><sg>",
+"кеш<adj><advl>",
+"кеш<adj><subst><nom>",
+"кеш<adj><subst><nom>+е<cop><aor><p3><pl>",
+"кеш<adj><subst><nom>+е<cop><aor><p3><sg>",
+"кеш<adv>",
+"кеш<n><attr>",
+"кеш<n><nom>",
+"кеш<n><nom>+е<cop><aor><p3><pl>",
+"кеш<n><nom>+е<cop><aor><p3><sg>",
+"кеш<v><tv><imp><p2><sg>"
+],
+"кеше": [
+"кеш<v><tv><gna_impf>",
+"кеш<v><tv><prc_impf>",
+"кеше<adv>"
+],
+"кеширіңіз": [],
+"кешке": [
+"кеш<adj><subst><dat>",
+"кеш<n><dat>",
+"кешке<adv>"
+],
+"кешки": [],
+"кешкі": [
+"кеш<adv><attr>",
+"кеш<adv><subst><nom>",
+"кеш<adv><subst><nom>+е<cop><aor><p3><pl>",
+"кеш<adv><subst><nom>+е<cop><aor><p3><sg>"
+],
+"кешірініз": [],
+"кең": [
+"кең<adj>",
+"кең<adj>+е<cop><aor><p3><pl>",
+"кең<adj>+е<cop><aor><p3><sg>",
+"кең<adj><advl>",
+"кең<adj><subst><nom>",
+"кең<adj><subst><nom>+е<cop><aor><p3><pl>",
+"кең<adj><subst><nom>+е<cop><aor><p3><sg>",
+"кең<adv>"
+],
+"кеңседе": [
+"кеңсе<adj><subst><loc>",
+"кеңсе<adj><subst><loc>+е<cop><aor><p3><pl>",
+"кеңсе<adj><subst><loc>+е<cop><aor><p3><sg>",
+"кеңсе<n><loc>",
+"кеңсе<n><loc>+е<cop><aor><p3><pl>",
+"кеңсе<n><loc>+е<cop><aor><p3><sg>"
+],
+"киады": [],
+"киді": [
+"ки<v><tv><ifi><p3><pl>",
+"ки<v><tv><ifi><p3><sg>"
+],
+"киеди": [],
+"киеді": [
+"ки<v><tv><aor><p3><pl>",
+"ки<v><tv><aor><p3><sg>"
+],
+"киемін": [
+"ки<v><tv><aor><p1><sg>"
+],
+"киесің": [
+"ки<v><tv><aor><p2><sg>"
+],
+"кииз": [],
+"киим": [],
+"кииніңіз": [],
+"кило": [
+"кило<n><attr>",
+"кило<n><nom>",
+"кило<n><nom>+е<cop><aor><p3><pl>",
+"кило<n><nom>+е<cop><aor><p3><sg>"
+],
+"килт": [],
+"килө": [],
+"киммін": [],
+"кино": [
+"кино<n><attr>",
+"кино<n><nom>",
+"кино<n><nom>+е<cop><aor><p3><pl>",
+"кино<n><nom>+е<cop><aor><p3><sg>"
+],
+"киноға": [
+"кино<n><dat>"
+],
+"кинө": [],
+"киріңіз": [],
+"китап": [],
+"китапты": [],
+"китапхана": [],
+"кишкентай": [],
+"киын": [],
+"кияр": [],
+"киіз": [
+"киіз<adj>",
+"киіз<adj>+е<cop><aor><p3><pl>",
+"киіз<adj>+е<cop><aor><p3><sg>",
+"киіз<adj><advl>",
+"киіз<adj><subst><nom>",
+"киіз<adj><subst><nom>+е<cop><aor><p3><pl>",
+"киіз<adj><subst><nom>+е<cop><aor><p3><sg>",
+"киіз<n><attr>",
+"киіз<n><nom>",
+"киіз<n><nom>+е<cop><aor><p3><pl>",
+"киіз<n><nom>+е<cop><aor><p3><sg>"
+],
+"киім": [
+"киім<n><attr>",
+"киім<n><nom>",
+"киім<n><nom>+е<cop><aor><p3><pl>",
+"киім<n><nom>+е<cop><aor><p3><sg>"
+],
+"киімді": [
+"киім<n>+лы<post>",
+"киім<n><acc>"
+],
+"киінеді": [
+"киін<v><iv><aor><p3><pl>",
+"киін<v><iv><aor><p3><sg>"
+],
+"киінемін": [
+"киін<v><iv><aor><p1><sg>"
+],
+"киіныңыз": [],
+"киінініз": [],
+"киініңіз": [
+"киін<v><iv><imp><p2><frm><sg>"
+],
+"киіңіз": [
+"ки<v><tv><imp><p2><frm><sg>"
+],
+"кобірек": [],
+"козі": [],
+"кой": [],
+"койлек": [],
+"кок": [],
+"коктем": [],
+"кокөніс": [],
+"колда": [],
+"колшатыр": [],
+"колшатырым": [],
+"колым": [],
+"коліктің": [],
+"команда": [
+"команда<n><attr>",
+"команда<n><nom>",
+"команда<n><nom>+е<cop><aor><p3><pl>",
+"команда<n><nom>+е<cop><aor><p3><sg>"
+],
+"комек": [],
+"комектесе": [],
+"комектеседі": [],
+"комектесемін": [],
+"комәнда": [],
+"конамыз": [],
+"конақтар": [],
+"конаққа": [],
+"конақүй": [],
+"конақүйде": [],
+"концерт": [
+"концерт<n><attr>",
+"концерт<n><nom>",
+"концерт<n><nom>+е<cop><aor><p3><pl>",
+"концерт<n><nom>+е<cop><aor><p3><sg>"
+],
+"концертке": [
+"концерт<n><dat>"
+],
+"концэрт": [],
+"коп": [],
+"копір": [],
+"копірден": [],
+"кореміз": [],
+"корпе": [],
+"косылады": [],
+"косыламын": [],
+"коше": [],
+"коқыс": [],
+"коңырау": [],
+"коңілді": [],
+"куз": [],
+"кузде": [],
+"куледі": [],
+"кун": [],
+"курес": [],
+"куресте": [],
+"курте": [],
+"куріш": [],
+"куш": [],
+"кыз": [],
+"кызу": [],
+"кызуың": [],
+"кызыл": [],
+"кызықты": [],
+"кымбат": [],
+"кымбатты": [],
+"кыркүйек": [],
+"кырық": [],
+"кыс": [],
+"кыста": [],
+"кысқа": [],
+"кэйде": [],
+"кэрек": [],
+"кэсе": [],
+"кэттік": [],
+"кэшке": [
+"кэш<n><dat>"
+],
+"кэшіріңіз": [],
+"кілем": [
+"кілем<n><attr>",
+"кілем<n><nom>",
+"кілем<n><nom>+е<cop><aor><p3><pl>",
+"кілем<n><nom>+е<cop><aor><p3><sg>"
+],
+"кілемдер": [
+"кілем<n><pl><nom>",
+"кілем<n><pl><nom>+е<cop><aor><p3><pl>",
+"кілем<n><pl><nom>+е<cop><aor><p3><sg>"
+],
+"кілемі": [
+"кілем<n><px3sp><nom>",
+"кілем<n><px3sp><nom>+е<cop><aor><p3><pl>",
+"кілем<n><px3sp><nom>+е<cop><aor><p3><sg>"
+],
+"кілт": [
+"кілт<n><attr>",
+"кілт<n><nom>",
+"кілт<n><nom>+е<cop><aor><p3><pl>",
+"кілт<n><nom>+е<cop><aor><p3><sg>"
+],
+"кілтімді": [
+"кілт<n><px1sg><acc>"
+],
+"кім": [
+"кім<det><itg>",
+"кім<prn><itg><nom>",
+"кім<prn><itg><nom>+е<cop><aor><p3><pl>",
+"кім<prn><itg><nom>+е<cop><aor><p3><sg>"
+],
+"кіммын": [],
+"кіммін": [
+"кім<prn><itg><nom>+е<cop><aor><p1><sg>"
+],
+"кімнен": [
+"кім<prn><itg><abl>",
+"кім<prn><itg><abl>+е<cop><aor><p3><pl>",
+"кім<prn><itg><abl>+е<cop><aor><p3><sg>"
+],
+"кімнің": [
+"кім<prn><itg><gen>"
+],
+"кімпін": [],
+"кімсіз": [
+"кім<prn><itg>+сыз<post>",
+"кім<prn><itg><nom>+е<cop><aor><p2><frm><sg>"
+],
+"кімсің": [
+"кім<prn><itg><nom>+е<cop><aor><p2><sg>"
+],
+"кіреміз": [
+"кір<v><iv><aor><p1><pl>"
+],
+"кірыңыз": [],
+"кірініз": [],
+"кіріңіз": [
+"кір<adj><subst><px2sg><frm><nom>",
+"кір<adj><subst><px2sg><frm><nom>+е<cop><aor><p3><pl>",
+"кір<adj><subst><px2sg><frm><nom>+е<cop><aor><p3><sg>",
+"кір<n><px2sg><frm><nom>",
+"кір<n><px2sg><frm><nom>+е<cop><aor><p3><pl>",
+"кір<n><px2sg><frm><nom>+е<cop><aor><p3><sg>",
+"кір<v><iv><imp><p2><frm><sg>"
+],
+"кітабы": [
+"кітап<n><px3sp><nom>",
+"кітап<n><px3sp><nom>+е<cop><aor><p3><pl>",
+"кітап<n><px3sp><nom>+е<cop><aor><p3><sg>"
+],
+"кітап": [
+"кітап<n><attr>",
+"кітап<n><nom>",
+"кітап<n><nom>+е<cop><aor><p3><pl>",
+"кітап<n><nom>+е<cop><aor><p3><sg>"
+],
+"кітапды": [],
+"кітаптар": [
+"кітап<n><pl><nom>",
+"кітап<n><pl><nom>+е<cop><aor><p3><pl>",
+"кітап<n><pl><nom>+е<cop><aor><p3><sg>"
+],
+"кітапты": [
+"кітап<n>+лы<post>",
+"кітап<n><acc>"
+],
+"кітаптың": [
+"кітап<n><gen>"
+],
+"кітапті": [],
+"кітапхана": [
+"кітапхана<n><attr>",
+"кітапхана<n><nom>",
+"кітапхана<n><nom>+е<cop><aor><p3><pl>",
+"кітапхана<n><nom>+е<cop><aor><p3><sg>"
+],
+"кітапханада": [
+"кітапхана<n><loc>",
+"кітапхана<n><loc>+е<cop><aor><p3><pl>",
+"кітапхана<n><loc>+е<cop><aor><p3><sg>"
+],
+"кітапханаға": [
+"кітапхана<n><dat>"
+],
+"кішкентай": [
+"кішкентай<adj>",
+"кішкентай<adj>+е<cop><aor><p3><pl>",
+"кішкентай<adj>+е<cop><aor><p3><sg>",
+"кішкентай<adj><subst><nom>",
+"кішкентай<adj><subst><nom>+е<cop><aor><p3><pl>",
+"кішкентай<adj><subst><nom>+е<cop><aor><p3><sg>"
+],
+"күз": [
+"күз<n><attr>",
+"күз<n><nom>",
+"күз<n><nom>+е<cop><aor><p3><pl>",
+"күз<n><nom>+е<cop><aor><p3><sg>"
+],
+"күзда": [],
+"күзде": [
+"күз<n><loc>",
+"күз<n><loc>+е<cop><aor><p3><pl>",
+"күз<n><loc>+е<cop><aor><p3><sg>"
+],
+"күзте": [],
+"күлады": [],
+"күлдік": [
+"күл<v><iv><ifi><p1><pl>"
+],
+"күледи": [],
+"күледі": [
+"күл<v><iv><aor><p3><pl>",
+"күл<v><iv><aor><p3><sg>"
+],
+"күлесің": [
+"күл<v><iv><aor><p2><sg>"
+],
+"күн": [
+"күн<n><attr>",
+"күн<n><nom>",
+"күн<n><nom>+е<cop><aor><p3><pl>",
+"күн<n><nom>+е<cop><aor><p3><sg>"
+],
+"күнде": [
+"күн<n><loc>",
+"күн<n><loc>+е<cop><aor><p3><pl>",
+"күн<n><loc>+е<cop><aor><p3><sg>",
+"күнде<adv>",
+"күнде<v><tv><imp><p2><sg>"
+],
+"күні": [
+"күн<n><px3sp><nom>",
+"күн<n><px3sp><nom>+е<cop><aor><p3><pl>",
+"күн<n><px3sp><nom>+е<cop><aor><p3><sg>"
+],
+"күнің": [
+"күн<n><px2sg><nom>",
+"күн<n><px2sg><nom>+е<cop><aor><p3><pl>",
+"күн<n><px2sg><nom>+е<cop><aor><p3><sg>"
+],
+"күніңді": [
+"күн<n><px2sg><acc>"
+],
+"күніңізді": [
+"күн<n><px2sg><frm><acc>"
+],
+"күрес": [
+"күрес<n><attr>",
+"күрес<n><nom>",
+"күрес<n><nom>+е<cop><aor><p3><pl>",
+"күрес<n><nom>+е<cop><aor><p3><sg>",
+"күрес<v><iv><imp><p2><sg>"
+],
+"күресде": [],
+"күреста": [],
+"күресте": [
+"күрес<n><loc>",
+"күрес<n><loc>+е<cop><aor><p3><pl>",
+"күрес<n><loc>+е<cop><aor><p3><sg>"
+],
+"күресі": [
+"күрес<n><px3sp><nom>",
+"күрес<n><px3sp><nom>+е<cop><aor><p3><pl>",
+"күрес<n><px3sp><nom>+е<cop><aor><p3><sg>"
+],
+"күриш": [],
+"күрте": [
+"күрте<n><attr>",
+"күрте<n><nom>",
+"күрте<n><nom>+е<cop><aor><p3><pl>",
+"күрте<n><nom>+е<cop><aor><p3><sg>"
+],
+"күртемді": [
+"күрте<n><px1sg><acc>"
+],
+"күртені": [
+"күрте<n><acc>"
+],
+"күртенің": [
+"күрте<n><gen>"
+],
+"күріш": [
+"күріш<n><attr>",
+"күріш<n><nom>",
+"күріш<n><nom>+е<cop><aor><p3><pl>",
+"күріш<n><nom>+е<cop><aor><p3><sg>"
+],
+"күтеміз": [
+"күт<v><tv><aor><p1><pl>"
+],
+"күтемін": [
+"күт<v><tv><aor><p1><sg>"
+],
+"күтіп": [
+"күт<v><tv><gna_perf>",
+"күт<v><tv><prc_perf>"
+],
+"күш": [
+"күш<n><attr>",
+"күш<n><nom>",
+"күш<n><nom>+е<cop><aor><p3><pl>",
+"күш<n><nom>+е<cop><aor><p3><sg>"
+],
+"кұлақ": [],
+"кұс": [],
+"кәмпит": [
+"кәмпит<n><attr>",
+"кәмпит<n><nom>",
+"кәмпит<n><nom>+е<cop><aor><p3><pl>",
+"кәмпит<n><nom>+е<cop><aor><p3><sg>"
+],
+"кәри": [],
+"кәрта": [],
+"кәртоп": [],
+"кәрі": [
+"кәр<n><px3sp><nom>",
+"кәр<n><px3sp><nom>+е<cop><aor><p3><pl>",
+"кәр<n><px3sp><nom>+е<cop><aor><p3><sg>",
+"кәрі<adj>",
+"кәрі<adj>+е<cop><aor><p3><pl>",
+"кәрі<adj>+е<cop><aor><p3><sg>",
+"кәрі<adj><subst><nom>",
+"кәрі<adj><subst><nom>+е<cop><aor><p3><pl>",
+"кәрі<adj><subst><nom>+е<cop><aor><p3><sg>"
+],
+"көбирек": [],
+"көбірек": [
+"көбірек<adv>",
+"көбірек<det><qnt>",
+"көп<adj><comp>",
+"көп<adj><comp>+е<cop><aor><p3><pl>",
+"көп<adj><comp>+е<cop><aor><p3><sg>",
+"көп<adj><comp><advl>",
+"көп<adj><comp><subst><nom>",
+"көп<adj><comp><subst><nom>+е<cop><aor><p3><pl>",
+"көп<adj><comp><subst><nom>+е<cop><aor><p3><sg>"
+],
+"көз": [
+"көз<n><attr>",
+"көз<n><nom>",
+"көз<n><nom>+е<cop><aor><p3><pl>",
+"көз<n><nom>+е<cop><aor><p3><sg>"
+],
+"көзи": [],
+"көзі": [
+"көз<n><px3sp><nom>",
+"көз<n><px3sp><nom>+е<cop><aor><p3><pl>",
+"көз<n><px3sp><nom>+е<cop><aor><p3><sg>"
+],
+"көзім": [
+"көз<n><px1sg><nom>",
+"көз<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"көз<n><px1sg><nom>+е<cop><aor><p3><sg>"
+],
+"көйлек": [
+"көйлек<n><attr>",
+"көйлек<n><nom>",
+"көйлек<n><nom>+е<cop><aor><p3><pl>",
+"көйлек<n><nom>+е<cop><aor><p3><sg>"
+],
+"көк": [
+"көк<adj>",
+"көк<adj>+е<cop><aor><p3><pl>",
+"көк<adj>+е<cop><aor><p3><sg>",
+"көк<adj><subst><nom>",
+"көк<adj><subst><nom>+е<cop><aor><p3><pl>",
+"көк<adj><subst><nom>+е<cop><aor><p3><sg>",
+"көк<n><attr>",
+"көк<n><nom>",
+"көк<n><nom>+е<cop><aor><p3><pl>",
+"көк<n><nom>+е<cop><aor><p3><sg>"
+],
+"көктем": [
+"көктем<n><attr>",
+"көктем<n><nom>",
+"көктем<n><nom>+е<cop><aor><p3><pl>",
+"көктем<n><nom>+е<cop><aor><p3><sg>"
+],
+"көктемде": [
+"көктем<n><loc>",
+"көктем<n><loc>+е<cop><aor><p3><pl>",
+"көктем<n><loc>+е<cop><aor><p3><sg>",
+"көктемде<adv>"
+],
+"көкөнис": [],
+"көкөніс": [
+"көкөніс<n><attr>",
+"көкөніс<n><nom>",
+"көкөніс<n><nom>+е<cop><aor><p3><pl>",
+"көкөніс<n><nom>+е<cop><aor><p3><sg>"
+],
+"көлде": [
+"көл<n><loc>",
+"көл<n><loc>+е<cop><aor><p3><pl>",
+"көл<n><loc>+е<cop><aor><p3><sg>"
+],
+"көлдер": [
+"көл<n><pl><nom>",
+"көл<n><pl><nom>+е<cop><aor><p3><pl>",
+"көл<n><pl><nom>+е<cop><aor><p3><sg>"
+],
+"көлдің": [
+"көл<n><gen>",
+"көлді<adj><subst><px2sg><nom>",
+"көлді<adj><subst><px2sg><nom>+е<cop><aor><p3><pl>",
+"көлді<adj><subst><px2sg><nom>+е<cop><aor><p3><sg>"
+],
+"көликтің": [],
+"көлігі": [
+"көлік<adj><subst><px3sp><nom>",
+"көлік<adj><subst><px3sp><nom>+е<cop><aor><p3><pl>",
+"көлік<adj><subst><px3sp><nom>+е<cop><aor><p3><sg>",
+"көлік<n><px3sp><nom>",
+"көлік<n><px3sp><nom>+е<cop><aor><p3><pl>",
+"көлік<n><px3sp><nom>+е<cop><aor><p3><sg>"
+],
+"көлігім": [
+"көлік<adj><subst><px1sg><nom>",
+"көлік<adj><subst><px1sg><nom>+е<cop><aor><p3><pl>",
+"көлік<adj><subst><px1sg><nom>+е<cop><aor><p3><sg>",
+"көлік<n><px1sg><nom>",
+"көлік<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"көлік<n><px1sg><nom>+е<cop><aor><p3><sg>"
+],
+"көлікдің": [],
+"көліктың": [],
+"көліктін": [],
+"көліктің": [
+"көлік<adj><subst><gen>",
+"көлік<n><gen>"
+],
+"көманда": [],
+"көмегіңіз": [
+"көмек<n><px2sg><frm><nom>",
+"көмек<n><px2sg><frm><nom>+е<cop><aor><p3><pl>",
+"көмек<n><px2sg><frm><nom>+е<cop><aor><p3><sg>"
+],
+"көмек": [
+"көмек<n><attr>",
+"көмек<n><nom>",
+"көмек<n><nom>+е<cop><aor><p3><pl>",
+"көмек<n><nom>+е<cop><aor><p3><sg>"
+],
+"көмекке": [
+"көмек<n><dat>"
+],
+"көмектесады": [],
+"көмектесамын": [],
+"көмектесе": [
+"көмектес<v><tv><gna_impf>",
+"көмектес<v><tv><prc_impf>"
+],
+"көмектеседи": [],
+"көмектеседі": [
+"көмектес<v><tv><aor><p3><pl>",
+"көмектес<v><tv><aor><p3><sg>"
+],
+"көмектесемин": [],
+"көмектесемін": [
+"көмектес<v><tv><aor><p1><sg>"
+],
+"көмектесесің": [
+"көмектес<v><tv><aor><p2><sg>"
+],
+"көнцерт": [],
+"көнілді": [
+"көн<v><tv><pass><ifi><p3><pl>",
+"көн<v><tv><pass><ifi><p3><sg>"
+],
+"көп": [
+"көп<adj>",
+"көп<adj>+е<cop><aor><p3><pl>",
+"көп<adj>+е<cop><aor><p3><sg>",
+"көп<adj><advl>",
+"көп<adj><subst><nom>",
+"көп<adj><subst><nom>+е<cop><aor><p3><pl>",
+"көп<adj><subst><nom>+е<cop><aor><p3><sg>",
+"көп<adv>",
+"көп<det><qnt>"
+],
+"көпир": [],
+"көпирден": [],
+"көпір": [
+"көпір<n><attr>",
+"көпір<n><nom>",
+"көпір<n><nom>+е<cop><aor><p3><pl>",
+"көпір<n><nom>+е<cop><aor><p3><sg>",
+"көпір<v><iv><imp><p2><sg>"
+],
+"көпірдан": [],
+"көпірден": [
+"көпір<n><abl>",
+"көпір<n><abl>+е<cop><aor><p3><pl>",
+"көпір<n><abl>+е<cop><aor><p3><sg>"
+],
+"көпірді": [
+"көпір<n><acc>",
+"көпір<v><iv><ifi><p3><pl>",
+"көпір<v><iv><ifi><p3><sg>"
+],
+"көпіртен": [],
+"көрамыз": [],
+"көрдік": [
+"көр<v><tv><ifi><p1><pl>",
+"көр<vaux><ifi><p1><pl>"
+],
+"көрдім": [
+"көр<v><tv><ifi><p1><sg>",
+"көр<vaux><ifi><p1><sg>"
+],
+"көремиз": [],
+"көреміз": [
+"көр<v><tv><aor><p1><pl>",
+"көр<vaux><aor><p1><pl>"
+],
+"көремін": [
+"көр<v><tv><aor><p1><sg>",
+"көр<vaux><aor><p1><sg>"
+],
+"көресіз": [
+"көр<v><tv><aor><p2><frm><sg>",
+"көр<vaux><aor><p2><frm><sg>"
+],
+"көрпе": [
+"көрпе<n><attr>",
+"көрпе<n><nom>",
+"көрпе<n><nom>+е<cop><aor><p3><pl>",
+"көрпе<n><nom>+е<cop><aor><p3><sg>"
+],
+"көрпелер": [
+"көрпе<n><pl><nom>",
+"көрпе<n><pl><nom>+е<cop><aor><p3><pl>",
+"көрпе<n><pl><nom>+е<cop><aor><p3><sg>"
+],
+"көру": [
+"көр<v><tv><ger><nom>",
+"көр<vaux><ger><nom>",
+"көру<n><attr>",
+"көру<n><nom>",
+"көру<n><nom>+е<cop><aor><p3><pl>",
+"көру<n><nom>+е<cop><aor><p3><sg>"
+],
+"көршілер": [
+"көрші<n><pl><nom>",
+"көрші<n><pl><nom>+е<cop><aor><p3><pl>",
+"көрші<n><pl><nom>+е<cop><aor><p3><sg>"
+],
+"көршіме": [
+"көрші<n><px1sg><dat>"
+],
+"көршіміз": [
+"көрші<n><nom>+е<cop><aor><p1><pl>",
+"көрші<n><px1pl><nom>",
+"көрші<n><px1pl><nom>+е<cop><aor><p3><pl>",
+"көрші<n><px1pl><nom>+е<cop><aor><p3><sg>"
+],
+"көше": [
+"көш<v><iv><gna_impf>",
+"көш<v><iv><prc_impf>",
+"көше<n><attr>",
+"көше<n><nom>",
+"көше<n><nom>+е<cop><aor><p3><pl>",
+"көше<n><nom>+е<cop><aor><p3><sg>"
+],
+"көшеде": [
+"көше<n><loc>",
+"көше<n><loc>+е<cop><aor><p3><pl>",
+"көше<n><loc>+е<cop><aor><p3><sg>"
+],
+"көңилді": [],
+"көңілді": [
+"көңіл<n>+лы<post>",
+"көңіл<n><acc>",
+"көңілді<adj>",
+"көңілді<adj>+е<cop><aor><p3><pl>",
+"көңілді<adj>+е<cop><aor><p3><sg>",
+"көңілді<adj><advl>",
+"көңілді<adj><subst><nom>",
+"көңілді<adj><subst><nom>+е<cop><aor><p3><pl>",
+"көңілді<adj><subst><nom>+е<cop><aor><p3><sg>"
+],
+"көңілдімін": [
+"көңілді<adj>+е<cop><aor><p1><sg>",
+"көңілді<adj><subst><nom>+е<cop><aor><p1><sg>"
+],
+"литр": [
+"литр<n><attr>",
+"литр<n><nom>",
+"литр<n><nom>+е<cop><aor><p3><pl>",
+"литр<n><nom>+е<cop><aor><p3><sg>"
+],
+"литри": [],
+"литрі": [
+"литр<n><px3sp><nom>",
+"литр<n><px3sp><nom>+е<cop><aor><p3><pl>",
+"литр<n><px3sp><nom>+е<cop><aor><p3><sg>"
+],
+"лондонда": [],
+"лондоннан": [],
+"лондоннанмын": [],
+"лондоннән": [],
+"лөндоннан": [],
+"ма": [
+"ма<qst>"
+],
+"маган": [],
+"мазірде": [],
+"май": [
+"май<n><attr>",
+"май<n><nom>",
+"май<n><nom>+е<cop><aor><p3><pl>",
+"май<n><nom>+е<cop><aor><p3><sg>"
+],
+"маймен": [
+"май<n><ins>"
+],
+"мама": [
+"мама<n><attr>",
+"мама<n><nom>",
+"мама<n><nom>+е<cop><aor><p3><pl>",
+"мама<n><nom>+е<cop><aor><p3><sg>"
+],
+"мамандығым": [
+"мамандық<n><px1sg><nom>",
+"мамандық<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"мамандық<n><px1sg><nom>+е<cop><aor><p3><sg>"
+],
+"мамандығың": [
+"мамандық<n><px2sg><nom>",
+"мамандық<n><px2sg><nom>+е<cop><aor><p3><pl>",
+"мамандық<n><px2sg><nom>+е<cop><aor><p3><sg>"
+],
+"мамыр": [
+"мамыр<n><attr>",
+"мамыр<n><nom>",
+"мамыр<n><nom>+е<cop><aor><p3><pl>",
+"мамыр<n><nom>+е<cop><aor><p3><sg>"
+],
+"мамырда": [
+"мамыр<n><loc>",
+"мамыр<n><loc>+е<cop><aor><p3><pl>",
+"мамыр<n><loc>+е<cop><aor><p3><sg>"
+],
+"мамырде": [],
+"мамырта": [],
+"маусим": [],
+"маусым": [
+"маусым<n><attr>",
+"маусым<n><nom>",
+"маусым<n><nom>+е<cop><aor><p3><pl>",
+"маусым<n><nom>+е<cop><aor><p3><sg>"
+],
+"маусымда": [
+"маусым<n><loc>",
+"маусым<n><loc>+е<cop><aor><p3><pl>",
+"маусым<n><loc>+е<cop><aor><p3><sg>"
+],
+"маусымнан": [
+"маусым<n><abl>",
+"маусым<n><abl>+е<cop><aor><p3><pl>",
+"маусым<n><abl>+е<cop><aor><p3><sg>"
+],
+"машина": [
+"машина<n><attr>",
+"машина<n><nom>",
+"машина<n><nom>+е<cop><aor><p3><pl>",
+"машина<n><nom>+е<cop><aor><p3><sg>"
+],
+"машинамен": [
+"машина<n><ins>"
+],
+"маған": [
+"мен<prn><pers><p1><sg><dat>"
+],
+"мағынасы": [
+"мағына<n><px3sp><nom>",
+"мағына<n><px3sp><nom>+е<cop><aor><p3><pl>",
+"мағына<n><px3sp><nom>+е<cop><aor><p3><sg>"
+],
+"мағынасын": [
+"мағына<n><px3sp><acc>"
+],
+"маұсым": [],
+"ме": [
+"ма<qst>"
+],
+"мезгил": [],
+"мезгіл": [
+"мезгіл<n><attr>",
+"мезгіл<n><nom>",
+"мезгіл<n><nom>+е<cop><aor><p3><pl>",
+"мезгіл<n><nom>+е<cop><aor><p3><sg>"
+],
+"мейирбике": [],
+"мейирімді": [],
+"мейрамхана": [
+"мейрамхана<n><attr>",
+"мейрамхана<n><nom>",
+"мейрамхана<n><nom>+е<cop><aor><p3><pl>",
+"мейрамхана<n><nom>+е<cop><aor><p3><sg>"
+],
+"мейрамханада": [
+"мейрамхана<n><loc>",
+"мейрамхана<n><loc>+е<cop><aor><p3><pl>",
+"мейрамхана<n><loc>+е<cop><aor><p3><sg>"
+],
+"мейрамханаде": [],
+"мейрамханата": [],
+"мейрәмхана": [],
+"мейірбике": [],
+"мейірімді": [
+"мейір<n><px1sg><acc>",
+"мейірім<n>+лы<post>",
+"мейірім<n><acc>",
+"мейірімді<adj>",
+"мейірімді<adj>+е<cop><aor><p3><pl>",
+"мейірімді<adj>+е<cop><aor><p3><sg>",
+"мейірімді<adj><advl>",
+"мейірімді<adj><subst><nom>",
+"мейірімді<adj><subst><nom>+е<cop><aor><p3><pl>",
+"мейірімді<adj><subst><nom>+е<cop><aor><p3><sg>"
+],
+"мекенжайы": [
+"мекенжай<n><px3sp><nom>",
+"мекенжай<n><px3sp><nom>+е<cop><aor><p3><pl>",
+"мекенжай<n><px3sp><nom>+е<cop><aor><p3><sg>"
+],
+"мекенжайымды": [
+"мекенжай<n><px1sg><acc>"
+],
+"мекенжайыңыз": [
+"мекенжай<n><px2sg><frm><nom>",
+"мекенжай<n><px2sg><frm><nom>+е<cop><aor><p3><pl>",
+"мекенжай<n><px2sg><frm><nom>+е<cop><aor><p3><sg>"
+],
+"мектеп": [
+"мектеп<n><attr>",
+"мектеп<n><nom>",
+"мектеп<n><nom>+е<cop><aor><p3><pl>",
+"мектеп<n><nom>+е<cop><aor><p3><sg>"
+],
+"мектепде": [],
+"мектепке": [
+"мектеп<n><dat>"
+],
+"мектепта": [],
+"мектепте": [
+"мектеп<n><loc>",
+"мектеп<n><loc>+е<cop><aor><p3><pl>",
+"мектеп<n><loc>+е<cop><aor><p3><sg>"
+],
+"мен": [
+"мен<cnjcoo>",
+"мен<post>",
+"мен<prn><pers><p1><sg><nom>"
+],
+"менде": [
+"мен<prn><pers><p1><sg><loc>"
+],
+"мениң": [],
+"меның": [],
+"мені": [
+"мен<prn><pers><p1><sg><acc>"
+],
+"менін": [],
+"менің": [
+"мен<prn><pers><p1><sg><gen>"
+],
+"мерекеге": [
+"мереке<n><dat>"
+],
+"мерекеда": [],
+"мерекеде": [
+"мереке<n><loc>",
+"мереке<n><loc>+е<cop><aor><p3><pl>",
+"мереке<n><loc>+е<cop><aor><p3><sg>"
+],
+"мерекесі": [
+"мереке<n><px3sp><nom>",
+"мереке<n><px3sp><nom>+е<cop><aor><p3><pl>",
+"мереке<n><px3sp><nom>+е<cop><aor><p3><sg>"
+],
+"мерекете": [],
+"миллион": [
+"миллион<n><attr>",
+"миллион<n><nom>",
+"миллион<n><nom>+е<cop><aor><p3><pl>",
+"миллион<n><nom>+е<cop><aor><p3><sg>",
+"миллион<num>",
+"миллион<num><subst><nom>",
+"миллион<num><subst><nom>+е<cop><aor><p3><pl>",
+"миллион<num><subst><nom>+е<cop><aor><p3><sg>"
+],
+"миллиөн": [],
+"мина": [
+"мина<n><attr>",
+"мина<n><nom>",
+"мина<n><nom>+е<cop><aor><p3><pl>",
+"мина<n><nom>+е<cop><aor><p3><sg>"
+],
+"минезі": [],
+"минут": [
+"минут<n><attr>",
+"минут<n><nom>",
+"минут<n><nom>+е<cop><aor><p3><pl>",
+"минут<n><nom>+е<cop><aor><p3><sg>"
+],
+"минұт": [],
+"монғол": [
+"моңғол<n><attr>",
+"моңғол<n><nom>",
+"моңғол<n><nom>+е<cop><aor><p3><pl>",
+"моңғол<n><nom>+е<cop><aor><p3><sg>"
+],
+"моңгол": [],
+"моңғол": [
+"моңғол<n><attr>",
+"моңғол<n><nom>",
+"моңғол<n><nom>+е<cop><aor><p3><pl>",
+"моңғол<n><nom>+е<cop><aor><p3><sg>"
+],
+"моңғолия": [],
+"моңғолияның": [],
+"музика": [],
+"музыка": [
+"музыка<n><attr>",
+"музыка<n><nom>",
+"музыка<n><nom>+е<cop><aor><p3><pl>",
+"музыка<n><nom>+е<cop><aor><p3><sg>"
+],
+"музыкаға": [
+"музыка<n><dat>"
+],
+"музыкә": [],
+"мумкін": [],
+"муражай": [],
+"мурын": [],
+"муғалім": [],
+"мыкты": [],
+"мын": [],
+"мына": [
+"мына<det><dem>",
+"мына<ij>",
+"мына<prn><dem><nom>",
+"мына<prn><dem><nom>+е<cop><aor><p3><pl>",
+"мына<prn><dem><nom>+е<cop><aor><p3><sg>"
+],
+"мынә": [],
+"мысык": [],
+"мысыктың": [],
+"мысық": [
+"мысық<adj>",
+"мысық<adj>+е<cop><aor><p3><pl>",
+"мысық<adj>+е<cop><aor><p3><sg>",
+"мысық<adj><advl>",
+"мысық<adj><subst><nom>",
+"мысық<adj><subst><nom>+е<cop><aor><p3><pl>",
+"мысық<adj><subst><nom>+е<cop><aor><p3><sg>",
+"мысық<n><attr>",
+"мысық<n><nom>",
+"мысық<n><nom>+е<cop><aor><p3><pl>",
+"мысық<n><nom>+е<cop><aor><p3><sg>"
+],
+"мысықдың": [],
+"мысықтын": [],
+"мысықтың": [
+"мысық<adj><subst><gen>",
+"мысық<n><gen>"
+],
+"мысықтің": [],
+"мықты": [
+"мықты<adj>",
+"мықты<adj>+е<cop><aor><p3><pl>",
+"мықты<adj>+е<cop><aor><p3><sg>",
+"мықты<adj><advl>",
+"мықты<adj><subst><nom>",
+"мықты<adj><subst><nom>+е<cop><aor><p3><pl>",
+"мықты<adj><subst><nom>+е<cop><aor><p3><sg>",
+"мықты<adv>"
+],
+"мықтысың": [
+"мықты<adj>+е<cop><aor><p2><sg>",
+"мықты<adj><subst><nom>+е<cop><aor><p2><sg>"
+],
+"мың": [
+"мың<n><attr>",
+"мың<n><nom>",
+"мың<n><nom>+е<cop><aor><p3><pl>",
+"мың<n><nom>+е<cop><aor><p3><sg>",
+"мың<num>",
+"мың<num><subst><nom>",
+"мың<num><subst><nom>+е<cop><aor><p3><pl>",
+"мың<num><subst><nom>+е<cop><aor><p3><sg>"
+],
+"мэйрамхана": [],
+"мэктеп": [],
+"мэн": [],
+"мэнің": [],
+"мінді": [
+"мін<n>+лы<post>",
+"мін<n><acc>",
+"мін<v><iv><ifi><p3><pl>",
+"мін<v><iv><ifi><p3><sg>",
+"мінді<adj>",
+"мінді<adj>+е<cop><aor><p3><pl>",
+"мінді<adj>+е<cop><aor><p3><sg>",
+"мінді<adj><advl>",
+"мінді<adj><subst><nom>",
+"мінді<adj><subst><nom>+е<cop><aor><p3><pl>",
+"мінді<adj><subst><nom>+е<cop><aor><p3><sg>"
+],
+"міне": [
+"мін<v><iv><gna_impf>",
+"мін<v><iv><prc_impf>",
+"міне<adv>",
+"міне<ij>",
+"міне<v><tv><imp><p2><sg>"
+],
+"мінезі": [
+"мінез<n><px3sp><nom>",
+"мінез<n><px3sp><nom>+е<cop><aor><p3><pl>",
+"мінез<n><px3sp><nom>+е<cop><aor><p3><sg>"
+],
+"мініп": [
+"мін<v><iv><gna_perf>",
+"мін<v><iv><prc_perf>"
+],
+"мүмкин": [],
+"мүмкін": [
+"мүмкін<adj>",
+"мүмкін<adj>+е<cop><aor><p3><pl>",
+"мүмкін<adj>+е<cop><aor><p3><sg>",
+"мүмкін<adj><advl>",
+"мүмкін<adj><subst><nom>",
+"мүмкін<adj><subst><nom>+е<cop><aor><p3><pl>",
+"мүмкін<adj><subst><nom>+е<cop><aor><p3><sg>",
+"мүмкін<adv>"
+],
+"мұгалім": [],
+"мұзыка": [],
+"мұражай": [
+"мұражай<n><attr>",
+"мұражай<n><nom>",
+"мұражай<n><nom>+е<cop><aor><p3><pl>",
+"мұражай<n><nom>+е<cop><aor><p3><sg>"
+],
+"мұражайда": [
+"мұражай<n><loc>",
+"мұражай<n><loc>+е<cop><aor><p3><pl>",
+"мұражай<n><loc>+е<cop><aor><p3><sg>"
+],
+"мұражайға": [
+"мұражай<n><dat>"
+],
+"мұрны": [
+"мұрын<n><px3sp><nom>",
+"мұрын<n><px3sp><nom>+е<cop><aor><p3><pl>",
+"мұрын<n><px3sp><nom>+е<cop><aor><p3><sg>"
+],
+"мұрын": [
+"мұрын<n><attr>",
+"мұрын<n><nom>",
+"мұрын<n><nom>+е<cop><aor><p3><pl>",
+"мұрын<n><nom>+е<cop><aor><p3><sg>"
+],
+"мұғалим": [],
+"мұғалім": [
+"мұғалім<n><attr>",
+"мұғалім<n><nom>",
+"мұғалім<n><nom>+е<cop><aor><p3><pl>",
+"мұғалім<n><nom>+е<cop><aor><p3><sg>"
+],
+"мұғаліммін": [
+"мұғалім<n><nom>+е<cop><aor><p1><sg>"
+],
+"мұғалімнен": [
+"мұғалім<n><abl>",
+"мұғалім<n><abl>+е<cop><aor><p3><pl>",
+"мұғалім<n><abl>+е<cop><aor><p3><sg>"
+],
+"мәзирде": [],
+"мәзір": [
+"мәзір<n><attr>",
+"мәзір<n><nom>",
+"мәзір<n><nom>+е<cop><aor><p3><pl>",
+"мәзір<n><nom>+е<cop><aor><p3><sg>"
+],
+"мәзірда": [],
+"мәзірде": [
+"мәзір<n><loc>",
+"мәзір<n><loc>+е<cop><aor><p3><pl>",
+"мәзір<n><loc>+е<cop><aor><p3><sg>"
+],
+"мәзірте": [],
+"мәма": [],
+"мәусым": [],
+"мәшина": [],
+"нан": [
+"нан<adj>",
+"нан<adj>+е<cop><aor><p3><pl>",
+"нан<adj>+е<cop><aor><p3><sg>",
+"нан<adj><advl>",
+"нан<adj><subst><nom>",
+"нан<adj><subst><nom>+е<cop><aor><p3><pl>",
+"нан<adj><subst><nom>+е<cop><aor><p3><sg>",
+"нан<n><attr>",
+"нан<n><nom>",
+"нан<n><nom>+е<cop><aor><p3><pl>",
+"нан<n><nom>+е<cop><aor><p3><sg>",
+"нан<v><iv><imp><p2><sg>"
+],
+"наукас": [],
+"науриз": [],
+"наурыз": [
+"наурыз<n><attr>",
+"наурыз<n><nom>",
+"наурыз<n><nom>+е<cop><aor><p3><pl>",
+"наурыз<n><nom>+е<cop><aor><p3><sg>"
+],
+"наурызда": [
+"наурыз<n><loc>",
+"наурыз<n><loc>+е<cop><aor><p3><pl>",
+"наурыз<n><loc>+е<cop><aor><p3><sg>"
+],
+"наурызде": [],
+"наурызды": [
+"наурыз<n>+лы<post>",
+"наурыз<n><acc>"
+],
+"наурызта": [],
+"науқас": [
+"науқас<n><attr>",
+"науқас<n><nom>",
+"науқас<n><nom>+е<cop><aor><p3><pl>",
+"науқас<n><nom>+е<cop><aor><p3><sg>"
+],
+"науқассыз": [
+"науқас<n>+сыз<post>",
+"науқас<n><nom>+е<cop><aor><p2><frm><sg>"
+],
+"науқасқа": [
+"науқас<n><dat>"
+],
+"наұрыз": [],
+"не": [
+"не<cnjcoo>",
+"не<prn><itg><nom>",
+"не<prn><itg><nom>+е<cop><aor><p3><pl>",
+"не<prn><itg><nom>+е<cop><aor><p3><sg>"
+],
+"немен": [
+"не<prn><itg><ins>"
+],
+"неше": [
+"не<prn><itg><equ>",
+"не<prn><itg><equ>+е<cop><aor><p3><pl>",
+"не<prn><itg><equ>+е<cop><aor><p3><sg>",
+"неше<num><itg>",
+"неше<num><itg><subst><nom>",
+"неше<num><itg><subst><nom>+е<cop><aor><p3><pl>",
+"неше<num><itg><subst><nom>+е<cop><aor><p3><sg>"
+],
+"номірің": [],
+"нән": [],
+"нәурыз": [],
+"нөмирің": [],
+"нөмірың": [],
+"нөмірі": [
+"нөмір<n><px3sp><nom>",
+"нөмір<n><px3sp><nom>+е<cop><aor><p3><pl>",
+"нөмір<n><px3sp><nom>+е<cop><aor><p3><sg>"
+],
+"нөмірін": [
+"нөмір<n><px3sp><acc>"
+],
+"нөмірің": [
+"нөмір<n><px2sg><nom>",
+"нөмір<n><px2sg><nom>+е<cop><aor><p3><pl>",
+"нөмір<n><px2sg><nom>+е<cop><aor><p3><sg>"
+],
+"о": [
+"о<ij>",
+"ол<prn><pers><p3><sg><nom>"
+],
+"озенде": [],
+"ой": [
+"ой<ij>",
+"ой<n><attr>",
+"ой<n><nom>",
+"ой<n><nom>+е<cop><aor><p3><pl>",
+"ой<n><nom>+е<cop><aor><p3><sg>",
+"ой<v><tv><imp><p2><sg>"
+],
+"ойин": [],
+"ойлаймын": [
+"ойла<v><tv><aor><p1><sg>"
+],
+"ойлайсың": [
+"ойла<v><tv><aor><p2><sg>"
+],
+"ойнай": [
+"ойна<v><tv><gna_impf>",
+"ойна<v><tv><prc_impf>"
+],
+"ойнайды": [
+"ойна<v><tv><aor><p3><pl>",
+"ойна<v><tv><aor><p3><sg>"
+],
+"ойнайді": [],
+"ойнаймыз": [
+"ойна<v><tv><aor><p1><pl>"
+],
+"ойнаймын": [
+"ойна<v><tv><aor><p1><sg>"
+],
+"ойнайміз": [],
+"ойнайсың": [
+"ойна<v><tv><aor><p2><sg>"
+],
+"ойнап": [
+"ойна<v><tv><gna_perf>",
+"ойна<v><tv><prc_perf>"
+],
+"ойнағым": [
+"ойна<v><tv><prc_vol><p1><sg>"
+],
+"ойын": [
+"ой<n><px3sp><acc>",
+"ойын<n><attr>",
+"ойын<n><nom>",
+"ойын<n><nom>+е<cop><aor><p3><pl>",
+"ойын<n><nom>+е<cop><aor><p3><sg>"
+],
+"ойыным": [
+"ойын<n><px1sg><nom>",
+"ойын<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"ойын<n><px1sg><nom>+е<cop><aor><p3><sg>"
+],
+"окиды": [],
+"окимын": [],
+"окушы": [],
+"окінішке": [],
+"ол": [
+"ол<det><dem>",
+"ол<prn><dem><nom>",
+"ол<prn><dem><nom>+е<cop><aor><p3><pl>",
+"ол<prn><dem><nom>+е<cop><aor><p3><sg>",
+"ол<prn><pers><p3><sg><nom>"
+],
+"олар": [
+"ол<prn><dem><pl><nom>",
+"ол<prn><dem><pl><nom>+е<cop><aor><p3><pl>",
+"ол<prn><dem><pl><nom>+е<cop><aor><p3><sg>",
+"олар<prn><pers><p3><pl><nom>",
+"олар<prn><pers><p3><pl><nom>+е<cop><aor><p3><pl>",
+"олар<prn><pers><p3><pl><nom>+е<cop><aor><p3><sg>"
+],
+"олгийде": [],
+"олшем": [],
+"омір": [],
+"он": [
+"он<num>",
+"он<num><subst><nom>",
+"он<num><subst><nom>+е<cop><aor><p3><pl>",
+"он<num><subst><nom>+е<cop><aor><p3><sg>"
+],
+"онай": [],
+"онда": [
+"ол<prn><dem><loc>",
+"ол<prn><dem><loc>+е<cop><aor><p3><pl>",
+"ол<prn><dem><loc>+е<cop><aor><p3><sg>",
+"ол<prn><pers><p3><sg><loc>",
+"он<num><subst><loc>",
+"он<num><subst><loc>+е<cop><aor><p3><pl>",
+"он<num><subst><loc>+е<cop><aor><p3><sg>",
+"онда<adv>",
+"онда<cnjsub>"
+],
+"оннан": [
+"он<num><subst><abl>",
+"он<num><subst><abl>+е<cop><aor><p3><pl>",
+"он<num><subst><abl>+е<cop><aor><p3><sg>"
+],
+"онтүстік": [],
+"оның": [
+"ол<prn><dem><gen>",
+"ол<prn><pers><p3><sg><gen>",
+"он<num><subst><px2sg><nom>",
+"он<num><subst><px2sg><nom>+е<cop><aor><p3><pl>",
+"он<num><subst><px2sg><nom>+е<cop><aor><p3><sg>"
+],
+"онға": [
+"он<num><subst><dat>"
+],
+"орин": [],
+"орманга": [],
+"орманге": [],
+"орманда": [
+"орман<n><loc>",
+"орман<n><loc>+е<cop><aor><p3><pl>",
+"орман<n><loc>+е<cop><aor><p3><sg>"
+],
+"орманде": [],
+"орманта": [],
+"орманға": [
+"орман<n><dat>"
+],
+"орманқа": [],
+"орталыкта": [],
+"орталығы": [
+"орталық<adj><subst><px3sp><nom>",
+"орталық<adj><subst><px3sp><nom>+е<cop><aor><p3><pl>",
+"орталық<adj><subst><px3sp><nom>+е<cop><aor><p3><sg>",
+"орталық<n><px3sp><nom>",
+"орталық<n><px3sp><nom>+е<cop><aor><p3><pl>",
+"орталық<n><px3sp><nom>+е<cop><aor><p3><sg>"
+],
+"орталығында": [
+"орталық<adj><subst><px3sp><loc>",
+"орталық<adj><subst><px3sp><loc>+е<cop><aor><p3><pl>",
+"орталық<adj><subst><px3sp><loc>+е<cop><aor><p3><sg>",
+"орталық<n><px3sp><loc>",
+"орталық<n><px3sp><loc>+е<cop><aor><p3><pl>",
+"орталық<n><px3sp><loc>+е<cop><aor><p3><sg>"
+],
+"орталықда": [],
+"орталықта": [
+"орталық<adj><subst><loc>",
+"орталық<adj><subst><loc>+е<cop><aor><p3><pl>",
+"орталық<adj><subst><loc>+е<cop><aor><p3><sg>",
+"орталық<n><loc>",
+"орталық<n><loc>+е<cop><aor><p3><pl>",
+"орталық<n><loc>+е<cop><aor><p3><sg>"
+],
+"орталықте": [],
+"орын": [
+"орын<n><attr>",
+"орын<n><nom>",
+"орын<n><nom>+е<cop><aor><p3><pl>",
+"орын<n><nom>+е<cop><aor><p3><sg>"
+],
+"орындык": [],
+"орындық": [
+"орындық<n><attr>",
+"орындық<n><nom>",
+"орындық<n><nom>+е<cop><aor><p3><pl>",
+"орындық<n><nom>+е<cop><aor><p3><sg>"
+],
+"орындықтар": [
+"орындық<n><pl><nom>",
+"орындық<n><pl><nom>+е<cop><aor><p3><pl>",
+"орындық<n><pl><nom>+е<cop><aor><p3><sg>"
+],
+"орындыққа": [
+"орындық<n><dat>"
+],
+"оседі": [],
+"отбасим": [],
+"отбасым": [
+"отбасы<n><px1sg><nom>",
+"отбасы<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"отбасы<n><px1sg><nom>+е<cop><aor><p3><sg>"
+],
+"отбасымның": [
+"отбасы<n><px1sg><gen>"
+],
+"отбасың": [
+"отбасы<n><px2sg><nom>",
+"отбасы<n><px2sg><nom>+е<cop><aor><p3><pl>",
+"отбасы<n><px2sg><nom>+е<cop><aor><p3><sg>"
+],
+"отбәсым": [],
+"оте": [],
+"отиз": [],
+"отыз": [
+"отыз<num>",
+"отыз<num><subst><nom>",
+"отыз<num><subst><nom>+е<cop><aor><p3><pl>",
+"отыз<num><subst><nom>+е<cop><aor><p3><sg>"
+],
+"отыр": [
+"отыр<v><iv><imp><p2><sg>",
+"отыр<vaux><imp><p2><sg>",
+"отыр<vaux><pres><p3><pl>",
+"отыр<vaux><pres><p3><sg>"
+],
+"отырады": [
+"отыр<v><iv><aor><p3><pl>",
+"отыр<v><iv><aor><p3><sg>",
+"отыр<vaux><aor><p3><pl>",
+"отыр<vaux><aor><p3><sg>"
+],
+"отырамыз": [
+"отыр<v><iv><aor><p1><pl>",
+"отыр<vaux><aor><p1><pl>"
+],
+"отыреді": [],
+"отырмын": [
+"отыр<vaux><pres><p1><sg>"
+],
+"отырыныз": [],
+"отырыңыз": [
+"отыр<v><iv><imp><p2><frm><sg>",
+"отыр<vaux><imp><p2><frm><sg>"
+],
+"отыріңіз": [],
+"отінемін": [],
+"оянады": [
+"оян<v><iv><aor><p3><pl>",
+"оян<v><iv><aor><p3><sg>"
+],
+"оянамын": [
+"оян<v><iv><aor><p1><sg>"
+],
+"оянасын": [],
+"оянасың": [
+"оян<v><iv><aor><p2><sg>"
+],
+"оянесің": [],
+"оған": [
+"ол<prn><dem><dat>",
+"ол<prn><pers><p3><sg><dat>",
+"оқ<v><tv><opt><p1><sg>"
+],
+"оқи": [
+"оқы<v><iv><gna_impf>",
+"оқы<v><iv><prc_impf>",
+"оқы<v><tv><gna_impf>",
+"оқы<v><tv><prc_impf>"
+],
+"оқиды": [
+"оқы<v><iv><aor><p3><pl>",
+"оқы<v><iv><aor><p3><sg>",
+"оқы<v><tv><aor><p3><pl>",
+"оқы<v><tv><aor><p3><sg>"
+],
+"оқиді": [],
+"оқимын": [
+"оқы<v><iv><aor><p1><sg>",
+"оқы<v><tv><aor><p1><sg>"
+],
+"оқимін": [],
+"оқисың": [
+"оқы<v><iv><aor><p2><sg>",
+"оқы<v><tv><aor><p2><sg>"
+],
+"оқушы": [
+"оқу<adj>+е<cop><aor><p3><pl>+шы<emph>",
+"оқу<adj>+е<cop><aor><p3><sg>+шы<emph>",
+"оқу<adj>+шы<emph>",
+"оқу<adj><advl>+шы<emph>",
+"оқу<adj><subst><nom>+е<cop><aor><p3><pl>+шы<emph>",
+"оқу<adj><subst><nom>+е<cop><aor><p3><sg>+шы<emph>",
+"оқу<adj><subst><nom>+шы<emph>",
+"оқу<n><nom>+е<cop><aor><p3><pl>+шы<emph>",
+"оқу<n><nom>+е<cop><aor><p3><sg>+шы<emph>",
+"оқу<n><nom>+шы<emph>",
+"оқушы<n><attr>",
+"оқушы<n><nom>",
+"оқушы<n><nom>+е<cop><aor><p3><pl>",
+"оқушы<n><nom>+е<cop><aor><p3><sg>",
+"оқы<v><iv><ger><nom>+шы<emph>",
+"оқы<v><iv><gpr_pot>",
+"оқы<v><iv><gpr_pot><subst><nom>",
+"оқы<v><tv><ger><nom>+шы<emph>",
+"оқы<v><tv><gpr_pot>",
+"оқы<v><tv><gpr_pot><subst><nom>"
+],
+"оқушының": [
+"оқушы<n><gen>",
+"оқы<v><iv><gpr_pot><subst><gen>",
+"оқы<v><tv><gpr_pot><subst><gen>"
+],
+"оқып": [
+"оқы<v><iv><gna_perf>",
+"оқы<v><iv><prc_perf>",
+"оқы<v><tv><gna_perf>",
+"оқы<v><tv><prc_perf>"
+],
+"оқыңыз": [
+"оқы<v><iv><imp><p2><frm><sg>",
+"оқы<v><tv><imp><p2><frm><sg>"
+],
+"оң": [
+"оң<adj>",
+"оң<adj>+е<cop><aor><p3><pl>",
+"оң<adj>+е<cop><aor><p3><sg>",
+"оң<adj><advl>",
+"оң<adj><subst><nom>",
+"оң<adj><subst><nom>+е<cop><aor><p3><pl>",
+"оң<adj><subst><nom>+е<cop><aor><p3><sg>",
+"оң<v><iv><imp><p2><sg>"
+],
+"оңай": [
+"оңай<adj>",
+"оңай<adj>+е<cop><aor><p3><pl>",
+"оңай<adj>+е<cop><aor><p3><sg>",
+"оңай<adj><advl>",
+"оңай<adj><subst><nom>",
+"оңай<adj><subst><nom>+е<cop><aor><p3><pl>",
+"оңай<adj><subst><nom>+е<cop><aor><p3><sg>"
+],
+"оңтустік": [],
+"оңтүстик": [],
+"оңтүстігінде": [
+"оңтүстік<adj><subst><px3sp><loc>",
+"оңтүстік<adj><subst><px3sp><loc>+е<cop><aor><p3><pl>",
+"оңтүстік<adj><subst><px3sp><loc>+е<cop><aor><p3><sg>",
+"оңтүстік<n><px3sp><loc>",
+"оңтүстік<n><px3sp><loc>+е<cop><aor><p3><pl>",
+"оңтүстік<n><px3sp><loc>+е<cop><aor><p3><sg>"
+],
+"оңтүстік": [
+"оңтүстік<adj>",
+"оңтүстік<adj>+е<cop><aor><p3><pl>",
+"оңтүстік<adj>+е<cop><aor><p3><sg>",
+"оңтүстік<adj><subst><nom>",
+"оңтүстік<adj><subst><nom>+е<cop><aor><p3><pl>",
+"оңтүстік<adj><subst><nom>+е<cop><aor><p3><sg>",
+"оңтүстік<adv>",
+"оңтүстік<n><attr>",
+"оңтүстік<n><nom>",
+"оңтүстік<n><nom>+е<cop><aor><p3><pl>",
+"оңтүстік<n><nom>+е<cop><aor><p3><sg>"
+],
+"па": [
+"ма<qst>"
+],
+"пайдали": [],
+"пайдалы": [
+"пайда<n>+лы<post>",
+"пайдалы<adj>",
+"пайдалы<adj>+е<cop><aor><p3><pl>",
+"пайдалы<adj>+е<cop><aor><p3><sg>",
+"пайдалы<adj><subst><nom>",
+"пайдалы<adj><subst><nom>+е<cop><aor><p3><pl>",
+"пайдалы<adj><subst><nom>+е<cop><aor><p3><sg>",
+"пайдалы<adv>"
+],
+"палау": [
+"палау<n><attr>",
+"палау<n><nom>",
+"палау<n><nom>+е<cop><aor><p3><pl>",
+"палау<n><nom>+е<cop><aor><p3><sg>"
+],
+"палауда": [
+"палау<n><loc>",
+"палау<n><loc>+е<cop><aor><p3><pl>",
+"палау<n><loc>+е<cop><aor><p3><sg>"
+],
+"палауыңыз": [
+"палау<n><px2sg><frm><nom>",
+"палау<n><px2sg><frm><nom>+е<cop><aor><p3><pl>",
+"палау<n><px2sg><frm><nom>+е<cop><aor><p3><sg>"
+],
+"палаұ": [],
+"пальто": [],
+"пальтом": [],
+"пальтө": [],
+"паспорт": [
+"паспорт<n><attr>",
+"паспорт<n><nom>",
+"паспорт<n><nom>+е<cop><aor><p3><pl>",
+"паспорт<n><nom>+е<cop><aor><p3><sg>"
+],
+"паспортым": [
+"паспорт<n><px1sg><nom>",
+"паспорт<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"паспорт<n><px1sg><nom>+е<cop><aor><p3><sg>"
+],
+"паспортыңызды": [
+"паспорт<n><px2sg><frm><acc>"
+],
+"паспортім": [],
+"паспөрт": [],
+"патер": [],
+"пе": [
+"ма<qst>"
+],
+"пицца": [
+"пицца<n><attr>",
+"пицца<n><nom>",
+"пицца<n><nom>+е<cop><aor><p3><pl>",
+"пицца<n><nom>+е<cop><aor><p3><sg>"
+],
+"пиццә": [],
+"пойиз": [],
+"пойыз": [
+"пойыз<n><attr>",
+"пойыз<n><nom>",
+"пойыз<n><nom>+е<cop><aor><p3><pl>",
+"пойыз<n><nom>+е<cop><aor><p3><sg>"
+],
+"пойызбен": [
+"пойыз<n><ins>"
+],
+"полиция": [
+"полиция<n><attr>",
+"полиция<n><nom>",
+"полиция<n><nom>+е<cop><aor><p3><pl>",
+"полиция<n><nom>+е<cop><aor><p3><sg>"
+],
+"полицияны": [
+"полиция<n><acc>"
+],
+"полицияның": [
+"полиция<n><gen>"
+],
+"пышақ": [
+"пышақ<n><attr>",
+"пышақ<n><nom>",
+"пышақ<n><nom>+е<cop><aor><p3><pl>",
+"пышақ<n><nom>+е<cop><aor><p3><sg>"
+],
+"пісірді": [
+"пісір<v><tv><ifi><p3><pl>",
+"пісір<v><tv><ifi><p3><sg>"
+],
+"пісіреді": [
+"пісір<v><tv><aor><p3><pl>",
+"пісір<v><tv><aor><p3><sg>"
+],
+"пісіремін": [
+"пісір<v><tv><aor><p1><sg>"
+],
+"пісіріп": [
+"пісір<v><tv><gna_perf>",
+"пісір<v><tv><prc_perf>"
+],
+"пәйдалы": [],
+"пәлау": [],
+"пәльто": [],
+"пәспорт": [],
+"пәтер": [
+"пәтер<n><attr>",
+"пәтер<n><nom>",
+"пәтер<n><nom>+е<cop><aor><p3><pl>",
+"пәтер<n><nom>+е<cop><aor><p3><sg>"
+],
+"пәтерде": [
+"пәтер<n><loc>",
+"пәтер<n><loc>+е<cop><aor><p3><pl>",
+"пәтер<n><loc>+е<cop><aor><p3><sg>"
+],
+"пәтерді": [
+"пәтер<n><acc>"
+],
+"пәтерімде": [
+"пәтер<n><px1sg><loc>",
+"пәтер<n><px1sg><loc>+е<cop><aor><p3><pl>",
+"пәтер<n><px1sg><loc>+е<cop><aor><p3><sg>"
+],
+"пөйыз": [],
+"райи": [],
+"ракмет": [],
+"рақмэт": [],
+"рет": [
+"рет<n><attr>",
+"рет<n><nom>",
+"рет<n><nom>+е<cop><aor><p3><pl>",
+"рет<n><nom>+е<cop><aor><p3><sg>"
+],
+"рэт": [],
+"рәйы": [],
+"рәқмет": [],
+"сабак": [],
+"сабағым": [
+"саба<v><tv><prc_vol><p1><sg>",
+"сабақ<n><px1sg><nom>",
+"сабақ<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"сабақ<n><px1sg><nom>+е<cop><aor><p3><sg>"
+],
+"сабақ": [
+"сабақ<n><attr>",
+"сабақ<n><nom>",
+"сабақ<n><nom>+е<cop><aor><p3><pl>",
+"сабақ<n><nom>+е<cop><aor><p3><sg>"
+],
+"сабақтан": [
+"сабақ<n><abl>",
+"сабақ<n><abl>+е<cop><aor><p3><pl>",
+"сабақ<n><abl>+е<cop><aor><p3><sg>"
+],
+"сабіз": [],
+"саган": [],
+"сагат": [],
+"сакен": [],
+"сакенмін": [],
+"салады": [
+"сал<v><tv><aor><p3><pl>",
+"сал<v><tv><aor><p3><sg>",
+"сал<vaux><aor><p3><pl>",
+"сал<vaux><aor><p3><sg>"
+],
+"саламын": [
+"сал<v><tv><aor><p1><sg>",
+"сал<vaux><aor><p1><sg>",
+"сала<n><nom>+е<cop><aor><p1><sg>"
+],
+"салат": [
+"салат<n><attr>",
+"салат<n><nom>",
+"салат<n><nom>+е<cop><aor><p3><pl>",
+"салат<n><nom>+е<cop><aor><p3><sg>"
+],
+"саледі": [],
+"салем": [],
+"салеметсіз": [],
+"салемін": [],
+"салып": [
+"сал<v><tv><gna_perf>",
+"сал<v><tv><prc_perf>",
+"сал<vaux><gna_perf>",
+"сал<vaux><prc_perf>"
+],
+"сапар": [
+"сапар<n><attr>",
+"сапар<n><nom>",
+"сапар<n><nom>+е<cop><aor><p3><pl>",
+"сапар<n><nom>+е<cop><aor><p3><sg>"
+],
+"сапардан": [
+"сапар<n><abl>",
+"сапар<n><abl>+е<cop><aor><p3><pl>",
+"сапар<n><abl>+е<cop><aor><p3><sg>"
+],
+"сари": [],
+"сарсенбі": [],
+"сарсенбіде": [],
+"сары": [
+"сары<adj>",
+"сары<adj>+е<cop><aor><p3><pl>",
+"сары<adj>+е<cop><aor><p3><sg>",
+"сары<adj><subst><nom>",
+"сары<adj><subst><nom>+е<cop><aor><p3><pl>",
+"сары<adj><subst><nom>+е<cop><aor><p3><sg>",
+"сары<n><attr>",
+"сары<n><nom>",
+"сары<n><nom>+е<cop><aor><p3><pl>",
+"сары<n><nom>+е<cop><aor><p3><sg>"
+],
+"сатады": [
+"сат<v><tv><aor><p3><pl>",
+"сат<v><tv><aor><p3><sg>"
+],
+"сатасыз": [
+"сат<v><tv><aor><p2><frm><sg>"
+],
+"сатеді": [],
+"сатуши": [],
+"сатушы": [
+"сат<v><tv><ger><nom>+шы<emph>",
+"сат<v><tv><gpr_pot>",
+"сат<v><tv><gpr_pot><subst><nom>",
+"сату<n><nom>+е<cop><aor><p3><pl>+шы<emph>",
+"сату<n><nom>+е<cop><aor><p3><sg>+шы<emph>",
+"сату<n><nom>+шы<emph>",
+"сатушы<n><attr>",
+"сатушы<n><nom>",
+"сатушы<n><nom>+е<cop><aor><p3><pl>",
+"сатушы<n><nom>+е<cop><aor><p3><sg>"
+],
+"сатып": [
+"сат<v><tv><gna_perf>",
+"сат<v><tv><prc_perf>"
+],
+"сатұшы": [],
+"сау": [
+"сау<adj>",
+"сау<adj>+е<cop><aor><p3><pl>",
+"сау<adj>+е<cop><aor><p3><sg>",
+"сау<adj><subst><nom>",
+"сау<adj><subst><nom>+е<cop><aor><p3><pl>",
+"сау<adj><subst><nom>+е<cop><aor><p3><sg>",
+"сау<n><attr>",
+"сау<n><nom>",
+"сау<n><nom>+е<cop><aor><p3><pl>",
+"сау<n><nom>+е<cop><aor><p3><sg>",
+"сау<v><tv><imp><p2><sg>"
+],
+"саумын": [
+"сау<adj>+е<cop><aor><p1><sg>",
+"сау<adj><subst><nom>+е<cop><aor><p1><sg>",
+"сау<n><nom>+е<cop><aor><p1><sg>"
+],
+"саусак": [],
+"саусақ": [
+"сау<v><tv><gna_cond><p1><pl>",
+"сау<v><tv><prc_cond><p1><pl>",
+"саусақ<n><attr>",
+"саусақ<n><nom>",
+"саусақ<n><nom>+е<cop><aor><p3><pl>",
+"саусақ<n><nom>+е<cop><aor><p3><sg>"
+],
+"сауір": [],
+"сауірде": [],
+"саябак": [],
+"саябақ": [
+"саябақ<n><attr>",
+"саябақ<n><nom>",
+"саябақ<n><nom>+е<cop><aor><p3><pl>",
+"саябақ<n><nom>+е<cop><aor><p3><sg>"
+],
+"саябақта": [
+"саябақ<n><loc>",
+"саябақ<n><loc>+е<cop><aor><p3><pl>",
+"саябақ<n><loc>+е<cop><aor><p3><sg>"
+],
+"саябаққа": [
+"саябақ<n><dat>"
+],
+"саяхат": [
+"саяхат<n><attr>",
+"саяхат<n><nom>",
+"саяхат<n><nom>+е<cop><aor><p3><pl>",
+"саяхат<n><nom>+е<cop><aor><p3><sg>"
+],
+"саяхатқа": [
+"саяхат<n><dat>"
+],
+"саған": [
+"сен<prn><pers><p2><sg><dat>"
+],
+"сағат": [
+"сағат<n><attr>",
+"сағат<n><nom>",
+"сағат<n><nom>+е<cop><aor><p3><pl>",
+"сағат<n><nom>+е<cop><aor><p3><sg>"
+],
+"сағатым": [
+"сағат<n><px1sg><nom>",
+"сағат<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"сағат<n><px1sg><nom>+е<cop><aor><p3><sg>"
+],
+"сағындым": [
+"сағын<v><tv><ifi><p1><sg>"
+],
+"сағындың": [
+"сағын<v><tv><ifi><p2><sg>"
+],
+"саұ": [],
+"сегиз": [],
+"сегіз": [
+"сегіз<num>",
+"сегіз<num><subst><nom>",
+"сегіз<num><subst><nom>+е<cop><aor><p3><pl>",
+"сегіз<num><subst><nom>+е<cop><aor><p3><sg>"
+],
+"сегізде": [
+"сегіз<num><subst><loc>",
+"сегіз<num><subst><loc>+е<cop><aor><p3><pl>",
+"сегіз<num><subst><loc>+е<cop><aor><p3><sg>"
+],
+"сейсенби": [],
+"сейсенбиде": [],
+"сейсенбі": [
+"сейсенбі<n><attr>",
+"сейсенбі<n><nom>",
+"сейсенбі<n><nom>+е<cop><aor><p3><pl>",
+"сейсенбі<n><nom>+е<cop><aor><p3><sg>"
+],
+"сейсенбіда": [],
+"сейсенбіде": [
+"сейсенбі<n><loc>",
+"сейсенбі<n><loc>+е<cop><aor><p3><pl>",
+"сейсенбі<n><loc>+е<cop><aor><p3><sg>"
+],
+"сейсенбіте": [],
+"сексен": [
+"сексен<n><attr>",
+"сексен<n><nom>",
+"сексен<n><nom>+е<cop><aor><p3><pl>",
+"сексен<n><nom>+е<cop><aor><p3><sg>",
+"сексен<num>",
+"сексен<num><subst><nom>",
+"сексен<num><subst><nom>+е<cop><aor><p3><pl>",
+"сексен<num><subst><nom>+е<cop><aor><p3><sg>"
+],
+"сен": [
+"сен<prn><pers><p2><sg><nom>",
+"сен<v><iv><imp><p2><sg>"
+],
+"сенбиде": [],
+"сенбі": [
+"сенбі<n><attr>",
+"сенбі<n><nom>",
+"сенбі<n><nom>+е<cop><aor><p3><pl>",
+"сенбі<n><nom>+е<cop><aor><p3><sg>"
+],
+"сенбіда": [],
+"сенбіде": [
+"сенбі<n><loc>",
+"сенбі<n><loc>+е<cop><aor><p3><pl>",
+"сенбі<n><loc>+е<cop><aor><p3><sg>"
+],
+"сенбіте": [],
+"сенде": [
+"сен<prn><pers><p2><sg><loc>"
+],
+"сендер": [
+"сендер<prn><pers><p2><pl><nom>",
+"сендер<prn><pers><p2><pl><nom>+е<cop><aor><p3><pl>",
+"сендер<prn><pers><p2><pl><nom>+е<cop><aor><p3><sg>"
+],
+"сені": [
+"сен<prn><pers><p2><sg><acc>"
+],
+"сенің": [
+"сен<prn><pers><p2><sg><gen>",
+"сен<v><iv><imp><p2><frm><sg>"
+],
+"серуендейміз": [
+"серуен<n><sim>+е<cop><aor><p1><pl>",
+"серуен<n><sim><nom>+е<cop><aor><p1><pl>",
+"серуенде<v><iv><aor><p1><pl>"
+],
+"серуендейсің": [
+"серуен<n><sim>+е<cop><aor><p2><sg>",
+"серуен<n><sim><nom>+е<cop><aor><p2><sg>",
+"серуенде<v><iv><aor><p2><sg>"
+],
+"сиз": [],
+"сизге": [],
+"сиир": [],
+"синып": [],
+"сиыр": [
+"сиыр<n><attr>",
+"сиыр<n><nom>",
+"сиыр<n><nom>+е<cop><aor><p3><pl>",
+"сиыр<n><nom>+е<cop><aor><p3><sg>"
+],
+"сиыры": [
+"сиыр<n><px3sp><nom>",
+"сиыр<n><px3sp><nom>+е<cop><aor><p3><pl>",
+"сиыр<n><px3sp><nom>+е<cop><aor><p3><sg>"
+],
+"сиякты": [],
+"сияқты": [
+"сияқ<n>+лы<post>",
+"сияқ<n><acc>",
+"сияқты<adj>",
+"сияқты<adj>+е<cop><aor><p3><pl>",
+"сияқты<adj>+е<cop><aor><p3><sg>",
+"сияқты<adj><advl>",
+"сияқты<adj><subst><nom>",
+"сияқты<adj><subst><nom>+е<cop><aor><p3><pl>",
+"сияқты<adj><subst><nom>+е<cop><aor><p3><sg>",
+"сияқты<adv>",
+"сияқты<post>"
+],
+"сияқтысың": [
+"сияқты<adj>+е<cop><aor><p2><sg>",
+"сияқты<adj><subst><nom>+е<cop><aor><p2><sg>"
+],
+"сиңлім": [],
+"согады": [],
+"содан": [
+"содан<adv>",
+"сол<prn><dem><abl>",
+"сол<prn><dem><abl>+е<cop><aor><p3><pl>",
+"сол<prn><dem><abl>+е<cop><aor><p3><sg>"
+],
+"содән": [],
+"соз": [
+"соз<n><attr>",
+"соз<n><nom>",
+"соз<n><nom>+е<cop><aor><p3><pl>",
+"соз<n><nom>+е<cop><aor><p3><sg>",
+"соз<v><tv><imp><p2><sg>"
+],
+"созде": [],
+"сойлейміз": [],
+"сойлем": [],
+"сол": [
+"сол<adj>",
+"сол<adj>+е<cop><aor><p3><pl>",
+"сол<adj>+е<cop><aor><p3><sg>",
+"сол<adj><advl>",
+"сол<adj><subst><nom>",
+"сол<adj><subst><nom>+е<cop><aor><p3><pl>",
+"сол<adj><subst><nom>+е<cop><aor><p3><sg>",
+"сол<det><dem>",
+"сол<prn><dem><nom>",
+"сол<prn><dem><nom>+е<cop><aor><p3><pl>",
+"сол<prn><dem><nom>+е<cop><aor><p3><sg>",
+"сол<v><iv><imp><p2><sg>"
+],
+"солтустік": [],
+"солтүстик": [],
+"солтүстік": [
+"солтүстік<adj>",
+"солтүстік<adj>+е<cop><aor><p3><pl>",
+"солтүстік<adj>+е<cop><aor><p3><sg>",
+"солтүстік<adj><subst><nom>",
+"солтүстік<adj><subst><nom>+е<cop><aor><p3><pl>",
+"солтүстік<adj><subst><nom>+е<cop><aor><p3><sg>",
+"солтүстік<n><attr>",
+"солтүстік<n><nom>",
+"солтүстік<n><nom>+е<cop><aor><p3><pl>",
+"солтүстік<n><nom>+е<cop><aor><p3><sg>"
+],
+"солтүстікте": [
+"солтүстік<adj><subst><loc>",
+"солтүстік<adj><subst><loc>+е<cop><aor><p3><pl>",
+"солтүстік<adj><subst><loc>+е<cop><aor><p3><sg>",
+"солтүстік<n><loc>",
+"солтүстік<n><loc>+е<cop><aor><p3><pl>",
+"солтүстік<n><loc>+е<cop><aor><p3><sg>"
+],
+"сомке": [],
+"сомкеде": [],
+"сомкем": [],
+"сорпа": [
+"сорпа<n><attr>",
+"сорпа<n><nom>",
+"сорпа<n><nom>+е<cop><aor><p3><pl>",
+"сорпа<n><nom>+е<cop><aor><p3><sg>"
+],
+"сорпаға": [
+"сорпа<n><dat>"
+],
+"сорпә": [],
+"соғады": [
+"соқ<v><iv><aor><p3><pl>",
+"соқ<v><iv><aor><p3><sg>",
+"соқ<v><tv><aor><p3><pl>",
+"соқ<v><tv><aor><p3><sg>"
+],
+"соғеді": [],
+"соғып": [
+"соқ<v><iv><gna_perf>",
+"соқ<v><iv><prc_perf>",
+"соқ<v><tv><gna_perf>",
+"соқ<v><tv><prc_perf>"
+],
+"спорт": [
+"спорт<n><attr>",
+"спорт<n><nom>",
+"спорт<n><nom>+е<cop><aor><p3><pl>",
+"спорт<n><nom>+е<cop><aor><p3><sg>"
+],
+"спорти": [],
+"спорты": [
+"спорт<n><px3sp><nom>",
+"спорт<n><px3sp><nom>+е<cop><aor><p3><pl>",
+"спорт<n><px3sp><nom>+е<cop><aor><p3><sg>"
+],
+"спортқа": [
+"спорт<n><dat>"
+],
+"спөрты": [],
+"стадион": [
+"стадион<n><attr>",
+"стадион<n><nom>",
+"стадион<n><nom>+е<cop><aor><p3><pl>",
+"стадион<n><nom>+е<cop><aor><p3><sg>"
+],
+"стадионда": [
+"стадион<n><loc>",
+"стадион<n><loc>+е<cop><aor><p3><pl>",
+"стадион<n><loc>+е<cop><aor><p3><sg>"
+],
+"стадионде": [],
+"стадионта": [],
+"стадионға": [
+"стадион<n><dat>"
+],
+"стадиөн": [],
+"студент": [
+"студент<n><attr>",
+"студент<n><nom>",
+"студент<n><nom>+е<cop><aor><p3><pl>",
+"студент<n><nom>+е<cop><aor><p3><sg>"
+],
+"студентпін": [
+"студент<n><nom>+е<cop><aor><p1><sg>"
+],
+"студентсіз": [
+"студент<n>+сыз<post>",
+"студент<n><nom>+е<cop><aor><p2><frm><sg>"
+],
+"студэнт": [],
+"стұдент": [],
+"стәдион": [],
+"су": [
+"су<adj>",
+"су<adj>+е<cop><aor><p3><pl>",
+"су<adj>+е<cop><aor><p3><sg>",
+"су<adj><advl>",
+"су<adj><subst><nom>",
+"су<adj><subst><nom>+е<cop><aor><p3><pl>",
+"су<adj><subst><nom>+е<cop><aor><p3><sg>",
+"су<n><attr>",
+"су<n><nom>",
+"су<n><nom>+е<cop><aor><p3><pl>",
+"су<n><nom>+е<cop><aor><p3><sg>",
+"су<v><iv><imp><p2><sg>"
+],
+"суды": [
+"су<adj><subst><acc>",
+"су<n><acc>",
+"су<v><iv><ifi><p3><pl>",
+"су<v><iv><ifi><p3><sg>"
+],
+"сур": [],
+"сурақ": [],
+"сурет": [
+"сурет<n><attr>",
+"сурет<n><nom>",
+"сурет<n><nom>+е<cop><aor><p3><pl>",
+"сурет<n><nom>+е<cop><aor><p3><sg>"
+],
+"суретге": [],
+"суретке": [
+"сурет<n><dat>"
+],
+"суреттер": [
+"сурет<n><pl><nom>",
+"сурет<n><pl><nom>+е<cop><aor><p3><pl>",
+"сурет<n><pl><nom>+е<cop><aor><p3><sg>",
+"суретте<v><tv><fut><p3><pl>",
+"суретте<v><tv><fut><p3><sg>",
+"суретте<v><tv><gpr_fut>",
+"суретте<v><tv><gpr_fut><subst><nom>"
+],
+"суретши": [],
+"суретші": [
+"сурет<n><nom>+е<cop><aor><p3><pl>+шы<emph>",
+"сурет<n><nom>+е<cop><aor><p3><sg>+шы<emph>",
+"сурет<n><nom>+шы<emph>",
+"суретші<n><attr>",
+"суретші<n><nom>",
+"суретші<n><nom>+е<cop><aor><p3><pl>",
+"суретші<n><nom>+е<cop><aor><p3><sg>"
+],
+"суретқа": [],
+"сут": [],
+"суы": [
+"су<adj><subst><px3sp><nom>",
+"су<adj><subst><px3sp><nom>+е<cop><aor><p3><pl>",
+"су<adj><subst><px3sp><nom>+е<cop><aor><p3><sg>",
+"су<n><px3sp><nom>",
+"су<n><px3sp><nom>+е<cop><aor><p3><pl>",
+"су<n><px3sp><nom>+е<cop><aor><p3><sg>"
+],
+"суык": [],
+"суық": [
+"суық<adj>",
+"суық<adj>+е<cop><aor><p3><pl>",
+"суық<adj>+е<cop><aor><p3><sg>",
+"суық<adj><advl>",
+"суық<adj><subst><nom>",
+"суық<adj><subst><nom>+е<cop><aor><p3><pl>",
+"суық<adj><subst><nom>+е<cop><aor><p3><sg>",
+"суық<adv>"
+],
+"сыйлык": [],
+"сыйлық": [
+"сыйлық<n><attr>",
+"сыйлық<n><nom>",
+"сыйлық<n><nom>+е<cop><aor><p3><pl>",
+"сыйлық<n><nom>+е<cop><aor><p3><sg>"
+],
+"сыйлыққа": [
+"сыйлық<n><dat>"
+],
+"сынып": [
+"сын<v><iv><gna_perf>",
+"сын<v><iv><prc_perf>",
+"сынып<n><attr>",
+"сынып<n><nom>",
+"сынып<n><nom>+е<cop><aor><p3><pl>",
+"сынып<n><nom>+е<cop><aor><p3><sg>"
+],
+"сыныпта": [
+"сынып<n><loc>",
+"сынып<n><loc>+е<cop><aor><p3><pl>",
+"сынып<n><loc>+е<cop><aor><p3><sg>",
+"сыныпта<v><tv><imp><p2><sg>"
+],
+"сэксен": [],
+"сэн": [],
+"сіз": [
+"сіз<prn><pers><p2><sg><frm><nom>",
+"сіз<prn><pers><p2><sg><frm><nom>+е<cop><aor><p3><pl>",
+"сіз<prn><pers><p2><sg><frm><nom>+е<cop><aor><p3><sg>"
+],
+"сізге": [
+"сіз<prn><pers><p2><sg><frm><dat>"
+],
+"сізде": [
+"сіз<prn><pers><p2><sg><frm><loc>",
+"сіз<prn><pers><p2><sg><frm><loc>+е<cop><aor><p3><pl>",
+"сіз<prn><pers><p2><sg><frm><loc>+е<cop><aor><p3><sg>"
+],
+"сізді": [
+"сіз<prn><pers><p2><sg><frm><acc>"
+],
+"сіздің": [
+"сіз<prn><pers><p2><sg><frm><gen>"
+],
+"сізке": [],
+"сізға": [],
+"сінлім": [],
+"сіңлім": [
+"сіңлі<n><px1sg><nom>",
+"сіңлі<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"сіңлі<n><px1sg><nom>+е<cop><aor><p3><sg>"
+],
+"сіңлің": [
+"сіңлі<n><px2sg><nom>",
+"сіңлі<n><px2sg><nom>+е<cop><aor><p3><pl>",
+"сіңлі<n><px2sg><nom>+е<cop><aor><p3><sg>"
+],
+"сүйікті": [
+"сүйікті<adj>",
+"сүйікті<adj>+е<cop><aor><p3><pl>",
+"сүйікті<adj>+е<cop><aor><p3><sg>",
+"сүйікті<adj><subst><nom>",
+"сүйікті<adj><subst><nom>+е<cop><aor><p3><pl>",
+"сүйікті<adj><subst><nom>+е<cop><aor><p3><sg>"
+],
+"сүт": [
+"сүт<n><attr>",
+"сүт<n><nom>",
+"сүт<n><nom>+е<cop><aor><p3><pl>",
+"сүт<n><nom>+е<cop><aor><p3><sg>"
+],
+"сүтпен": [
+"сүт<n><ins>"
+],
+"сұ": [],
+"сұр": [
+"сұр<adj>",
+"сұр<adj>+е<cop><aor><p3><pl>",
+"сұр<adj>+е<cop><aor><p3><sg>",
+"сұр<adj><advl>",
+"сұр<adj><subst><nom>",
+"сұр<adj><subst><nom>+е<cop><aor><p3><pl>",
+"сұр<adj><subst><nom>+е<cop><aor><p3><sg>"
+],
+"сұраймын": [
+"сұра<v><tv><aor><p1><sg>"
+],
+"сұрак": [],
+"сұрағым": [
+"сұра<v><tv><prc_vol><p1><sg>",
+"сұрақ<n><px1sg><nom>",
+"сұрақ<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"сұрақ<n><px1sg><nom>+е<cop><aor><p3><sg>"
+],
+"сұрақ": [
+"сұрақ<n><attr>",
+"сұрақ<n><nom>",
+"сұрақ<n><nom>+е<cop><aor><p3><pl>",
+"сұрақ<n><nom>+е<cop><aor><p3><sg>"
+],
+"сұрақты": [
+"сұрақ<n>+лы<post>",
+"сұрақ<n><acc>",
+"сұрақты<adj>",
+"сұрақты<adj>+е<cop><aor><p3><pl>",
+"сұрақты<adj>+е<cop><aor><p3><sg>",
+"сұрақты<adj><advl>",
+"сұрақты<adj><subst><nom>",
+"сұрақты<adj><subst><nom>+е<cop><aor><p3><pl>",
+"сұрақты<adj><subst><nom>+е<cop><aor><p3><sg>"
+],
+"сұраққа": [
+"сұрақ<n><dat>"
+],
+"сұраңыз": [
+"сұра<v><tv><imp><p2><frm><sg>"
+],
+"сәбиз": [],
+"сәбіз": [
+"сәбіз<n><attr>",
+"сәбіз<n><nom>",
+"сәбіз<n><nom>+е<cop><aor><p3><pl>",
+"сәбіз<n><nom>+е<cop><aor><p3><sg>"
+],
+"сәкен": [],
+"сәкенмин": [],
+"сәкенмін": [],
+"сәкэн": [],
+"сәкэнмін": [],
+"сәлат": [],
+"сәлеметсиз": [],
+"сәлэм": [],
+"сәлэметсіз": [],
+"сәпар": [],
+"сәрсенби": [],
+"сәрсенбиде": [],
+"сәрсенбі": [
+"сәрсенбі<n><attr>",
+"сәрсенбі<n><nom>",
+"сәрсенбі<n><nom>+е<cop><aor><p3><pl>",
+"сәрсенбі<n><nom>+е<cop><aor><p3><sg>"
+],
+"сәрсенбіда": [],
+"сәрсенбіде": [
+"сәрсенбі<n><loc>",
+"сәрсенбі<n><loc>+е<cop><aor><p3><pl>",
+"сәрсенбі<n><loc>+е<cop><aor><p3><sg>"
+],
+"сәрсенбіте": [],
+"сәры": [],
+"сәтушы": [],
+"сәу": [],
+"сәуир": [],
+"сәуирде": [],
+"сәуір": [
+"сәуір<n><attr>",
+"сәуір<n><nom>",
+"сәуір<n><nom>+е<cop><aor><p3><pl>",
+"сәуір<n><nom>+е<cop><aor><p3><sg>"
+],
+"сәуірда": [],
+"сәуірде": [
+"сәуір<n><loc>",
+"сәуір<n><loc>+е<cop><aor><p3><pl>",
+"сәуір<n><loc>+е<cop><aor><p3><sg>"
+],
+"сәуірте": [],
+"сәяхат": [],
+"сәғат": [],
+"сөдан": [],
+"сөз": [
+"сөз<n><attr>",
+"сөз<n><nom>",
+"сөз<n><nom>+е<cop><aor><p3><pl>",
+"сөз<n><nom>+е<cop><aor><p3><sg>"
+],
+"сөзда": [],
+"сөзде": [
+"сөз<n><loc>",
+"сөз<n><loc>+е<cop><aor><p3><pl>",
+"сөз<n><loc>+е<cop><aor><p3><sg>"
+],
+"сөздерді": [
+"сөз<n><pl><acc>"
+],
+"сөзді": [
+"сөз<n>+лы<post>",
+"сөз<n><acc>"
+],
+"сөздің": [
+"сөз<n><gen>"
+],
+"сөзте": [],
+"сөйлегім": [
+"сөйле<v><iv><prc_vol><p1><sg>",
+"сөйле<v><tv><prc_vol><p1><sg>"
+],
+"сөйлей": [
+"сөйле<v><iv><gna_impf>",
+"сөйле<v><iv><prc_impf>",
+"сөйле<v><tv><gna_impf>",
+"сөйле<v><tv><prc_impf>"
+],
+"сөйлейді": [
+"сөйле<v><iv><aor><p3><pl>",
+"сөйле<v><iv><aor><p3><sg>",
+"сөйле<v><tv><aor><p3><pl>",
+"сөйле<v><tv><aor><p3><sg>"
+],
+"сөйлеймиз": [],
+"сөйлеймыз": [],
+"сөйлейміз": [
+"сөйле<v><iv><aor><p1><pl>",
+"сөйле<v><tv><aor><p1><pl>"
+],
+"сөйлеймін": [
+"сөйле<v><iv><aor><p1><sg>",
+"сөйле<v><tv><aor><p1><sg>"
+],
+"сөйлейсің": [
+"сөйле<v><iv><aor><p2><sg>",
+"сөйле<v><tv><aor><p2><sg>"
+],
+"сөйлем": [
+"сөйлем<n><attr>",
+"сөйлем<n><nom>",
+"сөйлем<n><nom>+е<cop><aor><p3><pl>",
+"сөйлем<n><nom>+е<cop><aor><p3><sg>"
+],
+"сөйлемді": [
+"сөйлем<n>+лы<post>",
+"сөйлем<n><acc>"
+],
+"сөйлеп": [
+"сөйле<v><iv><gna_perf>",
+"сөйле<v><iv><prc_perf>",
+"сөйле<v><tv><gna_perf>",
+"сөйле<v><tv><prc_perf>"
+],
+"сөйлеңізші": [
+"сөйле<v><iv><imp><p2><frm><sg>+шы<emph>",
+"сөйле<v><tv><imp><p2><frm><sg>+шы<emph>"
+],
+"сөл": [
+"сөл<n><attr>",
+"сөл<n><nom>",
+"сөл<n><nom>+е<cop><aor><p3><pl>",
+"сөл<n><nom>+е<cop><aor><p3><sg>"
+],
+"сөмке": [
+"сөмке<n><attr>",
+"сөмке<n><nom>",
+"сөмке<n><nom>+е<cop><aor><p3><pl>",
+"сөмке<n><nom>+е<cop><aor><p3><sg>"
+],
+"сөмкеда": [],
+"сөмкеде": [
+"сөмке<n><loc>",
+"сөмке<n><loc>+е<cop><aor><p3><pl>",
+"сөмке<n><loc>+е<cop><aor><p3><sg>"
+],
+"сөмкем": [
+"сөмке<n><px1sg><nom>",
+"сөмке<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"сөмке<n><px1sg><nom>+е<cop><aor><p3><sg>"
+],
+"сөмкенің": [
+"сөмке<n><gen>"
+],
+"сөмкете": [],
+"сөмкеңіз": [
+"сөмке<n><px2sg><frm><nom>",
+"сөмке<n><px2sg><frm><nom>+е<cop><aor><p3><pl>",
+"сөмке<n><px2sg><frm><nom>+е<cop><aor><p3><sg>"
+],
+"сөрпа": [],
+"та": [
+"да<cnjcoo>",
+"да<postadv>"
+],
+"таба": [
+"таба<n><attr>",
+"таба<n><nom>",
+"таба<n><nom>+е<cop><aor><p3><pl>",
+"таба<n><nom>+е<cop><aor><p3><sg>",
+"тап<v><tv><gna_impf>",
+"тап<v><tv><prc_impf>"
+],
+"табамыз": [
+"таба<n><nom>+е<cop><aor><p1><pl>",
+"таба<n><px1pl><nom>",
+"таба<n><px1pl><nom>+е<cop><aor><p3><pl>",
+"таба<n><px1pl><nom>+е<cop><aor><p3><sg>",
+"тап<v><tv><aor><p1><pl>"
+],
+"табамын": [
+"таба<n><nom>+е<cop><aor><p1><sg>",
+"тап<v><tv><aor><p1><sg>"
+],
+"табигат": [],
+"табиғат": [
+"табиғат<n><attr>",
+"табиғат<n><nom>",
+"табиғат<n><nom>+е<cop><aor><p3><pl>",
+"табиғат<n><nom>+е<cop><aor><p3><sg>"
+],
+"тагы": [],
+"таза": [
+"таза<adj>",
+"таза<adj>+е<cop><aor><p3><pl>",
+"таза<adj>+е<cop><aor><p3><sg>",
+"таза<adj><advl>",
+"таза<adj><subst><nom>",
+"таза<adj><subst><nom>+е<cop><aor><p3><pl>",
+"таза<adj><subst><nom>+е<cop><aor><p3><sg>"
+],
+"такси": [
+"такси<n><attr>",
+"такси<n><nom>",
+"такси<n><nom>+е<cop><aor><p3><pl>",
+"такси<n><nom>+е<cop><aor><p3><sg>"
+],
+"таксимен": [
+"такси<n><ins>"
+],
+"тактада": [],
+"тамак": [],
+"тамаша": [
+"тамаша<adj>",
+"тамаша<adj>+е<cop><aor><p3><pl>",
+"тамаша<adj>+е<cop><aor><p3><sg>",
+"тамаша<adj><advl>",
+"тамаша<adj><subst><nom>",
+"тамаша<adj><subst><nom>+е<cop><aor><p3><pl>",
+"тамаша<adj><subst><nom>+е<cop><aor><p3><sg>",
+"тамаша<adv>"
+],
+"тамағым": [
+"тамақ<n><px1sg><nom>",
+"тамақ<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"тамақ<n><px1sg><nom>+е<cop><aor><p3><sg>"
+],
+"тамақ": [
+"тамақ<n><attr>",
+"тамақ<n><nom>",
+"тамақ<n><nom>+е<cop><aor><p3><pl>",
+"тамақ<n><nom>+е<cop><aor><p3><sg>"
+],
+"тамыз": [
+"тамыз<n><attr>",
+"тамыз<n><nom>",
+"тамыз<n><nom>+е<cop><aor><p3><pl>",
+"тамыз<n><nom>+е<cop><aor><p3><sg>",
+"тамыз<v><tv><imp><p2><sg>"
+],
+"тамызда": [
+"тамыз<n><loc>",
+"тамыз<n><loc>+е<cop><aor><p3><pl>",
+"тамыз<n><loc>+е<cop><aor><p3><sg>"
+],
+"тамызға": [
+"тамыз<n><dat>"
+],
+"танертең": [],
+"танғы": [],
+"тар": [
+"тар<adj>",
+"тар<adj>+е<cop><aor><p3><pl>",
+"тар<adj>+е<cop><aor><p3><sg>",
+"тар<adj><advl>",
+"тар<adj><subst><nom>",
+"тар<adj><subst><nom>+е<cop><aor><p3><pl>",
+"тар<adj><subst><nom>+е<cop><aor><p3><sg>",
+"тар<adv>"
+],
+"таразда": [],
+"тарелке": [],
+"тарта": [
+"тарт<v><tv><gna_impf>",
+"тарт<v><tv><prc_impf>",
+"тарта<post>"
+],
+"тартады": [
+"тарт<v><tv><aor><p3><pl>",
+"тарт<v><tv><aor><p3><sg>"
+],
+"тартеді": [],
+"тас": [
+"тас<n><attr>",
+"тас<n><nom>",
+"тас<n><nom>+е<cop><aor><p3><pl>",
+"тас<n><nom>+е<cop><aor><p3><sg>",
+"тас<v><tv><imp><p2><sg>"
+],
+"татті": [],
+"тау": [
+"тау<n><attr>",
+"тау<n><nom>",
+"тау<n><nom>+е<cop><aor><p3><pl>",
+"тау<n><nom>+е<cop><aor><p3><sg>"
+],
+"тауда": [
+"тау<n><loc>",
+"тау<n><loc>+е<cop><aor><p3><pl>",
+"тау<n><loc>+е<cop><aor><p3><sg>"
+],
+"тауды": [
+"тау<n><acc>"
+],
+"таудың": [
+"тау<n><gen>"
+],
+"таулар": [
+"тау<n><pl><nom>",
+"тау<n><pl><nom>+е<cop><aor><p3><pl>",
+"тау<n><pl><nom>+е<cop><aor><p3><sg>"
+],
+"тауларды": [
+"тау<n><pl><acc>"
+],
+"тауға": [
+"тау<n><dat>"
+],
+"тағы": [
+"тағы<adv>",
+"тағы<postadv>",
+"тақ<adj><subst><px3sp><nom>",
+"тақ<adj><subst><px3sp><nom>+е<cop><aor><p3><pl>",
+"тақ<adj><subst><px3sp><nom>+е<cop><aor><p3><sg>",
+"тақ<n><px3sp><nom>",
+"тақ<n><px3sp><nom>+е<cop><aor><p3><pl>",
+"тақ<n><px3sp><nom>+е<cop><aor><p3><sg>"
+],
+"тақтада": [
+"тақта<n><loc>",
+"тақта<n><loc>+е<cop><aor><p3><pl>",
+"тақта<n><loc>+е<cop><aor><p3><sg>"
+],
+"тақтаде": [],
+"тақтата": [],
+"тақтаға": [
+"тақта<n><dat>"
+],
+"таңгы": [],
+"таңертең": [
+"таңертең<adv>",
+"таңертең<n><attr>",
+"таңертең<n><nom>",
+"таңертең<n><nom>+е<cop><aor><p3><pl>",
+"таңертең<n><nom>+е<cop><aor><p3><sg>"
+],
+"таңғы": [
+"таңғы<adj>",
+"таңғы<adj>+е<cop><aor><p3><pl>",
+"таңғы<adj>+е<cop><aor><p3><sg>"
+],
+"таұ": [],
+"театр": [
+"театр<n><attr>",
+"театр<n><nom>",
+"театр<n><nom>+е<cop><aor><p3><pl>",
+"театр<n><nom>+е<cop><aor><p3><sg>"
+],
+"театрда": [
+"театр<n><loc>",
+"театр<n><loc>+е<cop><aor><p3><pl>",
+"театр<n><loc>+е<cop><aor><p3><sg>"
+],
+"тез": [
+"тез<adj>",
+"тез<adj>+е<cop><aor><p3><pl>",
+"тез<adj>+е<cop><aor><p3><sg>",
+"тез<adj><advl>",
+"тез<adj><subst><nom>",
+"тез<adj><subst><nom>+е<cop><aor><p3><pl>",
+"тез<adj><subst><nom>+е<cop><aor><p3><sg>",
+"тез<adv>"
+],
+"тек": [
+"тек<adv>",
+"тек<cnjcoo>",
+"тек<n><attr>",
+"тек<n><nom>",
+"тек<n><nom>+е<cop><aor><p3><pl>",
+"тек<n><nom>+е<cop><aor><p3><sg>"
+],
+"теледидар": [
+"теледидар<n><attr>",
+"теледидар<n><nom>",
+"теледидар<n><nom>+е<cop><aor><p3><pl>",
+"теледидар<n><nom>+е<cop><aor><p3><sg>"
+],
+"теледидәр": [],
+"телефон": [
+"телефон<n><attr>",
+"телефон<n><nom>",
+"телефон<n><nom>+е<cop><aor><p3><pl>",
+"телефон<n><nom>+е<cop><aor><p3><sg>"
+],
+"телефоным": [
+"телефон<n><px1sg><nom>",
+"телефон<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"телефон<n><px1sg><nom>+е<cop><aor><p3><sg>"
+],
+"телефонымды": [
+"телефон<n><px1sg><acc>"
+],
+"телефоныңызды": [
+"телефон<n><px2sg><frm><acc>"
+],
+"телефонім": [],
+"тенге": [
+"теңге<n><attr>",
+"теңге<n><nom>",
+"теңге<n><nom>+е<cop><aor><p3><pl>",
+"теңге<n><nom>+е<cop><aor><p3><sg>"
+],
+"терезе": [
+"терезе<n><attr>",
+"терезе<n><nom>",
+"терезе<n><nom>+е<cop><aor><p3><pl>",
+"терезе<n><nom>+е<cop><aor><p3><sg>"
+],
+"терезедер": [],
+"терезеді": [],
+"терезедің": [],
+"терезелар": [],
+"терезелер": [
+"терезе<n><pl><nom>",
+"терезе<n><pl><nom>+е<cop><aor><p3><pl>",
+"терезе<n><pl><nom>+е<cop><aor><p3><sg>"
+],
+"терезени": [],
+"терезениң": [],
+"терезены": [],
+"терезеның": [],
+"терезені": [
+"терезе<n><acc>"
+],
+"терезенін": [],
+"терезенің": [
+"терезе<n><gen>"
+],
+"теңге": [
+"тең<adj><subst><dat>",
+"тең<n><dat>",
+"теңге<n><attr>",
+"теңге<n><nom>",
+"теңге<n><nom>+е<cop><aor><p3><pl>",
+"теңге<n><nom>+е<cop><aor><p3><sg>"
+],
+"теәтр": [],
+"тил": [],
+"тилегім": [],
+"тилі": [],
+"тиныш": [],
+"тогыз": [],
+"тогызда": [],
+"той": [
+"той<n><attr>",
+"той<n><nom>",
+"той<n><nom>+е<cop><aor><p3><pl>",
+"той<n><nom>+е<cop><aor><p3><sg>",
+"той<v><iv><imp><p2><sg>"
+],
+"тойладық": [
+"тойла<v><tv><ifi><p1><pl>"
+],
+"тойладың": [
+"тойла<v><tv><ifi><p2><sg>"
+],
+"тойлау": [
+"тойла<v><tv><ger><nom>",
+"тойлау<v><tv><imp><p2><sg>"
+],
+"тойлаұ": [],
+"тойләу": [],
+"тойға": [
+"той<n><dat>"
+],
+"токсан": [],
+"толтырдың": [
+"толтыр<v><tv><ifi><p2><sg>"
+],
+"толтырыңыз": [
+"толтыр<v><tv><imp><p2><frm><sg>"
+],
+"том": [
+"том<n><attr>",
+"том<n><nom>",
+"том<n><nom>+е<cop><aor><p3><pl>",
+"том<n><nom>+е<cop><aor><p3><sg>"
+],
+"томның": [
+"том<n><gen>"
+],
+"томға": [
+"том<n><dat>"
+],
+"тор": [
+"тор<n><attr>",
+"тор<n><nom>",
+"тор<n><nom>+е<cop><aor><p3><pl>",
+"тор<n><nom>+е<cop><aor><p3><sg>",
+"тор<v><iv><imp><p2><sg>"
+],
+"торде": [],
+"торт": [
+"торт<n><attr>",
+"торт<n><nom>",
+"торт<n><nom>+е<cop><aor><p3><pl>",
+"торт<n><nom>+е<cop><aor><p3><sg>"
+],
+"тосекте": [],
+"тоғыз": [
+"тоғыз<num>",
+"тоғыз<num><subst><nom>",
+"тоғыз<num><subst><nom>+е<cop><aor><p3><pl>",
+"тоғыз<num><subst><nom>+е<cop><aor><p3><sg>"
+],
+"тоғызда": [
+"тоғыз<num><subst><loc>",
+"тоғыз<num><subst><loc>+е<cop><aor><p3><pl>",
+"тоғыз<num><subst><loc>+е<cop><aor><p3><sg>"
+],
+"тоғыздан": [
+"тоғыз<num><subst><abl>",
+"тоғыз<num><subst><abl>+е<cop><aor><p3><pl>",
+"тоғыз<num><subst><abl>+е<cop><aor><p3><sg>"
+],
+"тоғызде": [],
+"тоғызта": [],
+"тоқсан": [
+"тоқсан<n><attr>",
+"тоқсан<n><nom>",
+"тоқсан<n><nom>+е<cop><aor><p3><pl>",
+"тоқсан<n><nom>+е<cop><aor><p3><sg>",
+"тоқсан<num>",
+"тоқсан<num><subst><nom>",
+"тоқсан<num><subst><nom>+е<cop><aor><p3><pl>",
+"тоқсан<num><subst><nom>+е<cop><aor><p3><sg>"
+],
+"тудым": [
+"ту<v><iv><ifi><p1><sg>",
+"ту<v><tv><ifi><p1><sg>"
+],
+"тудыңыз": [
+"ту<v><iv><ifi><p2><frm><sg>",
+"ту<v><tv><ifi><p2><frm><sg>"
+],
+"туйенің": [],
+"туйме": [],
+"тумау": [
+"ту<v><iv><neg><ger><nom>",
+"ту<v><tv><neg><ger><nom>"
+],
+"тунде": [],
+"тура": [
+"тура<adj>",
+"тура<adj>+е<cop><aor><p3><pl>",
+"тура<adj>+е<cop><aor><p3><sg>",
+"тура<adj><advl>",
+"тура<adj><subst><nom>",
+"тура<adj><subst><nom>+е<cop><aor><p3><pl>",
+"тура<adj><subst><nom>+е<cop><aor><p3><sg>",
+"тура<adv>",
+"тура<v><tv><imp><p2><sg>"
+],
+"турады": [
+"тура<v><tv><ifi><p3><pl>",
+"тура<v><tv><ifi><p3><sg>"
+],
+"туралы": [
+"тура<adj><subst>+лы<post>",
+"туралы<post>"
+],
+"тус": [],
+"тускі": [],
+"тусте": [],
+"тусінемін": [],
+"туысдар": [],
+"туысдарым": [],
+"туыстар": [
+"туыс<adj><subst><pl><nom>",
+"туыс<adj><subst><pl><nom>+е<cop><aor><p3><pl>",
+"туыс<adj><subst><pl><nom>+е<cop><aor><p3><sg>",
+"туыс<n><pl><nom>",
+"туыс<n><pl><nom>+е<cop><aor><p3><pl>",
+"туыс<n><pl><nom>+е<cop><aor><p3><sg>"
+],
+"туыстарым": [
+"туыс<adj><subst><pl><px1sg><nom>",
+"туыс<adj><subst><pl><px1sg><nom>+е<cop><aor><p3><pl>",
+"туыс<adj><subst><pl><px1sg><nom>+е<cop><aor><p3><sg>",
+"туыс<n><pl><px1sg><nom>",
+"туыс<n><pl><px1sg><nom>+е<cop><aor><p3><pl>",
+"туыс<n><pl><px1sg><nom>+е<cop><aor><p3><sg>"
+],
+"туыстер": [],
+"туыстерім": [],
+"туған": [
+"ту<v><iv><ger_past><nom>",
+"ту<v><iv><gpr_past>",
+"ту<v><iv><gpr_past><subst><nom>",
+"ту<v><iv><past><p3><pl>",
+"ту<v><iv><past><p3><sg>",
+"ту<v><tv><ger_past><nom>",
+"ту<v><tv><gpr_past>",
+"ту<v><tv><gpr_past><subst><nom>",
+"ту<v><tv><past><p3><pl>",
+"ту<v><tv><past><p3><sg>",
+"туған<adj>",
+"туған<adj>+е<cop><aor><p3><pl>",
+"туған<adj>+е<cop><aor><p3><sg>",
+"туған<adj><subst><nom>",
+"туған<adj><subst><nom>+е<cop><aor><p3><pl>",
+"туған<adj><subst><nom>+е<cop><aor><p3><sg>",
+"туған<n><attr>",
+"туған<n><nom>",
+"туған<n><nom>+е<cop><aor><p3><pl>",
+"туған<n><nom>+е<cop><aor><p3><sg>"
+],
+"тыныш": [
+"тыныш<adj>",
+"тыныш<adj>+е<cop><aor><p3><pl>",
+"тыныш<adj>+е<cop><aor><p3><sg>",
+"тыныш<adj><advl>",
+"тыныш<adj><subst><nom>",
+"тыныш<adj><subst><nom>+е<cop><aor><p3><pl>",
+"тыныш<adj><subst><nom>+е<cop><aor><p3><sg>",
+"тыныш<adv>"
+],
+"тыңдаймын": [
+"тың<adj><subst><sim>+е<cop><aor><p1><sg>",
+"тың<adj><subst><sim><nom>+е<cop><aor><p1><sg>",
+"тыңда<v><tv><aor><p1><sg>"
+],
+"тыңдап": [
+"тыңда<v><tv><gna_perf>",
+"тыңда<v><tv><prc_perf>"
+],
+"тыңдаңыз": [
+"тыңда<v><tv><imp><p2><frm><sg>"
+],
+"тэатр": [],
+"тэз": [],
+"тэк": [],
+"тэледидар": [],
+"тэрезе": [],
+"тігеді": [
+"тік<v><iv><aor><p3><pl>",
+"тік<v><iv><aor><p3><sg>",
+"тік<v><tv><aor><p3><pl>",
+"тік<v><tv><aor><p3><sg>"
+],
+"тігіп": [
+"тік<v><iv><gna_perf>",
+"тік<v><iv><prc_perf>",
+"тік<v><tv><gna_perf>",
+"тік<v><tv><prc_perf>"
+],
+"тіл": [
+"тіл<n><attr>",
+"тіл<n><nom>",
+"тіл<n><nom>+е<cop><aor><p3><pl>",
+"тіл<n><nom>+е<cop><aor><p3><sg>",
+"тіл<v><tv><imp><p2><sg>"
+],
+"тілегым": [],
+"тілегім": [
+"тіле<v><tv><prc_vol><p1><sg>",
+"тілек<n><px1sg><nom>",
+"тілек<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"тілек<n><px1sg><nom>+е<cop><aor><p3><sg>"
+],
+"тілі": [
+"тіл<n><px3sp><nom>",
+"тіл<n><px3sp><nom>+е<cop><aor><p3><pl>",
+"тіл<n><px3sp><nom>+е<cop><aor><p3><sg>"
+],
+"тілін": [
+"тіл<n><px3sp><acc>",
+"тіл<v><tv><pass><imp><p2><sg>"
+],
+"тіске": [
+"тіс<n><dat>"
+],
+"тісі": [
+"тіс<n><px3sp><nom>",
+"тіс<n><px3sp><nom>+е<cop><aor><p3><pl>",
+"тіс<n><px3sp><nom>+е<cop><aor><p3><sg>"
+],
+"тісім": [
+"тіс<n><px1sg><nom>",
+"тіс<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"тіс<n><px1sg><nom>+е<cop><aor><p3><sg>"
+],
+"тісімді": [
+"тіс<n><px1sg><acc>"
+],
+"түйе": [
+"түйе<n><attr>",
+"түйе<n><nom>",
+"түйе<n><nom>+е<cop><aor><p3><pl>",
+"түйе<n><nom>+е<cop><aor><p3><sg>"
+],
+"түйеге": [
+"түйе<n><dat>"
+],
+"түйедің": [],
+"түйелерді": [
+"түйе<n><pl><acc>"
+],
+"түйениң": [],
+"түйеның": [],
+"түйенін": [],
+"түйенің": [
+"түйе<n><gen>"
+],
+"түйме": [
+"түй<v><tv><neg><imp><p2><sg>",
+"түйме<n><attr>",
+"түйме<n><nom>",
+"түйме<n><nom>+е<cop><aor><p3><pl>",
+"түйме<n><nom>+е<cop><aor><p3><sg>"
+],
+"түймелері": [
+"түйме<n><pl><px3sp><nom>",
+"түйме<n><pl><px3sp><nom>+е<cop><aor><p3><pl>",
+"түйме<n><pl><px3sp><nom>+е<cop><aor><p3><sg>",
+"түймеле<v><tv><ger_fut><px3sp><nom>",
+"түймеле<v><tv><gpr_fut><subst><px3sp><nom>"
+],
+"түймесі": [
+"түй<v><tv><neg><ger_fut><px3sp><nom>",
+"түй<v><tv><neg><gpr_fut><subst><px3sp><nom>",
+"түйме<n><px3sp><nom>",
+"түйме<n><px3sp><nom>+е<cop><aor><p3><pl>",
+"түйме<n><px3sp><nom>+е<cop><aor><p3><sg>"
+],
+"түнде": [
+"түн<n><loc>",
+"түн<n><loc>+е<cop><aor><p3><pl>",
+"түн<n><loc>+е<cop><aor><p3><sg>",
+"түнде<adv>"
+],
+"түс": [
+"түс<n><attr>",
+"түс<n><nom>",
+"түс<n><nom>+е<cop><aor><p3><pl>",
+"түс<n><nom>+е<cop><aor><p3><sg>",
+"түс<v><iv><imp><p2><sg>"
+],
+"түсинемін": [],
+"түски": [],
+"түскі": [
+"түскі<adj>",
+"түскі<adj>+е<cop><aor><p3><pl>",
+"түскі<adj>+е<cop><aor><p3><sg>"
+],
+"түсте": [
+"түс<n><loc>",
+"түс<n><loc>+е<cop><aor><p3><pl>",
+"түс<n><loc>+е<cop><aor><p3><sg>",
+"түсте<adv>"
+],
+"түсінамын": [],
+"түсінбеймін": [
+"түсін<v><tv><neg><aor><p1><sg>"
+],
+"түсінемін": [
+"түсін<v><tv><aor><p1><sg>"
+],
+"түсінесіз": [
+"түсін<v><tv><aor><p2><frm><sg>"
+],
+"тұз": [
+"тұз<n><attr>",
+"тұз<n><nom>",
+"тұз<n><nom>+е<cop><aor><p3><pl>",
+"тұз<n><nom>+е<cop><aor><p3><sg>"
+],
+"тұзбен": [
+"тұз<n><ins>"
+],
+"тұмау": [
+"тұмау<n><attr>",
+"тұмау<n><nom>",
+"тұмау<n><nom>+е<cop><aor><p3><pl>",
+"тұмау<n><nom>+е<cop><aor><p3><sg>"
+],
+"тұмаудан": [
+"тұмау<n><abl>",
+"тұмау<n><abl>+е<cop><aor><p3><pl>",
+"тұмау<n><abl>+е<cop><aor><p3><sg>"
+],
+"тұр": [
+"тұр<v><iv><imp><p2><sg>",
+"тұр<vaux><imp><p2><sg>",
+"тұр<vaux><pres><p3><pl>",
+"тұр<vaux><pres><p3><sg>"
+],
+"тұради": [],
+"тұрады": [
+"тұр<v><iv><aor><p3><pl>",
+"тұр<v><iv><aor><p3><sg>",
+"тұр<vaux><aor><p3><pl>",
+"тұр<vaux><aor><p3><sg>"
+],
+"тұрамыз": [
+"тұр<v><iv><aor><p1><pl>",
+"тұр<vaux><aor><p1><pl>"
+],
+"тұрамын": [
+"тұр<v><iv><aor><p1><sg>",
+"тұр<vaux><aor><p1><sg>"
+],
+"тұрасыз": [
+"тұр<v><iv><aor><p2><frm><sg>",
+"тұр<vaux><aor><p2><frm><sg>"
+],
+"тұрасың": [
+"тұр<v><iv><aor><p2><sg>",
+"тұр<vaux><aor><p2><sg>"
+],
+"тұрдым": [
+"тұр<v><iv><ifi><p1><sg>",
+"тұр<vaux><ifi><p1><sg>"
+],
+"тұреді": [],
+"тұрмайды": [
+"тұр<v><iv><neg><aor><p3><pl>",
+"тұр<v><iv><neg><aor><p3><sg>",
+"тұр<vaux><neg><aor><p3><pl>",
+"тұр<vaux><neg><aor><p3><sg>"
+],
+"тұрәды": [],
+"тәза": [],
+"тәкси": [],
+"тәмаша": [],
+"тәр": [],
+"тәрелке": [
+"тәрелке<n><attr>",
+"тәрелке<n><nom>",
+"тәрелке<n><nom>+е<cop><aor><p3><pl>",
+"тәрелке<n><nom>+е<cop><aor><p3><sg>"
+],
+"тәс": [],
+"тәтти": [],
+"тәтті": [
+"тәтті<adj>",
+"тәтті<adj>+е<cop><aor><p3><pl>",
+"тәтті<adj>+е<cop><aor><p3><sg>",
+"тәтті<adj><advl>",
+"тәтті<adj><subst><nom>",
+"тәтті<adj><subst><nom>+е<cop><aor><p3><pl>",
+"тәтті<adj><subst><nom>+е<cop><aor><p3><sg>",
+"тәтті<n><attr>",
+"тәтті<n><nom>",
+"тәтті<n><nom>+е<cop><aor><p3><pl>",
+"тәтті<n><nom>+е<cop><aor><p3><sg>"
+],
+"тәу": [],
+"төй": [],
+"төйлау": [],
+"төледім": [
+"төле<v><tv><ifi><p1><sg>"
+],
+"төледіңіз": [
+"төле<v><tv><ifi><p2><frm><sg>"
+],
+"төлейсіз": [
+"төле<v><tv><aor><p2><frm><sg>"
+],
+"төр": [
+"төр<n><attr>",
+"төр<n><nom>",
+"төр<n><nom>+е<cop><aor><p3><pl>",
+"төр<n><nom>+е<cop><aor><p3><sg>"
+],
+"төрге": [
+"төр<n><dat>"
+],
+"төрда": [],
+"төрде": [
+"төр<n><loc>",
+"төр<n><loc>+е<cop><aor><p3><pl>",
+"төр<n><loc>+е<cop><aor><p3><sg>"
+],
+"төрт": [
+"төрт<num>",
+"төрт<num><subst><nom>",
+"төрт<num><subst><nom>+е<cop><aor><p3><pl>",
+"төрт<num><subst><nom>+е<cop><aor><p3><sg>"
+],
+"төрте": [],
+"төсегім": [
+"төсе<v><tv><prc_vol><p1><sg>",
+"төсек<n><px1sg><nom>",
+"төсек<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"төсек<n><px1sg><nom>+е<cop><aor><p3><sg>"
+],
+"төсек": [
+"төсек<n><attr>",
+"төсек<n><nom>",
+"төсек<n><nom>+е<cop><aor><p3><pl>",
+"төсек<n><nom>+е<cop><aor><p3><sg>"
+],
+"төсекде": [],
+"төсекта": [],
+"төсекте": [
+"төсек<n><loc>",
+"төсек<n><loc>+е<cop><aor><p3><pl>",
+"төсек<n><loc>+е<cop><aor><p3><sg>"
+],
+"төсектің": [
+"төсек<n><gen>"
+],
+"уакыт": [],
+"уакытым": [],
+"уакытымда": [],
+"уақыт": [
+"уақыт<n><attr>",
+"уақыт<n><nom>",
+"уақыт<n><nom>+е<cop><aor><p3><pl>",
+"уақыт<n><nom>+е<cop><aor><p3><sg>"
+],
+"уақытым": [
+"уақыт<n><px1sg><nom>",
+"уақыт<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"уақыт<n><px1sg><nom>+е<cop><aor><p3><sg>"
+],
+"уақытымда": [
+"уақыт<n><px1sg><loc>",
+"уақыт<n><px1sg><loc>+е<cop><aor><p3><pl>",
+"уақыт<n><px1sg><loc>+е<cop><aor><p3><sg>"
+],
+"уақытың": [
+"уақыт<n><px2sg><nom>",
+"уақыт<n><px2sg><nom>+е<cop><aor><p3><pl>",
+"уақыт<n><px2sg><nom>+е<cop><aor><p3><sg>"
+],
+"уақытыңда": [
+"уақыт<n><px2sg><loc>",
+"уақыт<n><px2sg><loc>+е<cop><aor><p3><pl>",
+"уақыт<n><px2sg><loc>+е<cop><aor><p3><sg>"
+],
+"уақытім": [],
+"уақытімде": [],
+"узақ": [],
+"уй": [],
+"уйде": [],
+"уйықтайды": [],
+"уйықтаймын": [],
+"ул": [],
+"улкен": [],
+"улттық": [],
+"унайды": [],
+"устел": [],
+"устелде": [],
+"устелдің": [],
+"устінде": [],
+"уш": [],
+"уялшақ": [],
+"фильм": [
+"фильм<n><attr>",
+"фильм<n><nom>",
+"фильм<n><nom>+е<cop><aor><p3><pl>",
+"фильм<n><nom>+е<cop><aor><p3><sg>"
+],
+"фильмді": [
+"фильм<n>+лы<post>",
+"фильм<n><acc>"
+],
+"фильмім": [
+"фильм<n><px1sg><nom>",
+"фильм<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"фильм<n><px1sg><nom>+е<cop><aor><p3><sg>"
+],
+"фото": [
+"фото<n><attr>",
+"фото<n><nom>",
+"фото<n><nom>+е<cop><aor><p3><pl>",
+"фото<n><nom>+е<cop><aor><p3><sg>"
+],
+"фотода": [
+"фото<n><loc>",
+"фото<n><loc>+е<cop><aor><p3><pl>",
+"фото<n><loc>+е<cop><aor><p3><sg>"
+],
+"фотоде": [],
+"фотосы": [
+"фото<n><px3sp><nom>",
+"фото<n><px3sp><nom>+е<cop><aor><p3><pl>",
+"фото<n><px3sp><nom>+е<cop><aor><p3><sg>"
+],
+"фотота": [],
+"футбол": [
+"футбол<n><attr>",
+"футбол<n><nom>",
+"футбол<n><nom>+е<cop><aor><p3><pl>",
+"футбол<n><nom>+е<cop><aor><p3><sg>"
+],
+"фөто": [],
+"хабар": [
+"хабар<n><attr>",
+"хабар<n><nom>",
+"хабар<n><nom>+е<cop><aor><p3><pl>",
+"хабар<n><nom>+е<cop><aor><p3><sg>"
+],
+"халкы": [],
+"халкі": [],
+"халғы": [],
+"халқы": [
+"халық<n><px3sp><nom>",
+"халық<n><px3sp><nom>+е<cop><aor><p3><pl>",
+"халық<n><px3sp><nom>+е<cop><aor><p3><sg>"
+],
+"хат": [
+"хат<n><attr>",
+"хат<n><nom>",
+"хат<n><nom>+е<cop><aor><p3><pl>",
+"хат<n><nom>+е<cop><aor><p3><sg>"
+],
+"хатты": [
+"хат<n>+лы<post>",
+"хат<n><acc>"
+],
+"хәбар": [],
+"хәт": [],
+"чек": [
+"чек<n><attr>",
+"чек<n><nom>",
+"чек<n><nom>+е<cop><aor><p3><pl>",
+"чек<n><nom>+е<cop><aor><p3><sg>"
+],
+"чэк": [],
+"шай": [
+"шай<n><attr>",
+"шай<n><nom>",
+"шай<n><nom>+е<cop><aor><p3><pl>",
+"шай<n><nom>+е<cop><aor><p3><sg>",
+"шай<v><tv><imp><p2><sg>"
+],
+"шайды": [
+"шай<n><acc>",
+"шай<v><tv><ifi><p3><pl>",
+"шай<v><tv><ifi><p3><sg>"
+],
+"шайға": [
+"шай<n><dat>"
+],
+"шаламын": [
+"шал<v><tv><aor><p1><sg>",
+"шала<n><nom>+е<cop><aor><p1><sg>"
+],
+"шаласың": [
+"шал<v><tv><aor><p2><sg>",
+"шала<n><nom>+е<cop><aor><p2><sg>"
+],
+"шалбар": [
+"шалбар<n><attr>",
+"шалбар<n><nom>",
+"шалбар<n><nom>+е<cop><aor><p3><pl>",
+"шалбар<n><nom>+е<cop><aor><p3><sg>"
+],
+"шам": [
+"шам<n><attr>",
+"шам<n><nom>",
+"шам<n><nom>+е<cop><aor><p3><pl>",
+"шам<n><nom>+е<cop><aor><p3><sg>"
+],
+"шамамен": [
+"шама<n><ins>",
+"шамамен<adv>"
+],
+"шамамэн": [],
+"шанырақ": [],
+"шанышкы": [],
+"шанышқы": [
+"шанышқы<n><attr>",
+"шанышқы<n><nom>",
+"шанышқы<n><nom>+е<cop><aor><p3><pl>",
+"шанышқы<n><nom>+е<cop><aor><p3><sg>"
+],
+"шапан": [
+"шапан<n><attr>",
+"шапан<n><nom>",
+"шапан<n><nom>+е<cop><aor><p3><pl>",
+"шапан<n><nom>+е<cop><aor><p3><sg>"
+],
+"шапаны": [
+"шапан<n><px3sp><nom>",
+"шапан<n><px3sp><nom>+е<cop><aor><p3><pl>",
+"шапан<n><px3sp><nom>+е<cop><aor><p3><sg>"
+],
+"шаршадым": [
+"шарша<v><iv><ifi><p1><sg>"
+],
+"шаршаймын": [
+"шарша<v><iv><aor><p1><sg>"
+],
+"шаршамаймын": [
+"шарша<v><iv><neg><aor><p1><sg>"
+],
+"шаршамайсың": [
+"шарша<v><iv><neg><aor><p2><sg>"
+],
+"шаршамеймін": [],
+"шаршап": [
+"шарша<v><iv><gna_perf>",
+"шарша<v><iv><prc_perf>"
+],
+"шаршапаймын": [],
+"шахмат": [
+"шахмат<n><attr>",
+"шахмат<n><nom>",
+"шахмат<n><nom>+е<cop><aor><p3><pl>",
+"шахмат<n><nom>+е<cop><aor><p3><sg>"
+],
+"шахматта": [
+"шахмат<n><loc>",
+"шахмат<n><loc>+е<cop><aor><p3><pl>",
+"шахмат<n><loc>+е<cop><aor><p3><sg>"
+],
+"шашы": [
+"шаш<n><px3sp><nom>",
+"шаш<n><px3sp><nom>+е<cop><aor><p3><pl>",
+"шаш<n><px3sp><nom>+е<cop><aor><p3><sg>"
+],
+"шашың": [
+"шаш<n><px2sg><nom>",
+"шаш<n><px2sg><nom>+е<cop><aor><p3><pl>",
+"шаш<n><px2sg><nom>+е<cop><aor><p3><sg>",
+"шаш<v><tv><imp><p2><frm><sg>"
+],
+"шақырады": [
+"шақыр<v><tv><aor><p3><pl>",
+"шақыр<v><tv><aor><p3><sg>"
+],
+"шақырамыз": [
+"шақыр<v><tv><aor><p1><pl>"
+],
+"шақырыңыз": [
+"шақыр<v><tv><imp><p2><frm><sg>"
+],
+"шаңырак": [],
+"шаңырақ": [
+"шаңырақ<n><attr>",
+"шаңырақ<n><nom>",
+"шаңырақ<n><nom>+е<cop><aor><p3><pl>",
+"шаңырақ<n><nom>+е<cop><aor><p3><sg>"
+],
+"шаңырақтан": [
+"шаңырақ<n><abl>",
+"шаңырақ<n><abl>+е<cop><aor><p3><pl>",
+"шаңырақ<n><abl>+е<cop><aor><p3><sg>"
+],
+"шекара": [
+"шекара<n><attr>",
+"шекара<n><nom>",
+"шекара<n><nom>+е<cop><aor><p3><pl>",
+"шекара<n><nom>+е<cop><aor><p3><sg>"
+],
+"шекарада": [
+"шекара<n><loc>",
+"шекара<n><loc>+е<cop><aor><p3><pl>",
+"шекара<n><loc>+е<cop><aor><p3><sg>"
+],
+"шекәра": [],
+"шетелге": [
+"шетел<n><dat>",
+"шетелге<adv>"
+],
+"шетелда": [],
+"шетелде": [
+"шетел<n><loc>",
+"шетел<n><loc>+е<cop><aor><p3><pl>",
+"шетел<n><loc>+е<cop><aor><p3><sg>"
+],
+"шетелте": [],
+"шешеміз": [
+"шеш<v><tv><aor><p1><pl>",
+"шеше<n><nom>+е<cop><aor><p1><pl>",
+"шеше<n><px1pl><nom>",
+"шеше<n><px1pl><nom>+е<cop><aor><p3><pl>",
+"шеше<n><px1pl><nom>+е<cop><aor><p3><sg>"
+],
+"шешемін": [
+"шеш<v><tv><aor><p1><sg>",
+"шеше<n><nom>+е<cop><aor><p1><sg>"
+],
+"шешіңіз": [
+"шеш<v><tv><imp><p2><frm><sg>"
+],
+"шилде": [],
+"шилдеде": [],
+"шкаф": [
+"шкаф<n><attr>",
+"шкаф<n><nom>",
+"шкаф<n><nom>+е<cop><aor><p3><pl>",
+"шкаф<n><nom>+е<cop><aor><p3><sg>"
+],
+"шкафдың": [],
+"шкафта": [
+"шкаф<n><loc>",
+"шкаф<n><loc>+е<cop><aor><p3><pl>",
+"шкаф<n><loc>+е<cop><aor><p3><sg>"
+],
+"шкафтын": [],
+"шкафтың": [
+"шкаф<n><gen>"
+],
+"шкафтің": [],
+"шкәф": [],
+"шығады": [
+"шық<v><iv><aor><p3><pl>",
+"шық<v><iv><aor><p3><sg>",
+"шық<vaux><aor><p3><pl>",
+"шық<vaux><aor><p3><sg>"
+],
+"шығамыз": [
+"шық<v><iv><aor><p1><pl>",
+"шық<vaux><aor><p1><pl>"
+],
+"шығамын": [
+"шық<v><iv><aor><p1><sg>",
+"шық<vaux><aor><p1><sg>"
+],
+"шығыс": [
+"шығыс<adj>",
+"шығыс<adj>+е<cop><aor><p3><pl>",
+"шығыс<adj>+е<cop><aor><p3><sg>",
+"шығыс<adj><subst><nom>",
+"шығыс<adj><subst><nom>+е<cop><aor><p3><pl>",
+"шығыс<adj><subst><nom>+е<cop><aor><p3><sg>",
+"шығыс<n><attr>",
+"шығыс<n><nom>",
+"шығыс<n><nom>+е<cop><aor><p3><pl>",
+"шығыс<n><nom>+е<cop><aor><p3><sg>",
+"шық<v><iv><coop><imp><p2><sg>"
+],
+"шығыста": [
+"шығыс<adj><subst><loc>",
+"шығыс<adj><subst><loc>+е<cop><aor><p3><pl>",
+"шығыс<adj><subst><loc>+е<cop><aor><p3><sg>",
+"шығыс<n><loc>",
+"шығыс<n><loc>+е<cop><aor><p3><pl>",
+"шығыс<n><loc>+е<cop><aor><p3><sg>"
+],
+"шығыстан": [
+"шығыс<adj><subst><abl>",
+"шығыс<adj><subst><abl>+е<cop><aor><p3><pl>",
+"шығыс<adj><subst><abl>+е<cop><aor><p3><sg>",
+"шығыс<n><abl>",
+"шығыс<n><abl>+е<cop><aor><p3><pl>",
+"шығыс<n><abl>+е<cop><aor><p3><sg>"
+],
+"шығыңыз": [
+"шық<n><px2sg><frm><nom>",
+"шық<n><px2sg><frm><nom>+е<cop><aor><p3><pl>",
+"шық<n><px2sg><frm><nom>+е<cop><aor><p3><sg>",
+"шық<v><iv><imp><p2><frm><sg>",
+"шық<vaux><imp><p2><frm><sg>"
+],
+"шэкара": [],
+"шілде": [
+"шіл<n><loc>",
+"шіл<n><loc>+е<cop><aor><p3><pl>",
+"шіл<n><loc>+е<cop><aor><p3><sg>",
+"шілде<n><attr>",
+"шілде<n><nom>",
+"шілде<n><nom>+е<cop><aor><p3><pl>",
+"шілде<n><nom>+е<cop><aor><p3><sg>"
+],
+"шілдеда": [],
+"шілдеде": [
+"шілде<n><loc>",
+"шілде<n><loc>+е<cop><aor><p3><pl>",
+"шілде<n><loc>+е<cop><aor><p3><sg>"
+],
+"шілдете": [],
+"шәй": [],
+"шәлбар": [],
+"шәм": [],
+"шәмамен": [],
+"шәпан": [],
+"шәхмат": [],
+"ыдыс": [
+"ыдыс<n><attr>",
+"ыдыс<n><nom>",
+"ыдыс<n><nom>+е<cop><aor><p3><pl>",
+"ыдыс<n><nom>+е<cop><aor><p3><sg>"
+],
+"ыдысты": [
+"ыдыс<n>+лы<post>",
+"ыдыс<n><acc>"
+],
+"ынғайлы": [],
+"ыстык": [],
+"ыстық": [
+"ыстық<adj>",
+"ыстық<adj>+е<cop><aor><p3><pl>",
+"ыстық<adj>+е<cop><aor><p3><sg>",
+"ыстық<adj><advl>",
+"ыстық<adj><subst><nom>",
+"ыстық<adj><subst><nom>+е<cop><aor><p3><pl>",
+"ыстық<adj><subst><nom>+е<cop><aor><p3><sg>"
+],
+"ыстықта": [
+"ыстық<adj><subst><loc>",
+"ыстық<adj><subst><loc>+е<cop><aor><p3><pl>",
+"ыстық<adj><subst><loc>+е<cop><aor><p3><sg>"
+],
+"ыңгайлы": [],
+"ыңғайлы": [
+"ыңғай<n>+лы<post>",
+"ыңғайлы<adj>",
+"ыңғайлы<adj>+е<cop><aor><p3><pl>",
+"ыңғайлы<adj>+е<cop><aor><p3><sg>",
+"ыңғайлы<adj><advl>",
+"ыңғайлы<adj><subst><nom>",
+"ыңғайлы<adj><subst><nom>+е<cop><aor><p3><pl>",
+"ыңғайлы<adj><subst><nom>+е<cop><aor><p3><sg>",
+"ыңғайлы<adv>"
+],
+"экран": [
+"экран<n><attr>",
+"экран<n><nom>",
+"экран<n><nom>+е<cop><aor><p3><pl>",
+"экран<n><nom>+е<cop><aor><p3><sg>"
+],
+"экранда": [
+"экран<n><loc>",
+"экран<n><loc>+е<cop><aor><p3><pl>",
+"экран<n><loc>+е<cop><aor><p3><sg>"
+],
+"экранға": [
+"экран<n><dat>"
+],
+"экрән": [],
+"элу": [],
+"эмес": [],
+"эр": [],
+"эрте": [],
+"эт": [],
+"іздеп": [
+"ізде<v><tv><gna_perf>",
+"ізде<v><tv><prc_perf>"
+],
+"інім": [
+"ін<n><px1sg><nom>",
+"ін<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"ін<n><px1sg><nom>+е<cop><aor><p3><sg>",
+"іні<n><px1sg><nom>",
+"іні<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"іні<n><px1sg><nom>+е<cop><aor><p3><sg>"
+],
+"інің": [
+"ін<n><px2sg><nom>",
+"ін<n><px2sg><nom>+е<cop><aor><p3><pl>",
+"ін<n><px2sg><nom>+е<cop><aor><p3><sg>",
+"іні<n><px2sg><nom>",
+"іні<n><px2sg><nom>+е<cop><aor><p3><pl>",
+"іні<n><px2sg><nom>+е<cop><aor><p3><sg>"
+],
+"ірімшік": [
+"ірімшік<n><attr>",
+"ірімшік<n><nom>",
+"ірімшік<n><nom>+е<cop><aor><p3><pl>",
+"ірімшік<n><nom>+е<cop><aor><p3><sg>"
+],
+"істедің": [
+"істе<v><iv><ifi><p2><sg>",
+"істе<v><tv><ifi><p2><sg>"
+],
+"істейді": [
+"іс<n><sim><acc>",
+"істе<v><iv><aor><p3><pl>",
+"істе<v><iv><aor><p3><sg>",
+"істе<v><tv><aor><p3><pl>",
+"істе<v><tv><aor><p3><sg>"
+],
+"істейміз": [
+"іс<n><sim>+е<cop><aor><p1><pl>",
+"іс<n><sim><nom>+е<cop><aor><p1><pl>",
+"істе<v><iv><aor><p1><pl>",
+"істе<v><tv><aor><p1><pl>"
+],
+"істеймін": [
+"іс<n><sim>+е<cop><aor><p1><sg>",
+"іс<n><sim><nom>+е<cop><aor><p1><sg>",
+"істе<v><iv><aor><p1><sg>",
+"істе<v><tv><aor><p1><sg>"
+],
+"істейсіз": [
+"іс<n><sim>+е<cop><aor><p2><frm><sg>",
+"іс<n><sim><nom>+е<cop><aor><p2><frm><sg>",
+"істе<v><iv><aor><p2><frm><sg>",
+"істе<v><tv><aor><p2><frm><sg>"
+],
+"істейсің": [
+"іс<n><sim>+е<cop><aor><p2><sg>",
+"іс<n><sim><nom>+е<cop><aor><p2><sg>",
+"істе<v><iv><aor><p2><sg>",
+"істе<v><tv><aor><p2><sg>"
+],
+"істемеймін": [
+"істе<v><iv><neg><aor><p1><sg>",
+"істе<v><tv><neg><aor><p1><sg>"
+],
+"істеп": [
+"істе<v><iv><gna_perf>",
+"істе<v><iv><prc_perf>",
+"істе<v><tv><gna_perf>",
+"істе<v><tv><prc_perf>"
+],
+"істеңіз": [
+"істе<v><iv><imp><p2><frm><sg>",
+"істе<v><tv><imp><p2><frm><sg>"
+],
+"ішады": [],
+"ішамын": [],
+"ішасыз": [],
+"ішеді": [
+"іш<v><tv><aor><p3><pl>",
+"іш<v><tv><aor><p3><sg>"
+],
+"ішеміз": [
+"іш<v><tv><aor><p1><pl>"
+],
+"ішемін": [
+"іш<v><tv><aor><p1><sg>"
+],
+"ішесіз": [
+"іш<v><tv><aor><p2><frm><sg>"
+],
+"ішесің": [
+"іш<v><tv><aor><p2><sg>"
+],
+"ішкім": [
+"іш<v><tv><prc_vol><p1><sg>",
+"ішкі<adj><subst><px1sg><nom>",
+"ішкі<adj><subst><px1sg><nom>+е<cop><aor><p3><pl>",
+"ішкі<adj><subst><px1sg><nom>+е<cop><aor><p3><sg>"
+],
+"ішпейді": [
+"іш<v><tv><neg><aor><p3><pl>",
+"іш<v><tv><neg><aor><p3><sg>"
+],
+"ішу": [
+"іш<v><tv><ger><nom>"
+],
+"ішуге": [
+"іш<v><tv><ger><dat>"
+],
+"ішыңыз": [],
+"ішінде": [
+"іш<n><px3sp><loc>",
+"іш<n><px3sp><loc>+е<cop><aor><p3><pl>",
+"іш<n><px3sp><loc>+е<cop><aor><p3><sg>",
+"ішінде<post>"
+],
+"ішініз": [],
+"ішіңіз": [
+"іш<n><px2sg><frm><nom>",
+"іш<n><px2sg><frm><nom>+е<cop><aor><p3><pl>",
+"іш<n><px2sg><frm><nom>+е<cop><aor><p3><sg>",
+"іш<v><tv><imp><p2><frm><sg>"
+],
+"Қазақстан": [
+"Қазақстан<np><top><attr>",
+"Қазақстан<np><top><nom>",
+"Қазақстан<np><top><nom>+е<cop><aor><p3><pl>",
+"Қазақстан<np><top><nom>+е<cop><aor><p3><sg>"
+],
+"Қазақстанда": [
+"Қазақстан<np><top><loc>",
+"Қазақстан<np><top><loc>+е<cop><aor><p3><pl>",
+"Қазақстан<np><top><loc>+е<cop><aor><p3><sg>"
+],
+"Қазақстаннан": [
+"Қазақстан<np><top><abl>",
+"Қазақстан<np><top><abl>+е<cop><aor><p3><pl>",
+"Қазақстан<np><top><abl>+е<cop><aor><p3><sg>"
+],
+"Қазақстанның": [
+"Қазақстан<np><top><gen>"
+],
+"қабат": [
+"қабат<n><attr>",
+"қабат<n><nom>",
+"қабат<n><nom>+е<cop><aor><p3><pl>",
+"қабат<n><nom>+е<cop><aor><p3><sg>",
+"қабат<post>"
+],
+"қабатда": [],
+"қабатта": [
+"қабат<n><loc>",
+"қабат<n><loc>+е<cop><aor><p3><pl>",
+"қабат<n><loc>+е<cop><aor><p3><sg>",
+"қабатта<v><tv><imp><p2><sg>"
+],
+"қабатте": [],
+"қазан": [
+"қаз<v><tv><opt><p1><sg>",
+"қазан<n><attr>",
+"қазан<n><nom>",
+"қазан<n><nom>+е<cop><aor><p3><pl>",
+"қазан<n><nom>+е<cop><aor><p3><sg>"
+],
+"қазанда": [
+"қазан<n><loc>",
+"қазан<n><loc>+е<cop><aor><p3><pl>",
+"қазан<n><loc>+е<cop><aor><p3><sg>"
+],
+"қазанде": [],
+"қазанта": [],
+"қазақ": [
+"қазақ<n><attr>",
+"қазақ<n><nom>",
+"қазақ<n><nom>+е<cop><aor><p3><pl>",
+"қазақ<n><nom>+е<cop><aor><p3><sg>"
+],
+"қазақстан": [],
+"қазақстанда": [],
+"қазақстаннан": [],
+"қазақстанның": [],
+"қазақсың": [
+"қазақ<n><nom>+е<cop><aor><p2><sg>"
+],
+"қазақтар": [
+"қазақ<n><pl><nom>",
+"қазақ<n><pl><nom>+е<cop><aor><p3><pl>",
+"қазақ<n><pl><nom>+е<cop><aor><p3><sg>"
+],
+"қазақша": [
+"қазақ<n><equ>",
+"қазақ<n><equ>+е<cop><aor><p3><pl>",
+"қазақ<n><equ>+е<cop><aor><p3><sg>",
+"қазақша<adv>",
+"қазақша<n><attr>",
+"қазақша<n><nom>",
+"қазақша<n><nom>+е<cop><aor><p3><pl>",
+"қазақша<n><nom>+е<cop><aor><p3><sg>"
+],
+"қазир": [],
+"қазір": [
+"қазір<adv>",
+"қазір<n><attr>",
+"қазір<n><nom>",
+"қазір<n><nom>+е<cop><aor><p3><pl>",
+"қазір<n><nom>+е<cop><aor><p3><sg>"
+],
+"қайда": [
+"қай<prn><ind><loc>",
+"қай<prn><ind><loc>+е<cop><aor><p3><pl>",
+"қай<prn><ind><loc>+е<cop><aor><p3><sg>",
+"қайда<adv><itg>",
+"қайда<adv><itg>+е<cop><aor><p3><pl>",
+"қайда<adv><itg>+е<cop><aor><p3><sg>"
+],
+"қайдан": [
+"қай<prn><ind><abl>",
+"қай<prn><ind><abl>+е<cop><aor><p3><pl>",
+"қай<prn><ind><abl>+е<cop><aor><p3><sg>",
+"қайдан<adv><itg>",
+"қайдан<adv><itg>+е<cop><aor><p3><pl>",
+"қайдан<adv><itg>+е<cop><aor><p3><sg>"
+],
+"қайдансыз": [
+"қай<prn><ind><abl>+е<cop><aor><p2><frm><sg>",
+"қайдан<adv><itg>+е<cop><aor><p2><frm><sg>"
+],
+"қайдансың": [
+"қай<prn><ind><abl>+е<cop><aor><p2><sg>",
+"қайдан<adv><itg>+е<cop><aor><p2><sg>"
+],
+"қайдасың": [
+"қай<prn><ind><loc>+е<cop><aor><p2><sg>",
+"қайда<adv><itg>+е<cop><aor><p2><sg>"
+],
+"қайирлы": [],
+"қайталайды": [
+"қайтала<v><tv><aor><p3><pl>",
+"қайтала<v><tv><aor><p3><sg>"
+],
+"қайталаңызшы": [
+"қайтала<v><tv><imp><p2><frm><sg>+шы<emph>"
+],
+"қайтамын": [
+"қайт<v><iv><aor><p1><sg>",
+"қайт<v><tv><aor><p1><sg>"
+],
+"қайтасың": [
+"қайт<v><iv><aor><p2><sg>",
+"қайт<v><tv><aor><p2><sg>"
+],
+"қайтемін": [
+"қайт<v><tv><p1><sg>"
+],
+"қала": [
+"қал<v><iv><gna_impf>",
+"қал<v><iv><prc_impf>",
+"қал<vaux><gna_impf>",
+"қал<vaux><prc_impf>",
+"қала<n><attr>",
+"қала<n><nom>",
+"қала<n><nom>+е<cop><aor><p3><pl>",
+"қала<n><nom>+е<cop><aor><p3><sg>",
+"қала<v><tv><imp><p2><sg>"
+],
+"қалай": [
+"қала<v><tv><gna_impf>",
+"қала<v><tv><prc_impf>",
+"қалай<adv><itg>",
+"қалай<adv><itg>+е<cop><aor><p3><pl>",
+"қалай<adv><itg>+е<cop><aor><p3><sg>"
+],
+"қалаймын": [
+"қала<v><tv><aor><p1><sg>",
+"қалай<adv><itg>+е<cop><aor><p1><sg>"
+],
+"қалайсиз": [],
+"қалайсиң": [],
+"қалайсыз": [
+"қала<v><tv><aor><p2><frm><sg>",
+"қалай<adv><itg>+е<cop><aor><p2><frm><sg>"
+],
+"қалайсын": [],
+"қалайсың": [
+"қала<v><tv><aor><p2><sg>",
+"қалай<adv><itg>+е<cop><aor><p2><sg>"
+],
+"қалам": [
+"қал<v><iv><aor><p1><sg>",
+"қал<vaux><aor><p1><sg>",
+"қала<n><px1sg><nom>",
+"қала<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"қала<n><px1sg><nom>+е<cop><aor><p3><sg>",
+"қалам<n><attr>",
+"қалам<n><nom>",
+"қалам<n><nom>+е<cop><aor><p3><pl>",
+"қалам<n><nom>+е<cop><aor><p3><sg>"
+],
+"қаламды": [
+"қала<n><px1sg><acc>",
+"қалам<n>+лы<post>",
+"қалам<n><acc>"
+],
+"қаламым": [
+"қалам<n><px1sg><nom>",
+"қалам<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"қалам<n><px1sg><nom>+е<cop><aor><p3><sg>"
+],
+"қаламын": [
+"қал<v><iv><aor><p1><sg>",
+"қал<vaux><aor><p1><sg>",
+"қала<n><nom>+е<cop><aor><p1><sg>",
+"қалам<n><px3sp><acc>"
+],
+"қаланы": [
+"қала<n><acc>"
+],
+"қаланың": [
+"қала<n><gen>",
+"қала<v><tv><pass><imp><p2><frm><sg>",
+"қалан<v><iv><imp><p2><frm><sg>"
+],
+"қалпағын": [
+"қалпақ<n><px3sp><acc>"
+],
+"қалпақ": [
+"қалпақ<n><attr>",
+"қалпақ<n><nom>",
+"қалпақ<n><nom>+е<cop><aor><p3><pl>",
+"қалпақ<n><nom>+е<cop><aor><p3><sg>"
+],
+"қалпақты": [
+"қалпақ<n>+лы<post>",
+"қалпақ<n><acc>"
+],
+"қалу": [
+"қал<v><iv><ger><nom>",
+"қал<vaux><ger><nom>",
+"қалу<n><attr>",
+"қалу<n><nom>",
+"қалу<n><nom>+е<cop><aor><p3><pl>",
+"қалу<n><nom>+е<cop><aor><p3><sg>"
+],
+"қалын": [
+"қал<n><px3sp><acc>"
+],
+"қалың": [
+"қал<n><px2sg><nom>",
+"қал<n><px2sg><nom>+е<cop><aor><p3><pl>",
+"қал<n><px2sg><nom>+е<cop><aor><p3><sg>",
+"қал<v><iv><imp><p2><frm><sg>",
+"қал<vaux><imp><p2><frm><sg>",
+"қалың<adj>",
+"қалың<adj>+е<cop><aor><p3><pl>",
+"қалың<adj>+е<cop><aor><p3><sg>",
+"қалың<adj><advl>",
+"қалың<adj><subst><nom>",
+"қалың<adj><subst><nom>+е<cop><aor><p3><pl>",
+"қалың<adj><subst><nom>+е<cop><aor><p3><sg>"
+],
+"қандай": [
+"қан<n><sim>",
+"қан<n><sim>+е<cop><aor><p3><pl>",
+"қан<n><sim>+е<cop><aor><p3><sg>",
+"қан<n><sim><nom>",
+"қан<n><sim><nom>+е<cop><aor><p3><pl>",
+"қан<n><sim><nom>+е<cop><aor><p3><sg>",
+"қандай<prn><itg><sim>",
+"қандай<prn><itg><sim><nom>",
+"қандай<prn><itg><sim><nom>+е<cop><aor><p3><pl>",
+"қандай<prn><itg><sim><nom>+е<cop><aor><p3><sg>"
+],
+"қант": [
+"қант<n><attr>",
+"қант<n><nom>",
+"қант<n><nom>+е<cop><aor><p3><pl>",
+"қант<n><nom>+е<cop><aor><p3><sg>"
+],
+"қантар": [
+"қантар<n><attr>",
+"қантар<n><nom>",
+"қантар<n><nom>+е<cop><aor><p3><pl>",
+"қантар<n><nom>+е<cop><aor><p3><sg>"
+],
+"қантарда": [
+"қантар<n><loc>",
+"қантар<n><loc>+е<cop><aor><p3><pl>",
+"қантар<n><loc>+е<cop><aor><p3><sg>"
+],
+"қанша": [
+"қан<n><equ>",
+"қан<n><equ>+е<cop><aor><p3><pl>",
+"қан<n><equ>+е<cop><aor><p3><sg>",
+"қанша<det><qnt>",
+"қанша<num><itg>",
+"қанша<num><itg><subst><nom>",
+"қанша<num><itg><subst><nom>+е<cop><aor><p3><pl>",
+"қанша<num><itg><subst><nom>+е<cop><aor><p3><sg>",
+"қанша<prn><itg><nom>",
+"қанша<prn><itg><nom>+е<cop><aor><p3><pl>",
+"қанша<prn><itg><nom>+е<cop><aor><p3><sg>"
+],
+"қар": [
+"қар<n><attr>",
+"қар<n><nom>",
+"қар<n><nom>+е<cop><aor><p3><pl>",
+"қар<n><nom>+е<cop><aor><p3><sg>",
+"қар<v><tv><imp><p2><sg>"
+],
+"қара": [
+"қар<v><tv><gna_impf>",
+"қар<v><tv><prc_impf>",
+"қара<adj>",
+"қара<adj>+е<cop><aor><p3><pl>",
+"қара<adj>+е<cop><aor><p3><sg>",
+"қара<adj><advl>",
+"қара<adj><subst><nom>",
+"қара<adj><subst><nom>+е<cop><aor><p3><pl>",
+"қара<adj><subst><nom>+е<cop><aor><p3><sg>",
+"қара<v><tv><imp><p2><sg>"
+],
+"қарай": [
+"қара<v><tv><gna_impf>",
+"қара<v><tv><prc_impf>",
+"қарай<adv>",
+"қарай<post>",
+"қарай<v><iv><imp><p2><sg>"
+],
+"қараныз": [],
+"қарап": [
+"қара<v><tv><gna_perf>",
+"қара<v><tv><prc_perf>"
+],
+"қараша": [
+"қара<adj><subst><equ>",
+"қара<adj><subst><equ>+е<cop><aor><p3><pl>",
+"қара<adj><subst><equ>+е<cop><aor><p3><sg>",
+"қараша<n><attr>",
+"қараша<n><nom>",
+"қараша<n><nom>+е<cop><aor><p3><pl>",
+"қараша<n><nom>+е<cop><aor><p3><sg>"
+],
+"қарашада": [
+"қараша<n><loc>",
+"қараша<n><loc>+е<cop><aor><p3><pl>",
+"қараша<n><loc>+е<cop><aor><p3><sg>"
+],
+"қарашаде": [],
+"қарашата": [],
+"қараңыз": [
+"қара<adj><subst><px2sg><frm><nom>",
+"қара<adj><subst><px2sg><frm><nom>+е<cop><aor><p3><pl>",
+"қара<adj><subst><px2sg><frm><nom>+е<cop><aor><p3><sg>",
+"қара<v><tv><imp><p2><frm><sg>"
+],
+"қараңіз": [],
+"қарбыз": [
+"қарбыз<n><attr>",
+"қарбыз<n><nom>",
+"қарбыз<n><nom>+е<cop><aor><p3><pl>",
+"қарбыз<n><nom>+е<cop><aor><p3><sg>"
+],
+"қарбызды": [
+"қарбыз<n>+лы<post>",
+"қарбыз<n><acc>"
+],
+"қарындасы": [
+"қарындас<n><px3sp><nom>",
+"қарындас<n><px3sp><nom>+е<cop><aor><p3><pl>",
+"қарындас<n><px3sp><nom>+е<cop><aor><p3><sg>"
+],
+"қарындасым": [
+"қарындас<n><px1sg><nom>",
+"қарындас<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"қарындас<n><px1sg><nom>+е<cop><aor><p3><sg>"
+],
+"қарындасім": [],
+"қасық": [
+"қасық<n><attr>",
+"қасық<n><nom>",
+"қасық<n><nom>+е<cop><aor><p3><pl>",
+"қасық<n><nom>+е<cop><aor><p3><sg>"
+],
+"қате": [
+"қате<adj>",
+"қате<adj>+е<cop><aor><p3><pl>",
+"қате<adj>+е<cop><aor><p3><sg>",
+"қате<n><attr>",
+"қате<n><nom>",
+"қате<n><nom>+е<cop><aor><p3><pl>",
+"қате<n><nom>+е<cop><aor><p3><sg>"
+],
+"қатты": [
+"қат<v><iv><ifi><p3><pl>",
+"қат<v><iv><ifi><p3><sg>",
+"қатты<adj>",
+"қатты<adj>+е<cop><aor><p3><pl>",
+"қатты<adj>+е<cop><aor><p3><sg>",
+"қатты<adj><advl>",
+"қатты<adj><subst><nom>",
+"қатты<adj><subst><nom>+е<cop><aor><p3><pl>",
+"қатты<adj><subst><nom>+е<cop><aor><p3><sg>",
+"қатты<adv>"
+],
+"қатысасың": [
+"қат<v><iv><coop><aor><p2><sg>",
+"қатыс<v><iv><aor><p2><sg>"
+],
+"қатысты": [
+"қат<v><iv><coop><ifi><p3><pl>",
+"қат<v><iv><coop><ifi><p3><sg>",
+"қатыс<n>+лы<post>",
+"қатыс<n><acc>",
+"қатыс<v><iv><ifi><p3><pl>",
+"қатыс<v><iv><ifi><p3><sg>",
+"қатысты<adj>",
+"қатысты<adj>+е<cop><aor><p3><pl>",
+"қатысты<adj>+е<cop><aor><p3><sg>",
+"қатысты<adv>",
+"қатысты<post>"
+],
+"қашан": [
+"қаш<v><iv><opt><p1><sg>",
+"қашан<adv><itg>",
+"қашан<adv><itg>+е<cop><aor><p3><pl>",
+"қашан<adv><itg>+е<cop><aor><p3><sg>"
+],
+"қаңтар": [
+"қаңтар<n><attr>",
+"қаңтар<n><nom>",
+"қаңтар<n><nom>+е<cop><aor><p3><pl>",
+"қаңтар<n><nom>+е<cop><aor><p3><sg>",
+"қаңтар<v><tv><imp><p2><sg>"
+],
+"қаңтарда": [
+"қаңтар<n><loc>",
+"қаңтар<n><loc>+е<cop><aor><p3><pl>",
+"қаңтар<n><loc>+е<cop><aor><p3><sg>"
+],
+"қаңтарде": [],
+"қаңтарта": [],
+"қиын": [
+"қи<n><px3sp><acc>",
+"қиын<adj>",
+"қиын<adj>+е<cop><aor><p3><pl>",
+"қиын<adj>+е<cop><aor><p3><sg>",
+"қиын<adj><advl>",
+"қиын<adj><subst><nom>",
+"қиын<adj><subst><nom>+е<cop><aor><p3><pl>",
+"қиын<adj><subst><nom>+е<cop><aor><p3><sg>"
+],
+"қияр": [
+"қи<v><tv><fut><p3><pl>",
+"қи<v><tv><fut><p3><sg>",
+"қи<v><tv><gpr_fut>",
+"қи<v><tv><gpr_fut><subst><nom>",
+"қияр<n><attr>",
+"қияр<n><nom>",
+"қияр<n><nom>+е<cop><aor><p3><pl>",
+"қияр<n><nom>+е<cop><aor><p3><sg>"
+],
+"қой": [
+"ғой<mod_ass>",
+"қой<n><attr>",
+"қой<n><nom>",
+"қой<n><nom>+е<cop><aor><p3><pl>",
+"қой<n><nom>+е<cop><aor><p3><sg>",
+"қой<v><tv><imp><p2><sg>",
+"қой<vaux><imp><p2><sg>"
+],
+"қойы": [
+"қой<n><px3sp><nom>",
+"қой<n><px3sp><nom>+е<cop><aor><p3><pl>",
+"қой<n><px3sp><nom>+е<cop><aor><p3><sg>"
+],
+"қол": [
+"қол<adj>",
+"қол<adj>+е<cop><aor><p3><pl>",
+"қол<adj>+е<cop><aor><p3><sg>",
+"қол<adj><subst><nom>",
+"қол<adj><subst><nom>+е<cop><aor><p3><pl>",
+"қол<adj><subst><nom>+е<cop><aor><p3><sg>",
+"қол<n><attr>",
+"қол<n><nom>",
+"қол<n><nom>+е<cop><aor><p3><pl>",
+"қол<n><nom>+е<cop><aor><p3><sg>"
+],
+"қолда": [
+"қол<adj><subst><loc>",
+"қол<adj><subst><loc>+е<cop><aor><p3><pl>",
+"қол<adj><subst><loc>+е<cop><aor><p3><sg>",
+"қол<n><loc>",
+"қол<n><loc>+е<cop><aor><p3><pl>",
+"қол<n><loc>+е<cop><aor><p3><sg>",
+"қолда<v><tv><imp><p2><sg>"
+],
+"қолде": [],
+"қолта": [],
+"қолшатыр": [
+"қолшатыр<n><attr>",
+"қолшатыр<n><nom>",
+"қолшатыр<n><nom>+е<cop><aor><p3><pl>",
+"қолшатыр<n><nom>+е<cop><aor><p3><sg>"
+],
+"қолшатырым": [
+"қолшатыр<n><px1sg><nom>",
+"қолшатыр<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"қолшатыр<n><px1sg><nom>+е<cop><aor><p3><sg>"
+],
+"қолшатырім": [],
+"қолы": [
+"қол<adj><subst><px3sp><nom>",
+"қол<adj><subst><px3sp><nom>+е<cop><aor><p3><pl>",
+"қол<adj><subst><px3sp><nom>+е<cop><aor><p3><sg>",
+"қол<n><px3sp><nom>",
+"қол<n><px3sp><nom>+е<cop><aor><p3><pl>",
+"қол<n><px3sp><nom>+е<cop><aor><p3><sg>"
+],
+"қолым": [
+"қол<adj><subst><px1sg><nom>",
+"қол<adj><subst><px1sg><nom>+е<cop><aor><p3><pl>",
+"қол<adj><subst><px1sg><nom>+е<cop><aor><p3><sg>",
+"қол<n><px1sg><nom>",
+"қол<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"қол<n><px1sg><nom>+е<cop><aor><p3><sg>",
+"қолым<n><attr>",
+"қолым<n><nom>",
+"қолым<n><nom>+е<cop><aor><p3><pl>",
+"қолым<n><nom>+е<cop><aor><p3><sg>"
+],
+"қолыңды": [
+"қол<adj><subst><px2sg><acc>",
+"қол<n><px2sg><acc>"
+],
+"қолім": [],
+"қонамыз": [
+"қон<v><iv><aor><p1><pl>"
+],
+"қонақ": [
+"қонақ<n><attr>",
+"қонақ<n><nom>",
+"қонақ<n><nom>+е<cop><aor><p3><pl>",
+"қонақ<n><nom>+е<cop><aor><p3><sg>"
+],
+"қонақдар": [],
+"қонақке": [],
+"қонақтар": [
+"қонақ<n><pl><nom>",
+"қонақ<n><pl><nom>+е<cop><aor><p3><pl>",
+"қонақ<n><pl><nom>+е<cop><aor><p3><sg>",
+"қонақта<v><iv><fut><p3><pl>",
+"қонақта<v><iv><fut><p3><sg>",
+"қонақта<v><iv><gpr_fut>",
+"қонақта<v><iv><gpr_fut><subst><nom>"
+],
+"қонақтер": [],
+"қонақуй": [],
+"қонақуйде": [],
+"қонақға": [],
+"қонаққа": [
+"қонақ<n><dat>"
+],
+"қонақүй": [
+"қонақүй<n><attr>",
+"қонақүй<n><nom>",
+"қонақүй<n><nom>+е<cop><aor><p3><pl>",
+"қонақүй<n><nom>+е<cop><aor><p3><sg>"
+],
+"қонақүйда": [],
+"қонақүйде": [
+"қонақүй<n><loc>",
+"қонақүй<n><loc>+е<cop><aor><p3><pl>",
+"қонақүй<n><loc>+е<cop><aor><p3><sg>"
+],
+"қонақүйден": [
+"қонақүй<n><abl>",
+"қонақүй<n><abl>+е<cop><aor><p3><pl>",
+"қонақүй<n><abl>+е<cop><aor><p3><sg>"
+],
+"қонақүйте": [],
+"қондық": [
+"қон<v><iv><ifi><p1><pl>"
+],
+"қонеміз": [],
+"қонырау": [],
+"қосылады": [
+"қос<v><tv><pass><aor><p3><pl>",
+"қос<v><tv><pass><aor><p3><sg>",
+"қосыл<v><iv><aor><p3><pl>",
+"қосыл<v><iv><aor><p3><sg>",
+"қосыл<v><tv><aor><p3><pl>",
+"қосыл<v><tv><aor><p3><sg>"
+],
+"қосыламын": [
+"қос<v><tv><pass><aor><p1><sg>",
+"қосыл<v><iv><aor><p1><sg>",
+"қосыл<v><tv><aor><p1><sg>"
+],
+"қосыласың": [
+"қос<v><tv><pass><aor><p2><sg>",
+"қосыл<v><iv><aor><p2><sg>",
+"қосыл<v><tv><aor><p2><sg>"
+],
+"қосыледі": [],
+"қосылемін": [],
+"қоқыс": [
+"қоқыс<n><attr>",
+"қоқыс<n><nom>",
+"қоқыс<n><nom>+е<cop><aor><p3><pl>",
+"қоқыс<n><nom>+е<cop><aor><p3><sg>"
+],
+"қоқысты": [
+"қоқыс<n>+лы<post>",
+"қоқыс<n><acc>"
+],
+"қоңыр": [
+"қоңыр<adj>",
+"қоңыр<adj>+е<cop><aor><p3><pl>",
+"қоңыр<adj>+е<cop><aor><p3><sg>",
+"қоңыр<adj><subst><nom>",
+"қоңыр<adj><subst><nom>+е<cop><aor><p3><pl>",
+"қоңыр<adj><subst><nom>+е<cop><aor><p3><sg>",
+"қоңыр<n><attr>",
+"қоңыр<n><nom>",
+"қоңыр<n><nom>+е<cop><aor><p3><pl>",
+"қоңыр<n><nom>+е<cop><aor><p3><sg>"
+],
+"қоңырау": [
+"қоңырау<n><attr>",
+"қоңырау<n><nom>",
+"қоңырау<n><nom>+е<cop><aor><p3><pl>",
+"қоңырау<n><nom>+е<cop><aor><p3><sg>"
+],
+"қуанады": [
+"қуан<v><iv><aor><p3><pl>",
+"қуан<v><iv><aor><p3><sg>"
+],
+"қуанамын": [
+"қуан<v><iv><aor><p1><sg>"
+],
+"қулақ": [],
+"қус": [],
+"қыз": [
+"қыз<n><attr>",
+"қыз<n><nom>",
+"қыз<n><nom>+е<cop><aor><p3><pl>",
+"қыз<n><nom>+е<cop><aor><p3><sg>",
+"қыз<v><iv><imp><p2><sg>"
+],
+"қызу": [
+"қыз<v><iv><ger><nom>",
+"қызу<n><attr>",
+"қызу<n><nom>",
+"қызу<n><nom>+е<cop><aor><p3><pl>",
+"қызу<n><nom>+е<cop><aor><p3><sg>"
+],
+"қызуын": [
+"қыз<v><iv><ger><px3sp><acc>",
+"қызу<n><px3sp><acc>"
+],
+"қызуың": [
+"қыз<v><iv><ger><px2sg><nom>",
+"қызу<n><px2sg><nom>",
+"қызу<n><px2sg><nom>+е<cop><aor><p3><pl>",
+"қызу<n><px2sg><nom>+е<cop><aor><p3><sg>"
+],
+"қызуің": [],
+"қызыл": [
+"қызыл<adj>",
+"қызыл<adj>+е<cop><aor><p3><pl>",
+"қызыл<adj>+е<cop><aor><p3><sg>",
+"қызыл<adj><subst><nom>",
+"қызыл<adj><subst><nom>+е<cop><aor><p3><pl>",
+"қызыл<adj><subst><nom>+е<cop><aor><p3><sg>"
+],
+"қызым": [
+"қыз<n><px1sg><nom>",
+"қыз<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"қыз<n><px1sg><nom>+е<cop><aor><p3><sg>",
+"қызы<n><px1sg><nom>",
+"қызы<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"қызы<n><px1sg><nom>+е<cop><aor><p3><sg>"
+],
+"қызығасың": [
+"қызық<v><iv><aor><p2><sg>"
+],
+"қызықпаймын": [
+"қызық<v><iv><neg><aor><p1><sg>"
+],
+"қызықты": [
+"қызық<adj><subst>+лы<post>",
+"қызық<adj><subst><acc>",
+"қызық<v><iv><ifi><p3><pl>",
+"қызық<v><iv><ifi><p3><sg>",
+"қызықты<adj>",
+"қызықты<adj>+е<cop><aor><p3><pl>",
+"қызықты<adj>+е<cop><aor><p3><sg>",
+"қызықты<adj><advl>",
+"қызықты<adj><subst><nom>",
+"қызықты<adj><subst><nom>+е<cop><aor><p3><pl>",
+"қызықты<adj><subst><nom>+е<cop><aor><p3><sg>",
+"қызықты<adv>"
+],
+"қымбат": [
+"қымбат<adj>",
+"қымбат<adj>+е<cop><aor><p3><pl>",
+"қымбат<adj>+е<cop><aor><p3><sg>",
+"қымбат<adj><subst><nom>",
+"қымбат<adj><subst><nom>+е<cop><aor><p3><pl>",
+"қымбат<adj><subst><nom>+е<cop><aor><p3><sg>",
+"қымбат<n><attr>",
+"қымбат<n><nom>",
+"қымбат<n><nom>+е<cop><aor><p3><pl>",
+"қымбат<n><nom>+е<cop><aor><p3><sg>"
+],
+"қымбатты": [
+"қымбат<adj><subst>+лы<post>",
+"қымбат<adj><subst><acc>",
+"қымбат<n>+лы<post>",
+"қымбат<n><acc>",
+"қымбатты<adj>",
+"қымбатты<adj>+е<cop><aor><p3><pl>",
+"қымбатты<adj>+е<cop><aor><p3><sg>",
+"қымбатты<adj><advl>",
+"қымбатты<adj><subst><nom>",
+"қымбатты<adj><subst><nom>+е<cop><aor><p3><pl>",
+"қымбатты<adj><subst><nom>+е<cop><aor><p3><sg>"
+],
+"қыркуйек": [],
+"қыркүйек": [
+"қыркүйек<n><attr>",
+"қыркүйек<n><nom>",
+"қыркүйек<n><nom>+е<cop><aor><p3><pl>",
+"қыркүйек<n><nom>+е<cop><aor><p3><sg>"
+],
+"қыркүйекте": [
+"қыркүйек<n><loc>",
+"қыркүйек<n><loc>+е<cop><aor><p3><pl>",
+"қыркүйек<n><loc>+е<cop><aor><p3><sg>"
+],
+"қырық": [
+"қырық<num>",
+"қырық<num><subst><nom>",
+"қырық<num><subst><nom>+е<cop><aor><p3><pl>",
+"қырық<num><subst><nom>+е<cop><aor><p3><sg>"
+],
+"қыс": [
+"қыс<n><attr>",
+"қыс<n><nom>",
+"қыс<n><nom>+е<cop><aor><p3><pl>",
+"қыс<n><nom>+е<cop><aor><p3><sg>",
+"қыс<v><tv><imp><p2><sg>"
+],
+"қысда": [],
+"қыста": [
+"қыс<n><loc>",
+"қыс<n><loc>+е<cop><aor><p3><pl>",
+"қыс<n><loc>+е<cop><aor><p3><sg>",
+"қыста<v><iv><imp><p2><sg>"
+],
+"қысте": [],
+"қысқа": [
+"қыс<n><dat>",
+"қысқа<adj>",
+"қысқа<adj>+е<cop><aor><p3><pl>",
+"қысқа<adj>+е<cop><aor><p3><sg>",
+"қысқа<adj><advl>",
+"қысқа<adj><subst><nom>",
+"қысқа<adj><subst><nom>+е<cop><aor><p3><pl>",
+"қысқа<adj><subst><nom>+е<cop><aor><p3><sg>",
+"қысқа<adv>"
+],
+"құлағы": [
+"құлақ<n><px3sp><nom>",
+"құлақ<n><px3sp><nom>+е<cop><aor><p3><pl>",
+"құлақ<n><px3sp><nom>+е<cop><aor><p3><sg>"
+],
+"құлақ": [
+"құлақ<n><attr>",
+"құлақ<n><nom>",
+"құлақ<n><nom>+е<cop><aor><p3><pl>",
+"құлақ<n><nom>+е<cop><aor><p3><sg>"
+],
+"құс": [
+"құс<n><attr>",
+"құс<n><nom>",
+"құс<n><nom>+е<cop><aor><p3><pl>",
+"құс<n><nom>+е<cop><aor><p3><sg>",
+"құс<v><iv><imp><p2><sg>"
+],
+"құстар": [
+"құс<n><pl><nom>",
+"құс<n><pl><nom>+е<cop><aor><p3><pl>",
+"құс<n><pl><nom>+е<cop><aor><p3><sg>"
+],
+"қәзақ": [],
+"қәйырлы": [],
+"қәлайсыз": [],
+"қәлайсың": [],
+"қәнша": [],
+"үй": [
+"үй<n><attr>",
+"үй<n><nom>",
+"үй<n><nom>+е<cop><aor><p3><pl>",
+"үй<n><nom>+е<cop><aor><p3><sg>",
+"үй<v><tv><imp><p2><sg>"
+],
+"үйге": [
+"үй<n><dat>"
+],
+"үйда": [],
+"үйде": [
+"үй<n><loc>",
+"үй<n><loc>+е<cop><aor><p3><pl>",
+"үй<n><loc>+е<cop><aor><p3><sg>"
+],
+"үйден": [
+"үй<n><abl>",
+"үй<n><abl>+е<cop><aor><p3><pl>",
+"үй<n><abl>+е<cop><aor><p3><sg>"
+],
+"үйдесің": [
+"үй<n><loc>+е<cop><aor><p2><sg>"
+],
+"үйдің": [
+"үй<n><gen>",
+"үй<v><tv><ifi><p2><sg>"
+],
+"үйреніп": [
+"үйрен<v><tv><gna_perf>",
+"үйрен<v><tv><prc_perf>"
+],
+"үйте": [
+"үйт<v><tv><gna_impf>",
+"үйт<v><tv><prc_impf>"
+],
+"үйі": [
+"үй<n><px3sp><nom>",
+"үй<n><px3sp><nom>+е<cop><aor><p3><pl>",
+"үй<n><px3sp><nom>+е<cop><aor><p3><sg>"
+],
+"үлкен": [
+"үлкен<adj>",
+"үлкен<adj>+е<cop><aor><p3><pl>",
+"үлкен<adj>+е<cop><aor><p3><sg>",
+"үлкен<adj><advl>",
+"үлкен<adj><subst><nom>",
+"үлкен<adj><subst><nom>+е<cop><aor><p3><pl>",
+"үлкен<adj><subst><nom>+е<cop><aor><p3><sg>",
+"үлкен<n><attr>",
+"үлкен<n><nom>",
+"үлкен<n><nom>+е<cop><aor><p3><pl>",
+"үлкен<n><nom>+е<cop><aor><p3><sg>"
+],
+"үстел": [
+"үсте<v><tv><pass><imp><p2><sg>",
+"үстел<n><attr>",
+"үстел<n><nom>",
+"үстел<n><nom>+е<cop><aor><p3><pl>",
+"үстел<n><nom>+е<cop><aor><p3><sg>"
+],
+"үстелда": [],
+"үстелде": [
+"үстел<n><loc>",
+"үстел<n><loc>+е<cop><aor><p3><pl>",
+"үстел<n><loc>+е<cop><aor><p3><sg>"
+],
+"үстелдиң": [],
+"үстелдың": [],
+"үстелдін": [],
+"үстелдің": [
+"үсте<v><tv><pass><ifi><p2><sg>",
+"үстел<n><gen>"
+],
+"үстелте": [],
+"үстелтің": [],
+"үстинде": [],
+"үстында": [],
+"үстінде": [
+"үст<n><px3sp><loc>",
+"үст<n><px3sp><loc>+е<cop><aor><p3><pl>",
+"үст<n><px3sp><loc>+е<cop><aor><p3><sg>",
+"үстінде<adv>"
+],
+"үш": [
+"үш<n><attr>",
+"үш<n><nom>",
+"үш<n><nom>+е<cop><aor><p3><pl>",
+"үш<n><nom>+е<cop><aor><p3><sg>",
+"үш<num>",
+"үш<num><subst><nom>",
+"үш<num><subst><nom>+е<cop><aor><p3><pl>",
+"үш<num><subst><nom>+е<cop><aor><p3><sg>"
+],
+"үшінші": [
+"үш<n><px3sp><nom>+е<cop><aor><p3><pl>+шы<emph>",
+"үш<n><px3sp><nom>+е<cop><aor><p3><sg>+шы<emph>",
+"үш<n><px3sp><nom>+шы<emph>",
+"үш<num><ord>",
+"үш<num><ord><subst><nom>",
+"үш<num><ord><subst><nom>+е<cop><aor><p3><pl>",
+"үш<num><ord><subst><nom>+е<cop><aor><p3><sg>",
+"үш<num><subst><px3sp><nom>+е<cop><aor><p3><pl>+шы<emph>",
+"үш<num><subst><px3sp><nom>+е<cop><aor><p3><sg>+шы<emph>",
+"үш<num><subst><px3sp><nom>+шы<emph>",
+"үшін<post>+шы<emph>",
+"үшінші<n><attr>",
+"үшінші<n><nom>",
+"үшінші<n><nom>+е<cop><aor><p3><pl>",
+"үшінші<n><nom>+е<cop><aor><p3><sg>"
+],
+"ұзак": [],
+"ұзақ": [
+"ұзақ<adj>",
+"ұзақ<adj>+е<cop><aor><p3><pl>",
+"ұзақ<adj>+е<cop><aor><p3><sg>",
+"ұзақ<adj><advl>",
+"ұзақ<adj><subst><nom>",
+"ұзақ<adj><subst><nom>+е<cop><aor><p3><pl>",
+"ұзақ<adj><subst><nom>+е<cop><aor><p3><sg>",
+"ұзақ<adv>"
+],
+"ұзын": [
+"ұзын<adj>",
+"ұзын<adj>+е<cop><aor><p3><pl>",
+"ұзын<adj>+е<cop><aor><p3><sg>",
+"ұзын<adj><advl>",
+"ұзын<adj><subst><nom>",
+"ұзын<adj><subst><nom>+е<cop><aor><p3><pl>",
+"ұзын<adj><subst><nom>+е<cop><aor><p3><sg>"
+],
+"ұйыктайды": [],
+"ұйыктаймын": [],
+"ұйықтай": [
+"ұйық<n><sim>",
+"ұйық<n><sim>+е<cop><aor><p3><pl>",
+"ұйық<n><sim>+е<cop><aor><p3><sg>",
+"ұйық<n><sim><nom>",
+"ұйық<n><sim><nom>+е<cop><aor><p3><pl>",
+"ұйық<n><sim><nom>+е<cop><aor><p3><sg>",
+"ұйықта<v><iv><gna_impf>",
+"ұйықта<v><iv><prc_impf>"
+],
+"ұйықтайды": [
+"ұйық<n><sim><acc>",
+"ұйықта<v><iv><aor><p3><pl>",
+"ұйықта<v><iv><aor><p3><sg>"
+],
+"ұйықтайді": [],
+"ұйықтаймын": [
+"ұйық<n><sim>+е<cop><aor><p1><sg>",
+"ұйық<n><sim><nom>+е<cop><aor><p1><sg>",
+"ұйықта<v><iv><aor><p1><sg>"
+],
+"ұйықтаймін": [],
+"ұйықтамаймын": [
+"ұйықта<v><iv><neg><aor><p1><sg>"
+],
+"ұйықтау": [
+"ұйықта<v><iv><ger><nom>"
+],
+"ұйықтағым": [
+"ұйық<n><loc><subst><px1sg><nom>",
+"ұйық<n><loc><subst><px1sg><nom>+е<cop><aor><p3><pl>",
+"ұйық<n><loc><subst><px1sg><nom>+е<cop><aor><p3><sg>",
+"ұйықта<v><iv><prc_vol><p1><sg>"
+],
+"ұл": [
+"ұл<n><attr>",
+"ұл<n><nom>",
+"ұл<n><nom>+е<cop><aor><p3><pl>",
+"ұл<n><nom>+е<cop><aor><p3><sg>"
+],
+"ұлттык": [],
+"ұлттық": [
+"ұлттық<adj>",
+"ұлттық<adj>+е<cop><aor><p3><pl>",
+"ұлттық<adj>+е<cop><aor><p3><sg>",
+"ұлттық<adv>"
+],
+"ұмытамын": [
+"ұмыт<v><tv><aor><p1><sg>"
+],
+"ұмытпаңыз": [
+"ұмыт<v><tv><neg><imp><p2><frm><sg>"
+],
+"ұнады": [
+"ұна<v><iv><ifi><p3><pl>",
+"ұна<v><iv><ifi><p3><sg>"
+],
+"ұнай": [
+"ұна<v><iv><gna_impf>",
+"ұна<v><iv><prc_impf>"
+],
+"ұнайди": [],
+"ұнайды": [
+"ұна<v><iv><aor><p3><pl>",
+"ұна<v><iv><aor><p3><sg>"
+],
+"ұнайді": [],
+"ұнамайды": [
+"ұна<v><iv><neg><aor><p3><pl>",
+"ұна<v><iv><neg><aor><p3><sg>"
+],
+"ұнатады": [
+"ұнат<v><tv><aor><p3><pl>",
+"ұнат<v><tv><aor><p3><sg>"
+],
+"ұнаттым": [
+"ұнат<v><tv><ifi><p1><sg>"
+],
+"ұнәйды": [],
+"ұша": [
+"ұш<v><iv><gna_impf>",
+"ұш<v><iv><prc_impf>"
+],
+"ұшады": [
+"ұш<v><iv><aor><p3><pl>",
+"ұш<v><iv><aor><p3><sg>"
+],
+"ұшақ": [
+"ұшақ<n><attr>",
+"ұшақ<n><nom>",
+"ұшақ<n><nom>+е<cop><aor><p3><pl>",
+"ұшақ<n><nom>+е<cop><aor><p3><sg>"
+],
+"ұшақпен": [
+"ұшақ<n><ins>"
+],
+"ұшып": [
+"ұш<v><iv><gna_perf>",
+"ұш<v><iv><prc_perf>"
+],
+"ұялшак": [],
+"ұялшақ": [
+"ұялшақ<adj>",
+"ұялшақ<adj>+е<cop><aor><p3><pl>",
+"ұялшақ<adj>+е<cop><aor><p3><sg>",
+"ұялшақ<adj><advl>",
+"ұялшақ<adj><subst><nom>",
+"ұялшақ<adj><subst><nom>+е<cop><aor><p3><pl>",
+"ұялшақ<adj><subst><nom>+е<cop><aor><p3><sg>"
+],
+"Әсел": [
+"Әсел<np><ant><f><nom>",
+"Әсел<np><ant><f><nom>+е<cop><aor><p3><pl>",
+"Әсел<np><ant><f><nom>+е<cop><aor><p3><sg>"
+],
+"Әселге": [
+"Әсел<np><ant><f><dat>"
+],
+"Әселді": [
+"Әсел<np><ant><f>+лы<post>",
+"Әсел<np><ant><f><acc>"
+],
+"Әселдің": [
+"Әсел<np><ant><f><gen>"
+],
+"Әселмін": [
+"Әсел<np><ant><f><nom>+е<cop><aor><p1><sg>"
+],
+"Әселсіз": [
+"Әсел<np><ant><f>+сыз<post>",
+"Әсел<np><ant><f><nom>+е<cop><aor><p2><frm><sg>"
+],
+"әвтобус": [],
+"әдам": [],
+"әдеми": [],
+"әдемі": [
+"әдемі<adj>",
+"әдемі<adj>+е<cop><aor><p3><pl>",
+"әдемі<adj>+е<cop><aor><p3><sg>",
+"әдемі<adj><advl>",
+"әдемі<adj><subst><nom>",
+"әдемі<adj><subst><nom>+е<cop><aor><p3><pl>",
+"әдемі<adj><subst><nom>+е<cop><aor><p3><sg>",
+"әдемі<adv>"
+],
+"әдетте": [
+"әдет<n><loc>",
+"әдет<n><loc>+е<cop><aor><p3><pl>",
+"әдет<n><loc>+е<cop><aor><p3><sg>",
+"әдетте<adv>"
+],
+"әжем": [
+"әже<n><px1sg><nom>",
+"әже<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"әже<n><px1sg><nom>+е<cop><aor><p3><sg>"
+],
+"әжемде": [
+"әже<n><px1sg><loc>",
+"әже<n><px1sg><loc>+е<cop><aor><p3><pl>",
+"әже<n><px1sg><loc>+е<cop><aor><p3><sg>"
+],
+"әжеме": [
+"әже<n><px1sg><dat>"
+],
+"әжемнің": [
+"әже<n><px1sg><gen>"
+],
+"әз": [],
+"әйел": [
+"әйел<n><attr>",
+"әйел<n><nom>",
+"әйел<n><nom>+е<cop><aor><p3><pl>",
+"әйел<n><nom>+е<cop><aor><p3><sg>"
+],
+"әйелдің": [
+"әйел<n><gen>"
+],
+"әйна": [],
+"әкем": [
+"әке<n><px1sg><nom>",
+"әке<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"әке<n><px1sg><nom>+е<cop><aor><p3><sg>"
+],
+"әкесі": [
+"әке<n><px3sp><nom>",
+"әке<n><px3sp><nom>+е<cop><aor><p3><pl>",
+"әке<n><px3sp><nom>+е<cop><aor><p3><sg>"
+],
+"әкең": [
+"әке<n><px2sg><nom>",
+"әке<n><px2sg><nom>+е<cop><aor><p3><pl>",
+"әке<n><px2sg><nom>+е<cop><aor><p3><sg>"
+],
+"әктёр": [],
+"әлма": [],
+"әлматы": [],
+"әлматыда": [],
+"әлпыс": [],
+"әлтайды": [],
+"әлты": [],
+"әлыс": [],
+"ән": [
+"ән<n><attr>",
+"ән<n><nom>",
+"ән<n><nom>+е<cop><aor><p3><pl>",
+"ән<n><nom>+е<cop><aor><p3><sg>"
+],
+"әнам": [],
+"әнау": [],
+"әнші": [
+"ән<n><nom>+е<cop><aor><p3><pl>+шы<emph>",
+"ән<n><nom>+е<cop><aor><p3><sg>+шы<emph>",
+"ән<n><nom>+шы<emph>",
+"әнші<n><attr>",
+"әнші<n><nom>",
+"әнші<n><nom>+е<cop><aor><p3><pl>",
+"әнші<n><nom>+е<cop><aor><p3><sg>"
+],
+"әншілер": [
+"әнші<n><pl><nom>",
+"әнші<n><pl><nom>+е<cop><aor><p3><pl>",
+"әнші<n><pl><nom>+е<cop><aor><p3><sg>"
+],
+"әншісіз": [
+"әнші<n>+сыз<post>",
+"әнші<n><nom>+е<cop><aor><p2><frm><sg>"
+],
+"әншің": [
+"әнші<n><px2sg><nom>",
+"әнші<n><px2sg><nom>+е<cop><aor><p3><pl>",
+"әнші<n><px2sg><nom>+е<cop><aor><p3><sg>"
+],
+"әпа": [],
+"әпкем": [
+"әпке<n><px1sg><nom>",
+"әпке<n><px1sg><nom>+е<cop><aor><p3><pl>",
+"әпке<n><px1sg><nom>+е<cop><aor><p3><sg>"
+],
+"әпкең": [
+"әпке<n><px2sg><nom>",
+"әпке<n><px2sg><nom>+е<cop><aor><p3><pl>",
+"әпке<n><px2sg><nom>+е<cop><aor><p3><sg>"
+],
+"әпта": [],
+"әр": [
+"әр<det><qnt>",
+"әр<prn><ind><nom>",
+"әр<prn><ind><nom>+е<cop><aor><p3><pl>",
+"әр<prn><ind><nom>+е<cop><aor><p3><sg>"
+],
+"әрзан": [],
+"әрине": [
+"әрине<adv>",
+"әрине<ij>"
+],
+"әркашан": [],
+"әрқашан": [
+"әрқашан<adv>"
+],
+"әс": [],
+"әсан": [],
+"әсел": [],
+"әселге": [],
+"әселдиң": [],
+"әселді": [],
+"әселдін": [],
+"әселдің": [],
+"әселмин": [],
+"әселмін": [],
+"әселсіз": [],
+"әспаз": [],
+"әспан": [],
+"әстана": [],
+"әстанада": [],
+"әсхана": [],
+"әсэл": [],
+"әсэлдің": [],
+"әсэлмін": [],
+"әт": [],
+"әта": [],
+"әтым": [],
+"әтың": [],
+"әтыңыз": [],
+"әурухана": [],
+"әуыз": [],
+"әуыр": [],
+"әщы": [],
+"әялдама": [],
+"Өлгий": [],
+"Өлгийге": [],
+"Өлгийде": [],
+"Өлгийдемін": [],
+"өзен": [
+"өзен<adj>",
+"өзен<adj>+е<cop><aor><p3><pl>",
+"өзен<adj>+е<cop><aor><p3><sg>",
+"өзен<adj><subst><nom>",
+"өзен<adj><subst><nom>+е<cop><aor><p3><pl>",
+"өзен<adj><subst><nom>+е<cop><aor><p3><sg>",
+"өзен<n><attr>",
+"өзен<n><nom>",
+"өзен<n><nom>+е<cop><aor><p3><pl>",
+"өзен<n><nom>+е<cop><aor><p3><sg>"
+],
+"өзенда": [],
+"өзенде": [
+"өзен<adj><subst><loc>",
+"өзен<adj><subst><loc>+е<cop><aor><p3><pl>",
+"өзен<adj><subst><loc>+е<cop><aor><p3><sg>",
+"өзен<n><loc>",
+"өзен<n><loc>+е<cop><aor><p3><pl>",
+"өзен<n><loc>+е<cop><aor><p3><sg>"
+],
+"өзеннің": [
+"өзен<adj><subst><gen>",
+"өзен<n><gen>"
+],
+"өзенте": [],
+"өзі": [
+"өз<prn><ref><px3sp><nom>",
+"өз<prn><ref><px3sp><nom>+е<cop><aor><p3><pl>",
+"өз<prn><ref><px3sp><nom>+е<cop><aor><p3><sg>"
+],
+"өзім": [
+"өз<prn><ref><px1sg><nom>",
+"өз<prn><ref><px1sg><nom>+е<cop><aor><p3><pl>",
+"өз<prn><ref><px1sg><nom>+е<cop><aor><p3><sg>"
+],
+"өй": [
+"өй<ij>"
+],
+"өйын": [],
+"өкинішке": [],
+"өкінішке": [
+"өкініш<n><dat>"
+],
+"өл": [
+"өл<v><iv><imp><p2><sg>"
+],
+"өлгий": [],
+"өлгийге": [],
+"өлгийде": [],
+"өлгийдемін": [],
+"өлгийдэ": [],
+"өлшем": [
+"өлшем<n><attr>",
+"өлшем<n><nom>",
+"өлшем<n><nom>+е<cop><aor><p3><pl>",
+"өлшем<n><nom>+е<cop><aor><p3><sg>"
+],
+"өлшеміңіз": [
+"өлшем<n><px2sg><frm><nom>",
+"өлшем<n><px2sg><frm><nom>+е<cop><aor><p3><pl>",
+"өлшем<n><px2sg><frm><nom>+е<cop><aor><p3><sg>"
+],
+"өмир": [],
+"өмір": [
+"өмір<n><attr>",
+"өмір<n><nom>",
+"өмір<n><nom>+е<cop><aor><p3><pl>",
+"өмір<n><nom>+е<cop><aor><p3><sg>"
+],
+"өн": [
+"өн<v><iv><imp><p2><sg>"
+],
+"өрын": [],
+"өсады": [],
+"өседи": [],
+"өседі": [
+"өс<v><iv><aor><p3><pl>",
+"өс<v><iv><aor><p3><sg>"
+],
+"өтбасым": [],
+"өте": [
+"өт<v><iv><gna_impf>",
+"өт<v><iv><prc_impf>",
+"өт<v><tv><gna_impf>",
+"өт<v><tv><prc_impf>",
+"өте<adv>",
+"өте<v><tv><imp><p2><sg>"
+],
+"өтинемін": [],
+"өткен": [
+"өт<v><iv><ger_past><nom>",
+"өт<v><iv><gpr_past>",
+"өт<v><iv><gpr_past><subst><nom>",
+"өт<v><iv><past><p3><pl>",
+"өт<v><iv><past><p3><sg>",
+"өт<v><tv><ger_past><nom>",
+"өт<v><tv><gpr_past>",
+"өт<v><tv><gpr_past><subst><nom>",
+"өт<v><tv><past><p3><pl>",
+"өт<v><tv><past><p3><sg>",
+"өткен<adj>",
+"өткен<adj>+е<cop><aor><p3><pl>",
+"өткен<adj>+е<cop><aor><p3><sg>",
+"өткен<adj><subst><nom>",
+"өткен<adj><subst><nom>+е<cop><aor><p3><pl>",
+"өткен<adj><subst><nom>+е<cop><aor><p3><sg>"
+],
+"өтыз": [],
+"өтінемін": [
+"өтін<v><iv><aor><p1><sg>",
+"өтін<v><tv><aor><p1><sg>",
+"өтінемін<ij>"
+]
+}

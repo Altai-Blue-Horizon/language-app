@@ -1,0 +1,148 @@
+# unit zhumys | Жұмыс пен оқу
+== mamandyq | Мамандығың не? | work | -
+w мамандық | profession | profession, what you trained for
+w сатушы | shop assistant | shop assistant, seller; from сату, to sell
+w жүргізуші | driver | driver
+w аспаз | cook | cook
+w инженер | engineer | engineer
+w әнші | singer | singer; from ән, song
+w кеңсе | office | office
+w бастық | boss | boss, head
+w болу | to be, to become | to be, to become: Мен дәрігер боламын, I’m going to be a doctor. Is and are in the present need no verb.
+w мейірбике | nurse | nurse; literally sister of mercy
+s Сенің мамандығың не? | What’s your profession? | w=Сенің мамандықың не?; Сен мамандығың не?
+s Менің мамандығым — инженер. | I’m an engineer by profession. | w=Менің мамандықым инженер.; Менің мамандығың инженер.
+s Мен инженермін, кеңседе жұмыс істеймін. | I’m an engineer, I work in an office. | w=Мен инженерсің, кеңседе жұмыс істеймін.; Мен инженермін, кеңсете жұмыс істеймін.
+s Әпкем — мейірбике, ауруханада жұмыс істейді. | My older sister is a nurse, she works at the hospital.
+s Мейірбике дәрігерге көмектеседі. | The nurse helps the doctor. | w=Мейірбике дәрігер көмектеседі.; Мейірбике дәрігерге көмектесемін.
+s Ол — сатушы, дүкенде жұмыс істейді. | He’s a shop assistant, he works in a shop.
+s Сатушы маған чек береді. | The shop assistant gives me a receipt. | w=Сатушы мен чек береді.; Сатушы маған чек беремін.
+s Менің ағам — жүргізуші. | My older brother is a driver.
+s Автобус жүргізушісі — менің досым. | The bus driver is a friend of mine. | w=Автобус жүргізуші менің досым мін.; Автобус жүргізушысы менің досым.
+s Аспаз мейрамханада тамақ пісіреді. | The cook cooks at a restaurant.
+s Сіз әншісіз бе? | Are you a singer? (polite) | w=Сіз әншісің бе?; Сіз әншісіз ба?
+s Жоқ, мен әнші емеспін, аспазбын. | No, I’m not a singer, I’m a cook. | w=Жоқ, мен әнші емессің, аспазбын.; Жоқ, мен әнші емеспін, аспазмын.
+s Бастық кеңседе ме? | Is the boss in the office? | w=Бастық кеңседе ма?; Бастық кеңсеге ме?
+s Біздің бастық ерте келеді. | Our boss comes early.
+s Қарындасым дәрігер болады. | My younger sister is going to be a doctor. | w=Қарындасым дәрігер боламын.; Қарындасым дәрігерге болады мын.
+s Сен кім боласың? | What are you going to be? | w=Сен кім боламын?; Сен не боласың ба кім?
+s Инженер кеңседе, аспаз асүйде. | The engineer is in the office, the cook is in the kitchen. | w=Инженер кеңседа, аспаз асүйде.; Инженер кеңседе, аспаз асүйда.
+s Жүргізуші бастықты күтіп отыр. | The driver is waiting for the boss. | w=Жүргізуші бастыққа күтіп отырмын.; Жүргізуші бастықды күтіп отыр.
+== synypta | Сыныпта | school | -
+w сынып | class; classroom | class, classroom, school year
+w дәптер | exercise book | exercise book, notebook
+w қалам | pen | pen
+w тақта | board | board (in a classroom)
+w сөз | word | word
+w сөйлем | sentence | sentence
+w сұрақ | question | question
+w жауап | answer | answer: жауап беру, to answer
+w бет | page; face | page; also face
+w үйрену | to learn | to learn (a skill, a language)
+s Сыныпта он оқушы бар. | There are ten pupils in the class. | w=Сыныпта он оқушылар бар.; Сыныпда он оқушы бар.
+s Сынып үшінші қабатта. | The classroom is on the third floor.
+s Дәптер, қалам керек. | You need an exercise book and a pen.
+s Менің қаламым жоқ. | I don’t have a pen. | w=Мен қаламым жоқ.; Менің қалам жоқпын.
+s Маған қалам бересің бе? | Will you give me a pen? | w=Мен қалам бересің бе?; Маған қалам бересің ба?
+s Дәптеріңізді ашыңыз. | Open your exercise book, please. (polite) | w=Дәптеріңізны ашыңыз.; Дәптеріңізді ашасың.
+s Мұғалім тақтаға жазады. | The teacher writes on the board. | w=Мұғалім тақтада жазамын.; Мұғалім тақтаге жазады.
+s Тақтада бір сөйлем бар. | There’s a sentence on the board.
+s Бұл қандай сөз? | What word is this?
+s Бұл сөзді білмеймін. | I don’t know this word. | w=Бұл сөзні білмеймін.; Бұл сөзді білмейсің мен.
+s Мен бір сөйлем жазамын. | I’ll write one sentence.
+s Менің бір сұрағым бар. | I have a question. | w=Менің бір сұрақым бар.; Мен бір сұрағым бар.
+s Сұрақ бар ма? | Any questions?
+s Мұғалім сұраққа жауап береді. | The teacher answers the question. | w=Мұғалім сұрақты жауап береді.; Мұғалім сұрақға жауап береді.
+s Жауап бесінші бетте. | The answer is on page five. | w=Жауап бесінші бетда.; Жауап бес бет.
+s Бірінші бетті оқыңыз. | Read the first page, please. (polite) | w=Бірінші бетді оқыңыз.; Бірінші бетті оқысыз.
+s Мен қазақ тілін үйреніп жатырмын. | I’m learning Kazakh. | w=Мен қазақ тілін үйреніп жатырсың.; Мен қазақ тілі үйрену жатырмын.
+s Сен не үйреніп жатырсың? | What are you learning? | w=Сен не үйреніп жатырмын?; Сен не үйренып жатырсың?
+s Сөйлемді дәптерге жазыңыз.{жазу} | Write the sentence in the exercise book, please. (polite) | w=Сөйлемді дәптерде жазасың.; Сөйлемны дәптерге жазыңыз.
+== tusinbeimin | Түсінбеймін | school | -
+c kk-a1.imperative | Please don’t is -маңыз, -меңіз, -баңыз, -беңіз, -паңыз, -пеңіз: күтпеңіз, don’t wait. To a friend only -ма, -ме: барма, don’t go.
+w түсіну | to understand | to understand: Түсінбеймін, I don’t understand
+w қайталау | to repeat | to repeat: Қайталаңызшы, could you say that again?
+w айту | to say, to tell | to say, to tell: Айтыңызшы, tell me please
+w сұрау | to ask | to ask; the person you ask takes -дан, -ден: мұғалімнен сұраймын
+w ақырын | slowly; quietly | slowly, gently, quietly: Ақырын сөйлеңізші
+w дұрыс | right, correct | right, correct: Дұрыс! That’s right!
+w қате | mistake; wrong | mistake; wrong
+w ұмыту | to forget | to forget: ұмытпаңыз, don’t forget
+w мағына | meaning | meaning
+s Кешіріңіз, мен түсінбеймін. | Sorry, I don’t understand. | w=Кешіріңіз, мен түсінмеймін.; Кешіріңіз, мен түсінбейсің.
+s Түсінесіз бе? | Do you understand? (polite) | w=Түсінесіз ба?; Түсінесің ба сіз?
+s Иә, енді түсінемін. | Yes, now I understand.
+s Өтінемін, қайталаңызшы. | Please, could you say it again? (polite) | w=Өтінемін, қайталасызшы.; Өтінемін, қайталаңізші.
+s Ақырын сөйлеңізші. | Could you speak slowly, please? (polite) | w=Ақырын сөйлесізші.; Ақырын сөйлеңызшы.
+s Бұл сөзді қалай айтасыз? | How do you say this word? (polite) | w=Бұл сөзні қалай айтасыз?; Бұл сөзді қалай айтасың сіз ба?
+s Ағылшынша айтыңызшы. | Say it in English, please. (polite) | w=Ағылшынша айтсызшы.; Ағылшынша айтіңізші.
+s Бұл сөздің мағынасы не? | What’s the meaning of this word? | w=Бұл сөзнің мағынасы не?; Бұл сөз мағына не ма?
+s Мағынасын білмеймін. | I don’t know the meaning. | w=Мағынасын білмейсің мен.; Мағынасыны білмеймін.
+s Мұғалімнен сұраймын. | I’ll ask the teacher. | w=Мұғалімге сұраймын.; Мұғалімден сұраймын.
+s Дәрігерден сұраңыз. | Ask the doctor, please. (polite) | w=Дәрігерге сұраңыз.; Дәрігердан сұраңыз.
+s Дұрыс па, қате ме? | Is it right or wrong? | w=Дұрыс ба, қате ма?; Дұрыс па, қате бе?
+s Бұл сөйлем дұрыс. | This sentence is correct.
+s Бұл сөзде қате бар. | There’s a mistake in this word.
+s Қаламды{қалам} ұмытпаңыз. | Don’t forget the pen. (polite) | w=Қаламды ұмытмаңыз.; Қаламны ұмытпаңыз.
+s Мен сөздерді тез ұмытамын. | I forget words quickly. | w=Мен сөздерні тез ұмытамын.; Мен сөздерді тез ұмытасың.
+s Кітапты ашпаңыз, тыңдаңыз. | Don’t open the book, listen. (polite) | w=Кітапты ашмаңыз, тыңдаңыз.; Кітапты ашпаңыз, тыңдайсың.
+s Мұғалім сұрақты ақырын қайталайды. | The teacher repeats the question slowly. | w=Мұғалім сұрақты ақырын қайталаймын.; Мұғалім сұрақды ақырын қайталайды.
+s Дұрыс жауап қандай? | What’s the right answer?
+s Сыныпта ақырын сөйлейміз. | We speak quietly in the classroom.
+== zhuze-alamyn | Жүзе аламын | free | -
+c ability | Can is the verb in -а, -е, -й plus алу with its ending: жүзе аламын I can swim, жүзе алмаймын I can’t. It is about being able, not being allowed.
+w жүзу | to swim | to swim
+w билеу | to dance | to dance: from би, dance
+w домбыра | dombra | the two-stringed long-necked instrument of the Kazakhs
+w тарту | to play (an instrument); to pull | to pull; with домбыра, to play
+w жүгіру | to run | to run
+w ат | horse; name | horse; also name (менің атым). Only the sentence tells which.
+w міну | to ride; to get on | to mount, to ride; what you ride takes -ға, -ге: атқа мінемін
+w мықты | strong; great | strong; as praise, great, brilliant
+w әрине | of course | of course
+s Бұл ат тез. | This horse is fast.
+s Мен жүзе аламын. | I can swim. | w=Мен жүзу аламын.; Мен жүзе аласың.
+s Сен жүзе аласың ба? | Can you swim? | w=Сен жүзе аласың ма?; Сен жүзе аламын ба?
+s Інім жүзе алмайды. | My younger brother can’t swim. | w=Інім жүзмейді алады.; Інім жүзе алмаймын.
+s Сіз билей аласыз ба? | Can you dance? (polite) | w=Сіз билей аласың ба?; Сіз билеу аласыз ба?
+s Әрине, билей аламын! | Of course I can dance!
+s Домбыра тарта аласың ба? | Can you play the dombra? | w=Домбыра тарту аласың ба?; Домбыра тарта аламын ба сен?
+s Менің атам домбыра тартады. | My grandfather plays the dombra.
+s Домбыра өте әдемі! | The dombra is very beautiful!
+s Асан тез жүгіре алады. | Asan can run fast. | w=Асан тез жүгіру алады.; Асан тез жүгіре аламын.
+s Иттер тез жүгіреді. | Dogs run fast.
+s Ол атқа міне алады. | She can ride a horse. | w=Ол атты міне алады.; Ол атқа міну алады.
+s Мен атқа міне алмаймын. | I can’t ride a horse. | w=Мен атқа міне алмайсың.; Мен атқа мінмеймін аламын.
+s Сен мықтысың! | You’re great! | w=Сен мықтымын!; Сен мықтысің!
+s Мен қазақша оқи аламын, бірақ аз сөйлеймін. | I can read Kazakh, but I only speak a little. | w=Мен қазақша оқу аламын, бірақ аз сөйлеймін.; Мен қазақша оқи аласың, бірақ аз сөйлеймін.
+s Маған көмектесе аласыз ба? | Can you help me? (polite) | w=Маған көмектесу аласыз ба?; Мен көмектесе аласыз ба?
+s Сізге қалай көмектесе аламын? | How can I help you? (polite)
+s Әншілер билеп жатыр. | The singers are dancing. | w=Әншілер билеіп жатыр.; Әншілер билеп жатырмыз.
+s Әрине, сізге көмектесемін. | Of course I’ll help you. (polite)
+s Сатушы қазақша сөйлей ала ма? | Can the shop assistant speak Kazakh? | w=Сатушы қазақша сөйлеу ала ма?; Сатушы қазақша сөйлей алады ма?
+story birinshi-sabaq | Бірінші сабақ
+l Мұғалім | Қайырлы таң! Дәптер, қалам бар ма? | Good morning! Do you have an exercise book and a pen?
+l Анна | Қайырлы таң! Дәптер бар, қалам жоқ. | Good morning! I have an exercise book, but no pen.
+l Том | Анна, менің екі қаламым бар. Біреуін саған беремін. | Anna, I have two pens. I’ll give you one.
+l Анна | Рақмет, Том! | Thank you, Tom!
+l Мұғалім | Тақтаға қараңыз.{қарау} Бұл қандай сөз? | Look at the board. What word is this?
+l Том | Бұл... «ат». Менің атым Том! | It’s... «at». My name is Tom!
+l Мұғалім | Дұрыс! Бірақ бұл сөздің екі мағынасы бар. | Correct! But this word has two meanings.
+l Анна | Екінші мағынасы не? Түсінбеймін. | What’s the second meaning? I don’t understand.
+l Мұғалім | Том, сіз атқа міне аласыз ба? | Tom, can you ride a horse?
+l Том | Менің атым «Том». Мен «Томға» міне алмаймын! | My name is «Tom». I can’t ride on «Tom»!
+l Мұғалім | Ат — жақсы дос, тез жүгіреді, бірақ сөйлей алмайды! | An «at» is a good friend, it runs fast, but it can’t speak!
+l Анна | А, түсінемін! Ат! Том, сенің атың бар, бірақ атың жоқ! | Ah, I understand! A horse! Tom, you have a name, but you have no horse!
+q What does Tom give Anna? | a pen; an exercise book; a horse
+q What are the two meanings of ат? | name and horse; friend and dog; pen and board
+q What can’t Tom do? | ride on his own name; read the board; speak English
+task zhumys-sabaq | In a language class you meet your teacher. Say what your job is or what you study, say one thing you can do, and ask the teacher to speak slowly.
+a say what you do | менің мамандығым; жұмыс істеймін; студентпін; …мін; …пын; …мын
+a say something you can do | аламын
+a ask to speak slowly | ақырын
+m Менің мамандығым — инженер. Мен қазақша оқи аламын, бірақ аз түсінемін. Ақырын сөйлеңізші.
+u бастық | дарғы | Mongolian дарга, boss. | Turkic Studies Journal (ENU), borrowed words in the oral speech of Mongolian Kazakhs
+u тақта | самбыр | Mongolian самбар. | Turkic Studies Journal (ENU), as above
+u түсіну | ұғысу | Listed for Bayan-Ulgii; ұғу, to grasp, is also standard. | Bulletin of Karaganda University, Philology 3(115)/2024
+f Мұғалімге сұраймын. | Мұғалімнен сұраймын. | You ask from someone: -дан, -ден, -нан, -нен.
+f Мен жүзу аламын. | Мен жүзе аламын. | Before алу the verb takes -а, -е or -й.

@@ -1,0 +1,180 @@
+{
+ "about": "Bayan-Ulgii forms: shown as a note and accepted as an answer, never taught (strategy, Content). source: where the form is documented, or \"to check\" with the ABH team.",
+ "variants": [
+  {
+   "unit": "qalaisyn",
+   "standard": "ағылшынша",
+   "ulgii": "әнгілше",
+   "note": "In Bayan-Ulgii the English are also called әнгіл, after Mongolian англи.",
+   "source": "Bulletin of Karaganda University, Philology 3(115)/2024 (әнгіл); the form әнгілше: to check"
+  },
+  {
+   "unit": "qalaisyn",
+   "standard": "шай",
+   "ulgii": "чай",
+   "note": "Many speakers in Bayan-Ulgii say ч where the standard has ш, and дж for ж (джақсы).",
+   "source": "Brill, Status of Kazakh Language in Mongolia"
+  },
+  {
+   "unit": "otbasy",
+   "standard": "мұғалім",
+   "ulgii": "бағшы",
+   "note": "Mongolian багш; heard in everyday speech in Bayan-Ulgii.",
+   "source": "Turkic Studies Journal (Eurasian National University): borrowed words in the oral speech of Mongolian Kazakhs"
+  },
+  {
+   "unit": "otbasy",
+   "standard": "жұмыс істеу",
+   "ulgii": "жұмыстау",
+   "note": "One verb instead of two words, used in Bayan-Ulgii.",
+   "source": "Bulletin of Karaganda University, Philology 3(115)/2024"
+  },
+  {
+   "unit": "dastarqan",
+   "standard": "асхана",
+   "ulgii": "ғонзы",
+   "note": "Mongolian гуанз, a small eating place.",
+   "source": "Turkic Studies Journal (ENU), borrowed words in the oral speech of Mongolian Kazakhs"
+  },
+  {
+   "unit": "dastarqan",
+   "standard": "шанышқы",
+   "ulgii": "сере",
+   "note": "Mongolian сэрээ, fork.",
+   "source": "Turkic Studies Journal (ENU), as above"
+  },
+  {
+   "unit": "dastarqan",
+   "standard": "қарбыз",
+   "ulgii": "қауын",
+   "note": "In Bayan-Ulgii қауын is also said for watermelon; in the standard it is a melon.",
+   "source": "Bulletin of Karaganda University, Philology 3(115)/2024"
+  },
+  {
+   "unit": "bazar",
+   "standard": "базар",
+   "ulgii": "зақы",
+   "note": "Mongolian зах, market.",
+   "source": "Turkic Studies Journal (ENU), borrowed words in the oral speech of Mongolian Kazakhs"
+  },
+  {
+   "unit": "bazar",
+   "standard": "дүкен",
+   "ulgii": "қоршо",
+   "note": "Mongolian хоршоо, shop, cooperative.",
+   "source": "Turkic Studies Journal (ENU), as above"
+  },
+  {
+   "unit": "bazar",
+   "standard": "теңге",
+   "ulgii": "төгрік",
+   "note": "Not a synonym but the other currency: in Mongolia you pay in төгрөг, төгрік in local Kazakh.",
+   "source": "Turkic Studies Journal (ENU), as above"
+  },
+  {
+   "unit": "uaqyt",
+   "standard": "бүгін",
+   "ulgii": "бүйін",
+   "note": "A spoken variant heard in several regions; whether it is usual in Bayan-Ulgii is open.",
+   "source": "to check"
+  },
+  {
+   "unit": "qalada",
+   "standard": "аурухана",
+   "ulgii": "доктырхана",
+   "note": "Also емілгі, after Mongolian эмнэлэг.",
+   "source": "Bulletin of Karaganda University, Philology 3(115)/2024"
+  },
+  {
+   "unit": "qalada",
+   "standard": "қонақүй",
+   "ulgii": "будыл",
+   "note": "Mongolian буудал.",
+   "source": "Turkic Studies Journal (ENU), borrowed words in the oral speech of Mongolian Kazakhs"
+  },
+  {
+   "unit": "qalada",
+   "standard": "көлік",
+   "ulgii": "машина",
+   "note": "машина is everyday in Kazakhstan too and is accepted everywhere.",
+   "source": "common usage; to check for Bayan-Ulgii"
+  },
+  {
+   "unit": "ui",
+   "standard": "жалға беру",
+   "ulgii": "майлау",
+   "note": "To rent out, in Bayan-Ulgii; in the standard майлау means to grease.",
+   "source": "Bulletin of Karaganda University, Philology 3(115)/2024"
+  },
+  {
+   "unit": "ui",
+   "standard": "шкаф",
+   "ulgii": "чүге",
+   "note": "Mongolian шүүгээ.",
+   "source": "Turkic Studies Journal (ENU), borrowed words in the oral speech of Mongolian Kazakhs"
+  },
+  {
+   "unit": "ui",
+   "standard": "орындық",
+   "ulgii": "сандыл",
+   "note": "Mongolian сандал.",
+   "source": "Turkic Studies Journal (ENU), as above"
+  },
+  {
+   "unit": "ui",
+   "standard": "телефон",
+   "ulgii": "ұтыс",
+   "note": "Mongolian утас, wire, telephone.",
+   "source": "Turkic Studies Journal (ENU), as above"
+  },
+  {
+   "unit": "kun",
+   "standard": "жоқ",
+   "ulgii": "жоғ-а",
+   "note": "Soft answers with -а are heard in many places; whether they mark Bayan-Ulgii is open.",
+   "source": "to check"
+  },
+  {
+   "unit": "zhumys",
+   "standard": "бастық",
+   "ulgii": "дарғы",
+   "note": "Mongolian дарга, boss.",
+   "source": "Turkic Studies Journal (ENU), borrowed words in the oral speech of Mongolian Kazakhs"
+  },
+  {
+   "unit": "zhumys",
+   "standard": "тақта",
+   "ulgii": "самбыр",
+   "note": "Mongolian самбар.",
+   "source": "Turkic Studies Journal (ENU), as above"
+  },
+  {
+   "unit": "zhumys",
+   "standard": "түсіну",
+   "ulgii": "ұғысу",
+   "note": "Listed for Bayan-Ulgii; ұғу, to grasp, is also standard.",
+   "source": "Bulletin of Karaganda University, Philology 3(115)/2024"
+  },
+  {
+   "unit": "densaulyq",
+   "standard": "қоңырау шалу",
+   "ulgii": "звандау",
+   "note": "Colloquial, from Russian звонить, heard in Kazakhstan; Bayan-Ulgii usage is open.",
+   "source": "to check"
+  },
+  {
+   "unit": "densaulyq",
+   "standard": "алло",
+   "ulgii": "бар ма?",
+   "note": "Answering the phone in Bayan-Ulgii: a literal borrowing of Mongolian байна уу.",
+   "source": "docs/strategy.md (ABH team)"
+  },
+  {
+   "unit": "sapar",
+   "standard": "төлқұжат",
+   "ulgii": "паспорт",
+   "note": "Both words are used in Kazakhstan; which is usual in Bayan-Ulgii is open.",
+   "source": "to check"
+  }
+ ]
+}
