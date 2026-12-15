@@ -2,6 +2,16 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 15 Dec 2026 – Launch step 2: a word's memory in the Vocabulary hub
+
+`public/js/vocab/memory.js`, a new module beside the old learning block (which it doesn't touch). A word's memory is worked out from
+the evidence: the hub records every answer with `source: "vocab"` (an existing row field), and only those rows count, which gives the
+clean start Rafael chose without deleting anything. FSRS (scheduler.js nextMemory, dueAtOf) decides when the word comes back; the tier
+is kept apart from it, proven by the learner's days since the word's last counted answer (TIER_GAPS 1, 2, 4, 7, 14, 30, 60, 120, 240).
+A passed test ("I know this", "Test me on this set") is a recall row with its own activity, so no new row field or test value is needed
+and rows sync between devices as before. The sweet-spot check with simulated learners comes with the sessions (steps 4 and 5): a
+memory alone has nothing to simulate.
+
 ## 15 Dec 2026 – The app is redesigned around hubs and the map
 
 Measured first (scripts/simulate-learner.mjs, learner types and the sweet spot): with four memories per word, every lesson brought one new word, strong and average learners alike, because a word's four due dates filled the sessions; counting due by words and letting a sentence review its words (branch rules-step3) helped only a little. Rafael chose to restart from what the app should do: one memory per word, independent hubs (Vocabulary first), a map that lines up the hubs' circles, tiers proven by remembering across real gaps (ten tiers). The strategy was rewritten (sections that no longer hold moved to docs/strategy-before-15-dec-2026.md). Steps 1–2 of the learning rules stay on staging until the hub replaces them.
