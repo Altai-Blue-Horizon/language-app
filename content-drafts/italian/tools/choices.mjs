@@ -15,7 +15,8 @@ const PERSON = { io: 0, tu: 1, lui: 2, lei: 2, noi: 3, voi: 4, loro: 5 };
 const FINITE = new Set(["present", "imperfect", "future", "conditional", "polite", "subjunctive", "command"]);
 
 /** For a parsed sentence: what stands where. tokens: as build.mjs parses them, each with lemma, tense, person, number, agree. */
-export function maker({ readings, seen, genderOf, kindOf, heavy, hash, misspelt = {} }) {
+// about: lemma → { gloss, theme }, for choices told apart by meaning (A2 and B1; A1's are its own). Without it every choice is wrong by its form.
+export function maker({ readings, seen, genderOf, kindOf, heavy, hash, misspelt = {}, about = null }) {
   const person = (tokens, i) => {
     // the subject said right before the verb (a pronoun, a name, a noun), with non, a pronoun or an adverb between
     let k = i - 1;
@@ -55,7 +56,48 @@ export function maker({ readings, seen, genderOf, kindOf, heavy, hash, misspelt 
     return null;
   };
 
-  function choices(tokens, i, seed) {
+  /**
+   * Choices told apart by meaning: words of the same kind in the same form, so the sentence stays Italian but no longer says the English
+   * that stands above the gap. Never a word whose English is near the right one's, never one of the same theme, never a word that fits everywhere.
+   */
+  function others(tokens, i, seed, en) {
+    const t = tokens[i], form = low(t.text), mine = about.get(t.lemma);
+    const r = allOf(form).find((x) => x.lemma === t.lemma && x.tense === t.tense);
+    if (!mine?.gloss || !r || r.clitic) return [];
+    const used = inside(tokens);
+    const letters = (g) => g.toLocaleLowerCase().split(/[^a-z']+/).filter((w) => w.length > 2 && !["the", "and", "for", "with", "somebody", "something"].includes(w));
+    const english = letters(en), own = new Set(letters(mine.gloss));
+    const near = (g) => letters(g).some((w) => own.has(w) || english.some((e) => e === w || (w.length > 3 && e.startsWith(w.slice(0, Math.max(4, w.length - 1))))));
+    const agrees = (x) => (x.agree && r.agree ? x.agree.length === r.agree.length && x.agree.every((a) => r.agree.includes(a)) : !x.agree === !r.agree);
+    const same = (x) => {
+      if (x.lemma === t.lemma || x.joined !== r.joined || x.clitic || heavy.has(x.lemma) || EVERYWHERE.has(x.lemma) || FUNCTION.has(x.lemma)) return false;
+      const it = about.get(x.lemma);
+      if (!it?.gloss || near(it.gloss) || (it.theme === mine.theme && t.tense !== "adjective")) return false;
+      if (NEAR.some((set) => set.has(x.lemma) && set.has(t.lemma))) return false;
+      if (t.tense === "noun") return x.tense === "noun" && x.number === r.number && x.number !== "sp" && !BOTH.has(x.lemma) && genderOf.get(x.lemma) && genderOf.get(x.lemma) === genderOf.get(t.lemma) && starts(x.form ?? "") === starts(form);
+      if (t.tense === "adjective") return x.tense === "adjective" && agrees(x) && !QUANTITY.has(x.lemma);
+      return kindOf.get(x.lemma) === "verb" && x.tense === t.tense && (x.person ?? null) === (r.person ?? null) && x.lemma.endsWith("rsi") === t.lemma.endsWith("rsi") && (t.tense !== "participle" || form.at(-1) === x.form?.at(-1));
+    };
+    const starts = (w) => (/^([zy]|s[^aeiouàèéìòùh]|gn|ps)/.test(w) ? "lo" : /^[aeiouàèéìòùh]/.test(w) ? "l'" : "il");
+    const pool = [...seen.keys()].filter((f) => { const all = allOf(f); return !used.has(f) && all.length && all.every((x) => same({ form: f, ...x })); });
+    const out = [];
+    for (const f of order(pool, seed)) { const g = about.get(allOf(f)[0].lemma).gloss; if (!out.some((o) => letters(o.g).some((w) => letters(g).includes(w)))) out.push({ f, g }); if (out.length === 3) break; }
+    return out.map((o) => o.f);
+  }
+
+  /** Two choices told apart by meaning and one by its form, where there are such; the rest by form. */
+  function choices(tokens, i, seed, en) {
+    const byForm = formChoices(tokens, i, seed);
+    if (!about || !en) return byForm;
+    const t = tokens[i];
+    if (!(t.tense === "noun" || t.tense === "adjective" || kindOf.get(t.lemma) === "verb")) return byForm;
+    const meant = others(tokens, i, seed, en);
+    const out = (byForm ?? []).slice(0, byForm && meant.length >= 2 ? 1 : 3 - Math.min(2, meant.length));
+    for (const f of [...meant, ...(byForm ?? [])]) if (out.length < 3 && !out.includes(f)) out.push(f);
+    return out.length === 3 ? out : byForm;
+  }
+
+  function formChoices(tokens, i, seed) {
     const t = tokens[i];
     const form = low(t.text);
     const used = inside(tokens);
@@ -173,3 +215,8 @@ export function maker({ readings, seen, genderOf, kindOf, heavy, hash, misspelt 
 const QUANTITY = new Set("lo il uno mio tuo suo nostro vostro questo quello quanto quale alcuno tutto molto poco tanto altro troppo primo secondo terzo quarto quinto mezzo stesso".split(" "));
 const INTRANS = new Set("andare venire uscire tornare arrivare partire essere stare restare rimanere nascere morire entrare diventare cadere succedere piacere riuscire".split(" "));
 const PLACES = new Set("Roma Milano Torino Genova Venezia Verona Trieste Bologna Firenze Pisa Siena Perugia Napoli Bari Palermo Catania Cagliari Trento Ancona Lecce Lugano Bellinzona Dublino Londra Tokyo".split(" "));
+// Words that go with nearly everything, or say nearly the same: no choice by meaning.
+const EVERYWHERE = new Set("fare prendere mettere dare portare stare andare venire volere potere dovere sapere sembrare diventare restare rimanere trovare lasciare tenere passare usare cercare guardare vedere sentire ascoltare dire parlare chiamare avere essere finire cominciare iniziare piacere servire bisognare riuscire tornare arrivare succedere provare bello buono bravo carino brutto grande piccolo nuovo vecchio giusto vero importante interessante perfetto possibile cosa tipo parte modo volta punto posto problema persona gente idea momento caso fatto esempio favore genere".split(" "));
+const NEAR = [
+  "panorama paesaggio vista", "viaggio gita vacanza giro escursione", "casa appartamento", "strada via", "negozio supermercato mercato", "regalo sorpresa", "cena pranzo colazione pasto", "ragazzo bambino figlio uomo", "ragazza bambina figlia donna", "amico compagno collega vicino", "lavoro mestiere professione impiego ufficio", "errore sbaglio colpa", "paura ansia preoccupazione", "stanco stressato nervoso", "tranquillo calmo rilassante rilassato", "felice contento allegro soddisfatto sereno", "triste deluso", "gentile simpatico educato disponibile", "facile semplice comodo", "difficile complicato faticoso", "stupendo meraviglioso fantastico straordinario splendido magnifico emozionante indimenticabile divertente", "antico tradizionale tipico storico", "veloce rapido", "pulito ordinato", "caldo bollente", "freddo fresco", "notizia informazione articolo messaggio", "storia racconto trama romanzo libro", "domanda richiesta", "consiglio suggerimento parere opinione", "accordo contratto", "medico dottore specialista", "medicina pastiglia sciroppo", "mangiare assaggiare cucinare", "comprare ordinare acquistare pagare", "preparare organizzare", "aiutare salvare", "rompere rovinare", "aggiustare riparare", "conoscere incontrare presentare", "partire viaggiare", "camminare passeggiare correre", "pensare credere sperare immaginare ricordare", "scegliere decidere preferire", "pulire lavare", "spiegare raccontare descrivere", "imparare studiare", "lezione corso classe scuola", "festa evento concerto spettacolo", "soldi denaro prezzo conto", "bicicletta macchina moto", "treno autobus tram aereo volo", "città paese quartiere zona", "piazza strada via", "mare spiaggia costa", "montagna collina bosco", "cibo piatto ricetta", "sera notte serata", "giorno giornata", "mattina mattinata", "tempo periodo momento epoca", "futuro progetto sogno",
+].map((x) => new Set(x.split(" ")));

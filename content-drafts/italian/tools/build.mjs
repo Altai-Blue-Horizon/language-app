@@ -593,7 +593,7 @@ for (const file of files) {
       const concepts = conceptsOf(p, p.text, extra);
       concepts.forEach((c) => usedPatterns.add(c));
       const item = { id, topic: lesson.topic, concepts, ...(p.chunks.length ? { chunks: p.chunks.slice(0, 4) } : {}), text: p.text, means: (other ? other[1] : en).trim(), words, punct, literal: p.literal, english: null, moved: [...new Set(p.moved.map((x) => stripEnd(x)[0]))].filter((x) => words.some((w) => w[0] === x)), wrong: (wrongs ?? "").split("|").map((w) => w.trim()).filter(Boolean).map((w) => wrongOf(w, p.text, at)) };
-      const auto = maker({ readings, seen: seenForms, genderOf, kindOf, heavy: HEAVY, hash, misspelt });
+      const auto = maker({ readings, seen: seenForms, genderOf, kindOf, heavy: HEAVY, hash, misspelt, about: packId === "it-a1" ? null : learned });
       for (const w of auto.wrongs(p.tokens, p.text, id)) if (item.wrong.length < 2 && !item.wrong.includes(w)) item.wrong.push(w);
       if (!item.wrong.length) problem(at, "no wrong version: write one");
       else if (item.wrong.length < 2) note(at, "only one wrong version");
@@ -633,7 +633,7 @@ for (const file of files) {
           let options = opts.map((o, i) => (i === 0 ? word : (capital ? cap(o) : o) + end));
           if (!words[index][1]) problem(at, `gap: "${right}" is part of a phrase or a name`);
           else if (opts.length === 1) {
-            const found = auto.choices(p.tokens, index, id);
+            const found = auto.choices(p.tokens, index, id, item.means);
             if (found) opts.push(...found);
             else problem(at, `gap: no rule makes wrong choices for "${right}": write three`);
             options = opts.map((o, i) => (i === 0 ? word : (capital ? cap(o) : o) + end));
@@ -641,7 +641,7 @@ for (const file of files) {
           if (options.length !== 4) note(at, `gap has ${options.length} choices: "${right}"`);
           item.gap = { index, options: shuffled(options, id) };
           item.gapCheck = opts.slice(1);
-          if (packId === "it-b1" && gap.includes("/")) item.gapAuto = auto.choices(p.tokens, index, id);
+          if (packId !== "it-a1" && gap.includes("/")) item.gapAuto = auto.choices(p.tokens, index, id, item.means);
         }
       } else problem(at, "no gap");
       const fit = words.length;

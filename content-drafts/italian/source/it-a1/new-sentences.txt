@@ -264,6 +264,7 @@ Hai l'esame oggi? Buona fortuna! = Have you got your exam today? Good luck! ~ l'
 Oggi è un giorno importante. = Today is an important day. ~ importante>importanti ; importante
 I nostri ospiti arrivano alle sette. = Our guests arrive at seven. ~ arrivano>arriva ; ospiti
 Complimenti, parli molto bene! = Well done, you speak very well! ~ parli>parla tu ; bene
+Costa novanta euro? No, grazie! = It costs ninety euros? No, thanks! ~ novanta euro>novanta euri ; novanta
 
 // The story of unit 1, written again (docs/feedback.md, 14 Dec 2026): one clear joke, and questions that need the Italian
 story: in-piazza | In piazza
@@ -284,4 +285,3 @@ Emma: Emma! Buonanotte, Marco! = Emma! Good night, Marco!
 ? What does Giulia want to know first? | *Emma's name | how Emma is | where Emma is from
 ? What does Marco keep getting wrong? | the time of day | *who is who | the ice creams
 ? What does Emma say last? | nice to meet you | thank you | *good night
-Costa novanta euro? No, grazie! = It costs ninety euros? No, thanks! ~ novanta euro>novanta euri ; novanta

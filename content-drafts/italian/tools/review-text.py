@@ -21,6 +21,7 @@ for u in p["units"][a:b]:
             for i in l["items"]:
                 i = items[i]
                 print(f"{i['id']}: {i['text']} = {i['means']}")
+                if "gap" not in i: print(f"   (no gap)   wrong: {' ~ '.join(i['wrong'])}   word for word: {' | '.join(c[0] for c in i['literal'])}"); continue
                 gap = i["words"][i["gap"]["index"]][0]
                 print(f"   gap «{gap}»: {' / '.join(i['gap']['options'])}   wrong: {' ~ '.join(i['wrong'])}   word for word: {' | '.join(c[0] for c in i['literal'])}")
         elif kind == "story":
