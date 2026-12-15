@@ -624,11 +624,11 @@ export function fillChoices(item, { known, also = [], seen = null } = {}) {
     if (lemma && !heavy.has(lemma) && known?.(lemma) && (!seen || seen(bare(text)))) add(text);
   }
   const fromLesson = also.filter((one) => one.thing?.forms?.length && !heavy.has(one.thing.lemma ?? "")).flatMap((one) => one.thing.forms);
-  for (const form of shuffle(fromLesson, `${item.id}:lesson`)) if (others.length < 2) add(form + end);
+  for (const form of shuffle(fromLesson, `${item.id}:lesson`)) if (others.length < 3) add(form + end);
   // Then forms of words you know: up to 40 of them in an order seeded by the sentence, until 2 will do. Walked, not gathered: a learner who
   // knows the ten word bands had every form gathered and shuffled at each sentence a game was tried on (lex-character, 7 Nov 2026: Fill's
   // first frame waited 12 s).
-  if (others.length < 2 && known) {
+  if (others.length < 3 && known) {
     const list = state().choiceForms;
     const n = list.length;
     let h = [...`${item.id}:known`].reduce((a, c) => Math.imul(a ^ c.charCodeAt(0), 16777619) >>> 0, 2166136261);
@@ -636,7 +636,7 @@ export function fillChoices(item, { known, also = [], seen = null } = {}) {
     h = (Math.imul(h, 1664525) + 1013904223) >>> 0;
     let step = n > 1 ? 1 + (h % (n - 1)) : 1;
     while (gcd(step, n) !== 1 && n > 1) step = (step % (n - 1)) + 1;
-    for (let i = 0, tried = 0, at = start; i < n && tried < 40 && others.length < 2; i++, at = (at + step) % n) {
+    for (let i = 0, tried = 0, at = start; i < n && tried < 40 && others.length < 3; i++, at = (at + step) % n) {
       const [form, lemma] = list[at];
       if (lemma === right[1] || !known(lemma) || (seen && !seen(form))) continue;
       tried++;
@@ -645,7 +645,7 @@ export function fillChoices(item, { known, also = [], seen = null } = {}) {
   }
   if (others.length < 2) return null;
   const rightOption = right[2] ? { text: rightText, reading: right[2] } : rightText;
-  return [rightOption, ...others.slice(0, 2)];
+  return [rightOption, ...others.slice(0, 3)];
 }
 
 /** The sentences a word is in. */
@@ -675,7 +675,7 @@ const seededOrder = (text) => [...text].reduce((h, c) => Math.imul(h ^ c.charCod
  * hearing it to tell them apart, and the English alone doesn't give it away. Fewer than count when there are fewer; none
  * means this question can't be asked yet. Fixed for a sentence and what you've met, so a redraw doesn't change them.
  */
-export function heardChoices(item, { units = new Set(), played = new Set(), count = 2 } = {}) {
+export function heardChoices(item, { units = new Set(), played = new Set(), count = 3 } = {}) {
   const { heavy, lessonOf } = state();
   const lesson = lessonOf.get(item.id);
   const heard = new Set(item.words.map(([text]) => bare(text)));

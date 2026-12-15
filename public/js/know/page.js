@@ -30,9 +30,9 @@ import * as more from "./cards-more.js";
 import { t } from "../lx/i18n.js";
 import { creditRow, fill, ordinal, knowHighlight, wideButton } from "./ui.js";
 
-const SKILL_LABEL = { read: "Read", hear: "Hear", say: "Say" };
+const SKILL_LABEL = { read: "Read", hear: "Hear", write: "Write", say: "Say" };
 const KIND_TITLE = { word: "Words", pattern: "Patterns", phrase: "Phrases" };
-const VERB = { read: "read", hear: "understand when you hear them", say: "say" };
+const VERB = { read: "read", hear: "understand when you hear them", write: "write", say: "say" };
 const BACK = { href: "#know", label: "What you know" };
 
 const capital = (text) => text.replace(/^./, (c) => c.toUpperCase());

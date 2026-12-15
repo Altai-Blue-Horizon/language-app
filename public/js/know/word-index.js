@@ -26,7 +26,7 @@ import { sampleDb } from "../study/sample-mode.js";
 export const UNDERSTOOD_LEVEL = 3;
 
 // Kept snapshots of another shape are worked out again.
-const SCHEMA = 5; // 5: an entry's placedAt (a placement's seed, progress.js placedSeedOf)
+const SCHEMA = 6; // 5: an entry's placedAt (a placement's seed, progress.js placedSeedOf); 6: the writing memory (four memories, 14 Dec 2026)
 const DB = sampleDb("lexicommons-word-index");
 const STORE = "languages";
 const KEPT = /^[wcp]:/; // the units it keeps: words, phrases and ideas (patterns)
@@ -49,7 +49,7 @@ const keyOf = (unit, lang) => (unit.startsWith("p:") ? canonicalUnit(unit, lang)
 
 function entryOf(unit, lang) {
   const { metAt, firstAt, lastAt, placedAt, levels, strengths } = unitLasting(unit, lang, { well: UNDERSTOOD_LEVEL });
-  return { unit, metAt, firstAt, lastAt, placedAt, levels, read: strengths.read, hear: strengths.hear, say: strengths.say };
+  return { unit, metAt, firstAt, lastAt, placedAt, levels, read: strengths.read, hear: strengths.hear, write: strengths.write, say: strengths.say };
 }
 
 function build(lang) {
@@ -74,7 +74,7 @@ export function wordIndexSnapshot(lang = learning()) {
   const state = ensure(lang);
   const entries = [...state.entries.values()]
     .sort((a, b) => (a.unit < b.unit ? -1 : a.unit > b.unit ? 1 : 0))
-    .map((e) => [e.unit, e.metAt, e.firstAt, e.lastAt, e.levels.flat(), packStrength(e.read), packStrength(e.hear), packStrength(e.say), e.placedAt]);
+    .map((e) => [e.unit, e.metAt, e.firstAt, e.lastAt, e.levels.flat(), packStrength(e.read), packStrength(e.hear), packStrength(e.say), e.placedAt, packStrength(e.write)]);
   return { lang, schema: SCHEMA, model: modelStamp(), stamp: evidenceStamp(lang), entries };
 }
 
@@ -90,8 +90,8 @@ function adopt(lang) {
   stored.delete(lang);
   if (record.schema !== SCHEMA || record.model !== modelStamp() || record.stamp !== evidenceStamp(lang)) return null;
   const entries = new Map();
-  for (const [unit, metAt, firstAt, lastAt, levels, read, hear, say, placedAt] of record.entries) {
-    entries.set(unit, { unit, metAt, firstAt, lastAt, placedAt: placedAt ?? 0, levels: pairs(levels), read: unpackStrength(read), hear: unpackStrength(hear), say: unpackStrength(say) });
+  for (const [unit, metAt, firstAt, lastAt, levels, read, hear, say, placedAt, write] of record.entries) {
+    entries.set(unit, { unit, metAt, firstAt, lastAt, placedAt: placedAt ?? 0, levels: pairs(levels), read: unpackStrength(read), hear: unpackStrength(hear), write: unpackStrength(write), say: unpackStrength(say) });
   }
   stats.adopted++;
   return entries;
@@ -397,11 +397,12 @@ export function levelOf(unit, { lang = learning(), before = Infinity } = {}) {
 
 /**
  * Which words and phrases were known well at each of `ats` (times, ascending), by each strength, as unitState would have said then from the
- * evidence before it: { read: [Set of units], hear: [count], say: [count] }, one per time. Over time's chart, counted from the kept stretches.
+ * evidence before it: { read: [Set of units], hear: [count], write: [count], say: [count] }, one per time. Over time's chart, counted from the kept stretches.
  */
 export function wellOver(ats, { lang = learning() } = {}) {
   const read = ats.map(() => new Set());
   const hear = ats.map(() => 0);
+  const write = ats.map(() => 0);
   const say = ats.map(() => 0);
   // The first time at or after a moment.
   const firstAt = (t) => {
@@ -418,9 +419,10 @@ export function wellOver(ats, { lang = learning() } = {}) {
     if (!WORDISH.test(entry.unit)) continue;
     for (const [from, to] of entry.read?.well ?? []) for (let i = firstAt(from); i < ats.length && ats[i] < to; i++) read[i].add(entry.unit);
     for (const [from, to] of entry.hear?.well ?? []) for (let i = firstAt(from); i < ats.length && ats[i] < to; i++) hear[i]++;
+    for (const [from, to] of entry.write?.well ?? []) for (let i = firstAt(from); i < ats.length && ats[i] < to; i++) write[i]++;
     for (const [from, to] of entry.say?.well ?? []) for (let i = firstAt(from); i < ats.length && ats[i] < to; i++) say[i]++;
   }
-  return { read, hear, say };
+  return { read, hear, write, say };
 }
 
 /**

@@ -2,6 +2,19 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 14 Dec 2026 – Learning rules, step 1: four memories and credit by what an exercise tests
+
+Built as the strategy says (Practice and timing, Answer rules). No learner data changes: every answer is stored with its exercise, so the
+memories are worked out again from the evidence. scheduler.js SKILLS = read, hear, write, say; progress.js gradeOf is the one rule (a right
+answer that counts is good, a wrong one again; HELP = word, arrange, arrange-english, place count nothing; a hint counts nothing; a choice
+records options and one of fewer than 4 counts nothing; rows without options, from before, count). A row recorded before with say for a
+typing activity reads as write (normalize, by its activity). modelStamp carries the skills and the credit rule, and the word index's schema
+went to 6, so everything kept is worked out again on first use. unitState isNew and firstAt follow the first question asked (help
+included), so a lesson whose first questions are help still ends. Settings: write added (off where say was off before). The old planners
+(Lexicommons' quick session, Practice draw, gap sessions, decks) no longer serve a strength with a help game, which can't lift it and kept
+them asking the same sentence; decks ask the most urgent strength the card can play. The sample learner's own copy of the rule follows it
+(the 3-week preset introduces 98 words to stay about 150 known). Fill and What did you hear? offer up to 4 choices.
+
 ## 14 Dec 2026 – A new form counts as met once a question has shown it
 
 Found by the simulated learner (scripts/simulate-learner.mjs): from day 45 the lesson "Siamo colleghi" never ended. A lesson's new form of

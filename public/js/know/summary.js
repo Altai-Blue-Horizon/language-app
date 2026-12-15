@@ -59,7 +59,7 @@ const KNOW_PIECE = 2000;
 // Each unit's state from the word index (know/word-index.js stateOf): nothing replayed. A generator, yielding between pieces.
 function* knowledgeSteps(lang, now, said) {
   const startOfDay = new Date(now).setHours(0, 0, 0, 0);
-  const kinds = Object.fromEntries(KIND_ORDER.map((kind) => [kind, { known: 0, started: 0, by: { read: 0, hear: 0, say: 0 }, slipping: 0, stronger: 0 }]));
+  const kinds = Object.fromEntries(KIND_ORDER.map((kind) => [kind, { known: 0, started: 0, by: { read: 0, hear: 0, write: 0, say: 0 }, slipping: 0, stronger: 0 }]));
   const slipping = [];
   const stronger = [];
   const knownWords = new Set();
@@ -199,7 +199,7 @@ export function overTime({ lang = learning(), ats }) {
   const out = ats.map((at, i) => {
     const yours = new Set(well.read[i]);
     for (const [unit, when] of added) if (when <= at) yours.add(unit);
-    return { at, n: yours.size, read: well.read[i].size, hear: well.hear[i], say: well.say[i], ideas: firsts.filter((first) => first < at).length };
+    return { at, n: yours.size, read: well.read[i].size, hear: well.hear[i], write: well.write[i], say: well.say[i], ideas: firsts.filter((first) => first < at).length };
   });
   overTimeMemo = { key, value: out };
   return out;

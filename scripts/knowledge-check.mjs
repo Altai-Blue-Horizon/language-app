@@ -357,7 +357,7 @@ await stage("Knowledge, as its cards: Home's All of it opens it; the cards in or
   await page.waitForFunction(() => location.hash === "#know/time/more");
   await page.waitForSelector('[data-part="page"]:not([data-ghost]) .lx-tp-skill-n');
   const said = await page.locator('[data-part="page"]:not([data-ghost]) .lx-tp-skill-n').allTextContents();
-  const sums = ["read", "hear", "say"].map((skill) => time.today[skill].toLocaleString());
+  const sums = ["read", "hear", "write", "say"].map((skill) => time.today[skill].toLocaleString());
   assert(JSON.stringify(said) === JSON.stringify(sums), `read · by ear · say ${said} vs ${JSON.stringify(sums)}`);
   const words = time.today.n;
   const first = time.then.n;

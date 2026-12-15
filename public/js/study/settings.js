@@ -84,7 +84,7 @@ const DEFAULTS = {
   match: { pairs: 4 },
   // Remembering: which strengths you train (a strength you don't is never due, and nothing asks you about it), and the
   // predicted recall a strength is due at (higher: more reviews, remembered better).
-  memory: { train: { read: true, hear: true, say: true }, target: 0.9 },
+  memory: { train: { read: true, hear: true, write: true, say: true }, target: 0.9 },
   // Sound effects (lx/sound.js): on or off, and when that was chosen (at: 0 until it is), so
   // the choice syncs (kind "sound") and a new device's default never overrides it.
   sound: { effects: true, at: 0 },
@@ -144,6 +144,8 @@ function load() {
     // Before version 3 (13 Dec 2026) Practice was a number of minutes (3, 5 or 10, 20 seconds a question): 10 is about Medium's 25 questions.
     if (saved && saved.session === undefined && typeof saved.practice?.minutes === "number" && saved.practice.minutes >= 8) loaded.session.size = "medium";
     if (!Object.hasOwn(SIZES, loaded.session.size)) loaded.session.size = DEFAULTS.session.size;
+    // Before 14 Dec 2026 typing counted as saying: one memory, say. Turned off then, writing (typing) starts off too.
+    if (saved?.memory?.train?.say === false && saved.memory.train.write === undefined) loaded.memory.train.write = false;
     loaded.version = DEFAULTS.version;
     return loaded;
   } catch {

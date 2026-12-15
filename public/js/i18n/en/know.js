@@ -128,6 +128,7 @@ export default {
   "know.timePage.howTitle": ["How you know them", "Over time's page (know/time-page.js): the heading over three small charts, the words you know well by reading, by ear and aloud. Short."],
   "know.timePage.read": ["Read", "Over time's page (know/time-page.js, How you know them): the words you know well when you read them. One word."],
   "know.timePage.hear": ["By ear", "Over time's page (know/time-page.js, How you know them): the words you know well when you hear them. Two words at most."],
+  "know.timePage.write": ["In writing", "Over time's page (know/time-page.js, How you know them): the words you know well enough to type yourself. Two words at most."],
   "know.timePage.say": ["Aloud", "Over time's page (know/time-page.js, How you know them): the words you know well enough to say. One word."],
   "know.timePage.skillLabel": ["{skill}: {count} now", "Over time's page (know/time-page.js): what a screen reader says for one of the three small charts ({skill}: Read, By ear or Aloud). Not shown."],
   "know.timePage.ideasMonth": ["{count, plural, one {idea met this past month} other {ideas met this past month}}", "Over time's page (know/time-page.js, Ideas you've met), with Month chosen: under the number (+3), what it counts. One line."],

@@ -195,12 +195,12 @@ export function speakWordStep(entry, kind) {
 }
 
 /**
- * Pick the word's typing twin: the English (and its drawing), and you type what says it, as it's taught (a noun with its article). Saying a
- * word from its meaning is the say strength, as typing a sentence is.
+ * Pick the word's typing twin: the English (and its drawing), and you type what says it, as it's taught (a noun with its article). Typing a
+ * word from its meaning is the writing strength, as typing a sentence is.
  */
 export function typeWordStep(entry) {
   if (!entry.text) return null;
-  return { kind: "type-word", unit: entry.thing.unit, target: entry.thing.lemma ?? null, phrase: entry.thing.phrase ?? null, means: entry.means, ...pictureOf(entry), text: entry.text, ...(entry.thing.article ? { article: entry.thing.article } : {}), skill: "say" };
+  return { kind: "type-word", unit: entry.thing.unit, target: entry.thing.lemma ?? null, phrase: entry.thing.phrase ?? null, means: entry.means, ...pictureOf(entry), text: entry.text, ...(entry.thing.article ? { article: entry.thing.article } : {}), skill: "write" };
 }
 
 // A word's English for the stray tiles: only the English of its shown meaning (shownThing has taken out its notes and kept its first sense),
@@ -473,7 +473,7 @@ export function lessonSteps(lesson, lessons, ctx, { allowed = null, count = less
     type() {
       const item = can("type") ? leastAsked(plain()) : null;
       if (!item) return false;
-      push({ kind: "type", item, skill: "say" }, item);
+      push({ kind: "type", item, skill: "write" }, item);
       return true;
     },
     say() {

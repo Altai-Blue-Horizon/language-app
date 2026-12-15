@@ -56,8 +56,13 @@ function ladder(concept, extra) {
 await test("ladder: five recalls in a row space it out to over a year", () => {
   eq(ladder("w:ladder-good", { test: "recall" }), [2, 11, 46, 163, 497]);
 });
-await test("ladder: five right answers picked from three stay within weeks (Hard)", () => {
-  eq(ladder("w:ladder-hard", { test: "pick" }), [1, 3, 7, 12, 18]);
+// Each memory counts only what tests it (strategy, Rafael 14 Dec 2026): a choice of 4 is a full review, a choice of fewer counts nothing.
+await test("ladder: five right answers picked from four space it out as recalls do", () => {
+  eq(ladder("w:ladder-pick", { test: "pick", options: 4 }), [2, 11, 46, 163, 497]);
+});
+await test("a choice of fewer than 4 makes no memory", () => {
+  record([row("w:ladder-three", T0, { test: "pick", options: 3 })]);
+  ok(!unitState("w:ladder-three", { now: T0 + MIN }).strengths.read, "a memory from a choice of three");
 });
 
 await test("a burst of play isn't knowing: one miss, then four right in two minutes", () => {
@@ -210,9 +215,10 @@ await test("one answer, one review: same-moment rows of a unit and strength coun
 });
 
 await test("carry-over: saying it right counts for reading it; spoken, for hearing it too", () => {
+  // Typed (before 14 Dec 2026 recorded as saying): writing, carried to reading.
   record([row("w:typed", T0, { skill: "say", activity: "type" })]);
   const typed = unitState("w:typed", { now: T0 + MIN });
-  ok(typed.strengths.say && typed.strengths.read, "say and read");
+  ok(typed.strengths.write && typed.strengths.read && !typed.strengths.say, "write and read");
   ok(!typed.strengths.hear, "typed counts for hearing");
   record([row("w:spoken", T0, { skill: "say", activity: "say" })]);
   const spoken = unitState("w:spoken", { now: T0 + MIN });
@@ -264,7 +270,7 @@ await test("slipping: due after it had been learned (stability of 2 days or more
   record([row("w:slip", T0), row("w:slip", T0 + 2 * DAY)]);
   const s = conceptState("w:slip", { now: T0 + 60 * DAY });
   eq([s.due, s.slipping, s.level >= 2], [true, true, true]);
-  record([row("w:new-ish", T0, { test: "pick" })]);
+  record([row("w:new-ish", T0, { outcome: "wrong" })]);
   const weak = conceptState("w:new-ish", { now: T0 + 5 * DAY });
   eq([weak.due, weak.slipping], [true, false]);
 });
@@ -394,12 +400,13 @@ await test("every game says how it's answered (Study's Tapping, Typing and Speak
 
 await test("plan: a sentence missed yesterday comes back first, in the same game; after three misses in a row it rests", () => {
   const retries = (plan) => plan.steps.filter((s) => s.again).map((s) => `${s.kind}:${s.item.id}`);
-  answer("morgen-oma", T0, { activity: "place", test: "build", wrong: true });
-  eq(retries(planSession("quick", undefined, T0 + DAY)), ["place:morgen-oma"]);
-  eq(kinds(planSession("quick", undefined, T0 + DAY))[0], "place:morgen-oma", "first");
-  answer("morgen-oma", T0 + DAY, { activity: "place", test: "build", wrong: true });
-  eq(retries(planSession("quick", undefined, T0 + DAY + MIN)), ["place:morgen-oma"], "a second retry");
-  answer("morgen-oma", T0 + DAY + 2 * MIN, { activity: "place", test: "build", wrong: true });
+  // (Choose: placing a word is help since 14 Dec 2026 and its misses count nothing.)
+  answer("morgen-oma", T0, { activity: "choose", test: "pick", wrong: true });
+  eq(retries(planSession("quick", undefined, T0 + DAY)), ["choose:morgen-oma"]);
+  eq(kinds(planSession("quick", undefined, T0 + DAY))[0], "choose:morgen-oma", "first");
+  answer("morgen-oma", T0 + DAY, { activity: "choose", test: "pick", wrong: true });
+  eq(retries(planSession("quick", undefined, T0 + DAY + MIN)), ["choose:morgen-oma"], "a second retry");
+  answer("morgen-oma", T0 + DAY + 2 * MIN, { activity: "choose", test: "pick", wrong: true });
   const resting = planSession("quick", undefined, T0 + DAY + 3 * MIN);
   ok(!resting.steps.some((s) => s.item?.id === "morgen-oma"), `a third retry: ${kinds(resting)}`);
   // Right on the retry: no more retries.
@@ -415,15 +422,16 @@ await test("plan: a sentence missed yesterday comes back first, in the same game
 });
 
 await test("plan: a due strength is served by a game that tests it", () => {
-  // Saying v2: typed right two weeks ago, so it's due on saying (and reading, carried).
+  // Typed right two weeks ago, so it's due on writing (and reading, carried).
   answer("morgen-oma", T0, { activity: "type", test: "recall", skill: "say" });
   answer("vader-thuis", T0, { activity: "type", test: "recall", skill: "say" });
   const plan = planSession("reviews", undefined, T0 + 14 * DAY);
   const first = plan.steps[0];
   ok(["morgen-oma", "vader-thuis"].includes(first.item.id), `first: ${kinds(plan)}`);
-  ok(first.skill === "say" || first.skill === "read", `skill ${first.skill}`);
+  ok(first.skill === "write" || first.skill === "read", `skill ${first.skill}`);
   // Hearing due: Listening, with a version that tests hearing.
   setStudySetting("memory.train.say", false);
+  setStudySetting("memory.train.write", false);
   setStudySetting("memory.train.read", false);
   answer("wil-lezen", T0, { activity: "listen-type", test: "recall", skill: "hear" });
   const hear = planSession("reviews", undefined, T0 + 14 * DAY);
@@ -441,14 +449,15 @@ await test("plan: what's due gets at least half the session; new words the rest"
   ok(plan.steps.length <= 9, `too long: ${plan.steps.length}`);
 });
 
-await test("plan: an explicit setting wins: tiles always in Dutch never serve saying", () => {
-  answer("morgen-oma", T0, { activity: "arrange-english", test: "recall", skill: "say" });
+await test("plan: an explicit setting wins: tiles always in Dutch never serve writing", () => {
+  answer("morgen-oma", T0, { activity: "type", test: "recall", skill: "write" });
   setStudySetting("memory.train.read", false);
   setStudySetting("arrange.tiles", "dutch");
   for (const way of ["type", "say", "listen", "choose", "place", "fill", "meaning", "repeat", "cards", "match"]) setStudySetting(`quick.include.${way}`, false);
   const plan = planSession("quick", undefined, T0 + 30 * DAY);
   ok(plan.steps.length > 0, "nothing planned");
-  ok(plan.steps.every((s) => s.kind === "arrange" && s.skill !== "say"), `steps ${JSON.stringify(plan.steps.map((s) => [s.kind, s.mode, s.skill]))}`);
+  // Tiles teach but lift no memory (14 Dec 2026): what writing needs is typing, turned off here, so nothing serves writing.
+  ok(plan.steps.every((s) => !(s.kind === "arrange" && s.mode === "english") && s.skill !== "write"), `steps ${JSON.stringify(plan.steps.map((s) => [s.kind, s.mode, s.skill]))}`);
 });
 
 await test("plan: no new words while twice a session's worth is due; half as many while under 80% right", async () => {
@@ -549,15 +558,15 @@ await test("coming back is worked out from the recent days alone, the same as fr
   return `${compared} moments, ${comebacks} of them comebacks`;
 });
 
-await test("plan: what's slipping, and the gap between reading and saying, each get a session of their own", () => {
+await test("plan: what's slipping, and the gap between reading and writing, each get a session of their own", () => {
   answer("boek-gelezen", T0, { activity: "type", test: "recall", skill: "say", words: true });
   answer("morgen-oma", T0, { activity: "choose", test: "build", skill: "read", words: true });
   const slipping = planSession("slipping", undefined, T0 + 30 * DAY);
   ok(slipping.steps.length > 0 && slipping.steps.every((s) => s.meaning === "slipping"), `slipping: ${kinds(slipping)}`);
   ok(planSession("slipping", undefined, T0 + 2 * MIN).empty, "slipping right after studying");
-  // Words read (morgen-oma's, by Choose with the words right) but never said: the gap for saying is through games that say.
-  const gap = planSession("gap", "word/say", T0 + DAY);
-  ok(gap.steps.length > 0 && gap.steps.every((s) => s.skill === "say"), `gap: ${JSON.stringify(gap.steps.map((s) => [s.kind, s.skill, s.item?.id]))}`);
+  // Words read (morgen-oma's, by Choose with the words right) but never written: the gap for writing is through games that write.
+  const gap = planSession("gap", "word/write", T0 + DAY);
+  ok(gap.steps.length > 0 && gap.steps.every((s) => s.skill === "write"), `gap: ${JSON.stringify(gap.steps.map((s) => [s.kind, s.skill, s.item?.id]))}`);
   ok(planSession("gap", "word/nonsense", T0).empty, "a gap that isn't one");
 });
 
@@ -569,7 +578,7 @@ await test("summaries: what you know by kind and strength, slipping, stronger to
   record([row("c:hoe-gaat-het", now - DAY, { skill: "say", test: "free", activity: "practice:conversation", how: "spoken" })]);
   const k = knowledge({ now });
   eq([k.kinds.pattern.started, k.kinds.phrase.started, k.kinds.phrase.by.hear], [2, 1, 1]);
-  ok(k.kinds.word.by.say >= 3 && k.kinds.word.by.read >= 3, `words: ${JSON.stringify(k.kinds.word)}`);
+  ok(k.kinds.word.by.write >= 3 && k.kinds.word.by.read >= 3, `words: ${JSON.stringify(k.kinds.word)}`);
   ok(k.slipping.includes("p:perfect"), `slipping: ${k.slipping}`);
   ok(k.stronger.includes("p:v2"), `stronger today: ${k.stronger}`);
   const w = week({ now });

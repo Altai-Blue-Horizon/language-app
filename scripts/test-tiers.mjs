@@ -70,7 +70,7 @@ function climb(unit, answers, skill = "say") {
   check("the lowest trained strength sets the tier", tierOfState({ read: s(6), hear: s(4), say: s(5) }, ["read", "hear", "say"]) === 4);
   check("a strength you don't train doesn't pull it down", tierOfState({ read: s(6), hear: s(2), say: s(5) }, ["read", "say"]) === 5);
   check("a word only recognised stays at Bronze until it's said", tierOfState({ read: s(7), hear: null, say: null }, ["read", "say"]) === 1);
-  check("with nothing trained, all three count", tierOfState({ read: s(6), hear: s(3), say: s(5) }, []) === 3);
+  check("with nothing trained, all four count", tierOfState({ read: s(6), hear: s(3), write: s(4), say: s(5) }, []) === 3);
 }
 
 // strengthAt carries the tier beside the old level.

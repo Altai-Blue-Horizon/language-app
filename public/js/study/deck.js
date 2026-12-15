@@ -181,8 +181,8 @@ export function deckLine({ due, fresh, total }) {
   return parts.length ? parts.join(" · ") : `${total.toLocaleString()} ${total === 1 ? "card" : "cards"}, nothing due now`;
 }
 
-const READ_GAMES = ["choose", "arrange", "fill", "card"];
-const SAY_GAMES = ["type", "say"];
+// Putting a card's words in order teaches but moves no memory since 14 Dec 2026 (progress.js HELP), so it never serves reading.
+const READ_GAMES = ["choose", "fill", "card"];
 const wayOf = (game) => (game === "card" ? "cards" : game);
 
 // The game a card is asked with now: the strength that's due first, a strength it hasn't started once the card's familiar,
@@ -190,21 +190,24 @@ const wayOf = (game) => (game === "card" ? "cards" : game);
 // always left, as nothing else may fit).
 function gameFor(entry, state, allowed) {
   const can = entry.games.filter((game) => game === "card" || game === "fill" || allowed.includes(wayOf(game)));
-  const due = state.trained.filter((skill) => state.strengths[skill]?.due).sort((a, b) => state.strengths[a].recall - state.strengths[b].recall)[0];
-  if (due === "hear" && can.includes("listen")) return { game: "listen", skill: "hear" };
+  // The due strength nearest to being forgotten that this card can be asked for (one it can't, such as hearing with no Listening, waits).
+  const serves = { hear: "listen", write: "type", say: "say" };
+  const due = state.trained.filter((skill) => state.strengths[skill]?.due && (skill === "read" || can.includes(serves[skill]))).sort((a, b) => state.strengths[a].recall - state.strengths[b].recall)[0];
+  if (due === "hear") return { game: "listen", skill: "hear" };
   // A script's letter is read: Choose, Type (its sound) and the card in turn, Listening once it's familiar or due.
   if (entry.script) {
     if (state.reviews >= 3 && state.trained.includes("hear") && !state.strengths.hear && can.includes("listen")) return { game: "listen", skill: "hear" };
     const read = ["choose", "type", "card"].filter((game) => can.includes(game));
     return { game: read[state.reviews % read.length] ?? "card", skill: "read" };
   }
-  // Saying it is typed or said aloud, in turn, whichever of the two the card can play.
-  const saying = SAY_GAMES.filter((game) => can.includes(game));
-  if (due === "say" && saying.length) return { game: saying[state.reviews % saying.length], skill: "say" };
+  // Writing it is typed, saying it said aloud (four memories, 14 Dec 2026): each its own, due or started once the card is familiar.
+  if (due === "write") return { game: "type", skill: "write" };
+  if (due === "say") return { game: "say", skill: "say" };
   if (state.reviews >= 3 && state.trained.includes("hear") && !state.strengths.hear && can.includes("listen")) return { game: "listen", skill: "hear" };
-  if (state.reviews >= 2 && state.trained.includes("say") && !state.strengths.say && saying.length) return { game: saying[0], skill: "say" };
+  if (state.reviews >= 2 && state.trained.includes("write") && !state.strengths.write && can.includes("type")) return { game: "type", skill: "write" };
+  if (state.reviews >= 3 && state.trained.includes("say") && !state.strengths.say && can.includes("say")) return { game: "say", skill: "say" };
   const reading = READ_GAMES.filter((game) => can.includes(game));
-  if (!reading.length) return { game: can[0] ?? "card", skill: SAY_GAMES.includes(can[0]) ? "say" : can[0] === "listen" ? "hear" : "read" };
+  if (!reading.length) return { game: can[0] ?? "card", skill: can[0] === "type" ? "write" : can[0] === "say" ? "say" : can[0] === "listen" ? "hear" : "read" };
   return { game: reading[state.reviews % reading.length], skill: "read" };
 }
 
@@ -380,7 +383,7 @@ export function plainSteps(picked, fresh, { allowed, now = Date.now() }) {
 export function deckInstead(step, without) {
   const wayOut = (game) => without.has(game) || game === "match";
   const game = step.entry.games.find((one) => one !== step.game && !wayOut(one));
-  return game ? { ...step, game, skill: (game === "type" && !step.entry.script) || game === "say" ? "say" : game === "listen" ? "hear" : "read" } : null;
+  return game ? { ...step, game, skill: game === "type" && !step.entry.script ? "write" : game === "say" ? "say" : game === "listen" ? "hear" : "read" } : null;
 }
 
 /** A list in an order that follows its seed, the same every time for the same one. */

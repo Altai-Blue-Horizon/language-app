@@ -29,7 +29,7 @@ const MILESTONES = [10, 25, 50, 100, 250, 500, 1000, 2000, 5000, 10000];
 const RANGES = { month: 30, quarter: 91, all: Infinity };
 const POINTS = 120;
 const RANGE_KEY = "lx.know.time-range.v1";
-const SKILL_LABEL = { read: "know.timePage.read", hear: "know.timePage.hear", say: "know.timePage.say" };
+const SKILL_LABEL = { read: "know.timePage.read", hear: "know.timePage.hear", write: "know.timePage.write", say: "know.timePage.say" };
 
 /** The times a range's points stand at, oldest first, today (now) last: the end of each day. */
 function timesOf(range, first, now) {
@@ -183,11 +183,11 @@ function mainChart(points, step, { lang, now, quiet }) {
 
 /** Read, by ear and aloud: each its own small line on one scale, so they compare, with how many now (shown: as the range writes a number). */
 function skillCharts(points, quiet, shown = formatNumber) {
-  const max = Math.max(1, ...points.flatMap((p) => [p.read, p.hear, p.say]));
+  const max = Math.max(1, ...points.flatMap((p) => [p.read, p.hear, p.write, p.say]));
   return el(
     "div",
     { class: "lx-tp-skills" },
-    ["read", "hear", "say"].map((skill) => {
+    ["read", "hear", "write", "say"].map((skill) => {
       const now = points.at(-1)[skill];
       const chart = areaChart(
         points.map((p) => p[skill]),
@@ -260,7 +260,7 @@ export function renderTime(page) {
     const { ats, step } = timesOf(range, firstAt(lang, now), now);
     const all = overTime({ lang, ats });
     const last = all.at(-1);
-    if (!all.some((p) => p.n || p.read || p.hear || p.say || p.ideas)) {
+    if (!all.some((p) => p.n || p.read || p.hear || p.write || p.say || p.ideas)) {
       body.replaceChildren(ui.emptyState(t("know.timePage.nothingYet"), { pose: "page" }));
       return;
     }
@@ -269,7 +269,7 @@ export function renderTime(page) {
     const ranged = range !== "all";
     const from = all[0];
     const gained = (p, key) => Math.max(0, p[key] - from[key]);
-    const points = ranged ? all.map((p) => ({ at: p.at, n: gained(p, "n"), read: gained(p, "read"), hear: gained(p, "hear"), say: gained(p, "say"), ideas: gained(p, "ideas") })) : all;
+    const points = ranged ? all.map((p) => ({ at: p.at, n: gained(p, "n"), read: gained(p, "read"), hear: gained(p, "hear"), write: gained(p, "write"), say: gained(p, "say"), ideas: gained(p, "ideas") })) : all;
     const shownOf = (value) => (ranged ? (value > 0 ? `+${formatNumber(value)}` : formatNumber(0)) : formatNumber(value));
     // A range's gain when there is one; else (all of it, or no gain) how many you know well now.
     const gain = last.n - from.n;

@@ -1053,7 +1053,7 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
   // (right · wrong · met); words: an outcome per word lemma, the sentence's other words met; help: "answer" when the
   // hint was used (it shows the Dutch order, the patterns' answer). noWords: the step never showed a Dutch word
   // (English tiles).
-  function recordItem(step, { activity: kind, patterns, words = {}, help = "none", noWords = false, said, slip = null }) {
+  function recordItem(step, { activity: kind, patterns, words = {}, help = "none", noWords = false, said, slip = null, options = null }) {
     const item = step.item;
     const { test, skill } = TESTS[kind];
     const rows = [];
@@ -1063,10 +1063,12 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
     const outcomeOf = (unit) => (unit.startsWith("p:") ? byPattern[unit.slice(2)] ?? patterns : patterns);
     // Words from a lesson you skipped, in a sentence of this one: you've met them, nothing more.
     const metOnly = new Set(step.borrowed ?? []);
-    for (const id of sentenceUnits(item).filter((unit) => !metOnly.has(unit))) rows.push({ concept: id, outcome: outcomeOf(id), test, skill, help: outcomeOf(id) === "right" ? help : "none", activity: kind, item: item.id });
+    // A choice says how many it was from (a choice of fewer than 4 counts nothing: progress.js gradeOf).
+    const among = options ? { options } : {};
+    for (const id of sentenceUnits(item).filter((unit) => !metOnly.has(unit))) rows.push({ concept: id, outcome: outcomeOf(id), test, skill, help: outcomeOf(id) === "right" ? help : "none", activity: kind, item: item.id, ...among });
     for (const concept of conceptsOf(item)) {
       if (!concept.startsWith("w:") || noWords) continue;
-      rows.push({ concept, outcome: metOnly.has(concept) ? "met" : (words[concept.slice(2)] ?? "met"), test, skill, activity: kind, item: item.id });
+      rows.push({ concept, outcome: metOnly.has(concept) ? "met" : (words[concept.slice(2)] ?? "met"), test, skill, activity: kind, item: item.id, ...among });
     }
     // What you put, on the first row a wrong answer wrote: your AI can talk about it, if one's connected (ai/study-record.js).
     const wrongRow = rows.find((row) => row.outcome === "wrong");
@@ -1216,7 +1218,7 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
       const { options, correct } = meaningChoices(lemma, item, { known: knownNow }) ?? meaningChoices(lemma, item);
       game = ui.choiceList(options.map((option) => shownChoice(option, "means")), correct, { onAnswer: answered, lang: learningFrom() });
       answerOf = ({ picked }) => options[picked];
-      record = (right) => ({ activity: "meaning", patterns: "met", words: { [lemma]: right ? "right" : "wrong" } });
+      record = (right) => ({ activity: "meaning", options: options.length, patterns: "met", words: { [lemma]: right ? "right" : "wrong" } });
       english = null;
       current.pick = (n) => game.lxPick(n);
       current.aboutWord = about >= 0 ? meaningOfWord(item.words[about][0], item) : null;
@@ -1243,7 +1245,7 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
       const options = shuffled([sentence(item), ...item.wrong], item.id);
       game = ui.choiceList(options, options.indexOf(sentence(item)), { onAnswer: (report) => (sayTapped(options[report.picked], { answers: true, item }), answered(report)) });
       answerOf = ({ picked }) => options[picked];
-      record = (correct, _, report) => ({ activity: kind, patterns: correct ? "right" : "wrong", slip: correct || !report ? null : slipBetween(item.words.map(([text]) => text), String(options[report.picked] ?? "").trim().split(/\s+/)) });
+      record = (correct, _, report) => ({ activity: kind, options: options.length, patterns: correct ? "right" : "wrong", slip: correct || !report ? null : slipBetween(item.words.map(([text]) => text), String(options[report.picked] ?? "").trim().split(/\s+/)) });
       current.pick = (n) => game.lxPick(n);
       wordsShown = [...item.words.map(([text]) => text), ...item.wrong.flatMap((other) => other.split(/\s+/))];
     } else if (kind === "arrange") {
@@ -1306,7 +1308,7 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
       const choices = offered.map((option) => (typeof option === "string" ? asChoice(option) : { ...option, text: asChoice(option.text), hidden: known }));
       game = ui.fillSentence(before, after, shuffled(choices, item.id), asChoice(words[item.gap.index]), { head, onAnswer: (report) => (sayTapped(report.picked, { answers: true }), answered(report)) });
       answerOf = ({ picked }) => withCapital(answerText(words.map((word, i) => (i === item.gap.index ? head + picked + tail : word)), item.punct));
-      record = (correct, _, report) => ({ activity: "fill", patterns: correct ? "right" : "wrong", words: gapWord ? { [gapWord]: correct ? "right" : "wrong" } : {}, slip: correct || !report ? null : { kind: "form", at: [item.gap.index] } });
+      record = (correct, _, report) => ({ activity: "fill", options: offered.length, patterns: correct ? "right" : "wrong", words: gapWord ? { [gapWord]: correct ? "right" : "wrong" } : {}, slip: correct || !report ? null : { kind: "form", at: [item.gap.index] } });
       current.pick = (n) => game.lxPick(n);
       wordsShown = offered.map(optionText).map(bareOf);
     } else if (kind === "type-gap" || kind === "hear-gap") {
@@ -1389,7 +1391,7 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
         const options = shuffled([item.means, ...wrongHeard], `${item.id}:meaning`);
         game = ui.choiceList(options, options.indexOf(item.means), { onAnswer: answered, lang: "en" });
         answerOf = ({ picked }) => options[picked];
-        record = (correct) => ({ activity: "listen-meaning", patterns: correct ? "right" : "wrong" });
+        record = (correct) => ({ activity: "listen-meaning", options: options.length, patterns: correct ? "right" : "wrong" });
         current.pick = (n) => game.lxPick(n);
       } else {
         label = PROMPTS.listenOrder;
@@ -1543,7 +1545,7 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
     const game = ui.pictureChoices(step.options.map((option) => ({ label: shownChoice(option.label, "means"), picture: pictured && option.picture ? heldPicture(option.picture) : null })), step.correct, {
       onAnswer: ({ correct, picked }) => {
         if (current.answered) return;
-        record([{ concept: step.unit, outcome: correct ? "right" : "wrong", activity: "see", ...TESTS.see, ...(correct ? {} : { said: step.options[picked].label.slice(0, 300) }) }]);
+        record([{ concept: step.unit, outcome: correct ? "right" : "wrong", activity: "see", ...TESTS.see, options: step.options.length, ...(correct ? {} : { said: step.options[picked].label.slice(0, 300) }) }]);
         touched.add(step.unit);
         finishStep(correct ? "right" : "wrong", { feedbackMeaning: correct ? "right" : "wrong", title: correct ? "Right" : "Not quite", text: `${step.text}: ${step.options[step.correct].label}` });
         reactToAnswer(game, pictureIds, step.correct, picked);

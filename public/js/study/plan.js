@@ -40,7 +40,7 @@ import { ideaLine, ideaName } from "./idea-parts.js";
 import { conceptLabel, focusNow } from "./concept-focus.js";
 import { lastLessonFinished, lessonsFinished, practicedToday, practicesDone, practicesSinceLesson } from "./done.js";
 import { addMarked, markedOn, placeAt, placeOn, placementOn } from "./path-place.js";
-import { TESTS, canonicalUnit, conceptState, evidenceSince, evidenceVersion, gradeOf, itemEvidence, langOf, latestBefore, memoryNow, recentEvidence, record, studiedUnits, unitEvidence, unitState } from "./progress.js";
+import { TESTS, asked as askedRow, canonicalUnit, conceptState, evidenceSince, evidenceVersion, gradeOf, itemEvidence, langOf, latestBefore, memoryNow, recentEvidence, record, studiedUnits, unitEvidence, unitState } from "./progress.js";
 import { SKILLS, dueAtOf, recallAt } from "./scheduler.js";
 import { indexed, stateOf, wordEntries, wordEntry, wordIndexVersion } from "../know/word-index.js";
 import { DAY_STARTS, dayKey, dayNumber } from "../know/streak.js";
@@ -138,9 +138,12 @@ const WHOLE_GAMES = ["meaning", "choose", "arrange", "place", "fill", "listen"];
 const CONCEPT_GAMES = ["choose", "arrange", "place"]; // what a lesson's concept is asked with
 
 // The games that test each strength, gentlest first, as [kind, mode].
+// Only games that count for the strength (progress.js HELP: placing a word, putting tiles in order and picking the word from its English teach
+// but move no memory since 14 Dec 2026), so a weak strength is never served by a game that can't lift it.
 const TESTERS = {
-  read: [["meaning"], ["choose"], ["place"], ["arrange", "dutch"], ["fill"], ["card"]],
-  say: [["arrange", "english"], ["type-gap"], ["type"], ["say", "english"]],
+  read: [["meaning"], ["choose"], ["fill"], ["card"]],
+  write: [["type-gap"], ["type"]],
+  say: [["say", "english"]],
   hear: [["listen", "meaning"], ["listen", "order"], ["hear-gap"], ["listen", "type"], ["type", "audio"]],
 };
 
@@ -212,7 +215,7 @@ const ABOUT_ONE_WORD = new Set(["card", "meaning"]);
 /** The games about a sentence's gap (its pack's gap word): Fill the gap picks it, Type in the gap types it from the English, Type what it says from what you hear. */
 const GAP_GAMES = new Set(["fill", "type-gap", "hear-gap"]);
 /** The strength each gap game tests. */
-const GAP_SKILL = { fill: "read", "type-gap": "say", "hear-gap": "hear" };
+const GAP_SKILL = { fill: "read", "type-gap": "write", "hear-gap": "hear" };
 
 // Whether a step tests a word (not just shows it): the one a card or What does it mean? asks about, the gap you fill,
 // every word you type or say, every word you type from what you hear.
@@ -231,7 +234,7 @@ function tested(step, item) {
     if (step.target) out.add(`w:${step.target}|${step.skill}`);
     return out;
   }
-  const skills = step.skill === "say" ? ["say", "read", ...(step.kind === "say" ? ["hear"] : [])] : [step.skill];
+  const skills = step.skill === "say" || step.skill === "write" ? [step.skill, "read", ...(step.kind === "say" ? ["hear"] : [])] : [step.skill];
   for (const unit of conceptsOf(item)) {
     if (unit.startsWith("w:") && !testsWord([step.kind, step.mode], item, unit.slice(2))) continue;
     for (const skill of skills) out.add(`${unit}|${skill}`);
@@ -551,7 +554,7 @@ function* viewSteps(now, focus = null) {
     let skill = dueSkill(s);
     // Hearing it can't come due where nothing could say it: the next strength due, or nothing today.
     if (skill === "hear" && !heardIn(unit, places, kept)) {
-      skill = ["read", "say"].filter((other) => s.strengths[other]?.due).sort((a, b) => s.strengths[a].recall - s.strengths[b].recall)[0];
+      skill = ["read", "write", "say"].filter((other) => s.strengths[other]?.due).sort((a, b) => s.strengths[a].recall - s.strengths[b].recall)[0];
       if (!skill) continue;
     }
     due.push({ unit, skill, recall: s.strengths[skill].recall, level: s.strengths[skill].level, slipping: s.slipping });
@@ -775,12 +778,11 @@ export const lessonSession = (now = Date.now()) => sessionOfLesson(readingContex
 function sessionOfLesson(ctx, settings) {
   const count = questionsOf(settings.session.size);
   const lang = learning();
+  // How the learner is doing: their answers, help included (it moves no memory, but it's how they're doing).
   const graded = recentEvidence(RECENT_ANSWERS * 4)
-    .filter((row) => langOf(row) === lang)
-    .map(gradeOf)
-    .filter(Boolean)
+    .filter((row) => langOf(row) === lang && askedRow(row))
     .slice(-RECENT_ANSWERS);
-  const right = graded.filter((grade) => grade !== "again").length;
+  const right = graded.filter((row) => row.outcome === "right" && row.help !== "answer").length;
   return { count, newItems: newItemsFor(count, { right, answers: graded.length, due: ctx.due.length }) };
 }
 
@@ -855,10 +857,10 @@ function gameFor(info, focus, previous, allowed, s, ctx) {
   }
   const ladder =
     info.level <= 1
-      ? ["choose", "place", "arrange", "listen", "fill", "say", "repeat", "type-gap", "hear-gap", "type"]
+      ? ["choose", "listen", "fill", "say", "repeat", "type-gap", "hear-gap", "type"]
       : info.level === 2
-        ? ["arrange", "place", "listen", "hear-gap", "say", "fill", "type-gap", "repeat", "type", "choose"]
-        : ["type", "type-gap", "repeat", "listen", "hear-gap", "say", "arrange", "place", "fill", "choose"];
+        ? ["listen", "hear-gap", "say", "fill", "type-gap", "repeat", "type", "choose"]
+        : ["type", "type-gap", "repeat", "listen", "hear-gap", "say", "fill", "choose"];
   const games = ladder.filter((kind) => allowed.includes(kind) && fits([kind], info, ctx, target) && canPlay([kind], info.item, s));
   const kind = games.find((k) => k !== previous) ?? games[0];
   if (kind) return { kind, ...(GAP_SKILL[kind] ? { skill: GAP_SKILL[kind] } : {}), ...about(kind) };
@@ -1139,7 +1141,7 @@ function choose(ctx, { allowed, room, newCount, settings, withNew = true, withFi
         if (kind === "arrange") return { kind, mode: "dutch", skill: "read" };
         if (kind === "choose" || kind === "place") return { kind, skill: "read" };
         if (kind === "listen") return { kind, mode: "order", skill: "hear" };
-        return kind === "say" || kind === "repeat" || kind === "type" ? { kind, skill: "say" } : null;
+        return kind === "say" || kind === "repeat" ? { kind, skill: "say" } : kind === "type" ? { kind, skill: "write" } : null;
       };
       for (const info of freshOrder(ctx.infos.filter((i) => i.isNew), ctx).slice(0, Math.max(1, room))) {
         const step = games.map((kind) => whole(kind, info.item)).find(Boolean);
@@ -1285,7 +1287,7 @@ function gapUnits(ctx, kind, skill) {
   return out.sort((a, b) => a.recall - b.recall || rankOfUnit(a.unit) - rankOfUnit(b.unit));
 }
 
-export const GAP_TITLE = { read: "Reading what you're learning", hear: "Hearing what you can read", say: "Saying what you can read" };
+export const GAP_TITLE = { read: "Reading what you're learning", hear: "Hearing what you can read", write: "Writing what you can read", say: "Saying what you can read" };
 
 // ---------- Practice and lessons ----------
 
@@ -1502,7 +1504,7 @@ function practiceOf(ctx, settings, { countOnly = false } = {}) {
     const idea = leads ? { idea: lead } : {};
     const due = dueOf(info);
     const gentle = info.level >= 1 && ctx.st(info.units[0] ?? "").reviews >= 3;
-    const kinds = ["translate", "listen", "choose", "arrange", "place", "fill", "type-gap", "hear-gap", ...(gentle ? ["type", "say"] : [])].filter((kind) => {
+    const kinds = ["translate", "listen", "choose", "fill", "type-gap", "hear-gap", ...(gentle ? ["type", "say"] : [])].filter((kind) => {
       if (!allowed.includes(kind) || !canPlay([kind], info.item, settings)) return false;
       if (!sentenceCanPlay(kind, info.item)) return false;
       if (kind === "fill" && !fillChoices(info.item, { known: ctx.known, also: pool, seen: formsSeen(ctx) })) return false;
@@ -1512,13 +1514,13 @@ function practiceOf(ctx, settings, { countOnly = false } = {}) {
     if (!kinds.length) kinds.push(...["type", "say", "repeat", "meaning"].filter((kind) => allowed.includes(kind) && canPlay([kind], info.item, settings) && (kind !== "meaning" || fits([kind], info, ctx, targetOf(info.item)))));
     if (!kinds.length && allowed.includes("cards")) kinds.push("card");
     if (!kinds.length) continue;
-    const wanted = due?.skill === "hear" ? ["listen", "hear-gap"] : due?.skill === "say" ? ["type", "say", "type-gap"] : [];
+    const wanted = due?.skill === "hear" ? ["listen", "hear-gap"] : due?.skill === "write" ? ["type", "type-gap"] : due?.skill === "say" ? ["say"] : [];
     const kind = [...kinds].sort((a, b) => Number(wanted.includes(b)) - Number(wanted.includes(a)) || (used.get(a) ?? 0) - (used.get(b) ?? 0) || random() - 0.5)[0];
     used.set(kind, (used.get(kind) ?? 0) + 1);
     if (kind === "translate") into.push({ ...translateStep(info.item, sentences.map((one) => one.item), pool), meaning: meaningOf(info), ...idea });
     else {
       const version = kind === "arrange" ? { mode: "dutch" } : kind === "meaning" || kind === "card" ? { target: targetOf(info.item) } : kind === "listen" ? { mode: settings.listen.mode === "mix" ? (info.level >= 2 ? "order" : "meaning") : settings.listen.mode } : kind === "say" ? { mode: settings.say.prompt } : {};
-      into.push({ kind, ...version, skill: kind === "listen" ? "hear" : kind === "type" || kind === "say" ? "say" : (GAP_SKILL[kind] ?? "read"), item: info.item, meaning: meaningOf(info), ...(kind === "fill" ? { target: targetOf(info.item), options: fillChoices(info.item, { known: ctx.known, also: pool, seen: formsSeen(ctx) }) } : {}), ...(kind === "type-gap" || kind === "hear-gap" ? { target: targetOf(info.item) } : {}), ...idea });
+      into.push({ kind, ...version, skill: kind === "listen" ? "hear" : kind === "type" ? "write" : kind === "say" ? "say" : (GAP_SKILL[kind] ?? "read"), item: info.item, meaning: meaningOf(info), ...(kind === "fill" ? { target: targetOf(info.item), options: fillChoices(info.item, { known: ctx.known, also: pool, seen: formsSeen(ctx) }) } : {}), ...(kind === "type-gap" || kind === "hear-gap" ? { target: targetOf(info.item) } : {}), ...idea });
     }
   }
   // Words and phrases by themselves, the weakest likeliest.
@@ -1629,8 +1631,8 @@ function otherGame(step, without, ctx, pool, settings, steps) {
     place: () => (sentenceCanPlay("place", item) ? { kind: "place", skill: "read", ...base } : null),
     say: () => ({ kind: "say", skill: "say", ...base }),
     listen: () => (hears(item) ? { kind: "listen", mode: "order", skill: "hear", ...base } : null),
-    type: () => ({ kind: "type", skill: "say", ...base }),
-    "type-gap": () => (item.gap && targetOf(item) ? { kind: "type-gap", target: targetOf(item), skill: "say", ...base } : null),
+    type: () => ({ kind: "type", skill: "write", ...base }),
+    "type-gap": () => (item.gap && targetOf(item) ? { kind: "type-gap", target: targetOf(item), skill: "write", ...base } : null),
     "hear-gap": () => (item.gap && targetOf(item) && hears(item) ? { kind: "hear-gap", target: targetOf(item), skill: "hear", ...base } : null),
   };
   const usedSoFar = (kind) => steps.filter((other) => other.kind === kind).length;

@@ -25,15 +25,19 @@ const eq = (actual, expected) => {
   if (a !== e) throw new Error(`${a} ≠ ${e}`);
 };
 
-test("grades: a recall is good, a pick or a self-grade is hard, a hint that shows the answer is again", () => {
+test("grades (14 Dec 2026, each memory counts what tests it): a right answer that counts is good, a pick and a self-grade too; a hint counts nothing; the answer shown is again; help counts nothing; a choice of fewer than 4 counts nothing", () => {
   eq(gradeOf({ outcome: "right", test: "recall" }), "good");
   eq(gradeOf({ outcome: "right", test: "build" }), "good");
-  eq(gradeOf({ outcome: "right", test: "pick" }), "hard");
-  eq(gradeOf({ outcome: "right", test: "self" }), "hard");
+  eq(gradeOf({ outcome: "right", test: "pick" }), "good");
+  eq(gradeOf({ outcome: "right", test: "self" }), "good");
   eq(gradeOf({ outcome: "right", test: "judged" }), "hard");
-  eq(gradeOf({ outcome: "right", test: "recall", help: "nudge" }), "hard");
+  eq(gradeOf({ outcome: "right", test: "recall", help: "nudge" }), null);
   eq(gradeOf({ outcome: "right", test: "recall", help: "answer" }), "again");
   eq(gradeOf({ outcome: "wrong", test: "pick" }), "again");
+  eq(gradeOf({ outcome: "right", test: "build", activity: "arrange-english" }), null);
+  eq(gradeOf({ outcome: "wrong", test: "build", activity: "arrange" }), null);
+  eq(gradeOf({ outcome: "right", test: "pick", options: 3 }), null);
+  eq(gradeOf({ outcome: "right", test: "pick", options: 4 }), "good");
 });
 test("grades: your AI's wrong counts fully only with a mark on your words", () => {
   eq(gradeOf({ outcome: "wrong", test: "free", marked: true }), "again");
@@ -48,10 +52,11 @@ test("exposure and pronunciation are never reviews", () => {
 test("rows from before 27 Oct read in the new format", () => {
   eq(normalize({ outcome: "seen", skill: "reading" }).outcome, "met");
   eq(normalize({ outcome: "right", skill: "listening" }).skill, "hear");
-  eq(normalize({ outcome: "right", skill: "writing" }).skill, "say");
+  eq(normalize({ outcome: "right", skill: "writing" }).skill, "write");
+  eq(normalize({ outcome: "right", skill: "speaking" }).skill, "say");
   eq(normalize({ outcome: "right" }).skill, "read");
   eq(gradeOf({ outcome: "hint", skill: "reading" }), "again"); // a game's literal-line hint showed the order
-  eq(gradeOf({ outcome: "hint", source: "ai", skill: "speaking" }), "hard"); // your AI's hint was a nudge
+  eq(gradeOf({ outcome: "hint", source: "ai", skill: "speaking" }), null); // your AI's hint was a nudge: no credit (14 Dec 2026)
   eq(gradeOf({ outcome: "seen" }), null);
 });
 test("strength: met rows and sounds don't move it; tests do", () => {

@@ -5,8 +5,9 @@
 //            unless the activity says otherwise; a row without one is Dutch (langOf), as every row from before
 //            27 Oct 2026 is
 //   concept  w:<lemma> · p:<pattern> · c:<phrase>
-//   skill    read · hear · say (typing counts as saying) · sound (how a recognizer heard you say it: the pronunciation
-//            track, kept apart from the memory schedule)
+//   skill    read · hear · write (typing it yourself) · say (speaking it yourself) · sound (how a recognizer heard you say it:
+//            the pronunciation track, kept apart from the memory schedule). Four memories (strategy, Rafael 14 Dec 2026); a row
+//            recorded before then with say for a typing activity reads as write (normalize)
 //   outcome  right · wrong · met (it was in front of you but not tested: exposure)
 //   test     how strong a test it was: free (your own sentence) · recall · build (put it in order, place it) · pick
 //            (from a few) · self (you graded yourself) · judged (an overall judgment, not one answer)
@@ -18,8 +19,10 @@
 //            scheduler counts it on (from 11 Dec 2026; a row without one counts by its UTC day)
 //   uid      the row's id on every device (16 hex; rows from one answer in the order they were recorded): rows from
 //            before it have none, and their content stands in (evidenceKey)
-// gradeOf(row) turns a row into a review grade (again · hard · good), or null for exposure and pronunciation: the one
-// place that rule lives. Rows from before 27 Oct 2026 (skills reading · listening · writing · speaking, outcomes hint ·
+// gradeOf(row) turns a row into a review grade (again · hard · good), or null for exposure, pronunciation and help: the one
+// place that rule lives. Each memory counts only the exercises that really test it (strategy, Practice and timing, Answer rules):
+// a right one is "good", a wrong one "again"; an exercise with the answer in front of the learner for writing or speaking (HELP)
+// counts nothing, right or wrong; a hint counts nothing, the answer shown counts as not known. Rows from before 27 Oct 2026 (skills reading · listening · writing · speaking, outcomes hint ·
 // seen) read through normalize().
 // Evidence lives in IndexedDB (lexicommons-study); a copy is held in memory in time order (rows of one moment by their
 // key, so every device has them in the same order), indexed by unit.
@@ -471,17 +474,17 @@ async function commit(changes) {
 export const TESTS = {
   choose: { test: "pick", skill: "read" },
   arrange: { test: "build", skill: "read" },
-  "arrange-english": { test: "recall", skill: "say" },
+  "arrange-english": { test: "build", skill: "write" },
   place: { test: "build", skill: "read" },
   fill: { test: "pick", skill: "read" },
   meaning: { test: "pick", skill: "read" },
-  type: { test: "recall", skill: "say" },
-  write: { test: "recall", skill: "say" },
+  type: { test: "recall", skill: "write" },
+  write: { test: "recall", skill: "write" },
   "type-heard": { test: "recall", skill: "hear" },
   "listen-type": { test: "recall", skill: "hear" },
-  // The typing twins: a word typed from its English, a sentence's gap typed from its English (both saying it), a heard sentence's gap typed (hearing it).
-  "type-word": { test: "recall", skill: "say" },
-  "type-gap": { test: "recall", skill: "say" },
+  // The typing twins: a word typed from its English, a sentence's gap typed from its English (both writing it), a heard sentence's gap typed (hearing it).
+  "type-word": { test: "recall", skill: "write" },
+  "type-gap": { test: "recall", skill: "write" },
   "hear-gap": { test: "recall", skill: "hear" },
   // The speaking twins: a word said from its English (saying it), a word heard and said back (how you sound, as Repeat after).
   "say-word": { test: "recall", skill: "say" },
@@ -505,11 +508,20 @@ export const TESTS = {
   repeat: { test: "recall", skill: "sound" },
 };
 
-const OLD_SKILL = { reading: "read", listening: "hear", writing: "say", speaking: "say" };
+/**
+ * Exercises with the answer in front of the learner for producing it (strategy, Answer rules, Rafael 14 Dec 2026): they teach and practise
+ * but move no memory, right or wrong. Picking the Italian word from its English (word), building the Italian sentence from tiles
+ * (arrange, arrange-english) and placing a word in it (place).
+ */
+export const HELP = new Set(["word", "arrange", "arrange-english", "place"]);
+/** Activities that type the language from memory: their rows recorded before 14 Dec 2026 with skill say are writing (normalize). */
+const WRITES = new Set(["type", "write", "type-word", "type-gap", "arrange-english"]);
+
+const OLD_SKILL = { reading: "read", listening: "hear", writing: "write", speaking: "say" };
 
 /** A row in the current format (rows from before 27 Oct 2026 are read in it). */
 export function normalize(row) {
-  if (row.v === 2) return row;
+  if (row.v === 2) return row.skill === "say" && WRITES.has(row.activity) ? { ...row, skill: "write" } : row;
   const skill = OLD_SKILL[row.skill] ?? row.skill ?? "read";
   const test = row.test ?? "recall";
   if (row.outcome === "seen") return { ...row, v: 2, skill, outcome: "met", test, help: "none" };
@@ -519,13 +531,24 @@ export function normalize(row) {
 }
 
 /** A row's review grade: again · hard · good, or null when it isn't a review (exposure, pronunciation). */
+/** Whether a row is an answer to a question about its unit (right or wrong, whatever it counts for), not exposure or pronunciation. */
+export const asked = (row) => (row.outcome === "right" || row.outcome === "wrong") && row.skill !== "sound";
+
 export function gradeOf(input) {
   const row = normalize(input);
   if (row.outcome === "met" || row.skill === "sound") return null;
-  if (row.outcome === "wrong") return row.test === "free" && row.marked === false ? "hard" : "again";
+  // An answer your AI graded (a sentence of your own, an overall judgment): as Lexicommons had it, not yet reviewed (strategy, Answer rules).
+  if (row.test === "free" || row.test === "judged") {
+    if (row.outcome === "wrong") return row.test === "free" && row.marked === false ? "hard" : "again";
+    return row.test === "judged" || row.help === "nudge" ? "hard" : "good";
+  }
+  if (HELP.has(row.activity)) return null;
+  // A choice of fewer than 4 can be guessed too often to count (strategy: choices with at least 4 options); rows without the count, from
+  // before 14 Dec 2026, count as they always did.
+  if (row.test === "pick" && typeof row.options === "number" && row.options < 4) return null;
   if (row.help === "answer") return "again";
-  if (row.help === "nudge" || row.test === "pick" || row.test === "self" || row.test === "judged") return "hard";
-  return "good";
+  if (row.help === "nudge") return null;
+  return row.outcome === "wrong" ? "again" : "good";
 }
 
 // ---------- the index: rows by unit and by item, and each unit's replayed memory ----------
@@ -822,8 +845,9 @@ export function unitLasting(unit, lang = learning(), { well = 3 } = {}) {
   for (const row of rows) {
     if (!inScript(row, script)) continue;
     metAt ||= row.at;
+    // First asked: its first question, graded or not (help moves no memory, but the word has been asked: it isn't new).
+    if (asked(row)) firstAt ||= row.at;
     if (!gradeOf(row)) continue;
-    firstAt ||= row.at;
     lastAt = Math.max(lastAt, row.at);
   }
   const spans = Object.fromEntries(SKILLS.map((skill) => [skill, []]));
@@ -912,7 +936,7 @@ export function tierOfState(strengths, train) {
  *   due        a trained strength is due; dueAt: the soonest a trained strength is due (0: none)
  *   slipping   due, and that strength had been learned (level 2 or more)
  *   leech      a strength missed on 8 different days after it was learned
- *   reviews, right, wrong   its graded rows (right: good or hard); met: its exposure rows; firstAt, lastAt: graded
+ *   reviews, right, wrong   its graded rows (right: good or hard); met: its exposure rows; firstAt: its first question (graded or help); lastAt: graded
  */
 export function unitState(unit, { lang = learning(), now = Date.now(), until = Infinity } = {}) {
   const kind = kindOf(unit);
@@ -926,9 +950,14 @@ export function unitState(unit, { lang = learning(), now = Date.now(), until = I
   let met = 0;
   let firstAt = 0;
   let lastAt = 0;
+  let askedAny = false;
   const script = scriptOf(lang);
   for (const row of byUnit.get(unitKeyOf(lang, unit)) ?? []) {
     if (row.at >= until || !inScript(row, script)) continue;
+    if (asked(row)) {
+      askedAny = true;
+      firstAt ||= row.at;
+    }
     const grade = gradeOf(row);
     if (!grade) {
       if (row.outcome === "met") met++;
@@ -937,7 +966,6 @@ export function unitState(unit, { lang = learning(), now = Date.now(), until = I
     reviews++;
     if (grade === "again") wrong++;
     else right++;
-    firstAt ||= row.at;
     lastAt = Math.max(lastAt, row.at);
   }
   const started = SKILLS.filter((skill) => strengths[skill]);
@@ -953,7 +981,7 @@ export function unitState(unit, { lang = learning(), now = Date.now(), until = I
     trained: train,
     level: Math.max(0, ...started.map((skill) => strengths[skill].level)),
     tier: tierOfState(strengths, train),
-    isNew: reviews === 0 && !placedAt,
+    isNew: !askedAny && !placedAt,
     placedAt,
     due: dueNow.length > 0,
     dueAt: dueAts.length ? Math.min(...dueAts) : 0,
@@ -1201,7 +1229,7 @@ const ROW_FIELDS = {
   v: oneOf(1, 2),
   lang: (v) => typeof v === "string" && /^[a-z]{2,3}(?:-[A-Za-z0-9]{1,8}){0,2}$/.test(v),
   concept: (v) => typeof v === "string" && v.length > 0 && v.length <= 300,
-  skill: oneOf("read", "hear", "say", "sound", "reading", "listening", "writing", "speaking"),
+  skill: oneOf("read", "hear", "write", "say", "sound", "reading", "listening", "writing", "speaking"),
   outcome: oneOf("right", "wrong", "met", "seen", "hint"),
   test: oneOf("free", "recall", "build", "pick", "self", "judged"),
   help: oneOf("none", "nudge", "answer"),
@@ -1218,6 +1246,8 @@ const ROW_FIELDS = {
   note: text(1200),
   said: text(1200),
   slip: (v) => v === true,
+  // How many a choice was from (gradeOf: a choice of fewer than 4 counts nothing).
+  options: (v) => Number.isInteger(v) && v >= 1 && v <= 20,
   // Read in a romanization instead of the characters (study/script.js); a row with none was read in them.
   script: oneOf("pinyin", "jyutping"),
 };

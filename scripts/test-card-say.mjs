@@ -136,8 +136,10 @@ await test("in the deck's session: asked once saying is due, recorded on the car
   const T0 = new Date(2026, 9, 1, 9).getTime();
   const DAY = 86_400_000;
   const row = (at, activity, outcome = "right") => ({ concept: unit, at, outcome, activity, ...TESTS[activity], item: unit.slice(2) });
-  // Read twice, then its saying started by typing (review 2), so the next saying (reviews odd) is aloud.
-  await record([row(T0, "choose"), row(T0 + DAY, "choose"), row(T0 + 3 * DAY, "type")]);
+  // Read twice, then written (typed), then said aloud once: saying (its own memory since 14 Dec 2026) comes due, and is asked aloud.
+  await record([row(T0, "choose"), row(T0 + DAY, "choose"), row(T0 + 3 * DAY, "type"), row(T0 + 3 * DAY + 60_000, "say")]);
+  // Writing not trained here, so saying is the strength that comes due (the lowest recall due is asked first).
+  setStudySetting("memory.train.write", false);
   let now = T0 + 3 * DAY;
   let step = null;
   for (let day = 4; day < 400 && !step; day++) {
@@ -165,6 +167,7 @@ await test("in the deck's session: asked once saying is due, recorded on the car
   deck.setSpeechHearing(false);
   ok(!deck.deckSession("say-deck", now - DAY).steps.some((one) => one.game === "say"), "nobody listening, it isn't asked");
   deck.setSpeechHearing(true);
+  setStudySetting("memory.train.write", true);
 });
 
 console.log(`\n${passed} passed, ${failed} failed`);

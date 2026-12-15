@@ -602,7 +602,7 @@ await test("the load, by the real plan: placed at 8 and at 13, studying as the s
       ok(still.length <= plan.PLACED_PER_SESSION, `day ${d}: ${still.length} things still on their seeds due in one plan`);
       // Everything due of what it placed, as a practice asks what's due: those still on their seeds, and those missed since.
       const due = view.due.filter((one) => placedSeedOf(one.unit));
-      record(due.map((one) => ({ at: now, concept: one.unit, outcome: random() < 0.95 ? "right" : "wrong", activity: "word", test: "recall", skill: "read" })));
+      record(due.map((one) => ({ at: now, concept: one.unit, outcome: random() < 0.95 ? "right" : "wrong", activity: "meaning", test: "recall", skill: "read" })));
       perWeek[Math.floor((d - 1) / 7)] += due.length;
     }
     const end = placedAt + 56 * DAY;
@@ -620,7 +620,7 @@ await test("a miss on a placed word's first review: it drops from Strong, is due
   const [unit] = seedsNow()[0];
   const before = unitState(unit);
   ok(before.due && before.level === 3, `before: due ${before.due}, level ${before.level}`);
-  record([{ concept: unit, outcome: "wrong", activity: "word", test: "recall", skill: "read" }]);
+  record([{ concept: unit, outcome: "wrong", activity: "meaning", test: "recall", skill: "read" }]);
   const after = unitState(unit);
   ok(after.level < 3 && !after.isNew && after.strengths.read.lapses === 1, `after: level ${after.level}, lapses ${after.strengths.read.lapses}`);
   ok(after.dueAt <= Date.now() + 1.5 * DAY, `due again ${((after.dueAt - Date.now()) / DAY).toFixed(1)} days on`);

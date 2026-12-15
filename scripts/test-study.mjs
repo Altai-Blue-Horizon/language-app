@@ -16,7 +16,7 @@ import { ITEMS, LESSONS, PACKS as SHOWN_PACKS, PATTERNS, WORDS, packWords, sente
 import { packKnown } from "../public/js/study/pack-known.js";
 import { deletePack, savePack, setPackOn } from "../public/js/study/packs.js";
 import { useFrequency } from "../public/js/study/frequency.js";
-import { fillChoices, heardChoices, isNotFirst, lemmasOf, shortMeaning, targetOf, wordsInOrder } from "../public/js/study/new-words.js";
+import { fillChoices, heardChoices, isNotFirst, lemmaOfForm, lemmasOf, shortMeaning, targetOf, wordsInOrder } from "../public/js/study/new-words.js";
 import { typedResult, typedWord } from "../public/js/study/typed.js";
 import { typedRight } from "../public/js/study/attribute.js";
 import { sourceOf } from "../public/js/know/summary.js";
@@ -83,7 +83,7 @@ function play(step, at, right = true) {
   if (step.kind === "meet") return record([{ concept: `p:${step.concept.pattern}`, at, outcome: "met", test: "self", skill: "read", activity: "meet", item: step.item?.id }]);
   if (step.kind === "intro") return record([{ concept: step.unit, at, outcome: "met", test: "self", skill: "read", activity: "intro" }]);
   if (step.kind === "see" || step.kind === "word") return record([{ concept: step.unit, at, outcome, test: "pick", skill: "read", activity: step.kind }]);
-  if (step.kind === "type-word" || step.kind === "say-word") return record([{ concept: step.unit, at, outcome, test: "recall", skill: "say", activity: step.kind }]);
+  if (step.kind === "type-word" || step.kind === "say-word") return record([{ concept: step.unit, at, outcome, test: "recall", skill: step.kind === "type-word" ? "write" : "say", activity: step.kind }]);
   if (step.kind === "repeat-word") return record([{ concept: step.unit, at, outcome, test: "recall", skill: "sound", activity: step.kind }]);
   if (step.kind === "match") {
     return record([
@@ -542,7 +542,7 @@ await test("wrong answers of What did you hear? and Fill are what you've met or 
   const lesson1 = LESSONS[0].items.map((id) => byId.get(id).means);
   const fresh = { units: new Set(), played: new Set() };
   const first = heardChoices(byId.get(LESSONS[0].items[0]), fresh);
-  eq(first.length, 2, "two wrong answers");
+  eq(first.length, 3, "three wrong answers (a choice of 4 counts: strategy, 14 Dec 2026)");
   ok(first.every((text) => lesson1.includes(text)), `from elsewhere: ${first}`);
   const bare = ITEMS.find((item) => item.pack !== "path-nl" && !LESSONS.some((lesson) => lesson.items.includes(item.id)));
   eq(heardChoices(bare, fresh), [], "with nothing met");
@@ -559,7 +559,9 @@ await test("wrong answers of What did you hear? and Fill are what you've met or 
   const known = new Set(["ik", "drinken", "koffie", "water", "thee", "melk"]);
   const item = byId.get(LESSONS[0].items[0]);
   const options = fillChoices(item, { known: (lemma) => known.has(lemma) });
-  ok(!options || options.every((option) => [...known, "drink"].includes(option) || known.has((typeof option === "string" ? option : option.text).toLocaleLowerCase()) || item.words[item.gap.index][0] === option), `from outside: ${options}`);
+  // (A form of a word you know is one you know: mij, of ik, now that a gap offers three others.)
+  const textOf = (option) => (typeof option === "string" ? option : option.text);
+  ok(!options || options.every((option) => [...known, "drink"].includes(option) || known.has(textOf(option).toLocaleLowerCase()) || known.has(lemmaOfForm(textOf(option))) || item.words[item.gap.index][0] === option), `from outside: ${options}`);
 });
 
 await test("a lesson's plan and a practice's are quick enough on every Dutch pack", () => {
@@ -1444,7 +1446,7 @@ await test("Type the word, a session of its own: the English, the word to type a
     eq(new Set(units).size, units.length, "a word twice");
     for (const step of plan.steps) {
       ok(step.unit && step.text && step.means, `a step without its word or English: ${JSON.stringify(step)}`);
-      eq(step.skill, "say", step.text);
+      eq(step.skill, "write", step.text);
       ok(!conceptState(step.unit).isNew, `${step.text}: never taught`);
       if (step.article) ok(step.text.startsWith(`${step.article} `), `${step.text}: a noun without its article ${step.article}`);
     }
@@ -1603,7 +1605,7 @@ await test("before your first words a whole-sentence game waits (plan.js SENTENC
 await test("Type in the gap and Type what it says, each a session of its own: the sentence's gap word, one you know, in a sentence you can read; no voice, no Type what it says", () => {
   const at = sixLessonsIn();
   const out = [];
-  for (const [kind, skill] of [["type-gap", "say"], ["hear-gap", "hear"]]) {
+  for (const [kind, skill] of [["type-gap", "write"], ["hear-gap", "hear"]]) {
     const plan = planSession("game", kind, at);
     ok(plan.steps.length >= 3 && plan.steps.every((step) => step.kind === kind), `${kind}: ${kindsOf(plan)}`);
     eq(plan.title, GAMES[kind].name);
@@ -1638,8 +1640,8 @@ await test("the typing games in Practice: Type the word among the word questions
   ok(typing.steps.every((step) => ["type-word", "type-gap", "hear-gap"].includes(step.kind)), `only typing on: ${kindsOf(typing)}`);
   const quick = planSession("quick", undefined, at);
   ok(quick.steps.every((step) => ["type-word", "type-gap", "hear-gap", "card", "meet"].includes(step.kind)), `a quick session with only typing on: ${kindsOf(quick)}`);
-  eq(TESTS["type-word"], { test: "recall", skill: "say" }, "Type the word");
-  eq(TESTS["type-gap"], { test: "recall", skill: "say" }, "Type in the gap");
+  eq(TESTS["type-word"], { test: "recall", skill: "write" }, "Type the word");
+  eq(TESTS["type-gap"], { test: "recall", skill: "write" }, "Type in the gap");
   eq(TESTS["hear-gap"], { test: "recall", skill: "hear" }, "Type what it says");
   eq(sourceOf("hear-gap"), "listening");
   eq(sourceOf("type-gap"), "games");

@@ -249,7 +249,7 @@ await test("a game that can't be played for now: another the card has, never Mat
   const step = { kind: "deck", game: "listen", skill: "hear", entry };
   eq(deckInstead(step, new Set(["listen"])).game, "card");
   eq(deckInstead(step, new Set(["listen", "card"])).game, "type");
-  eq(deckInstead(step, new Set(["listen", "card"])).skill, "say");
+  eq(deckInstead(step, new Set(["listen", "card"])).skill, "write"); // typing is writing (four memories, 14 Dec 2026)
   eq(deckInstead(step, new Set(["listen", "card", "type"])), null);
 });
 

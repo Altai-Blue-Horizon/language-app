@@ -15,6 +15,7 @@
 
 import { addDays, dayKey } from "../know/streak.js";
 import { kindOf, nextMemory, recallAt, strengthAt } from "./scheduler.js";
+import { HELP } from "./progress.js";
 
 const DAY = 86_400_000;
 
@@ -23,7 +24,7 @@ const DAY = 86_400_000;
  * it studies on a weekday and at a weekend, its run up to yesterday and its breaks ({ ago, days, paused }).
  */
 export const SAMPLE_PRESETS = [
-  { id: "weeks", name: "3 weeks in", about: "About 150 words", days: 21, introduce: 120, weekday: 0.9, weekend: 0.7, run: 6, breaks: [] },
+  { id: "weeks", name: "3 weeks in", about: "About 150 words", days: 21, introduce: 98, weekday: 0.9, weekend: 0.7, run: 6, breaks: [] },
   { id: "months", name: "4 months in", about: "About 900 words", days: 122, introduce: 825, weekday: 0.88, weekend: 0.66, run: 23, breaks: [{ ago: 61, days: 8, paused: false }] },
   { id: "year", name: "A year in", about: "About 2,500 words, and ideas met", days: 365, introduce: 2370, weekday: 0.86, weekend: 0.64, run: 41, breaks: [{ ago: 214, days: 9, paused: true }, { ago: 97, days: 5, paused: false }] },
 ];
@@ -91,7 +92,7 @@ const GAMES = {
   "listen-meaning": { test: "pick", skill: "hear", ease: -0.02, grades: "sentence" },
   "listen-order": { test: "build", skill: "hear", ease: -0.05, grades: "sentence" },
   "type-heard": { test: "recall", skill: "hear", ease: -0.08, grades: "both" },
-  type: { test: "recall", skill: "say", ease: -0.07, grades: "both" },
+  type: { test: "recall", skill: "write", ease: -0.07, grades: "both" },
   say: { test: "recall", skill: "say", ease: -0.06, grades: "both", how: "spoken" },
 };
 // Which game a sentence is played in: mostly read, some by ear, some said or typed.
@@ -155,9 +156,14 @@ export function sampleLearner(presetId, course, { now = Date.now() } = {}) {
     if (!m) memory.set(unit, (m = { k: rng.between(-0.08, 0.06), memories: {}, cards: {}, due: {}, asked: {}, graded: 0 }));
     return m;
   };
-  // A grade as progress.js gradeOf gives it.
-  const gradeOf = (outcome, test, help, marked) =>
-    outcome === "wrong" ? (test === "free" && marked === false ? "hard" : "again") : help === "answer" ? "again" : help === "nudge" || ["pick", "self", "judged"].includes(test) ? "hard" : "good";
+  // A grade as progress.js gradeOf gives it (each memory counts only what tests it, 14 Dec 2026): help counts nothing, nor does a hint.
+  const gradeOf = (outcome, test, help, marked, activity) => {
+    if (test === "free" || test === "judged") return outcome === "wrong" ? (test === "free" && marked === false ? "hard" : "again") : test === "judged" || help === "nudge" ? "hard" : "good";
+    if (HELP.has(activity)) return null;
+    if (help === "answer") return "again";
+    if (help === "nudge") return null;
+    return outcome === "wrong" ? "again" : "good";
+  };
   const review = (unit, skill, at, grade) => {
     const m = stateOf(unit);
     const kind = kindOf(unit);
@@ -169,19 +175,21 @@ export function sampleLearner(presetId, course, { now = Date.now() } = {}) {
    * An answer on `unit` at `at` in a game ({ test, skill, ease, how }): right about as often as its card predicts recall now (a first test,
    * just after meeting it, mostly right), then its card moves as the scheduler's would, with what an answer carries to the other strengths.
    */
-  const answer = (unit, at, { test, skill, ease = 0, how, help = "none" }, marked) => {
+  const answer = (unit, at, { test, skill, ease = 0, how, help = "none" }, marked, activity = null) => {
     const m = stateOf(unit);
     const card = m.cards[skill];
     const recall = card ? recallAt(kindOf(unit), card, at) : 0.86;
     const outcome = rng.next() < Math.min(0.985, Math.max(0.05, recall + ease + m.k)) ? "right" : "wrong";
-    const grade = gradeOf(outcome, test, help, marked);
+    const grade = gradeOf(outcome, test, help, marked, activity);
+    // Help (tiles, picking the word from its English): practised, no memory moves.
+    if (!grade) return outcome;
     review(unit, skill, at, grade);
-    // Saying it right counts for reading it, and spoken, for hearing it; reading it wrong is a miss for saying it (scheduler.js replay).
-    if (skill === "say" && grade !== "again") {
+    // Writing or saying it right counts for reading it, and spoken, for hearing it; reading it wrong is a miss for producing it (scheduler.js replay).
+    if ((skill === "write" || skill === "say") && grade !== "again") {
       review(unit, "read", at, grade);
-      if (how === "spoken") review(unit, "hear", at, grade);
+      if (skill === "say" && how === "spoken") review(unit, "hear", at, grade);
     }
-    if (skill === "read" && grade === "again" && m.cards.say) review(unit, "say", at, "again");
+    if (skill === "read" && grade === "again") for (const other of ["write", "say"]) if (m.cards[other]) review(unit, other, at, "again");
     m.graded++;
     m.asked[skill] = at;
     return outcome;
@@ -208,10 +216,10 @@ export function sampleLearner(presetId, course, { now = Date.now() } = {}) {
     const out = [];
     const base = { test: g.test, skill: g.skill, activity: activity ?? game, item: item.id, ...(g.how ? { how: g.how } : {}) };
     const wordGraded = (g.grades === "word" || g.grades === "both") && focus?.startsWith("w:") ? focus : g.grades === "both" && item.target ? `w:${item.target}` : null;
-    if (g.grades !== "word") for (const unit of item.units) out.push({ ...base, concept: unit, outcome: answer(unit, at, g) });
+    if (g.grades !== "word") for (const unit of item.units) out.push({ ...base, concept: unit, outcome: answer(unit, at, g, undefined, base.activity) });
     else for (const unit of item.units) out.push({ ...base, concept: unit, outcome: "met" });
     for (const unit of item.words) {
-      if (unit === wordGraded) out.push({ ...base, concept: unit, outcome: answer(unit, at, g) });
+      if (unit === wordGraded) out.push({ ...base, concept: unit, outcome: answer(unit, at, g, undefined, base.activity) });
       // The sentence's other words met. (Not a word it has known for weeks: that row moves nothing, and leaving it out keeps a year's
       // learner to a size a phone writes in seconds.)
       else if (!(memory.get(unit)?.cards.read?.stability >= SOLID)) out.push({ ...base, concept: unit, outcome: "met" });
@@ -225,12 +233,12 @@ export function sampleLearner(presetId, course, { now = Date.now() } = {}) {
   /** A round of Match: five words and their meanings. */
   function playMatch(units) {
     const at = tick(20, 45);
-    rows(at, units.map((unit) => ({ concept: unit, outcome: answer(unit, at, PICKED), test: "pick", skill: "read", activity: "match" })));
+    rows(at, units.map((unit) => ({ concept: unit, outcome: answer(unit, at, PICKED, undefined, "match"), test: "pick", skill: "read", activity: "match" })));
   }
   /** A word picked by its picture or meaning, alone. */
   function playWord(unit, activity = rng.next() < 0.5 ? "see" : "word") {
     const at = tick(5, 14);
-    rows(at, [{ concept: unit, outcome: answer(unit, at, PICKED), test: "pick", skill: "read", activity }]);
+    rows(at, [{ concept: unit, outcome: answer(unit, at, PICKED, undefined, activity), test: "pick", skill: "read", activity }]);
   }
   /** Meeting something new: Meet's card (exposure, not a test). */
   function meet(unit, item = null) {
@@ -292,7 +300,8 @@ export function sampleLearner(presetId, course, { now = Date.now() } = {}) {
   const gameFor = (unit, skill) => {
     const word = unit.startsWith("w:");
     if (skill === "hear") return word ? "type-heard" : rng.weighted([["listen-meaning", 4], ["listen-order", 4], ["type-heard", 1]]);
-    if (skill === "say") return rng.weighted([["say", 5], ["type", 4]]);
+    if (skill === "say") return "say";
+    if (skill === "write") return "type";
     // A word: mostly put into English and back, else filled in or picked by its meaning.
     return word ? rng.weighted([["translate", 5], ["fill", 3], ["meaning", 2]]) : rng.weighted(SENTENCE_GAMES.filter(([game]) => GAMES[game].skill === "read"));
   };

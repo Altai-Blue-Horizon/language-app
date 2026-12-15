@@ -18,7 +18,10 @@
 
 import { computeDecayFactor, createEmptyCard, fsrs, Rating } from "../../vendor/ts-fsrs/index.mjs";
 
-export const SKILLS = ["read", "hear", "say"];
+/** The memories each unit has (strategy, Rafael 14 Dec 2026): reading, hearing (listening), writing and saying (speaking). */
+export const SKILLS = ["read", "hear", "write", "say"];
+/** Which rule turns answers into grades (progress.js gradeOf): kept things worked out by another are worked out again. */
+export const CREDIT = "each memory counts what tests it, 14 Dec 2026";
 export const KINDS = { w: "word", p: "pattern", c: "phrase", k: "card" };
 /** A strength is known when its predicted recall is at least this and it would last a day (stability ≥ 1 day). */
 export const KNOWN_AT = 0.8;
@@ -60,7 +63,7 @@ export function setWeights(kind, w) {
  * out by. Changing either changes it, so what was kept is worked out again.
  */
 export const modelStamp = () =>
-  `${KNOWN_AT} ${LEVEL_DAYS.join(",")} tiers ${TIER_DAYS.join(",")}/${IDEA_TIER_CAP} ${JSON.stringify(weights)} pooled ${POOLED_KINDS.join(",")} ${POOL_GOOD} ${POOL_HARD} ${SLIP_MISSES}/${SLIP_RUN} firm ${IDEA_FIRM.answers}/${IDEA_FIRM.days}`;
+  `${SKILLS.join(",")} ${CREDIT} ${KNOWN_AT} ${LEVEL_DAYS.join(",")} tiers ${TIER_DAYS.join(",")}/${IDEA_TIER_CAP} ${JSON.stringify(weights)} pooled ${POOLED_KINDS.join(",")} ${POOL_GOOD} ${POOL_HARD} ${SLIP_MISSES}/${SLIP_RUN} firm ${IDEA_FIRM.answers}/${IDEA_FIRM.days}`;
 
 // ---------- ideas: scheduled on their rate ----------
 // An idea (a pattern, kind p) is in most sentences, so it's answered many times between the days it's due. FSRS models a review when a unit
@@ -220,7 +223,7 @@ export function seededMemory(kind, at, stability, memory = null) {
 export const seedTakes = (memory, stability) => !memory || (memory.lastGrade !== "again" && memory.card.stability < stability);
 
 /**
- * One unit's memory, replayed from its reviews: [{ at, skill, grade, spoken, day? }] in any order (day: the row's own day, dayNumber) (skill read · hear · say,
+ * One unit's memory, replayed from its reviews: [{ at, skill, grade, spoken, day? }] in any order (day: the row's own day, dayNumber) (skill read · hear · write · say,
  * grade again · hard · good; or "placed" with its stability: a placement's seed, applied where seedTakes says, never counted as a
  * review). Returns { kind, strengths, reviews }: strengths has a memory for each strength that has
  * been tested, { card, firstAt, firstDay, lastAt, lastGrade, recalled, lapseDays, reviews, days, lastDay, pool } (days: how
@@ -249,12 +252,13 @@ export function replay(unit, reviews, { after = null } = {}) {
       if (!direct[skill] || WORST[grade] < WORST[direct[skill]]) direct[skill] = grade;
       if (skill === "say" && sorted[i].spoken) spoken = true;
     }
+    // Producing it right counts for reading it, and spoken, for hearing it; a reading miss counts against producing it (Lexicommons' rule,
+    // kept with the four memories: writing and saying each carry as saying did).
     const carried = {};
-    if (direct.say && direct.say !== "again") {
-      if (!direct.read) carried.read = direct.say;
-      if (spoken && !direct.hear) carried.hear = direct.say;
-    }
-    if (direct.read === "again" && !direct.say && strengths.say) carried.say = "again";
+    const produced = [direct.write, direct.say].find((grade) => grade && grade !== "again");
+    if (produced && !direct.read) carried.read = produced;
+    if (direct.say && direct.say !== "again" && spoken && !direct.hear) carried.hear = direct.say;
+    if (direct.read === "again") for (const skill of ["write", "say"]) if (!direct[skill] && strengths[skill]) carried[skill] = "again";
     for (const [skill, grade, isCarried] of [...Object.entries(direct).map(([s, g]) => [s, g, false]), ...Object.entries(carried).map(([s, g]) => [s, g, true])]) {
       const memory = strengths[skill];
       const p = memory ? recallAt(kind, memory.card, at) : null;

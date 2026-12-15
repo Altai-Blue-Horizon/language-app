@@ -583,7 +583,8 @@ function gamesMenu(page) {
 const STRENGTHS = [
   ["read", "Reading", "Understand it written"],
   ["hear", "Hearing", "Understand it spoken"],
-  ["say", "Saying", "Say or type it yourself"],
+  ["write", "Writing", "Type it yourself"],
+  ["say", "Speaking", "Say it yourself"],
 ];
 const TARGETS = [
   [0.85, "85%"],
@@ -609,7 +610,7 @@ function memorySettings(page, back) {
         const now = getStudySettings().memory.train;
         if (!checked && !STRENGTHS.some(([other]) => other !== id && now[other])) {
           input.checked = true;
-          msg.say("Train at least one of the three.", "wrong");
+          msg.say("Train at least one of them.", "wrong");
           return;
         }
         setStudySetting(`memory.train.${id}`, checked);
@@ -629,10 +630,10 @@ function memorySettings(page, back) {
       }),
       wordsRow(
         "How this works",
-        "Reading is understanding it written; hearing, understanding it spoken; saying, saying or typing it yourself.",
+        "Reading is understanding it written; hearing, understanding it spoken; writing, typing it yourself; speaking, saying it yourself.",
         "For everything you study, the app predicts how likely you are to recall it now, and brings it back before that drops below your target.",
         "Higher means more reviews and fresher memories; lower, fewer reviews. 90% is the usual.",
-        "Something you don't train never comes up as due. What you do in it still counts: saying something right shows you can read it too.",
+        "Something you don't train never comes up as due and doesn't hold back a word's tier. Each counts only what really tests it: typing it from memory counts for writing, choosing it from tiles counts for nothing.",
       ),
     ]),
     msg,

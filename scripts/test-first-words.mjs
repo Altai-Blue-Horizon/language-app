@@ -220,7 +220,8 @@ await test("What does it mean?'s choices: its meaning, others of its kind, none 
 
 await test("a due word comes back in a sentence you haven't had; with none, one you have", () => {
   const met = ITEMS.find((it) => it.id === "words-nl-01/ik");
-  record([{ concept: "w:thuis", at: T0, outcome: "right", test: "pick", skill: "read", activity: "meaning", item: met.id }]);
+  // (A pick counts as fully as a recall since 14 Dec 2026: thuis, answered first, is the most urgent.)
+  record([{ concept: "w:thuis", at: T0 - 20 * 86_400_000, outcome: "right", test: "pick", skill: "read", activity: "meaning", item: met.id }]);
   record(wordsInOrder().slice(0, 300).filter((word) => word !== "thuis").map((word) => ({ concept: `w:${word}`, at: T0, outcome: "right", test: "recall", skill: "read", activity: "meaning", item: "t" })));
   const plan = planSession("reviews", undefined, T0 + 30 * DAY);
   const step = plan.steps.find((s) => s.target === "thuis");

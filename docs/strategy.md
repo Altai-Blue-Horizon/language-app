@@ -175,6 +175,8 @@ Timing is adaptive (FSRS), shown as tiers. Every item has four memories (Rafael,
   - Exercises with the answer in front of the learner for writing or speaking (tiles from English, choosing the Italian word) teach and practise but move no memory; a mistake in them is shown and corrected, not recorded as a lapse.
   - Hint used or the full answer shown: not from memory, so the memory isn't credited; shown the full answer counts as not known.
   - Wrong: FSRS lowers the stability; the tier follows.
+  - Producing it right (writing or speaking) counts for reading it too, and spoken, for hearing it; a reading miss counts against writing and speaking (Lexicommons' carry-over, kept: producing a word shows you recognise it).
+  - A choice records how many options it had; one of fewer than 4 counts nothing. A word stops being new once a question has asked it, help included, so a lesson moves on even when its first questions are help.
   - (Replaces recognition counting for writing and speaking, and "hard" for help, both from Lexicommons.)
 - **The tier system is explained to learners** with one short card at their first Practice ("Your words collect metals and gems: the longer you'd remember a word, the rarer it gets, Bronze today, Diamond after a year"), and tapping any badge anywhere opens the ladder of all 8 with their time spans (Rafael, 10 Dec 2026). No tour.
 - **Patterns and irregular paradigms** are judged by pooled answers between reviews (85% right = good, 70% = hard, below = again); a run of misses (6 of the last 10) counts as a miss at once.

@@ -107,7 +107,7 @@ function gathered(item, known) {
 const bareGap = (item) => ({ ...item, gap: { ...item.gap, options: [] } });
 const sample = gapped.filter((_, i) => i % Math.max(1, Math.floor(gapped.length / 200)) === 0).slice(0, 200).map(bareGap);
 
-await test("a gap's wrong choices from the words you know: two, each a form of a known word, never the answer's word or a heavy one, the same each time, and far quicker than gathering every form (the control)", () => {
+await test("a gap's wrong choices from the words you know: three (a choice of 4, 14 Dec 2026), each a form of a known word, never the answer's word or a heavy one, the same each time, and far quicker than gathering every form (the control)", () => {
   const knownSet = new Set(Object.keys(WORDS));
   const known = (lemma) => knownSet.has(lemma);
   const [walked, outs] = cpu(() => sample.map((item) => fillChoices(item, { known })));
@@ -116,7 +116,7 @@ await test("a gap's wrong choices from the words you know: two, each a form of a
   const old = gather / 20;
   outs.forEach((out, i) => {
     const item = sample[i];
-    ok(out && out.length === 3, `${item.id}: ${JSON.stringify(out)}`);
+    ok(out && out.length === 4, `${item.id}: ${JSON.stringify(out)}`);
     const right = item.words[item.gap.index];
     ok(text(out[0]) === right[0], `${item.id}: the right one first, got ${text(out[0])}`);
     for (const option of out.slice(1)) {

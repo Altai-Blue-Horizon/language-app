@@ -22,6 +22,7 @@ const DAY = 86_400_000;
 const SKILL = {
   read: { label: "Reading it", icon: "book", short: "Read" },
   hear: { label: "Hearing it", icon: "ear", short: "Hear" },
+  write: { label: "Writing it", icon: "pencil", short: "Write" },
   say: { label: "Saying it", icon: "mic", short: "Say" },
 };
 // How well, in the words the Knowledge page uses (its levels 1 to 4).
