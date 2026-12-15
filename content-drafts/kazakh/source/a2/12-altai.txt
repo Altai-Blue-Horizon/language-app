@@ -93,7 +93,7 @@ s Мұздықтың суы өте суық. | Glacier water is very cold.
 s Біз мұздыққа дейін жүрдік. | We walked as far as the glacier.
 s Сарқыраманың дауысы алыстан естіледі. | The waterfall can be heard from far away.
 s Сарқырама биік екен! | How high the waterfall is!
-s Орманнан жидек тердік. | We picked berries in the forest.
+s Орманнан жидек тердік. | We picked berries in the forest. | l=from forest/berry/we picked
 s Қарда із қалды. | Tracks were left in the snow.
 == kutpegen-oqigha | Күтпеген оқиға | travel | -
 c kk-a2.when | The story in order: алдымен… сосын… Біз ұйықтап жатқанда, while we were sleeping. The past in -ып жатты sets the scene: қар жауып жатты.
@@ -154,7 +154,7 @@ s Ұмытылмас күндер болды. | Those were unforgettable days.
 s Мен досыммен мақтанамын. | I’m proud of my friend.
 s Көп мақтанба! | Don’t boast so much!
 s Күн сайын күнделік жаздым. | I wrote in my diary every day.
-s Күнделігімді ешкім оқымасын. | Nobody is to read my diary.
+s Күнделігімді ешкім оқымасын.{оқу} | Nobody is to read my diary.
 s Сәл шыда, жақын қалды. | Hold on a little, we’re nearly there.
 s Суыққа шыдай аласың ба? | Can you stand the cold?
 story tundegi-qonaq | Түндегі қонақ

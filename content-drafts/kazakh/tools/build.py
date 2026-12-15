@@ -163,7 +163,7 @@ def parse(text, at, known=None, extra=(), usable=None):
                     return (len(os.path.commonprefix([st, low[i]])), "v" not in cands[l])
                 # a finite verb at the end of a clause; a particle before its look-alike verb
                 verbs = [l for l in hit if set(cands[l]) & {"aor", "ifi", "imp", "opt", "past"} and set(cands[l]) & {"v", "vaux"}] if re.search(r"[.,!?…»]$", t) or i == len(toks) - 1 or low[i + 1:i + 2] and low[i + 1] in ("ма", "ме", "ба", "бе", "па", "пе") else []
-                places = [l for l in hit if "loc" in cands[l] and "n" in cands[l]]
+                places = [l for l in hit if any(ll == l and {"loc", "n"} <= set(gg) for ll, gg in rs)]
                 after_ = [l for l in hit if l.endswith(("у", "ю")) and low[i].endswith(("ннан", "ннен")) and low[i + 1:i + 2] and low[i + 1] in ("кейін", "соң", "бұрын")]
                 lemma = next(x for x in hit if x in NUM) if low[i].endswith(("нші", "ншы")) and any(x in NUM for x in hit) or i and low[i - 1] in ("сағат",) and any(x in NUM for x in hit) else "қалу" if {"қалу", "қалау"} <= set(hit) and words and "gna_perf" in words[-1][2] else "ол" if "ол" in hit else "да" if "да" in hit else max(after_ or places or verbs or hit, key=keeps); picked.append(f"{at} {t} → {lemma} (not {', '.join(x for x in hit if x != lemma)})")
             elif len(hit) > 1: lemma = hit[0]; errors.append(f"{at} \"{t}\" could be {hit}: name one with {{}}")
@@ -178,6 +178,7 @@ def parse(text, at, known=None, extra=(), usable=None):
         options_ = [g for l, g in rs if l == lemma] if lemma else [g for _, g in rs]
         nxt = low[i + 1] if i + 1 < len(low) else ""; prev = words[-1][2] if words else []
         def want(*need): return next((g for g in options_ if all(x in g for x in need)), None)
+        if LEVEL != "a1" and low[i].endswith(("сын", "сін")) and (i == len(toks) - 1 or nxt == "деп"): tags = want("opt", "p3") or tags
         if "сіз" in low and low[i].endswith(("сіз", "сыз")) and low[i] != "сіз": tags = want("cop", "p2") or tags
         if nxt.startswith(("жатыр", "отыр", "тұр", "жүр")): tags = want("gna_perf") or tags
         if nxt in ("ма", "ме", "ба", "бе") or re.match(r"ал(а|м)", nxt): tags = want("gna_impf") or want("prc_impf") or tags
@@ -263,7 +264,7 @@ PATTERNS = json.load(open(f"{HERE}/levels.json", encoding="utf8")).get(LEVEL, {}
 
 # ---------- the literal line
 PP = dict(write="written", make="made", give="given", see="seen", take="taken", know="known", do="done", speak="spoken", eat="eaten", drink="drunk", sing="sung", forget="forgotten", forgive="forgiven", show="shown", choose="chosen", grow="grown", draw="drawn", steal="stolen", drive="driven", **{"break": "broken"})
-PAST = dict(bear="bore", drive="drove", hug="hugged", stop="stopped", chop="chopped", plan="planned", beg="begged", sew="sewed", forgive="forgave", steal="stole", freeze="froze", shine="shone", light="lit", learn="learned", grow="grew", keep="kept", become="became", hold="held", cut="cut", choose="chose", lose="lost", win="won", bring="brought", catch="caught", cost="cost", fall="fell", **{"break": "broke"}, hurt="hurt", hide="hid", build="built", show="showed", fight="fought", lead="led", let="let", sweep="swept", understand="understood", draw="drew", fly="flew", wake="woke", hang="hung", shake="shook", spend="spent", throw="threw", mean="meant", go="went", come="came", eat="ate", drink="drank", see="saw", buy="bought", read="read", write="wrote", speak="spoke", sleep="slept", give="gave", take="took", sit="sat", stand="stood", do="did", make="made", say="said", know="knew", get="got", swim="swam", sing="sang", leave="left", meet="met", find="found", hear="heard", run="ran", wear="wore", forget="forgot", be="was", teach="taught", feel="felt", send="sent", think="thought", pay="paid", sell="sold", tell="told", ride="rode", begin="began", put="put", live="lived", play="played", study="studied", lie="lay")
+PAST = dict(strike="struck", blow="blew", bear="bore", drive="drove", hug="hugged", stop="stopped", chop="chopped", plan="planned", beg="begged", sew="sewed", forgive="forgave", steal="stole", freeze="froze", shine="shone", light="lit", learn="learned", grow="grew", keep="kept", become="became", hold="held", cut="cut", choose="chose", lose="lost", win="won", bring="brought", catch="caught", cost="cost", fall="fell", **{"break": "broke"}, hurt="hurt", hide="hid", build="built", show="showed", fight="fought", lead="led", let="let", sweep="swept", understand="understood", draw="drew", fly="flew", wake="woke", hang="hung", shake="shook", spend="spent", throw="threw", mean="meant", go="went", come="came", eat="ate", drink="drank", see="saw", buy="bought", read="read", write="wrote", speak="spoke", sleep="slept", give="gave", take="took", sit="sat", stand="stood", do="did", make="made", say="said", know="knew", get="got", swim="swam", sing="sang", leave="left", meet="met", find="found", hear="heard", run="ran", wear="wore", forget="forgot", be="was", teach="taught", feel="felt", send="sent", think="thought", pay="paid", sell="sold", tell="told", ride="rode", begin="began", put="put", live="lived", play="played", study="studied", lie="lay")
 S3 = lambda v: "has" if v == "have" else "is" if v == "be" else v + "es" if re.search(r"(s|sh|ch|x|o)$", v) else v[:-1] + "ies" if re.search(r"[^aeiou]y$", v) else v + "s"
 ING = dict(forget="forgetting", cut="cutting", chop="chopping", stop="stopping", plan="planning", hug="hugging", beg="begging", tie="tying", die="dying", win="winning", begin="beginning", sit="sitting", run="running", swim="swimming", put="putting", get="getting", lie="lying", be="being")
 def ing(v): return ING.get(v) or (v[:-1] + "ing" if v.endswith("e") and not v.endswith("ee") else v + "ing")
@@ -283,13 +284,15 @@ def literal(word, lemma, g, first=False, after="", plural=False):
         rest = bare(word)[len(allchunks[chunk]["text"].split()[-1]):]
         pre = next((p for r, p in ((r"^[нд][ыі]ң|^т[ыі]ң", "of "), (r"^[нд]?[дт]?[ае]н$", "from "), (r"^[дт][ае]", "in "), (r"^[ғгқк][ае]", "to ")) if re.match(r, rest)), "")
         return pre + allchunks[chunk]["en"].split(";")[0]
+    if lemma == "жоқ" and LEVEL != "a1" and after == "past": return "not"
+    if LEVEL != "a1" and lemma == "наурыз" and (word[0] == "Н"): return next((p for c, p in (("dat", "to "), ("gen", "of "), ("abl", "from "), ("loc", "at ")) if c in g), "") + "Nauryz"
     if lemma == "жоқ" and not word.endswith(",") and not first: return "there isn’t"
     if lemma == "сатып": return "buying"
     if LEVEL != "a1":
         if bare(word) == "солға": return "to the left"
         if lemma == "сол": return "that"
         if bare(word) == "неге": return "why"
-        if lemma == "бәрі": return next((p for c, p in (("dat", "to "), ("gen", "of "), ("abl", "from ")) if c in g), "") + "all"
+        if lemma == "бәрі": return next((p for c, p in (("dat", "to "), ("gen", "of "), ("abl", "from ")) if c in g), "") + ("all of us" if bare(word).startswith("бәріміз") else "all")
         if lemma == "біреу" and "px3sp" in g: return "one of them"
     if not lemma:
         name = next((n for n in ENGLISH if bare(word).startswith(n)), None)
@@ -320,7 +323,7 @@ def literal(word, lemma, g, first=False, after="", plural=False):
         if bare(word) in ("тұр", "жатыр", "отыр", "жүр") and not word.endswith("!"): return {"тұр": "stand", "жатыр": "lie", "отыр": "sit", "жүр": "go about"}[bare(word)] if plural else {"тұр": "stands", "жатыр": "lies", "отыр": "sits", "жүр": "goes about"}[bare(word)]
         if bare(word) == "тұр": return "get up"
         if ({"cop", "p2"} <= g or "post" in g) and bare(word).endswith(("сыз", "сіз")) and not word.endswith(("?", ".", "!")) and re.sub(r"(сыз|сіз)$", "", bare(word)) == lemma: return "without " + b
-        if lemma == "тұру" and per is None and not g & {"ger", "imp"}: b = "to stand"
+        if lemma == "тұру" and per is None and not g & {"ger"}: b = "to stand"
         if bare(word).endswith(("дікі", "тікі", "нікі")): return {"кім": "whose"}.get(lemma, b + "’s")
     if b.startswith("to ") and ("v" in g or "vaux" in g):
         v, _, tail = b[3:].partition(" "); tail = " " + tail if tail else ""
@@ -336,7 +339,8 @@ def literal(word, lemma, g, first=False, after="", plural=False):
             am = {"I": "I am", "we": "we are", "you": "you are"}.get(subj, "are" if plural else "is")
             return f"{am}{' not' if neg else ''}{tail}"
         if "aor" in g: return f"{subj} {'don’t ' if neg else ''}{v}{tail}" if subj else (f"{'don’t' if plural else 'doesn’t'} {v}{tail}" if neg else (v if plural else S3(v)) + tail)
-        if "ifi" in g: x = f"didn’t {v}{tail}" if neg else ("were" if v == "be" and subj in ("we", "you") else past(v)) + tail; return f"{subj} {x}" if subj else x
+        if "fut" in g and LEVEL != "a1": return f"{subj + ' ' if subj else ''}will probably {'not ' if neg else ''}{v}{tail}"
+        if "ifi" in g: x = f"didn’t {v}{tail}" if neg else ("were" if v == "be" and (subj in ("we", "you") or plural and LEVEL != "a1") else past(v)) + tail; return f"{subj} {x}" if subj else x
         if "imp" in g: return ("don’t " if neg else "") + v + tail
         if "opt" in g and "p1" in g: return f"let {'us' if subj == 'we' else 'me'} {'not ' if neg else ''}{v}{tail}"
         if "prc_vol" in g: return f"{'my' if 'p1' in g or 'px1sg' in g else 'your' if 'p2' in g or 'px2sg' in g else 'his/her'} wish to {v}{tail}"
@@ -348,7 +352,7 @@ def literal(word, lemma, g, first=False, after="", plural=False):
         if "fut_plan" in g: return f"{subj or 'he/she'} intend{'' if subj else 's'} to {v}{tail}"
         if "ger_past" in g and "loc" in g: return f"when {ing(v)}{tail}"
         if "ger_past" in g and "abl" in g: return f"from having {past(v)}{tail}"
-        if "opt" in g: return f"let {'them' if 'pl' in g else 'him/her'} {v}{tail}"
+        if "opt" in g: return f"let {'him/her' if LEVEL == 'a1' else 'it'} {'not ' if neg else ''}{v}{tail}"
         if "past" in g: x = f"hasn’t {v}{tail}" if neg else f"{past(v)}{tail}"; return f"{subj} {x}" if subj else x
         if g & {"pih", "gpr_impf"}: return f"{'not ' if neg else ''}{ing(v)}{tail}" if not subj and not word.endswith((".", "?", "!", ",")) else f"{subj + ' ' if subj else ''}used {'not ' if neg else ''}to {v}{tail}"
         if "gpr_past" in g or "ger_past" in g: b = f"{past(v)}{tail}"
@@ -356,7 +360,7 @@ def literal(word, lemma, g, first=False, after="", plural=False):
     if "comp" in g: b = ("rather " + b) if re.search(r"[лдт][ае]у$", bare(word)) else dict(good="better", bad="worse", many="more", little="less").get(b) or (b + "er" if b in ("cheap", "warm", "small", "fast", "slow", "cold", "long", "short", "new", "old", "strong", "quiet", "near", "clean", "high", "low", "light") else dict(big="bigger", hot="hotter", easy="easier", heavy="heavier", tasty="tastier", late="later", early="earlier").get(b) or "more " + b)
     if "sim" in g and lemma != bare(word): return "like " + b
     own = next((o for t, o in (("px1sg", "my"), ("px2sg", "your"), ("px1pl", "our"), ("px2pl", "your"), ("px3sp", "its")) if t in g), None)
-    if "pl" in g and not g & {"cop", "prn"} and not b.endswith("s") and not b.startswith("the ") and not b.endswith(" people"): b = {"child": "children", "person": "people", "man": "men", "woman": "women", "leaf": "leaves", "wolf": "wolves", "fisherman": "fishermen", "tooth": "teeth", "foot": "feet"}.get(b, b[:-1] + "ies" if re.search(r"[^aeiou]y$", b) else b + "es" if re.search(r"(sh|ch|x)$", b) else b + "s")
+    if "pl" in g and not g & {"cop", "prn"} and not b.endswith("s") and not b.startswith("the ") and not b.endswith(" people"): b = {"child": "children", "person": "people", "man": "men", "woman": "women", "leaf": "leaves", "wolf": "wolves", "fisherman": "fishermen", "young man": "young men", "tooth": "teeth", "foot": "feet"}.get(b, b[:-1] + "ies" if re.search(r"[^aeiou]y$", b) else b + "es" if re.search(r"(sh|ch|x)$", b) else b + "s")
     if own: b = f"{own} {b}"
     for t, pre in (("loc", "at "), ("dat", "to "), ("abl", "from "), ("ins", "with "), ("gen", "of "), ("acc", "")):
         if t in g: b = b if t == "dat" and b.startswith("to ") else pre + b; break

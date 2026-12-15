@@ -48,3 +48,11 @@ So read with these questions only:
 
 The English always stands beside the sentence in the gap game, so a choice that makes a sentence with another meaning is a should-fix, not a must-fix.
 Must-fix means: a learner would be taught something false, or be marked wrong for something right. Keep the report short.
+
+## A2, first round
+
+Level A2 (`source/a2/*.txt`, `python3 show.py a2 <unit id>`): 12 units, 60 lessons. The same questions as above, for A2: `plan.md` has the can-dos. The learner knows all of A1
+(`packs/kk-a1.json`) and the A2 units before. The wrong versions and gap choices not written in the source (`w=`, `g=`) are made by the build: mostly misspellings, which is allowed.
+The English always stands beside the sentence in every game, so a choice that makes a sentence with another meaning is no must-fix.
+Must-fix means: wrong or clearly unnatural Kazakh, a learner taught something false, or marked wrong for something right (tasks included: run them through `partsSaid`).
+Give each fix as the exact new source line or part, so it can be pasted: `05:34 → s … | …`.

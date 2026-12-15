@@ -77,13 +77,13 @@ w адал | honest, loyal | honest, loyal
 w орындалу | to come true | to be carried out; of a dream, to come true
 w әрдайым | always | always, at all times
 w ақжарқын | warm-hearted | open, warm-hearted
-w қуанту | to please someone | to make someone glad, from қуану
+w қуанту | to please (someone) | to make someone glad, from қуану
 w кәдесый | souvenir | souvenir
 w асыл | precious | precious, noble
 w мәңгі | forever | forever
 s Ұзақ ғұмыр тілеймін! | I wish you a long life!
 s Ғұмырың бақытты болсын! | May your life be happy!
-s Аман болыңыз, апа!{болу} | Keep well, apa! (polite)
+s Аман болыңыз,{болу} апа! | Keep well, apa! (polite)
 s Бәріміз аманбыз. | We’re all safe and well.
 s Ол — менің адал досым. | He’s my loyal friend.
 s Адал адам ұзақ ұйықтайды. | An honest person sleeps well.
@@ -124,7 +124,7 @@ s Абай — белгілі ақын. | Abai is a well-known poet.
 s Көкпар — күшті жігіттердің ойыны. | Kokpar is a game for strong young men.
 s Көкпарға қарауға бардық. | We went to watch the kokpar.
 s Шабандоз аттан құлады. | The rider fell off the horse.
-s Жас шабандоз жеңді. | The young rider won.
+s Жас шабандоз жеңді. | The young rider won. | l=young/rider/won
 s Ит мысықты қуып жүр. | The dog is chasing the cat.
 s Қыз жігітті қуып жетті! | The girl caught up with the young man!
 s Көрермендер алаңда жиналды. | The spectators gathered on the field.
@@ -138,7 +138,7 @@ w қысқасы | in short | in short, from қысқа
 w біріншіден | firstly | firstly; екіншіден, secondly
 w екіншіден | secondly | secondly
 w соңында | in the end | in the end, at the end of
-w бейне | image, video | image; бейнежазба, video recording
+w бейне | video, image | image; бейнежазба, video recording
 w түсіру | to take (a photo) | to take down; to take a photo or film: фотоға түсіру
 s Той өте әсерлі болды. | The feast was very impressive.
 s Бұл — әсерлі әңгіме. | It’s a moving story.
@@ -158,7 +158,7 @@ s Бейнеде атам билеп жүр. | My grandfather is dancing in the 
 s Бізді фотоға түсіріп беріңізші. | Take a photo of us, please. (polite)
 s Әсел тойды бейнеге түсірді. | Asel filmed the feast.
 w жұп | pair | pair, couple: жас жұп, young couple
-s Жас жұп өте бақытты. | The young couple are very happy.
+s Жас жұп өте бақытты. | The young couple are very happy. | l=young/pair/very/happy
 s Бір жұп шұлық алдым. | I bought a pair of socks.
 story at-pen-tort | Әнші Том
 l Әсел | Том, асаба сені шақырып жатыр! | Tom, the host is calling you!

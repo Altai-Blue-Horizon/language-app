@@ -535,7 +535,7 @@
   "орындалу": "to come true",
   "әрдайым": "always",
   "ақжарқын": "warm-hearted",
-  "қуанту": "to please someone",
+  "қуанту": "to please (someone)",
   "кәдесый": "souvenir",
   "асыл": "precious",
   "мәңгі": "forever",
@@ -555,7 +555,7 @@
   "біріншіден": "firstly",
   "екіншіден": "secondly",
   "соңында": "in the end",
-  "бейне": "image, video",
+  "бейне": "video, image",
   "түсіру": "to take (a photo)",
   "жұп": "pair",
   "байланыс": "connection",
@@ -5017,7 +5017,7 @@
      "found"
     ],
     [
-     "there isn’t"
+     "not"
     ]
    ],
    "english": null,
@@ -9991,7 +9991,7 @@
      "at house"
     ],
     [
-     "was bored"
+     "were bored"
     ]
    ],
    "english": null,
@@ -11398,7 +11398,7 @@
    "id": "korshiler-95",
    "topic": "free",
    "concepts": [
-    "kk-a1.imperative",
+    "locative",
     "present-future"
    ],
    "text": "Сен баста, мен көмектесемін.",
@@ -11410,7 +11410,7 @@
     ],
     [
      "баста,",
-     "бастау"
+     "бас"
     ],
     [
      "мен",
@@ -11427,7 +11427,7 @@
      "you"
     ],
     [
-     "begin"
+     "at head"
     ],
     [
      "I"
@@ -11443,10 +11443,11 @@
     "Сен баста, мен көмектесамын."
    ],
    "gap": {
-    "index": 1,
+    "index": 2,
     "options": [
-     "баста,",
-     "бәста,"
+     "мен",
+     "менің",
+     "маған"
     ]
    }
   },
@@ -15803,7 +15804,7 @@
      "children"
     ],
     [
-     "was full"
+     "were full"
     ],
     [
      "(question)"
@@ -27934,7 +27935,7 @@
      "got lost"
     ],
     [
-     "there isn’t"
+     "not"
     ]
    ],
    "english": null,
@@ -29737,7 +29738,7 @@
      "air"
     ],
     [
-     "let them enter"
+     "let it enter"
     ]
    ],
    "english": null,
@@ -48798,10 +48799,10 @@
    "id": "dariger-41",
    "topic": "body",
    "concepts": [
-    "accusative",
     "past",
     "kk-a2.may-it",
-    "kk-a2.and-then"
+    "kk-a2.and-then",
+    "kk-a2.said-that"
    ],
    "text": "Аяғым мұздамасын деп шұлық кидім.",
    "means": "I put on socks so that my feet wouldn’t get cold.",
@@ -48833,7 +48834,7 @@
      "my foot"
     ],
     [
-     "its to freeze"
+     "let it not freeze"
     ],
     [
      "saying"
@@ -51641,7 +51642,7 @@
      "broke"
     ],
     [
-     "there isn’t"
+     "not"
     ]
    ],
    "english": null,
@@ -51692,7 +51693,7 @@
      "fell"
     ],
     [
-     "there isn’t"
+     "not"
     ]
    ],
    "english": null,
@@ -51702,11 +51703,12 @@
     "Мен құламаған жоқпын."
    ],
    "gap": {
-    "index": 0,
+    "index": 2,
     "options": [
-     "Мен",
-     "Мені",
-     "Менің"
+     "жоқпын",
+     "жоқпін",
+     "жоқмын",
+     "жокпын"
     ]
    }
   },
@@ -52849,7 +52851,7 @@
    "punct": ".",
    "literal": [
     [
-     "young mans"
+     "young men"
     ],
     [
      "dombra"
@@ -53525,7 +53527,7 @@
    "punct": ".",
    "literal": [
     [
-     "all"
+     "all of us"
     ],
     [
      "of my apa"
@@ -53854,7 +53856,7 @@
    "punct": ".",
    "literal": [
     [
-     "March"
+     "Nauryz"
     ],
     [
      "kozhe"
@@ -54244,7 +54246,7 @@
      "holiday"
     ],
     [
-     "March"
+     "Nauryz"
     ]
    ],
    "english": null,
@@ -54705,7 +54707,7 @@
      "came"
     ],
     [
-     "there isn’t"
+     "not"
     ]
    ],
    "english": null,
@@ -55089,7 +55091,7 @@
     ],
     [
      "апа",
-     "болу"
+     "апа"
     ]
    ],
    "punct": "!",
@@ -55101,7 +55103,7 @@
      "be"
     ],
     [
-     "to be"
+     "Apa"
     ]
    ],
    "english": null,
@@ -55141,7 +55143,7 @@
    "punct": ".",
    "literal": [
     [
-     "all"
+     "all of us"
     ],
     [
      "safe and well we-are"
@@ -55302,7 +55304,7 @@
      "your dream"
     ],
     [
-     "let them come true"
+     "let it come true"
     ]
    ],
    "english": null,
@@ -55618,7 +55620,7 @@
      "me"
     ],
     [
-     "pleased someone"
+     "pleased"
     ]
    ],
    "english": null,
@@ -55671,7 +55673,7 @@
      "how"
     ],
     [
-     "we please someone"
+     "we please"
     ]
    ],
    "english": null,
@@ -56530,7 +56532,7 @@
      "strong"
     ],
     [
-     "of young mans"
+     "of young men"
     ],
     [
      "its game"
@@ -56677,7 +56679,7 @@
    "punct": ".",
    "literal": [
     [
-     "age"
+     "young"
     ],
     [
      "rider"
@@ -57721,7 +57723,7 @@
      "this"
     ],
     [
-     "image"
+     "video"
     ],
     [
      "you saw"
@@ -57777,7 +57779,7 @@
    "punct": ".",
    "literal": [
     [
-     "at image"
+     "at video"
     ],
     [
      "my grandfather"
@@ -57900,7 +57902,7 @@
      "feast"
     ],
     [
-     "to image"
+     "to video"
     ],
     [
      "took"
@@ -57951,7 +57953,7 @@
    "punct": ".",
    "literal": [
     [
-     "age"
+     "young"
     ],
     [
      "pair"
@@ -58607,7 +58609,7 @@
      "apple"
     ],
     [
-     "we dialed"
+     "we picked"
     ]
    ],
    "english": null,
@@ -59575,7 +59577,7 @@
      "tomorrow"
     ],
     [
-     "to get in touches"
+     "will probably get in touch"
     ]
    ],
    "english": null,
@@ -59622,7 +59624,7 @@
      "urgent"
     ],
     [
-     "my farmer"
+     "my work"
     ],
     [
      "there is"
@@ -60167,7 +60169,7 @@
      "call"
     ],
     [
-     "striked"
+     "struck"
     ]
    ],
    "english": null,
@@ -61603,7 +61605,7 @@
      "new"
     ],
     [
-     "image"
+     "video"
     ],
     [
      "I published"
@@ -62232,7 +62234,7 @@
    "punct": "?",
    "literal": [
     [
-     "of image"
+     "of video"
     ],
     [
      "its length"
@@ -62339,7 +62341,7 @@
    "punct": ".",
    "literal": [
     [
-     "to image"
+     "to video"
     ],
     [
      "hundred"
@@ -62516,7 +62518,7 @@
    "concepts": [
     "accusative",
     "kk-a2.and-then",
-    "locative"
+    "kk-a1.imperative"
    ],
    "text": "Бұл хабарламаны жойып таста.",
    "means": "Delete this message.",
@@ -62535,7 +62537,7 @@
     ],
     [
      "таста",
-     "тас"
+     "тастау"
     ]
    ],
    "punct": ".",
@@ -62550,7 +62552,7 @@
      "deleting"
     ],
     [
-     "at stone"
+     "drop"
     ]
    ],
    "english": null,
@@ -63082,7 +63084,8 @@
    "topic": "things",
    "concepts": [
     "kk-a2.is-done",
-    "kk-a2.and-then"
+    "kk-a2.helpers",
+    "kk-a2.has-done"
    ],
    "text": "Сым үзіліп қалған.",
    "means": "The cable is broken.",
@@ -63097,7 +63100,7 @@
     ],
     [
      "қалған",
-     "қалған"
+     "қалу"
     ]
    ],
    "punct": ".",
@@ -63109,7 +63112,7 @@
      "being cut off"
     ],
     [
-     "the rest"
+     "stayed"
     ]
    ],
    "english": null,
@@ -64514,7 +64517,7 @@
      "to road"
     ],
     [
-     "to go outs"
+     "we will probably go out"
     ]
    ],
    "english": null,
@@ -64564,7 +64567,7 @@
      "also"
     ],
     [
-     "to gos"
+     "will probably go"
     ]
    ],
    "english": null,
@@ -64961,7 +64964,7 @@
      "wind"
     ],
     [
-     "blowed"
+     "blew"
     ]
    ],
    "english": null,
@@ -65686,7 +65689,7 @@
    "id": "altai-40",
    "topic": "travel",
    "concepts": [
-    "kk-a1.imperative",
+    "locative",
     "present-future"
    ],
    "text": "Тастақ жолда көлік баяу жүреді.",
@@ -65698,7 +65701,7 @@
     ],
     [
      "жолда",
-     "жолдау"
+     "жол"
     ],
     [
      "көлік",
@@ -65719,7 +65722,7 @@
      "stony"
     ],
     [
-     "send"
+     "at road"
     ],
     [
      "car"
@@ -65741,8 +65744,8 @@
     "index": 0,
     "options": [
      "Тастақ",
-     "Тастақтың",
-     "Тастаққа"
+     "Тастақты",
+     "Тастақтың"
     ]
    }
   },
@@ -66757,7 +66760,7 @@
      "berry"
     ],
     [
-     "we dialed"
+     "we picked"
     ]
    ],
    "english": null,
@@ -68135,7 +68138,7 @@
      "we"
     ],
     [
-     "all"
+     "all of us"
     ],
     [
      "we laughed"
@@ -68644,7 +68647,7 @@
      "days"
     ],
     [
-     "was"
+     "were"
     ]
    ],
    "english": null,
@@ -68847,7 +68850,7 @@
      "nobody"
     ],
     [
-     "its to read"
+     "let it not read"
     ]
    ],
    "english": null,
@@ -70044,8 +70047,7 @@
     {
      "lemma": "бастау",
      "forms": [
-      "бастайық",
-      "баста"
+      "бастайық"
      ],
      "means": "to begin something; басталу is to begin by itself: Сабақ басталды"
     },

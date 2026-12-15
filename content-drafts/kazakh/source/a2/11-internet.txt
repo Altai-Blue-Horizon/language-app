@@ -20,7 +20,7 @@ s Музыка көршіден естіліп тұр. | The music can be heard 
 s Ауылда интернет нашар. | The internet is bad in the village.
 s Нөмірді дұрыс тердіңіз бе? | Did you dial the right number? (polite)
 s Нөмірді қате тердім, кешіріңіз. | I dialled the wrong number, sorry.
-s Бақшадан алма тердік. | We picked apples in the garden.
+s Бақшадан алма тердік. | We picked apples in the garden. | l=from garden/apple/we picked
 s Қаттырақ сөйлеңізші. | Speak louder, please. (polite)
 s Қаттырақ айтшы, естімедім. | Say it louder, I didn’t hear.
 s Кешке бейнеқоңырау шаламын. | I’ll video call you in the evening.
@@ -52,7 +52,7 @@ s Маған дыбыстық хабарлама жіберді. | He sent me a 
 s Дыбыстық хабарламаларды тыңдағым келмейді. | I don’t feel like listening to voice messages.
 s Ол, бәлкім, жиналыста. | Perhaps he’s in a meeting.
 s Бәлкім, ертең хабарласар. | Perhaps she’ll get in touch tomorrow.
-s Шұғыл шаруам бар. | I have something urgent to do.
+s Шұғыл шаруам бар. | I have something urgent to do. | l=urgent/my work/there is
 s Бұл шұғыл ма? | Is it urgent?
 s Қайтадан қоңырау шаламын. | I’ll call again.
 s Хатты қайтадан оқыдым. | I read the letter once again.
@@ -145,7 +145,7 @@ w өздігінен | by itself | by itself, on its own
 w вирус | virus | virus
 s Тілді баптаулардан ауыстырыңыз. | Change the language in the settings. (polite)
 s Баптауды аш. | Open the settings.
-s Бұл хабарламаны жойып таста. | Delete this message.
+s Бұл хабарламаны жойып таста.{тастау} | Delete this message.
 s Фотоларды жоймаңыз! | Don’t delete the photos! (polite)
 s Файлды көшіріп алдым. | I’ve copied the file.
 s Кенет жаңбыр жауды. | Suddenly it rained.
@@ -156,7 +156,7 @@ s Өлеңді дәптерге көшір. | Copy the poem into your notebook.
 s Телефон шебері қайда? | Where’s the phone repairman?
 s Атам — ағаш шебері. | My grandfather is a master carpenter.
 s Зарядтау сымы бар ма? | Do you have a charging cable?
-s Сым үзіліп қалған. | The cable is broken.
+s Сым үзіліп қалған.{қалу} | The cable is broken.
 s Поштаңызды тексеріңіз. | Check your mail. (polite)
 s Билетті тексердіңіз бе? | Have you checked the ticket? (polite)
 s Қосымша сұрақ бар ма? | Are there any further questions?
