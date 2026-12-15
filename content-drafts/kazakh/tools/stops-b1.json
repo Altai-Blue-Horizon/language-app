@@ -70,5 +70,23 @@
 "tasks": [
 "qogam-usynys"
 ]
+},
+"anyz": {
+"story": "tesik-ton",
+"tasks": [
+"anyz-ertegi"
+]
+},
+"burkit": {
+"story": "burkitshi-qyz",
+"tasks": [
+"burkit-suhbat"
+]
+},
+"bolashaq": {
+"story": "songy-hat",
+"tasks": [
+"bolashaq-hat"
+]
 }
 }

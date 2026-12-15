@@ -1,4 +1,12 @@
 {
  "about": "Bayan-Ulgii forms: shown as a note and accepted as an answer, never taught (strategy, Content). source: where the form is documented, or \"to check\" with the ABH team.",
- "variants": []
+ "variants": [
+  {
+   "unit": "burkit",
+   "standard": "бүркіт",
+   "ulgii": "қыран",
+   "note": "In songs and speech the eagle is also қыран; both words are understood in Bayan-Ulgii.",
+   "source": "to check"
+  }
+ ]
 }

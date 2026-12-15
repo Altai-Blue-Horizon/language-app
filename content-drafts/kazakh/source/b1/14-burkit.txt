@@ -1,0 +1,172 @@
+# unit burkit | Бүркітшілер елі
+== burkit-baulu | Бүркіт баулу | nature | -
+w баулу | to train | to train a bird or a young person
+w балапан | chick | chick, young bird; also a pet word for a child
+w қыран | eagle, bird of prey | a proud word for an eagle or another bird of prey
+w томаға | hood | the leather hood that keeps an eagle calm
+w тұғыр | perch | the wooden perch an eagle sits on
+w биялай | falconer’s glove | the thick leather glove an eagle lands on
+w тырнақ | talon, nail | talon; fingernail
+w тұмсық | beak | beak; also an animal’s nose
+w қыстыгүні | in winter | in the winter time
+w жем | feed | feed for animals or birds
+p qolga-uiretu | қолға үйрету | to tame | literally to teach to the hand
+s Бүркітті баулу көп уақыт алады. | Training an eagle takes a lot of time.
+s Мені бүркіт баулуға атам үйретті. | My grandfather taught me to train eagles.
+s Балапан үш айда ұшып кетеді. | The chick flies away in three months.
+s Ұяда бір балапан қалыпты. | One chick was left in the nest.
+s Қыран биік тауда тұрады. | The eagle lives high in the mountains.
+s Бұл қыран жеті жаста. | This eagle is seven years old.
+s Томағаны шешкенде, ол бірден ұшады. | When the hood is taken off it flies at once.
+s Томаға былғарыдан тігіледі. | The hood is sewn from leather.
+s Бүркіт тұғырда отыр. | The eagle is sitting on its perch.
+s Тұғырды ағаштан жасадық. | We made the perch from wood.
+s Биялайсыз бүркіт ұстауға болмайды. | You mustn’t hold an eagle without the glove.
+s Биялайыңды ки, ол келе жатыр! | Put on your glove, it’s coming!
+s Қыранның тырнағынан сақ бол. | Be careful of the eagle’s talons.
+s Тырнағың ұзын екен, кес. | Your nails are long, cut them.
+s Тұмсығы қара, көзі сары. | Its beak is black and its eyes are yellow.
+s Құс тұмсығымен су ішті. | The bird drank water with its beak.
+s Қыстыгүні аң аулаймыз. | In the winter time we go hunting.
+s Қыстыгүні мұнда өте суық. | It’s very cold here in winter.
+s Бүркіттің жемі — ет. | An eagle’s feed is meat.
+s Балапанға жем бердің бе? | Did you feed the chick?
+s Қыранды қолға үйрету оңай емес. | It isn’t easy to tame an eagle.
+s Қолға үйрету үшін шыдам керек. | To tame it you need patience.
+== burkit-zhyly | Бүркіттің бір жылы | nature | -
+w еркіндік | freedom | freedom, from еркін
+w түлеу | to moult | to shed and grow new feathers
+w қауырсын | feather | feather
+w босату | to set free | to set free; to empty
+w серік | companion | companion
+w қырағы | sharp-eyed | sharp-eyed, watchful
+w қоштасу | to say goodbye | to say goodbye; with -мен
+w ертемен | early in the morning | early in the morning, from ерте
+w күтуші | keeper | one who looks after, keeper
+s Құс еркіндікті жақсы көреді. | Birds love freedom.
+s Еркіндік — ең үлкен сыйлық. | Freedom is the greatest present.
+s Жазда бүркіт түлейді. | In summer the eagle moults.
+s Түлеген кезде ол ұшпайды. | While it’s moulting it doesn’t fly.
+s Мен бір қауырсын таптым. | I found a feather.
+s Қауырсыны ұзын әрі берік. | Its feathers are long and strong.
+s Көктемде атам бүркітін босатты. | In spring my grandfather set his eagle free.
+s Бөлмені онға дейін босатыңыз. | Leave the room free by ten. (polite)
+s Бүркіт — бүркітшінің серігі. | The eagle is the eagle hunter’s companion.
+s Сапарда жақсы серік керек. | On a journey you need a good companion.
+s Бүркіт өте қырағы құс. | The eagle is a very sharp-eyed bird.
+s Қырағы бол, ол кішкентай! | Keep a sharp eye out, it’s small!
+s Атам бүркітімен қоштасып, жылады. | My grandfather cried when he said goodbye to his eagle.
+s Біз вокзалда қоштастық. | We said goodbye at the station.
+s Бүркітшілер ертемен жолға шығады. | Eagle hunters set out early in the morning.
+s Ертемен ауа салқын болады. | Early in the morning the air is cool.
+s Күтушісі оған күн сайын ет береді. | Its keeper gives it meat every day.
+s Бүркіттің күтушісі — жас қыз. | The eagle’s keeper is a young girl.
+== burkit-toiy | Бүркіт фестивалі | free | -
+w фестиваль | festival | festival
+w шеру | parade | parade, procession
+w бәсеке | contest | contest, rivalry
+w шырға | lure | a fox skin pulled behind a horse for the eagle to catch
+w шетелдік | foreigner, foreign | foreign; a foreigner, from шетел
+w ерттеу | to saddle | to saddle a horse, from ер, saddle
+w әшекей | ornament, jewellery | ornament, jewellery
+w тамашалау | to admire, to watch | to watch with pleasure, from тамаша
+w қошемет | applause, praise | applause, encouragement
+s Бүркіт фестивалі қазанда өтеді. | The eagle festival is held in October. | l=eagle/its festival/in October/takes place
+s Фестивальге барлық аудандардан келеді. | People come to the festival from all the districts.
+s Фестиваль салтанатты шерумен басталады. | The festival begins with a ceremonial parade.
+s Шеруде жүз атты адам болды. | There were a hundred people on horseback in the parade.
+s Бәсекеге алпыс бүркітші қатысты. | Sixty eagle hunters took part in the contest.
+s Бәсеке екі күнге созылды. | The contest lasted two days.
+s Бүркіт шырғаны бірден ұстады. | The eagle caught the lure at once.
+s Шырғаны ат тартып жүреді. | A horse pulls the lure along.
+s Шетелдіктер көп келеді. | Many foreigners come.
+s Шетелдік қонақ қазақша сөйледі. | The foreign guest spoke Kazakh.
+s Атымды таңертең ерттедім. | I saddled my horse in the morning.
+s Атты ерттеуге көмектесесің бе? | Will you help me saddle the horse?
+s Аттың әшекейі күмістен жасалған. | The horse’s ornaments are made of silver.
+s Апам тойға әшекей тақты. | My apa put on jewellery for the feast.
+s Біз ат жарысын тамашаладық. | We enjoyed watching the horse race.
+s Таудың басынан көлді тамашаладық. | From the mountain top we admired the lake.
+s Көрермендер қошемет көрсетті. | The spectators applauded.
+s Жеңімпазға қошемет айтылды. | The winner was given words of praise.
+== olgii-zhastary | Өлгий жастары | people | -
+w жалғастыру | to continue something | to carry on, to continue something
+w ұмтылу | to strive | to strive, to reach out for; with -ға
+w мақтаныш | pride | pride, from мақтану
+w моңғолша | in Mongolian | in Mongolian
+w мұрагер | heir | heir, from мұра, heritage
+w студенттік | student | of students, of student days
+w кәсіпкер | entrepreneur | entrepreneur, from кәсіп
+w туризм | tourism | tourism
+w заманауи | modern | modern
+s Жастар ата дәстүрін жалғастырып жүр. | Young people are carrying on their grandfathers’ tradition.
+s Сөзіңізді жалғастырыңыз. | Go on with what you were saying. (polite)
+s Ол үнемі жаңа білімге ұмтылады. | She’s always striving for new knowledge.
+s Мақсатыңа ұмтыл! | Go for your goal!
+s Бүркітші болу — үлкен мақтаныш. | Being an eagle hunter is a great pride.
+s Сен біздің мақтанышымызсың. | You are our pride.
+s Мектепте балалар моңғолша да үйренеді. | At school the children learn Mongolian too.
+s Мен моңғолша аз түсінемін. | I understand a little Mongolian.
+s Атамның мұрагері — менің әпкем. | My grandfather’s heir is my older sister.
+s Бүркітшінің мұрагері қыз болуы да мүмкін. | An eagle hunter’s heir can be a girl too.
+s Студенттік жылдарым Улаанбаатарда өтті. | I spent my student years in Ulaanbaatar.
+s Студенттік билет арзанырақ. | A student ticket is cheaper.
+s Жас кәсіпкер қонақүй ашты. | A young entrepreneur opened a hotel.
+s Кәсіпкер болу оңай емес. | It isn’t easy to be an entrepreneur.
+s Туризм ауылға жұмыс әкелді. | Tourism brought work to the village.
+s Мен туризм саласында жұмыс істеймін. | I work in tourism.
+s Өлгийде заманауи кітапхана бар. | There’s a modern library in Ulgii.
+s Заманауи әуенде домбыра естіледі. | A dombyra can be heard in the modern melody.
+== suhbat-alu | Сұхбат алайық | talk | -
+c kk-b1.inside-question | Ask politely by folding the question in: Қай жерде туғаныңызды айтасыз ба? Would you say where you were born? -ғаныңызды for the past, -атыныңызды for what you do.
+w мұқият | carefully | carefully, attentively
+w ілтипат | courtesy | kind attention, courtesy
+w таңырқау | to marvel | to marvel, to wonder at
+w диктофон | voice recorder | voice recorder
+w алғысөз | foreword | foreword, introduction
+w сауал | question | question, in interviews and writing
+w әңгімешіл | talkative | talkative, good at telling stories
+w ықылас | interest, goodwill | warm interest, goodwill
+s Қай жерде туғаныңызды{туу} айтасыз ба? | Would you say where you were born? (polite)
+s Бүркітті қалай тапқаныңызды айтып беріңізші. | Tell us how you found the eagle, please. (polite)
+s Оның не істейтінін білгім келеді. | I’d like to know what he does.
+s Жауапты мұқият тыңдаңыз. | Listen carefully to the answer. (polite)
+s Сұрақтарды мұқият дайындадым. | I prepared the questions carefully.
+s Ілтипатыңызға рақмет! | Thank you for your kind attention! (polite)
+s Қария бізге ілтипат көрсетті. | The old man was very kind to us.
+s Біз оның ерлігіне таңырқадық. | We marvelled at her bravery.
+s Шетелдіктер таңырқап қарап тұр. | The foreigners are watching in wonder.
+s Диктофонды қосуға бола ма? | May I switch on the recorder?
+s Диктофонсыз да жазып аламын. | I’ll write it down even without a recorder.
+s Алғысөзде кіммен сөйлескенімді айтамын. | In the foreword I say whom I talked to.
+s Алғысөз қысқа болсын. | Let the foreword be short.
+s Алғашқы сауал отбасы туралы. | The first question is about the family.
+s Соңғы сауалға ол күліп жауап берді. | He answered the last question with a laugh.
+s Атамыз өте әңгімешіл екен. | Our grandfather turned out to be very talkative.
+s Әңгімешіл адамнан сұхбат алу оңай. | It’s easy to interview a talkative person.
+s Ол сұрақтарға ықыласпен жауап берді. | He answered the questions warmly.
+s Ықыласыңызды көріп, қуандым. | I was glad to see your interest. (polite)
+story burkitshi-qyz | Бүркітші қыз
+l Анна | Сәлеметсіз бе! Бүркітпен қашаннан бері жұмыс істейтініңізді айтасыз ба? | Hello! Would you say how long you’ve been working with eagles?
+l Бүркітші | Он үш жасымнан бері. Мені атам үйретті. | Since I was thirteen. My grandfather taught me.
+l Анна | Қыздар бұрын да бүркітші болған ба? | Were girls eagle hunters in the past too?
+l Бүркітші | Болған, бірақ аз. Қазір біздің ауылда үш қыз бар. | They were, but few. Now there are three girls in our village.
+l Анна | Бүркітіңіздің есімі кім? | What’s your eagle’s name?
+l Бүркітші | Ақ Қанат. Ол өте қырағы. Том, қалпағыңызды ұстаңыз! | White Wing. She’s very sharp-eyed. Tom, hold on to your hat!
+l Том | Неге? | Why?
+l Бүркітші | Ол түлкіден тігілген ғой. Ақ Қанат оны шырға деп ойлайды! | It’s made of fox fur. White Wing thinks it’s the lure!
+l Том | Ой! Кетіп қалды! Қалпағым ұшып кетті! | Oh! It’s gone! My hat has flown away!
+l Анна | Мақаланың тақырыбы дайын: «Том тағы бір қалпағын қалай жоғалтты». | The title of the article is ready: “How Tom lost yet another hat”.
+q How long has the young woman worked with eagles? | since she was thirteen; for three years; since last winter
+q Who taught her? | her grandfather; her father; Anna
+q What is Tom’s hat made of? | fox fur; wool; leather
+q What does the eagle think the hat is? | the lure; a nest; a hare
+task burkit-suhbat | Interview somebody about his or her life. Greet the person, ask about the past, ask about his or her work or day, ask about hopes for the future, and say thank you.
+a greet the person | сәлеметсіз бе; сәлем; қайырлы күн
+a ask about the past | туғаныңызды; тудыңыз; туғансыз; өстіңіз; өскенсіз; бастадыңыз; үйрендіңіз; үйреткен; оқыдыңыз
+a ask about work or the day | істейсіз; істейтініңізді; жұмысыңыз; күніңіз; айналысасыз; тұрасыз
+a ask about the future | арманыңыз; жоспарыңыз; болашақта; келешекте; қалайсыз
+a say thank you | рақмет; рахмет
+m Сәлеметсіз бе! Қай жерде туғаныңызды{туу} айтасыз ба? Қазір немен айналысасыз? Болашақта қандай арманыңыз бар? Ілтипатыңызға рақмет!
+f Сіз қайда туғансыз білемін. | Сіздің қайда туғаныңызды білемін. | The question inside the sentence becomes a noun with your ending: туғаныңызды.
+u бүркіт | қыран | In songs and speech the eagle is also қыран; both words are understood in Bayan-Ulgii. | to check

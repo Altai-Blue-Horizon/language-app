@@ -145,6 +145,36 @@
    "wrong": "Ереже бағынамыз.",
    "right": "Ережеге бағынамыз.",
    "reason": "Бағыну wants -ға, -ге."
+  },
+  {
+   "unit": "anyz",
+   "wrong": "Ертеде бір хан болды бар.",
+   "right": "Ертеде бір хан болыпты.",
+   "reason": "A tale says what once was with -ыпты."
+  },
+  {
+   "unit": "anyz",
+   "wrong": "Алдар байға алдапты.",
+   "right": "Алдар байды алдапты.",
+   "reason": "Алдау takes the one who is tricked in -ды, -ді."
+  },
+  {
+   "unit": "burkit",
+   "wrong": "Сіз қайда туғансыз білемін.",
+   "right": "Сіздің қайда туғаныңызды білемін.",
+   "reason": "The question inside the sentence becomes a noun with your ending: туғаныңызды."
+  },
+  {
+   "unit": "bolashaq",
+   "wrong": "Қазақстанға барам екен!",
+   "right": "Қазақстанға барсам екен!",
+   "reason": "If only needs the if-form: барсам екен."
+  },
+  {
+   "unit": "bolashaq",
+   "wrong": "Біз жазысамыз бір-бірімізге.",
+   "right": "Біз жазысамыз.",
+   "reason": "The -с already says to each other."
   }
  ]
 }

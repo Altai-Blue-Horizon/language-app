@@ -1,0 +1,184 @@
+# unit anyz | Аңыз бен ертегі
+== aldar-kose | Алдар Көсе | free | -
+c kk-b1.they-say | The voice of tales: -ыпты, -іпті, -пты: Ертеде Алдар Көсе деген қу кісі болыпты, long ago there was a cunning man called Aldar Kose.
+w аңыз | legend | legend
+w ертеде | long ago | long ago, in old times
+w хан | khan | khan, ruler
+w бай | rich | rich; a rich man in old tales
+w кедей | poor | poor; a poor man in tales
+w қу | cunning | cunning, sly; also dry: қу ағаш
+w айла | trick | trick, cunning
+w алдау | to trick | to trick, to deceive; the name Алдар comes from it
+w сараң | stingy | stingy, mean with money
+w тон | fur coat | fur coat, sheepskin coat
+w кісі | person | person, man
+s Ертеде бір бай болыпты. | Long ago there was a rich man.
+s Бұл аңызды апамнан естідім. | I heard this legend from my apa.
+s Алтай туралы аңыз көп. | There are many legends about the Altai.
+s Бір хан бүкіл елді басқарыпты. | A khan ruled the whole country.
+s Ханның үш қызы болыпты. | The khan had three daughters.
+s Бай адам әрдайым бақытты ма? | Is a rich person always happy?
+s Ертеде бұл жерде орман болыпты. | Long ago there was a forest here.
+s Кедей кісі нанын бөлісіпті. | The poor man shared his bread.
+s Ол кедей болса да, қонақжай екен. | Although he was poor, he was hospitable.
+s Алдар Көсе өте қу болыпты. | Aldar Kose was very cunning.
+s Қу мысық балықты тауып алды. | The cunning cat found the fish.
+s Оның айласы көп екен. | He had many tricks.
+s Күшпен емес, айламен жеңді. | He won by cunning, not by strength.
+s Алдар сараң байды алдапты. | Aldar tricked the stingy rich man.
+s Мені алдама, бәрін білемін! | Don’t try to trick me, I know everything!
+s Сараң бай қонаққа ас бермепті. | The stingy rich man gave his guest no food.
+s Алдардың тоны ескі екен. | Aldar’s coat was old.
+s Қыста{қыс} жылы тон керек. | In winter you need a warm coat.
+s Бай тонын Алдарға беріпті. | The rich man gave his coat to Aldar.
+s Есік алдында бір кісі тұр. | There’s a man standing at the door.
+== angdar-ertegisi | Аңдар туралы ертегі | nature | -
+w түлкі | fox | fox
+w арыстан | lion | lion
+w қарға | crow | crow
+w қоян | hare | hare, rabbit
+w тасбақа | tortoise | tortoise, from тас, stone, and бақа, frog
+w құмырсқа | ant | ant
+w достасу | to become friends | to become friends, from дос
+w шөлдеу | to be thirsty | to be thirsty, from шөл
+w алдану | to be tricked | to be tricked, to be taken in
+w мақтау | to praise | to praise
+w ін | burrow | burrow, den
+s Түлкі қарғаны мақтапты. | The fox praised the crow.
+s Біз бір ін таптық. | We found a burrow.
+s Түлкінің іні орманда. | The fox’s den is in the forest.
+s Қарға ағашта отырыпты, аузында ірімшік. | The crow was sitting in a tree with cheese in its beak.
+s Қарға алданып қалыпты. | The crow was taken in.
+s Арыстан өзін ең күштімін деп ойлапты. | The lion thought he was the strongest.
+s Кішкентай қоян арыстанды жеңіпті. | The little hare beat the lion.
+s Қоян інінен шықпай отыр. | The hare is staying in its burrow.
+s Қоян мен тасбақа жарысыпты. | The hare and the tortoise had a race.
+s Тасбақа баяу, бірақ шыдамды. | The tortoise is slow but patient.
+s Тасбақа бірінші келіпті! | The tortoise came first!
+s Құмырсқа жаз бойы азық жинапты. | The ant gathered food all summer.
+s Құмырсқадан еңбектенуді үйрен. | Learn from the ant how to work.
+s Аю мен түлкі достасыпты. | The bear and the fox became friends.
+s Біз бір күнде достасып кеттік. | We became friends in a day.
+s Шөлдеген бұғы бұлаққа келіпті. | A thirsty deer came to the spring.
+s Қатты шөлдедім, су берші. | I’m very thirsty, give me some water.
+s Біз де оның сөзіне алдандық. | We too were taken in by his words.
+s Мұғалім Әселді мақтады. | The teacher praised Asel.
+== maqaldar | Мақалдар | talk | -
+w бірлік | unity | unity, from бір, one
+w ырыс | good fortune | good fortune, plenty
+w алтын | gold | gold
+w ине | needle | needle
+w тірек | support | something to lean on, a support
+w қарлығаш | swallow | swallow, the bird of home and spring
+w балта | axe | axe
+w тәрбие | upbringing | upbringing, manners
+w ақылдасу | to ask advice | to talk over together, to ask advice, from ақыл
+w ұя | nest | nest
+w мәтел | saying | saying; мақал-мәтел, proverbs and sayings
+s «Бірлік бар жерде тірлік бар». | “Where there’s unity, there’s life.” (proverb)
+s Бұл мақал бірлік туралы. | This proverb is about unity.
+s «Бірінші байлық — денсаулық». | “The first wealth is health.” (proverb)
+s Қонақпен бірге ырыс келеді. | Good fortune comes with a guest.
+s Үйге ырыс тілейміз! | We wish the home good fortune!
+s «Білім алтыннан қымбат». | “Knowledge is worth more than gold.”
+s Бұл білезік алтын ба? | Is this bracelet gold?
+s Инемен тігіп, киімді жөндедім. | I mended the clothes with a needle.
+s Инені жоғалтып алма. | Don’t lose the needle.
+s Апам — отбасымыздың тірегі. | My apa is the support of our family.
+s Дос қиын күнде тірек болады. | A friend is a support on a hard day.
+s Қарлығаш ұясын бізде салды. | The swallow built its nest at our home.
+s Қарлығаш көктемде оралады. | The swallow comes back in spring.
+s Атам балтасын қораға қойды. | My grandfather put his axe in the barn.
+s Балта тым ауыр, көтерме! | The axe is too heavy, don’t lift it!
+s Тәрбие үйден басталады. | Good manners begin at home.
+s Балаға тәрбие керек. | A child needs a good upbringing.
+s Бұл туралы анаммен ақылдасамын. | I’ll talk this over with my mother.
+s Ақылдасып алып, шешейік. | Let’s talk it over and then decide.
+s Құс ағашқа ұя салды. | The bird built a nest in the tree.
+s Ұяда үш жұмыртқа бар. | There are three eggs in the nest.
+s Әр мәтелдің мәні бар. | Every saying has a meaning.
+s Бұл мәтелді қайдан естідің? | Where did you hear this saying?
+== batyrlar | Батырлар | people | -
+w батыр | hero | hero, brave warrior
+w жау | enemy | enemy
+w садақ | bow | bow, for shooting arrows
+w тұлпар | winged horse | the hero’s horse, swift as if it had wings
+w қанат | wing | wing
+w айдаһар | dragon | dragon
+w ерлік | bravery | bravery, a brave deed
+w намыс | honour | sense of honour
+w жыр | epic song | epic song, verse
+w жыршы | singer of epics | singer of epics
+s Батыр елін қорғапты. | The hero protected his country.
+s Аңыздағы батыр жиырма жаста екен. | The hero of the legend was twenty.
+s Жау батырдан қорқыпты. | The enemy was afraid of the hero.
+s Екі жау ақыры дос болыпты. | In the end the two enemies became friends.
+s Садағын алып, тауға кетіпті. | He took his bow and went into the mountains.
+s Садақ ағаштан жасалады. | A bow is made of wood.
+s Тұлпары желдей жүгіріпті. | His horse ran like the wind.
+s Бұл — батырдың сенімді тұлпары. | This is the hero’s faithful horse.
+s Тұлпардың қанаты бар деп айтады. | They say the winged horse has wings.
+s Құс қанатын жайды. | The bird spread its wings.
+s Жеті басты айдаһар болыпты. | There was a dragon with seven heads.
+s Айдаһар тауда ұйықтап жатыпты. | The dragon was asleep in the mountains.
+s Батырдың ерлігі жырда айтылады. | The hero’s bravery is told in the epic.
+s Шындықты айту да — ерлік. | Telling the truth is bravery too.
+s Намысы күшті адам алдамайды. | A person with a strong sense of honour doesn’t cheat.
+s Ол ауылының намысын қорғады. | He defended the honour of his village.
+s Жырды таңға дейін тыңдадық. | We listened to the epic until dawn.
+s Жыршы домбырамен айтады. | The singer of epics sings with the dombyra.
+s Атақты жыршы ауылға келді. | A famous singer of epics came to the village.
+== ertegi-aitu | Ертегі айтайық | talk | -
+w ертегіші | storyteller | storyteller
+w шал | old man | old man, in tales and in jokes
+w кемпір | old woman | old woman, in tales
+w сиқырлы | magic | magic, enchanted
+w патша | king | king
+w баяғыда | once, long ago | once, long ago
+w сөйтіп | and so | and so, in that way
+w ұшқыр | swift | swift, flying fast
+p erte-erte | ерте, ерте, ертеде | once upon a time | the usual opening of a tale
+p muratyna-zhetti | мұратына жетіпті | and lived happily ever after | the closing words of a tale, literally reached his aim
+s Ерте, ерте, ертеде бір шал мен кемпір болыпты. | Once upon a time there were an old man and an old woman.
+s Әр ертегі «ерте, ерте, ертеде» деп басталады. | Every tale begins with “once upon a time”.
+s Ертегіші бәрін таңдандырды. | The storyteller amazed everyone.
+s Ең жақсы ертегіші — менің атам. | The best storyteller is my grandfather.
+s Шал көлден алтын балық аулапты. | The old man caught a golden fish in the lake.
+s Кемпір шалға ренжіпті. | The old woman was upset with the old man.
+s Кемпірдің бір ғана тілегі бар екен. | The old woman had only one wish.
+s Оның сиқырлы кілемі болыпты. | He had a magic carpet.
+s Сиқырлы сөз — «рақмет». | The magic word is “thank you”.
+s Патша бәрін тойға шақырыпты. | The king invited everyone to a feast.
+s Патшаның сұрағы қиын екен. | The king’s question was hard.
+s Баяғыда аңдар сөйлей алыпты. | Once, long ago, animals could talk.
+s Баяғыда бұл жерде теңіз болыпты. | Long ago there was a sea here.
+s Сөйтіп, олар дос болыпты. | And so they became friends.
+s Сөйтіп, тасбақа жеңіпті. | And so the tortoise won.
+s Ұшқыр кілем бұлттан жоғары көтеріліпті. | The flying carpet rose above the clouds.
+s Ұшқыр аты бар екен. | He had a swift horse.
+s Сөйтіп, шал мұратына жетіпті. | And so the old man got what he wanted and lived happily.
+s Барлығы мұратына жетіпті. | And they all lived happily ever after.
+story tesik-ton | Алдар мен жетпіс тесік
+l Ертегіші | Ерте, ерте, ертеде, қыстың суық күнінде Алдар Көсе далада келе жатыпты. | Once upon a time, on a cold winter’s day, Aldar Kose was riding across the steppe.
+l Ертегіші | Оның тоны ескі, жетпіс тесігі бар екен. | His coat was old and had seventy holes.
+l Ертегіші | Қарсы алдынан бір сараң бай шығыпты. Үстінде жаңа, қалың тон. | A stingy rich man came towards him. He was wearing a new, thick coat.
+l Бай | Алдар, суық емес пе? | Aldar, aren’t you cold?
+l Алдар | Жоқ, ыстықпын! Тоным сиқырлы: жел бір тесіктен кіреді, екіншісінен шығады. | No, I’m hot! My coat is magic: the wind comes in at one hole and goes out at another.
+l Бай | Менікі қымбат, бірақ мен қалтырап тұрмын. Ауысайық! | Mine is expensive, but I’m shivering. Let’s swap!
+l Алдар | Білмеймін… Бұл — атамнан қалған мұра. | I don’t know… It’s an heirloom from my grandfather.
+l Бай | Атымды да берейін! | I’ll give you my horse as well!
+l Ертегіші | Сөйтіп, Алдар жылы тон киіп, жүйрік атқа мініп кетіпті. | And so Aldar put on the warm coat and rode off on the fast horse.
+l Ертегіші | Ал бай жетпіс тесікті санап, далада қалыпты. | And the rich man stayed on the steppe, counting seventy holes.
+g тесік | hole
+q What was wrong with Aldar’s coat? | It had seventy holes.; It was too big.; It was too expensive.
+q What did Aldar say about it? | that it was magic; that it was new; that it belonged to a khan
+q What did the rich man give him? | his coat and his horse; seventy tenge; some food
+q What does the rich man do at the end? | He counts the holes.; He laughs.; He buys a new coat.
+task anyz-ertegi | Tell a short tale, a Kazakh one or one from home. Open it the way tales begin, say who was in it, say what happened, and close it.
+a open the tale | ерте, ерте, ертеде; ертеде; баяғыда; бір күні
+a say who was in it | болыпты; бар екен; деген
+a say what happened | келіпті; айтыпты; кетіпті; алыпты; беріпті; көріпті; тауыпты; жеңіпті; алдапты; барыпты; сұрапты; қалыпты
+a close the tale | сөйтіп; мұратына жетіпті; соңында; ақыры
+m Ерте, ерте, ертеде бір қоян болыпты. Ол «мен бәрінен жылдаммын» деп айтыпты. Тасбақа онымен жарысыпты. Қоян жолда ұйықтап қалыпты. Сөйтіп, тасбақа жеңіпті!
+f Ертеде бір хан болды бар. | Ертеде бір хан болыпты. | A tale says what once was with -ыпты.
+f Алдар байға алдапты. | Алдар байды алдапты. | Алдау takes the one who is tricked in -ды, -ді.

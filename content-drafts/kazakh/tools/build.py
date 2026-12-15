@@ -37,10 +37,12 @@ def infinitive(st):
     if last in "қкп": return st[:-1] + {"қ": "ғ", "к": "г", "п": "б"}[last] + "у"  # шық- шығу, тап- табу
     return st + "у"
 VERB = re.compile(r"<(v|vaux|vbser)>")
-UNKNOWN = {"қабаттас": "таныс", "дереккөз": "сөз", "іс-шара": "бала", "қонақжайлық": "артықшылық", "қонақжайлығ": "артықшылығ", "уәж": "әзіл", "табло": "кино", "тыңдарман": "орман", "режиссёр": "дәптер", "костюм": "фильм", "кітапқұмар": "базар", "қолшам": "шам", "текемет": "билет", "күздеу": "көктеу", "тұсаукесер": "дәптер", "тұсау": "тау", "жеңге": "кесе", "шілдехана": "бала", "қонақасы": "қозы", "қонақкәде": "кесе", "үлкендік": "көлік", "сүйінші": "әнші", "слайд": "сайт", "қымбатшылық": "артықшылық", "фонарь": "өзен", "бейнеқоңырау": "қоңырау", "қолданба": "бала", "тойхана": "бала", "шамадан": "қазан", "құрылысшы": "балықшы", "жақпа": "бала", "таблетка": "бала", "кептеліс": "жеміс", "каталог": "аналог"}
+UNKNOWN = {"сапарлас": "таныс", "айтылым": "ауысым", "жазылым": "ауысым", "субтитр": "дәптер", "томаға": "бала", "тұғыр": "қатар", "шырға": "бала", "бүркітші": "әнші", "қабаттас": "таныс", "дереккөз": "сөз", "іс-шара": "бала", "қонақжайлық": "артықшылық", "қонақжайлығ": "артықшылығ", "уәж": "әзіл", "табло": "кино", "тыңдарман": "орман", "режиссёр": "дәптер", "костюм": "фильм", "кітапқұмар": "базар", "қолшам": "шам", "текемет": "билет", "күздеу": "көктеу", "тұсаукесер": "дәптер", "тұсау": "тау", "жеңге": "кесе", "шілдехана": "бала", "қонақасы": "қозы", "қонақкәде": "кесе", "үлкендік": "көлік", "сүйінші": "әнші", "слайд": "сайт", "қымбатшылық": "артықшылық", "фонарь": "өзен", "бейнеқоңырау": "қоңырау", "қолданба": "бала", "тойхана": "бала", "шамадан": "қазан", "құрылысшы": "балықшы", "жақпа": "бала", "таблетка": "бала", "кептеліс": "жеміс", "каталог": "аналог"}
+EXACT = {"фестивалі": ("фестиваль", ["n", "px3sp", "nom"]), "қашаннан": ("қашан", ["prn", "abl"])}
 UNKNOWN_VERBS = {"сұхбаттас": "таныс", "қорытындыла": "байла", "бронда": "байла", "кешеуілде": "сөйле", "сендес": "кездес", "сіздес": "кездес", "сақтан": "қуан", "күтін": "киін"}
 def readings(tok):
     """[(headword, tags)] for a word as written."""
+    if bare(tok) in EXACT: return [EXACT[bare(tok)]]
     for new, like in UNKNOWN.items():  # a word the analyser lacks is read as one it knows that takes the same endings
         if bare(tok).startswith(new): return [((new[:-1] + "қ" if new.endswith("ығ") else new) if l == like or l == like[:-1] + "қ" else l, g) for l, g in readings(bare(tok).replace(new, like, 1))]
     if LEVEL != "a1" and (m := re.fullmatch(r"(.+)(сайшы|сейші|саңызшы|сеңізші)", bare(tok))):  # why don't you: the if-form with -шы
@@ -159,8 +161,8 @@ def parse(text, at, known=None, extra=(), usable=None):
             for l, g in rs: cands.setdefault(l, g)
             if LEVEL != "a1":  # a passive taught as a word of its own: жариялану
                 for l, g in rs:
-                    if "pass" in g:
-                        for suf in ("ну", "лу", "ылу", "ілу", "ыну", "іну"):
+                    if "pass" in g or "coop" in g:
+                        for suf in ("ну", "лу", "ылу", "ілу", "ыну", "іну", "су", "ысу", "ісу"):
                             if l[:-1] + suf in allgloss and low[i].startswith(l[:-1] + suf[:-1]): cands.setdefault(l[:-1] + suf, g)
             if low[i] in allgloss and low[i] not in cands: cands[low[i]] = ["equ"]
             pool = known if known is not None else allgloss
@@ -299,7 +301,7 @@ def ing(v): return ING.get(v) or (v[:-1] + "ing" if v.endswith("e") and not v.en
 def past(v): return PAST.get(v) or (v + "d" if v.endswith("e") else v[:-1] + "ied" if re.search(r"[^aeiou]y$", v) else v + "ed")
 SUBJ = {("p1", "sg"): "I", ("p1", "pl"): "we", ("p2", "sg"): "you", ("p2", "pl"): "you"}
 def short(g): return re.split(r"[,;(]", g)[0].strip()
-ENGLISH = {k: v for k, v in (x.split(":") for x in "абай:Abai,ұлыбритания:Great Britain,петропавл:Petropavl,шымкент:Shymkent,алматы:Almaty,астана:Astana,лондон:London,тараз:Taraz,қызылорда:Qyzylorda,түркістан:Turkistan,семей:Semei,ақтөбе:Aqtobe,қарағанды:Qaragandy,павлодар:Pavlodar,өскемен:Oskemen,талдықорған:Taldyqorgan,катонқарағай:Katonqaragai,америка:America,англия:England,германия:Germany,алтай:the Altai,өлгий:Ulgii,әсел:Asel,асан:Asan,анна:Anna,сәкен:Saken,арал:Aral,дана:Dana,том:Tom".split(","))}
+ENGLISH = {k: v for k, v in (x.split(":") for x in "көсе:Kose,алдар:Aldar,улаанбаатар:Ulaanbaatar,абай:Abai,ұлыбритания:Great Britain,петропавл:Petropavl,шымкент:Shymkent,алматы:Almaty,астана:Astana,лондон:London,тараз:Taraz,қызылорда:Qyzylorda,түркістан:Turkistan,семей:Semei,ақтөбе:Aqtobe,қарағанды:Qaragandy,павлодар:Pavlodar,өскемен:Oskemen,талдықорған:Taldyqorgan,катонқарағай:Katonqaragai,америка:America,англия:England,германия:Germany,алтай:the Altai,өлгий:Ulgii,әсел:Asel,асан:Asan,анна:Anna,сәкен:Saken,арал:Aral,дана:Dana,том:Tom".split(","))}
 LIT = {"ол": "he/she", "мен": "I", "сен": "you", "сіз": "you", "біз": "we"}
 OBJ = {"ол": "him/her", "мен": "me", "біз": "us"}
 OWN = {"ол": "his/her", "мен": "my", "сен": "your", "сіз": "your", "біз": "our"}
