@@ -1,6 +1,6 @@
 # Status
 
-Updated: 15 Dec 2026
+Updated: 15 Dec 2026 (afternoon)
 
 ## Where we are
 
@@ -9,6 +9,21 @@ Phase 0 (Foundation), step 3 done (6 Dec 2026): every item of the approved list 
 ## The plan (14 Dec 2026)
 
 The detailed plan is the Claude Doc "Blue Horizon app – the plan (14 Dec 2026)" (https://claude.ai/artifact/RnV8QWYzVYDuiRG8X9cRqA): phase 1's remaining steps (1 small fixes, 2 learning rules to decide, 3 screen inventory, 4 one mockup round then build, 5 finish the list, 6 close phase 1 with the first live deploy and Raffitaffi moved), then phase 2 Italian, 3 Motivation, 4 Kazakh, 5 Groups and children, 6 Depth.
+
+## 15 Dec 2026, afternoon: the new concept, and the plan for the first launch
+
+Rafael and Claude redesigned the app (strategy, "The concept" and "The first launch"; concept and audit: Claude Doc "Blue Horizon – hubs and map", https://claude.ai/artifact/M31XFHWezoHZ1Msi16M3Vh; mockups approved: canvas "Blue Horizon app – Vocabulary hub and map", https://claude.ai/artifact/4DjDcpH26uPuFaPooJnoBM). The four-step learning-rules work above stops here: steps 1–2 stay on staging until the hub replaces them; branch `rules-step3` is kept as reference (proven tiers, measurements). The superseded strategy sections are in `docs/strategy-before-15-dec-2026.md`.
+
+**Plan for the first launch (to be approved by Rafael), each step small, tested, on staging:**
+
+1. **Clean base.** Move the 27 Dutch-based tests to our own content, then park Dutch and the parts the launch doesn't use (Lexicommons' lesson loop, Practice, quick session, the unit stops), each listed in `parked/README.md`.
+2. **Word memory.** One memory per word from the evidence (FSRS for when it's due), the ten proven tiers, what counts (good or again, help proves nothing, choices of 4, typing slips). Tested with simulated learners against the sweet spot.
+3. **Word sets.** Italian A1's lessons become sets in the course's order; OpenMoji pictures for the words that have one (NOTICE, credits); the automatic content checks.
+4. **Learning a set.** Batches, the ladder (recognise → find it → recall), planted words, "I know this".
+5. **Reviews and Test me.** Due words most urgent first, questions at the word's tier, misses repaired in the session.
+6. **The hub's screens.** The hub, a set's page, a word's page, the session and review screens, as in the mockups.
+7. **The app around it.** Three tabs (Map, Vocabulary, Statistics), the profile with the settings, the map showing word sets; the old tabs and Me removed.
+8. **Rafael's test on his phone (staging),** fixes, then the first live deploy (phase 1 closes), his account starting clean.
 
 ## 15 Dec 2026: building the learning rules (four steps)
 

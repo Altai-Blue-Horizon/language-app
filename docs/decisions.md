@@ -2,6 +2,10 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 15 Dec 2026 – The app is redesigned around hubs and the map
+
+Measured first (scripts/simulate-learner.mjs, learner types and the sweet spot): with four memories per word, every lesson brought one new word, strong and average learners alike, because a word's four due dates filled the sessions; counting due by words and letting a sentence review its words (branch rules-step3) helped only a little. Rafael chose to restart from what the app should do: one memory per word, independent hubs (Vocabulary first), a map that lines up the hubs' circles, tiers proven by remembering across real gaps (ten tiers). The strategy was rewritten (sections that no longer hold moved to docs/strategy-before-15-dec-2026.md). Steps 1–2 of the learning rules stay on staging until the hub replaces them.
+
 ## 15 Dec 2026 – Learning rules, step 2: the new planner, built beside the old
 
 public/js/study/ladder.js holds the strategy's session rules as plain functions (exercise ladder by a memory's tier, help first, whole
