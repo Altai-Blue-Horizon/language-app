@@ -125,12 +125,12 @@ Three kinds of items keep the number of reviews small while tracking everything 
   | Memory | Bronze–Silver | Gold | Platinum and up |
   | --- | --- | --- | --- |
   | Reading | a choice of 4: the right drawing where the word has one, else its meaning | build the English from tiles | what it means in a new sentence |
-  | Listening | pick what was heard | put what was heard in order | write what you hear |
+  | Listening | hear the word, choose its drawing (where it has one), else pick what was heard | put what was heard in order | write what you hear |
   | Writing | type the gap (one word, the rest of the sentence given) | type the word from its English | type the whole sentence |
   | Speaking | say the word | say it in a short phrase | say the whole sentence |
 
   - A whole sentence is asked only when every word in it is at least Gold in that memory; otherwise the step below. A sentence tests all its words at once, and a miss should come from the word being trained, not from a weaker neighbour.
-  - **Picture question** (Rafael, 15 Dec 2026): a word with a drawing is asked on reading's first rung by choosing its drawing from 4, instead of its English meaning; with fewer than 4 drawings to show, in words. It counts for reading like any choice of 4, and links the word to its meaning without English (the children in Ulgii may not read English well). It never replaces the rungs above.
+  - **Picture question** (Rafael, 15 Dec 2026): a word with a drawing is asked on reading's first rung by choosing its drawing from 4, instead of its English meaning; with fewer than 4 drawings to show, in words. It counts for reading like any choice of 4, and links the word to its meaning without English (the children in Ulgii may not read English well). It never replaces the rungs above. Listening's first rung has the same version (Rafael, 15 Dec 2026): the word is heard and its drawing chosen from 4, counting for listening; it gives hearing an easy start, which before could only begin with whole sentences.
   - Before a writing or speaking memory has been answered once, its help version comes first (tiles from English; repeat after the recording): it teaches and counts for nothing.
   - An exercise this item can't have (no sentence, no picture) gives way to the next easier one in the same row, never a harder one. The retry after a mistake is one step easier.
   - (Replaces "recognition while new, recall with help in the middle, recall from memory at the top"; Sapphire for whole sentences was weighed and dropped: in a 40-day simulation 4 of 82 words reached it, so almost no sentence would be written in the first month.)
