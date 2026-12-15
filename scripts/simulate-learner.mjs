@@ -19,7 +19,7 @@ import { savePack } from "../public/js/study/packs.js";
 import { setLearning } from "../public/js/study/learning.js";
 import { isQuestion } from "../public/js/study/lesson.js";
 import { clearFinished, finishedLesson } from "../public/js/study/done.js";
-import { makeLearner } from "./sim/learner.mjs";
+import { SETTINGS, makeLearner } from "./sim/learner.mjs";
 import { exerciseLadder } from "../public/js/study/ladder.js";
 
 const DAYS = Number(process.argv[2] ?? 84);
@@ -39,7 +39,8 @@ setHearing(() => true);
 setWordHearing(() => true);
 const KIND = process.env.LEARNER ?? "average";
 const EASE = { strong: 1.4, average: 1, struggling: 0.7, irregular: 1 }[KIND] ?? 1;
-const learner = makeLearner({ seed: SEED, ease: EASE });
+// SPACING=n: the learner's growth per spaced right answer (sim/learner.mjs SETTINGS.spacing), to calibrate it against the scheduler.
+const learner = makeLearner({ seed: SEED, ease: EASE, settings: process.env.SPACING ? { ...SETTINGS, spacing: Number(process.env.SPACING) } : SETTINGS });
 // The irregular learner's days off: about a third at random, and two weeks from day 120 (its own luck, so the learner's stays the same).
 let offSeed = SEED * 7919 + 17;
 const offRandom = () => ((offSeed = (Math.imul(offSeed, 1664525) + 1013904223) >>> 0) / 2 ** 32);
@@ -215,6 +216,11 @@ for (let day = 1; day <= DAYS; day++) {
     for (const m of ["read", "hear", "write", "say"]) if (st.strengths?.[m]?.due) dueNow++;
   }
   sweet.due.push({ day, due: dueNow });
+  if (process.env.TRACE_WORD) {
+    const unit = process.env.TRACE_WORD;
+    const st = unitState(unit, { now: at });
+    console.error(`day ${day} ${unit} tier ${st.tier} ` + ["read", "hear", "write", "say"].map((m) => `${m}:${st.strengths?.[m] ? `${st.strengths[m].tier}/${st.strengths[m].stability.toFixed(1)}d/${st.strengths[m].reviews}r` : "-"}`).join(" ") + ` learner write ${learner.recall(unit, "write", at).toFixed(2)}`);
+  }
   if (process.env.TRACE) console.error(`day ${day} done, ${(performance.now() / 1000).toFixed(0)} s`);
   if (CHECKS.includes(day)) {
     const met = learner.snapshot(at).filter((one) => one.unit.startsWith("w:") || one.unit.startsWith("c:"));
