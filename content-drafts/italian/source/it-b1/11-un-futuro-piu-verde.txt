@@ -36,7 +36,7 @@ Ogni pannello dura almeno venti anni. = Each panel lasts at least twenty years. 
 I piccoli gesti hanno un grande effetto. = Small gestures have a big effect. ~ un grande>una grande ; effetto
 La medicina fa effetto dopo mezz'ora{ora|half an hour}. = The medicine takes effect after half an hour. ~ La medicina>Il medicina ; medicina
 Vorrei una vita più sostenibile. = I'd like a more sustainable life. ~ una vita>un vita ; sostenibile
-Viaggiare in treno è una scelta sostenibile. = Travelling by train is a sustainable choice. ~ in treno>con treno in ; sostenibile
+Viaggiare in treno è una scelta sostenibile. = Travelling by train is a sustainable choice. ~ è una scelta>è un scelta ; sostenibile
 
 lesson: si-potrebbe | Si potrebbe... | talk
 concept: si-potrebbe | si potrebbe piantare un albero = we could plant a tree; bisognerebbe = we ought to.
@@ -52,8 +52,8 @@ concept: si-potrebbe | si potrebbe piantare un albero = we could plant a tree; b
 + distanza (la) = distance ; say dees-TAN-tsa
 + efficace [efficace/efficaci] = effective ; say ef-fee-KA-cheh
 Si potrebbe andare a scuola in bicicletta. = We could cycle to school. ~ Si potrebbe andare>Si potrebbe va ; andare
-Si dovrebbe spegnere la luce la notte. = People should switch off the light at night. ~ Si dovrebbe spegnere>Si dovrebbe spegne ; spegnere
-Bisognerebbe parlarne{parlare|talk about it} con il sindaco. = We ought to talk to the mayor about it. ~ con il sindaco>con lo sindaco ; Bisognerebbe/Vorrei/Dobbiamo/Posso
+Si dovrebbe spegnere la luce di notte. = People should switch off the light at night. ~ dovrebbe spegnere>dovrebbe spegne ; spegnere
+Bisognerebbe parlarne{parlare|talk about it} con il sindaco. = We ought to talk to the mayor about it. ~ con il sindaco>con i sindaco ; Bisognerebbe/Proposta/Parlato/Investito
 Bisognerebbe mangiare meno carne. = We ought to eat less meat. ~ Bisognerebbe mangiare>Bisognerebbe mangia ; mangiare
 La tua proposta mi piace molto. = I really like your suggestion. ~ La tua>Tua ; proposta
 Avete altre proposte? = Do you have any other suggestions? ~ altre proposte>altri proposte ; proposte
@@ -61,14 +61,14 @@ Il comune ha investito nei mezzi pubblici. = The council has invested in public 
 Bisogna investire nella scuola. = We have to invest in schools. ~ Bisogna investire>Bisogna investe ; investire/investito/pianta/consuma
 Si potrebbe comprare un autobus elettrico. = We could buy an electric bus. ~ un autobus>una autobus ; elettrico
 Le macchine elettriche sono silenziose. = Electric cars are quiet. ~ elettriche>elettrici ; elettriche
-Mia nonna ha un piccolo orto. = My grandmother has a small vegetable garden. ~ Mia nonna>La mia nonna ; orto/stoffa/legge/proposta
+Mia nonna ha un piccolo orto. = My grandmother has a small vegetable garden. ~ Mia nonna>Mio nonna ; orto/stoffa/legge/proposta
 Nell'orto crescono pomodori e zucchine. = Tomatoes and courgettes grow in the vegetable garden. ~ crescono>cresce ; crescono
 Qui la verdura è tutta a chilometro zero. = All the vegetables here are locally grown. ~ è tutta>è tutto ; verdura
 Un menù a chilometro zero è più sano. = A menu with local food is healthier. ~ è più sano>ha più sano ; sano
-Riutilizzo sempre i barattoli di vetro. = I always reuse glass jars. ~ i barattoli>gli barattoli ; Riutilizzo/Riutilizzare/Riutilizzato/Investito
+Riutilizzo sempre i barattoli di vetro. = I always reuse glass jars. ~ i barattoli>gli barattoli ; Riutilizzo/Investito/Contato/Riutilizzato
 Questa scatola si può riutilizzare. = This box can be reused. ~ si può riutilizzare>si può riutilizza ; riutilizzare/riutilizzo/riutilizza/investe
 Abbiamo piantato venti alberi nel cortile. = We've planted twenty trees in the courtyard. ~ venti alberi>venti albero ; piantato
-In autunno si piantano i fiori per la primavera. = In autumn you plant the flowers for spring. ~ si piantano>si pianta ; piantano
+In autunno si piantano i fiori per la primavera. = In autumn you plant the flowers for spring. ~ i fiori>le fiori ; piantano
 Porto sempre una borsa di stoffa. = I always carry a cloth bag. ~ una borsa>un borsa ; stoffa/proposta/vestito/effetto
 Con questa stoffa faccio una gonna. = I'll make a skirt with this cloth. ~ Con questa>Con questo ; stoffa
 Per le distanze brevi vado a piedi. = For short distances I walk. ~ le distanze>i distanze ; distanze
@@ -109,11 +109,11 @@ concept: congiuntivo-opinione | credo che sia utile, non credo che basti: for an
 + giudizio (il) = judgement, opinion ; say joo-DEE-tsyo
 + preoccupazione (la) = worry, concern ; from preoccuparsi
 + impatto (l'm) = impact
-Credo che questa proposta sia utile. = I think this proposal is useful. ~ sia utile>è utile ; sia/siano/essere/stata
-Non credo che basti una sola{solo|single} legge. = I don't think one single law is enough. ~ basti>basta ; basti/bastano/bastare/bastato
-Prima di decidere guardiamo i pro e i contro. = Before deciding, let's look at the pros and cons. ~ Prima di decidere>Prima di decidiamo ; decidere
-Ne ho parlato con Sara: conosce{conoscere} i pro e i contro. = I've talked to Sara about it: she knows the pros and cons. ~ Ne ho parlato>Ci ho parlato ; parlato
-Molti cittadini sono contro il nuovo parcheggio. = Many citizens are against the new car park. ~ il nuovo>lo nuovo ; contro/dentro/verso/mentre
+Credo che questa proposta sia utile. = I think this proposal is useful. ~ questa proposta>questo proposta ; sia/siano/essere/stata
+Non credo che basti una sola{solo|single} legge. = I don't think one single law is enough. ~ una sola>un sola ; basti/bastano/bastare/bastato
+Prima di decidere guardiamo i pro e i contro. = Before deciding, let's look at the pros and cons. ~ i pro>gli pro ; decidere
+Ne ho parlato con Sara: conosce{conoscere} i pro e i contro. = I've talked to Sara about it: she knows the pros and cons. ~ Ne ho parlato>Ne ho parlare ; parlato
+Molti cittadini sono contro il nuovo parcheggio. = Many citizens are against the new car park. ~ il nuovo>lo nuovo ; contro/quando/durante/mentre
 Non ho niente contro i cani, ma qui sporcano{sporcare|make a mess}. = I have nothing against dogs, but they make a mess here. ~ i cani>gli cani ; cani
 Sono favorevole ai mezzi elettrici. = I'm in favour of electric transport. ~ ai mezzi>i mezzi ; favorevole
 Solo pochi erano favorevoli. = Only a few were in favour. ~ erano favorevoli>erano favorevole ; favorevoli
@@ -126,7 +126,7 @@ Non [mi rendevo conto|I didn't realise]rendersi-conto del problema. = I didn't r
 La maggioranza ha votato sì. = The majority voted yes. ~ ha votato>hanno votata ; maggioranza
 Siamo in maggioranza, abbiamo vinto! = We're in the majority, we've won! ~ abbiamo vinto>siamo vinto ; vinto
 Abbiamo confrontato i prezzi di tre negozi. = We compared the prices in three shops. ~ tre negozi>tre negozio ; confrontato
-Confronta le due soluzioni prima di decidere! = Compare the two solutions before you decide! ~ le due>i due ; Confronta/Confrontare/Confrontato/Confrontano
+Confronta le due soluzioni prima di decidere! = Compare the two solutions before you decide! ~ le due>i due ; Confronta/Contato/Confrontato/Investire
 Il tuo giudizio è troppo severo. = Your judgement is too harsh. ~ Il tuo>Tuo ; giudizio
 Non ho ancora un giudizio chiaro. = I don't have a clear opinion yet. ~ un giudizio>una giudizio ; giudizio
 La nostra preoccupazione è il traffico. = Our concern is traffic. ~ La nostra>Nostra ; preoccupazione
@@ -148,21 +148,21 @@ concept: se-futuro | perché non piantiamo un albero? Se lo pianteremo, avremo o
 + cura (la) = care ; prendersi cura di = to take care of
 + intenzione (l'f) = intention ; ho intenzione di + infinitive = I intend to
 Perché non mettiamo una panchina qui? = Why don't we put a bench here? ~ una panchina>un panchina ; panchina
-Se pianteremo un albero, fra dieci anni avremo l'ombra. = If we plant a tree, in ten years we'll have shade. ~ pianteremo>piantaremo ; pianteremo
+Se pianteremo un albero, fra dieci anni avremo ombra. = If we plant a tree, in ten years we'll have shade. ~ pianteremo>piantaremo ; pianteremo
 I volontari puliscono la spiaggia ogni domenica. = The volunteers clean the beach every Sunday. ~ puliscono>pulisce ; puliscono
 Cerchiamo una volontaria per la biblioteca. = We're looking for a volunteer for the library. ~ una volontaria>un volontaria ; volontaria/volontario/volontari/parco
 Abbiamo raccolto tre sacchi di plastica. = We collected three sacks of plastic. ~ Abbiamo raccolto>Siamo raccolto ; raccolto
-In ottobre si raccolgono le mele. = Apples are picked in October. ~ si raccolgono>si raccoglie ; mele
+In ottobre si raccolgono le mele. = Apples are picked in October. ~ le mele>i mele ; mele
 Vogliamo coinvolgere tutto il quartiere. = We want to involve the whole neighbourhood. ~ Vogliamo coinvolgere>Vogliamo coinvolgiamo ; coinvolgere/coinvolto/raccolto/coinvolge
 Le scuole sono state coinvolte nel progetto. = The schools were involved in the project. ~ sono state coinvolte>hanno state coinvolte ; coinvolte
 Nel parco ci sono troppe macchine! = There are too many cars in the park! ~ ci sono>c'è ; parco
 I parchi devono restare aperti la sera. = The parks must stay open in the evening. ~ devono restare>devono restano ; parchi
 Mangiamo all'ombra di un albero. = We're eating in the shade of a tree. ~ un albero>un'albero ; albero
-Ho paura della mia ombra! = I'm afraid of my own shadow! ~ della mia>di mia ; ombra/panchina/prati/parco
+Ho paura della mia ombra! = I'm afraid of my own shadow! ~ della mia>di mia ; ombra/parco/vetro/parchi
 La nonna legge sulla panchina. = Grandma is reading on the bench. ~ sulla panchina>sul panchina ; panchina
 [Facciamo la nostra parte|let's do our bit]fare-la-propria-parte per il quartiere! = Let's do our bit for the neighbourhood! ~ il quartiere>lo quartiere ; quartiere
-Se [ognuno farà la sua parte|everyone will do their bit]fare-la-propria-parte, ci riusciremo{riuscire|we'll manage it}. = If everyone does their bit, we'll manage it. ~ ci riusciremo>ci riuscirà noi ; riusciremo
-I residenti vogliono meno rumore. = The residents want less noise. ~ vogliono>vuole ; residenti
+Se [ognuno farà la sua parte|everyone will do their bit]fare-la-propria-parte, ci riusciremo{riuscire|we'll manage it}. = If everyone does their bit, we'll manage it. ~ ognuno farà>ognuno faranno ; riusciremo
+I residenti vogliono meno rumore. = The residents want less noise. ~ I residenti>I residente ; residenti
 Il parcheggio è solo per i residenti. = The car park is for residents only. ~ per i residenti>per gli residenti ; residenti
 I bambini giocano sul prato. = The children are playing on the lawn. ~ giocano>gioca ; prato
 Non camminate sul prato, per favore. = Please don't walk on the grass. ~ sul prato>sulla prato ; prato
@@ -172,10 +172,10 @@ Ho intenzione di cambiare vita. = I intend to change my life. ~ di cambiare>a ca
 Non era mia intenzione disturbare. = I didn't mean to disturb you. ~ mia intenzione>mio intenzione ; intenzione/effetto/parco/consumo
 
 task: presenta-una-proposta | Make a short presentation to your neighbours or your class: propose one idea to make your area greener. Say what the problem is, what you suggest, one advantage and one disadvantage, what will happen if everyone helps, and invite questions.
-- say what the problem is: problema | troppo traffico | troppa plastica | troppi rifiuti | troppe macchine | spreco | inquinamento | manca | mancano | non c'è | non ci sono | preoccupazione
-- make a suggestion: si potrebbe | bisognerebbe | propongo | proposta | perché non | si dovrebbe | potremmo | dovremmo | possiamo
-- give an advantage: vantaggio | beneficio | benefici | pro | fa bene | risparmiamo | risparmieremo | è utile | più pulita | più verde | efficace
-- give a disadvantage: svantaggio | contro | costa | però | difficile | tempo | dall'altro | il problema è | faticoso
+- say what the problem is: problema | troppo | troppa | troppi | troppe | spreco | inquinamento | manca | mancano | non c'è | non ci sono | sporco
+- make a suggestion: si potrebbe | bisognerebbe | propongo | proposta | perché non | si dovrebbe | potremmo | suggerisco | proporre | la mia idea | si potrebbero
+- give an advantage: vantaggio | beneficio | benefici | il pro | fa bene | risparmiamo | risparmieremo | è utile | più pulita | più verde | efficace
+- give a disadvantage: svantaggio | contro | costa | costerà | caro | però | difficile | dall'altro | il problema è | faticoso
 - say what will happen if everyone helps: se tutti | se ognuno | se pianteremo | se useremo | se lavoreremo | se faremo | avremo | sarà | se collaboreremo | riusciremo
 - invite questions: domande | domanda | cosa ne pensate | che ne pensate | siete d'accordo | vostre idee | altre proposte | la vostra opinione
-model: Buonasera a tutti. Il problema del nostro quartiere è che non c'è ombra. Si potrebbe piantare dieci alberi davanti alla scuola. Il vantaggio è chiaro: avremo aria più pulita. Lo svantaggio è che costa un po'. Ma se tutti faranno la loro parte, ci riusciremo. Avete domande?
+model: Buonasera a tutti. Il problema del nostro quartiere è che non c'è ombra. Bisognerebbe piantare dieci alberi davanti alla scuola. Il vantaggio è chiaro: avremo aria più pulita. Lo svantaggio è che costa un po'. Ma se tutti faranno la loro parte, ci riusciremo. Avete domande?

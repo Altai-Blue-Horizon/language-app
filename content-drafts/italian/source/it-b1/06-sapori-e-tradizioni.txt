@@ -18,7 +18,7 @@ Poi si aggiungono due uova. = Then you add two eggs. ~ si aggiungono>si aggiunge
 In Sicilia si mangiano molti dolci. = In Sicily they eat lots of cakes. ~ si mangiano>si mangia ; mangiano/mangia/mangiare/mangiate
 La preparazione è semplice, ma lunga. = The preparation is simple but long. ~ è semplice>ha semplice ; preparazione
 Per la preparazione ci vuole un'ora. = It takes an hour to prepare. ~ ci vuole>ci vogliono ; preparazione
-L'impasto deve essere leggero. = The dough must be light. ~ deve essere>deve è ; l'impasto/l'uscita/l'aereo/l'ufficio
+L'impasto deve essere leggero. = The dough must be light. ~ deve essere>deve è ; l'impasto/l'uscita/l'acqua/l'ufficio
 Si copre l'impasto con una tovaglia. = You cover the dough with a cloth. ~ una tovaglia>un tovaglia ; copre/copri/coprono/coprire
 Si scioglie il lievito nell'acqua calda. = You dissolve the yeast in warm water. ~ nell'acqua>in l'acqua ; lievito
 Senza lievito il pane resta basso. = Without yeast the bread stays flat. ~ il pane>la pane ; pane
@@ -30,13 +30,13 @@ Il riso cuoce in quindici minuti. = The rice cooks in fifteen minutes. ~ cuoce>c
 Le verdure si cuociono con poca acqua. = You cook the vegetables in a little water. ~ si cuociono>si cuoce ; cuociono/cuoce/cotto/cuocere
 Il ripieno è di carne o di verdura. = The filling is meat or vegetables. ~ è di carne>è della carne di ; ripieno
 Faccio il ripieno con il pesce e le patate. = I make the filling with fish and potatoes. ~ le patate>i patate ; ripieno
-Aggiungi sale quanto basta. = Add salt as needed. ~ Aggiungi>Aggiungere di ; Aggiungi/Aggiungono/Aggiunto/Aggiungeva
+Aggiungi sale quanto basta. = Add salt as needed. ~ Aggiungi>Aggiungere di ; Aggiungi/Aggiunto/Riposato/Tagliare
 Si mette l'olio, quanto basta, e si mescola. = You put in as much oil as you need, and stir. ~ si mescola>si mescolano ; mescola
-Sciogliete il burro in una pentola. = Melt the butter in a pan. ~ il burro>la burro ; Sciogliete/Sciogliere/Sciolto/Scioglie
+Sciogliete il burro in una pentola. = Melt the butter in a pan. ~ il burro>la burro ; Sciogliete/Sciolto/Riposare/Bolle
 Il cioccolato si scioglie al sole. = Chocolate melts in the sun. ~ al sole>a sole il ; scioglie
 La neve ha coperto tutta la valle. = The snow covered the whole valley. ~ ha coperto>è coperto ; coperto
-La crosta non deve bruciare! = The crust mustn't burn! ~ La crosta>Il crosta ; crosta
-Mio nonno mangia solo la crosta del pane. = My grandfather only eats the crust of the bread. ~ Mio nonno>Il mio nonno ; crosta
+La crosta non deve{dovere|must} bruciare! = The crust mustn't burn! ~ La crosta>Il crosta ; crosta
+Mio nonno mangia solo la crosta del pane. = My grandfather only eats the crust of the bread. ~ la crosta>il crosta ; crosta
 
 lesson: una-festa-di-paese | Una festa di paese | free
 concept: passivo | la festa è organizzata dal comune: essere + participle, da for who does it.
@@ -67,7 +67,7 @@ Abbiamo celebrato il compleanno del nonno in campagna. = We celebrated Grandad's
 La banda suona per tutta la notte. = The band plays all night long. ~ suona>suonano ; banda
 Mio zio suona la chitarra nella banda. = My uncle plays the guitar in the band. ~ suona>gioca ; suona
 Questa festa ha un'origine antica. = This festival has ancient origins. ~ un'origine>un origine ; antica
-Qual è l'origine del tuo nome? = What's the origin of your name? ~ Qual è>Quale sono ; l'origine/l'amico/l'inizio/l'errore
+Qual è l'origine del tuo nome? = What's the origin of your name? ~ Qual è>Quale sono ; l'origine/l'amico/l'uscita/l'errore
 Tutto il paese{|village} partecipa alla festa. = The whole village takes part in the festival. ~ partecipa>partecipano ; partecipa
 Hanno partecipato più di mille persone. = More than a thousand people took part. ~ Hanno partecipato>Sono partecipati ; partecipato
 È una festa religiosa, ma ci vengono tutti. = It's a religious festival, but everybody comes. ~ vengono>viene ; religiosa
@@ -88,8 +88,8 @@ Lidia: Il ripieno è di mandorle. Poi si lascia riposare tutto. = The filling is
 Emma: Per quanto tempo? = For how long?
 Lidia: Ah, questo è il segreto! Ogni anno alla sagra vince il mio dolce. = Ah, that's the secret! Every year my cake wins at the festival.
 Emma: Da quanti anni partecipa? = How many years have you been taking part?
-Lidia: Da quaranta. E da quaranta anni tutti mi chiedono la ricetta. = Forty. And for forty years everyone has been asking me for the recipe.
-Emma: Signora... cosa c'è in questa busta? "Torte pronte, pasticceria Conti". = Mrs Lidia... what's in this bag? "Ready-made cakes, Conti's pastry shop".
+Lidia: Da quaranta. E da quarant'anni{anno|forty years} tutti mi chiedono la ricetta. = Forty. And for forty years everyone has been asking me for the recipe.
+Emma: Signora... cosa c'è scritto{scrivere|written} su questa busta? "Torte pronte, pasticceria Conti". = Mrs Lidia... what does it say on this bag? "Ready-made cakes, Conti's pastry shop".
 Lidia: Piano, piano! C'è una folla, qui! = Quiet, quiet! There's a crowd here!
 Emma: Allora è questo l'ingrediente segreto! = So that's the secret ingredient!
 ? What does Lidia refuse to tell at first? | her age | *her recipe | her name
@@ -105,7 +105,7 @@ concept: passivo | è stato inventato, è stata portata = it was invented, it wa
 + leggenda (la) = legend ; say lej-JEN-da
 + re (il) = king ; the same in the plural: i re ^ a king with a crown
 + viaggiatore [viaggiatore/viaggiatrice] (il) = traveller ; a woman is una viaggiatrice ^ a traveller with a bundle and a stick
-+ importare [importo/importi/importa/importato] = to import; to matter ; non importa = it doesn't matter
++ importare [importo/importi/importa/importato] = to import ; also to matter: non importa = it doesn't matter
 + esatto [esatto/esatta] = exact ; Esatto! = Exactly!
 + scoperta (la) = discovery ; from scoprire
 + epoca (l'f) = age, era ; stress on the first part: EH-po-ka
@@ -119,7 +119,7 @@ Mia nonna era contadina. = My grandmother was a farmer. ~ era>aveva ; contadina/
 Il pomodoro si è diffuso a poco a poco. = The tomato spread little by little. ~ si è diffuso>si ha diffuso ; diffuso
 Le notizie si diffondono in un minuto. = News spreads in a minute. ~ si diffondono>si diffonde ; diffondono
 La leggenda parla di un animale sotto il Vesuvio. = The legend tells of an animal under Mount Vesuvius. ~ La leggenda>Il leggenda ; leggenda
-È solo una leggenda, non è successo davvero. = It's only a legend, it didn't really happen. ~ non è successo>non ha successo ; leggenda
+È solo una leggenda, non è successo davvero. = It's only a legend, it didn't really happen. ~ non è successo>no è successo ; leggenda
 Secondo la leggenda, il re aveva due cuochi. = According to the legend, the king had two cooks. ~ il re>lo re ; re/sagra/crosta/banda
 I re mangiavano con le mani. = Kings used to eat with their hands. ~ mangiavano>mangiava ; mangiavano
 Un viaggiatore ha portato questa pianta dall'Asia. = A traveller brought this plant from Asia. ~ ha portato>è portato ; viaggiatore
@@ -131,7 +131,7 @@ Esatto, hai capito subito! = Exactly, you understood straight away! ~ hai capito
 Questa scoperta ha cambiato la nostra cucina. = This discovery changed our cooking. ~ la nostra>nostra ; scoperta
 Ogni viaggio è una scoperta. = Every journey is a discovery. ~ Ogni viaggio>Ogni viaggi ; scoperta
 In quell'epoca lo zucchero era molto caro. = In that age sugar was very expensive. ~ lo zucchero>il zucchero ; zucchero
-Ogni epoca ha i suoi sapori. = Every age has its flavours. ~ i suoi>suoi ; epoca/cortile/secolo/re
+Ogni epoca ha i suoi sapori. = Every age has its flavours. ~ i suoi>suoi ; epoca/epoche/secoli/cortili
 
 lesson: cose-di-casa | Cose di casa | things
 concept: alterati | regalo → regalino (small, dear); casa → casetta; libro → librone (big).
@@ -166,13 +166,13 @@ Li dipinge uno per uno. = She paints them one by one. ~ Li dipinge>Le dipinge li
 Ho dipinto la porta di verde. = I painted the door green. ~ Ho dipinto>Sono dipinto ; dipinto
 Il tavolo di legno è di mio nonno. = The wooden table is my grandfather's. ~ di legno>del legno di ; tavolo
 Il legno è ancora umido. = The wood is still damp. ~ Il legno>La legno ; legno
-Ogni oggetto ha una storia. = Every object has a story. ~ Ogni oggetto>Ogni oggetti ; oggetto/oggetti/leggenda/scoperta
+Ogni oggetto ha una storia. = Every object has a story. ~ Ogni oggetto>Ogni oggetti ; oggetto/oggetti/scoperte/leggende
 Al mercato si vendono vecchi oggetti. = They sell old objects at the market. ~ si vendono>si vende ; vendono
 
 task: spiega-una-tradizione | Explain a dish or a festival from your country to an Italian friend: say what it is and when people eat or celebrate it, how it's made or what people do, where it comes from, and why you like it.
 - say what it is: è un piatto | è un dolce | è una festa | è una torta | è una zuppa | si chiama | è una tradizione | è un pane
-- say when: a Natale | a Pasqua | in inverno | in estate | in autunno | in primavera | ogni anno | la domenica | per la festa | a dicembre | a settembre | quando
-- explain how it's made or what people do: si prepara | si mangia | si mangiano | si aggiunge | si aggiungono | si mette | si cuoce | si mescola | si balla | si canta | si taglia | si fa
-- say where it comes from: origine | viene da | è nato | è nata | antico | antica | secolo | secoli | tradizione | leggenda | contadini | inventato
+- say when: a Natale | a Pasqua | in inverno | in estate | in autunno | in primavera | ogni anno | la domenica | ad agosto | a dicembre | a Capodanno | quando
+- explain how it's made or what people do: si prepara | si mangia | si mangiano | si aggiunge | si aggiungono | si mette | si usa | si preparano | si mescola | si balla | si canta | si fa
+- say where it comes from: un'origine | viene da | viene dal | viene dalla | è nato | è nata | antico | antica | secoli | leggenda | contadini | inventato
 - say why you like it: mi piace | mi piacciono | preferito | preferita | buonissimo | buonissima | mi ricorda | perché | famiglia | tutti insieme | sapore
 model: È un dolce del mio paese e si prepara a Natale. Si mescolano la farina, il burro e le uova, poi si aggiunge la frutta e si cuoce per due ore. Ha un'origine antica: era il dolce dei contadini. Mi piace perché lo facciamo tutti insieme, con la nonna.

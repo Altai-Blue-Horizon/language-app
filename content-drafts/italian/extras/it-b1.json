@@ -576,8 +576,7 @@
   "ho-cominciato-a/w:inizio": {
    "lesson": "ho-cominciato-a",
    "gap": [
-    "vita-51",
-    "spero-83"
+    "vita-51"
    ],
    "whole": [
     "vita-50",
@@ -1150,8 +1149,7 @@
   "pregi-e-difetti/w:pregio": {
    "lesson": "pregi-e-difetti",
    "gap": [
-    "carat-5",
-    "carat-6"
+    "carat-5"
    ],
    "whole": [
     "carat-5",
@@ -1618,7 +1616,6 @@
     "carat-42",
     "carat-43",
     "bene-46",
-    "guast-19",
     "impre-12"
    ],
    "choices": [
@@ -2022,7 +2019,6 @@
   "ci-siamo-chiariti/w:calmarsi": {
    "lesson": "ci-siamo-chiariti",
    "gap": [
-    "carat-78",
     "carat-79"
    ],
    "whole": [
@@ -2053,6 +2049,7 @@
    "whole": [
     "carat-80",
     "carat-81",
+    "impre-89",
     "cultu-69"
    ],
    "choices": [
@@ -2073,8 +2070,7 @@
   "ci-siamo-chiariti/w:compromesso": {
    "lesson": "ci-siamo-chiariti",
    "gap": [
-    "carat-82",
-    "carat-83"
+    "carat-82"
    ],
    "whole": [
     "carat-82",
@@ -2392,7 +2388,6 @@
   "spero-che-sia-vero/w:fiducioso": {
    "lesson": "spero-che-sia-vero",
    "gap": [
-    "spero-12",
     "spero-13"
    ],
    "whole": [
@@ -3400,7 +3395,6 @@
   "sono-stressato/w:stressato": {
    "lesson": "sono-stressato",
    "gap": [
-    "bene-6",
     "bene-7"
    ],
    "whole": [
@@ -3426,8 +3420,7 @@
   "sono-stressato/w:nervoso": {
    "lesson": "sono-stressato",
    "gap": [
-    "bene-8",
-    "bene-9"
+    "bene-8"
    ],
    "whole": [
     "bene-8",
@@ -3453,11 +3446,13 @@
    "lesson": "sono-stressato",
    "gap": [
     "bene-10",
-    "bene-11"
+    "bene-11",
+    "bene-93"
    ],
    "whole": [
     "bene-10",
-    "bene-11"
+    "bene-11",
+    "bene-93"
    ],
    "choices": [
     [
@@ -3551,7 +3546,6 @@
   "sono-stressato/w:esaurito": {
    "lesson": "sono-stressato",
    "gap": [
-    "bene-18",
     "bene-19"
    ],
    "whole": [
@@ -4397,8 +4391,7 @@
   "piccoli-cambiamenti/w:regolare": {
    "lesson": "piccoli-cambiamenti",
    "gap": [
-    "bene-92",
-    "bene-93"
+    "bene-92"
    ],
    "whole": [
     "bene-92",
@@ -5395,8 +5388,7 @@
    ],
    "whole": [
     "prest-80",
-    "prest-81",
-    "guast-40"
+    "prest-81"
    ],
    "choices": [
     [
@@ -6904,6 +6896,7 @@
    "whole": [
     "guast-12",
     "guast-15",
+    "guast-19",
     "guast-26",
     "guast-34",
     "guast-35"
@@ -7165,7 +7158,8 @@
    ],
    "whole": [
     "guast-38",
-    "guast-39"
+    "guast-39",
+    "guast-40"
    ],
    "choices": [
     [
@@ -13153,7 +13147,6 @@
   "e-finita-bene/w:sollievo": {
    "lesson": "e-finita-bene",
    "gap": [
-    "impre-80",
     "impre-81"
    ],
    "whole": [
@@ -13256,8 +13249,7 @@
     "impre-88"
    ],
    "whole": [
-    "impre-88",
-    "impre-89"
+    "impre-88"
    ],
    "choices": [
     [

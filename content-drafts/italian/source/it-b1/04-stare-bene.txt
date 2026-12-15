@@ -9,19 +9,19 @@ concept: condizionale | farei, andrei, dormirei = I would do, go, sleep: -ei, -e
 + periodo (il) = period, time ; stress on the second part: peh-REE-o-do
 + intero [intero/intera] = whole, entire ; stress on the second part: een-TEH-ro
 + staccare [stacco/stacchi/stacca/staccato] = to switch off, to take a break ; also to detach, to unplug
-+ esaurito [esaurito/esaurita] = exhausted, burnt out; sold out ; biglietti esauriti = sold out
++ esaurito [esaurito/esaurita] = exhausted, burnt out ; also sold out: biglietti esauriti
 + cuore (il) = heart ; say KWO-reh ^ a red heart
 + battere [batto/batti/batte/battuto] = to beat ; stress on the first part: BAT-teh-reh
 + silenzio (il) = silence, quiet ; say see-LEN-tsyo
-Dormirei tutto il giorno! = I could sleep all day! ~ tutto il giorno>tutto giorno ; Dormirei/Dormire/Dormito/Dormivo
-Cosa faresti senza il telefono per una settimana? = What would you do without your phone for a week? ~ Cosa faresti>Cosa fareste tu ; faresti/farei/fare/fatto
-Andremmo volentieri in montagna, ma non abbiamo tempo. = We'd love to go to the mountains, but we have no time. ~ Andremmo>Anderemmo ; Andremmo/Andare/Andato/Andiamo
+Dormirei tutto il giorno! = I could sleep all day! ~ tutto il giorno>tutto giorno ; giorno/giorni/giornata/notte
+Cosa faresti senza il telefono per una settimana? = What would you do without your phone for a week? ~ Cosa faresti>Cosa fareste tu ; settimana/giorno/mese/settimane
+Andremmo volentieri in montagna, ma non abbiamo tempo. = We'd love to go to the mountains, but we have no time. ~ Andremmo>Anderemmo ; Andremmo/Andare/Andato/Andrei
 Lo stress non fa bene a nessuno. = Stress isn't good for anybody. ~ Lo stress>Il stress ; stress/gesto/silenzio/malinteso
 Correre è un rimedio per lo stress. = Running is a remedy for stress. ~ lo stress>il stress ; rimedio
-Da quando lavoro qui sono più stressata. = Since I've been working here I've been more stressed. ~ sono più>ho più ; stressata
+Da quando lavoro qui sono più stressata. = Since I've been working here I've been more stressed. ~ sono più>ho più ; lavoro/lavorare/lavorato/lavorano
 Siete tutti stressati prima delle feste. = You're all stressed before the holidays. ~ delle feste>di le feste ; stressati
 Perché sei così nervoso oggi? = Why are you so on edge today? ~ sei così>hai così ; nervoso
-Quando bevo troppo caffè sono nervosa. = When I drink too much coffee I'm on edge. ~ troppo caffè>troppa caffè ; nervosa
+Quando bevo troppo caffè sono nervosa. = When I drink too much coffee I'm on edge. ~ troppo caffè>troppa caffè ; bevo
 Questo ritmo è troppo veloce per me. = This pace is too fast for me. ~ Questo ritmo>Questa ritmo ; ritmo
 Vorrei vivere con un ritmo più tranquillo. = I'd like to live at a quieter pace. ~ Vorrei vivere>Vorrei vivo ; ritmo
 È stato un periodo difficile per tutti. = It was a difficult time for everyone. ~ È stato>Ha stato ; periodo
@@ -29,12 +29,12 @@ In questo periodo dormo poco. = I'm not sleeping much at the moment. ~ dormo poc
 Ho dormito una giornata intera. = I slept for a whole day. ~ Ho dormito>Sono dormito ; intera
 Ha mangiato l'intera torta da solo! = He ate the whole cake by himself! ~ Ha mangiato>È mangiato ; torta/dolce/gelato/formaggio
 Vorrei proprio staccare per qualche giorno. = I'd really like to switch off for a few days. ~ qualche giorno>qualche giorni ; staccare/stacco/staccato/battuto
-Stacca il telefono e vieni a cena! = Put your phone away and come to dinner! ~ il telefono>lo telefono ; Stacca/Staccare/Staccato/Staccavo
-Alla fine dell'anno sono sempre esaurita. = I'm always worn out at the end of the year. ~ sono sempre>ho sempre ; esaurita
+Stacca il telefono e vieni a cena! = Unplug the phone and come to dinner! ~ il telefono>lo telefono ; Stacca/Staccare/Staccato/Staccavo
+Alla fine dell'anno sono sempre esaurita. = I'm always worn out at the end of the year. ~ sono sempre>ho sempre ; sempre/mai/niente/nessuno
 I biglietti per il concerto sono esauriti. = The concert tickets are sold out. ~ esauriti>esaurito ; esauriti
 Camminare fa bene al cuore. = Walking is good for the heart. ~ al cuore>a il cuore ; cuore
 Ha un cuore grande e aiuta tutti. = She has a big heart and helps everyone. ~ un cuore>una cuore ; cuore
-Il cuore mi batteva forte. = My heart was beating fast. ~ Il cuore>La cuore ; batteva
+Il cuore mi batteva forte. = My heart was pounding. ~ Il cuore>La cuore ; batteva
 Il cuore batte più piano quando dormiamo. = The heart beats more slowly when we sleep. ~ batte>batti ; batte
 Lascerei la città solo per il silenzio. = I'd leave the city just for the quiet. ~ la città>il città ; silenzio/stress/pace/periodi
 Silenzio, per favore: il bambino dorme! = Quiet, please: the baby's asleep! ~ il bambino dorme>il bambino dormono ; dorme
@@ -52,8 +52,8 @@ concept: al-tuo-posto | al posto tuo + conditional: al posto tuo dormirei di pi�
 +p fare-a-meno | fare a meno di | to do without | Non posso fare a meno del caffè.
 + forza (la) = strength ; Forza! = Come on!; say FOR-tsa ^ a bent arm with a muscle
 + realistico [realistico/realistica] = realistic ; stress: reh-a-LEES-tee-ko
-Al posto tuo dormirei di più. = If I were you, I'd sleep more. ~ dormirei>dormo ; dormirei/dormire/dormirò/dormivo
-Al posto suo non direi niente. = If I were him, I wouldn't say anything. ~ non direi>direi ; niente/qualcosa/tutto/molto
+Al posto tuo dormirei di più. = If I were you, I'd sleep more. ~ dormirei>dormire ; dormirei/piovere/dormire/dormito
+Al posto suo non direi niente. = If I were him, I wouldn't say anything. ~ non direi>direi ; posto/parte/casa/idea
 Se fossi in te, parlerei con un medico. = If I were you, I'd talk to a doctor. ~ parlerei>parlerò ; parlerei/parlare/parlato/parlerà
 Se fossi in te, cambierei lavoro. = If I were you, I'd change jobs. ~ cambierei>cambiarei ; cambierei/cambiare/cambiato/cambierò
 Cerco un equilibrio tra il lavoro e la famiglia. = I'm looking for a balance between work and family. ~ un equilibrio>un'equilibrio ; equilibrio/forza/speranza/regola
@@ -72,13 +72,13 @@ Sta' attenta, quella strada è pericolosa! = Be careful, that road is dangerous!
 Sei stato poco attento a lezione. = You weren't paying much attention in class. ~ Sei stato>Hai stato ; attento
 Non [posso fare a meno|I can't do without]fare-a-meno della musica. = I can't do without music. ~ della musica>la musica ; musica
 Potresti [fare a meno|do without]fare-a-meno dello zucchero? = Could you do without sugar? ~ dello zucchero>del zucchero ; Potresti
-Forza, siamo quasi in cima! = Come on, we're almost at the top! ~ siamo quasi>abbiamo quasi ; Forza/Forte/Difficile/Regola
+Forza, siamo quasi in cima! = Come on, we're almost at the top! ~ siamo quasi>abbiamo quasi ; Forza/Difficile/Regola/Regole
 Non ho la forza di alzarmi. = I don't have the strength to get up. ~ di alzarmi>di alzo ; forza
 Datti{dare|give yourself} un obiettivo realistico. = Set yourself a realistic goal. ~ un obiettivo>un'obiettivo ; realistico
 Non è un'idea molto realistica. = It's not a very realistic idea. ~ un'idea>un idea ; realistica
 
-story: la-sveglia-di-luca | La giornata perfetta
-gloss: addormentato = asleep
+story: la-sveglia-di-luca | Spegni tutto!
+
 Luca: Emma, sono esaurito. In questo periodo dormo quattro ore. = Emma, I'm worn out. I'm sleeping four hours a night at the moment.
 Emma: Solo quattro? Al posto tuo andrei a letto prima. = Only four? If I were you, I'd go to bed earlier.
 Luca: Non posso. La sera rispondo ai messaggi di lavoro. = I can't. In the evenings I answer work messages.
@@ -91,7 +91,7 @@ Luca: Emma! Sono le dieci. Ha funzionato: sono tranquillissimo! = Emma! It's ten
 Emma: Luca, sono le dieci... e tu mi stai telefonando! = Luca, it's ten o'clock... and you're phoning me!
 Luca: Ah. È vero. Però sono a letto da un'ora! = Ah. That's true. But I've been in bed for an hour!
 Emma: Buonanotte, Luca. Spegni tutto! = Good night, Luca. Switch everything off!
-? Why doesn't Luca sleep enough? | His bed is uncomfortable | *He answers messages at night | The neighbours are noisy
+? Why doesn't Luca sleep enough? | His bed is uncomfortable | *He answers work messages in the evening | The neighbours are noisy
 ? What does Emma advise? | *Turning the phone off at nine | Drinking less coffee | Changing jobs
 ? How does the evening end? | Luca falls asleep at nine | Luca reads a whole book | *Luca phones Emma from bed
 
@@ -105,7 +105,7 @@ concept: domande-indirette | mi chiede se fumo, vuole sapere da quando: a questi
 + pressione (la) = pressure, blood pressure ; say press-SYOH-neh ^ an arm with a blood pressure cuff
 + gonfio [gonfio/gonfia] = swollen ^ a swollen ankle
 + osso (l'm) = bone ; plural le ossa ^ a white bone
-+ gesso (il) = plaster cast; chalk ^ a leg in plaster with signatures on it
++ gesso (il) = plaster cast ; also chalk ^ a leg in plaster with signatures on it
 + radiografia (la) = X-ray ; stress near the end: ra-dyo-gra-FEE-a ^ an X-ray picture of a hand
 + caviglia (la) = ankle ; say ka-VEE-lya ^ an ankle above a foot
 Il medico mi chiede se dormo bene. = The doctor asks me whether I sleep well. ~ se dormo>che dormo ; chiede
@@ -141,7 +141,7 @@ concept: sempre-piu | sempre più facile = easier and easier; bene → meglio: d
 + notare [noto/noti/nota/notato] = to notice
 + motivazione (la) = motivation ; say mo-tee-va-TSYOH-neh
 + costanza (la) = perseverance, sticking at it ; say kos-TAN-tsa
-+ aspetto (l'm) = aspect; appearance ; hai un bell'aspetto = you look well
++ aspetto (l'm) = aspect ; also appearance: hai un bell'aspetto = you look well
 + veramente = really, truly
 + regolare [regolare/regolari] = regular
 + peso (il) = weight ^ a kitchen scale
@@ -165,7 +165,7 @@ Hai un aspetto molto stanco. = You look very tired. ~ un aspetto>un'aspetto ; as
 È veramente un bel risultato. = It really is a good result. ~ un bel>un bello ; risultato
 Adesso mi sento veramente meglio. = Now I really feel better. ~ mi sento>mi senta ; veramente/nessuno/costanza/motivazione
 Mangiare a orari regolari fa bene allo stomaco. = Eating at regular times is good for your stomach. ~ allo stomaco>al stomaco ; regolari
-Il cuore è regolare, stia tranquillo. = Your heartbeat is regular, don't worry. ~ è regolare>ha regolare ; regolare
+Il ritmo del cuore è regolare, stia tranquillo. = Your heartbeat is regular, don't worry. ~ Il ritmo>La ritmo ; ritmo
 Il peso non è tutto. = Weight isn't everything. ~ Il peso>La peso ; peso
 Qual è il peso del pacco? = What's the weight of the parcel? ~ del pacco>della pacco ; peso
 Insieme troveremo una soluzione. = We'll find a solution together. ~ una soluzione>un soluzione ; soluzione
@@ -174,7 +174,7 @@ Dopo un mese mi sono data{dare|given} un premio. = After a month I gave myself a
 Il primo premio è un viaggio a Londra. = First prize is a trip to London. ~ un viaggio>una viaggio ; premio
 
 task: consiglia-un-amico | A friend is tired and stressed. Ask about it, say what you notice, give two pieces of advice with a reason, tell about something that helped you, and say something encouraging.
-- ask or say what you notice: come stai | cosa succede | che succede | sembri | hai l'aspetto | stanco | stanca | stressato | stressata | nervoso | nervosa | da quando
+- ask or say what you notice: come stai | succede | come va | sembri | aspetto | stanco | stanca | stressato | stressata | nervoso | nervosa | da quando
 - give advice: al posto tuo | se fossi in te | dovresti | potresti | ti consiglio | è meglio | bisogna | è importante | prova
 - say why it helps: perché | così | aiuta | fa bene | fa male | meglio | energia
 - tell what helped you: anch'io | anche io | anche a me | ho cominciato | ho iniziato | ho smesso | per me | mi ha aiutato | mi aiuta | un anno fa | qualche anno fa | a poco a poco

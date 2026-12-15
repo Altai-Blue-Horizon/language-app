@@ -18,18 +18,18 @@ Il quadro ha colori vivi{vivo|bright} e una luce calda. = The painting has brigh
 La pittrice vive ancora a Siena. = The painter still lives in Siena. ~ vive>vivi ; pittrice
 La mostra è aperta fino a domenica. = The exhibition is open until Sunday. ~ è aperta>è aperto ; mostra
 Siamo andati a una mostra di vecchie foto. = We went to an exhibition of old photos. ~ Siamo andati>Abbiamo andati ; mostra/sfondo/museo/quadri
-Mi mostri le foto del viaggio? = Will you show me the photos of your trip? ~ le foto>la foto ; foto/fotocopia/quadro/film
+Mi mostri le foto del viaggio? = Will you show me the photos of your trip? ~ del viaggio>dello viaggio ; foto/fotocopia/quadro/film
 La guida ci ha mostrato i quadri più belli. = The guide showed us the most beautiful paintings. ~ ci ha mostrato>ci è mostrato ; mostrato
 La scultura è di legno e ha due secoli. = The sculpture is made of wood and is two centuries old. ~ è di legno>ha di legno ; scultura
 In giardino ci sono molte sculture. = There are many sculptures in the garden. ~ ci sono>c'è ; sculture
 In primo piano si vede una donna con un libro. = In the foreground you see a woman with a book. ~ una donna>un donna ; donna
 C'è un cane in primo piano. = There's a dog in the foreground. ~ un cane>una cane ; cane
 Sullo sfondo ci sono le montagne. = There are mountains in the background. ~ Sullo sfondo>Sul sfondo ; montagne
-Chi è quell'uomo{uomo} sullo sfondo? = Who's that man in the background? ~ sullo sfondo>sul sfondo ; Chi/Che/Cosa/Quale
+Chi è quell'uomo{uomo} sullo sfondo? = Who's that man in the background? ~ sullo sfondo>sul sfondo ; Chi/Qualcuno/Ognuno/Mentre
 Il pesce è ancora vivo{vivo|alive}! = The fish is still alive! ~ è ancora vivo>ha ancora vivo ; vivo
 Quest'opera{opera|work} è bellissima. = This work is beautiful. ~ è bellissima>è bellissimo ; bellissima
 Stasera andiamo all'opera. = We're going to the opera tonight. ~ all'opera>a l'opera ; andiamo
-Le sue opere si trovano in tutto il mondo. = His works are found all over the world. ~ si trovano>si trova ; opere
+Le sue opere si trovano in tutto il mondo. = His works are found all over the world. ~ Le sue opere>Le sue opera ; opere
 Il ritratto è piccolo, ma pieno di vita. = The portrait is small but full of life. ~ pieno di vita>pieno da vita ; ritratto
 Ha fatto un ritratto di sua madre. = He did a portrait of his mother. ~ di sua madre>della sua madre ; ritratto
 Mi hanno colpito gli occhi del bambino. = I was struck by the child's eyes. ~ Mi hanno colpito>Mi ha colpito ; colpito
@@ -53,25 +53,25 @@ concept: cui | il libro di cui tutti parlano, la città in cui è ambientata la 
 È il romanzo di cui tutti parlano. = It's the novel everyone is talking about. ~ di cui>di che ; cui/che/quale/cosa
 La città in cui vive{vivere} il protagonista non esiste. = The city the main character lives in doesn't exist. ~ in cui>in che ; esiste
 L'autrice ha scritto dieci romanzi. = The author has written ten novels. ~ dieci romanzi>dieci romanzo ; romanzi
-L'autore racconta la vita di un artigiano. = The author tells the life of a craftsman. ~ L'autore racconta>L'autore raccontano ; L'autore/L'epoca/L'opera/L'idea
+L'autore racconta la vita di un artigiano. = The author tells the story of a craftsman's life. ~ L'autore racconta>L'autore raccontano ; L'autore/L'idea/L'uscita/L'età
 L'ultimo capitolo è una sorpresa. = The last chapter is a surprise. ~ è una sorpresa>è un sorpresa ; capitolo/capitoli/pagina/poesia
 Leggo un capitolo ogni sera. = I read a chapter every evening. ~ ogni sera>ogni sere ; capitolo
 La protagonista è una ragazza testarda. = The main character is a stubborn girl. ~ una ragazza>un ragazza ; protagonista/protagonisti/romanzo/quadro
 Il protagonista perde la memoria. = The main character loses his memory. ~ perde>perdi ; memoria
 Il film è ambientato a Napoli. = The film is set in Naples. ~ è ambientato>ha ambientato ; ambientato
-La storia è ambientata nel futuro. = The story is set in the future. ~ nel futuro>in futuro il ; ambientata
+La storia è ambientata nel futuro. = The story is set in the future. ~ è ambientata>ha ambientata ; ambientata
 Un libro avvincente si legge in due giorni. = A gripping book takes two days to read. ~ in due giorni>in due giorno ; avvincente
 Le prime pagine non sono molto avvincenti. = The first pages aren't very gripping. ~ avvincenti>avvincente ; avvincenti
 Nell'ultimo capitolo c'è un colpo di scena. = There's a twist in the last chapter. ~ c'è un>ci sono un ; capitolo/capitoli/recensione/pagine
 Non ti racconto il colpo di scena! = I won't tell you the twist! ~ Non ti racconto>Non te racconto ; racconto
 Ho letto una bella recensione. = I read a good review. ~ una bella>un bella ; recensione
 Le recensioni non sono sempre giuste. = Reviews aren't always fair. ~ giuste>giusti ; recensioni
-So questa poesia a memoria. = I know this poem by heart. ~ So>Conosci io ; poesia
-Da giovane scriveva poesie sul mare. = When she was young she wrote poems about the sea. ~ sul mare>su il mare ; poesie/poesia/recensione/autore
-Che genere di musica ascolti? = What kind of music do you listen to? ~ Che genere>Che un genere ; genere/generi/fantasia/poesia
+So questa poesia a memoria. = I know this poem by heart. ~ questa poesia>questa poesie ; poesia
+Da giovane scriveva poesie sul mare. = When she was young she wrote poems about the sea. ~ sul mare>su il mare ; poesie/romanzo/recensione/autore
+Che genere di musica ascolti? = What kind of music do you listen to? ~ Che genere>Che un genere ; genere/fantasia/poesia/mistero
 Non leggo molto questo genere di libri. = I don't read this kind of book much. ~ questo genere>questa genere ; genere
 I bambini hanno molta fantasia. = Children have a lot of imagination. ~ molta fantasia>molto fantasia ; fantasia
-Con un po' di fantasia tutto diventa un gioco. = With a little imagination everything becomes a game. ~ diventa>diventi ; fantasia/mistero/vivi/opere
+Con un po' di fantasia tutto diventa un gioco. = With a little imagination everything becomes a game. ~ diventa>diventi ; fantasia/vivi/opere/avvincente
 Chi ha preso il quadro? È un mistero! = Who took the painting? It's a mystery! ~ È un mistero>È una mistero ; mistero
 Mi piacciono le storie piene di misteri. = I like stories full of mysteries. ~ Mi piacciono>Mi piace ; storie
 
@@ -79,7 +79,7 @@ story: la-donna-del-quadro | La donna del quadro
 gloss: sorriso = smile
 gloss: naso = nose
 Guida: In primo piano vedete una donna. Nessuno conosce il suo nome. = In the foreground you see a woman. Nobody knows her name.
-Emma: Che mistero! Mi colpisce il suo sorriso. = What a mystery! Her smile strikes me.
+Emma: Che mistero! Mi colpisce il suo sorriso. = What a mystery! I'm struck by her smile.
 Sara: A me colpisce il cappello. Sembra una torta! = What strikes me is the hat. It looks like a cake!
 Guida: Il pittore ha lavorato a questo ritratto per sei anni. = The painter worked on this portrait for six years.
 Sara: Sei anni seduta? Povera donna! = Six years sitting down? Poor woman!
@@ -123,10 +123,10 @@ Qual è il significato di questa parola? = What's the meaning of this word? ~ il
 Ogni colore ha un significato. = Every colour has a meaning. ~ Ogni colore>Ogni colori ; significato
 Come interpreti questo sogno? = How do you interpret this dream? ~ Come interpreti>Come interpreta tu ; interpreti
 Ogni attore interpreta due personaggi. = Every actor plays two characters. ~ Ogni attore>Ogni attori ; interpreta
-Nei suoi occhi c'era molta tristezza. = There was a lot of sadness in her eyes. ~ molta tristezza>molto tristezza ; tristezza
+Nei suoi occhi c'era molta tristezza. = There was a lot of sadness in her eyes. ~ c'era>c'erano ; tristezza
 Canta per dimenticare la tristezza. = She sings to forget her sadness. ~ per dimenticare>per dimentica ; tristezza
 Ha pianto di gioia. = He cried for joy. ~ Ha pianto>È pianto ; gioia/significato/commovente/profondo
-I figli sono la nostra gioia. = Our children are our joy. ~ la nostra>nostra ; gioia
+I figli sono la nostra gioia. = Our children are our joy. ~ la nostra>il nostra ; gioia
 La prima scena è in un teatro vuoto. = The first scene is in an empty theatre. ~ un teatro>una teatro ; scena
 Ho dovuto guardare due volte la scena finale. = I had to watch the final scene twice. ~ Ho dovuto guardare>Ho dovuto guardato ; scena
 La musicista suona a memoria. = The musician plays by heart. ~ La musicista suona>La musicista suono ; suona
@@ -168,12 +168,12 @@ Tutte le fiabe finiscono con "e vissero felici e contenti". = All fairy tales en
 Il gigante viveva in una casetta. = The giant lived in a tiny house. ~ in una casetta>in un casetta ; casetta
 I giganti avevano un solo amico: un uccello. = The giants had only one friend: a bird. ~ avevano>aveva ; giganti
 Il cavallo è scappato nel bosco. = The horse ran away into the wood. ~ è scappato>è scappata ; scappato
-Non scappare, voglio solo parlare! = Don't run away, I only want to talk! ~ voglio solo parlare>voglio solo parlo ; scappare/scappa/scappato/mostra
+Non scappare, voglio solo parlare! = Don't run away, I only want to talk! ~ voglio solo parlare>voglio solo parlo ; scappare/spaventata/scappato/mostrato
 
 task: racconta-un-libro-o-un-quadro | Tell a friend about a book, a film or a picture you love: what it is and who made it, what it's about or what you can see, one scene or detail that struck you, how it made you feel, and who you'd recommend it to.
 - say what it is and who made it: libro | film | quadro | romanzo | fiaba | autore | autrice | regista | pittore | pittrice | scritto da | opera
-- say what it's about or what you can see: parla di | racconta | ambientato | ambientata | protagonista | in primo piano | sullo sfondo | si vede | si vedono | trama | c'è una | c'è un
-- name a scene or a detail: scena | mi ha colpito | mi colpisce | dettaglio | capitolo | finale | colpo di scena | a un certo punto | luce | colori | momento
-- say how it made you feel: mi ha fatto | mi fa | commovente | emozione | emozionante | gioia | tristezza | inquietante | mi sono commosso | mi sono commossa | avvincente | stupito
+- say what it's about or what you can see: parla | racconta | ambientato | ambientata | protagonista | in primo piano | sullo sfondo | si vede | si vedono | trama | c'è una | c'è un
+- name a scene or a detail: scena | colpito | mi colpisce | dettaglio | capitolo | finale | colpo di scena | a un certo punto | luce | colori | momento
+- say how it made you feel: mi ha fatto | mi fa | commovente | emozione | piaciuto | gioia | tristezza | inquietante | commosso | commossa | avvincente | piaciuta
 - recommend it: consiglio | ti consiglio | lo consiglio | la consiglio | dovresti | perfetto per | a chi | leggilo | guardalo | vale la pena | devi leggerlo | devi vederlo
 model: Il mio libro preferito è il romanzo di un'autrice di Trieste. È ambientato in un castello e la protagonista è una bambina coraggiosa. Mi ha colpito la scena in cui parla con il drago. Mi ha fatto ridere e piangere. Lo consiglio a chi legge{leggere|reads} le fiabe anche da grande.

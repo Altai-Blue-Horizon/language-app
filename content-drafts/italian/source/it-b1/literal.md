@@ -25,13 +25,13 @@ Com'è andata a finire la storia | com'è=how
 L'errore è evidente | a=to
 Camminando si scoprono | scoprono=discovers ; posti=places
 Preparo la cena prima che | tornino=come back
-Non è un addio, ci | ci=each other
+Non è un addio, ci | ci=we'll see each other
 Prima di partire ho salutato | partire=leaving
 Nel frattempo mio fratello | si=himself ; era=had ; sposato=got married
 Qualche anno prima mi ero | ero=had ; trasferita=moved
 Il cuore mi batteva forte | forte=fast
 Vorrei proprio staccare | proprio=really ; giorno=days
-Stacca il telefono e vieni | vieni=come
+Stacca il telefono e vieni | vieni=come ; stacca=unplug
 I biglietti per il concerto sono | esauriti=sold out
 Al posto tuo dormirei | posto=place ; di=- 
 Al posto suo non direi | posto=place ; suo=his
@@ -45,7 +45,7 @@ Sono contenta del risultato | del=with the
 Non hai notato niente | di=-
 Mangio meglio e dormo | di=-
 Vivendo da solo | da=on my own ; maturo=mature
-Ci sentiamo quasi ogni giorno | ci=each other ; sentiamo=we hear
+Ci sentiamo quasi ogni giorno | ci=we're in touch
 Non sono più in contatto | non=- ; sono=I'm no longer in touch
 Non perdere la speranza | non=don't
 Non perdere la pazienza | perdere=lose your patience
@@ -64,7 +64,7 @@ Un viaggiatore ha portato | portato=brought ; dall'asia=from Asia
 Non importa da dove | importa=it matters ; dove=where
 Ti ho portato un regalino | ti=to you ; portato=brought
 Il librone di ricette | ricette=recipes
-Che bella casetta | che=what a
+Che bella casetta | che=what a ; di=of
 È un cappello fatto a mano | costa=costs
 Li dipinge uno per uno | per=by
 Ho dipinto la porta | di=-
@@ -77,11 +77,10 @@ Il treno ci ha messo | ci=- ; messo=taken
 Senza corrente | corrente=power
 Mi serve una presa | mi=to me
 Quante prese ci sono | prese=sockets
-I pezzi di ricambio | pezzi=the spare parts
 Mi può fare la fattura | mi=to me ; può=can you
 Porto la macchina dal | porto=I take ; dal=to the
 Ho due lavori urgenti | da=- 
-Gentile signora Bruni | gentile=dear
+Gentile signora Bruni | gentile=dear ; le=to you
 In allegato trova | trova=you find
 Nessuno ci ha informati | del=about the
 Avrei bisogno di parlare | parlare=to speak
@@ -93,7 +92,7 @@ Ti presento la collega | ti=to you ; cui=whom
 Mi occupo delle visite | occupo=I am in charge ; guidate=guided
 Chi si occupa dei nuovi | si=- ; occupa=deals ; dei=with the ; nuovi=new
 L'incarico dura | l'incarico=the task
-Le scrivo per il posto | posto=job ; nel=at the
+Le scrivo per il posto | posto=job ; nel=at the ; le=to you
 Mi candido per il posto | posto=job
 Si è candidata a capo | a=as
 Quali competenze ha | ha=do you have
@@ -103,7 +102,6 @@ So cucinare sia la carne | so=I can ; sia=both ; sia=and
 Il mio punto debole | punto=point
 Ha la capacità di | altri=others
 Lavoro bene con gli altri | altri=others ; sono=I am
-Il candidato è arrivato | in=early
 Vorrei sapere se l'orario | l'orario=the timetable
 Mi può dire quando | mi=me ; può=can you
 A dicembre facciamo molti | straordinari=overtime hours
@@ -149,7 +147,7 @@ Se ognuno farà | ci=at it
 Chi si prende cura | si=-
 Porto sempre una borsa | porto=I carry
 È uno zaino con tre | una=one
-La cerniera è rotta da | da=on
+La cerniera è rotta da | da=since
 Se smarrisci la carta | smarrisci=you lose
 Mi chiedo dove sia | sia=is ; mia=my
 Ti sei mai chiesto | ti=yourself ; chiesto=asked
@@ -200,8 +198,66 @@ Elena lavora come | come=as
 Da una parte capisco te | dall'altra=on the other ; lei=her
 Da una parte c'è | dall'altra=on the other
 A dicembre faccio sempre | faccio=I do
-Asciuga le lacrime | ci=each other
+Asciuga le lacrime | ci=we'll see each other
 Il destino ci ha | ci=us ; fatti=made ; incontrare=meet
 Cosa significa | significa=means
 Vuole sapere se hai | vuole=he wants
 In altre parole, non vuole | vuole=he wants
+
+Cerco di capire il tuo punto di vista. | cerco=I try ; di=to ; capire=understand
+Ha torto, tuttavia bisogna ascoltarlo. | ascoltarlo=listen to him
+Non si preoccupi, signora, ci penso io. | si=yourself
+Siete tutti stressati prima delle feste. | feste=holidays
+Signora, Le controllo la pressione. | le=for you ; controllo=I check
+Il cane ha portato un osso in giardino. | portato=brought
+Te lo porto domani mattina. | porto=I bring
+La scaletta? Te la porto subito. | porto=I bring
+Porto io il sacco, è pesante. | porto=I carry
+La chiave? Gliela do stasera. | gliela=it to her
+I libri? Glieli ho già resi. | glieli=them to him
+Se Sara vuole dei fiori, gliene compro due. | gliene=of them for her
+È una bella idea: gliene parlerò. | gliene=about it to them
+Domani cena da me, passa parola! | da=at ; me=my place
+È una cosa riservata, non la dire a nessuno. | cosa=thing ; la=it
+Per curiosità, quanto l'hai pagato? | l'hai=it you have
+Non sa mantenere un segreto. | sa=he knows how to
+Il gatto si nasconde quando arriva qualcuno. | si=itself
+Hai pensato alla spesa? Sì, ci ho pensato. | spesa=shopping
+Secondo il regolamento, niente musica dopo le undici. | secondo=according to
+Qualcuno suona il campanello. | suona=rings
+Aiutiamo gli anziani a portare la spesa. | portare=carry ; spesa=shopping
+Le foto? Ve le mando stasera. | foto=photos
+Al primo piano abita una signora anziana. | signora=lady ; anziana=elderly
+I ragazzi si sono impegnati tanto. | si=themselves
+Non mi rendevo conto del problema. | non=not ; mi=I realised
+Si dovrebbe spegnere la luce di notte. | di=at
+In ottobre si raccolgono le mele. | raccolgono=picks
+Tutto sommato non ci possiamo lamentare. | ci=ourselves
+Al secondo respiro ero già più calma. | secondo=second
+Mi hanno colpito gli occhi del bambino. | del=of the
+Le recensioni non sono sempre giuste. | giuste=fair
+Ogni attore interpreta due personaggi. | interpreta=plays
+Ci serve un mediatore calmo. | ci=to us
+Una lacrima di gioia non fa male. | male=harm
+Il cioccolato si scioglie al sole. | si=itself
+La ceramica si rompe se cade. | si=itself ; cade=it falls
+Spegni il motore quando aspetti! | aspetti=you wait
+Le mando in allegato la fattura. | le=to you
+Il guasto ha portato molti disagi. | portato=created
+Sono rimasta in ufficio fino alle otto. | fino=until
+Sono molto motivata e imparo presto. | presto=fast
+Prima guadagnava bene, ma era sempre stanco. | prima=before ; era=he was
+Le iscrizioni sono aperte fino a venerdì. | fino=until
+Il sabato faccio sempre le commissioni. | commissioni=errands
+Studio solo per piacere, senza uno scopo preciso. | piacere=pleasure
+La leggenda parla di un animale sotto il Vesuvio. | vesuvio=Vesuvius
+L'Italia importa molto caffè. | l'italia=Italy
+La spina non entra nella presa. | entra=goes
+Togli la spina prima di pulire il forno. | togli=take out
+Hanno richiesto il mio diploma. | richiesto=asked for
+La direttrice precedente era più severa. | era=she was
+I ragazzi di quell'età sono già autonomi. | ragazzi=kids
+Mi distraggo sempre con il telefono. | distraggo=I get distracted
+L'ascensore si blocca almeno una volta al mese. | si=itself
+Gli adulti hanno meno tempo dei ragazzi. | dei=than the ; ragazzi=teenagers
+Innanzitutto, quanti anni hanno questi ragazzi? | ragazzi=kids

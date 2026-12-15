@@ -5,7 +5,7 @@ concept: cui | uno zaino con due tasche, di cui una rotta: cui helps to describe
 + imprevisto (l'm) = unexpected problem, hitch ; im + previsto = not foreseen
 + smarrire [smarrisco/smarrisci/smarrisce/smarrito] = to lose, to mislay ; as in oggetti smarriti
 + denuncia (la) = report (to the police) ; fare denuncia; say deh-NOON-cha
-+ etichetta (la) = label ^ a suitcase tag
++ etichetta (l'f) = label ^ a suitcase tag
 + contenuto (il) = contents ; il contenuto della valigia
 + riconoscere [riconosco/riconosci/riconosce/riconosciuto] = to recognise ; stress: ree-ko-NO-sheh-reh
 + cerniera (la) = zip ; say cher-NYEH-ra ^ a zip half open
@@ -22,7 +22,7 @@ Se smarrisci la carta, chiama subito la banca. = If you lose your card, call the
 Ho fatto denuncia alla polizia. = I reported it to the police. ~ Ho fatto>Sono fatto ; polizia
 Nella denuncia bisogna scrivere l'ora esatta. = In the report you have to write the exact time. ~ bisogna scrivere>bisogna scrive ; denuncia
 Sull'etichetta c'è il mio indirizzo. = My address is on the label. ~ c'è>ci sono ; indirizzo
-Ha perso l'etichetta durante il volo. = It lost its label during the flight. ~ durante il>durante del ; l'etichetta/l'aereo/l'ufficio/l'errore
+La valigia ha perso l'etichetta durante il volo. = The suitcase lost its label during the flight. ~ durante il>durante del ; l'etichetta/l'aereo/l'ufficio/l'errore
 Può descrivere il contenuto della valigia? = Can you describe the contents of the suitcase? ~ Può descrivere>Può descrive ; contenuto
 Il contenuto era quasi tutto bagnato. = The contents were almost all wet. ~ Il contenuto>La contenuto ; contenuto
 Riconosco la mia valigia dal colore. = I recognise my suitcase by its colour. ~ dal colore>dalla colore ; Riconosco/Riconoscere/Riconosciuto/Riconosce
@@ -31,7 +31,7 @@ La cerniera è rotta da ieri. = The zip has been broken since yesterday. ~ è ro
 Chiudi la cerniera, fa freddo! = Do up your zip, it's cold! ~ la cerniera>il cerniera ; cerniera
 Porto sempre lo zaino sulle spalle. = I always carry my rucksack on my shoulders. ~ lo zaino>il zaino ; spalle
 Mi fa male una spalla. = My shoulder hurts. ~ una spalla>un spalla ; spalla
-Mi chiedo dove sia finita la mia borsa. = I wonder where my bag has ended up. ~ Mi chiedo>Mi domanda io ; chiedo
+Mi chiedo dove sia finita la mia borsa. = I wonder where my bag has ended up. ~ la mia borsa>il mia borsa ; chiedo
 Ci chiediamo se il treno arriverà. = We're wondering whether the train will come. ~ Ci chiediamo>Si chiediamo ; chiediamo
 Ti sei mai chiesto{chiedersi|asked} perché viaggi? = Have you ever wondered why you travel? ~ Ti sei mai chiesto>Ti hai mai chiesto ; chiesto
 Dopo tre giorni ho ritrovato la valigia. = After three days I got my suitcase back. ~ ho ritrovato>sono ritrovato ; ritrovato
@@ -71,7 +71,7 @@ Mi sono arrangiata con poche parole di francese. = I got by with a few words of 
 Cerchiamo un alloggio per una notte. = We're looking for accommodation for one night. ~ un alloggio>un'alloggio ; alloggio/alternativa/denuncia/spalla
 L'alloggio è compreso nel prezzo. = Accommodation is included in the price. ~ è compreso>ha compreso ; compreso
 Siamo partiti di fretta e ho dimenticato tutto. = We left in a hurry and I forgot everything. ~ Siamo partiti>Abbiamo partiti ; partiti
-Perché vai sempre di fretta? = Why are you always in a hurry? ~ vai sempre>vada sempre ; vai
+Perché vai sempre di fretta? = Why are you always in a hurry? ~ di fretta>da fretta ; vai
 Abbiamo dormito in un piccolo villaggio. = We slept in a little village. ~ Abbiamo dormito>Siamo dormiti ; villaggio
 Nel villaggio c'è solo un negozio. = There's only one shop in the village. ~ Nel villaggio>Nella villaggio ; villaggio
 Facciamo una sosta ogni due ore. = We take a break every two hours. ~ una sosta>un sosta ; sosta
@@ -90,13 +90,13 @@ Paolo: Hai preso la valigia di un altro! = You've taken somebody else's suitcase
 Emma: Leggo l'etichetta: "Signor Melis, hotel Il Nido, al villaggio". È qui vicino! = I'm reading the label: "Mr Melis, Hotel Il Nido, in the village". It's near here!
 Signor Melis: Signora! Avevo quasi perso la speranza! = Madam! I had almost lost hope!
 Emma: Mi dispiace, sono uguali. E la mia? = I'm so sorry, they look the same. And mine?
-Signor Melis: È qui. Mi sono arrangiato con il Suo asciugamano: è comodissimo! = It's here. I made do with your towel: it's very comfortable!
+Signor Melis: È qui. Mi sono arrangiato con il Suo asciugamano: è bellissimo! = It's here. I made do with your towel: it's lovely!
 Paolo: E i formaggi? Tutti per Lei? = And the cheeses? All for you?
 Signor Melis: Per il matrimonio di mia figlia, stasera. Venite anche voi! = For my daughter's wedding, tonight. You must come too!
 Emma: Ma... non abbiamo un vestito elegante! = But... we haven't got anything smart to wear!
 Signor Melis: C'è la cravatta, nella valigia! = There's a tie in the suitcase!
 ? What went wrong? | The suitcase was broken | *Emma took the wrong suitcase | The hotel was full
-? What was in the suitcase? | *cheeses and a tie | towels | presents for children
+? What was in Mr Melis's suitcase? | *cheeses and a tie | towels | presents for children
 ? How does it end? | Emma goes to the police | They fly home | *They are invited to a wedding
 
 lesson: per-caso | Per caso | people
@@ -125,16 +125,16 @@ Siamo arrivati in un posto sconosciuto. = We ended up in an unknown place. ~ Sia
 L'ospitalità qui è una tradizione. = Hospitality is a tradition here. ~ una tradizione>un tradizione ; tradizione
 Vi ringraziamo per la vostra ospitalità. = Thank you for your hospitality. ~ la vostra>vostra ; ospitalità
 Trovare una camera è stato un [colpo di fortuna|stroke of luck]colpo-di-fortuna. = Finding a room was a stroke of luck. ~ è stato>ha stato ; camera
-Che colpo di fortuna incontrarti{incontrare|to meet you} qui! = What a stroke of luck meeting you here! ~ Che colpo>Che un colpo ; Che/Chi/Quale/Cosa
+Che colpo di fortuna incontrarti{incontrare|to meet you} qui! = What a stroke of luck meeting you here! ~ Che colpo>Che un colpo ; Che/Cosa/Come/Chi
 Questa moneta{moneta|coin} mi porta fortuna. = This coin brings me luck. ~ mi porta>me porta ; fortuna/fortunato/passaggio/sconosciuto
 Senza fortuna non si vince. = You can't win without luck. ~ non si vince>non si vincono ; vince
 Mi dai un passaggio fino al villaggio? = Will you give me a lift to the village? ~ un passaggio>una passaggio ; passaggio
 Un contadino ci ha dato un passaggio. = A farmer gave us a lift. ~ ci ha dato>ci è dato ; contadino
-Abbiamo dormito per terra in stazione. = We slept on the floor at the station. ~ in stazione>in la stazione ; terra/benzina/fortuna/passaggi
+Abbiamo dormito per terra in stazione. = We slept on the floor at the station. ~ in stazione>in la stazione ; terra/benzina/ospitalità/passaggi
 La terra era ancora calda dopo il tramonto. = The ground was still warm after sunset. ~ era ancora>aveva ancora ; terra
 Il cane ha salvato il bambino. = The dog saved the child. ~ ha salvato>è salvato ; salvato
 Ci hai salvato la vacanza! = You've saved our holiday! ~ Ci hai>Ci sei ; vacanza
-Siamo rimasti senza benzina. = We ran out of petrol. ~ Siamo rimasti>Abbiamo rimasti ; benzina/sosta/passaggio/fortunato
+Siamo rimasti senza benzina. = We ran out of petrol. ~ Siamo rimasti>Abbiamo rimasti ; benzina/salvato/sconosciuto/paure
 La benzina costa sempre di più. = Petrol costs more and more. ~ La benzina>Il benzina ; benzina
 
 lesson: e-finita-bene | È finita bene | feelings
@@ -152,11 +152,11 @@ concept: narrare | Pioveva (the scene), abbiamo perso la strada (what happened) 
 + nemmeno = not even ; the same as neanche
 Camminavamo da due ore quando è arrivato il temporale. = We had been walking for two hours when the storm came. ~ è arrivato>ha arrivato ; Camminavamo/Camminare/Camminato/Cammino
 Avevo freddo perché avevo dimenticato la giacca. = I was cold because I had forgotten my jacket. ~ avevo dimenticato>ero dimenticato ; dimenticato
-Improvvisamente è andata via la luce. = Suddenly the lights went out. ~ è andata>ha andata ; Improvvisamente/Nessuno/Innanzitutto/Volentieri
+Improvvisamente è andata via la luce. = Suddenly the lights went out. ~ è andata>ha andata ; Improvvisamente/Nessuno/Volentieri/Qualcuno
 Ha smesso di piovere improvvisamente. = It suddenly stopped raining. ~ di piovere>a piovere ; piovere
 Mi sono spaventata e ho gridato. = I got a fright and shouted. ~ Mi sono spaventata>Mi ho spaventata ; spaventata
 Il gatto si spaventa quando suona il telefono. = The cat gets a fright when the phone rings. ~ si spaventa>si spaventano ; spaventa
-Che sollievo, siete tutti qui! = What a relief, you're all here! ~ siete tutti>avete tutti ; sollievo/paura/fortuna/speranza
+Che sollievo, siete tutti qui! = What a relief, you're all here! ~ siete tutti>avete tutti ; siete
 La notizia è stata un grande sollievo. = The news was a great relief. ~ un grande>una grande ; sollievo
 Siamo scoppiati a ridere tutti insieme. = We all burst out laughing. ~ a ridere>di ridere ; ridere
 Il palloncino è scoppiato! = The balloon has burst! ~ Il palloncino>La palloncino ; scoppiato
@@ -165,20 +165,20 @@ A un certo punto Leo ha detto: "Torniamo indietro!" = At some point Leo said: "L
 Tutto sommato è stata una bella avventura. = All in all it was a great adventure. ~ una bella>un bella ; avventura
 Tutto sommato non ci possiamo lamentare. = All in all we can't complain. ~ non ci possiamo lamentare>non ci possiamo lamentiamo ; lamentare/lamentarsi/lamento/possiamo
 Ho fatto un respiro e sono entrata. = I took a breath and went in. ~ sono entrata>ho entrata ; respiro/paura/bussola/luce
-È in cima alla montagna, senza respiro. = He's at the top of the mountain, out of breath. ~ alla montagna>la montagna ; montagna
+Al secondo respiro ero già più calma. = At the second breath I was already calmer. ~ ero già>avevo già ; respiro/paura/luce/fulmini
 Un fulmine è caduto su un albero. = Lightning struck a tree. ~ è caduto>ha caduto ; fulmine
 I fulmini mi fanno paura. = Lightning scares me. ~ mi fanno>mi fa ; fulmini
-Tremavo dal freddo. = I was shivering with cold. ~ dal freddo>da il freddo ; Tremavo/Tremare/Tremato/Trema
+Tremavo dal freddo. = I was shivering with cold. ~ dal freddo>da il freddo ; Tremavo/Tremato/Rispettare/Insistere
 Mi trema la voce quando parlo in pubblico. = My voice shakes when I speak in public. ~ Mi trema>Mi tremo ; trema
 Il bosco era scuro e silenzioso. = The wood was dark and silent. ~ era scuro>aveva scuro ; scuro
 Arrivano nuvole scure dal mare. = Dark clouds are coming from the sea. ~ nuvole scure>nuvole scuri ; scure
-Non avevamo nemmeno una bottiglia d'acqua. = We didn't even have a bottle of water. ~ Non avevamo>Non eravamo ; nemmeno/qualcuno/nessuno/niente
+Non avevamo nemmeno una bottiglia d'acqua. = We didn't even have a bottle of water. ~ Non avevamo>No avevamo ; nemmeno/qualcuno/nessuno/niente
 Non ho avuto paura nemmeno per un minuto. = I wasn't scared for even a minute. ~ Non ho avuto>Non sono avuto ; minuto
 
 task: racconta-un-imprevisto | Tell a friend about a trip that went wrong: where you were, what was going on, what happened suddenly, who helped you or what you did, how you felt, and how it ended.
 - set the scene: ero | eravamo | ero in vacanza | stavo | stavamo | pioveva | viaggiavo | viaggiavamo | camminavamo | faceva freddo | aspettavo | aspettavamo
-- say what happened: ho perso | abbiamo perso | hanno smarrito | imprevisto | improvvisamente | a un certo punto | si è rotto | si è rotta | siamo rimasti | hanno sospeso | è successo | mi sono accorta
+- say what happened: perso | persi | smarrito | improvvisamente | a un certo punto | rotto | rotta | siamo rimasti | sospeso | accorto | accorta | dimenticato
 - say what you did or who helped: abbiamo chiesto | ho chiesto | ci ha aiutati | ci ha aiutato | mi ha aiutato | mi ha aiutata | ho chiamato | abbiamo chiamato | un passaggio | abbiamo dormito | ho trovato | abbiamo trovato
-- say how you felt: paura | spaventato | spaventata | preoccupato | preoccupata | arrabbiato | arrabbiata | nervoso | nervosa | sollievo | stanco | stanca
-- say how it ended: alla fine | è finita bene | per fortuna | tutto sommato | scoppiati a ridere | abbiamo riso | finalmente | ritrovato | siamo arrivati | sono arrivato | sono arrivata | sono tornata
+- say how you felt: paura | spaventato | spaventata | preoccupato | preoccupata | arrabbiato | arrabbiata | sollievo | stanco | contento | contenta | felice
+- say how it ended: alla fine | è finita bene | per fortuna | tutto sommato | scoppiati a ridere | ritrovato | arrivato | arrivata | arrivati | tornato | tornata | tornati
 model: Eravamo in vacanza in Sardegna e pioveva da due giorni. A un certo punto siamo rimasti senza benzina e ci siamo accorti che [non c'era campo|there was no signal]non-c-e-campo. Avevo paura, perché era notte. Per fortuna un contadino ci ha dato un passaggio. Tutto sommato è stata una bella avventura!

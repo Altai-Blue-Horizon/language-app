@@ -3,7 +3,7 @@ unit: la-candidatura | La candidatura | milano | un-guasto | candi | Write an ap
 lesson: in-cui-lavoro | L'ufficio in cui lavoro | work
 concept: cui | la città in cui vivo, la collega con cui lavoro: after a preposition, which and whom are cui.
 + occuparsi [occupo/occupi/occupa/occupato/occupata] = to deal with, to be in charge of ; with di: mi occupo di musica
-+ incarico (il) = task, assignment ; stress on the second part: een-KA-ree-ko
++ incarico (l'm) = task, assignment ; stress on the second part: een-KA-ree-ko
 + collaborare [collaboro/collabori/collabora/collaborato] = to work together ; io collaboro: stress kol-LA-bo-ro
 + dipendente (il) = employee ; il or la dipendente
 + gestire [gestisco/gestisci/gestisce/gestito] = to manage, to run
@@ -18,7 +18,7 @@ Questo è il museo in cui lavoro. = This is the museum I work in. ~ in cui>in ch
 Il progetto di cui ti ho parlato è finito. = The project I told you about is finished. ~ di cui>che di ; cui/che/quale/cosa
 Mi occupo delle visite guidate. = I'm in charge of the guided tours. ~ delle visite>le visite ; occupo
 Chi si occupa dei nuovi clienti? = Who deals with the new customers? ~ dei nuovi>i nuovi ; clienti
-Mi hanno dato un incarico importante. = They've given me an important task. ~ un incarico>una incarico ; incarico
+Mi hanno dato un incarico importante. = They've given me an important task. ~ Mi hanno dato>Me hanno dato ; incarico
 L'incarico dura sei mesi. = The assignment lasts six months. ~ sei mesi>sei mese ; dura
 Collaboriamo con una scuola di Milano. = We work together with a school in Milan. ~ una scuola>un scuola ; Collaboriamo/Collaborare/Collaborato/Collaborano
 Ho collaborato a un progetto per le scuole. = I worked on a project for schools. ~ Ho collaborato>Sono collaborato ; collaborato
@@ -33,7 +33,7 @@ Rimani a pranzo con noi? = Are you staying for lunch with us? ~ con noi>con ci ;
 Ho un buon rapporto con i colleghi. = I get on well with my colleagues. ~ un buon>una buona ; rapporto
 Il rapporto tra i due è cambiato. = The relationship between the two has changed. ~ è cambiato>ha cambiato ; rapporto
 La riunione è durata tutto il pomeriggio. = The meeting lasted all afternoon. ~ è durata>è durato ; durata
-Per quale motivo hai lasciato il lavoro? = For what reason did you leave your job? ~ quale motivo>quali motivo ; motivo/motivi/ragazza/sede
+Per quale motivo hai lasciato il lavoro? = Why did you leave your job? ~ quale motivo>quali motivo ; motivo/motivi/ragazza/sede
 Ho molti motivi per restare. = I have many reasons to stay. ~ molti motivi>molto motivi ; motivi
 
 lesson: la-lettera | La lettera di presentazione | work
@@ -64,14 +64,14 @@ Hanno richiesto il mio diploma. = They've asked for my diploma. ~ Hanno richiest
 Sono molto motivata e imparo presto. = I'm very motivated and I learn fast. ~ Sono>Ho ; motivata
 Cerchiamo persone motivate. = We're looking for motivated people. ~ persone motivate>persone motivati ; motivate
 Lavoro con un'associazione per l'ambiente. = I work with an environmental association. ~ un'associazione>un associazione ; Lavoro
-La nostra associazione aiuta gli anziani. = Our association helps elderly people. ~ La nostra>Nostra ; associazione/associazioni/sede/motivo
-Resto a disposizione per un colloquio. = I am available for an interview. ~ Resto>Rimano ; Resto/Restare/Restato/Restano
+La nostra associazione aiuta gli anziani. = Our association helps elderly people. ~ La nostra>Nostra ; associazione/associazioni/settore/motivo
+Resto a disposizione per un colloquio. = I am available for an interview. ~ Resto>Rimano ; Resto/Restato/Restano/Rimasta
 La stanza è [a disposizione|available]a-disposizione di tutti i dipendenti. = The room is available to all employees. ~ tutti i dipendenti>tutti dipendenti ; dipendenti
 In attesa di una Sua risposta, cordiali saluti. = I look forward to your reply. Kind regards. ~ una Sua>uno Sua ; risposta
 Si scrive "cordiali saluti", non "ciao". = You write "kind regards", not "bye". ~ Si scrive>Si scrivi ; scrive
 Nel mio lavoro precedente gestivo un bar. = In my previous job I ran a bar. ~ Nel mio>In mio ; precedente
 La direttrice precedente era più severa. = The previous director was stricter. ~ era più severa>era più severo ; severa
-Ho fatto volontariato in un ospedale. = I did voluntary work in a hospital. ~ Ho fatto>Sono fatto ; volontariato/volontà/attività/passione
+Ho fatto volontariato in un ospedale. = I did voluntary work in a hospital. ~ Ho fatto>Sono fatto ; volontariato/volontà/candidata/passione
 Il volontariato insegna molte cose. = Volunteering teaches you many things. ~ insegna>insegnano ; insegna
 
 story: la-lettera-di-ahmed | La lettera di Marco
@@ -89,7 +89,7 @@ Emma: È la tua, ma con la giacca. E alla fine: "Cordiali saluti". = It's yours,
 Marco: "Cordiali saluti... e il primo caffè lo offro io!" = "Kind regards... and the first coffee's on me!"
 Emma: Sai una cosa? Questo lo lasciamo! = You know what? Let's keep that!
 ? What job does Marco want? | *running a theatre bar | guiding tourists | working in a bank
-? What does Emma mean by "with the jacket on"? | Marco needs new clothes | *the letter is now formal | it's cold outside
+? What does Emma mean by "wearing a jacket"? | Marco needs new clothes | *the letter is now formal | it's cold outside
 ? What do they keep from Marco's version? | the secrets | the three hundred coffees | *the offer of a coffee
 
 lesson: punti-di-forza | Punti di forza | talk
@@ -104,7 +104,7 @@ concept: correlativi | non solo… ma anche = not only… but also; sia… sia =
 + distratto [distratto/distratta] = absent-minded, distracted
 + candidato [candidato/candidata] (il) = candidate, applicant ^ a person waiting outside an office with a folder
 + sfida (la) = challenge ; say SFEE-da ^ a climber looking up at a rock face
-Parlo non solo inglese, ma anche spagnolo. = I speak not only English but also Spanish. ~ ma anche>ma ancora ; anche/ancora/altro/insieme
+Non parlo solo inglese, ma anche spagnolo. = I speak not only English but also Spanish. ~ ma anche>ma ancora ; anche/ancora/altro/insieme
 So cucinare sia la carne sia il pesce. = I can cook both meat and fish. ~ So cucinare>So cucino ; cucinare
 Il mio punto di forza è la pazienza. = My strong point is patience. ~ Il mio>Mio ; mio/mia/miei/me
 Quali sono i Suoi [punti di forza|strong points]punto-di-forza? = What are your strong points? ~ Quali sono>Quale sono ; sono/è/siete/sei
@@ -118,7 +118,7 @@ Lavoro bene con gli altri, ma sono anche autonoma. = I work well with others, bu
 I ragazzi di quell'età sono già autonomi. = Children of that age are already independent. ~ sono già>hanno già ; autonomi
 Leo è un ragazzo creativo: dipinge e scrive. = Leo is a creative boy: he paints and writes. ~ creativo>creativa ; creativo
 Servono{servire|we need} idee creative per la festa. = We need creative ideas for the party. ~ idee creative>idee creativi ; creative
-Chi prende l'iniziativa? = Who's going to take the initiative? ~ Chi prende>Chi prendono ; l'iniziativa/l'incarico/l'associazione/l'idraulico
+Chi prende l'iniziativa? = Who's going to take the initiative? ~ Chi prende>Chi prendono ; l'iniziativa/l'origine/l'impasto/l'errore
 È stata un'iniziativa del quartiere. = It was a neighbourhood initiative. ~ un'iniziativa>un iniziativa ; quartiere
 Scusa, ero distratto: puoi ripetere? = Sorry, I wasn't paying attention: can you repeat that? ~ ero distratto>avevo distratto ; distratto
 Mia zia è così distratta che perde tutto. = My aunt is so absent-minded that she loses everything. ~ è così>ha così ; distratta
@@ -134,20 +134,20 @@ concept: domande-indirette | Vorrei sapere se…, Mi può dire quando…: a poli
 + straordinario [straordinario/straordinaria] = extraordinary ; gli straordinari = overtime
 + carriera (la) = career ; fare carriera = to get on in one's career
 + fiducia (la) = trust, confidence ; say fee-DOO-cha; from fidarsi
-+ trattare [tratto/tratti/tratta/trattato] = to treat; to negotiate ; trattare bene i clienti
++ trattare [tratto/tratti/tratta/trattato] = to treat ; also to negotiate: trattare sul prezzo; trattare bene i clienti
 + condizione (la) = condition ; say kon-dee-TSYOH-neh
 + settore (il) = sector, field ; say set-TOH-reh
 +p prendere-una-decisione | prendere una decisione | to make a decision | Italians take decisions.
 + opportunità (l'f) = opportunity ; the same in the plural
 + guadagnare [guadagno/guadagni/guadagna/guadagnato] = to earn ; say gwa-da-NYA-reh
 + mestiere (il) = trade, craft, job ; say mes-TYEH-reh ^ a baker, a carpenter and a tailor
-Vorrei sapere se l'orario è flessibile. = I'd like to know whether the hours are flexible. ~ se l'orario>che l'orario ; flessibile
+Vorrei sapere se l'orario è flessibile. = I'd like to know whether the hours are flexible. ~ se l'orario>si l'orario ; flessibile
 Mi può dire quando comincia il lavoro? = Can you tell me when the job starts? ~ Mi può dire>Mi può dice ; dire
 Dopo un anno ho chiesto un aumento. = After a year I asked for a rise. ~ un aumento>un'aumento ; aumento/carriera/fiducia/sede
-L'aumento dei prezzi preoccupa tutti. = The rise in prices worries everyone. ~ dei prezzi>di prezzi ; prezzi
+L'aumento dei prezzi preoccupa tutti. = The rise in prices worries everyone. ~ preoccupa>preoccupano ; prezzi
 È una donna straordinaria. = She's an extraordinary woman. ~ straordinaria>straordinario ; straordinaria
 A dicembre facciamo molti straordinari. = In December we do a lot of overtime. ~ molti straordinari>molto straordinari ; facciamo
-Per lei la famiglia è più importante della carriera. = For her, family is more important than her career. ~ della carriera>che la carriera ; carriera
+Per lei la famiglia è più importante della carriera. = For her, family is more important than her career. ~ della carriera>di la carriera ; carriera
 Ha fatto carriera in una grande azienda. = He has got on in his career at a big company. ~ Ha fatto>È fatto ; carriera/settore/rapporto/candidato
 La fiducia si guadagna a poco a poco. = Trust is earned little by little. ~ si guadagna>si guadagnano ; fiducia
 Ho molta fiducia in te. = I have great trust in you. ~ molta fiducia>molto fiducia ; fiducia
@@ -157,20 +157,20 @@ Accetto, ma a una condizione. = I accept, but on one condition. ~ a una condizio
 Le condizioni di lavoro sono migliorate. = Working conditions have improved. ~ sono migliorate>sono migliorati ; condizioni
 Mia sorella lavora nello stesso settore. = My sister works in the same field. ~ nello stesso>nel stesso ; settore
 In questo settore servono{servire|are needed} le lingue. = You need languages in this field. ~ servono>serve ; settore/settori/fiducia/condizioni
-Devo [prendere una decisione|make a decision]prendere-una-decisione entro lunedì. = I have to make a decision by Monday. ~ Devo prendere>Devo prendo ; Devo/Dovere/Deve/Dovuto
+Devo [prendere una decisione|make a decision]prendere-una-decisione entro lunedì. = I have to make a decision by Monday. ~ Devo prendere>Devo prendo ; Devo/Dovere/Dovuto/Doveva
 [Ha preso una decisione|she made a decision]prendere-una-decisione difficile, ma giusta. = She made a difficult but right decision. ~ giusta>giusto ; difficile
 È una grande opportunità per tutti. = It's a great opportunity for everyone. ~ una grande>un grande ; opportunità/settore/aumento/motivo
 Il corso offre molte opportunità. = The course offers many opportunities. ~ molte opportunità>molti opportunità ; offre
-Guadagno poco, ma mi diverto molto. = I don't earn much, but I enjoy myself a lot. ~ mi diverto>mi divertisco ; Guadagno/Guadagnare/Guadagnato/Guadagna
+Guadagno poco, ma mi diverto molto. = I don't earn much, but I enjoy myself a lot. ~ mi diverto>mi divertisco ; Guadagno/Guadagnare/Guadagnato/Trattano
 Prima guadagnava bene, ma era sempre stanco. = He used to earn good money, but he was always tired. ~ era sempre>aveva sempre ; guadagnava/guadagnare/guadagnato/trattare
 Il mestiere si impara lavorando. = You learn a trade by working. ~ lavorando>lavorare ; mestiere
 Quello del cuoco è un mestiere difficile. = Being a cook is a hard job. ~ un mestiere>una mestiere ; mestiere
 
 task: presentati | You'd like to help at a summer camp for children, or to get a job you dream of. Present yourself formally: say what you're applying for and why, talk about your experience, give two strong points and one weak point, ask a question, and close politely.
-- say what you're applying for: mi candido | candidatura | posto di | Le scrivo per | vorrei lavorare | vorrei partecipare | mi interessa | annuncio | cerco
+- say what you're applying for: mi candido | candidarmi | candidatura | posto di | Le scrivo per | vorrei lavorare | vorrei partecipare | vorrei fare | mi interessa | annuncio | cerco
 - talk about your experience: ho lavorato | ho fatto | ho collaborato | esperienza | volontariato | mi occupavo | mi occupo | ho gestito | ho organizzato | ho aiutato | ho studiato | lavoro precedente
-- give strong points: punto di forza | punti di forza | motivato | motivata | flessibile | affidabile | puntuale | creativo | creativa | paziente | so | autonoma
+- give strong points: punto di forza | punti di forza | motivato | motivata | flessibile | affidabile | puntuale | creativo | creativa | paziente | autonomo | autonoma
 - name a weak point: debole | difetto | a volte | testardo | testarda | distratto | distratta | nervoso | nervosa | timido | timida | migliorare
-- ask a question: vorrei sapere | mi può dire | potrebbe dirmi | quando | quanti | che orario | quali | è possibile
+- ask a question: vorrei sapere | mi può dire | potrebbe dirmi | quando | quanti | quanto | che orario | quali | è possibile | come | dove | c'è
 - close politely: La ringrazio | Le ringrazio | cordiali saluti | distinti saluti | a disposizione | in attesa | arrivederci | grazie per | spero di
 model: Buongiorno, mi candido per il posto di guida nel Suo campeggio per bambini. Ho fatto volontariato con un'associazione per tre anni. Sono paziente e creativa. Il mio punto debole? A volte sono un po' distratta. Vorrei sapere quando comincia il lavoro. La ringrazio e resto a disposizione.

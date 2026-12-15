@@ -290,7 +290,7 @@
    ]
   },
   "it-b1.passivo": {
-   "name": "It is made by…",
+   "name": "Passive: it is made, it was made",
    "about": "essere + participle, with da for who does it: la festa è organizzata dal comune. The participle agrees: le torte sono fatte in casa. In the past: è stato inventato, è stata inventata.",
    "after": [
     "essere-perfect"
@@ -389,6 +389,13 @@
    "about": "The imperfect sets the scene, the passato prossimo moves the story on, avevo or ero + participle goes back before it: Pioveva, ho perso il treno perché avevo dimenticato l'ora.",
    "after": [
     "it-b1.trapassato"
+   ]
+  },
+  "it-b1.da-un-lato": {
+   "name": "On the one hand, on the other",
+   "about": "Two sides of a question: da un lato… dall'altro, da una parte… dall'altra. Who holds an opinion: secondo lui, secondo lei, secondo loro.",
+   "after": [
+    "present"
    ]
   }
  }

@@ -13,7 +13,7 @@ concept: pronomi-doppi | mi + lo = me lo: Me lo presti? Te lo porto domani. The 
 + rendere [rendo/rendi/rende/reso] = to give back ; also to make: mi rende felice; stress: REN-deh-reh
 + vicino [vicino/vicina] (il) = neighbour ; the same word as near ^ two people talking over a garden wall
 + sacco (il) = sack, bag ; un sacco di = lots of ^ a sack of potatoes
-Mi presti il libro? Me lo presti? = Will you lend me the book? Will you lend it to me? ~ Me lo presti>Mi lo presti ; libro
+Che bel libro! Me lo presti? = What a lovely book! Will you lend it to me? ~ Me lo presti>Mi lo presti ; libro
 Te lo porto domani mattina. = I'll bring it to you tomorrow morning. ~ Te lo porto>Ti lo porto ; Te/Ti/Tu/Tuo
 La chiave? Ce la presta la signora Bruni. = The key? Mrs Bruni is lending it to us. ~ Ce la presta>Ci la presta ; Ce/Ci/Noi/Nostro
 Le foto? Ve le mando stasera. = The photos? I'll send them to you tonight. ~ Ve le mando>Vi le mando ; Ve/Vi/Voi/Vostre
@@ -28,15 +28,15 @@ Senza scaletta non arrivo alla lampada. = I can't reach the lamp without a stepl
 Ho preso tre libri in prestito. = I've borrowed three books. ~ Ho preso>Sono preso ; prestito/presti/prestato/prestare
 Ho chiesto un prestito alla banca. = I asked the bank for a loan. ~ alla banca>la banca ; prestito
 [Ho bisogno|I need]avere-bisogno-di della tua macchina sabato. = I need your car on Saturday. ~ della tua>la tua ; macchina
-[Avete bisogno di|do you need]avere-bisogno-di qualcosa dal mercato? = Do you need anything from the market? ~ dal mercato>da il mercato ; qualcosa/qualcuno/ognuno/quale
+[Avete bisogno di|do you need]avere-bisogno-di qualcosa dal mercato? = Do you need anything from the market? ~ dal mercato>da il mercato ; qualcosa/ognuno/quale/ogni
 Puoi tenere la bicicletta fino a lunedì. = You can keep the bike until Monday. ~ Puoi tenere>Puoi tieni ; tenere/tengo/tenuto/rendo
 Tieni la scaletta, per favore! = Hold the ladder, please! ~ la scaletta>lo scaletta ; scaletta
-Il caffè lo offro io. = The coffee's on me. ~ lo offro io>offro lo io ; offro
+Il caffè lo offro io. = The coffee's on me. ~ lo offro io>offro lo io ; offro/offri/dividi/scoprono
 La vicina mi ha offerto una fetta di torta. = My neighbour offered me a slice of cake. ~ mi ha offerto>mi è offerto ; offerto
 Il martello? Te lo rendo domani. = The hammer? I'll give it back to you tomorrow. ~ Te lo rendo>Ti lo rendo ; rendo
 Mi hai reso i soldi la settimana scorsa. = You gave me the money back last week. ~ Mi hai reso>Mi sei reso ; reso
 Il vicino del terzo piano è molto gentile. = The neighbour on the third floor is very kind. ~ del terzo>di terzo ; gentile
-Ho una vicina simpatica di novanta anni. = I have a nice neighbour who is ninety. ~ simpatica>simpatico ; vicina
+Ho una vicina simpatica di novant'anni{anno|ninety years}. = I have a nice neighbour who is ninety. ~ simpatica>simpatico ; vicina
 Porto io il sacco, è pesante. = I'll carry the sack, it's heavy. ~ Porto io>Porta io ; sacco
 Ho un sacco di cose da fare. = I've got loads of things to do. ~ cose da fare>cose di fare ; sacco
 
@@ -53,7 +53,7 @@ concept: glielo | gli or le + lo = glielo, one word: Glielo dico io = I'll tell 
 + nascondere [nascondo/nascondi/nasconde/nascosto] = to hide ; stress: nas-KON-deh-reh ^ a present behind someone's back
 + chiacchiera (la) = chat, gossip ; from chiacchierare; fare due chiacchiere = to have a chat ^ two neighbours talking over a fence
 + voce (la) = voice ; also a rumour: gira voce che...; say VO-cheh
-Marco non lo sa. Glielo dico io. = Marco doesn't know. I'll tell him. ~ Glielo dico>Gli lo dico ; Glielo/Gliela/Lui/Suo
+Marco non lo sa{sapere|he knows}. Glielo dico io. = Marco doesn't know. I'll tell him. ~ Glielo dico>Gli lo dico ; Glielo/Suo/Lui/Loro
 La chiave? Gliela do stasera. = The key? I'll give it to her tonight. ~ Gliela do>Le la do ; Gliela/Glielo/Glieli/Lei
 I libri? Glieli ho già resi{rendere|given back}. = The books? I've already given them back to him. ~ Glieli ho>Gli li ho ; Glieli/Gliela/Gliele/Loro
 Se Sara vuole dei fiori, gliene compro due. = If Sara wants some flowers, I'll buy her two. ~ gliene compro>le ne compro ; gliene/glieli/lei/suoi
@@ -68,8 +68,8 @@ Domani cena da me, [passa parola|spread the word]passare-parola! = Dinner at my 
 Questi posti sono riservati alle famiglie. = These seats are reserved for families. ~ riservati>riservato ; riservati
 Per curiosità, quanto l'hai pagato? = Out of curiosity, how much did you pay for it? ~ l'hai pagato>l'sei pagato ; curiosità/curioso/curiosa/curiosi
 La curiosità dei bambini non ha limiti. = Children's curiosity has no limits. ~ La curiosità>Il curiosità ; curiosità
-Non sa [mantenere un segreto|keep a secret]mantenere-un-segreto. = He can't keep a secret. ~ Non sa>Non può sa ; sa/sapere/so/saputo
-Tranquilla, [manterrò il segreto|I'll keep the secret]mantenere-un-segreto. = Don't worry, I'll keep the secret. ~ Tranquilla>Tranquille ; Tranquilla
+Non sa [mantenere un segreto|keep a secret]mantenere-un-segreto. = He can't keep a secret. ~ Non sa>Non può sa ; sa/saputo/ordinato/avvisato
+Tranquilla, [manterrò il segreto|I'll keep the secret]mantenere-un-segreto. = Don't worry, I'll keep the secret. ~ manterrò>mantenerò ; Tranquilla
 Abbiamo nascosto il regalo nell'armadio. = We've hidden the present in the wardrobe. ~ nell'armadio>in l'armadio ; nascosto
 Il gatto si nasconde quando arriva qualcuno. = The cat hides when someone comes. ~ si nasconde>si nascondono ; arriva
 Perché mi nascondi la verità? = Why are you hiding the truth from me? ~ mi nascondi>me nascondi ; nascondi
@@ -106,14 +106,14 @@ concept: ci-ne-verbi | ci = to it, about it: ci penso io; ne = of it, about it: 
 + pianerottolo (il) = landing (on the stairs) ; stress: pya-neh-ROT-to-lo
 + campanello (il) = doorbell ^ a doorbell button
 + anziano [anziano/anziana] (l'm) = elderly person ; also an adjective: una signora anziana
-+ muro (il) = wall ; outside le mura are the city walls ^ a brick wall
++ muro (il) = wall ; plural i muri; le mura = the walls of a city ^ a brick wall
 + cancello (il) = gate ^ an iron gate
 + educato [educato/educata] = polite, well-mannered ; not educated! Say eh-doo-KA-to
 Non ci credo! Ne parliamo domani. = I don't believe it! We'll talk about it tomorrow. ~ Ne parliamo>Ci parliamo ne ; parliamo
 Hai pensato alla spesa? Sì, ci ho pensato. = Did you think about the shopping? Yes, I did. ~ ci ho pensato>ne ho pensato ; pensato
 Nel mio condominio abitano venti famiglie. = Twenty families live in my block of flats. ~ Nel mio>In mio ; condominio
 Il condominio ha un nuovo ascensore. = The block has a new lift. ~ un nuovo>una nuovo ; condominio
-Secondo il regolamento, niente musica dopo le undici. = According to the rules, no music after eleven. ~ le undici>l'undici ; regolamento
+Secondo il regolamento, niente musica dopo le undici. = According to the rules, no music after eleven. ~ le undici>gli undici ; regolamento
 Hai letto il regolamento della piscina? = Have you read the swimming pool rules? ~ della piscina>del piscina ; regolamento
 Il nuovo inquilino è molto simpatico. = The new tenant is very nice. ~ è molto>ha molto ; simpatico
 Gli inquilini del terzo piano hanno un cane. = The tenants on the third floor have a dog. ~ Gli inquilini>I inquilini ; inquilini
@@ -127,10 +127,10 @@ Qualcuno suona il campanello. = Someone's ringing the doorbell. ~ Qualcuno suona
 Aiutiamo gli anziani a portare la spesa. = We help elderly people carry their shopping. ~ gli anziani>i anziani ; anziani
 Al primo piano abita una signora anziana. = An elderly lady lives on the first floor. ~ una signora>un signora ; anziana/anziano/anziani/educati
 Il campanello non funziona da una settimana. = The doorbell hasn't worked for a week. ~ funziona>funzionano ; campanello
-I muri sono bianchi e un po' tristi. = The walls are white and a bit sad. ~ bianchi>bianco ; muri
+I muri sono bianchi e un po' tristi. = The walls are white and a bit dreary. ~ bianchi>bianco ; muri
 Non si può scrivere sui muri. = You can't write on the walls. ~ sui muri>su i muri ; muri
 Chiudi il cancello, per favore, c'è il cane! = Close the gate, please, the dog's here! ~ il cancello>la cancello ; cancello
-Ci vediamo davanti al cancello. = See you in front of the gate. ~ davanti al>davanti il ; cancello
+Ci vediamo davanti al cancello. = See you in front of the gate. ~ davanti al>davanti del ; cancello
 Il vicino è sempre educato con tutti. = Our neighbour is always polite to everyone. ~ è sempre>ha sempre ; educato
 Che ragazze educate! = What polite girls! ~ educate>educati ; educate
 
@@ -165,7 +165,7 @@ Ho badato al cane per una settimana. = I looked after the dog for a week. ~ al c
 Potresti annaffiare le piante? = Could you water the plants? ~ Potresti annaffiare>Potresti annaffi ; annaffiare/annaffia/annaffiato/rifiuto
 Annaffia i fiori due volte alla settimana. = Water the flowers twice a week. ~ i fiori>gli fiori ; fiori
 Ho lasciato la chiave di riserva da Teresa. = I've left the spare key at Teresa's. ~ da Teresa>a Teresa da ; riserva/limite/campanello/cancello
-Abbiamo una riserva di acqua per l'estate. = We have a reserve of water for the summer. ~ una riserva>un riserva ; riserva
+Abbiamo una riserva d'acqua per l'estate. = We have a reserve of water for the summer. ~ una riserva>un riserva ; riserva
 Mi dispiace rifiutare, ma sabato ho un impegno. = I'm sorry to say no, but I'm busy on Saturday. ~ un impegno>un'impegno ; rifiutare/rifiuto/rifiutato/annaffia
 Ha rifiutato il mio invito gentilmente. = She turned down my invitation kindly. ~ Ha rifiutato>È rifiutata ; rifiutato
 Sono in debito con te! = I owe you one! ~ Sono>Ho ; debito/limite/regola/ritmo
@@ -175,8 +175,8 @@ I ragazzi si sono impegnati tanto. = The children worked really hard. ~ si sono 
 
 task: chiedi-un-prestito | You need something for the weekend. Greet a neighbour, say what you need and why, ask to borrow it, say when you'll bring it back, and offer something in return. Then answer when the neighbour asks you for help on a day you can't.
 - say what you need: ho bisogno | mi serve | mi servono | avrei bisogno | cerco | vorrei
-- ask to borrow it: me lo presti | me la presti | me li presti | me le presti | me lo può prestare | me la può prestare | potresti prestarmi | mi presti | potrebbe prestarmi | in prestito | posso prendere
-- say when it comes back: te lo riporto | te la riporto | te lo rendo | te la rendo | te lo porto | te la porto | glielo rendo | gliela rendo | lo restituisco | la restituisco | domenica | lunedì
+- ask to borrow it: me lo presti | me la presti | me li presti | me le presti | me lo può prestare | me la può prestare | prestarmi | mi presti | prestarmelo | in prestito | prestarmela
+- say when it comes back: te lo riporto | te la riporto | te lo rendo | te la rendo | te lo porto | te la porto | glielo rendo | gliela rendo | te li riporto | domani | domenica | lunedì
 - offer something in return: in cambio | ricambiare | ti aiuto | ti invito | ti do una mano | do una mano | ti offro | offro | cucino | torta | porto
 - say no politely: mi dispiace | purtroppo | non posso | ho un impegno | sono occupato | sono occupata | un'altra volta | magari | peccato
 model: Ciao, Leo! Ho bisogno di una scaletta per mettere una lampada in cucina. Me la presti? Te la rendo domenica sera. In cambio ti offro una fetta di torta! Domani? Mi dispiace, domani non posso, ho un impegno. Ma dopodomani ti do una mano volentieri!
