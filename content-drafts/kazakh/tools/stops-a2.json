@@ -52,5 +52,23 @@
 "tasks": [
 "dariger-keneh"
 ]
+},
+"mereke": {
+"story": "at-pen-tort",
+"tasks": [
+"mereke-aityp"
+]
+},
+"internet": {
+"story": "apa-qoniraui",
+"tasks": [
+"internet-qonyrau"
+]
+},
+"altai": {
+"story": "tundegi-qonaq",
+"tasks": [
+"altai-sapar"
+]
 }
 }

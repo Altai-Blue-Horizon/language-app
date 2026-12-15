@@ -173,7 +173,7 @@ s Біздің бөлім үшінші қабатта. | Our department is on th
 s Қолдауыңызға рақмет! | Thank you for your support! (polite)
 s Әріптестерім мені қолдады. | My colleagues supported me.
 s Бұл біртүрлі сұрақ екен. | What a strange question!
-s Кеше біртүрлі түс көрдім. | I had a strange dream last night.
+s Кеше біртүрлі түс көрдім. | I had a strange dream last night. | l=yesterday/strange/dream/I saw
 story tomnyn-suhbaty | Томның сұхбаты
 l Директор | Сәлеметсіз бе! Өзіңізді таныстырыңызшы. | Hello! Introduce yourself, please.
 l Том | Менің есімім — Том. Мен жұмыс іздеп жүрмін. | My name is Tom. I’m looking for work.

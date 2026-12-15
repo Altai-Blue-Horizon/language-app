@@ -1,0 +1,197 @@
+# unit internet | Телефон мен интернет
+== qonyrau | Қоңырау шалу | talk | -
+w байланыс | connection | connection, contact
+w үзілу | to be cut off | to be cut off, to break off
+c kk-a2.helpers | -ып тұр at this moment: естіліп тұр, it can be heard. -ып кет happens suddenly or all the way: үзіліп кетті, it got cut off.
+w естілу | to be heard | to be heard: жақсы естілмейді, I can’t hear you well
+w нашар | bad, poor | bad, poor
+w теру | to dial, to type | to dial a number, to type; to pick fruit
+w қаттырақ | louder | louder, harder, from қатты
+w бейнеқоңырау | video call | video call
+w әттең | what a pity | what a pity, unfortunately
+w бері | this way, since | this way, towards me; since: кешеден бері, since yesterday
+s Байланыс нашар. | The connection is bad.
+s Байланыс үзіліп кетті. | The connection got cut off.
+s Сөзіңіз үзіліп жатыр. | You’re breaking up. (polite)
+s Мені естіп тұрсыз ба? | Can you hear me? (polite)
+s Сізді жақсы естімей тұрмын. | I can’t hear you well. (polite)
+s Дауысың жақсы естіледі. | I can hear you well.
+s Музыка көршіден естіліп тұр. | The music can be heard from next door.
+s Ауылда интернет нашар. | The internet is bad in the village.
+s Нөмірді дұрыс тердіңіз бе? | Did you dial the right number? (polite)
+s Нөмірді қате тердім, кешіріңіз. | I dialled the wrong number, sorry.
+s Бақшадан алма тердік. | We picked apples in the garden.
+s Қаттырақ сөйлеңізші. | Speak louder, please. (polite)
+s Қаттырақ айтшы, естімедім. | Say it louder, I didn’t hear.
+s Кешке бейнеқоңырау шаламын. | I’ll video call you in the evening.
+s Анамды бейнеқоңыраудан көрдім. | I saw my mother on a video call.
+s Әттең, уақытым жоқ. | What a pity, I have no time.
+s Әттең, сен келмедің! | What a pity you didn’t come!
+s Бері кел! | Come here!
+s Кешеден бері телефоны өшіп тұр. | His phone has been off since yesterday.
+w өшу | to go out, to switch off | to go out, to go off by itself; өшіру is to switch off
+s Телефоным өшіп қалды. | My phone has gone dead.
+w тұрақты | stable | stable, constant
+s Қалада байланыс тұрақты. | In the city the connection is stable.
+s Тұрақты интернет керек. | We need a stable internet connection.
+== habar-qaldyru | Хабар қалдыру | talk | -
+c kk-a2.said-that | Passing words on: Дана «кешігемін» деп айтты, or айт деді, told me to say: Анам сізге сәлем айт деді, my mother told me to say hello to you.
+w қалдыру | to leave | to leave something: хабар қалдыру, to leave a message
+w дыбыс | sound | sound
+w дыбыстық | of sound | of sound: дыбыстық хабарлама, voice message
+w бәлкім | perhaps | perhaps
+w шұғыл | urgent | urgent
+w қайтадан | once again | once again, anew
+w жауапсыз | unanswered | unanswered; also irresponsible
+w босқа | in vain | in vain, for nothing
+s Хабар қалдырасыз ба? | Would you like to leave a message? (polite)
+s Кілтті көршіге қалдырдым. | I left the key with the neighbour.
+s Дыбысы өте төмен. | The sound is very low.
+s Телефонның дыбысын өшір. | Turn off the sound of your phone.
+s Маған дыбыстық хабарлама жіберді. | He sent me a voice message.
+s Дыбыстық хабарламаларды тыңдағым келмейді. | I don’t feel like listening to voice messages.
+s Ол, бәлкім, жиналыста. | Perhaps he’s in a meeting.
+s Бәлкім, ертең хабарласар. | Perhaps she’ll get in touch tomorrow.
+s Шұғыл шаруам бар. | I have something urgent to do.
+s Бұл шұғыл ма? | Is it urgent?
+s Қайтадан қоңырау шаламын. | I’ll call again.
+s Хатты қайтадан оқыдым. | I read the letter once again.
+s Үш жауапсыз қоңырау бар. | There are three missed calls.
+s Хатым жауапсыз қалды. | My letter was left unanswered.
+s Босқа уайымдама. | Don’t worry for nothing.
+s Біз босқа келдік, дүкен жабық. | We came for nothing, the shop is closed.
+s Анам сізге сәлем айт деді. | My mother told me to say hello to you. (polite)
+s Дана «кешігемін» деп айтты. | Dana said she’d be late. | w=Дана «кешігемін» айтты.; Дана «кешігемін» деп айттым.
+w белгісіз | unknown | unknown, from белгі, sign
+s Белгісіз нөмір қоңырау шалды. | An unknown number called.
+s Мекенжайы белгісіз. | The address is unknown.
+== sait-qupiiasoz | Сайт және құпиясөз | things | -
+w құпиясөз | password | password, from құпия, secret, and сөз, word
+w қолданба | app | app, application
+w жүктеу | to download, to load | to load, to download
+w жаңарту | to update | to renew, to update
+w парақша | page, profile | a page on a site, a profile
+w сілтеме | link | link
+w пернетақта | keyboard | keyboard
+w әріп | letter | letter of the alphabet
+w сан | number, digit | number, digit
+w қауіпсіз | safe | safe, from қауіп and -сіз
+w жеке | personal, private | personal, private
+s Құпиясөзді ұмытып қалдым. | I’ve forgotten the password.
+s Құпиясөзіңізді ешкімге айтпаңыз. | Don’t tell anyone your password. (polite)
+s Бұл қолданба тегін бе? | Is this app free?
+s Қолданбаны телефонға жүктедім. | I downloaded the app to my phone.
+s Файл ұзақ жүктеледі. | The file takes long to load.
+s Қолданбаны жаңарту керек. | The app needs updating.
+s Телефонымды кеше жаңарттым. | I updated my phone yesterday.
+s Парақшаңды көрсетші. | Show me your profile.
+s Дүкеннің өз парақшасы бар. | The shop has its own page.
+s Сілтемені жіберіп жіберші. | Send me the link, please.
+s Белгісіз сілтемені ашпа. | Don’t open an unknown link.
+s Менде қазақша пернетақта жоқ. | I don’t have a Kazakh keyboard.
+s Пернетақтада қазақ әріптері бар ма? | Are there Kazakh letters on the keyboard?
+s Қазақ тілінде қырық екі әріп бар. | There are forty-two letters in Kazakh.
+s Құпиясөзде әріп те, сан да болсын. | Let there be both letters and digits in the password.
+s Бұл санды жазып ал. | Write down this number.
+s Бұл сайт қауіпсіз бе? | Is this website safe?
+s Қалада түнде қауіпсіз. | The city is safe at night.
+s Бұл — менің жеке нөмірім. | This is my private number.
+s Жеке сұрақ қойсам{қою} бола ма? | May I ask a personal question?
+== foto-beine | Фото мен бейне | free | -
+c kk-a1.postpositions | Туралы, about, and сияқты, like, stand after the plain word; after мен, сен, ол they like менің, сенің, оның: сен туралы, сенің сияқты.
+w арна | channel | channel
+w жазылушы | subscriber | subscriber, follower
+w жариялау | to publish | to publish, to post
+w секунд | second | second
+w көрініс | scene, view | view, scene, from көріну, to be seen
+w жарнама | advertisement | advertisement
+w танымал | popular, well known | popular, well known
+w жазба | recording, note | a note, a recording, from жазу
+w блогер | blogger | blogger
+s Сенің арнаң бар ма? | Do you have a channel?
+s Бұл арна тағам туралы. | This channel is about food.
+s Арнада мың жазылушы бар. | The channel has a thousand subscribers.
+s Жазылушыларға рақмет! | Thank you to my subscribers!
+s Кеше жаңа бейне жарияладым. | I posted a new video yesterday.
+s Бұл фотоны жариялама. | Don’t post this photo.
+s Бір секунд күтіңіз! | One second, please! (polite)
+s Таудан көрініс тамаша. | The view from the mountain is wonderful.
+s Мына көріністі фотоға түсірейін. | Let me take a photo of this view.
+s Жарнама тым көп. | There are too many adverts.
+s Бұл жарнамаға сенбе. | Don’t believe this advert.
+s Бұл ән қазір танымал. | This song is popular now.
+s Сәкен — танымал блогер. | Saken is a popular blogger.
+s Блогер болғың келе ме? | Do you want to be a blogger?
+s Дыбыс жазбасы жоғалып кетті. | The sound recording has got lost.
+s Жазбаларымды қарап шықтым. | I looked through my notes.
+w ұзақтық | length | length of time
+s Бейненің ұзақтығы қанша? | How long is the video?
+s Ұзақтығы отыз секунд. | It’s thirty seconds long.
+w лайк | like | a “like” on the internet
+s Бейнеге жүз лайк жиналды. | The video got a hundred likes.
+s Фотоңа лайк бастым. | I liked your photo.
+== masele-komek | Мәселе және көмек | things | -
+c kk-a2.helpers | -ып қой, do it and leave it done: сақтап қой, save it. -ып ал, for yourself: жазып ал, write it down.
+w баптау | settings | to set up, settings: телефонның баптаулары
+w жою | to delete | to delete, to do away with
+w көшіру | to copy; to move | to copy; to move someone or something
+w кенет | suddenly | suddenly
+w қату | to freeze | to freeze, to get stuck; to become hard: нан қатып қалды
+w шебер | master, craftsman | master, skilled person
+w сым | cable, wire | cable, wire
+w тексеру | to check | to check
+w қосымша | extra, additional | additional; also an app
+w өздігінен | by itself | by itself, on its own
+w вирус | virus | virus
+s Тілді баптаулардан ауыстырыңыз. | Change the language in the settings. (polite)
+s Баптауды аш. | Open the settings.
+s Бұл хабарламаны жойып таста. | Delete this message.
+s Фотоларды жоймаңыз! | Don’t delete the photos! (polite)
+s Файлды көшіріп алдым. | I’ve copied the file.
+s Кенет жаңбыр жауды. | Suddenly it rained.
+s Телефон кенет өшіп қалды. | The phone suddenly went off.
+s Ноутбугім қатып қалды. | My laptop has frozen.
+s Өзен қатып қалды. | The river has frozen over.
+s Өлеңді дәптерге көшір. | Copy the poem into your notebook.
+s Телефон шебері қайда? | Where’s the phone repairman?
+s Атам — ағаш шебері. | My grandfather is a master carpenter.
+s Зарядтау сымы бар ма? | Do you have a charging cable?
+s Сым үзіліп қалған. | The cable is broken.
+s Поштаңызды тексеріңіз. | Check your mail. (polite)
+s Билетті тексердіңіз бе? | Have you checked the ticket? (polite)
+s Қосымша сұрақ бар ма? | Are there any further questions?
+s Қосымша ақша керек. | Extra money is needed.
+s Есік өздігінен ашылады. | The door opens by itself.
+s Телефон өздігінен өшеді. | The phone goes off by itself.
+s Бұл файлда вирус бар. | There’s a virus in this file.
+s Вирус фотоларымды жойды. | A virus deleted my photos.
+s Фотоларыңды сақтап қой.{қою} | Save your photos. | w=Фотоларыңды сақтап қою.; Фотоларыңды сақта қой.
+story apa-qoniraui | Апаның қоңырауы
+l Апа | Алло! Асан, мені көріп тұрсың ба? | Hello! Asan, can you see me?
+l Асан | Апа, мен тек сіздің құлағыңызды көріп тұрмын! | Apa, I can only see your ear!
+l Апа | Не? Қаттырақ айт! | What? Say it louder!
+l Асан | Телефонды құлағыңыздан алыңыз! Бұл — бейнеқоңырау! | Take the phone away from your ear! This is a video call!
+l Апа | Ой! Енді қалай? | Ah! And now?
+l Асан | Енді төбені көріп тұрмын. | Now I can see the ceiling.
+l Апа | Балам, мен саған палау көрсеткім келді… | My child, I wanted to show you the pilaf…
+l Асан | Камераны төмен қаратыңыз. Міне, палауды көрдім! | Point the camera down. There, I can see the pilaf!
+l Апа | Дәмі қалай? | How does it taste?
+l Асан | Апа, дәм интернет арқылы келмейді ғой! | Apa, taste doesn’t come over the internet!
+l Апа | Онда өзің кел. Бес минуттан кейін күтемін! | Then come yourself. I’m expecting you in five minutes!
+g төбе | ceiling
+g камера | camera
+g қарату | to point towards
+g міне | here, there it is
+g онда | then
+q What does Asan see first? | Apa’s ear; the pilaf; the ceiling
+q What does Apa want to show him? | the pilaf; a photo; her new phone
+q What doesn’t the internet carry? | taste; sound; pictures
+q What should Asan do? | come himself; call again; send a photo
+task internet-qonyrau | You call a friend, but someone else answers. Say who you are, ask for your friend, leave a message, and ask them to pass it on.
+a say who you are | атым; есімім; бұл; мен
+a ask for your friend | үйде ме; бар ма; керек; сөйлесуге бола ма
+a leave a message | хабар; хабарлама; сағат; ертең; кешке; күтемін; қоңырау шалсын
+a ask them to pass it on | айтыңызшы; айтып қойыңызшы; жеткізіңізші; айтып қойыңыз; айтыңыз; жеткізіңіз
+m Алло, сәлеметсіз бе! Бұл — Анна. Дана үйде ме? Маған кешке қоңырау шалсын деп айтыңызшы. Рақмет!
+f Сізді жақсы естімеймін тұр. | Сізді жақсы естімей тұрмын. | The person goes on the last verb: естімей тұрмын.
+f Мен туралымен айт. | Мен туралы айт. | Туралы stands alone after its word.

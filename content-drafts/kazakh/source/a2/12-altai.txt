@@ -1,0 +1,183 @@
+# unit altai | Алтай бойымен
+== dayindyq | Жолға дайындық | travel | -
+c kk-a2.probably | Not certain: -ар, -ер, -р with who: барармын, I’ll probably go; барар, he probably will. Шығар after a word: суық шығар, it’s probably cold.
+w дайындық | preparation | preparation, from дайын, ready
+w шатыр | tent | tent; also a roof
+w арқан | rope | rope
+w фонарь | torch | torch, flashlight
+w тізім | list | list
+w жолбасшы | guide | guide, from жол, road, and бас, head
+w азық | provisions | food for a journey, provisions: азық-түлік, groceries
+w қажет | necessary | necessary, needed; a little more formal than керек
+w шығар | probably | probably, I suppose; stands at the end
+w толу | to fill | to fill, to become full
+s Сапарға дайындық басталды. | The preparations for the trip have begun.
+s Дайындық екі күнге созылды. | The preparations lasted two days.
+s Шатырды қайда қойдың? | Where did you put the tent?
+s Біз шатырда қонамыз. | We’ll sleep in a tent.
+s Арқан алдың ба? | Did you take a rope?
+s Шатырды арқанмен байла. | Tie the tent with a rope.
+s Фонарь шамаданның ішінде. | The torch is in the suitcase.
+s Түнде фонарь қажет. | At night you need a torch.
+s Тізім жасайық. | Let’s make a list.
+s Тізімде не жоқ? | What’s missing from the list?
+s Жолбасшымыз Алтайды жақсы біледі. | Our guide knows the Altai well.
+s Жолбасшысыз тауға шықпаңыз. | Don’t go into the mountains without a guide. (polite)
+s Бес күнге азық керек. | We need food for five days.
+s Азықты базардан алдық. | We bought the provisions at the market.
+s Қажет заттарды ғана ал. | Take only the things you need.
+s Тауда суық шығар. | It’s probably cold in the mountains.
+s Том әлі ұйықтап жатқан шығар. | Tom is probably still asleep.
+s Ертең жолға шығармыз. | We’ll probably set out tomorrow. | w=Ертең жолға шығармын біз.; Ертең жолға шығерміз.
+s Ол да барар. | He’ll probably go too.
+s Сөмке толып қалды. | The bag is full.
+s Шелек суға толды. | The bucket filled with water.
+== zholda-tauda | Тау жолында | travel | -
+c kk-a2.after-doing | After doing: -ғаннан кейін or -ған соң: Көпірден өткеннен кейін, after we had crossed the bridge; шай ішкен соң, after tea.
+w соң | after | after; follows -ған, or a noun with -дан: сабақтан соң
+w асу | mountain pass | mountain pass
+w соқпақ | path | path, track
+w бойымен | along | along: өзен бойымен, along the river
+w адасу | to lose one’s way | to lose one’s way
+w тынығу | to rest | to rest, to take a break
+w биік | high | high, tall, of a mountain, tree or building
+w көтерілу | to climb, to rise | to climb, to rise
+w ақырындап | gradually | slowly, bit by bit
+w тастақ | stony | stony, from тас, stone
+s Көпірден өткеннен кейін солға бұрылдық. | After crossing the bridge we turned left. | w=Көпірден өткеннен бұрын солға бұрылдық.; Көпірден өткенге кейін солға бұрылдық.
+s Шай ішкен соң жолға шықтық. | After tea we set out.
+s Жаңбырдан соң күн шықты. | After the rain the sun came out.
+s Асуға кешке жеттік. | We reached the pass in the evening.
+s Асуда қатты жел соқты. | A strong wind blew on the pass.
+s Соқпақ орманға кіреді. | The path goes into the forest.
+s Бұл соқпақ тар әрі тастақ. | This path is narrow and stony.
+s Өзен бойымен жүрдік. | We walked along the river.
+s Жол бойымен ағаштар өседі. | Trees grow along the road.
+s Біз орманда адасып кеттік. | We lost our way in the forest.
+s Соқпақтан шықпа, адасасың. | Don’t leave the path, you’ll get lost.
+s Осы жерде тынығайық. | Let’s rest here.
+s Тынығып алған соң, қайта жүрдік. | When we’d had a rest, we went on.
+s Мынау — ең биік тау. | This is the highest mountain.
+s Биік жерде ауа салқын. | The air is cool high up.
+s Тауға ақырындап көтерілдік. | We climbed the mountain slowly.
+s Құс жоғары көтерілді. | The bird rose high.
+s Ақырындап үйренесің. | You’ll learn bit by bit.
+s Тастақ жолда көлік баяу жүреді. | A car goes slowly on a stony road.
+== tabigat | Алтай табиғаты | nature | -
+w аю | bear | bear
+w қасқыр | wolf | wolf
+w бұғы | deer | deer, maral
+w аң | wild animal | wild animal
+w жұлдыз | star | star
+w тұман | fog | fog
+w найзағай | lightning | lightning, thunderstorm
+w мұздық | glacier | glacier, from мұз, ice
+w сарқырама | waterfall | waterfall
+w жидек | berry | berry
+w із | track, trace | track, footprint
+s Аю жидек жейді. | Bears eat berries.
+s Аюдан қорықпайсың ба? | Aren’t you afraid of bears?
+s Түнде қасқырдың дауысын естідік. | At night we heard a wolf.
+s Қасқыр қойға жақындап келді. | The wolf came close to the sheep.
+s Бұғы су ішіп тұр. | The deer is drinking water.
+s Орманда бұғы көрдік. | We saw a deer in the forest.
+s Алтайда аң көп. | There are many wild animals in the Altai.
+s Бұл қандай аңның ізі? | Which animal’s track is this?
+s Аспанда жұлдыз көп. | There are many stars in the sky.
+s Мына жұлдыз өте жарық. | This star is very bright.
+s Таңертең тұман болды. | There was fog in the morning.
+s Тұманда адасып кетпе. | Don’t lose your way in the fog.
+s Найзағайдан қорқасың ба? | Are you afraid of lightning?
+s Найзағай кезінде ағаш астында тұрма. | Don’t stand under a tree in a thunderstorm.
+s Мұздықтың суы өте суық. | Glacier water is very cold.
+s Біз мұздыққа дейін жүрдік. | We walked as far as the glacier.
+s Сарқыраманың дауысы алыстан естіледі. | The waterfall can be heard from far away.
+s Сарқырама биік екен! | How high the waterfall is!
+s Орманнан жидек тердік. | We picked berries in the forest.
+s Қарда із қалды. | Tracks were left in the snow.
+== kutpegen-oqigha | Күтпеген оқиға | travel | -
+c kk-a2.when | The story in order: алдымен… сосын… Біз ұйықтап жатқанда, while we were sleeping. The past in -ып жатты sets the scene: қар жауып жатты.
+w айқайлау | to shout | to shout
+w қашу | to run away | to run away, to escape
+w жасырыну | to hide | to hide oneself
+w от | fire | fire
+w жағу | to light | to light: от жағу, to make a fire; to spread on
+w кірпі | hedgehog | hedgehog
+w таң | dawn | dawn, early morning: таң атты, day broke
+w ақыры | at last | at last, finally
+w құтқару | to rescue | to rescue, to save
+w батыл | brave | brave
+s Біз ұйықтап жатқанда, бір дыбыс естілді. | While we were sleeping, we heard a sound. | w=Біз ұйықтап жатқан, бір дыбыс естілді.; Біз ұйықтап жатқанда, бір дыбыс естілдік.
+s Том «Аю!» деп айқайлады. | “A bear!” shouted Tom.
+s Айқайлама, аң қорқады. | Don’t shout, the animal will be frightened.
+s Ат қашып кетті. | The horse ran away.
+s Иттен қашпа! | Don’t run away from the dog!
+s Бала шатырға жасырынды. | The child hid in the tent.
+s Мен ағаштың артына жасырындым. | I hid behind a tree.
+s От жағып, шай қайнаттық. | We made a fire and boiled tea.
+s Отқа жақын отырма. | Don’t sit close to the fire.
+s Шамды кім жақты? | Who lit the lamp?
+s Кірпі шөптің ішінде отыр. | The hedgehog is sitting in the grass.
+s Кірпі түнде жүреді. | Hedgehogs go about at night.
+s Таңда қайта жолға шықтық. | At dawn we set out again.
+s Таңға дейін отырдық. | We sat up until dawn.
+s Таң әдемі болды. | It was a beautiful dawn.
+s Ақыры үйге жеттік! | At last we’re home!
+s Ақыры ол күліп жіберді. | In the end she burst out laughing.
+s Жолбасшы бізді құтқарды. | The guide saved us.
+s Құтқарыңыз! — деп айқайлады бір адам. | “Help!” somebody shouted.
+s Әсел өте батыл екен. | How brave Asel is!
+s Батыл бол, қорықпа! | Be brave, don’t be afraid!
+== eske-alu | Сапарды еске алу | talk | -
+c kk-a2.has-done | Telling it afterwards: -ды for what you saw, -ған for what had happened, -атын for what you used to do. Сонда, then, and ақыры, in the end, hold the story together.
+w ес | memory, mind | memory, mind: еске алу, to remember, to call to mind
+w сонда | then, in that case | then, at that moment; in that case
+w естелік | memory, souvenir | memory, recollection; something to remember by
+w әсіресе | especially | especially
+w жалпы | general | general; on the whole
+w ұмытылмас | unforgettable | unforgettable
+w мақтану | to be proud | to be proud, to boast; with -мен
+w күнделік | diary | diary, from күн, day
+w шыдау | to bear, to last out | to bear, to hold out, to be patient
+s Сол сапарды жиі еске аламын. | I often think back to that journey.
+s Есіңде ме, Том қалпағын жоғалтты? | Do you remember, Tom lost his hat?
+s Сонда біз бәріміз күлдік. | Then we all laughed.
+s Жаңбыр жауса, сонда не істейміз? | If it rains, what shall we do then?
+s Бұл фото — жақсы естелік. | This photo is a nice memory.
+s Естелікке бір тас алдым. | I took a stone to remember it by.
+s Маған әсіресе көл ұнады. | I especially liked the lake.
+s Түнде, әсіресе тауда, суық болды. | At night it was cold, especially in the mountains.
+s Жалпы, сапар сәтті өтті. | On the whole the trip went well.
+s Жалпы жоспар дайын. | The general plan is ready.
+s Бұл — ұмытылмас сапар. | It’s an unforgettable journey.
+s Ұмытылмас күндер болды. | Those were unforgettable days.
+s Мен досыммен мақтанамын. | I’m proud of my friend.
+s Көп мақтанба! | Don’t boast so much!
+s Күн сайын күнделік жаздым. | I wrote in my diary every day.
+s Күнделігімді ешкім оқымасын. | Nobody is to read my diary.
+s Сәл шыда, жақын қалды. | Hold on a little, we’re nearly there.
+s Суыққа шыдай аласың ба? | Can you stand the cold?
+story tundegi-qonaq | Түндегі қонақ
+l Анна | Бүгін біз тауға көтерілдік. Кешке от жағып, шай іштік. | Today we climbed the mountain. In the evening we made a fire and drank tea.
+l Анна | Біз ұйықтап жатқанда, кенет бір дыбыс естілді. | While we were sleeping, there was suddenly a sound.
+l Том | Бұл не? Қасқыр ма, әлде аю ма? | What’s that? A wolf or a bear?
+l Әсел | Сабыр ет. Фонарьды берші. | Stay calm. Give me the torch.
+l Анна | Том көрпенің астына жасырынды, ал Әсел сыртқа шықты. Ол сондай батыл! | Tom hid under the blanket, and Asel went outside. She’s so brave!
+l Том | Әсел, шықпа! Ол үлкен шығар! | Asel, don’t go out! It’s probably big!
+l Анна | Бір минуттан кейін Әселдің күлгенін естідік. | A minute later we heard Asel laughing.
+l Әсел | Том, кел, «аюмен» таныс! Ол біздің нанды жеп отыр. | Tom, come and meet the “bear”! It’s eating our bread.
+l Анна | Бұл кішкентай кірпі екен! | It was a little hedgehog!
+l Том | Мен білдім ғой… | I knew it, of course…
+l Анна | Таңертең нан қалмады, бірақ естелік қалды. | In the morning there was no bread left, but there was a memory.
+q What did they hear at night? | a sound; a song; a bus
+q Who went out of the tent? | Asel; Tom; the guide
+q What was the “bear”? | a hedgehog; a wolf; a deer
+q What was gone in the morning? | the bread; the tent; the torch
+task altai-sapar | Tell the story of a journey. Say where you went, say what happened first and what came next, name one problem or surprise, and say how it all was.
+a say where you went | бардым; бардық; шықтық; шықтым; жеттік; жеттім; көтерілдік
+a put the story in order | алдымен; сосын; сонда; содан кейін; соң; ақыры; соңында; кенет
+a name a problem or a surprise | бірақ; адасып; адастық; жоғалттым; жоғалтты; кідірді; құлап; қорықтым; қорықтық; шаршадық; жаңбыр; кенет
+a say how it was | болды; өтті; ұнады; ұмытылмас
+m Жазда біз Алтайға бардық. Алдымен көлдің бойымен жүрдік, сосын тауға көтерілдік. Кенет жаңбыр жауды, біз адасып кеттік. Ақыры жолбасшы бізді тапты. Сапар ұмытылмас болды!
+f Көпірден өткеннен соң кейін. | Көпірден өткеннен кейін. | One of the two is enough: -ғаннан кейін or -ған соң.
+f Ертең мүмкін бармын. | Ертең барармын. | Probably in the future is -ар, -ер with who.

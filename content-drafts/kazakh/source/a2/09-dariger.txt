@@ -28,7 +28,7 @@ s Жедел жәрдем шақырыңыз! | Call an ambulance! (polite)
 s Маған жедел көмек керек. | I need urgent help.
 s Алғашқы жәрдемді бәрі білуі тиіс. | Everybody should know first aid.
 s Дәрігер қашан босайды? | When will the doctor be free?
-s Мен түстен кейін босаймын. | I’ll be free in the afternoon.
+s Мен түстен кейін босаймын. | I’ll be free in the afternoon. | l=I/from noon/after/I become free
 s Атам төртінші палатада жатыр. | My grandfather is in ward four.
 s Палатада тыныш сөйлеңіз. | Speak quietly in the ward. (polite)
 == belgiler | Қай жеріңіз ауырады? | body | -

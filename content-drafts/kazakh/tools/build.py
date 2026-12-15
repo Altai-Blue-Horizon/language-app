@@ -37,14 +37,14 @@ def infinitive(st):
     if last in "қкп": return st[:-1] + {"қ": "ғ", "к": "г", "п": "б"}[last] + "у"  # шық- шығу, тап- табу
     return st + "у"
 VERB = re.compile(r"<(v|vaux|vbser)>")
-UNKNOWN = {"шамадан": "қазан", "құрылысшы": "балықшы", "жақпа": "бала", "таблетка": "бала", "кептеліс": "жеміс", "каталог": "аналог"}
+UNKNOWN = {"фонарь": "өзен", "бейнеқоңырау": "қоңырау", "қолданба": "бала", "тойхана": "бала", "шамадан": "қазан", "құрылысшы": "балықшы", "жақпа": "бала", "таблетка": "бала", "кептеліс": "жеміс", "каталог": "аналог"}
 UNKNOWN_VERBS = {"сақтан": "қуан", "күтін": "киін"}
 def readings(tok):
     """[(headword, tags)] for a word as written."""
     for new, like in UNKNOWN.items():  # a word the analyser lacks is read as one it knows that takes the same endings
         if bare(tok).startswith(new): return [(new if l == like else l, g) for l, g in readings(bare(tok).replace(new, like, 1))]
     for new, like in UNKNOWN_VERBS.items():
-        if bare(tok).startswith(new): return [(new + "у" if l == like + "у" else l, g) for l, g in readings(bare(tok).replace(new, like, 1))]
+        if bare(tok).startswith(new) and not bare(tok).startswith(new + "д"): return [(new + "у" if l == like + "у" else l, g) for l, g in readings(bare(tok).replace(new, like, 1))]
     out = []
     for a in an(tok):
         first, *rest = a.split("+")
@@ -109,6 +109,7 @@ CHUNK = sorted(((re.findall(r"[\w-]+", c["text"].lower()), i) for i, c in allchu
 NUM = "бір екі үш төрт бес алты жеті сегіз тоғыз он жиырма отыз қырық елу алпыс жетпіс сексен тоқсан жүз мың".split()
 INFLECT = ("ayaq-kiim", "ashyq-hat", "qazaq-tili", "aua-raiy", "qazaqstan", "mongoliia", "baian-olgii")
 unnamed = {}
+CASE_END = r"([ндт][ыі]ң|[нд][ыі]|[ғгқк][ае]|[дт][ае]|[дтн][ае]н|[мбп]ен|[мбп][ыі]н|с[ыі]ң)?"
 def parse(text, at, known=None, extra=(), usable=None):
     toks = text.split(); forced = {}
     clean = []
@@ -132,13 +133,15 @@ def parse(text, at, known=None, extra=(), usable=None):
         if usable is not None and cid not in usable: continue
         if LEVEL != "a1" and cid == "al": continue  # ал is the verb, or while
         for i in range(len(low) - len(seq) + 1):
-            if (low[i:i + len(seq)] == seq if whole else low[i:i + len(seq) - 1] == seq[:-1] and low[i + len(seq) - 1].startswith(seq[-1])) and not any(j in part or j in fmap for j in range(i, i + len(seq))):
+            if not (LEVEL != "a1" and cid == "bolmaidy" and not (i and low[i - 1].endswith(("уға", "уге", "юға", "юге")))) and (low[i:i + len(seq)] == seq if whole else low[i:i + len(seq) - 1] == seq[:-1] and low[i + len(seq) - 1].startswith(seq[-1])) and not any(j in part or j in fmap for j in range(i, i + len(seq))):
                 for j in range(i, i + len(seq)): part[j] = cid
                 if cid not in used: used.append(cid)
     words = []
     for i, t in enumerate(toks):
         if i in part: words.append((t, None, ["chunk:" + part[i]])); continue
         rs = readings(t); tags = []
+        if LEVEL != "a1" and t[:1].isupper() and i not in fmap and any(re.fullmatch(n + CASE_END, low[i]) for n in ENGLISH): fmap[i] = ""  # Асан, Асанның: a name, whatever else it looks like
+        if LEVEL != "a1" and t in ("Ой,", "Ой!", "Ой…"): words.append((t, None, [])); continue  # oh!, not the word for thought
         if LEVEL != "a1" and low[i] == "ал" and i not in fmap: fmap[i] = "алу" if re.search(r"[.,!?]$", t) or i == len(toks) - 1 else "ал"
         if i not in fmap and (EDGE.sub("", t) in NAMES or EDGE.sub("", t).startswith("Астана")) and not (i == 0 and t == "Астана,"): fmap[i] = ""
         if i in fmap:
@@ -159,8 +162,10 @@ def parse(text, at, known=None, extra=(), usable=None):
                     st = l[:-1] if l.endswith(("у", "ю")) and "v" in cands[l] else l
                     return (len(os.path.commonprefix([st, low[i]])), "v" not in cands[l])
                 # a finite verb at the end of a clause; a particle before its look-alike verb
-                verbs = [l for l in hit if set(cands[l]) & {"aor", "ifi", "imp", "opt", "past"} and set(cands[l]) & {"v", "vaux"}] if re.search(r"[.,!?…»]$", t) or i == len(toks) - 1 else []
-                lemma = next(x for x in hit if x in NUM) if low[i].endswith(("нші", "ншы")) and any(x in NUM for x in hit) or i and low[i - 1] in ("сағат",) and any(x in NUM for x in hit) else "қалу" if {"қалу", "қалау"} <= set(hit) and words and "gna_perf" in words[-1][2] else "ол" if "ол" in hit else "да" if "да" in hit else max(verbs or hit, key=keeps); picked.append(f"{at} {t} → {lemma} (not {', '.join(x for x in hit if x != lemma)})")
+                verbs = [l for l in hit if set(cands[l]) & {"aor", "ifi", "imp", "opt", "past"} and set(cands[l]) & {"v", "vaux"}] if re.search(r"[.,!?…»]$", t) or i == len(toks) - 1 or low[i + 1:i + 2] and low[i + 1] in ("ма", "ме", "ба", "бе", "па", "пе") else []
+                places = [l for l in hit if "loc" in cands[l] and "n" in cands[l]]
+                after_ = [l for l in hit if l.endswith(("у", "ю")) and low[i].endswith(("ннан", "ннен")) and low[i + 1:i + 2] and low[i + 1] in ("кейін", "соң", "бұрын")]
+                lemma = next(x for x in hit if x in NUM) if low[i].endswith(("нші", "ншы")) and any(x in NUM for x in hit) or i and low[i - 1] in ("сағат",) and any(x in NUM for x in hit) else "қалу" if {"қалу", "қалау"} <= set(hit) and words and "gna_perf" in words[-1][2] else "ол" if "ол" in hit else "да" if "да" in hit else max(after_ or places or verbs or hit, key=keeps); picked.append(f"{at} {t} → {lemma} (not {', '.join(x for x in hit if x != lemma)})")
             elif len(hit) > 1: lemma = hit[0]; errors.append(f"{at} \"{t}\" could be {hit}: name one with {{}}")
             elif EDGE.sub("", t)[:1].isupper() or EDGE.sub("", t).isdigit():
                 lemma = None
@@ -258,14 +263,14 @@ PATTERNS = json.load(open(f"{HERE}/levels.json", encoding="utf8")).get(LEVEL, {}
 
 # ---------- the literal line
 PP = dict(write="written", make="made", give="given", see="seen", take="taken", know="known", do="done", speak="spoken", eat="eaten", drink="drunk", sing="sung", forget="forgotten", forgive="forgiven", show="shown", choose="chosen", grow="grown", draw="drawn", steal="stolen", drive="driven", **{"break": "broken"})
-PAST = dict(drive="drove", hug="hugged", stop="stopped", chop="chopped", plan="planned", beg="begged", sew="sewed", forgive="forgave", steal="stole", freeze="froze", shine="shone", light="lit", learn="learned", grow="grew", keep="kept", become="became", hold="held", cut="cut", choose="chose", lose="lost", win="won", bring="brought", catch="caught", cost="cost", fall="fell", **{"break": "broke"}, hurt="hurt", hide="hid", build="built", show="showed", fight="fought", lead="led", let="let", sweep="swept", understand="understood", draw="drew", fly="flew", wake="woke", hang="hung", shake="shook", spend="spent", throw="threw", mean="meant", go="went", come="came", eat="ate", drink="drank", see="saw", buy="bought", read="read", write="wrote", speak="spoke", sleep="slept", give="gave", take="took", sit="sat", stand="stood", do="did", make="made", say="said", know="knew", get="got", swim="swam", sing="sang", leave="left", meet="met", find="found", hear="heard", run="ran", wear="wore", forget="forgot", be="was", teach="taught", feel="felt", send="sent", think="thought", pay="paid", sell="sold", tell="told", ride="rode", begin="began", put="put", live="lived", play="played", study="studied", lie="lay")
+PAST = dict(bear="bore", drive="drove", hug="hugged", stop="stopped", chop="chopped", plan="planned", beg="begged", sew="sewed", forgive="forgave", steal="stole", freeze="froze", shine="shone", light="lit", learn="learned", grow="grew", keep="kept", become="became", hold="held", cut="cut", choose="chose", lose="lost", win="won", bring="brought", catch="caught", cost="cost", fall="fell", **{"break": "broke"}, hurt="hurt", hide="hid", build="built", show="showed", fight="fought", lead="led", let="let", sweep="swept", understand="understood", draw="drew", fly="flew", wake="woke", hang="hung", shake="shook", spend="spent", throw="threw", mean="meant", go="went", come="came", eat="ate", drink="drank", see="saw", buy="bought", read="read", write="wrote", speak="spoke", sleep="slept", give="gave", take="took", sit="sat", stand="stood", do="did", make="made", say="said", know="knew", get="got", swim="swam", sing="sang", leave="left", meet="met", find="found", hear="heard", run="ran", wear="wore", forget="forgot", be="was", teach="taught", feel="felt", send="sent", think="thought", pay="paid", sell="sold", tell="told", ride="rode", begin="began", put="put", live="lived", play="played", study="studied", lie="lay")
 S3 = lambda v: "has" if v == "have" else "is" if v == "be" else v + "es" if re.search(r"(s|sh|ch|x|o)$", v) else v[:-1] + "ies" if re.search(r"[^aeiou]y$", v) else v + "s"
 ING = dict(forget="forgetting", cut="cutting", chop="chopping", stop="stopping", plan="planning", hug="hugging", beg="begging", tie="tying", die="dying", win="winning", begin="beginning", sit="sitting", run="running", swim="swimming", put="putting", get="getting", lie="lying", be="being")
 def ing(v): return ING.get(v) or (v[:-1] + "ing" if v.endswith("e") and not v.endswith("ee") else v + "ing")
 def past(v): return PAST.get(v) or (v + "d" if v.endswith("e") else v[:-1] + "ied" if re.search(r"[^aeiou]y$", v) else v + "ed")
 SUBJ = {("p1", "sg"): "I", ("p1", "pl"): "we", ("p2", "sg"): "you", ("p2", "pl"): "you"}
 def short(g): return re.split(r"[,;(]", g)[0].strip()
-ENGLISH = {k: v for k, v in (x.split(":") for x in "ұлыбритания:Great Britain,петропавл:Petropavl,шымкент:Shymkent,алматы:Almaty,астана:Astana,лондон:London,тараз:Taraz,қызылорда:Qyzylorda,түркістан:Turkistan,семей:Semei,ақтөбе:Aqtobe,қарағанды:Qaragandy,павлодар:Pavlodar,өскемен:Oskemen,талдықорған:Taldyqorgan,катонқарағай:Katonqaragai,америка:America,англия:England,германия:Germany,алтай:the Altai,өлгий:Ulgii,әсел:Asel,асан:Asan,анна:Anna,сәкен:Saken,арал:Aral,дана:Dana,том:Tom".split(","))}
+ENGLISH = {k: v for k, v in (x.split(":") for x in "абай:Abai,ұлыбритания:Great Britain,петропавл:Petropavl,шымкент:Shymkent,алматы:Almaty,астана:Astana,лондон:London,тараз:Taraz,қызылорда:Qyzylorda,түркістан:Turkistan,семей:Semei,ақтөбе:Aqtobe,қарағанды:Qaragandy,павлодар:Pavlodar,өскемен:Oskemen,талдықорған:Taldyqorgan,катонқарағай:Katonqaragai,америка:America,англия:England,германия:Germany,алтай:the Altai,өлгий:Ulgii,әсел:Asel,асан:Asan,анна:Anna,сәкен:Saken,арал:Aral,дана:Dana,том:Tom".split(","))}
 LIT = {"ол": "he/she", "мен": "I", "сен": "you", "сіз": "you", "біз": "we"}
 OBJ = {"ол": "him/her", "мен": "me", "біз": "us"}
 OWN = {"ол": "his/her", "мен": "my", "сен": "your", "сіз": "your", "біз": "our"}
@@ -338,6 +343,7 @@ def literal(word, lemma, g, first=False, after="", plural=False):
         if "gna_cond" in g or "prc_cond" in g: return f"if {subj} {v}{tail}" if subj else f"if {S3(v)}{tail}"
         if g & {"prc_impf", "gna_impf"}: return f"{v if after == 'can' else S3(v)}{tail}"
         if g & {"gna_perf", "prc_perf"}: return f"{ing(v)}{tail}"
+        if g & {"gna_after"}: return f"since {ing(v)}{tail}"
         if "gna_until" in g: return f"until {ing(v)}{tail}"
         if "fut_plan" in g: return f"{subj or 'he/she'} intend{'' if subj else 's'} to {v}{tail}"
         if "ger_past" in g and "loc" in g: return f"when {ing(v)}{tail}"

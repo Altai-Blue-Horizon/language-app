@@ -1,0 +1,186 @@
+# unit mereke | Той мен мереке
+== uilenu-toiy | Той | people | -
+w келін | bride, daughter-in-law | bride; daughter-in-law, wife of a younger relative
+w күйеу | husband, groom | husband; groom: күйеу жігіт
+w жігіт | young man | young man
+w құда | in-law | the parents and relatives of the other family, after a wedding
+w шашу | shower of sweets | sweets and coins thrown over people at a celebration; everyone picks them up for luck
+w тұрмыс | daily life; marriage | daily life; тұрмысқа шығу, of a woman, to get married
+w сақина | ring | ring
+w асаба | host of a feast | the person who leads a feast and gives the word to the guests
+w жиналу | to gather | to gather, to come together
+w бесік | cradle | cradle: бесік той, the feast when a baby is first laid in the cradle
+w тойхана | feast hall | feast hall, from той, feast, and хана
+s Келін бәріне шай құйды. | The bride poured tea for everyone.
+s Апам келінін жақсы көреді. | My apa loves her daughter-in-law.
+s Күйеу жігіт қалпақ киген. | The groom is wearing a hat.
+s Әпкемнің күйеуі — аспаз. | My older sister’s husband is a cook.
+s Бұл жігіт кім? | Who’s this young man?
+s Жігіттер домбыра тартты. | The young men played the dombyra.
+s Құдалар сыйлық әкелді. | The in-laws brought presents.
+s Құда, төрге шығыңыз! | Please take the place of honour! (to an in-law, polite)
+s Балалар шашуды жинап жүр. | The children are picking up the sweets.
+s Шашу — бақытты күннің дәстүрі. | Shashu is a tradition of happy days.
+s Әпкем өткен жылы{жыл} тұрмысқа шықты. | My older sister got married last year.
+s Ауыл тұрмысы қиын емес. | Village life isn’t hard.
+s Сақинаң әдемі екен! | What a beautiful ring!
+s Сақинаны үйде ұмытып кеттім! | I forgot the ring at home!
+s Асаба қонақтарға сөз берді. | The host gave the guests the word.
+s Асаба көп қалжыңдайды. | The host jokes a lot.
+s Тойға екі жүз адам жиналды. | Two hundred people gathered for the feast.
+s Бәріміз апамның үйінде жиналдық. | We all gathered at my apa’s house.
+s Нәресте бесікте ұйықтап жатыр. | The baby is sleeping in the cradle.
+s Бесік тойға шақырды. | We were invited to a cradle feast.
+s Тойхана қаланың шетінде. | The feast hall is on the edge of the city.
+s Тойхана бос па? | Is the feast hall free?
+s Тойханада жүз үстел бар. | There are a hundred tables in the feast hall.
+== nauryz-toiy | Наурыз тойы | time | -
+c kk-a2.habit | What people always do at a feast: -атын, -етін болған, -йтын: Біз жыл сайын наурыз көже пісіретінбіз, we used to cook nauryz kozhe every year.
+w көже | kozhe | a soup of grain and milk; наурыз көже has seven ingredients
+w жаңару | to be renewed | to be renewed, from жаңа, new
+w жарыс | race, contest | race, competition
+w көктемгі | of spring | of spring, spring, from көктем
+w әткеншек | swing | a swing; at Nauryz a big one is built, the алтыбақан
+w тату | friendly, at peace | on good terms, living in peace
+w береке | plenty | plenty, blessing of a home that has enough
+w жеңіс | victory | victory
+w дүние | world | world; things one owns
+w табиғи | natural | natural, from табиғат, nature
+s Наурыз көжені{көже} жеті тағамнан жасайды. | Nauryz kozhe is made of seven foods.
+s Көже дайын, келіңіздер! | The kozhe is ready, come! (polite)
+s Бұрын біз көжені қазанда пісіретінбіз. | We used to cook kozhe in a cauldron. | l=before/we/kozhe/in the cauldron/we used to cook
+s Көктемде табиғат жаңарады. | In spring nature is renewed.
+s Қала жаңарып жатыр. | The city is being renewed.
+s Бүгін ат жарысы болады. | There’s a horse race today.
+s Жарыста кім бірінші келді? | Who came first in the race?
+s Көктемгі мереке — Наурыз. | The spring holiday is Nauryz.
+s Көктемгі жел әлі суық. | The spring wind is still cold.
+s Балалар әткеншекке мінді. | The children got on the swing.
+s Аулада әткеншек жасадық. | We made a swing in the yard.
+s Көршілеріміз тату тұрады. | Our neighbours live in peace.
+s Тату болыңыздар!{болу} | Live in peace! (several people, polite)
+s Үйіңізге береке тілейміз! | We wish your home plenty! (polite)
+s Дастарқанда береке болсын! | May there be plenty on the table!
+s Бұл — біздің жеңісіміз! | This is our victory!
+s Жеңіс оңай келген жоқ. | The victory didn’t come easily.
+s Дүниеде не көп? | What is there a lot of in the world?
+s Дүние кең. | The world is wide.
+s Бұл — табиғи бал. | This is natural honey.
+s Табиғи су дәмдірек. | Natural water tastes better.
+w тағам | food, dish | food, dish
+s Ұлттық тағамдар дастарқанда тұр. | National dishes are on the table.
+== syilyq-tilek | Сыйлық пен тілек | feelings | -
+c kk-a2.may-it | For every occasion a wish in -сын: Өмірің ұзақ болсын! Жолың ашық болсын! Ұзағынан сүйіндірсін! for something new or a baby.
+w ғұмыр | life, lifetime | life, a little more solemn than өмір
+w аман | safe and well | safe and well: аман бол!
+w адал | honest, loyal | honest, loyal
+w орындалу | to come true | to be carried out; of a dream, to come true
+w әрдайым | always | always, at all times
+w ақжарқын | warm-hearted | open, warm-hearted
+w қуанту | to please someone | to make someone glad, from қуану
+w кәдесый | souvenir | souvenir
+w асыл | precious | precious, noble
+w мәңгі | forever | forever
+s Ұзақ ғұмыр тілеймін! | I wish you a long life!
+s Ғұмырың бақытты болсын! | May your life be happy!
+s Аман болыңыз, апа!{болу} | Keep well, apa! (polite)
+s Бәріміз аманбыз. | We’re all safe and well.
+s Ол — менің адал досым. | He’s my loyal friend.
+s Адал адам ұзақ ұйықтайды. | An honest person sleeps well.
+s Арманың орындалсын! | May your dream come true!
+s Тілегім орындалды. | My wish came true.
+s Сізді әрдайым күтеміз. | You’re always welcome. (polite)
+s Анам әрдайым менің жағымда. | My mother is always on my side.
+s Құдаларымыз ақжарқын адамдар екен. | Our in-laws are warm-hearted people.
+s Сенің досың ақжарқын екен. | Your friend is so warm-hearted.
+s Сыйлығың мені қуантты. | Your present made me happy.
+s Апамды қалай қуантамыз? | How shall we make apa happy?
+s Достарыма кәдесый алдым. | I bought souvenirs for my friends.
+s Кәдесый дүкені қайда? | Where’s the souvenir shop?
+s Бұл — әжемнің асыл сақинасы. | This is my grandmother’s precious ring.
+s Уақыт — ең асыл зат. | Time is the most precious thing.
+s Бұл күн мәңгі есімде. | I’ll remember this day forever.
+s Мәңгі дос болайық! | Let’s be friends forever!
+== oyin-sauyq | Ән мен би, ат ойындары | free | -
+c kk-a2.have-done | Make someone do it: -дыр, -дір, -тыр, -т, -ғыз: күлу, to laugh, күлдіру, to make laugh; билеу, to dance, билету, to make dance.
+w би | dance | dance
+w күлдіру | to make laugh | to make someone laugh
+w айтыс | aitys | a contest in which two poets answer each other in song, made up on the spot
+w ақын | poet | poet
+w көкпар | kokpar | a game on horseback: riders fight over a goatskin and carry it to the goal
+w шабандоз | rider | skilled rider
+w қуу | to chase | to chase: қыз қуу, a game in which a young man on horseback chases a girl
+w көрермен | spectator | spectator, from көру, to see
+w алаң | square, field | square, open field
+s Бұл әнді білесің бе? | Do you know this song?
+s Апам ескі әндерді жақсы көреді. | My apa loves the old songs.
+s Би басталды! | The dance has begun!
+s Бұл биді қайда үйрендің? | Where did you learn this dance?
+s Асаба бәрін күлдірді. | The host made everyone laugh. | w=Асаба бәрі күлдірді.; Асаба бәрін күлді.
+s Мені күлдірме! | Don’t make me laugh!
+s Айтыс кешке дейін созылды. | The aitys lasted until evening.
+s Айтыста екі ақын кездесті. | Two poets met in the aitys.
+s Абай — белгілі ақын. | Abai is a well-known poet.
+s Көкпар — күшті жігіттердің ойыны. | Kokpar is a game for strong young men.
+s Көкпарға қарауға бардық. | We went to watch the kokpar.
+s Шабандоз аттан құлады. | The rider fell off the horse.
+s Жас шабандоз жеңді. | The young rider won.
+s Ит мысықты қуып жүр. | The dog is chasing the cat.
+s Қыз жігітті қуып жетті! | The girl caught up with the young man!
+s Көрермендер алаңда жиналды. | The spectators gathered on the field.
+s Көрермен көп болды. | There were a lot of spectators.
+s Алаңда концерт болып жатыр. | There’s a concert on the square.
+== toidan-son | Той туралы әңгіме | talk | -
+w әсерлі | impressive | impressive, moving, from әсер, effect
+w ерекше | special | special, particular
+w айтпақшы | by the way | by the way
+w қысқасы | in short | in short, from қысқа
+w біріншіден | firstly | firstly; екіншіден, secondly
+w екіншіден | secondly | secondly
+w соңында | in the end | in the end, at the end of
+w бейне | image, video | image; бейнежазба, video recording
+w түсіру | to take (a photo) | to take down; to take a photo or film: фотоға түсіру
+s Той өте әсерлі болды. | The feast was very impressive.
+s Бұл — әсерлі әңгіме. | It’s a moving story.
+s Бұл — ерекше күн. | It’s a special day.
+s Маған ерекше ештеңе керек емес. | I don’t need anything special.
+s Айтпақшы, сен де шақырылғансың. | By the way, you’re invited too.
+s Айтпақшы, Дана қайда? | By the way, where’s Dana?
+s Қысқасы, бәрі жақсы өтті. | In short, everything went well.
+s Қысқасы, мен келемін. | In short, I’m coming.
+s Біріншіден, тамақ дәмді болды. | Firstly, the food was delicious.
+s Екіншіден, музыка жақсы болды. | Secondly, the music was good.
+s Біріншіден, уақытым жоқ, екіншіден, шаршадым. | Firstly I have no time, secondly I’m tired.
+s Тойдың соңында бәрі биледі. | At the end of the feast everyone danced.
+s Жылдың соңында елге қайтамын. | At the end of the year I’m going back home.
+s Бұл бейнені көрдің бе? | Have you seen this video?
+s Бейнеде атам билеп жүр. | My grandfather is dancing in the video.
+s Бізді фотоға түсіріп беріңізші. | Take a photo of us, please. (polite)
+s Әсел тойды бейнеге түсірді. | Asel filmed the feast.
+w жұп | pair | pair, couple: жас жұп, young couple
+s Жас жұп өте бақытты. | The young couple are very happy.
+s Бір жұп шұлық алдым. | I bought a pair of socks.
+story at-pen-tort | Әнші Том
+l Әсел | Том, асаба сені шақырып жатыр! | Tom, the host is calling you!
+l Том | Мені ме? Неге? | Me? Why?
+l Әсел | Тойда қонақтар ән айтады. Бұл — дәстүр. | At a feast the guests sing. It’s a tradition.
+l Том | Мен тек бір қазақша ән білемін! | I only know one Kazakh song!
+l Асан | Жақсы ғой! Айта бер! | That’s great! Go ahead and sing!
+l Том | «Бесікте бала ұйықтап жатыр…» | “A child is sleeping in the cradle…”
+l Әсел | Асан, бұл — бесік жыры ғой! | Asan, but that’s a lullaby!
+l Асан | Білемін. Қара, атам ұйықтап қалды. | I know. Look, my grandfather has fallen asleep.
+l Әсел | Құдалар да ұйықтап отыр… | The in-laws are sleeping in their seats too…
+l Асаба | Рақмет, Том! Енді қонақтарды кім оятады? | Thank you, Tom! And who’s going to wake the guests now?
+g жыр | song, epic
+g ояту | to wake someone
+q Why does the host call Tom? | to sing; to dance; to carry the presents
+q What kind of song does Tom know? | a lullaby; a wedding song; a song about horses
+q What happens to the guests? | They fall asleep.; They start to dance.; They go home.
+task mereke-aityp | Tell a friend about a celebration you were at. Say what celebration it was, say what people did there, say how it was, and finish with a wish.
+a say what celebration it was | той; тойға; тойы; тойда; наурыз; наурызда; мереке; мерекеге; мерекеде; туған күн; туған күні
+a say what people did | биледі; айтты; жиналды; берді; әкелді; ойнады; биледік; жиналдық; жедік; ішті; тілеймін; сыйладық
+a say how it was | болды; өтті; ұнады
+a finish with a wish | болсын; тілеймін; тілейміз; орындалсын
+m Өткен жылы{жыл} әпкем тұрмысқа шықты. Тойға екі жүз адам жиналды. Бәрі ән айтты, биледі. Той өте әсерлі болды. Жас жұп бақытты болсын!
+f Асаба бәрін күлді. | Асаба бәрін күлдірді. | Күлу is to laugh, күлдіру to make someone laugh.
+f Арманың орындалады! | Арманың орындалсын! | A wish ends in -сын, -сін.

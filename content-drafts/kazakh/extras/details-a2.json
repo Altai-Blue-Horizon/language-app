@@ -103,6 +103,42 @@
    "wrong": "Демалу жөн.",
    "right": "Демалған жөн.",
    "reason": "With жөн the verb stands in -ған, -ген."
+  },
+  {
+   "unit": "mereke",
+   "wrong": "Асаба бәрін күлді.",
+   "right": "Асаба бәрін күлдірді.",
+   "reason": "Күлу is to laugh, күлдіру to make someone laugh."
+  },
+  {
+   "unit": "mereke",
+   "wrong": "Арманың орындалады!",
+   "right": "Арманың орындалсын!",
+   "reason": "A wish ends in -сын, -сін."
+  },
+  {
+   "unit": "internet",
+   "wrong": "Сізді жақсы естімеймін тұр.",
+   "right": "Сізді жақсы естімей тұрмын.",
+   "reason": "The person goes on the last verb: естімей тұрмын."
+  },
+  {
+   "unit": "internet",
+   "wrong": "Мен туралымен айт.",
+   "right": "Мен туралы айт.",
+   "reason": "Туралы stands alone after its word."
+  },
+  {
+   "unit": "altai",
+   "wrong": "Көпірден өткеннен соң кейін.",
+   "right": "Көпірден өткеннен кейін.",
+   "reason": "One of the two is enough: -ғаннан кейін or -ған соң."
+  },
+  {
+   "unit": "altai",
+   "wrong": "Ертең мүмкін бармын.",
+   "right": "Ертең барармын.",
+   "reason": "Probably in the future is -ар, -ер with who."
   }
  ]
 }
