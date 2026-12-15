@@ -1268,7 +1268,7 @@
      "lesson": "it-b1/una-svolta"
     },
     {
-     "story": "it-b1/la-mia-storia-storia"
+     "story": "it-b1/la-cena-di-classe"
     },
     {
      "lesson": "it-b1/ho-cominciato-a"
@@ -1277,7 +1277,7 @@
      "lesson": "it-b1/guardando-indietro"
     },
     {
-     "speaking": "it-b1/la-mia-storia-racconta"
+     "speaking": "it-b1/racconta-la-tua-storia"
     },
     {
      "speed": true
@@ -1303,7 +1303,7 @@
      "lesson": "it-b1/un-amico-vero"
     },
     {
-     "story": "it-b1/che-carattere-storia"
+     "story": "it-b1/il-vecchio-amico"
     },
     {
      "lesson": "it-b1/abbiamo-litigato"
@@ -1312,7 +1312,7 @@
      "lesson": "it-b1/ci-siamo-chiariti"
     },
     {
-     "speaking": "it-b1/che-carattere-racconta"
+     "speaking": "it-b1/descrivi-un-amico"
     },
     {
      "speed": true
@@ -1338,7 +1338,7 @@
      "lesson": "it-b1/credo-che-abbia-ragione"
     },
     {
-     "story": "it-b1/spero-che-storia"
+     "story": "it-b1/il-messaggio-di-yuki"
     },
     {
      "lesson": "it-b1/e-importante-che"
@@ -1347,7 +1347,7 @@
      "lesson": "it-b1/prima-che-sia-tardi"
     },
     {
-     "speaking": "it-b1/spero-che-racconta"
+     "speaking": "it-b1/spera-e-dubita"
     },
     {
      "speed": true
@@ -1373,7 +1373,7 @@
      "lesson": "it-b1/al-posto-tuo"
     },
     {
-     "story": "it-b1/stare-bene-storia"
+     "story": "it-b1/la-sveglia-di-luca"
     },
     {
      "lesson": "it-b1/dallo-specialista"
@@ -1382,7 +1382,7 @@
      "lesson": "it-b1/piccoli-cambiamenti"
     },
     {
-     "speaking": "it-b1/stare-bene-racconta"
+     "speaking": "it-b1/consiglia-un-amico"
     },
     {
      "speed": true
@@ -1408,7 +1408,7 @@
      "lesson": "it-b1/glielo-dico-io"
     },
     {
-     "story": "it-b1/me-lo-presti-storia"
+     "story": "it-b1/il-segreto-di-marco"
     },
     {
      "lesson": "it-b1/tra-vicini"
@@ -1417,7 +1417,7 @@
      "lesson": "it-b1/scambio-di-favori"
     },
     {
-     "speaking": "it-b1/me-lo-presti-racconta"
+     "speaking": "it-b1/chiedi-un-prestito"
     },
     {
      "speed": true
@@ -1443,7 +1443,7 @@
      "lesson": "it-b1/una-festa-di-paese"
     },
     {
-     "story": "it-b1/sapori-e-tradizioni-storia"
+     "story": "it-b1/la-ricetta-segreta"
     },
     {
      "lesson": "it-b1/da-dove-viene"
@@ -1452,7 +1452,7 @@
      "lesson": "it-b1/cose-di-casa"
     },
     {
-     "speaking": "it-b1/sapori-e-tradizioni-racconta"
+     "speaking": "it-b1/spiega-una-tradizione"
     },
     {
      "speed": true
@@ -1478,7 +1478,7 @@
      "lesson": "it-b1/il-tecnico"
     },
     {
-     "story": "it-b1/un-guasto-storia"
+     "story": "it-b1/il-rubinetto"
     },
     {
      "lesson": "it-b1/un-reclamo"
@@ -1487,7 +1487,7 @@
      "lesson": "it-b1/al-servizio-clienti"
     },
     {
-     "speaking": "it-b1/un-guasto-racconta"
+     "speaking": "it-b1/telefona-al-servizio-clienti"
     },
     {
      "speed": true
@@ -1500,7 +1500,7 @@
   {
    "id": "la-candidatura",
    "title": "La candidatura",
-   "canDo": "Write an application, present yourself at an interview and talk about working conditions",
+   "canDo": "Write an application, present yourself at an interview and talk about what you do well",
    "place": "milano",
    "needs": [
     "un-guasto"
@@ -1513,7 +1513,7 @@
      "lesson": "it-b1/la-lettera"
     },
     {
-     "story": "it-b1/la-candidatura-storia"
+     "story": "it-b1/la-lettera-di-ahmed"
     },
     {
      "lesson": "it-b1/punti-di-forza"
@@ -1522,7 +1522,7 @@
      "lesson": "it-b1/condizioni-di-lavoro"
     },
     {
-     "speaking": "it-b1/la-candidatura-racconta"
+     "speaking": "it-b1/presentati"
     },
     {
      "speed": true
@@ -1548,7 +1548,7 @@
      "lesson": "it-b1/dato-che"
     },
     {
-     "story": "it-b1/studiare-perche-storia"
+     "story": "it-b1/la-biblioteca-di-torino"
     },
     {
      "lesson": "it-b1/l-esame"
@@ -1557,7 +1557,7 @@
      "lesson": "it-b1/imparare-sempre"
     },
     {
-     "speaking": "it-b1/studiare-perche-racconta"
+     "speaking": "it-b1/spiega-le-tue-scelte"
     },
     {
      "speed": true
@@ -1583,7 +1583,7 @@
      "lesson": "it-b1/una-notizia-vera"
     },
     {
-     "story": "it-b1/hai-sentito-storia"
+     "story": "it-b1/il-gatto-di-roma"
     },
     {
      "lesson": "it-b1/ultime-notizie"
@@ -1592,7 +1592,7 @@
      "lesson": "it-b1/il-mio-commento"
     },
     {
-     "speaking": "it-b1/hai-sentito-racconta"
+     "speaking": "it-b1/racconta-una-notizia"
     },
     {
      "speed": true
@@ -1618,7 +1618,7 @@
      "lesson": "it-b1/si-potrebbe"
     },
     {
-     "story": "it-b1/un-futuro-piu-verde-storia"
+     "story": "it-b1/il-giardino-sul-tetto"
     },
     {
      "lesson": "it-b1/pro-e-contro"
@@ -1627,7 +1627,7 @@
      "lesson": "it-b1/il-mio-quartiere-verde"
     },
     {
-     "speaking": "it-b1/un-futuro-piu-verde-racconta"
+     "speaking": "it-b1/presenta-una-proposta"
     },
     {
      "speed": true
@@ -1653,7 +1653,7 @@
      "lesson": "it-b1/cambio-di-programma"
     },
     {
-     "story": "it-b1/un-imprevisto-storia"
+     "story": "it-b1/il-cane-della-valigia"
     },
     {
      "lesson": "it-b1/per-caso"
@@ -1662,7 +1662,7 @@
      "lesson": "it-b1/e-finita-bene"
     },
     {
-     "speaking": "it-b1/un-imprevisto-racconta"
+     "speaking": "it-b1/racconta-un-imprevisto"
     },
     {
      "speed": true
@@ -1688,7 +1688,7 @@
      "lesson": "it-b1/un-libro-che-consiglio"
     },
     {
-     "story": "it-b1/arte-e-storie-storia"
+     "story": "it-b1/la-donna-del-quadro"
     },
     {
      "lesson": "it-b1/mi-ha-fatto-pensare"
@@ -1697,7 +1697,7 @@
      "lesson": "it-b1/raccontami-una-storia"
     },
     {
-     "speaking": "it-b1/arte-e-storie-racconta"
+     "speaking": "it-b1/racconta-un-libro-o-un-quadro"
     },
     {
      "speed": true
@@ -1723,7 +1723,7 @@
      "lesson": "it-b1/vuole-dire-che"
     },
     {
-     "story": "it-b1/tra-due-culture-storia"
+     "story": "it-b1/la-cena-a-bellinzona"
     },
     {
      "lesson": "it-b1/secondo-lui-secondo-lei"
@@ -1732,7 +1732,7 @@
      "lesson": "it-b1/arrivederci-italia"
     },
     {
-     "speaking": "it-b1/tra-due-culture-racconta"
+     "speaking": "it-b1/aiuta-a-capirsi"
     },
     {
      "speed": true

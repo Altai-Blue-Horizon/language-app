@@ -14,14 +14,20 @@ const PRESENT = {
   spegnere: "spengo spegni spegne spegniamo spegnete spengono", sedersi: "siedo siedi siede sediamo sedete siedono", morire: "muoio muori muore moriamo morite muoiono",
   riuscire: "riesco riesci riesce riusciamo riuscite riescono", piacere: "piaccio piaci piace piacciamo piacete piacciono", proporre: "propongo proponi propone proponiamo proponete propongono",
   rifare: "rifaccio rifai rifà rifacciamo rifate rifanno", mantenere: "mantengo mantieni mantiene manteniamo mantenete mantengono", ottenere: "ottengo ottieni ottiene otteniamo ottenete ottengono",
+  sostenere: "sostengo sostieni sostiene sosteniamo sostenete sostengono", trattenere: "trattengo trattieni trattiene tratteniamo trattenete trattengono", appartenere: "appartengo appartieni appartiene apparteniamo appartenete appartengono",
+  ridurre: "riduco riduci riduce riduciamo riducete riducono", cuocere: "cuocio cuoci cuoce cuociamo cuocete cuociono", parere: "- - pare - - paiono", accadere: "- - accade - - accadono", rivolgersi: "rivolgo rivolgi rivolge rivolgiamo rivolgete rivolgono",
+  intervenire: "intervengo intervieni interviene interveniamo intervenite intervengono", riuscirsi: "- - - - - -",
   convenire: "- - conviene - - convengono", tradurre: "traduco traduci traduce traduciamo traducete traducono", produrre: "produco produci produce produciamo producete producono",
 };
 const STEM_FUT = {
+  sostenere: "sosterr", trattenere: "tratterr", appartenere: "apparterr", ridurre: "ridurr", parere: "parr", accadere: "accadr", intervenire: "interverr", cuocere: "cuocer",
   essere: "sar", avere: "avr", sciare: "scier", fare: "far", andare: "andr", venire: "verr", stare: "star", dare: "dar", dire: "dir", bere: "berr", potere: "potr", volere: "vorr", dovere: "dovr", sapere: "sapr",
   vedere: "vedr", vivere: "vivr", tenere: "terr", rimanere: "rimarr", rifare: "rifar", mantenere: "manterr", ottenere: "otterr", proporre: "proporr", tradurre: "tradurr", produrre: "produrr", rivedere: "rivedr", convenire: "converr",
 };
-const STEM_IMP = { fare: "face", dire: "dice", bere: "beve", rifare: "riface", proporre: "propone", tradurre: "traduce", produrre: "produce" };
+const STEM_IMP = { ridurre: "riduce", fare: "face", dire: "dice", bere: "beve", rifare: "riface", proporre: "propone", tradurre: "traduce", produrre: "produce" };
 const PART = {
+  riconoscere: "riconosciuto", nascondere: "nascosto", nascondersi: "nascosto", concedersi: "concesso", raggiungere: "raggiunto", distrarre: "distratto", svolgere: "svolto", stupirsi: "stupito", spaventarsi: "spaventato",  offendere: "offeso", offendersi: "offeso", diffondere: "diffuso", diffondersi: "diffuso", apprendere: "appreso", riprendere: "ripreso", coinvolgere: "coinvolto", riassumere: "riassunto", correggere: "corretto", interrompere: "interrotto", ridurre: "ridotto", rimpiangere: "rimpianto",
+  commuoversi: "commosso", commuovere: "commosso", sospendere: "sospeso", promuovere: "promosso", permettere: "permesso", ammettere: "ammesso", rivolgersi: "rivolto", intervenire: "intervenuto", accorgersi: "accorto", parere: "parso", sorprendere: "sorpreso", ripetersi: "ripetuto", esprimere: "espresso", distrarsi: "distratto", comprendere: "compreso", rendersi: "reso", rendere: "reso",
   essere: "stato", fare: "fatto", dire: "detto", bere: "bevuto", vedere: "visto", leggere: "letto", scrivere: "scritto", prendere: "preso", mettere: "messo", chiudere: "chiuso", aprire: "aperto", spendere: "speso",
   perdere: "perso", chiedere: "chiesto", rispondere: "risposto", venire: "venuto", correre: "corso", scegliere: "scelto", rompere: "rotto", succedere: "successo", rimanere: "rimasto", vivere: "vissuto", nascere: "nato",
   morire: "morto", offrire: "offerto", decidere: "deciso", accendere: "acceso", spegnere: "spento", vincere: "vinto", piangere: "pianto", promettere: "promesso", permettere: "permesso", scendere: "sceso", conoscere: "conosciuto",
@@ -33,7 +39,7 @@ const SUBJ = { fare: "faccia faccia faccia facciamo facciate facciano", rifare: 
 const IMP_TU = { fare: "fa'", dire: "di'", dare: "da'", stare: "sta'", andare: "va'", avere: "abbi", essere: "sii" };
 const ISC = new Set("finire capire preferire pulire spedire costruire unire gestire guarire proibire suggerire colpire trasferirsi trasferire sparire restituire condire inserire riferire fornire stupire punire chiarire ferire ferirsi tradire arricchire distribuire reagire digerire agire seguire".split(" ").filter((v) => v !== "seguire"));
 
-const EN_PP = { be: "been", have: "had", do: "done", make: "made", go: "gone", come: "come", say: "said", see: "seen", read: "read", write: "written", take: "taken", put: "put", close: "closed", open: "opened", spend: "spent", lose: "lost", ask: "asked", run: "run", choose: "chosen", break: "broken", leave: "left", give: "given", get: "got", find: "found", eat: "eaten", drink: "drunk", sleep: "slept", feel: "felt", hear: "heard", tell: "told", teach: "taught", know: "known", meet: "met", buy: "bought", sell: "sold", pay: "paid", win: "won", think: "thought", fall: "fallen", grow: "grown", sing: "sung", swim: "swum", send: "sent", stay: "stayed", live: "lived", wear: "worn", bring: "brought", build: "built", forget: "forgotten", keep: "kept", hurt: "hurt", hold: "held", cut: "cut", lend: "lent", understand: "understood", die: "died", become: "become", drive: "driven", cost: "cost", begin: "begun", sit: "sat", lie: "lain", show: "shown", speak: "spoken", wake: "woken", fly: "flown", throw: "thrown", catch: "caught", rise: "risen", hide: "hidden", "be born": "been born", cook: "cooked", let: "let", steal: "stolen", burn: "burnt", "get up": "got up", freeze: "frozen", quit: "quit" };
+const EN_PP = { be: "been", have: "had", do: "done", make: "made", go: "gone", come: "come", say: "said", see: "seen", read: "read", write: "written", take: "taken", put: "put", close: "closed", open: "opened", spend: "spent", lose: "lost", ask: "asked", run: "run", choose: "chosen", break: "broken", leave: "left", give: "given", get: "got", find: "found", eat: "eaten", drink: "drunk", sleep: "slept", feel: "felt", hear: "heard", tell: "told", teach: "taught", know: "known", meet: "met", buy: "bought", sell: "sold", pay: "paid", win: "won", think: "thought", fall: "fallen", grow: "grown", sing: "sung", swim: "swum", send: "sent", stay: "stayed", live: "lived", wear: "worn", bring: "brought", build: "built", forget: "forgotten", keep: "kept", hurt: "hurt", hold: "held", cut: "cut", lend: "lent", understand: "understood", die: "died", become: "become", drive: "driven", cost: "cost", begin: "begun", sit: "sat", lie: "lain", show: "shown", speak: "spoken", wake: "woken", fly: "flown", throw: "thrown", catch: "caught", rise: "risen", hide: "hidden", "be born": "been born", cook: "cooked", let: "let", steal: "stolen", burn: "burnt", "get up": "got up", freeze: "frozen", quit: "quit", forgive: "forgiven", shake: "shaken", beat: "beaten", fight: "fought", lead: "led", shoot: "shot", hang: "hung", sweep: "swept", mean: "meant", spread: "spread", set: "set", stand: "stood", stick: "stuck", "find out": "found out", "give back": "given back", "give up": "given up", "take up": "taken up", "go on": "gone on", "look for": "looked for" };
 const pp = (base) => {
   const [head, ...rest] = base.split(" ");
   const done = EN_PP[base] ?? (EN_PP[head] ? [EN_PP[head], ...rest].join(" ") : null);
@@ -41,7 +47,7 @@ const pp = (base) => {
   const past = /e$/.test(head) ? `${head}d` : /[^aeiou]y$/.test(head) ? `${head.slice(0, -1)}ied` : /^(stop|plan|chat|drop|prefer|travel|admit|permit|slip|regret|hug|cancel|enrol)$/.test(head) ? `${head}${head.at(-1)}ed` : `${head}ed`;
   return [past, ...rest].join(" ");
 };
-const ing = (base) => {
+export const ing = (base) => {
   const [head, ...rest] = base.split(" ");
   const form = /ie$/.test(head) ? `${head.slice(0, -2)}ying` : /[^eoy]e$/.test(head) && head !== "be" ? `${head.slice(0, -1)}ing` : /^(stop|plan|chat|drop|swim|run|get|put|cut|sit|win|begin|travel|let|quit|forget|slip|hug|cancel|enrol)$/.test(head) ? `${head}${head.at(-1)}ing` : `${head}ing`;
   return [form, ...rest].join(" ");
@@ -125,7 +131,12 @@ export function verbForms(lemma, gloss) {
     const last = pres[3]?.endsWith("amo") ? pres[3] : null;
     return [s, s, s, last, last?.replace(/amo$/, "ate"), pres[5] && pres[5] !== "-" ? pres[5].replace(/ono$/, "ano") : null];
   })();
-  subj.forEach((f, i) => { if (i === 0) return; add(f, i === 2 ? "polite" : "subjunctive", i, i === 2 ? base : `${SUBJECTS[i]} ${base}`, base); });
+  subj.forEach((f, i) => {
+    if (i === 0) return;
+    if (i === 2) add(f, "polite", i, base, base);
+    const verb = modal ? en : be ? be[i] : i === 2 ? third(en) : en;
+    add(f, "subjunctive", i, `${SUBJECTS[i]} ${verb}`, verb);
+  });
   // informal imperative
   const tu = pick(IMP_TU) ?? (kind === "are" ? pres[2] : pres[1]);
   add(tu, "command", 1, base);

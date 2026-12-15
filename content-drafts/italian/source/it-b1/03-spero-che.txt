@@ -1,0 +1,178 @@
+unit: spero-che | Spero che sia vero | pisa | che-carattere | spero | Say what you hope, think and doubt, and react to other people's news
+
+lesson: spero-che-sia-vero | Spero che sia vero | feelings
+concept: congiuntivo | spero che sia, che abbia, che arrivi: after hopes and wishes the verb changes.
++ essere [sia/siano] = to be ; sia and siano after spero che: the same form for io, tu, lui and lei
++ avere [abbia/abbiano] = to have ; say AB-bya
++ speranza (la) = hope ; from sperare; say speh-RAN-tsa
++p mi-auguro | mi auguro | I hope, I wish | A little more formal than spero; with che + congiuntivo.
++ successo (il) = success ; avere successo; also the participle of succedere: è successo
++ fiducioso [fiducioso/fiduciosa] = confident, hopeful ; say fee-doo-CHO-zo
++ preoccuparsi [preoccupo/preoccupi/preoccupa/preoccupato/preoccupata] = to worry ; with per: mi preoccupo per te
++ preoccupato [preoccupato/preoccupata] = worried
++p in-bocca-al-lupo | in bocca al lupo | good luck | Literally into the wolf's mouth. You answer: Crepi! or Grazie!
++p andare-a-finire | andare a finire | to turn out, to end up | Com'è andata a finire? = How did it turn out?
++p incrociare-le-dita | incrociare le dita | to keep one's fingers crossed | dita = fingers; one finger is il dito.
+Spero che sia vero. = I hope it's true. ~ sia vero>è vero ; sia/siano/essere/stato
+Spero che i bambini siano a casa. = I hope the children are at home. ~ siano a casa>sono a casa ; siano/siamo/essere/sei
+Spero che il treno arrivi in orario. = I hope the train arrives on time. ~ arrivi>arriva ; arrivi/arriva/arrivano/arrivare
+Spero che Sara abbia tempo domani. = I hope Sara has time tomorrow. ~ abbia tempo>ha tempo ; abbia/ha/hanno/avere
+Speriamo che abbiano una camera libera. = Let's hope they have a free room. ~ abbiano>hanno ; abbiano/hanno/abbiamo/avere
+Non perdere{perdere|lose} la speranza! = Don't lose hope! ~ Non perdere>Non perdi ; speranza
+La speranza è l'ultima a morire{-|to die}. = Hope is the last to die. ~ l'ultima>l'ultimo ; speranza
+Mi auguro che il viaggio sia tranquillo. = I hope the journey is a quiet one. ~ sia tranquillo>è tranquillo ; viaggio
+Mi auguro che abbiate una bella giornata. = I hope you have a nice day. ~ abbiate>avete ; giornata
+Spero che il tuo progetto abbia successo{successo}. = I hope your project is a success. ~ abbia successo>ha successo ; successo/speranza/bugia/rabbia
+Lo spettacolo è stato un grande successo{successo}. = The show was a great success. ~ Lo spettacolo>Il spettacolo ; successo
+Sono fiduciosa: andrà{andare|will go} tutto bene. = I'm confident: everything will be fine. ~ Sono>Ho ; fiduciosa
+I medici sono fiduciosi. = The doctors are hopeful. ~ fiduciosi>fiducioso ; fiduciosi
+Mi preoccupo sempre per i miei figli. = I always worry about my children. ~ i miei>miei ; preoccupo
+Non si preoccupi, signora, ci penso{pensare|I'll see to it} io. = Don't worry, madam, I'll see to it. ~ si preoccupi>si preoccupa ; preoccupi/preoccupare/preoccupato/preoccupo
+Perché sei così preoccupato? = Why are you so worried? ~ sei così>hai così ; preoccupato
+Mia madre è preoccupata per l'esame. = My mother is worried about the exam. ~ per l'esame>per il esame ; preoccupata
+Domani hai il colloquio? In bocca al lupo! = You've got your interview tomorrow? Good luck! ~ il colloquio>lo colloquio ; colloquio
+In bocca al lupo per il nuovo lavoro! = Good luck with the new job! ~ per il nuovo>per nuovo ; lavoro
+Com'è [andata a finire|turned out]andare-a-finire la storia? = How did the story turn out? ~ andata>andato ; storia
+Non so come [andrà a finire|it will turn out]andare-a-finire. = I don't know how it will turn out. ~ Non so>Non conosco ; so/conosco/sapere/sono
+[Incrociamo le dita|let's keep our fingers crossed]incrociare-le-dita e speriamo{sperare|let's hope} bene! = Let's keep our fingers crossed and hope for the best! ~ le dita>i diti ; speriamo/sperare/spero/sperato
+[Incrocio le dita|I'm keeping my fingers crossed]incrociare-le-dita per te domani. = I'll keep my fingers crossed for you tomorrow. ~ per te>per tu ; te/tu/ti/tuo
+
+lesson: credo-che-abbia-ragione | Credo che abbia ragione | talk
+concept: congiuntivo-opinione | credo che sia tardi (an opinion), but so che è tardi (you're certain).
++ parere [pare] = to seem ; mi pare che + congiuntivo; say PA-reh
++ immaginare [immagino/immagini/immagina/immaginato] = to imagine ; stress: eem-ma-JEE-no
++ probabile [probabile/probabili] = likely, probable ; è probabile che + congiuntivo
++ evidente [evidente/evidenti] = obvious ; è evidente che + the normal verb
++p avere-l-impressione | avere l'impressione | to have the impression | ho l'impressione che + congiuntivo
++ sbagliarsi [sbaglio/sbagli/sbaglia/sbagliato/sbagliata] = to be mistaken ; mi sbaglio = I'm wrong; say zba-LYAR-si
++ certezza (la) = certainty ; from certo
++ dubitare [dubito/dubiti/dubita/dubitato] = to doubt ; io dubito: say DOO-bee-to
++ realtà (la) = reality ; in realtà = actually; say reh-al-TA
++ esistere [esisto/esisti/esiste] = to exist ; say eh-ZEES-teh-reh
++ scoprire [scopro/scopri/scopre/scoperto] = to find out, to discover ^ a magnifying glass over a footprint
+Credo che Luca abbia ragione. = I think Luca is right. ~ abbia ragione>ha ragione ; Credo/Credere/Creduto/Crede
+Penso che sia una buona idea. = I think it's a good idea. ~ sia>è ; sia/siano/stata/essere
+So che Luca ha due lavori{lavoro|jobs}. = I know Luca has two jobs. ~ So che>Conosco che ; ha/abbia/avere/hanno
+Mi pare che il negozio sia chiuso. = It seems to me the shop is closed. ~ sia chiuso>è chiuso | Mi pare>Me pare ; pare/sembrano/sembrare/sembri
+Pare che domani nevichi. = It seems it's going to snow tomorrow. ~ nevichi>nevica ; domani/ieri/prima/già
+Immagino che tu sia stanco. = I imagine you're tired. ~ tu sia>tu sei ; stanco
+Non riesco a immaginare la vita senza musica. = I can't imagine life without music. ~ a immaginare>di immaginare ; immaginare
+È probabile che arrivino tardi. = They'll probably arrive late. ~ arrivino>arrivano ; probabile/probabili/probabilmente/evidenti
+Non è molto probabile, ma è possibile. = It's not very likely, but it's possible. ~ è possibile>e possibile ; possibile
+È evidente che non hai dormito. = It's obvious you haven't slept. ~ non hai dormito>non sei dormito ; dormito
+L'errore è evidente a tutti. = The mistake is obvious to everyone. ~ L'errore>Lo errore ; evidente
+[Ho l'impressione|I have the impression]avere-l-impressione che tu sia triste. = I have the impression that you're sad. ~ tu sia>tu sei ; triste
+[Avevo l'impressione|I had the impression]avere-l-impressione di conoscere quella donna. = I had the impression I knew that woman. ~ di conoscere>a conoscere ; conoscere
+Se non mi sbaglio, la farmacia è a destra. = If I'm not mistaken, the pharmacy is on the right. ~ è a destra>ha a destra ; sbaglio
+Ti sbagli, la festa è sabato. = You're mistaken, the party is on Saturday. ~ Ti sbagli>Te sbagli ; sbagli
+Non ho la certezza, ma credo di sì. = I'm not certain, but I think so. ~ credo di sì>credo che sì ; certezza
+Nella vita non ci sono molte certezze. = There aren't many certainties in life. ~ molte certezze>molti certezze ; certezze
+Dubito che il museo sia aperto oggi. = I doubt the museum is open today. ~ sia aperto>è aperto ; Dubito/Dubitare/Dubiti/Dubitato
+Non ho mai dubitato di te. = I've never doubted you. ~ di te>a te ; dubitato
+Sembra facile, ma in realtà è difficile. = It looks easy, but actually it's hard. ~ in realtà>in la realtà ; difficile
+Il sogno è diventato realtà. = The dream came true. ~ è diventato>ha diventato ; realtà/difficile/sognare/pregio
+Secondo te esistono gli animali che parlano? = Do you think animals that talk exist? ~ esistono>esiste | gli animali>i animali ; esistono
+Quel negozio non esiste più. = That shop doesn't exist any more. ~ Quel negozio>Quello negozio ; esiste
+Ho scoperto la verità{-|truth} per{|by} caso{-|chance}. = I found out the truth by chance. ~ Ho scoperto>Sono scoperto ; scoperto
+Camminando si scoprono posti nuovi. = You discover new places by walking. ~ Camminando>Camminare ; scoprono
+
+story: il-messaggio-di-yuki | Il messaggio di Yuki
+Luca: Emma, guarda! Yuki ha scritto: "Vi devo dire una cosa importante". = Emma, look! Yuki has written: "I've got something important to tell you".
+Emma: E poi? = And then?
+Luca: E poi niente. Ho l'impressione che sia una brutta notizia. = And then nothing. I have a feeling it's bad news.
+Emma: Non ti preoccupare. Credo che il telefono sia scarico{-|flat}. = Don't worry. I think her phone's battery is flat.
+Luca: Immagino che torni in Giappone. Non ci vedremo più! = I bet she's going back to Japan. We won't see each other any more!
+Emma: Ma no! È probabile che abbia un nuovo lavoro. = No! She's probably got a new job.
+Luca: In Giappone! = In Japan!
+Emma: Luca, calmati. Spero solo che stia bene. = Luca, calm down. I just hope she's well.
+Luca: Aspetta, sta scrivendo... "Scusate, ero in ascensore". = Wait, she's writing... "Sorry, I was in the lift".
+Emma: E la cosa importante? = And the important thing?
+Luca: "Suonerò a un vero concerto, sabato a Pisa. Spero che veniate tutti!" = "I'm going to play at a real concert, on Saturday in Pisa. I hope you'll all come!"
+Emma: Che bello! Allora non era una brutta notizia. = How lovely! So it wasn't bad news.
+Luca: Io ero fiducioso dall'inizio! = I was confident from the start!
+? Why does Luca worry? | Yuki is ill | *The message is incomplete | Yuki doesn't answer the phone
+? Where was Yuki? | *in a lift | in Japan | at work
+? What is the important news? | She's moving house | She has a new job | *She's playing at a concert
+
+lesson: e-importante-che | È importante che tu lo sappia | talk
+concept: congiuntivo-impersonale | è importante che tu venga; with nobody named, the infinitive: è importante dormire.
++ andare [vada/vadano] = to go ; vada after è meglio che, bisogna che
++ fare [faccia/facciano] = to do, to make ; say FA-cha
++ potere [possa/possano] = to be able to, can
++ venire [venga/vengano] = to come
++ sapere [sappia/sappiano] = to know
++p peccato-che | peccato che | it's a pity that | Followed by the congiuntivo: peccato che tu non possa venire.
++p e-ora-che | è ora che | it's time that | è ora che tu vada a letto. With nobody named: è ora di mangiare.
++ giustizia (la) = justice, fairness ; from giusto; say joos-TEE-tsya
++ inutile [inutile/inutili] = useless, pointless ; the opposite of utile: say ee-NOO-tee-leh
++ insistere [insisto/insisti/insiste/insistito] = to insist ; insistere per pagare; say een-SEES-teh-reh
++ permettere [permetto/permetti/permette/permesso] = to allow, to let ; permettere a qualcuno di fare qualcosa
+È importante che tu lo sappia. = It's important that you know. ~ tu lo sappia>tu lo sai ; sappia/sai/sapere/so
+È meglio che lo sappiano subito. = It's better that they know straight away. ~ sappiano>sanno ; sappiano/sanno/sapere/sai
+È meglio che io vada a casa. = I'd better go home. ~ io vada>io vado ; vada/vado/vanno/andare
+Bisogna che i ragazzi vadano a scuola. = The kids have to go to school. ~ vadano>vanno ; vadano/vanno/andare/va
+È necessario che qualcuno faccia la spesa. = Somebody has to do the shopping. ~ faccia>fa ; qualcuno/qualcosa/alcuni/alcune
+Bisogna che i bambini facciano i compiti. = The children have to do their homework. ~ facciano>fanno ; facciano/fanno/fare/fa
+Spero che tu possa venire. = I hope you can come. ~ tu possa>tu puoi ; possa/puoi/potere/può
+È importante che tutti possano parlare. = It's important that everyone can speak. ~ possano>possono ; possano/possono/potere/può
+Voglio che tu venga con noi. = I want you to come with us. ~ tu venga>tu vieni | che tu venga>tu di venire ; venga/vieni/venire/viene
+Penso che gli ospiti vengano alle otto. = I think the guests are coming at eight. ~ vengano>vengono ; vengano/vengono/venire/viene
+Peccato che tu non possa restare. = It's a pity you can't stay. ~ tu non possa>tu non puoi ; restare
+Peccato che piova proprio oggi! = What a pity it's raining today of all days! ~ piova>piove ; oggi/ieri/domani/dopodomani
+È ora che tu vada a letto. = It's time you went to bed. ~ tu vada>tu vai ; tu/te/ti/tuo
+È ora che qualcuno dica la verità{-|truth}. = It's time someone told the truth. ~ dica>dice ; qualcuno/qualcosa/alcuni/quale
+Senza giustizia non c'è pace{-|peace}. = Without justice there's no peace. ~ non c'è>non ci sono ; giustizia/giusto/giusta/sincero
+Chiediamo solo un po' di giustizia. = We're only asking for a little justice. ~ un po' di>un po' ; giustizia/giusto/inutile/utili
+È inutile che tu pianga per un gelato! = There's no point crying over an ice cream! ~ tu pianga>tu piangi ; inutile/inutili/utili/normali
+Ho comprato molte cose inutili. = I've bought lots of useless things. ~ molte cose>molti cose ; inutili
+Insisto, stasera pago io! = I insist, I'm paying tonight! ~ pago io>paga io ; Insisto/Insistere/Insistito/Insiste
+È inutile insistere: ha deciso così. = It's no use insisting: that's what she has decided. ~ ha deciso>è deciso ; insistere/insisto/insistito/permesso
+Mio padre non mi permette di uscire. = My father doesn't let me go out. ~ di uscire>a uscire | Mio padre>Il mio padre ; permette
+Il contratto non permette animali in casa. = The contract doesn't allow pets in the house. ~ in casa>in la casa ; permette
+
+lesson: prima-che-sia-tardi | Prima che sia tardi | time
+concept: prima-che | Parto prima che piova (two subjects); Mangio prima di partire (one).
++p a-patto-che | a patto che | on condition that, as long as | With the congiuntivo: vengo, a patto che guidi tu.
++ approfittare [approfitto/approfitti/approfitta/approfittato] = to take advantage, to make the most ; with di: approfittiamo del sole
++p mettersi-d-accordo | mettersi d'accordo | to agree, to come to an agreement | ci mettiamo d'accordo sull'ora
++ scadenza (la) = deadline, expiry date ; from scadere; say ska-DEN-tsa
++p in-tempo | in tempo | in time | Not the same as in orario = on time.
++ rimedio (il) = remedy, solution ; say ree-MEH-dyo
++p meglio-tardi-che-mai | meglio tardi che mai | better late than never | An everyday saying.
++ prepararsi [preparo/prepari/prepara/preparato/preparata] = to get ready ; say preh-pa-RAR-see
++ preparare [preparo/prepari/prepara/preparato] = to prepare ; preparare la cena
++ addio = goodbye for ever, farewell ; un addio, not for tomorrow: ad-DEE-o
++ sparire [sparisco/sparisci/sparisce/sparito] = to disappear ^ a rabbit fading from a hat
+Torniamo a casa prima che piova. = Let's go back home before it rains. ~ piova>piove ; piova/piove/pioveva/piovere
+Chiama Giulia prima che sia troppo tardi. = Call Giulia before it's too late. ~ sia troppo>è troppo ; sia/siano/essere/sono
+Mangio qualcosa prima di partire. = I'll eat something before I leave. ~ prima di partire>prima che partire ; partire
+Vengo, a patto che guidi tu. = I'll come, as long as you drive. ~ Vengo>Veno ; tu/te/ti/tuo
+Ti aiuto, a patto che tu mi ascolti. = I'll help you, on condition that you listen to me. ~ tu mi ascolti>tu ascolti mi ; ascolti/ascolta/ascoltare/ascolto
+Approfittiamo del sole e andiamo al mare! = Let's make the most of the sun and go to the seaside! ~ del sole>il sole ; Approfittiamo/Approfittare/Approfittato/Approfitta
+Ho approfittato degli sconti per comprare un cappotto. = I took advantage of the sales to buy a coat. ~ degli sconti>gli sconti ; approfittato
+[Ci siamo messi d'accordo|we agreed]mettersi-d-accordo sul prezzo. = We agreed on the price. ~ Ci siamo messi>Ci abbiamo messo ; prezzo
+Dovete [mettervi d'accordo|agree]mettersi-d-accordo prima che arrivi Sara. = You have to come to an agreement before Sara arrives. ~ arrivi>arriva ; Dovete/Dovere/Devono/Deve
+La scadenza è venerdì a mezzogiorno. = The deadline is Friday at noon. ~ La scadenza>Il scadenza ; scadenza
+Controlla{-|check} la scadenza del latte! = Check the date on the milk! ~ del latte>della latte ; scadenza
+Siamo arrivati in tempo per l'inizio. = We got there in time for the beginning. ~ Siamo arrivati>Abbiamo arrivati ; l'inizio/l'uovo/l'aereo/l'albergo
+Non so se finirò in tempo. = I don't know if I'll finish in time. ~ finirò>finerò ; finirò
+Il miele è un rimedio per la tosse. = Honey is a remedy for coughs. ~ Il miele>La miele ; rimedio
+C'è un rimedio a tutto. = There's a solution to everything. ~ un rimedio>una rimedio ; rimedio
+Hai chiesto scusa, finalmente: meglio tardi che mai! = You've apologised at last: better late than never! ~ hai chiesto scusa>sei chiesto scusa ; finalmente/ultimo/prossimo/finale
+Sei arrivata! Meglio tardi che mai. = You're here! Better late than never. ~ Sei arrivata>Hai arrivata ; arrivata
+Mi preparo in cinque minuti. = I'll get ready in five minutes. ~ Mi preparo>Me preparo ; preparo
+Ci siamo preparati bene per l'esame. = We prepared well for the exam. ~ Ci siamo>Ci abbiamo ; preparati
+Preparo la cena prima che tornino i ragazzi. = I'll make dinner before the kids come back. ~ tornino>tornano ; Preparo/Preparare/Preparato/Prepara
+Hai preparato la valigia? = Have you packed your suitcase? ~ Hai preparato>Sei preparato ; preparato
+Non è un addio, ci rivediamo{-|we'll see each other again} presto. = It isn't goodbye for ever, we'll see each other again soon. ~ Non è>Non ha ; addio/speranza/certezza/scadenza
+Ha detto addio a tutti ed{-|and} è partito. = He said farewell to everyone and left. ~ è partito>ha partito ; partito
+Le chiavi sono sparite di{|of} nuovo{-|new}! = The keys have disappeared again! ~ sono sparite>hanno sparite ; sparite
+Mangia il dolce prima che sparisca! = Eat the cake before it disappears! ~ prima che sparisca>prima di sparisca ; dolce
+
+task: spera-e-dubita | A friend tells you about a big plan, such as moving abroad or opening a shop. React: say you're happy or worried, what you hope, what you think about the idea, what is important to do before, and wish your friend luck.
+- react to the news: che bello | che bella notizia | complimenti | congratulazioni | sono contento | sono contenta | felice | davvero | sono preoccupato | sono preoccupata | mi preoccupo | incredibile
+- say what you hope: spero | speriamo | mi auguro | speranza | non vedo l'ora | incrocio le dita
+- say what you think: credo | penso | mi sembra | mi pare | secondo me | ho l'impressione | è probabile | per me | immagino | dubito
+- say what matters first: è importante | è meglio | bisogna | è necessario | devi | dovresti | prima di | prima che | è ora | a patto che
+- wish luck: in bocca al lupo | buona fortuna | fortuna | auguri | andrà bene | andrà tutto bene | incrocio le dita | fiducioso | fiduciosa | successo
+model: Davvero apri un negozio? Che bella notizia! Spero che tu abbia molto successo. Credo che sia una buona idea, ma un po' difficile. È importante che tu faccia bene i conti prima di cominciare. In bocca al lupo!

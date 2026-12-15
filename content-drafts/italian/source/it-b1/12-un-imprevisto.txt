@@ -1,0 +1,182 @@
+unit: un-imprevisto | Un imprevisto | cagliari | un-futuro-piu-verde | impre | Handle an unexpected problem when travelling and tell it as a story
+
+lesson: il-bagaglio-smarrito | Il bagaglio smarrito | travel
+concept: cui | uno zaino con due tasche, di cui una rotta: cui helps to describe a thing exactly.
++ imprevisto (l'm) = unexpected problem, hitch ; im + previsto = not foreseen
++ smarrire [smarrisco/smarrisci/smarrisce/smarrito] = to lose, to mislay ; as in oggetti smarriti
++ denuncia (la) = report (to the police) ; fare denuncia; say deh-NOON-cha
++ etichetta (la) = label ^ a suitcase tag
++ contenuto (il) = contents ; il contenuto della valigia
++ riconoscere [riconosco/riconosci/riconosce/riconosciuto] = to recognise ; stress: ree-ko-NO-sheh-reh
++ cerniera (la) = zip ; say cher-NYEH-ra ^ a zip half open
++ spalla (la) = shoulder ; hold the double l ^ a shoulder with a bag strap
++ chiedersi [chiedo/chiedi/chiede/chiesto] = to wonder ; literally to ask oneself: mi chiedo dove sia
++ ritrovare [ritrovo/ritrovi/ritrova/ritrovato] = to find again, to get back
++ medio [medio/media] = medium, average ; say MEH-dyo
+È uno zaino con tre tasche, di cui una rotta. = It's a rucksack with three pockets, one of which is torn. ~ uno zaino>un zaino ; zaino
+La borsa in cui avevo i documenti è sparita. = The bag I had my documents in has disappeared. ~ in cui>in che ; documenti
+C'è stato un imprevisto: arrivo più tardi. = Something came up: I'll arrive later. ~ C'è stato>Ha stato ; imprevisto
+Un viaggio senza imprevisti non esiste. = There's no such thing as a trip without hitches. ~ non esiste>non esistono ; imprevisti/imprevisto/valigia/denuncia
+Hanno smarrito la mia valigia. = They've lost my suitcase. ~ la mia>mia ; smarrito
+Se smarrisci la carta, chiama subito la banca. = If you lose your card, call the bank straight away. ~ la carta>il carta ; smarrisci
+Ho fatto denuncia alla polizia. = I reported it to the police. ~ Ho fatto>Sono fatto ; polizia
+Nella denuncia bisogna scrivere l'ora esatta. = In the report you have to write the exact time. ~ bisogna scrivere>bisogna scrive ; denuncia
+Sull'etichetta c'è il mio indirizzo. = My address is on the label. ~ c'è>ci sono ; indirizzo
+Ha perso l'etichetta durante il volo. = It lost its label during the flight. ~ durante il>durante del ; l'etichetta/l'aereo/l'ufficio/l'errore
+Può descrivere il contenuto della valigia? = Can you describe the contents of the suitcase? ~ Può descrivere>Può descrive ; contenuto
+Il contenuto non era di valore{-|value}. = The contents weren't valuable. ~ Il contenuto>La contenuto ; contenuto
+Riconosco la mia valigia dal colore. = I recognise my suitcase by its colour. ~ dal colore>dalla colore ; Riconosco/Riconoscere/Riconosciuto/Riconosce
+Scusa, non ti avevo riconosciuto! = Sorry, I hadn't recognised you! ~ ti avevo>ti ero ; riconosciuto
+La cerniera è rotta da una parte{-|side}. = The zip is broken on one side. ~ è rotta>ha rotta ; cerniera
+Chiudi la cerniera, fa freddo! = Do up your zip, it's cold! ~ la cerniera>il cerniera ; cerniera
+Porto lo zaino su una spalla sola{-|single}. = I carry my rucksack on one shoulder. ~ lo zaino>il zaino ; spalla
+Mi fanno male le spalle. = My shoulders hurt. ~ Mi fanno>Mi fa ; spalle
+Mi chiedo dove sia finita la mia borsa. = I wonder where my bag has ended up. ~ Mi chiedo>Mi domanda io ; chiedo
+Ti sei mai chiesto perché viaggi? = Have you ever wondered why you travel? ~ Ti sei mai chiesto>Ti hai mai chiesto ; chiesto
+Dopo tre giorni ho ritrovato la valigia. = After three days I got my suitcase back. ~ ho ritrovato>sono ritrovato ; ritrovato
+Non ritrovo più gli occhiali. = I can't find my glasses any more. ~ gli occhiali>i occhiali ; ritrovo
+È una valigia di media grandezza{-|size}. = It's a medium-sized suitcase. ~ di media>di medio ; valigia
+La temperatura media è di venti gradi. = The average temperature is twenty degrees. ~ media>medio ; media
+
+lesson: cambio-di-programma | Cambio di programma | travel
+concept: si-potrebbe | sarebbe meglio partire subito, piuttosto che aspettare: weighing one way against another.
++p cambio-di-programma | cambio di programma | change of plan | cambio = change.
++ sedersi [siedo/siedi/siede/seduto/seduta] = to sit down ; mi siedo, si sieda!; sono seduto = I'm sitting
++p mare-mosso | mare mosso | rough sea | mosso = moved, choppy. ^ big waves and a small boat
++ sospendere [sospendo/sospendi/sospende/sospeso] = to suspend, to stop ; stress: sos-PEN-deh-reh
++ alternativa (l'f) = alternative
++p piuttosto-che | piuttosto che | rather than | piuttosto on its own = rather, quite.
++ arrangiarsi [arrangio/arrangi/arrangia/arrangiato/arrangiata] = to manage, to make do ; ci arrangiamo = we'll manage; say ar-ran-JAR-si
++ alloggio (l'm) = accommodation ; say al-LOJ-jo
++p di-fretta | di fretta | in a hurry | Also in fretta.
++ villaggio (il) = village ; villaggio turistico = holiday village
++ sosta (la) = stop, break ; sosta vietata = no parking ^ a car stopped by a picnic table
+Sarebbe meglio partire domani. = It would be better to leave tomorrow. ~ Sarebbe meglio>Sarebbe migliore ; partire
+Sarebbe stato meglio prendere il treno. = It would have been better to take the train. ~ Sarebbe stato>Avrebbe stato ; prendere
+Cambio di programma: si parte lunedì! = Change of plan: we're leaving on Monday! ~ si parte lunedì>si parti lunedì ; lunedì/settimana/pomeriggio/notte
+Un cambio di programma può portare fortuna{-|luck}. = A change of plan can bring good luck. ~ può portare>può porta ; portare
+Si sieda, signora, il treno è in ritardo. = Please sit down, madam, the train is late. ~ Si sieda>Si siedi ; signora/signore/signori/donna
+Ci siamo seduti per terra{-|the ground} ad{-|to} aspettare. = We sat down on the ground to wait. ~ Ci siamo seduti>Ci abbiamo seduti ; seduti
+Con il mare mosso il traghetto non parte. = When the sea is rough the ferry doesn't sail. ~ non parte>non parti ; parte
+Ieri c'era mare mosso e molto vento. = Yesterday the sea was rough and it was very windy. ~ molto vento>molta vento ; c'era
+Hanno sospeso tutti i voli per la neve. = They've suspended all flights because of the snow. ~ tutti i voli>tutti voli ; sospeso
+La partita è stata sospesa per la pioggia. = The match was stopped because of the rain. ~ è stata sospesa>è stato sospesa ; sospesa
+C'è un'alternativa al volo? = Is there an alternative to flying? ~ un'alternativa>un alternativa ; volo
+Non abbiamo molte alternative. = We don't have many alternatives. ~ molte alternative>molti alternative ; alternative
+Cammino piuttosto che aspettare l'autobus. = I'll walk rather than wait for the bus. ~ che aspettare>che aspetto ; aspettare
+Restiamo qui, piuttosto che viaggiare di notte. = Let's stay here rather than travel at night. ~ che viaggiare>che viaggiamo ; viaggiare
+Non c'è l'hotel? Ci arrangiamo in tenda. = There's no hotel? We'll manage in a tent. ~ Ci arrangiamo>Si arrangiamo ; arrangiamo
+Mi sono arrangiata con due parole di sardo{-|Sardinian}. = I got by with two words of Sardinian. ~ Mi sono>Mi ho ; arrangiata
+Cerchiamo un alloggio per una notte. = We're looking for accommodation for one night. ~ un alloggio>un'alloggio ; alloggio/alternativa/denuncia/spalla
+L'alloggio è compreso nel prezzo. = Accommodation is included in the price. ~ è compreso>ha compreso ; compreso
+Siamo partiti di fretta e ho dimenticato tutto. = We left in a hurry and I forgot everything. ~ Siamo partiti>Abbiamo partiti ; partiti
+Perché vai sempre di fretta? = Why are you always in a hurry? ~ vai sempre>vada sempre ; vai
+Abbiamo dormito in un villaggio di pescatori{-|fishermen}. = We slept in a fishing village. ~ Abbiamo dormito>Siamo dormiti ; villaggio
+Nel villaggio c'è solo un negozio. = There's only one shop in the village. ~ Nel villaggio>Nella villaggio ; villaggio
+Facciamo una sosta ogni due ore. = We take a break every two hours. ~ una sosta>un sosta ; sosta
+Qui la sosta è vietata. = No parking here. ~ è vietata>è vietato ; vietata
+
+story: il-cane-della-valigia | La valigia rossa
+gloss: aprire/apro = to open
+Impiegata: Buongiorno. Può descrivere la valigia? = Good morning. Can you describe the suitcase?
+Emma: È rossa, di media grandezza{-|size}, con un'etichetta gialla. = It's red, medium-sized, with a yellow label.
+Impiegata: Eccola{ecco|here it is}! È l'ultima valigia rossa di oggi. = Here it is! It's the last red suitcase today.
+Emma: Grazie! Che fortuna{-|luck}! = Thank you! What luck!
+Paolo: Finalmente in hotel! Apri la valigia, così andiamo al mare. = At the hotel at last! Open the suitcase, then we can go to the beach.
+Emma: Paolo... qui ci sono dieci formaggi e una cravatta{-|tie}! = Paolo... there are ten cheeses and a tie in here!
+Paolo: Hai preso la valigia di un altro! = You've taken somebody else's suitcase!
+Emma: Leggo l'etichetta: "Signor Melis, hotel Il Nido, al villaggio". È qui vicino! = I'm reading the label: "Mr Melis, Hotel Il Nido, in the village". It's near here!
+Signor Melis: Signorina{-|miss}! Credevo{credere|I thought} di averla{avere|having it} persa per sempre! = Miss! I thought I had lost it for ever!
+Emma: Mi dispiace, sono uguali. E la mia? = I'm so sorry, they look the same. And mine?
+Signor Melis: È qui. Mi sono arrangiato con il Suo asciugamano: è comodissimo! = It's here. I made do with your towel: it's very comfortable!
+Paolo: E i formaggi? Tutti per Lei? = And the cheeses? All for you?
+Signor Melis: Per il matrimonio{-|wedding} di mia figlia, stasera. Venite anche voi! = For my daughter's wedding, tonight. You must come too!
+Emma: Ma... non abbiamo un vestito elegante! = But... we haven't got anything smart to wear!
+Signor Melis: C'è la cravatta{-|tie}, nella valigia! = There's a tie in the suitcase!
+? What went wrong? | The suitcase was broken | *Emma took the wrong suitcase | The hotel was full
+? What was in the suitcase? | *cheeses and a tie | towels | presents for children
+? How does it end? | Emma goes to the police | They fly home | *They are invited to a wedding
+
+lesson: per-caso | Per caso | people
+concept: prima-dopo | dopo aver perso il treno = after missing the train; prima di chiedere = before asking.
++p per-caso | per caso | by chance | caso = chance, case.
++p per-sbaglio | per sbaglio | by mistake | sbaglio = mistake, from sbagliare.
++ accorgersi [accorgo/accorgi/accorge/accorto/accorta] = to notice ; with di: mi sono accorto dell'errore; stress: ak-KOR-jer-si
++ sconosciuto [sconosciuto/sconosciuta] = unknown; stranger ; s + conosciuto
++ ospitalità (l'f) = hospitality ; from ospite
++p colpo-di-fortuna | colpo di fortuna | stroke of luck | fortuna = luck; colpo = blow, stroke.
++ fortuna (la) = luck ; portare fortuna = to bring luck ^ a four-leaf clover
++ passaggio (il) = lift; passage ; mi dai un passaggio? = can you give me a lift?
++ paura (la) = fear ; far paura = to be scary; avere paura
++ salvare [salvo/salvi/salva/salvato] = to save, to rescue ^ a lifebelt thrown into the sea
++ benzina (la) = petrol ; say ben-DZEE-na ^ a petrol pump
+Dopo aver{avere|having} perso il treno, siamo andati in autostop{-|hitchhiking}. = After missing the train we hitchhiked. ~ aver perso>essere perso ; perso
+Prima di chiedere aiuto abbiamo guardato la mappa. = Before asking for help we looked at the map. ~ Prima di chiedere>Prima di chiediamo ; chiedere
+L'ho incontrata per caso al mercato. = I met her by chance at the market. ~ L'ho incontrata>L'ho incontrato lei ; incontrata
+Hai per caso una penna? = Do you happen to have a pen? ~ una penna>un penna ; penna
+Ho preso per sbaglio il tuo ombrello. = I took your umbrella by mistake. ~ il tuo>tuo ; ombrello
+[Per sbaglio|by mistake]per-sbaglio siamo scesi alla fermata prima. = We got off at the stop before by mistake. ~ siamo scesi>abbiamo scesi ; fermata
+Non mi sono accorta dell'errore. = I didn't notice the mistake. ~ Non mi sono>Non mi ho ; accorta
+Nessuno si accorge mai di niente! = Nobody ever notices anything! ~ si accorge>si accorgono ; accorge
+Uno sconosciuto ci ha aiutati. = A stranger helped us. ~ Uno sconosciuto>Un sconosciuto ; aiutati
+Siamo arrivati in un posto sconosciuto. = We ended up in an unknown place. ~ Siamo arrivati>Abbiamo arrivati ; sconosciuto
+L'ospitalità dei sardi{-|Sardinians} è famosa. = The hospitality of the Sardinians is famous. ~ è famosa>ha famosa ; famosa
+Vi ringraziamo per la vostra ospitalità. = Thank you for your hospitality. ~ la vostra>vostra ; ospitalità
+Trovare una camera è stato un [colpo di fortuna|stroke of luck]colpo-di-fortuna. = Finding a room was a stroke of luck. ~ è stato>ha stato ; camera
+Che colpo di fortuna incontrarti{incontrare|to meet you} qui! = What a stroke of luck meeting you here! ~ Che colpo>Che un colpo ; Che/Chi/Quale/Cosa
+Questa moneta{moneta|coin} mi porta fortuna. = This coin brings me luck. ~ mi porta>me porta ; fortuna/fortunato/passaggio/sconosciuto
+Senza fortuna non si vince. = You can't win without luck. ~ non si vince>non si vincono ; vince
+Mi dai un passaggio fino al villaggio? = Will you give me a lift to the village? ~ un passaggio>una passaggio ; passaggio
+Un contadino ci ha dato un passaggio. = A farmer gave us a lift. ~ ci ha dato>ci è dato ; contadino
+La paura è passata dopo un minuto. = The fear went away after a minute. ~ è passata>è passato ; paura
+La strada di notte faceva paura. = The road was scary at night. ~ faceva paura>faceva paurosa ; faceva
+Il cane ha salvato il bambino. = The dog saved the child. ~ ha salvato>è salvato ; salvato
+Ci hai salvato la vacanza! = You've saved our holiday! ~ Ci hai>Ci sei ; vacanza
+Siamo rimasti senza benzina. = We ran out of petrol. ~ Siamo rimasti>Abbiamo rimasti ; benzina/sosta/passaggio/fortunato
+La benzina costa sempre di più. = Petrol costs more and more. ~ La benzina>Il benzina ; benzina
+
+lesson: e-finita-bene | È finita bene | feelings
+concept: narrare | Pioveva (the scene), abbiamo perso la strada (what happened) perché avevo dimenticato la mappa (before it).
++ improvvisamente = suddenly ; the same as all'improvviso
++ spaventarsi [spavento/spaventi/spaventa/spaventato/spaventata] = to get a fright, to be frightened
++ sollievo (il) = relief ; say sol-LYEH-vo
++ scoppiare [scoppio/scoppi/scoppia/scoppiato] = to burst ; scoppiare a ridere = to burst out laughing ^ a balloon bursting
++p a-un-certo-punto | a un certo punto | at some point | The turning point of every good story.
++p tutto-sommato | tutto sommato | all in all | Literally everything added up.
++ respiro (il) = breath ; un respiro di sollievo; stress: res-PEE-ro
++ fulmine (il) = lightning ; stress on the first part: FOOL-mee-neh ^ a flash of lightning
++ tremare [tremo/tremi/trema/tremato] = to shake, to tremble ^ a person shivering with cold
++ scuro [scuro/scura] = dark ; the opposite of chiaro
++ nemmeno = not even ; the same as neanche
+Camminavamo da due ore quando è arrivato il temporale. = We had been walking for two hours when the storm came. ~ è arrivato>ha arrivato ; Camminavamo/Camminare/Camminato/Cammino
+Avevo freddo perché avevo dimenticato la giacca. = I was cold because I had forgotten my jacket. ~ avevo dimenticato>ero dimenticato ; dimenticato
+Improvvisamente è andata via la luce. = Suddenly the lights went out. ~ è andata>ha andata ; Improvvisamente/Nessuno/Innanzitutto/Volentieri
+Ha smesso di piovere improvvisamente. = It suddenly stopped raining. ~ di piovere>a piovere ; piovere
+Mi sono spaventata e ho gridato. = I got a fright and shouted. ~ Mi sono spaventata>Mi ho spaventata ; spaventata
+Il gatto si spaventa quando suona il telefono. = The cat gets a fright when the phone rings. ~ si spaventa>si spaventano ; spaventa
+Che sollievo, siete tutti qui! = What a relief, you're all here! ~ siete tutti>avete tutti ; sollievo/paura/fortuna/speranza
+La notizia è stata un grande sollievo. = The news was a great relief. ~ un grande>una grande ; sollievo
+Siamo scoppiati a ridere tutti insieme. = We all burst out laughing. ~ a ridere>di ridere ; ridere
+Il palloncino è scoppiato! = The balloon has burst! ~ Il palloncino>La palloncino ; scoppiato
+A un certo punto abbiamo visto una luce. = At some point we saw a light. ~ una luce>un luce ; luce
+A un certo punto Leo ha detto: "Torniamo indietro!" = At some point Leo said: "Let's go back!" ~ ha detto>è detto ; detto
+Tutto sommato è stata una bella avventura. = All in all it was a great adventure. ~ una bella>un bella ; avventura
+Tutto sommato non ci possiamo lamentare. = All in all we can't complain. ~ non ci possiamo lamentare>non ci possiamo lamentiamo ; lamentare/lamentarsi/lamento/possiamo
+Ho fatto un respiro e sono entrata. = I took a breath and went in. ~ sono entrata>ho entrata ; respiro/paura/bussola/luce
+È in cima alla montagna, senza respiro. = He's at the top of the mountain, out of breath. ~ alla montagna>la montagna ; montagna
+Un fulmine ha colpito{-|struck} l'albero. = Lightning struck the tree. ~ l'albero>il albero ; fulmine
+I fulmini mi fanno paura. = Lightning scares me. ~ mi fanno>mi fa ; fulmini
+Tremavo dal freddo. = I was shivering with cold. ~ dal freddo>da il freddo ; Tremavo/Tremare/Tremato/Trema
+Mi trema la voce quando parlo in pubblico. = My voice shakes when I speak in public. ~ Mi trema>Mi tremo ; trema
+Il bosco era scuro e silenzioso. = The wood was dark and silent. ~ era scuro>aveva scuro ; scuro
+Arrivano nuvole scure dal mare. = Dark clouds are coming from the sea. ~ nuvole scure>nuvole scuri ; scure
+Non avevamo nemmeno una bottiglia d'acqua. = We didn't even have a bottle of water. ~ Non avevamo>Non eravamo ; nemmeno/qualcuno/nessuno/niente
+Non ho avuto paura nemmeno per un minuto. = I wasn't scared for even a minute. ~ Non ho avuto>Non sono avuto ; minuto
+
+task: racconta-un-imprevisto | Tell a friend about a trip that went wrong: where you were, what was going on, what happened suddenly, who helped you or what you did, how you felt, and how it ended.
+- set the scene: ero | eravamo | ero in vacanza | stavo | stavamo | pioveva | viaggiavo | viaggiavamo | camminavamo | faceva freddo | aspettavo | aspettavamo
+- say what happened: ho perso | abbiamo perso | hanno smarrito | imprevisto | improvvisamente | a un certo punto | si è rotto | si è rotta | siamo rimasti | hanno sospeso | è successo | mi sono accorta
+- say what you did or who helped: abbiamo chiesto | ho chiesto | ci ha aiutati | ci ha aiutato | mi ha aiutato | mi ha aiutata | ho chiamato | abbiamo chiamato | un passaggio | abbiamo dormito | ho trovato | abbiamo trovato
+- say how you felt: paura | spaventato | spaventata | preoccupato | preoccupata | arrabbiato | arrabbiata | nervoso | nervosa | sollievo | stanco | stanca
+- say how it ended: alla fine | è finita bene | per fortuna | tutto sommato | scoppiati a ridere | abbiamo riso | finalmente | ritrovato | siamo arrivati | sono arrivato | sono arrivata | sono tornata
+model: Eravamo in vacanza in Sardegna e pioveva da due giorni. A un certo punto siamo rimasti senza benzina e ci siamo accorti che [non c'era campo|there was no signal]non-c-e-campo. Avevo paura, perché era notte. Per fortuna un contadino ci ha dato un passaggio. Tutto sommato è stata una bella avventura!

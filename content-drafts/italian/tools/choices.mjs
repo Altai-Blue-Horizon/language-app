@@ -5,7 +5,7 @@
 const strip = (t) => t.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}']+$/gu, "");
 const low = (t) => strip(t).toLocaleLowerCase();
 const cap = (s) => s.replace(/^./u, (c) => c.toLocaleUpperCase());
-const BOTH = new Set("responsabile capo comune insegnante collega nipote autista barista studente cantante ospite turista parente fine paziente cliente dentista giornalista atleta artista presidente volontario negoziante regista abitante conducente pediatra farmacista".split(" "));
+const BOTH = new Set("responsabile capo comune insegnante collega nipote autista barista studente cantante ospite turista parente fine paziente cliente dentista giornalista atleta artista presidente volontario negoziante regista abitante conducente pediatra farmacista testimone dipendente protagonista elettricista morale capitale musicista vigile".split(" "));
 const FAMILY = new Set("madre padre fratello sorella marito moglie zio cugino figlio".split(" "));
 const EITHER_AUX = new Set("correre cambiare finire cominciare salire scendere vivere passare crescere iniziare volare saltare aumentare continuare migliorare dovere potere volere servire mancare bruciare guarire toccare suonare bollire seguire nevicare piovere durare peggiorare diminuire".split(" "));
 const DET = { il: "ms", lo: "ms", la: "fs", "i": "mp", gli: "mp", le: "fp", un: "ms", uno: "ms", una: "fs", del: "ms", dello: "ms", della: "fs", dei: "mp", degli: "mp", delle: "fp", al: "ms", allo: "ms", alla: "fs", ai: "mp", agli: "mp", alle: "fp", nel: "ms", nello: "ms", nella: "fs", nei: "mp", negli: "mp", nelle: "fp", sul: "ms", sullo: "ms", sulla: "fs", sui: "mp", sugli: "mp", sulle: "fp", dal: "ms", dallo: "ms", dalla: "fs", dai: "mp", dagli: "mp", dalle: "fp", questo: "ms", questa: "fs", questi: "mp", queste: "fp", quel: "ms", quella: "fs", quei: "mp", quelle: "fp", quegli: "mp", quello: "ms", mio: "ms", mia: "fs", miei: "mp", mie: "fp", tuo: "ms", tua: "fs", tuoi: "mp", tue: "fp", suo: "ms", sua: "fs", suoi: "mp", sue: "fp", nostro: "ms", nostra: "fs", nostri: "mp", nostre: "fp", vostro: "ms", vostra: "fs", vostri: "mp", vostre: "fp", molti: "mp", molte: "fp", tanti: "mp", tante: "fp", molta: "fs", tanta: "fs", troppi: "mp", troppe: "fp", troppa: "fs", pochi: "mp", poche: "fp", poca: "fs", tutti: "mp", tutte: "fp", quanti: "mp", quante: "fp", quanta: "fs", bel: "ms", bella: "fs", bei: "mp", belle: "fp", nessun: "ms", nessuna: "fs", altro: "ms", altra: "fs", altri: "mp", altre: "fp", primo: "ms", prima: "fs", stesso: "ms", stessa: "fs", buon: "ms", buona: "fs", buoni: "mp", buone: "fp", due: "?p", tre: "?p", quattro: "?p", cinque: "?p", sei: "?p", sette: "?p", otto: "?p", dieci: "?p", "ogni": "?s", "qualche": "?s", alcuni: "mp", alcune: "fp" };
@@ -19,7 +19,7 @@ export function maker({ readings, seen, genderOf, kindOf, heavy, hash, misspelt 
   const person = (tokens, i) => {
     // the subject said right before the verb (a pronoun, a name, a noun), with non, a pronoun or an adverb between
     let k = i - 1;
-    while (k >= 0 && ["non", "mi", "ti", "si", "ci", "vi", "lo", "la", "li", "le", "gli", "ne", "anche", "sempre", "adesso", "oggi", "ieri"].includes(low(tokens[k].text)) && !(tokens[k].tense === "noun")) {
+    while (k >= 0 && ["non", "mi", "ti", "si", "ci", "vi", "lo", "la", "li", "le", "gli", "ne", "me", "te", "ce", "ve", "glielo", "gliela", "glieli", "gliele", "gliene", "anche", "sempre", "adesso", "oggi", "ieri"].includes(low(tokens[k].text)) && !(tokens[k].tense === "noun")) {
       const c = low(tokens[k].text);
       if (tokens[i].lemma?.endsWith("rsi") && ["mi", "ti", "ci", "vi"].includes(c)) return { mi: 0, ti: 1, ci: 3, vi: 4 }[c];
       k--;
@@ -133,7 +133,9 @@ export function maker({ readings, seen, genderOf, kindOf, heavy, hash, misspelt 
           if (to && !passive) put("aux", k, plural ? "hanno" : to);
         }
       }
-      if (FINITE.has(t.tense) && kindOf.get(t.lemma) === "verb" && t.tense !== "command" && t.tense !== "polite") {
+      // "spero che è": the everyday verb where the congiuntivo belongs
+      if (t.tense === "subjunctive") { const f = [...readings.entries()].find(([form, rs]) => rs.some((x) => x.lemma === t.lemma && x.tense === "present" && x.person === t.person) && form !== w); if (f) put("mood", i, f[0]); }
+      if (FINITE.has(t.tense) && kindOf.get(t.lemma) === "verb" && t.tense !== "subjunctive" && t.tense !== "command" && t.tense !== "polite") {
         const who = person(tokens, i);
         const own = low(tokens[i - 1]?.text ?? "");
         // "mi sente" is right Italian (he hears me): where the pronoun says who, it is the pronoun that goes wrong
@@ -160,7 +162,7 @@ export function maker({ readings, seen, genderOf, kindOf, heavy, hash, misspelt 
       if (Object.hasOwn(misspelt, w) && !t.chunk) put("spelling", i, misspelt[w]);
       if (t.name && PLACES.has(strip(t.text)) && low(tokens[i - 1]?.text ?? "") === "a" && !tokens[i - 1].chunk) put("city", i - 1, "in");
     });
-    const WEIGHT = { future: 0, aux: 0, clitic: 0, modal: 1, family: 1, person: 1, reflexive: 1, possessive: 2, agree: 2, number: 2, article: 3, split: 4, city: 5, strong: 3.5, accent: 5.5, h: 5.6, non: 6, infinitive: 6.5, spelling: 7 };
+    const WEIGHT = { mood: 0, future: 0, aux: 0, clitic: 0, modal: 1, family: 1, person: 1, reflexive: 1, possessive: 2, agree: 2, number: 2, article: 3, split: 4, city: 5, strong: 3.5, accent: 5.5, h: 5.6, non: 6, infinitive: 6.5, spelling: 7 };
     const out = [];
     const firm = made.some(([rule]) => rule !== "infinitive") ? made.filter(([rule]) => rule !== "infinitive") : made;
     for (const [rule, w] of firm.sort((a, b) => WEIGHT[a[0]] - WEIGHT[b[0]] || hash(seed + a[1]) - hash(seed + b[1]))) if (w !== text && !out.some((o) => o[0] === rule || o[1].toLocaleLowerCase() === w.toLocaleLowerCase())) out.push([rule, w]);

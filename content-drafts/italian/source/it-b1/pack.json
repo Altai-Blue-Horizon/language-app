@@ -1,0 +1,394 @@
+{
+ "name": "Italian B1",
+ "about": "Blue Horizon's own Italian course, B1: 14 units on the Learn map. Emma tells her story, makes and mends friendships, helps her neighbours, writes a complaint and an application, and ends between two cultures in Bellinzona.",
+ "longest": 12,
+ "names": [
+  "Emma",
+  "Giulia",
+  "Marco",
+  "Sara",
+  "Luca",
+  "Rosa",
+  "Paolo",
+  "Ahmed",
+  "Yuki",
+  "Matteo",
+  "Elena",
+  "Chiara",
+  "Antonio",
+  "Davide",
+  "Pippo",
+  "Carmen",
+  "Pietro",
+  "Anna",
+  "Walsh",
+  "Italia",
+  "Irlanda",
+  "Dublino",
+  "Roma",
+  "Milano",
+  "Torino",
+  "Genova",
+  "Venezia",
+  "Verona",
+  "Trieste",
+  "Bologna",
+  "Firenze",
+  "Pisa",
+  "Siena",
+  "Perugia",
+  "Napoli",
+  "Bari",
+  "Palermo",
+  "Catania",
+  "Cagliari",
+  "Trento",
+  "Ancona",
+  "Lecce",
+  "Lugano",
+  "Bellinzona",
+  "Sicilia",
+  "Sardegna",
+  "Svizzera",
+  "Europa",
+  "Londra",
+  "Tokyo",
+  "Garda",
+  "Rialto",
+  "Vesuvio",
+  "Conti",
+  "Ferri",
+  "Arena",
+  "Teresa",
+  "Leo",
+  "Bruni",
+  "Walter",
+  "Sofia",
+  "Trentino",
+  "Ticino",
+  "Marta",
+  "Nina",
+  "Lidia",
+  "Giotto",
+  "Enzo",
+  "Turchia",
+  "Asia",
+  "Padova",
+  "Etna",
+  "Melis"
+ ],
+ "open": [
+  "present",
+  "infinitive",
+  "participle",
+  "noun",
+  "adjective",
+  "superlative",
+  "other",
+  "imperfect",
+  "gerund",
+  "polite",
+  "command",
+  "future",
+  "conditional"
+ ],
+ "gates": {
+  "subjunctive": "spero-che"
+ },
+ "notAChoice": [
+  "polizia",
+  "malato",
+  "aiuto",
+  "ferita",
+  "incidente",
+  "ladro",
+  "rubare",
+  "morire",
+  "perdere",
+  "irlanda",
+  "inghilterra",
+  "germania",
+  "spagna",
+  "francia",
+  "egitto",
+  "giappone",
+  "cina",
+  "natale",
+  "pasqua",
+  "capodanno",
+  "cap",
+  "acca",
+  "cappa",
+  "ics",
+  "ipsilon",
+  "gennaio",
+  "febbraio",
+  "marzo",
+  "aprile",
+  "maggio",
+  "giugno",
+  "luglio",
+  "agosto",
+  "settembre",
+  "ottobre",
+  "novembre",
+  "dicembre"
+ ],
+ "patterns": {
+  "it-b1.trapassato": {
+   "name": "The past before the past",
+   "about": "avevo, avevi, aveva… or ero, eri, era… with the participle: Quando sono arrivato, Luca era già partito = When I arrived, Luca had already left. It takes the same helper verb as the passato prossimo.",
+   "after": [
+    "it-a2.contrasto"
+   ]
+  },
+  "it-b1.prima-dopo": {
+   "name": "Before and after doing something",
+   "about": "prima di + infinitive: prima di partire = before leaving. dopo che + a sentence: dopo che ho finito = after I finished. appena = as soon as.",
+   "after": [
+    "it-b1.trapassato"
+   ]
+  },
+  "it-b1.verbo-infinito": {
+   "name": "Verbs that take a or di",
+   "about": "cominciare, continuare, provare, riuscire take a; finire, smettere, decidere, cercare take di: ho cominciato a correre, ho smesso di correre. stare per + infinitive = to be about to.",
+   "after": [
+    "modal"
+   ]
+  },
+  "it-b1.gerundio": {
+   "name": "Doing something by or while doing",
+   "about": "The gerund on its own says how or while doing what: Guardando la foto, ho sorriso = Looking at the photo, I smiled. -are verbs end in -ando, the others in -endo. Both actions have the same subject.",
+   "after": [
+    "it-a2.contrasto"
+   ]
+  },
+  "it-b1.posto-aggettivo": {
+   "name": "An adjective before or after the noun",
+   "about": "After the noun it tells one thing from another: un amico vecchio = an old (aged) friend. Before it, it is more personal: un vecchio amico = a friend of many years; una grande persona = a great person.",
+   "after": [
+    "gender"
+   ]
+  },
+  "it-b1.reciproci": {
+   "name": "Each other",
+   "about": "With ci, vi, si a verb can mean each other: ci aiutiamo = we help each other, si scrivono = they write to each other. In the past they take essere: ci siamo aiutati.",
+   "after": [
+    "reflexive",
+    "essere-perfect"
+   ]
+  },
+  "it-b1.mi-fa": {
+   "name": "What annoys me, what makes me laugh",
+   "about": "mi dà fastidio and mi fa ridere work like mi piace: the thing that annoys you is the subject. With several things the verb is plural: i rumori mi danno fastidio. An infinitive can be the subject too: mi dà fastidio aspettare.",
+   "after": [
+    "piacere"
+   ]
+  },
+  "it-b1.contrasto-idee": {
+   "name": "But, and yet, even though",
+   "about": "anche se + a normal sentence = even though. eppure = and yet, tuttavia = however (more formal), comunque = anyway: È tardi, eppure non ho sonno.",
+   "after": [
+    "present"
+   ]
+  },
+  "it-b1.congiuntivo": {
+   "name": "After hope and wishes: the congiuntivo",
+   "about": "After spero che, mi auguro che the verb changes: sia (essere), abbia (avere); -are verbs end in -i: parli, arrivi; the others in -a: prenda, dorma. io, tu and lui have the same form, so say who when it isn't clear. When both halves have the same subject use di: spero di venire.",
+   "after": [
+    "it-a2.che"
+   ]
+  },
+  "it-b1.congiuntivo-opinione": {
+   "name": "I think that…, it seems that…",
+   "about": "credo che, penso che, mi sembra che, pare che + congiuntivo: it's an opinion. When you're certain, the normal verb stays: so che ha ragione, è evidente che ha ragione, sono sicuro che ha ragione.",
+   "after": [
+    "it-b1.congiuntivo",
+    "it-a2.penso-che"
+   ]
+  },
+  "it-b1.congiuntivo-impersonale": {
+   "name": "It's important that…",
+   "about": "è importante che, è meglio che, bisogna che, peccato che + congiuntivo: è importante che tu lo sappia. With nobody named, the infinitive: è importante dormire.",
+   "after": [
+    "it-b1.congiuntivo"
+   ]
+  },
+  "it-b1.prima-che": {
+   "name": "before someone does something",
+   "about": "prima che + congiuntivo when the two halves have different subjects: Parto prima che piova. With the same subject, prima di + infinitive: Mangio prima di partire.",
+   "after": [
+    "it-b1.congiuntivo",
+    "it-b1.prima-dopo"
+   ]
+  },
+  "it-b1.condizionale": {
+   "name": "What you would do",
+   "about": "-ei, -esti, -ebbe, -emmo, -este, -ebbero on the stem of the future: farò, farei; dormirò, dormirei; andrò, andrei. For wishes, advice and things that depend on something.",
+   "after": [
+    "it-a2.condizionale"
+   ]
+  },
+  "it-b1.al-tuo-posto": {
+   "name": "If I were you",
+   "about": "al posto tuo or se fossi in te + conditional: Al posto tuo parlerei con lei = If I were you, I'd talk to her.",
+   "after": [
+    "it-b1.condizionale"
+   ]
+  },
+  "it-b1.domande-indirette": {
+   "name": "Asking inside a sentence",
+   "about": "mi chiede se = he asks me whether; vuole sapere quando, da quanto, dove = she wants to know when, how long, where. The order stays that of a normal sentence.",
+   "after": [
+    "it-a2.penso-che"
+   ]
+  },
+  "it-b1.sempre-piu": {
+   "name": "More and more, better and better",
+   "about": "sempre più, sempre meno + adjective or adverb: sempre più facile = easier and easier. The adverb bene becomes meglio, male becomes peggio: dormo sempre meglio.",
+   "after": [
+    "it-a2.comparativo"
+   ]
+  },
+  "it-b1.pronomi-doppi": {
+   "name": "me lo, te la: two pronouns together",
+   "about": "Before lo, la, li, le, ne the pronouns mi, ti, ci, vi become me, te, ce, ve: Mi presti il libro? Me lo presti? The person comes first, then the thing.",
+   "after": [
+    "object-pronoun",
+    "it-a2.indiretti"
+   ]
+  },
+  "it-b1.glielo": {
+   "name": "glielo: it to him, it to her",
+   "about": "gli and le (to him, to her, to them) join lo, la, li, le, ne in one word: glielo dico = I'll tell him, her or them (it). One form for him, her and them.",
+   "after": [
+    "it-b1.pronomi-doppi"
+   ]
+  },
+  "it-b1.ci-ne-verbi": {
+   "name": "ci and ne with verbs",
+   "about": "ci can stand for a + something: Pensi alla spesa? Ci penso io. ne for di + something: Parliamo del problema? Ne parliamo domani.",
+   "after": [
+    "it-a2.ci",
+    "it-a2.ne"
+   ]
+  },
+  "it-b1.imperativo-pronomi": {
+   "name": "Give it to me!",
+   "about": "With an instruction to a friend both pronouns go on the end, in one word: dammelo! portaglielo! diccelo! After da', fa', di' the first letter doubles: dammi, dimmelo, fallo.",
+   "after": [
+    "it-a2.imperativo-tu",
+    "it-b1.glielo"
+   ]
+  },
+  "it-b1.si-passivante": {
+   "name": "si: how something is done",
+   "about": "si + verb says how a thing is done: si taglia la cipolla, si aggiungono le uova. The verb agrees with the thing: singular taglia, plural aggiungono.",
+   "after": [
+    "it-a2.si-impersonale"
+   ]
+  },
+  "it-b1.passivo": {
+   "name": "It is made by…",
+   "about": "essere + participle, with da for who does it: la festa è organizzata dal comune. The participle agrees: le torte sono fatte in casa. In the past: è stato inventato, è stata inventata.",
+   "after": [
+    "essere-perfect"
+   ]
+  },
+  "it-b1.alterati": {
+   "name": "Small, big and dear: -ino, -etto, -one",
+   "about": "-ino and -etto make something small or dear: un regalino, una casetta. -one makes it big: un librone. Not every -ino is a small thing: un postino isn't a small posto.",
+   "after": [
+    "gender"
+   ]
+  },
+  "it-b1.metterci": {
+   "name": "How long it takes: metterci, volerci",
+   "about": "ci vuole, ci vogliono say what something takes in general: ci vogliono due ore. metterci says how long someone takes: io ci metto un'ora, il tecnico ci ha messo due ore.",
+   "after": [
+    "it-a2.ci"
+   ]
+  },
+  "it-b1.far-fare": {
+   "name": "Having something done",
+   "about": "fare + infinitive: you don't do it yourself: faccio riparare la bici = I have the bike repaired. The pronoun goes before fare: la faccio riparare.",
+   "after": [
+    "modal"
+   ]
+  },
+  "it-b1.cui": {
+   "name": "cui: in which, with whom",
+   "about": "After a preposition, which and whom are cui: la città in cui vivo, la collega con cui lavoro, il libro di cui parlo. cui never changes. Without a preposition it's che.",
+   "after": [
+    "it-a2.che"
+   ]
+  },
+  "it-b1.correlativi": {
+   "name": "Not only… but also",
+   "about": "non solo… ma anche = not only… but also; sia… sia = both… and: Parlo sia inglese sia francese.",
+   "after": [
+    "present"
+   ]
+  },
+  "it-b1.lettera-formale": {
+   "name": "Writing to someone you don't know",
+   "about": "Gentile signora Bruni, then Lei, Le, La, Suo with capitals: Le scrivo per…, La informo che…, In attesa di una Sua risposta, Distinti saluti.",
+   "after": [
+    "it-a2.imperativo-lei",
+    "it-a2.indiretti"
+   ]
+  },
+  "it-b1.chi": {
+   "name": "chi: whoever, the person who",
+   "about": "chi can mean the person who, people who: chi studia impara. The verb is always singular.",
+   "after": [
+    "it-a2.che"
+   ]
+  },
+  "it-b1.causa": {
+   "name": "Because, since, so",
+   "about": "siccome and dato che = since, as; siccome opens the sentence. perciò and quindi = so, for that reason: Siccome piove, resto a casa. Piove, perciò resto a casa.",
+   "after": [
+    "present"
+   ]
+  },
+  "it-b1.se-presente": {
+   "name": "If… (real)",
+   "about": "se + present, then present, future or an instruction: Se studi, passi l'esame. Se piove, resteremo a casa. After se never put the conditional.",
+   "after": [
+    "it-a2.futuro"
+   ]
+  },
+  "it-b1.discorso-indiretto": {
+   "name": "Saying what others said",
+   "about": "dice che + the same tense with a new person: \"Sono stanco\" → Dice che è stanco. After ha detto che the present often becomes the imperfect: Ha detto che era stanco; what happened before takes avevo or ero: Ha detto che aveva dormito male.",
+   "after": [
+    "it-a2.penso-che",
+    "it-b1.trapassato"
+   ]
+  },
+  "it-b1.se-futuro": {
+   "name": "If we do this, that will happen",
+   "about": "se + future, then future: Se useremo meno acqua, la bolletta sarà più bassa. The present is fine too in the half with se.",
+   "after": [
+    "it-a2.futuro",
+    "it-b1.se-presente"
+   ]
+  },
+  "it-b1.si-potrebbe": {
+   "name": "One could, one should",
+   "about": "si potrebbe, bisognerebbe, si dovrebbe + infinitive suggest something without telling anyone what to do: Si potrebbe piantare un albero.",
+   "after": [
+    "it-b1.condizionale",
+    "it-a2.si-impersonale"
+   ]
+  },
+  "it-b1.narrare": {
+   "name": "Telling a story",
+   "about": "The imperfect sets the scene, the passato prossimo moves the story on, avevo or ero + participle goes back before it: Pioveva, ho perso il treno perché avevo dimenticato l'ora.",
+   "after": [
+    "it-b1.trapassato"
+   ]
+  }
+ }
+}

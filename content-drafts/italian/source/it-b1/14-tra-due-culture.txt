@@ -1,0 +1,177 @@
+unit: tra-due-culture | Tra due culture | bellinzona | arte-e-storie | cultu | Compare customs, help people understand each other and say goodbye
+
+lesson: usi-e-costumi | Usi e costumi | people
+concept: si-impersonale | da noi si mangia alle sei; in Italia ci si saluta con due baci: what people do here and there.
++ cultura (la) = culture
++ usanza (l'f) = custom ; from usare; say oo-ZAN-tsa
++ bacio (il) = kiss ; say BA-cho; due baci sulla guancia ^ two people greeting cheek to cheek
++p da-noi | da noi | where I come from, in our country | Literally at ours. Da voi = in your country.
++p dare-del-tu | dare del tu | to say tu to someone | Diamoci del tu! = Let's say tu to each other.
++p dare-del-lei | dare del Lei | to say Lei to someone | To strangers, older people and at offices.
++ mentalità (la) = mentality, way of thinking ; the same in the plural
++ salutarsi [salutiamo/salutano/saluta/salutato/salutati] = to greet each other, to say goodbye
++ bandiera (la) = flag ; say ban-DYEH-ra ^ a red flag with a white cross
++ confronto (il) = comparison ; in confronto a = compared with
++ tollerante [tollerante/tolleranti] = tolerant
+In Irlanda si mangia alle sei, qui alle otto. = In Ireland people eat at six, here at eight. ~ alle otto>all'otto ; mangia/mangiano/mangiare/mangio
+In Svizzera si parlano quattro lingue. = Four languages are spoken in Switzerland. ~ si parlano>si parla ; parlano
+Imparare una lingua è scoprire una cultura. = Learning a language means discovering a culture. ~ è scoprire>è scopre ; cultura
+Le due culture hanno molte cose in comune. = The two cultures have a lot in common. ~ Le due>I due ; culture
+Togliere le scarpe in casa è un'usanza svizzera. = Taking your shoes off indoors is a Swiss custom. ~ un'usanza>un usanza ; svizzera
+Ogni regione{-|region} ha le sue usanze. = Every region has its customs. ~ Ogni regione>Ogni regioni ; usanze
+Mia zia mi dà sempre due baci. = My aunt always gives me two kisses. ~ mi dà>me dà ; baci
+Un bacio alla nonna e poi a letto! = Give Grandma a kiss and then off to bed! ~ alla nonna>la nonna ; bacio/bandiera/cultura/usanza
+Da noi la domenica i negozi sono chiusi. = Where I come from the shops are closed on Sundays. ~ i negozi>gli negozi ; chiusi
+Da noi nessuno arriva in ritardo a cena. = In our country nobody is late for dinner. ~ nessuno arriva>nessuno arrivano ; arriva
+[Possiamo darci del tu|can we say tu]dare-del-tu? Siamo colleghi. = Can we say "tu"? We're colleagues. ~ colleghi>collego ; colleghi/collega/amico/vicina
+In classe [ci diamo del tu|we say tu]dare-del-tu. = In class we say "tu" to each other. ~ In classe>Nella classi ; In/A/Di/Con
+Al direttore [do sempre del Lei|I always say Lei]dare-del-lei. = I always say "Lei" to the director. ~ Al direttore>Il direttore a ; direttore
+[Dammi del tu|say tu to me]dare-del-tu, non [darmi del Lei|say Lei to me]dare-del-lei! = Say "tu" to me, not "Lei"! ~ non darmi>non dammi ; non/no/niente/nemmeno
+La mentalità sta cambiando piano piano. = The way people think is slowly changing. ~ La mentalità>Il mentalità ; mentalità
+Ho conosciuto mentalità diverse dalla mia. = I've got to know ways of thinking that are different from mine. ~ diverse dalla>diverse alla ; diverse
+I due vicini non si salutano più. = The two neighbours no longer say hello to each other. ~ non si salutano>non si saluta ; salutano
+Ci siamo salutati alla stazione. = We said goodbye at the station. ~ Ci siamo salutati>Ci abbiamo salutati ; salutati
+La bandiera svizzera è rossa e bianca. = The Swiss flag is red and white. ~ è rossa>è rosso ; bandiera
+Di che colore è la bandiera irlandese? = What colour is the Irish flag? ~ la bandiera>il bandiera ; bandiera
+In confronto a Milano, Bellinzona è piccola. = Compared with Milan, Bellinzona is small. ~ è piccola>è piccolo ; piccola
+Facciamo un confronto tra i due paesi. = Let's compare the two countries. ~ i due paesi>i due paese ; confronto
+Viaggiando si diventa più tolleranti. = Travelling makes you more tolerant. ~ si diventa>si diventano ; tolleranti/facile/viaggiare/aperta
+Il nostro vicino non è molto tollerante. = Our neighbour isn't very tolerant. ~ tollerante>tolleranti ; tollerante
+
+lesson: vuole-dire-che | Cioè, vuole dire che... | talk
+concept: discorso-indiretto | dice che non può venire; vuole sapere se hai fame: passing on what someone said.
++p in-altre-parole | in altre parole | in other words | Use it, or cioè, to say the same more simply.
++ riassumere [riassumo/riassumi/riassume/riassunto] = to sum up ; stress: ryas-SOO-meh-reh
++ spiegazione (la) = explanation ; from spiegare
++ espressione (l'f) = expression
++p modo-di-dire | modo di dire | saying, idiom | modo = way: a way of saying.
++ dialetto (il) = dialect
++ fraintendere [fraintendo/fraintendi/fraintende/frainteso] = to misunderstand ; stress: fra-een-TEN-deh-reh
++ interprete (l'm) = interpreter ; un interprete, un'interprete; stress: een-TER-preh-teh ^ a person with headphones between two speakers
++ traduzione (la) = translation ; from tradurre
++ significare [significa/significano/significato] = to mean ; the same as vuol dire; stress: see-NYEE-fee-ka
++ accento (l'm) = accent ; say a-CHEN-to
+Dice che arriva tra{|in} dieci minuti. = She says she'll be here in ten minutes. ~ Dice che>Dice di ; arriva
+Vuole sapere se hai fame. = He wants to know if you're hungry. ~ se hai fame>che hai fame ; sapere
+In altre parole, non vuole venire. = In other words, he doesn't want to come. ~ non vuole venire>non vuole viene ; venire
+È tardi; in altre parole, è ora di dormire! = It's late; in other words, it's time to sleep! ~ di dormire>a dormire ; dormire
+Puoi riassumere la storia in tre frasi? = Can you sum up the story in three sentences? ~ Puoi riassumere>Puoi riassumi ; riassumere/riassunto/riassumo/frainteso
+Riassumo in poche parole: abbiamo vinto! = To sum up in a few words: we won! ~ abbiamo vinto>siamo vinto ; vinto
+La tua spiegazione è molto chiara. = Your explanation is very clear. ~ molto chiara>molto chiaro ; spiegazione
+Non mi ha dato nessuna{-|any} spiegazione. = He didn't give me any explanation. ~ Non mi ha dato>Non mi è dato ; spiegazione/accento/dialetto/fraintendere
+Questa espressione si usa solo a Napoli. = This expression is only used in Naples. ~ si usa>si usano ; espressione
+Ho segnato{-|noted} tutte le espressioni nuove. = I've noted down all the new expressions. ~ tutte le espressioni>tutte espressioni ; espressioni
+Questo modo di dire viene dal teatro. = This idiom comes from the theatre. ~ viene dal>viene da il ; viene
+Ogni lingua ha i suoi [modi di dire|idioms]modo-di-dire. = Every language has its idioms. ~ i suoi>suoi ; lingua
+I miei nonni parlano in dialetto. = My grandparents speak dialect. ~ I miei>Miei ; dialetto/accento/espressione/spiegazione
+Non capisco il dialetto di qui. = I don't understand the local dialect. ~ il dialetto>la dialetto ; dialetto
+Forse ho frainteso le tue parole. = Maybe I misunderstood your words. ~ ho frainteso>sono frainteso ; frainteso
+È facile fraintendere un messaggio scritto{scritto}. = It's easy to misunderstand a written message. ~ È facile fraintendere>È facile fraintende ; fraintendere/frainteso/riassunto/riassumo
+Emma fa da interprete tra le due famiglie. = Emma acts as an interpreter between the two families. ~ le due famiglie>le due famiglia ; famiglie
+Abbiamo bisogno di un interprete. = We need an interpreter. ~ di un interprete>un interprete di ; interprete/espressione/bandiera/cultura
+La traduzione non è esatta. = The translation isn't exact. ~ non è>non ha ; traduzione
+Ho fatto la traduzione senza dizionario{-|dictionary}. = I did the translation without a dictionary. ~ Ho fatto>Sono fatto ; traduzione
+Cosa significa questo gesto? = What does this gesture mean? ~ questo gesto>questa gesto ; significa
+Per me queste foto significano molto. = These photos mean a lot to me. ~ significano>significa ; significano
+Parli benissimo, hai solo un piccolo accento. = You speak very well, you only have a slight accent. ~ un piccolo>uno piccolo ; accento
+Mi piace il tuo accento irlandese. = I like your Irish accent. ~ il tuo>tuo ; accento
+
+story: la-cena-a-bellinzona | La cena a Bellinzona
+gloss: ciao/ciao = hi, bye
+Mamma di Emma: Emma, che cosa ha detto la signora Teresa? = Emma, what did Mrs Teresa say?
+Emma: Dice che è felice di conoscerti e che devi mangiare di più. = She says she's happy to meet you and that you have to eat more.
+Mamma di Emma: Ancora? Ho già mangiato tre piatti! = More? I've already eaten three platefuls!
+Emma: Mamma, da noi chi ha finito lascia il piatto vuoto. Qui un piatto vuoto significa: "Ne voglio ancora". = Mum, at home if you've finished you leave your plate empty. Here an empty plate means: "I want some more".
+Teresa: Emma, tua madre non parla. Non le piace la mia polenta{-|polenta}? = Emma, your mother isn't saying anything. Doesn't she like my polenta?
+Emma: Le piace moltissimo! In altre parole... ne ha mangiata troppa! = She loves it! In other words... she's eaten too much of it!
+Matteo: Vi posso spiegare io? Nonna, in Irlanda la gente ringrazia sempre, ma non chiede mai. = May I explain? Grandma, in Ireland people always say thank you, but they never ask.
+Teresa: Ah, adesso capisco! E da noi si insiste tre volte. = Ah, now I understand! And here we insist three times.
+Mamma di Emma: Che cosa dice? = What is she saying?
+Emma: Dice che qui si insiste tre volte. Dopo la terza puoi dire di no. = She says that here people insist three times. After the third time you can say no.
+Teresa: Signora, ancora un po' di torta? = Mrs Walsh, a little more cake?
+Mamma di Emma: No, grazie... no, grazie... no, grazie! = No, thank you... no, thank you... no, thank you!
+Teresa: Ha imparato subito! Emma, dille che è già una di noi! = She's learned fast! Emma, tell her she's already one of us!
+? Why does Teresa keep giving Emma's mother food? | She asked for more | *Her plate was empty | It's her birthday
+? What does Matteo explain? | *that the Irish don't ask for what they want | how to cook the dish | that Emma is hungry
+? When can you say no at Teresa's table? | never | after the first time | *after the third time
+
+lesson: secondo-lui-secondo-lei | Secondo lui, secondo lei | talk
+concept: correlativi | secondo lui… secondo lei…; da una parte… dall'altra: giving each side its turn.
++p mettersi-nei-panni | mettersi nei panni di | to put oneself in someone's shoes | panni = clothes: mettiti nei miei panni!
++ entrambi [entrambi/entrambe] = both ; the same as tutti e due; entrambe for women and feminine things
++ interrompere [interrompo/interrompi/interrompe/interrotto] = to interrupt ; stress: een-ter-ROM-peh-reh
++ dibattito (il) = debate ; stress on the second part: dee-BAT-tee-to
++ convivenza (la) = living together ; say kon-vee-VEN-tsa
++ pace (la) = peace ; fare pace = to make up; say PA-cheh ^ a white dove with a twig
++ integrarsi [integro/integri/integra/integrato/integrata] = to settle in, to become part of ; mi sono integrato bene
++ pregiudizio (il) = prejudice ; pre + giudizio: judging before knowing
++ libertà (la) = freedom ; from libero; the same in the plural
++ mediatore [mediatore/mediatrice] (il) = mediator, go-between ; a woman is una mediatrice ^ a person between two others with open hands
++p da-una-parte | da una parte | on one side, on the one hand | Then: dall'altra.
+Secondo lui la finestra va{andare|should be} chiusa, secondo lei aperta. = He thinks the window should be closed, she thinks it should be open. ~ Secondo lui>Secondo lo ; chiusa
+[Mettiti nei miei panni|put yourself in my shoes]mettersi-nei-panni: cosa faresti? = Put yourself in my shoes: what would you do? ~ nei miei>in miei ; faresti
+Cerca di [metterti nei suoi panni|put yourself in her shoes]mettersi-nei-panni. = Try to put yourself in her shoes. ~ Cerca di>Cerca a ; Cerca/Cercare/Cercato/Cerchiamo
+Entrambi hanno ragione. = They're both right. ~ hanno ragione>sono ragione ; Entrambi/Entrambe/Nessuno/Ognuno
+Le sorelle sono entrambe musiciste. = Both sisters are musicians. ~ entrambe>entrambi ; entrambe/entrambi/nessuno/ognuno
+Scusi se La interrompo. = Excuse me for interrupting you. ~ La interrompo>Le interrompo ; interrompo
+Non mi interrompere, per favore! = Don't interrupt me, please! ~ Non mi interrompere>Non mi interrompo ; interrompere/interrotto/interrompo/integrato
+Il dibattito è durato due ore. = The debate lasted two hours. ~ è durato>è durata ; dibattito
+Nel dibattito ognuno ha cinque minuti. = In the debate everyone has five minutes. ~ ognuno ha>ognuno hanno ; dibattito
+La convivenza richiede pazienza{-|patience}. = Living together takes patience. ~ richiede>richiedono ; convivenza
+La convivenza tra culture diverse è possibile. = Different cultures can live together. ~ culture diverse>culture diversi ; convivenza
+Vogliamo solo vivere in pace. = We just want to live in peace. ~ Vogliamo solo vivere>Vogliamo solo viviamo ; pace/dibattito/tollerante/entrambi
+La pace comincia in famiglia. = Peace begins in the family. ~ La pace>Il pace ; pace
+Si è integrata molto bene nella nuova scuola. = She has settled in very well at her new school. ~ Si è integrata>Si ha integrata ; integrata
+Per integrarsi bisogna parlare con la gente. = To become part of a place you have to talk to people. ~ bisogna parlare>bisogna parla ; parlare
+I pregiudizi nascono dalla paura. = Prejudice comes from fear. ~ nascono>nasce ; pregiudizi
+Era solo un pregiudizio: è simpaticissima{simpatico}! = It was just a prejudice: she's really nice! ~ un pregiudizio>una pregiudizio ; pregiudizio
+La libertà di ognuno ha un limite. = Everyone's freedom has a limit. ~ La libertà>Il libertà ; libertà
+In bicicletta sento una grande libertà. = I feel a great freedom when I'm on my bike. ~ una grande>un grande ; libertà
+Elena lavora come mediatrice in una scuola. = Elena works as a mediator in a school. ~ in una scuola>in un scuola ; mediatrice/mediatore/mediatori/interpreti
+Ci serve un mediatore calmo. = We need a calm mediator. ~ un mediatore>una mediatore ; mediatore
+[Da una parte|on the one hand]da-una-parte capisco te, dall'altra capisco lei. = On the one hand I understand you, on the other I understand her. ~ capisco te>capisco ti ; te/tu/ti/tuo
+Da una parte c'è il fiume, dall'altra il castello. = On one side there's the river, on the other the castle. ~ il fiume>lo fiume ; fiume
+
+lesson: arrivederci-italia | Non è un addio | feelings
+concept: congiuntivo | spero che torniate presto, mi auguro che sia solo l'inizio: wishes for the road.
++ bilancio (il) = balance, stocktaking ; fare un bilancio = to take stock
++ tappa (la) = stage, stop ; hold the double p ^ a map with pins joined by a line
++p tenersi-in-contatto | tenersi in contatto | to keep in touch | Teniamoci in contatto! = Let's keep in touch!
++p punto-di-partenza | punto di partenza | starting point | partenza = departure.
++ sentimento (il) = feeling
++ matrimonio (il) = wedding, marriage ; say ma-tree-MO-nyo ^ two wedding rings
++ lacrima (la) = tear ; stress on the first part: LA-kree-ma ^ a tear on a cheek
++ destino (il) = destiny, fate
++ nostalgico [nostalgico/nostalgica] = nostalgic, homesick ; from nostalgia; stress: nos-TAL-jee-ko
++ semplicemente = simply
+Spero che torniate presto! = I hope you'll come back soon! ~ torniate>tornate ; torniate/tornate/tornare/tornati
+Mi auguro che questo sia solo l'inizio. = I hope this is only the beginning. ~ sia solo>è solo ; sia/siano/essere/stato
+A dicembre faccio sempre un bilancio. = Every December I take stock. ~ un bilancio>una bilancio ; bilancio
+Il bilancio di questi mesi è positivo{-|positive}. = Looking back, these months have been good. ~ questi mesi>questo mesi ; mesi
+La prossima tappa è Lugano. = The next stop is Lugano. ~ La prossima>Il prossima ; tappa
+Ogni tappa del viaggio mi ha insegnato qualcosa. = Every stage of the journey taught me something. ~ mi ha insegnato>mi è insegnato ; tappa
+[Teniamoci in contatto|let's keep in touch]tenersi-in-contatto, ti chiamerò presto! = Let's keep in touch, I'll call you soon! ~ in contatto>in contatti ; chiamerò
+[Ci siamo tenuti in contatto|we kept in touch]tenersi-in-contatto per molti anni. = We kept in touch for many years. ~ per molti anni>per molto anni ; anni
+Questa città è stata il mio punto di partenza. = This city was my starting point. ~ il mio>mio ; mio/mia/miei/me
+Torniamo al punto di partenza! = We're back where we started! ~ Torniamo al>Torniamo il ; Torniamo/Tornare/Tornati/Tornate
+Ti auguro{augurare} tutta la felicità{-|happiness} del mondo. = I wish you all the happiness in the world. ~ Ti auguro>Te auguro ; auguro/mostra/capisco/fido
+Non so spiegare questo sentimento. = I can't explain this feeling. ~ questo sentimento>questa sentimento ; sentimento
+Scriveva i suoi sentimenti in un quaderno. = She wrote down her feelings in a notebook. ~ i suoi>suoi ; sentimenti
+Il matrimonio di Marco e Giulia sarà a maggio. = Marco and Giulia's wedding will be in May. ~ sarà a maggio>saranno a maggio ; matrimonio
+Al matrimonio hanno ballato tutti. = Everyone danced at the wedding. ~ hanno ballato>sono ballati ; matrimonio
+Una lacrima di gioia non fa male. = A tear of joy does no harm. ~ Una lacrima>Un lacrima ; lacrima
+Asciuga{asciugare|dry} le lacrime, ci rivediamo{-|we'll see each other again} presto! = Dry your tears, we'll see each other again soon! ~ le lacrime>i lacrime ; lacrime
+Non credo al destino, ma al caso{-|chance}. = I don't believe in destiny but in chance. ~ al destino>a il destino ; destino
+Il destino ci ha fatti incontrare. = Fate brought us together. ~ ci ha fatti>ci è fatti ; destino
+Quando piove divento nostalgica. = When it rains I get nostalgic. ~ divento>diventa io ; nostalgica
+È una canzone un po' nostalgica. = It's a slightly nostalgic song. ~ una canzone>un canzone ; canzone
+Voglio semplicemente dirvi{dire|tell you} grazie. = I simply want to say thank you. ~ semplicemente dirvi>semplicemente dico ; semplicemente/nessuno/eppure/tollerante
+È semplicemente bellissimo. = It's simply beautiful. ~ È semplicemente>Ha semplicemente ; bellissimo
+
+task: aiuta-a-capirsi | Your friend from home and an Italian family are having dinner together and there is a misunderstanding about a custom. Explain to the Italians what your friend meant, compare how things are done in the two countries, suggest a solution, and thank everyone and say goodbye warmly.
+- explain what your friend meant: vuole dire | voleva dire | dice che | in altre parole | cioè | significa | ha detto che | malinteso | ha frainteso | non voleva offendere
+- say how things are done in your country: da noi | nel mio paese | nel nostro paese | in Irlanda | in Svizzera | di solito | si usa | si mangia | usanza | si saluta
+- say how it is in Italy, or what is different: in Italia | da voi | qui invece | invece | mentre | diverso | diversa | in confronto | uguale | da una parte
+- suggest a solution: si potrebbe | possiamo | perché non | facciamo | compromesso | la prossima volta | è meglio | potremmo | mettersi nei panni | basta
+- thank and say goodbye: grazie | vi ringrazio | ospitalità | teniamoci in contatto | spero che | arrivederci | a presto | ci vediamo | tornate | non è un addio
+model: Scusate, è solo un malinteso. Il mio amico voleva dire che la cena era ottima{-|excellent}. Da noi si lascia il piatto vuoto quando si è finito di mangiare. In Italia invece significa che uno vuole ancora mangiare! La prossima volta possiamo chiedere prima. Vi ringrazio per la vostra ospitalità. Spero che veniate presto da noi!

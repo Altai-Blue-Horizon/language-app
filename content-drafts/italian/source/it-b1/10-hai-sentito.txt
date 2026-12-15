@@ -1,0 +1,173 @@
+unit: hai-sentito | Hai sentito? | roma | studiare-perche | senti | Report news and what other people said, and say how sure it is
+
+lesson: ha-detto-che | Ha detto che... | talk
+concept: discorso-indiretto | "Sono stanco": dice che è stanco; ha detto che era stanco; ha detto che aveva dormito male.
++ affermare [affermo/affermi/afferma/affermato] = to state, to claim
++ negare [nego/neghi/nega/negato] = to deny ; stress on the first part: NEH-go
++ ammettere [ammetto/ammetti/ammette/ammesso] = to admit
++ testimone (il) = witness ; il or la testimone; stress: tes-tee-MO-neh ^ a person pointing at something, a policeman taking notes
++ fonte (la) = source ; say FON-teh
++ verità (la) = truth ; say veh-ree-TA
++ versione (la) = version ; say ver-SYOH-neh
++ dichiarazione (la) = statement ; say dee-kya-ra-TSYOH-neh
++ esprimere [esprimo/esprimi/esprime/espresso] = to express ; stress: es-PREE-meh-reh
++ ministro [ministro/ministra] (il) = minister (in the government)
+Giulia dice che è stanca. = Giulia says she's tired. ~ dice che è>dice di è ; dice
+Marco ha detto che non aveva fame. = Marco said he wasn't hungry. ~ ha detto>è detto | non aveva fame>non era fame ; detto
+Ha detto che il treno era già partito. = She said the train had already left. ~ era già partito>aveva già partito ; partito
+Il comune afferma che i lavori finiranno presto. = The council states that the work will finish soon. ~ finiranno>finirà ; afferma
+Ha affermato di non sapere niente. = He claimed he didn't know anything. ~ di non sapere>di non sa ; affermato
+Il ragazzo nega tutto. = The boy denies everything. ~ nega>neghi ; nega
+Non posso negare che ha ragione. = I can't deny that she's right. ~ Non posso negare>Non posso nego ; negare/nega/negato/affermato
+Devo ammettere che avevo torto. = I have to admit I was wrong. ~ avevo torto>ero torto ; ammettere/ammesso/ammetto/negato
+Alla fine ha ammesso l'errore. = In the end he admitted the mistake. ~ ha ammesso>ha ammettuto ; ammesso
+Un testimone ha visto tutto. = A witness saw everything. ~ Un testimone>Una testimoni ; testimone/testimoni/verità/fonte
+I testimoni raccontano due storie diverse. = The witnesses tell two different stories. ~ raccontano>racconta ; raccontano
+Da quale fonte viene questa notizia? = What source does this news come from? ~ quale fonte>quali fonte ; fonte/fonti/testimone/errore
+Le fonti non sono affidabili. = The sources aren't reliable. ~ Le fonti>I fonti ; fonti
+Dimmi la verità, per favore! = Tell me the truth, please! ~ la verità>il verità ; verità
+La verità viene sempre fuori. = The truth always comes out. ~ viene sempre>vengono sempre ; viene
+Ognuno ha la sua versione dei fatti{-|facts}. = Everyone has their own version of the facts. ~ la sua>sua ; versione
+Nella nuova versione il finale è diverso. = In the new version the ending is different. ~ Nella nuova>Nel nuova ; versione
+Il ministro non ha fatto dichiarazioni. = The minister made no statement. ~ non ha fatto>non è fatto ; dichiarazioni/dichiarazione/ministro/fonte
+La sua dichiarazione ha sorpreso tutti. = Her statement surprised everyone. ~ ha sorpreso>è sorpreso ; dichiarazione
+Non riesco a esprimere quello che sento. = I can't express what I feel. ~ a esprimere>di esprimere ; esprimere/esprime/espresso/ammesso
+Ha espresso la sua opinione con calma{-|calmly}. = He expressed his opinion calmly. ~ Ha espresso>Ha esprimuto ; espresso
+La ministra ha visitato la nostra scuola. = The minister visited our school. ~ La ministra>Il ministra ; visitato
+Il ministro ha detto che il ponte era sicuro. = The minister said the bridge was safe. ~ era sicuro>aveva sicuro ; ministro
+
+lesson: una-notizia-vera | Una notizia vera? | things
+concept: passivo | la notizia è stata pubblicata da un giornale: who published it stands after da.
++ fatto (il) = fact ; un fatto di cronaca = a news item
++ accadere [accade/accadono/accaduto] = to happen ; the same as succedere; è accaduto; stress: ak-ka-DEH-reh
++ prova (la) = proof, evidence; test ; say PRO-va
++ diffondere [diffondo/diffondi/diffonde/diffuso] = to spread ; diffondere una notizia
++ sospetto [sospetto/sospetta] = suspicious ; say sos-PET-to
++ ingannare [inganno/inganni/inganna/ingannato] = to deceive ; hold the double n
++ spettatore [spettatore/spettatrice] (lo) = viewer, spectator ; gli spettatori ^ people in a row watching a show
++ attirare [attiro/attiri/attira/attirato] = to attract ; attirare l'attenzione
++ attenzione (l'f) = attention ; Attenzione! = Watch out!
++ lettore [lettore/lettrice] (il) = reader ; from leggere ^ a person reading a newspaper on a bench
++ dettaglio (il) = detail ; say det-TA-lyo
+La notizia è stata pubblicata ieri mattina. = The news was published yesterday morning. ~ è stata pubblicata>è stato pubblicata ; pubblicata
+Il video è stato visto da un milione{mille|million} di persone. = The video has been seen by a million people. ~ è stato visto>ha stato visto ; visto/vista/vedere/visti
+Questo è un fatto, non un'opinione. = This is a fact, not an opinion. ~ un'opinione>un opinione ; fatto/opinioni/verità/fonte
+Cerchiamo di guardare i fatti. = Let's try to look at the facts. ~ i fatti>gli fatti ; fatti/fatto/fatta/fare
+È accaduto tutto in un minuto. = It all happened in a minute. ~ È accaduto>Ha accaduto ; accaduto
+Cose così accadono solo nei film. = Things like that only happen in films. ~ accadono>accade ; accadono
+Non ci sono prove, solo voci{voce|rumours}. = There's no proof, only rumours. ~ Non ci sono>Non c'è ; prove/prova/fatto/dettaglio
+Questa foto è una prova importante. = This photo is important evidence. ~ Questa foto>Questo foto ; prova
+Hanno diffuso la notizia troppo presto. = They spread the news too early. ~ Hanno diffuso>Sono diffuso ; diffuso
+Non diffondere notizie false! = Don't spread false news! ~ false>falsi ; diffondere/diffonde/diffuso/diffondono
+Questo messaggio è sospetto, non aprirlo! = This message is suspicious, don't open it! ~ non aprirlo>non aprilo ; sospetto
+Un sito senza fonti mi sembra sospetto. = A site without sources looks suspicious to me. ~ mi sembra>mi sembro ; sospetto/sospetta/facili/chiare
+La pubblicità a volte inganna. = Advertising is sometimes deceptive. ~ inganna>ingannano ; inganna
+Il titolo ha ingannato molti lettori. = The headline deceived many readers. ~ molti lettori>molto lettori ; ingannato
+I lettori hanno scritto al giornale. = The readers wrote to the paper. ~ hanno scritto>sono scritto ; lettori
+Sono una lettrice curiosa. = I'm a curious reader. ~ curiosa>curioso ; curiosa
+Gli spettatori ridevano tutti insieme. = The audience were all laughing together. ~ Gli spettatori>I spettatori ; ridevano
+Lo spettacolo ha avuto mille spettatori. = The show had a thousand spectators. ~ Lo spettacolo>Il spettacolo ; spettatori/spettatore/fonte/sorpresa
+I titoli strani attirano la gente. = Strange headlines attract people. ~ attirano>attira ; attirano
+Ha attirato l'attenzione di tutti. = She attracted everyone's attention. ~ Ha attirato>È attirato ; l'attenzione/l'uscita/l'aereo/l'ufficio
+Attenzione, il pavimento{-|floor} è bagnato! = Watch out, the floor is wet! ~ è bagnato>ha bagnato ; bagnato
+Raccontami tutti i dettagli! = Tell me all the details! ~ tutti i dettagli>tutti dettagli ; dettagli
+Un dettaglio non mi convince. = One detail doesn't convince me. ~ non mi convince>non mi convinco ; dettaglio
+
+story: il-gatto-di-roma | Una tigre a Roma
+gloss: tigre = tiger
+gloss: colosseo = the Colosseum
+Giulia: Avete sentito? Hanno visto una tigre vicino al Colosseo! = Have you heard? They've seen a tiger near the Colosseum!
+Emma: Una tigre? A Roma? Chi l'ha detto? = A tiger? In Rome? Who said so?
+Giulia: Il mio vicino. Dice che lo ha letto in rete. = My neighbour. He says he read it online.
+Emma: E la fonte qual è? = And what's the source?
+Giulia: Una signora che ha sentito un testimone. C'è anche una foto! = A lady who heard a witness. There's a photo too!
+Paolo: Ho sentito anch'io! Al bar dicevano che erano due. = I've heard about it too! At the café they were saying there were two.
+Emma: Prima una, poi due... Fammi vedere la foto. = First one, then two... Show me the photo.
+Giulia: Ecco. È un po' scura{-|dark}, ma si vedono gli occhi. = Here. It's a bit dark, but you can see the eyes.
+Emma: Aspetta. Guarda questo dettaglio, dietro la tigre. = Wait. Look at this detail, behind the tiger.
+Giulia: Cosa? È un bicchiere... = What? It's a glass...
+Emma: Un bicchiere alto come una tigre? = A glass as tall as a tiger?
+Paolo: Ma allora la tigre è piccolissima! = But then the tiger is tiny!
+Emma: È un gatto arancione sul tavolo di un bar. Ecco la verità! = It's an orange cat on a café table. There's the truth!
+Giulia: Che peccato. Era una notizia bellissima! = What a pity. It was a wonderful story!
+? Where did the news come from? | the television | *someone who read it online | the police
+? What gives the truth away? | the colour of the animal | *a glass in the photo | the neighbour's voice
+? What was really in the photo? | *a cat | two tigers | a statue
+
+lesson: ultime-notizie | Ultime notizie | places
+concept: passivo | è stato aperto, sono stati chiusi: in the news the passive puts what happened first.
++ sciopero (lo) = strike ; stress on the first part: SHO-peh-ro ^ people with banners in front of a factory
++ manifestazione (la) = demonstration; event ; say ma-nee-fes-ta-TSYOH-neh
++ inaugurare [inauguro/inauguri/inaugura/inaugurato] = to open officially ; stress: ee-now-GOO-ro ^ hands cutting a ribbon
++ sindaco [sindaco/sindaca] (il) = mayor ; stress on the first part: SEEN-da-ko ^ a person with a green, white and red sash
++ cittadino [cittadino/cittadina] (il) = citizen
++ governo (il) = government
++ chiusura (la) = closing, closure ; from chiuso; say kyoo-ZOO-ra
++ ospitare [ospito/ospiti/ospita/ospitato] = to host, to put up ; stress: OS-pee-to
++ società (la) = society; company ; say so-cheh-TA
++ votare [voto/voti/vota/votato] = to vote ^ a hand putting a paper in a box
++ causa (la) = cause ; a causa di = because of; say KOW-za
+Domani c'è uno sciopero dei treni. = There's a train strike tomorrow. ~ uno sciopero>un sciopero ; sciopero
+Lo sciopero è finito dopo due giorni. = The strike ended after two days. ~ è finito>è finita ; finito
+La manifestazione è passata per il centro. = The demonstration went through the centre. ~ è passata>è passato ; manifestazione
+Hanno partecipato alla manifestazione in molti. = Many people took part in the demonstration. ~ alla manifestazione>la manifestazione ; manifestazione
+Ieri è stato inaugurato il nuovo ponte. = The new bridge was opened yesterday. ~ è stato inaugurato>è stata inaugurato ; inaugurato
+La sindaca inaugura la biblioteca sabato. = The mayor is opening the library on Saturday. ~ La sindaca>Il sindaca ; inaugura
+Il sindaco ha parlato con i cittadini. = The mayor spoke with the citizens. ~ ha parlato>è parlato ; sindaco
+Ogni cittadino può fare una domanda. = Every citizen can ask a question. ~ Ogni cittadino>Ogni cittadini ; cittadino
+Il governo ha cambiato la legge{-|law}. = The government has changed the law. ~ ha cambiato>è cambiato ; governo
+Il governo aiuta le famiglie con tre figli. = The government helps families with three children. ~ aiuta>aiutano ; aiuta
+La chiusura del ponte crea{-|creates} molto traffico. = The closure of the bridge is creating a lot of traffic. ~ molto traffico>molta traffico ; chiusura
+L'orario di chiusura è alle otto. = Closing time is at eight. ~ alle otto>all'otto ; chiusura/governo/cittadini/sindaco
+Torino ospita un concerto per la pace{-|peace}. = Torino is hosting a concert for peace. ~ ospita>ospiti ; ospita
+Abbiamo ospitato due studenti stranieri. = We put up two foreign students. ~ stranieri>straniero ; ospitato
+La società cambia più velocemente{-|quickly} delle leggi{-|laws}. = Society changes faster than laws. ~ La società>Il società ; società
+Lavora per una società di informatica. = He works for an IT company. ~ una società>un società ; società
+Domenica si vota per il nuovo sindaco. = On Sunday people vote for the new mayor. ~ il nuovo>lo nuovo ; vota
+Ho votato per la prima volta. = I voted for the first time. ~ Ho votato>Sono votato ; votato
+Il volo è in ritardo a causa della nebbia. = The flight is late because of the fog. ~ a causa della>a causa la ; nebbia
+Qual è la causa dell'incendio{-|fire}? = What's the cause of the fire? ~ Qual è>Quale sono ; causa
+Tutte le strade del centro sono state chiuse. = All the roads in the centre have been closed. ~ sono state chiuse>sono stati chiuse ; chiuse
+
+lesson: il-mio-commento | Il mio commento | talk
+concept: correlativi | da un lato… dall'altro lato; innanzitutto, inoltre, infine: words that hold a text together.
++ innanzitutto = first of all ; say een-nan-tsee-TOOT-to
++ inoltre = moreover, besides ; stress: ee-NOL-treh
++p in-conclusione | in conclusione | in conclusion | For the last sentence.
++p da-un-lato | da un lato | on the one hand | Then: dall'altro lato, or just dall'altro.
++ lato (il) = side
++ convincente [convincente/convincenti] = convincing ; say kon-veen-CHEN-teh
++ critica (la) = criticism ; stress on the first part: KREE-tee-ka
++p a-mio-parere | a mio parere | in my opinion | More formal than secondo me.
++ accordo (l'm) = agreement ; say ak-KOR-do ^ two hands shaking
++ modo (il) = way ; in che modo? = in what way?; plural i modi
++ approvare [approvo/approvi/approva/approvato] = to approve (of)
+Innanzitutto vorrei ringraziare l'autore{-|author} dell'articolo. = First of all I'd like to thank the author of the article. ~ vorrei ringraziare>vorrei ringrazio ; ringraziare
+Innanzitutto, quanti anni hanno questi ragazzi? = First of all, how old are these kids? ~ hanno>sono ; Innanzitutto/Inoltre/Infatti/Nessuno
+Il parco{-|park} è lontano; inoltre è chiuso la sera. = The park is far away; besides, it's closed in the evening. ~ è chiuso>ha chiuso ; chiuso
+Il viaggio è lungo. Inoltre, i biglietti costano troppo. = The journey is long. Moreover, the tickets cost too much. ~ costano>costa ; Inoltre/Siccome/Mentre/Nessuno
+In conclusione, questa è la soluzione migliore. = In conclusion, this is the best solution. ~ questa è>questo è ; soluzione
+In conclusione, dobbiamo parlare con i cittadini. = In conclusion, we have to talk to the citizens. ~ con i cittadini>con gli cittadini ; parlare
+Da un lato è comodo, dall'altro costa molto. = On the one hand it's convenient, on the other it costs a lot. ~ costa molto>costa molti ; comodo
+Da un lato capisco i giovani, dall'altro i genitori. = On the one hand I understand the young people, on the other the parents. ~ i giovani>gli giovani ; genitori
+Abito dall'altro lato della strada. = I live on the other side of the street. ~ dall'altro>dal altro ; lato/verità/fonte/prova
+Ogni problema ha due lati. = Every problem has two sides. ~ Ogni problema>Ogni problemi ; lati
+L'articolo è chiaro e convincente. = The article is clear and convincing. ~ convincente>convincenti ; convincente
+Le sue risposte non sono convincenti. = His answers aren't convincing. ~ Le sue>Sue ; convincenti
+Accetto le critiche, se sono utili. = I accept criticism if it's useful. ~ le critiche>i critiche ; critiche
+Ha ricevuto una critica molto dura{-|harsh}. = She received very harsh criticism. ~ Ha ricevuto>È ricevuta ; critica
+A mio parere il sindaco sbaglia. = In my opinion the mayor is wrong. ~ il sindaco>lo sindaco ; sbaglia
+A mio parere, la scuola deve restare aperta. = In my opinion, the school must stay open. ~ deve restare>deve resta ; restare
+Alla fine hanno trovato un accordo. = In the end they reached an agreement. ~ hanno trovato>sono trovato ; accordo/l'accordo/critica/dichiarazione
+L'accordo è stato firmato ieri. = The agreement was signed yesterday. ~ è stato firmato>ha stato firmato ; firmato
+C'è un modo semplice per aiutare. = There's a simple way to help. ~ un modo>una modo ; modo
+Non approvo il modo in cui parla. = I don't approve of the way he talks. ~ in cui>in che ; approvo
+Il progetto è stato approvato da tutti. = The project was approved by everyone. ~ è stato approvato>è stata approvato ; approvato
+
+task: racconta-una-notizia | Tell a friend about a piece of news: where you read or heard it, what happened, what somebody said about it, how sure it is, and what you think.
+- say where you found it: ho letto | ho sentito | ho visto | telegiornale | giornale | in rete | online | un'amica | articolo | radio | mi ha detto | un amico
+- say what happened: è successo | è accaduto | è stato | è stata | sono stati | hanno aperto | hanno chiuso | hanno trovato | ha vinto | c'è stato | c'è stata | hanno fatto
+- report what someone said: ha detto che | dice che | dicono che | hanno detto che | ha affermato | afferma | secondo il sindaco | ha spiegato | ha dichiarato | raccontano | ha raccontato | racconta
+- say how sure it is: fonte | sicuro | sicura | vero | vera | prove | non so se | affidabile | pare che | sembra che | credo che | dubito
+- say what you think: secondo me | a mio parere | penso | credo | mi sembra | bella notizia | giusto | sono contento | sono contenta | mi dispiace | peccato
+model: Ho letto sul giornale che ieri è stato inaugurato un nuovo ponte. Il sindaco ha detto che è il più sicuro d'Italia. La fonte è affidabile, quindi penso che sia vero. Secondo me è una bella notizia, anche se è costato molto.

@@ -1,0 +1,173 @@
+unit: la-mia-storia | La mia storia | perugia | fuori-citta | vita | Tell the story of your life in order: what had happened before, what changed and how you felt
+
+lesson: era-gia-partito | Era già partito | people
+concept: trapassato | Quando sono arrivato, Luca era già partito: the past before the past. avevo or ero + participle.
++ infanzia (l'f) = childhood ; say in-FAN-tsya ^ a child on a swing in an old photo
++ adolescenza (l'f) = teenage years ; say a-do-leh-SHEN-tsa
++ nascere [nasco/nasci/nasce/nato/nata] = to be born ; stress on the first part: NA-sheh-reh; sono nato, sono nata
++p paese-natale | paese natale | home village | The village you were born in. Also città natale, for a city.
++ gioventù (la) = youth, young days ; stress on the last letter: jo-ven-TOO
++ allontanarsi [allontano/allontani/allontana/allontanato/allontanata] = to move away ; the opposite of avvicinarsi
++ ritrovarsi [ritrovo/ritrovi/ritrova/ritrovato/ritrovata] = to meet again ; mostly plural: ci ritroviamo stasera
++p a-quei-tempi | a quei tempi | in those days | Literally at those times.
++p qualche-anno-prima | qualche anno prima | a few years earlier | After qualche the noun stays singular: qualche anno.
++ generazione (la) = generation ; say jeh-neh-ra-TSYOH-neh ^ a grandmother, a mother and a daughter side by side
++ nessuno = nobody ; before the verb no non: nessuno parla; after it, with non: non c'è nessuno
+Quando sono arrivato, il treno era già partito. = When I arrived, the train had already left. ~ era già partito>aveva già partito ; arrivato
+Non avevo mai visto il mare prima di quel giorno. = I had never seen the sea before that day. ~ avevo mai visto>ero mai visto ; visto
+Ho passato la mia infanzia in campagna. = I spent my childhood in the countryside. ~ la mia infanzia>il mio infanzia ; infanzia/telefono/cortile/maestro
+La nonna parla spesso della sua infanzia. = Grandma often talks about her childhood. ~ della sua>di sua ; parla
+Durante l'adolescenza ascoltavo musica tutto il giorno. = As a teenager I listened to music all day long. ~ ascoltavo musica>ascoltavo alla musica ; l'adolescenza/l'uovo/l'aereo/l'ufficio
+L'adolescenza non è un'età facile. = Being a teenager isn't easy. ~ un'età>un età | facile>facili ; l'adolescenza/l'uovo/l'aereo/l'ufficio
+Mia madre è nata a Perugia. = My mother was born in Perugia. ~ è nata>ha nata | Mia madre>La mia madre ; nata
+Ogni anno nascono molti cuccioli{-|puppies} nella fattoria. = Lots of puppies are born on the farm every year. ~ nascono>nasce ; nascono
+Mio nonno è tornato nel suo paese natale. = My grandfather went back to the village he was born in. ~ è tornato>ha tornato | nel suo>in suo ; tornato
+Il mio paese natale ha solo cento abitanti. = My home village has only a hundred inhabitants. ~ ha>è ; abitanti/generazione/persona/ragazzo
+In gioventù mio padre suonava la batteria{batteria|drums}. = When he was young, my father played the drums. ~ suonava>giocava | mio padre>il mio padre ; gioventù/giovane/giovani/nascono
+Gli amici della gioventù non si{|one} dimenticano{dimenticare|forgets}. = You don't forget the friends of your youth. ~ Gli amici>I amici | si dimenticano>si dimentica ; gioventù/cortile/telefono/lavoro
+Dopo il liceo ci siamo allontanati. = After secondary school we grew apart. ~ ci siamo allontanati>ci abbiamo allontanati ; allontanati
+Non ti allontanare troppo, la cena è pronta! = Don't go too far away, dinner's ready! ~ Non ti allontanare>No ti allontanare | pronta>pronto ; allontanare/allontanati/cresciuta/partito
+Dopo venti anni ci siamo ritrovati a Roma. = After twenty years we met again in Rome. ~ ci siamo ritrovati>ci abbiamo ritrovato ; ritrovati
+Ci ritroviamo ogni estate nella stessa casa. = We get together every summer in the same house. ~ nella stessa>in la stessa ; ritroviamo
+A quei tempi nessuno aveva il cellulare. = In those days nobody had a mobile phone. ~ nessuno aveva>nessuno avevano | A quei tempi>A quelli tempi ; nessuno/niente/alcuni/ogni
+A quei tempi il paese{paese|village} era molto più vivace. = In those days the village was much livelier. ~ era>erano | molto più>molto di più ; vivace
+Nella mia famiglia nessuno sapeva nuotare. = In my family nobody could swim. ~ sapeva>poteva sapere | Nella mia>Nella ; nessuno/niente/alcuni/ogni
+Qualche anno prima mi ero trasferita a Dublino. = A few years earlier I had moved to Dublin. ~ mi ero trasferita>mi avevo trasferita | Qualche anno>Qualche anni ; trasferita
+Avevano comprato la casa qualche anno prima. = They had bought the house a few years earlier. ~ Avevano comprato>Erano comprato | qualche anno>qualche anni ; comprato
+La mia generazione è cresciuta{crescere|grown up} senza internet. = My generation grew up without the internet. ~ è cresciuta>è cresciuto ; generazione
+Ogni generazione ha le sue canzoni. = Every generation has its songs. ~ Ogni generazione>Ogni generazioni | le sue>sue ; canzoni
+
+lesson: una-svolta | Una svolta | feelings
+concept: prima-dopo | prima di partire = before leaving; dopo che ho finito = after I finished; appena = as soon as.
++ svolta (la) = turning point ; also a turn in the road ^ a path that bends sharply
++ scelta (la) = choice ; from scegliere; say SHEL-ta ^ a fork with two paths
++ rischio (il) = risk ; say REES-kyo
++ rischiare [rischio/rischi/rischia/rischiato] = to risk ; say ree-SKYA-reh; chi non rischia... as Italians say
++p sentirsi-perso | sentirsi perso | to feel lost | A woman says mi sento persa.
++ pentirsi [pento/penti/pente/pentito/pentita] = to regret, to be sorry ; with di: mi pento di...
++ viaggiare [viaggio/viaggi/viaggia/viaggiato] = to travel ; say vyaj-JA-reh ^ a person with a rucksack and a map
++p da-allora | da allora | since then | Literally from then.
++p nel-frattempo | nel frattempo | in the meantime | While something else goes on.
++ lasciare [lascio/lasci/lascia/lasciato] = to leave, to give up ; lasciare il lavoro = to leave one's job
+Prima di partire ho salutato{salutare|greeted} tutti. = Before leaving I said goodbye to everyone. ~ Prima di partire>Prima di partito | Prima di>Prima ; partire/partito/salutato/nata
+Dopo che ho finito l'università, ho viaggiato per un anno. = After I finished university, I travelled for a year. ~ Dopo che ho finito>Dopo di ho finito ; finito
+Appena ho letto la lettera, ho chiamato mia madre. = As soon as I read the letter, I called my mother. ~ ho letto>ho leggiuto | mia madre>la mia madre ; letto
+Quel viaggio è stato una svolta nella mia vita. = That trip was a turning point in my life. ~ è stato>ha stato ; svolta
+Quando è arrivata la svolta? = When did the turning point come? ~ è arrivata>ha arrivata ; arrivata
+È stata una scelta difficile, ma giusta. = It was a difficult choice, but the right one. ~ È stata>Ha stata | giusta>giusto ; scelta
+Non avevo altra scelta. = I had no other choice. ~ Non>No | altra>altro ; scelta
+Ogni scelta ha i suoi rischi. = Every choice has its risks. ~ i suoi>suoi | Ogni scelta>Ogni scelte ; rischi
+Cambiare città è un rischio, ma ne vale la pena. = Moving to another city is a risk, but it's worth it. ~ un rischio>una rischio | Cambiare>Cambio ; rischio
+Non voglio rischiare di perdere{perdere|to miss} il treno. = I don't want to risk missing the train. ~ voglio rischiare>voglio rischio | di perdere>a perdere ; rischiare/rischio/rischi/scelta
+Ho rischiato molto, ma è andata bene. = I took a big risk, but it went well. ~ Ho rischiato>Sono rischiato ; rischiato
+I primi mesi in città [mi sentivo persa|I felt lost]sentirsi-perso. = For the first few months in the city I felt lost. ~ mi sentivo>sentivo | I primi mesi>I primo mesi ; mesi
+[Ti senti perso|do you feel lost]sentirsi-perso in questa città? = Do you feel lost in this city? ~ Ti senti>Tu senti ; città/quartiere/paese/mondo
+Mi sono pentito di quella scelta. = I regretted that choice. ~ Mi sono pentito>Mi ho pentito | di quella>a quella ; pentito
+Non ti pentirai di questo viaggio. = You won't regret this trip. ~ di questo>a questo | Non>No ; pentirai/pentito/partire/pentiti
+Mi piace viaggiare [da sola|on my own]da-solo. = I like travelling on my own. ~ Mi piace viaggiare>Mi piace viaggio ; viaggiare/viaggiato/rischiato/lasciato
+A volte mi manca la vita in campagna. = Sometimes I miss life in the country. ~ in campagna>in la campagna ; vita
+Ho lasciato il lavoro per studiare. = I left my job to study. ~ per studiare>per studio ; lasciato
+Da allora non ci siamo più visti. = We haven't seen each other since then. ~ non ci siamo>non ci abbiamo | più visti>più visto ; visti
+Da allora la mia vita è cambiata. = Since then my life has changed. ~ è cambiata>è cambiato ; cambiata
+Nel frattempo mio fratello si era sposato. = In the meantime my brother had got married. ~ si era sposato>si aveva sposato | mio fratello>il mio fratello ; sposato
+Tu apparecchia{apparecchiare|lay} la tavola{tavolo}, nel frattempo io cucino. = You set the table, in the meantime I'll cook. ~ io cucino>io cucina ; cucino
+
+story: la-cena-di-classe | La cena di classe
+gloss: insegnare/insegnato = to teach
+Emma: Ahmed! Non ci vedevamo da quattro mesi! = Ahmed! We hadn't seen each other for four months!
+Ahmed: E con la professoressa non ci vedevamo da due anni. = And with the teacher it was two years.
+Professoressa: Ragazzi, come siete cresciuti! Cosa avete fatto in questo tempo? = Children, how you've grown! What have you done in all this time?
+Emma: Io ho lasciato Dublino e adesso lavoro in un museo a Trieste. = I left Dublin and now I work in a museum in Trieste.
+Professoressa: Che svolta! Ti sei mai pentita? = What a turning point! Have you ever regretted it?
+Emma: Mai. Il primo giorno però mi sentivo persa: ero arrivata due ore prima! = Never. But on the first day I felt lost: I had arrived two hours early!
+Professoressa: E tu, Ahmed? Studi ancora economia? = And you, Ahmed? Are you still studying economics?
+Ahmed: No. Dopo che ho dato l'ultimo esame, ho aperto un piccolo ristorante. = No. After I took my last exam, I opened a small restaurant.
+Emma: Lui, che a Perugia bruciava anche l'acqua! = Him, who used to burn even water in Perugia!
+Ahmed: È vero. Prima di venire in Italia non avevo mai cucinato. = It's true. Before coming to Italy I had never cooked.
+Professoressa: E chi ti ha insegnato a cucinare? = And who taught you to cook?
+Ahmed: La nonna di Luca, al telefono. Tutte le domeniche, per un anno! = Luca's grandma, on the phone. Every Sunday, for a year!
+Emma: Allora stasera mangiamo bene. Dove andiamo? = So we'll eat well tonight. Where are we going?
+Ahmed: Da me! Ma appena entrate, non guardate in cucina... = To my place! But when you come in, don't look in the kitchen...
+? Why did Emma feel lost on her first day? | She had gone to the wrong museum | *She had got there two hours early | She couldn't speak Italian
+? What had Ahmed never done before he came to Italy? | *cooked | studied | taken a train
+? Who taught Ahmed? | the teacher | Emma | *Luca's grandmother
+
+lesson: ho-cominciato-a | Ho cominciato a... | free
+concept: verbo-infinito | ho cominciato a correre, ho smesso di correre: each verb keeps its a or di.
++ iniziare [inizio/inizi/inizia/iniziato] = to begin ; the same as cominciare, with a
++ inizio (l'm) = beginning ; all'inizio = at first
++ continuare [continuo/continui/continua/continuato] = to go on, to continue ; stress on the second part: con-TEE-nwo
++p stare-per | stare per | to be about to | With the infinitive: sto per uscire.
++ riprendere [riprendo/riprendi/riprende/ripreso] = to start again, to take up again ; like prendere
++ dedicarsi [dedico/dedichi/dedica/dedicato/dedicata] = to devote oneself ; with a: si dedica alla musica
++ passione (la) = passion ; say pas-SYOH-neh
++ talento (il) = talent ; avere talento per = to have a gift for
++ allenarsi [alleno/alleni/allena/allenato/allenata] = to train, to practise (a sport) ^ a person running on a track
++ insegnare [insegno/insegni/insegna/insegnato] = to teach ; insegnare a nuotare = to teach to swim ^ a teacher showing letters on a board
++ abbandonare [abbandono/abbandoni/abbandona/abbandonato] = to give up, to abandon
+Ho cominciato a suonare a dieci anni. = I started playing at ten. ~ a suonare>di suonare | a dieci>ai dieci ; suonare
+Ha smesso di studiare troppo presto. = He stopped studying too early. ~ di studiare>a studiare ; studiare
+Ho iniziato a correre per stare meglio. = I started running to feel better. ~ iniziato a correre>iniziato di correre | meglio>migliore ; iniziato
+Il corso inizia lunedì prossimo. = The course starts next Monday. ~ inizia>iniziano | prossimo>prossima ; inizia
+All'inizio non capivo niente. = At first I didn't understand anything. ~ non capivo>capivo | capivo>ho capivo ; capivo
+L'inizio del film era un po' lento{-|slow}. = The beginning of the film was a bit slow. ~ del film>di il film ; l'inizio/l'idea/l'adolescenza/l'uscita
+Continua a piovere da tre giorni. = It's been raining on and off for three days. ~ a piovere>di piovere | da tre giorni>per da tre giorni ; Continua
+Dopo la pausa abbiamo continuato a lavorare. = After the break we went on working. ~ a lavorare>di lavorare | abbiamo continuato>siamo continuato ; continuato
+[Stavo per|I was about to]stare-per uscire quando ha chiamato Sara. = I was about to go out when Sara called. ~ Stavo per uscire>Stavo per uscito ; chiamato
+Sbrigati{-|hurry up}, il film [sta per|is about to]stare-per cominciare! = Hurry up, the film is about to start! ~ sta per cominciare>sta a cominciare ; cominciare
+Dopo la pausa riprendiamo la lezione. = We'll go on with the lesson after the break. ~ la lezione>il lezione ; riprendiamo
+A trenta anni ho ripreso a studiare. = At thirty I went back to studying. ~ ho ripreso>sono ripreso | ripreso>riprenduto ; ripreso
+Adesso mi dedico solo alla famiglia. = Now I devote myself only to my family. ~ alla famiglia>la famiglia ; dedico
+Si è dedicata alla musica tutta la vita. = She has devoted her whole life to music. ~ Si è dedicata>Si ha dedicata ; dedicata
+La sua passione è la fotografia{-|photography}. = Her passion is photography. ~ La sua>Sua | è>sono ; passione
+Cucina{cucinare|he cooks} con grande passione. = He cooks with great passion. ~ con grande>con grandi ; Cucina/Cucinare/Cucinato/Cucino
+Tua figlia ha molto talento. = Your daughter is very talented. ~ molto talento>molta talento | ha>è ; talento/passione/generazione/gioventù
+Il talento non basta, bisogna lavorare. = Talent isn't enough, you have to work. ~ non basta>non bastano ; talento
+Mi alleno due volte alla settimana. = I train twice a week. ~ alla settimana>alla settimane | Mi alleno>Alleno me ; alleno
+Prima{prima|before} si{|themselves} allenavano tutti i giorni. = They used to train every day. ~ tutti i giorni>tutti giorni ; allenavano
+Mia nonna mi ha insegnato a cucinare. = My grandmother taught me to cook. ~ a cucinare>di cucinare | Mia nonna>La mia nonna ; insegnato
+Mio padre insegna matematica al liceo. = My father teaches maths at a secondary school. ~ Mio padre>Il mio padre ; insegna
+Non abbandonare il tuo sogno! = Don't give up your dream! ~ Non abbandonare>No abbandonare | il tuo>tuo ; abbandonare/abbandonato/dedicata/ripreso
+Ha abbandonato la squadra l'anno scorso. = She left the team last year. ~ Ha abbandonato>È abbandonato | scorso>scorsa ; abbandonato
+
+lesson: guardando-indietro | Guardando indietro | feelings
+concept: gerundio | Guardando la foto, ho sorriso: looking at the photo. -ando, -endo say how or while doing what.
++ indietro = back, behind ; guardare indietro = to look back; say een-DYEH-tro
++ commuoversi [commuovo/commuovi/commuove/commosso/commossa] = to be moved, to be touched ; stress: com-MWO-ver-si
++ orgoglioso [orgoglioso/orgogliosa] = proud ; with di: orgoglioso di te; say or-go-LYO-zo
++ maturo [maturo/matura] = mature, grown-up ; the same word as for ripe fruit
++ ingenuo [ingenuo/ingenua] = naive ; say een-JEH-nwo
++ gratitudine (la) = gratitude ; stress on the third part: gra-tee-TOO-dee-neh
++ errore (l'm) = mistake ; fare un errore = to make a mistake; say er-ROH-reh ^ a word crossed out in red
++p a-poco-a-poco | a poco a poco | little by little | Also poco a poco.
++p in-fondo | in fondo | after all, deep down | Also in fondo a = at the end of: in fondo al corridoio.
++ affrontare [affronto/affronti/affronta/affrontato] = to face, to deal with ; affrontare un problema
+Guardando indietro, sono contenta delle mie scelte. = Looking back, I'm happy with my choices. ~ Guardando>Guardare ; contenta
+Ho imparato l'italiano parlando con la gente. = I learned Italian by talking to people. ~ parlando>parlare | la gente>le gente ; parlando/parlare/parlato/parla
+Non tornare indietro, la strada è chiusa. = Don't go back, the road is closed. ~ è chiusa>ha chiusa | chiusa>chiuso ; indietro/nessuno/molto/cosa
+Leggendo la tua lettera mi sono commossa. = Reading your letter, I was moved. ~ Leggendo>Leggere | mi sono commossa>mi ho commossa ; commossa
+Mio nonno si commuove sempre ai matrimoni{-|weddings}. = My grandfather always gets emotional at weddings. ~ si commuove>si commuovono | Mio nonno>Il mio nonno ; commuove
+Siamo molto orgogliosi di te. = We're very proud of you. ~ orgogliosi>orgoglioso | di te>a te ; orgogliosi
+Era orgogliosa del suo lavoro. = She was proud of her work. ~ del suo>di suo | Era>Aveva ; orgogliosa
+Per la sua età è molto matura. = She's very mature for her age. ~ La sua>Sua | è>ha ; matura
+Vivendo da solo sono diventato più maturo. = Living on my own I grew up. ~ Vivendo>Vivere | sono diventato>ho diventato ; maturo
+Ero giovane e un po' ingenuo. = I was young and a bit naive. ~ Ero>Avevo ; ingenuo
+Che domanda ingenua! = What a naive question! ~ ingenua>ingenuo ; ingenua
+Provo{provare|I feel} molta gratitudine per i miei genitori. = I feel very grateful to my parents. ~ molta>molto | i miei>miei ; gratitudine/coraggio/talento/problema
+Ha ringraziato tutti con gratitudine. = She thanked everyone gratefully. ~ Ha ringraziato>È ringraziato | con>di ; ringraziato
+Sbagliando si impara{imparare}: ogni errore è utile. = You learn by making mistakes: every mistake is useful. ~ Sbagliando>Sbagliare | ogni errore>ogni errori ; errore/errori/scelte/rischi
+Ho fatto un grande errore. = I made a big mistake. ~ Ho fatto>Sono fatto | un grande>una grande ; errore
+A poco a poco ho capito tutto. = Little by little I understood everything. ~ ho capito>sono capito ; capito
+A poco a poco la città è cambiata. = Little by little the city has changed. ~ è cambiata>è cambiato ; città/quartiere/mondo/paese
+In fondo sono ancora un bambino. = Deep down I'm still a child. ~ un bambino>uno bambino ; bambino
+In fondo non era così difficile. = It wasn't that hard after all. ~ era>ero ; difficile
+Ho affrontato un viaggio difficile [da sola|on my own]da-solo. = I faced a difficult journey on my own. ~ Ho affrontato>Sono affrontato | un viaggio>una viaggio ; affrontato
+Bisogna affrontare i problemi uno alla{|at a} volta{volta|time}. = You have to face problems one at a time. ~ affrontare>affronta | i problemi>le problemi ; affrontare
+
+task: racconta-la-tua-storia | Tell a new friend about your life: where you were born or grew up, something you used to do, a turning point or a choice, what had happened before it, and how you feel about it today.
+- say where you were born or grew up: sono nato | sono nata | sono cresciuto | sono cresciuta | infanzia | da bambino | da bambina | da piccolo | da piccola | paese natale | vivevo | abitavo
+- say what you used to do: giocavo | andavo | studiavo | lavoravo | facevo | volevo | ero | avevo | passavo | sognavo | mi piaceva | leggevo
+- name a turning point or a choice: svolta | scelta | ho deciso | ho cambiato | è cambiata | ho lasciato | mi sono trasferito | mi sono trasferita | ho cominciato | ho iniziato | ho conosciuto | ho smesso
+- say what came before it: prima di | dopo che | qualche anno prima | non avevo mai | avevo già | ero già | avevo finito | avevo studiato | avevo lavorato | avevo perso | avevo deciso | prima
+- say how you feel about it today: contento | contenta | felice | orgoglioso | orgogliosa | non mi pento | in fondo | mi manca | difficile | errore | fortunato
+model: Sono nata a Palermo e ho passato la mia infanzia in campagna. Da bambina giocavo sempre in cortile con i miei cugini. Poi è arrivata la svolta: ho deciso di partire per Milano. Non avevo mai vissuto in una grande città e all'inizio mi sentivo persa. Oggi sono contenta della mia scelta.

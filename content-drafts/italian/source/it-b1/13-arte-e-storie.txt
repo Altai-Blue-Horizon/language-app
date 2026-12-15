@@ -1,0 +1,178 @@
+unit: arte-e-storie | Arte e storie | firenze | un-imprevisto | arte | Talk about a book, a painting or a film in some detail and say what it made you feel
+
+lesson: davanti-al-quadro | Davanti al quadro | free
+concept: posto-aggettivo | colori vivi, luce calda, un famoso pittore: where the adjective goes when you describe a picture.
++ pittore [pittore/pittrice] (il) = painter ; a woman is una pittrice ^ a painter at an easel
++ mostra (la) = exhibition ; from mostrare
++ mostrare [mostro/mostri/mostra/mostrato] = to show
++ scultura (la) = sculpture ^ a marble head on a stand
++p in-primo-piano | in primo piano | in the foreground | piano here = plane, not floor.
++p sullo-sfondo | sullo sfondo | in the background | sfondo = background.
++ vivo [vivo/viva] = alive, lively; bright (colour) ; colori vivi, musica dal vivo = live music
++ opera (l'f) = work (of art); opera ; un'opera di Giotto
++ ritratto (il) = portrait ^ a framed portrait of a woman
++ colpire [colpisco/colpisci/colpisce/colpito] = to strike, to impress ; mi ha colpito la luce
++ bellezza (la) = beauty ; from bello
+Il quadro ha colori vivi{vivo|bright} e una luce calda. = The painting has bright colours and a warm light. ~ colori vivi>colori vivo ; vivi/vivere/vivo/viviamo
+È l'opera di un famoso pittore di Firenze. = It's the work of a famous painter from Florence. ~ un famoso>una famoso ; pittore
+La pittrice vive ancora a Siena. = The painter still lives in Siena. ~ vive>vivi ; pittrice
+La mostra è aperta fino a domenica. = The exhibition is open until Sunday. ~ è aperta>è aperto ; mostra
+Siamo andati a una mostra di fotografia{-|photography}. = We went to a photography exhibition. ~ Siamo andati>Abbiamo andati ; mostra/sfondo/museo/quadri
+Mi mostri le foto del viaggio? = Will you show me the photos of your trip? ~ le foto>la foto ; foto/fotocopia/quadro/film
+La guida ci ha mostrato la sala{-|room} più bella. = The guide showed us the most beautiful room. ~ ci ha mostrato>ci è mostrato ; mostrato
+La scultura è di legno e ha due secoli. = The sculpture is made of wood and is two centuries old. ~ è di legno>ha di legno ; scultura
+In giardino ci sono molte sculture. = There are many sculptures in the garden. ~ ci sono>c'è ; sculture
+In primo piano si vede una donna con un libro. = In the foreground you see a woman with a book. ~ una donna>un donna ; donna
+C'è un cane in primo piano. = There's a dog in the foreground. ~ un cane>una cane ; cane
+Sullo sfondo ci sono le montagne. = There are mountains in the background. ~ Sullo sfondo>Sul sfondo ; montagne
+Chi è quell'uomo{uomo} sullo sfondo? = Who's that man in the background? ~ sullo sfondo>sul sfondo ; Chi/Che/Cosa/Quale
+Il pesce è ancora vivo{vivo|alive}! = The fish is still alive! ~ è ancora vivo>ha ancora vivo ; vivo
+Quest'opera{opera|work} è bellissima. = This work is beautiful. ~ è bellissima>è bellissimo ; bellissima
+Stasera andiamo all'opera. = We're going to the opera tonight. ~ all'opera>a l'opera ; andiamo
+Le sue opere si trovano in tutto il mondo. = His works are found all over the world. ~ si trovano>si trova ; opere
+Il ritratto è piccolo, ma pieno di vita. = The portrait is small but full of life. ~ pieno di vita>pieno da vita ; ritratto
+Ha fatto un ritratto di sua madre. = He did a portrait of his mother. ~ di sua madre>della sua madre ; ritratto
+Mi ha colpito lo sguardo{-|look} del bambino. = I was struck by the look on the child's face. ~ Mi ha colpito>Mi è colpito ; colpito
+Cosa ti colpisce di più? = What strikes you most? ~ ti colpisce>ti colpisci ; colpisce
+La bellezza non ha età. = Beauty has no age. ~ La bellezza>Il bellezza ; bellezza
+Siamo rimasti senza parole davanti a tanta bellezza. = We were speechless in front of so much beauty. ~ Siamo rimasti>Abbiamo rimasti ; parole/parola/ritratto/quadro
+
+lesson: un-libro-che-consiglio | Un libro che consiglio | free
+concept: cui | il libro di cui tutti parlano, la città in cui è ambientata la storia: cui after di, in, con, da.
++ autore [autore/autrice] (l'm) = author ; a woman is un'autrice ^ a person at a desk with a pile of books
++ capitolo (il) = chapter ; stress on the second part: ka-PEE-to-lo
++ protagonista (il) = main character ; il or la protagonista
++ ambientato [ambientato/ambientata] = set (in a place) ; from ambiente
++ avvincente [avvincente/avvincenti] = gripping ; say av-veen-CHEN-teh
++p colpo-di-scena | colpo di scena | twist, unexpected turn | Like colpo di fortuna; scena = stage, scene.
++ recensione (la) = review ; say reh-chen-SYOH-neh
++ poesia (la) = poem, poetry ; stress near the end: po-eh-ZEE-a
++ genere (il) = kind, genre ; stress on the first part: JEH-neh-reh
++ fantasia (la) = imagination ; stress near the end: fan-ta-ZEE-a
++ mistero (il) = mystery ; say mees-TEH-ro ^ a door half open with light behind it
+È il romanzo di cui tutti parlano. = It's the novel everyone is talking about. ~ di cui>di che ; cui/che/quale/cosa
+La città in cui si svolge{-|takes place} la storia non esiste. = The city where the story takes place doesn't exist. ~ in cui>in che ; esiste
+L'autrice ha scritto dieci romanzi. = The author has written ten novels. ~ dieci romanzi>dieci romanzo ; romanzi
+L'autore racconta la vita di un artigiano. = The author tells the life of a craftsman. ~ L'autore racconta>L'autore raccontano ; L'autore/L'epoca/L'opera/L'idea
+L'ultimo capitolo è una sorpresa. = The last chapter is a surprise. ~ è una sorpresa>è un sorpresa ; capitolo/capitoli/pagina/poesia
+Leggo un capitolo ogni sera. = I read a chapter every evening. ~ ogni sera>ogni sere ; capitolo
+La protagonista è una ragazza coraggiosa{-|brave}. = The main character is a brave girl. ~ è una ragazza>è un ragazza ; protagonista/protagonisti/romanzo/quadro
+Il protagonista perde la memoria. = The main character loses his memory. ~ perde>perdi ; memoria
+Il film è ambientato a Napoli. = The film is set in Naples. ~ è ambientato>ha ambientato ; ambientato
+La storia è ambientata nel futuro. = The story is set in the future. ~ nel futuro>in futuro il ; ambientata
+Un libro avvincente si legge in due giorni. = A gripping book takes two days to read. ~ in due giorni>in due giorno ; avvincente
+Le prime pagine non sono molto avvincenti. = The first pages aren't very gripping. ~ avvincenti>avvincente ; avvincenti
+Nell'ultimo capitolo c'è un colpo di scena. = There's a twist in the last chapter. ~ c'è un>ci sono un ; capitolo/capitoli/recensione/pagine
+Non ti racconto il colpo di scena! = I won't tell you the twist! ~ Non ti racconto>Non te racconto ; racconto
+Ho letto una recensione positiva{-|positive}. = I read a positive review. ~ Ho letto>Ho leggiuto ; recensione
+Le recensioni non sono sempre giuste. = Reviews aren't always fair. ~ giuste>giusti ; recensioni
+So questa poesia a memoria. = I know this poem by heart. ~ So>Conosci io ; poesia
+Da giovane scriveva poesie d'amore{-|love}. = When she was young she wrote love poems. ~ scriveva>scrivevano ; poesie/poesia/recensione/autore
+Che genere di musica ascolti? = What kind of music do you listen to? ~ Che genere>Che un genere ; genere/generi/fantasia/poesia
+Non leggo molto questo genere di libri. = I don't read this kind of book much. ~ questo genere>questa genere ; genere
+I bambini hanno molta fantasia. = Children have a lot of imagination. ~ molta fantasia>molto fantasia ; fantasia
+Con un po' di fantasia tutto diventa un gioco. = With a little imagination everything becomes a game. ~ diventa>diventi ; fantasia/mistero/vivi/opere
+Chi ha preso il quadro? È un mistero! = Who took the painting? It's a mystery! ~ È un mistero>È una mistero ; mistero
+Mi piacciono le storie piene di misteri. = I like stories full of mysteries. ~ Mi piacciono>Mi piace ; storie
+
+story: la-donna-del-quadro | La donna del quadro
+gloss: cappello = hat
+Guida: In primo piano vedete una donna. Nessuno conosce il suo nome. = In the foreground you see a woman. Nobody knows her name.
+Emma: Che mistero! Mi colpisce il suo sorriso{-|smile}. = What a mystery! Her smile strikes me.
+Sara: A me colpisce il cappello. Sembra una torta! = What strikes me is the hat. It looks like a cake!
+Guida: Il pittore ha lavorato a questo ritratto per sei anni. = The painter worked on this portrait for six years.
+Sara: Sei anni seduta? Povera donna! = Six years sitting down? Poor woman!
+Guida: E sullo sfondo, vedete, c'è un piccolo cane. = And in the background, you see, there's a small dog.
+Emma: Dove? Io vedo solo un albero. = Where? I can only see a tree.
+Signora: Scusate, siete davanti al quadro... = Excuse me, you're standing in front of the painting...
+Sara: Emma, guarda la signora! Lo stesso naso{-|nose}, lo stesso sorriso{-|smile}! = Emma, look at that lady! The same nose, the same smile!
+Emma: È vero! Signora, per caso conosce la donna del quadro? = It's true! Excuse me, do you happen to know the woman in the painting?
+Signora: Certo. Era la nonna di mia nonna. E il cappello era davvero una torta! = Of course. She was my grandmother's grandmother. And the hat really was a cake!
+Guida: Una torta? Ma nei libri non c'è! = A cake? But that's not in the books!
+Signora: Il pittore aveva fame, per questo ha dipinto una torta. La mia famiglia lo racconta da cento anni. = The painter was hungry, so he painted a cake. My family has been telling that story for a hundred years.
+Sara: Lo sapevo{sapere|I knew}! Ecco il colpo di scena! = I knew it! There's the twist!
+? What does nobody know, according to the guide? | who painted the picture | *the woman's name | where the dog is
+? Who is the lady? | the guide's colleague | a painter | *a descendant of the woman in the painting
+? What was the hat really? | *a cake | a small dog | a tree
+
+lesson: mi-ha-fatto-pensare | Mi ha fatto pensare | feelings
+concept: far-fare | mi ha fatto piangere, mi fa pensare a mia nonna: fare + infinitive for what something does to you.
++ commovente [commovente/commoventi] = moving, touching ; from commuoversi
++ inquietante [inquietante/inquietanti] = disturbing, eerie ; say een-kwyeh-TAN-teh
++ emozione (l'f) = emotion ; say eh-mo-TSYOH-neh
++ stupire [stupisco/stupisci/stupisce/stupito] = to amaze ; not stupid!
++ significato (il) = meaning ; say see-nyee-fee-KA-to
++ interpretare [interpreto/interpreti/interpreta/interpretato] = to interpret; to play (a part) ; stress: een-TER-preh-to
++ tristezza (la) = sadness ; from triste
++ gioia (la) = joy ; say JOY-a ^ children jumping with arms up
++ scena (la) = scene ; say SHEH-na
++ musicista (il) = musician ; il or la musicista ^ a person carrying a violin case
++ profondo [profondo/profonda] = deep, profound ; acqua profonda, un pensiero profondo
+Questa canzone mi fa pensare a mia nonna. = This song makes me think of my grandmother. ~ mi fa pensare>mi fa penso ; pensare
+Il finale ci ha fatto piangere. = The ending made us cry. ~ ci ha fatto>ci è fatto ; piangere
+È stata una scena molto commovente. = It was a very moving scene. ~ È stata>Ha stata ; commovente/commoventi/commuoversi/vivo
+Le sue parole erano semplici e commoventi. = Her words were simple and moving. ~ Le sue>Sue ; commoventi
+Quel ritratto è bello, ma inquietante. = That portrait is beautiful but eerie. ~ Quel ritratto>Quello ritratto ; inquietante
+Di notte la casa era silenziosa e inquietante. = At night the house was silent and eerie. ~ silenziosa>silenzioso ; silenziosa
+Non riesco a nascondere le emozioni. = I can't hide my emotions. ~ a nascondere>a nascondo ; emozioni
+Che emozione vedere il mio libro in libreria! = What a thrill to see my book in the bookshop! ~ il mio libro>mio libro ; emozione/significato/musicista/gioco
+Il suo talento mi stupisce sempre. = His talent always amazes me. ~ mi stupisce>mi stupisco ; stupisce
+La risposta ha stupito anche il professore. = The answer surprised the teacher too. ~ ha stupito>è stupita ; stupito
+Qual è il significato di questa parola? = What's the meaning of this word? ~ il significato>la significato ; significato
+Ogni colore ha un significato. = Every colour has a meaning. ~ Ogni colore>Ogni colori ; significato
+Come interpreti questo sogno? = How do you interpret this dream? ~ Come interpreti>Come interpreta tu ; interpreti
+L'attrice ha interpretato una regina{-|queen}. = The actress played a queen. ~ ha interpretato>è interpretata ; interpretato
+Nei suoi occhi c'era molta tristezza. = There was a lot of sadness in her eyes. ~ molta tristezza>molto tristezza ; tristezza
+Canta per dimenticare la tristezza. = She sings to forget her sadness. ~ per dimenticare>per dimentica ; tristezza
+Ha pianto di gioia. = He cried for joy. ~ Ha pianto>È pianto ; gioia/significato/commovente/profondo
+I figli sono la nostra gioia. = Our children are our joy. ~ la nostra>nostra ; gioia
+La prima scena è in un teatro vuoto. = The first scene is in an empty theatre. ~ un teatro>una teatro ; scena
+Ho dovuto guardare due volte la scena finale. = I had to watch the final scene twice. ~ Ho dovuto guardare>Ho dovuto guardato ; scena
+La musicista suona senza leggere le note{-|notes}. = The musician plays without reading the notes. ~ senza leggere>senza legge ; suona
+Tre musicisti suonano in piazza. = Three musicians are playing in the square. ~ suonano>suona ; musicisti/musicista/scena/pittrice
+Attento, qui l'acqua è profonda! = Careful, the water's deep here! ~ è profonda>è profondo ; profonda
+È un film leggero, ma con un messaggio profondo. = It's a light film, but with a deep message. ~ un messaggio>una messaggio ; profondo
+
+lesson: raccontami-una-storia | Raccontami una storia | talk
+concept: narrare | C'era una volta un re che viveva solo. Un giorno è arrivata una volpe: the scene, then what happened.
++p c-era-una-volta | c'era una volta | once upon a time | Literally there was one time.
++ fiaba (la) = fairy tale ; say FYA-ba ^ an open book with a castle rising from it
++ regina (la) = queen ; say reh-JEE-na ^ a queen with a crown
++ drago (il) = dragon ^ a friendly green dragon
++ castello (il) = castle ^ a castle on a hill
++ coraggioso [coraggioso/coraggiosa] = brave ; from coraggio
++ desiderio (il) = wish, desire ; say deh-zee-DEH-ryo
++p vissero-felici-e-contenti | e vissero felici e contenti | and they lived happily ever after | vissero is the passato remoto, the past tense of books; you only need to know it here.
++ gigante (il) = giant ; stress on the second part: jee-GAN-teh ^ a giant beside a small house
++ scappare [scappo/scappi/scappa/scappato] = to run away
++ magico [magico/magica] = magic ; stress on the first part: MA-jee-ko
+C'era una volta un re che viveva da solo. = Once upon a time there was a king who lived alone. ~ che viveva>che vivevo ; viveva
+C'era una volta una volpe molto curiosa. = Once upon a time there was a very curious fox. ~ molto curiosa>molta curiosa ; curiosa
+Ogni sera il nonno mi raccontava una fiaba. = Every evening Grandad told me a fairy tale. ~ il nonno>lo nonno ; fiaba
+Nelle fiabe gli animali parlano. = In fairy tales animals talk. ~ gli animali>i animali ; fiabe
+La regina non rideva mai. = The queen never laughed. ~ rideva>ridevo ; regina
+Un giorno la regina è uscita senza corona{-|crown}. = One day the queen went out without her crown. ~ è uscita>ha uscita ; uscita
+Il drago aveva paura dei topi{-|mice}. = The dragon was afraid of mice. ~ aveva paura>era paura ; drago
+I draghi dormono sopra i libri. = The dragons sleep on top of the books. ~ dormono>dorme ; draghi
+Il castello è in cima alla collina{-|hill}. = The castle is at the top of the hill. ~ Il castello>Lo castello ; castello
+Nel castello c'erano cento stanze. = There were a hundred rooms in the castle. ~ c'erano>c'era ; castello
+La bambina coraggiosa ha aperto la porta. = The brave little girl opened the door. ~ ha aperto>è aperta ; coraggiosa
+Non sono coraggioso, ma ci provo{provare|I try}. = I'm not brave, but I'll try. ~ Non sono>Non ho ; coraggioso
+Chi conosce la parola magica? = Who knows the magic word? ~ conosce>conoscono ; magica
+Ha trovato uno specchio magico. = She found a magic mirror. ~ uno specchio>un specchio ; magico
+Puoi esprimere tre desideri. = You can make three wishes. ~ Puoi esprimere>Puoi esprimi ; desideri
+Il suo unico{-|only} desiderio era viaggiare. = Her only wish was to travel. ~ era viaggiare>era viaggia ; desiderio/desideri/fantasia/regina
+Si sono sposati e vissero felici e contenti. = They got married and lived happily ever after. ~ Si sono sposati>Si hanno sposati ; sposati
+Tutte le fiabe finiscono con "e vissero felici e contenti". = All fairy tales end with "and they lived happily ever after". ~ Tutte le fiabe>Tutte fiabe ; finiscono
+Il gigante viveva in una casetta. = The giant lived in a tiny house. ~ in una casetta>in un casetta ; casetta
+I giganti avevano un solo amico: un uccello. = The giants had only one friend: a bird. ~ avevano>aveva ; giganti
+Il cavallo è scappato nel bosco. = The horse ran away into the wood. ~ è scappato>è scappata ; scappato
+Non scappare, voglio solo parlare! = Don't run away, I only want to talk! ~ voglio solo parlare>voglio solo parlo ; scappare/scappa/scappato/mostra
+
+task: racconta-un-libro-o-un-quadro | Tell a friend about a book, a film or a picture you love: what it is and who made it, what it's about or what you can see, one scene or detail that struck you, how it made you feel, and who you'd recommend it to.
+- say what it is and who made it: libro | film | quadro | romanzo | fiaba | autore | autrice | regista | pittore | pittrice | scritto da | opera
+- say what it's about or what you can see: parla di | racconta | ambientato | ambientata | protagonista | in primo piano | sullo sfondo | si vede | si vedono | trama | c'è una | c'è un
+- name a scene or a detail: scena | mi ha colpito | mi colpisce | dettaglio | capitolo | finale | colpo di scena | a un certo punto | luce | colori | momento
+- say how it made you feel: mi ha fatto | mi fa | commovente | emozione | emozionante | gioia | tristezza | inquietante | mi sono commosso | mi sono commossa | avvincente | stupito
+- recommend it: consiglio | ti consiglio | lo consiglio | la consiglio | dovresti | perfetto per | a chi | leggilo | guardalo | vale la pena | devi leggerlo | devi vederlo
+model: Il mio libro preferito è il romanzo di un'autrice di Trieste. È ambientato in un castello e la protagonista è una bambina coraggiosa. Mi ha colpito la scena in cui parla con il drago. Mi ha fatto ridere e piangere. Lo consiglio a chi ama{-|loves} le fiabe.

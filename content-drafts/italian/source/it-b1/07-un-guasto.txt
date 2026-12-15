@@ -1,0 +1,182 @@
+unit: un-guasto | Un guasto | ancona | sapori-e-tradizioni | guast | Explain a technical problem, arrange a repair and write a formal complaint
+
+lesson: si-e-rotto-tutto | Si è rotto tutto! | home
+concept: metterci | ci vogliono due ore = it takes two hours; io ci metto due ore = it takes me two hours.
++ guasto (il) = breakdown, fault ; also an adjective: l'ascensore è guasto = out of order
++ corrente (la) = electric current, power ; è andata via la corrente = the power has gone
++ tubo (il) = pipe ^ a pipe with a drop of water
++ goccia (la) = drop ; say GO-cha ^ a drop falling from a tap
++ togliere [tolgo/togli/toglie/tolto] = to take off, to take out, to remove ; stress: TOL-yeh-reh
++ presa (la) = socket ; from prendere ^ a wall socket
++ spina (la) = plug ; also a thorn ^ an electric plug
++ attaccare [attacco/attacchi/attacca/attaccato] = to attach, to plug in ; the opposite of staccare
++ perdita (la) = leak; loss ; stress on the first part: PER-dee-ta; from perdere
++ asciutto [asciutto/asciutta] = dry ; say a-SHOOT-to; the opposite of bagnato
++ bagnato [bagnato/bagnata] = wet ; from bagno ^ a dripping wet dog
+Per riparare il tetto ci vogliono due giorni. = It takes two days to repair the roof. ~ ci vogliono>ci vuole ; riparare
+Io ci metto dieci minuti ad{-|to} arrivare. = It takes me ten minutes to get there. ~ ci metto>ci mette ; metto/mette/mettere/messo
+Il treno ci ha messo tre ore! = The train took three hours! ~ ci ha messo>ci è messo ; messo
+C'è un guasto all'ascensore. = There's a fault in the lift. ~ un guasto>una guasto ; guasto
+Il treno è fermo{-|stopped} per un guasto. = The train has stopped because of a breakdown. ~ Il treno>La treno ; guasto
+È andata via la corrente in tutto il palazzo. = The power has gone in the whole building. ~ È andata>È andato ; corrente
+Senza corrente non funziona niente. = Nothing works without electricity. ~ non funziona>non funzionano ; funziona
+C'è un tubo rotto in bagno. = There's a broken pipe in the bathroom. ~ rotto>romputo ; tubo
+I tubi di questa casa sono vecchi. = The pipes in this house are old. ~ di questa casa>di questo casa ; tubi
+Cade una goccia ogni secondo. = One drop falls every second. ~ ogni secondo>ogni secondi ; goccia
+Il rubinetto perde poche gocce. = The tap is leaking a few drops. ~ poche gocce>pochi gocce ; gocce
+La spina non entra nella presa. = The plug doesn't fit into the socket. ~ La spina>Il spina ; spina
+Togli la spina prima di pulire il forno. = Take out the plug before you clean the oven. ~ prima di pulire>prima di pulisci ; pulire
+Mi serve una presa vicino al letto. = I need a socket near the bed. ~ vicino al letto>vicino il letto ; presa
+Quante prese ci sono in cucina? = How many sockets are there in the kitchen? ~ Quante prese>Quanti prese ; prese
+Ho tolto le scarpe all'ingresso. = I took my shoes off at the entrance. ~ Ho tolto>Sono tolto ; tolto
+Tolga pure{-|please do} la giacca, qui fa caldo. = Please take off your jacket, it's hot in here. ~ la giacca>il giacca ; Tolga/Togliere/Tolto/Attaccato
+Attacca il telefono, è quasi spento{spegnere|off}. = Plug in your phone, it's almost dead. ~ è quasi spento>ha quasi spento ; Attacca/Attaccare/Attaccato/Attaccano
+Non riesco ad{-|to} attaccare la lampada. = I can't plug in the lamp. ~ Non riesco>Non posso riesco ; attaccare/attacca/attaccato/tolto
+C'è una perdita sotto il lavandino. = There's a leak under the sink. ~ una perdita>un perdita ; perdita/tubo/guasto/danno
+Abbiamo avuto una grossa{-|big} perdita d'acqua. = We had a big water leak. ~ Abbiamo avuto>Siamo avuto ; perdita/tubo/danni/guasto
+Il pavimento{-|floor} è ancora bagnato. = The floor is still wet. ~ è ancora bagnato>ha ancora bagnato ; bagnato/bagnata/bagnati/asciutta
+Hai i capelli bagnati, asciugali{asciugare|dry them}! = Your hair is wet, dry it! ~ i capelli bagnati>i capelli bagnato ; bagnati
+I vestiti sono già asciutti. = The clothes are already dry. ~ asciutti>asciutto ; asciutti
+Tieni le prese sempre asciutte. = Always keep the sockets dry. ~ asciutte>asciutti ; asciutte
+
+lesson: il-tecnico | Il tecnico | work
+concept: far-fare | faccio riparare la bici = I have the bike repaired; with a pronoun: la faccio riparare.
++ tecnico (il) = technician ; stress: TEK-nee-ko ^ a person with a toolbox
++ idraulico (l'm) = plumber ; say ee-DROW-lee-ko ^ a plumber under a sink
++ elettricista (l'm) = electrician ; l' for a man and a woman: un elettricista, un'elettricista
++ preventivo (il) = quote, estimate ; say preh-ven-TEE-vo
++p pezzo-di-ricambio | pezzo di ricambio | spare part | Plural: pezzi di ricambio.
++ fattura (la) = invoice, bill ^ a sheet of paper with a total at the bottom
++ motore (il) = engine, motor
++ meccanico (il) = mechanic ; stress: mek-KA-nee-ko ^ a person under a car bonnet
++ sostituire [sostituisco/sostituisci/sostituisce/sostituito] = to replace ; say sos-tee-TWEE-reh
++ urgente [urgente/urgenti] = urgent ; say oor-JEN-teh
++ danno (il) = damage ; hold the double n
+Faccio riparare la macchina domani. = I'm having the car repaired tomorrow. ~ Faccio riparare>Faccio riparo ; riparare/ripara/riparato/ripari
+Ho fatto controllare la pressione dell'acqua. = I had the water pressure checked. ~ Ho fatto controllare>Ho fatto controllato ; controllare/controllato/controlla/controllo
+La lavatrice? La facciamo riparare. = The washing machine? We're having it repaired. ~ La facciamo>Facciamo la ; facciamo
+Il tecnico arriva tra{|in} un'ora. = The technician will be here in an hour. ~ un'ora>un ora ; tecnico
+Ho chiamato due tecnici, ma non vengono. = I've called two technicians, but they aren't coming. ~ Ho chiamato>Sono chiamato ; tecnici
+L'idraulico ha trovato la perdita. = The plumber has found the leak. ~ ha trovato>è trovato ; trovato
+Conosci un bravo idraulico? = Do you know a good plumber? ~ un bravo>una bravo ; idraulico/corrente/goccia/fattura
+L'elettricista ha cambiato tutte le prese. = The electrician has changed all the sockets. ~ tutte le prese>tutte prese ; cambiato
+Cerco un elettricista per cambiare una presa. = I'm looking for an electrician to change a socket. ~ per cambiare>per cambio ; elettricista/spina/corrente/fattura
+Prima vorrei un preventivo scritto{scrivere}. = First I'd like a written quote. ~ un preventivo>una preventivo ; preventivo
+Il preventivo è gratuito. = The quote is free. ~ è gratuito>ha gratuito ; preventivo
+Manca un pezzo di ricambio. = There's a spare part missing. ~ Manca>Mancano ; Manca/Mancare/Mancano/Mancato
+I pezzi di ricambio arrivano dalla Germania. = The spare parts come from Germany. ~ arrivano>arriva ; arrivano
+Mi può fare la fattura, per favore? = Could you give me an invoice, please? ~ la fattura>il fattura ; fattura
+La fattura si paga entro{-|within} trenta giorni. = The invoice must be paid within thirty days. ~ si paga>si pagano ; fattura
+Il motore fa un rumore strano. = The engine is making a strange noise. ~ un rumore>una rumore ; motore
+Spegni il motore quando aspetti! = Turn off the engine when you're waiting! ~ il motore>lo motore ; motore
+Il meccanico dice che è un problema semplice. = The mechanic says it's a simple problem. ~ un problema>una problema ; meccanico
+Porto la macchina dal meccanico. = I'm taking the car to the mechanic. ~ dal meccanico>al meccanico da ; meccanico
+Bisogna sostituire il tubo vecchio. = The old pipe has to be replaced. ~ Bisogna sostituire>Bisogna sostituisce ; sostituire/sostituito/sostituisce/urgente
+Hanno sostituito lo schermo del telefono. = They've replaced the phone screen. ~ lo schermo>il schermo ; sostituito
+È urgente: non abbiamo acqua! = It's urgent: we have no water! ~ non abbiamo>non siamo ; urgente/urgenti/fattura/danno
+Ho due lavori{|jobs} urgenti da finire. = I have two urgent jobs to finish. ~ da finire>di finire ; urgenti
+L'acqua ha fatto molti danni. = The water did a lot of damage. ~ molti danni>molto danni ; danni
+Chi paga il danno? = Who pays for the damage? ~ il danno>la danno ; danno
+
+story: il-rubinetto | Il rubinetto
+gloss: pulsantino = little button
+Emma: Pronto, signor Walter? Sono Emma, del terzo piano. C'è una perdita in cucina! = Hello, Walter? It's Emma, from the third floor. There's a leak in the kitchen!
+Walter: Calma, signorina{-|miss}. Da quando perde? = Stay calm, miss. How long has it been leaking?
+Emma: Da un'ora. Il pavimento{-|floor} è tutto bagnato. = For an hour. The floor is all wet.
+Walter: Ha chiuso{chiudere} l'acqua? = Have you turned off the water?
+Emma: Ci ho provato{provare}, ma non si chiude. È urgente! Quanto ci mette ad{-|to} arrivare? = I tried, but it won't turn off. It's urgent! How long will it take you to get here?
+Walter: Ci metto venti minuti. Intanto{-|meanwhile} tolga la spina del frigorifero. = Twenty minutes. In the meantime, unplug the fridge.
+Emma: Fatto! Ma l'acqua continua a uscire. = Done! But the water is still coming out.
+Walter: Eccomi{-|here I am}. Vediamo... il rubinetto funziona, i tubi sono asciutti. = Here I am. Let's see... the tap works, the pipes are dry.
+Emma: E allora da dove viene tutta quest'acqua? = So where's all this water coming from?
+Walter: Signorina{-|miss}, la perdita è qui: è la ciotola{-|bowl} del Suo gatto! = Miss, the leak is here: it's your cat's bowl!
+Emma: Ma io non ho un gatto! = But I don't have a cat!
+Walter: Allora chi è questo, sul frigorifero? = Then who's this, on top of the fridge?
+Emma: È il gatto dei vicini{vicino|neighbours}! Quanto Le devo per il disturbo{-|trouble}? = It's the neighbours' cat! How much do I owe you for the trouble?
+Walter: Per i gatti non faccio la fattura! = I don't send invoices for cats!
+? What does Emma think the problem is? | the fridge | *a leaking tap or pipe | the power
+? What does Walter find? | a broken pipe | a wet plug | *The water came from a cat's bowl
+? Whose cat is it? | Emma's | *the neighbours' | Walter's
+
+lesson: un-reclamo | Un reclamo | money
+concept: lettera-formale | Gentile signora, La informo che… Le scrivo per… Distinti saluti: Lei, La, Le with capitals.
++ reclamo (il) = complaint ; fare un reclamo = to complain
++ destinatario (il) = recipient ; say des-tee-na-TA-ryo
++p in-allegato | in allegato | attached, enclosed | In an email: in allegato trova la fattura.
++ informare [informo/informi/informa/informato] = to inform ; La informo che = I am writing to let you know that
++p in-attesa-di | in attesa di | awaiting | In attesa di una Sua risposta = I look forward to your reply.
++p distinti-saluti | distinti saluti | yours faithfully, yours sincerely | The formal end of a letter. Cordiali saluti is a little warmer.
++ difettoso [difettoso/difettosa] = faulty ; from difetto
++ acquisto (l'm) = purchase ; say ak-KWEES-to
++ entro = within, by ; entro venerdì = by Friday
++ richiesta (la) = request ; from richiedere; say ree-KYES-ta
++ insoddisfatto [insoddisfatto/insoddisfatta] = dissatisfied ; the opposite of soddisfatto
+Gentile signora Bruni, Le scrivo per un reclamo. = Dear Mrs Bruni, I am writing to make a complaint. ~ Le scrivo>La scrivo | un reclamo>una reclamo ; reclamo
+Ho fatto un reclamo al negozio. = I made a complaint to the shop. ~ Ho fatto>Sono fatto ; reclamo
+Il destinatario non era in casa. = The recipient wasn't at home. ~ Il destinatario>La destinatario ; destinatario
+Scriva qui il nome del destinatario. = Write the recipient's name here. ~ del destinatario>di destinatario il ; destinatario
+In allegato trova la foto del danno. = Please find attached a photo of the damage. ~ del danno>della danno ; foto/uomo/reclamo/guasto
+Le mando in allegato la fattura. = I'm attaching the invoice. ~ Le mando>Lei mando ; fattura
+La informo che il pacco non è arrivato. = I am writing to let you know that the parcel has not arrived. ~ non è arrivato>non ha arrivato | La informo>Le informo ; informo
+Nessuno ci ha informati del ritardo{-|delay}. = Nobody informed us of the delay. ~ ci ha informati>ci è informati ; informati
+In attesa di una Sua risposta, La saluto. = I look forward to your reply. ~ una Sua>una Suo ; risposta
+Siamo in attesa di notizie. = We're waiting for news. ~ Siamo>Abbiamo ; notizie/notizia/nuovo/scrivere
+La ringrazio. Distinti saluti, Emma Walsh. = Thank you. Yours sincerely, Emma Walsh. ~ La ringrazio>Le ringrazio ; ringrazio
+Ho finito la lettera con distinti saluti. = I ended the letter with "yours faithfully". ~ Ho finito>Sono finito ; lettera
+La stampante è difettosa dal primo giorno. = The printer has been faulty since day one. ~ è difettosa>ha difettosa ; difettosa
+Mi hanno venduto un telefono difettoso. = They sold me a faulty phone. ~ difettoso>difettosa ; difettoso
+Conservi{-|keep} la ricevuta{-|receipt} dell'acquisto. = Keep the receipt for your purchase. ~ dell'acquisto>di l'acquisto ; dell'acquisto/dell'acqua/dell'anno/dell'università
+Non sono contenta del mio acquisto. = I'm not happy with my purchase. ~ del mio>di mio ; acquisto/fattura/richiesta/perdita
+Vorrei una risposta entro{entro|by} venerdì. = I'd like an answer by Friday. ~ una risposta>un risposta ; entro/mentre/quando/perché
+Potete restituire il prodotto{-|product} entro{entro|within} trenta giorni. = You can return the product within thirty days. ~ Potete restituire>Potete restituite ; restituire
+Non hanno ancora risposto alla mia richiesta. = They still haven't answered my request. ~ alla mia>a mia ; richiesta
+Abbiamo ricevuto molte richieste. = We've received a lot of requests. ~ molte richieste>molti richieste ; richieste
+Sono molto insoddisfatta del servizio{-|service}. = I'm very dissatisfied with the service. ~ insoddisfatta del>insoddisfatta al ; insoddisfatta
+Un cliente insoddisfatto non torna. = A dissatisfied customer doesn't come back. ~ non torna>non tornano ; insoddisfatto
+
+lesson: al-servizio-clienti | Al servizio clienti | talk
+concept: condizionale | avrei bisogno, vorrei sapere, potrebbe controllare: the conditional keeps a complaint polite.
++p servizio-clienti | servizio clienti | customer service | servizio = service.
++p restare-in-linea | restare in linea | to hold the line | You'll hear: resti in linea!
++ pratica (la) = file, case; practice ; numero di pratica = case number; stress: PRA-tee-ka
++ verificare [verifico/verifichi/verifica/verificato] = to check, to verify ; stress: io ve-REE-fee-ko
++ ritardo (il) = delay ; as in in ritardo
++ rimborsare [rimborso/rimborsi/rimborsa/rimborsato] = to refund ; from rimborso
++p perdere-la-pazienza | perdere la pazienza | to lose one's patience | pazienza! on its own = oh well!
++ disagio (il) = inconvenience, discomfort ; Ci scusiamo per il disagio; say dee-ZA-jo
++ ottenere [ottengo/ottieni/ottiene/ottenuto] = to get, to obtain ; like tenere
++ pretendere [pretendo/pretendi/pretende/preteso] = to demand, to expect ; not to pretend! stress: preh-TEN-deh-reh
++ cortese [cortese/cortesi] = courteous, polite ; say kor-TEH-zeh
+Avrei bisogno di parlare con un responsabile. = I need to speak to a manager. ~ di parlare>a parlare ; parlare
+Vorrei sapere quando arriva il mio pacco. = I'd like to know when my parcel is arriving. ~ Vorrei sapere>Vorrei so ; sapere
+Ho chiamato il servizio clienti tre volte. = I've called customer service three times. ~ tre volte>tre volta ; volte
+Il servizio clienti risponde solo al mattino{mattina}. = Customer service only answers in the morning. ~ risponde>rispondono ; risponde
+[Resti in linea|hold the line]restare-in-linea, Le passo un collega. = Hold the line, I'll put you through to a colleague. ~ un collega>uno collega ; collega
+[Sono rimasta in linea|I held the line]restare-in-linea per mezz'ora{ora}! = I was on hold for half an hour! ~ mezz'ora>mezzo ora ; mezz'ora/mezzo/mezzogiorno/ore
+Mi può dare il numero di pratica? = Can you give me the case number? ~ il numero>la numero ; numero
+La Sua pratica{pratica|case} è ancora aperta. = Your case is still open. ~ La Sua>Sua ; pratica
+Ho perso il numero della pratica{pratica|case}. = I've lost the case number. ~ Ho perso>Sono perso ; pratica/ritardo/reclami/disagi
+Un attimo, verifico subito. = One moment, I'll check right away. ~ verifico>verificho ; verifico
+Può verificare l'indirizzo, per favore? = Could you check the address, please? ~ Può verificare>Può verifica ; verificare/verifica/verificato/rimborsato
+Ci scusiamo per il ritardo. = We apologise for the delay. ~ Ci scusiamo>Scusiamo ci ; ritardo
+Il volo ha un ritardo di due ore. = The flight has a two-hour delay. ~ un ritardo>una ritardo ; ritardo
+Quando mi rimborsate? = When will you refund me? ~ mi rimborsate>me rimborsate ; rimborsate
+Mi hanno rimborsato tutto il biglietto. = They refunded me the whole ticket. ~ Mi hanno>Mi sono ; rimborsato
+[Ho perso la pazienza|I lost my patience]perdere-la-pazienza dopo un'ora. = I lost my patience after an hour. ~ dopo un'ora>dopo un ora ; un'ora/l'uovo/mezzogiorno/l'impasto
+Non [perdere la pazienza|lose your patience]perdere-la-pazienza con i bambini! = Don't lose your patience with the children! ~ con i bambini>con gli bambini ; bambini
+Ci scusi per il disagio, signora. = We're sorry for the inconvenience, madam. ~ il disagio>la disagio ; disagio
+Lo sciopero{-|strike} ha creato{-|caused} molti disagi. = The strike caused a lot of trouble. ~ molti disagi>molti disagio ; disagi
+Ho ottenuto il rimborso senza problemi. = I got the refund without any problems. ~ Ho ottenuto>Sono ottenuto ; ottenuto
+Come si ottiene un certificato? = How do you get a certificate? ~ si ottiene>si ottengono ; ottiene
+Pretendo solo una risposta chiara. = I only expect a clear answer. ~ chiara>chiaro ; Pretendo/Pretendere/Pretende/Cortese
+Non puoi pretendere la perfezione{-|perfection}. = You can't expect perfection. ~ Non puoi pretendere>Non puoi pretendi ; pretendere/pretende/pretendo/ottenuto
+L'operatore{-|operator} è stato molto cortese. = The operator was very polite. ~ è stato>ha stato ; cortese
+Rispondete sempre in modo{-|way} cortese. = Always answer politely. ~ cortese>cortesi ; cortese/cortesi/pratica/ritardo
+
+task: telefona-al-servizio-clienti | Something you bought has arrived broken. Phone customer service: greet politely, say what you bought and when, explain the problem, say what you want, and ask when it will happen. Say Lei.
+- greet and say why you're calling: buongiorno | buonasera | chiamo per | telefono per | vorrei fare un reclamo | reclamo | ho un problema | c'è un problema
+- say what you bought and when: ho comprato | ho ordinato | ho ricevuto | è arrivato | è arrivata | il mio ordine | acquisto | una settimana fa | ieri | lunedì
+- explain the problem: rotto | rotta | difettoso | difettosa | non funziona | guasto | guasta | non si accende | manca | fa un rumore | è danneggiato | difetto
+- say what you want: rimborso | rimborsare | rimborsarmi | sostituire | sostituirlo | sostituirla | riparare | un altro | un'altra | restituire | cambiare
+- ask when: quando | entro quando | quanto tempo | entro | quanto ci vuole | quanto ci mettete | quanti giorni
+model: Buongiorno, chiamo per un reclamo. Una settimana fa ho comprato una stampante nel vostro negozio, ma è difettosa: si accende e poi si spegne subito. Vorrei il rimborso, oppure potete sostituirla. Quanto tempo ci vuole? La ringrazio e aspetto una Sua risposta.

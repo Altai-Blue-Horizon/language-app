@@ -1,0 +1,182 @@
+unit: studiare-perche | Studiare, perché? | torino | la-candidatura | studi | Explain plans and choices about studying, with reasons and consequences
+
+lesson: chi-studia-impara | Chi studia impara | school
+concept: chi | chi studia impara = people who study learn; chi can stand for whoever, the person who; the verb is singular.
++ apprendere [apprendo/apprendi/apprende/appreso] = to learn ; more formal than imparare
++ metodo (il) = method ; stress on the first part: MEH-to-do
++ appunto (l'm) = note ; prendere appunti = to take notes ^ a notebook with handwritten notes
++ riassunto (il) = summary ; say ryas-SOON-to
++ ripassare [ripasso/ripassi/ripassa/ripassato] = to revise, to go over again
++ memoria (la) = memory ; imparare a memoria = to learn by heart; say meh-MO-rya
++ distrarsi [distraggo/distrai/distrae/distratto/distratta] = to get distracted ; say dees-TRAR-si
++ concentrarsi [concentro/concentri/concentra/concentrato/concentrata] = to concentrate
++ argomento (l'm) = topic, subject ; not an argument!
++ esercizio (l'm) = exercise ; say eh-zer-CHEE-tsyo; plural esercizi
++ correggere [correggo/correggi/corregge/corretto] = to correct ; stress: kor-REJ-jeh-reh ^ a red pen on a page
+Chi studia impara. = People who study learn. ~ impara>imparano ; impara
+Chi dorme non piglia{-|catches} pesci. = The early bird catches the worm. ~ non piglia>non pigliano ; dorme/dormono/dormire/dormito
+Chi ha finito può uscire. = Anyone who has finished can leave. ~ può uscire>possono uscire ; Chi/Che/Cui/Quale
+I bambini apprendono velocemente{-|quickly}. = Children learn quickly. ~ apprendono>apprende ; apprendono
+Ho appreso la notizia dal giornale. = I learned the news from the paper. ~ Ho appreso>Ho apprenduto ; appreso
+Ognuno ha il suo metodo di studio{-|study}. = Everyone has their own way of studying. ~ Ognuno ha>Ognuno hanno ; metodo
+Questo metodo funziona, provalo! = This method works, try it! ~ Questo metodo>Questa metodo ; metodo
+Durante la lezione prendo appunti. = I take notes during the lesson. ~ Durante la>Durante alla ; lezione
+Mi presti i tuoi appunti di storia? = Will you lend me your history notes? ~ i tuoi>tuoi ; appunti
+Scrivete un breve{-|short} riassunto del libro. = Write a short summary of the book. ~ del libro>di il libro ; riassunto/riassunti/lezione/memoria
+I riassunti mi aiutano a ricordare. = Summaries help me to remember. ~ mi aiutano>mi aiuta ; riassunti
+Prima dell'esame ripasso sempre con Sara. = Before an exam I always revise with Sara. ~ Prima dell'esame>Prima l'esame ; ripasso
+Hai ripassato la lezione di ieri? = Have you gone over yesterday's lesson? ~ Hai ripassato>Sei ripassato ; ripassato
+Nonna Rosa ha una memoria incredibile. = Nonna Rosa has an incredible memory. ~ una memoria>un memoria ; memoria
+Ho imparato la canzone a memoria. = I've learned the song by heart. ~ Ho imparato>Sono imparato ; canzone
+Mi distraggo facilmente{-|easily} con il telefono. = I easily get distracted by my phone. ~ Mi distraggo>Mi distraio ; distraggo
+Mi sono distratta e ho perso la fermata. = I got distracted and missed my stop. ~ Mi sono distratta>Mi ho distratta ; distratta
+
+Con questo rumore non riesco a concentrarmi. = I can't concentrate with this noise. ~ a concentrarmi>a concentro ; rumore
+Si concentra solo quando c'è silenzio. = He only concentrates when it's quiet. ~ c'è silenzio>ci sono silenzio ; concentra
+Di che argomento parla il libro? = What topic is the book about? ~ Di che argomento>Che argomento di ; argomento/metodo/memoria/pagine
+È un argomento interessante per tutti. = It's an interesting topic for everybody. ~ un argomento>un'argomento ; interessante
+Facciamo un esercizio alla volta. = Let's do one exercise at a time. ~ un esercizio>un'esercizio ; esercizio/memoria/idea/gioventù
+Gli esercizi sono a pagina venti. = The exercises are on page twenty. ~ Gli esercizi>I esercizi ; esercizi
+La professoressa corregge i compiti la sera. = The teacher marks homework in the evening. ~ i compiti>le compiti ; corregge
+Correggimi quando sbaglio, per favore! = Correct me when I make a mistake, please! ~ quando sbaglio>quando sbaglia io ; Correggimi/Correggere/Corretto/Corregge
+
+lesson: dato-che | Dato che... | school
+concept: causa | siccome piove, resto a casa; piove, perciò resto a casa: the reason first, or the result last.
++ siccome = since, as ; opens the sentence: say seek-KO-meh
++p dato-che | dato che | since, given that | Also visto che.
++ perciò = so, for that reason ; stress on the last letter: per-CHO
++ conseguenza (la) = consequence ; di conseguenza = as a result
++ obbligatorio [obbligatorio/obbligatoria] = compulsory ; hold the double b
++ frequentare [frequento/frequenti/frequenta/frequentato] = to attend ; frequentare un corso; also to see people often
++ assenza (l'f) = absence ; say as-SEN-tsa ^ an empty chair in a classroom
++ rinunciare [rinuncio/rinunci/rinuncia/rinunciato] = to give up, to do without ; with a: rinunciare a un viaggio
++ iscrizione (l'f) = enrolment, registration ; from iscriversi; say ees-kree-TSYOH-neh
++ scientifico [scientifico/scientifica] = scientific ; liceo scientifico; stress: shen-TEE-fee-ko
++ informatica (l'f) = computer science, IT ; stress: een-for-MA-tee-ka ^ a laptop with code
+Siccome piove, restiamo a casa. = As it's raining, we're staying at home. ~ Siccome piove>Siccome piova ; Siccome/Perciò/Quale/Chi
+Siccome non avevo studiato, ero nervoso. = As I hadn't studied, I was nervous. ~ ero nervoso>avevo nervoso ; studiato
+Dato che sei qui, aiutami con l'iscrizione! = Since you're here, help me with my enrolment! ~ sei qui>hai qui ; sei/sia/essere/hai
+Dato che mi piacciono i numeri, studio matematica. = Since I like numbers, I'm studying maths. ~ mi piacciono>mi piace ; numeri
+Voglio lavorare all'estero, perciò imparo le lingue. = I want to work abroad, so I'm learning languages. ~ Voglio lavorare>Voglio lavoro ; perciò/siccome/perché/quando
+Il corso era pieno, perciò ne ho scelto un altro. = The course was full, so I chose another one. ~ ne ho scelto>ne sono scelto ; perciò/siccome/quale/mentre
+Ogni scelta ha delle conseguenze. = Every choice has consequences. ~ delle conseguenze>dei conseguenze ; conseguenze
+La conseguenza è che devo ripetere l'esame. = The consequence is that I have to retake the exam. ~ devo ripetere>devo ripeto ; conseguenza
+L'inglese è obbligatorio in tutte le scuole. = English is compulsory in all schools. ~ è obbligatorio>ha obbligatorio ; obbligatorio
+La divisa non è obbligatoria. = Uniform isn't compulsory. ~ non è>non ha ; obbligatoria
+Frequento un corso di fotografia{-|photography}. = I'm attending a photography course. ~ un corso>una corso ; Frequento/Frequentare/Frequentato/Frequenta
+Da giovane frequentava il teatro. = When he was young he used to go to the theatre a lot. ~ il teatro>al teatro ; teatro
+Hai fatto troppe assenze quest'anno{anno}. = You've been absent too often this year. ~ troppe assenze>troppo assenze ; assenze
+La sua assenza non è una sorpresa. = His absence is no surprise. ~ La sua>Sua ; assenza
+Ho rinunciato al viaggio per studiare. = I gave up the trip to study. ~ al viaggio>il viaggio ; rinunciato
+Non voglio rinunciare ai miei sogni. = I don't want to give up my dreams. ~ ai miei>miei ; rinunciare/rinunciato/rinuncia/frequentato
+L'iscrizione costa cinquanta euro. = Enrolment costs fifty euros. ~ cinquanta euro>cinquanta euri ; costa
+Le iscrizioni sono aperte fino a venerdì. = Registration is open until Friday. ~ sono aperte>sono aperti ; iscrizioni
+Mio cugino fa il liceo scientifico. = My cousin goes to a science-focused secondary school. ~ il liceo>lo liceo ; scientifico
+È un articolo scientifico molto chiaro. = It's a very clear scientific article. ~ molto chiaro>molto chiara ; scientifico/scientifica/importanti/creative
+Ha scelto informatica perché le piacciono i computer. = She chose computer science because she likes computers. ~ le piacciono>le piace ; computer
+L'informatica è utile in molti lavori{|jobs}. = Computer science is useful in many jobs. ~ L'informatica>Il informatica ; L'informatica/L'esercizio/L'appunto/L'errore
+
+story: la-biblioteca-di-torino | Tutti in biblioteca
+gloss: spegnere/spegnete = to switch off
+Yuki: Emma, domani ho l'esame di storia della musica. Ho una paura{-|fear}! = Emma, I've got my music history exam tomorrow. I'm so scared!
+Emma: Chi studia non deve preoccuparsi. Hai ripassato tutto? = People who study don't have to worry. Have you revised everything?
+Yuki: Quasi. Siccome i vicini suonavano, sono venuta in biblioteca. = Almost. As the neighbours were playing music, I came to the library.
+Emma: Buona idea! Qui c'è silenzio. = Good idea! It's quiet here.
+Yuki: C'era silenzio. Poi è arrivato Luca. = It was quiet. Then Luca arrived.
+Luca: Ragazze! Anche voi qui? Vi faccio le domande io! Chi ha scritto... = Girls! You're here too? I'll ask you the questions! Who wrote...
+Bibliotecaria: Ssst{-|Shh}! Silenzio, per favore. = Shh! Quiet, please.
+Luca: Scusi! Allora, piano piano: chi ha inventato il pianoforte? = Sorry! Right, very quietly: who invented the piano?
+Yuki: Lo so a memoria: un italiano di Padova, più di trecento{-|three hundred} anni fa{-|ago}! = I know it by heart: an Italian from Padova, more than three hundred years ago!
+Luca: Esatto! Brava! = Exactly! Well done!
+Bibliotecaria: Signori{signore|ladies and gentlemen}! Chi parla deve uscire. = Please! People who talk have to leave.
+Emma: Ha ragione, ci scusi. Luca, spegni almeno la voce! = You're right, we're sorry. Luca, at least switch off your voice!
+Bibliotecaria: Un momento... Padova? Il pianoforte è nato a Firenze! Lì lavorava l'inventore{-|inventor}. = One moment... Padova? The piano was born in Florence! That's where the inventor worked.
+Yuki: Davvero? Grazie! Venga a studiare con noi, per favore! = Really? Thank you! Please, come and study with us!
+? Why did Yuki go to the library? | She works there | *It was noisy at home | She had lost her book
+? What does Luca do? | He plays the piano | He reads in silence | *He asks questions too loudly
+? What does Yuki learn from the librarian? | *where the piano was invented | when the exam is | how to take notes
+
+lesson: l-esame | L'esame | school
+concept: se-presente | se studi, passi; se piove, resteremo a casa: after se the normal verb, never the conditional.
++ scritto [scritto/scritta] = written ; esame scritto and esame orale
++ orale [orale/orali] = oral, spoken ; say o-RA-leh
++ bocciare [boccio/bocci/boccia/bocciato] = to fail (a student) ; mi hanno bocciato = I failed
++ promuovere [promuovo/promuovi/promuove/promosso] = to pass (a student), to promote ; stress: pro-MWO-veh-reh
++ ansia (l'f) = anxiety, nerves ; avere l'ansia; say AN-sya
++ tentativo (il) = attempt, try ; say ten-ta-TEE-vo
++p va-tutto-liscio | è andato tutto liscio | it all went smoothly | liscio = smooth.
++ commissione (la) = exam board; errand ; fare commissioni = to run errands
++ bloccarsi [blocco/blocchi/blocca/bloccato/bloccata] = to freeze, to get stuck ^ a lift stuck between two floors
++ copiare [copio/copi/copia/copiato] = to copy ^ a pupil looking at a neighbour's paper
++ merito (il) = merit, credit ; è merito tuo = it's thanks to you
+Se studi un po' ogni giorno, passi l'esame. = If you study a bit every day, you'll pass the exam. ~ Se studi>Se studieresti ; studi
+Se domani piove, prenderemo l'autobus. = If it rains tomorrow, we'll take the bus. ~ Se domani piove>Se domani pioverebbe ; prenderemo
+Se hai dubbi, chiedi alla professoressa! = If you have any doubts, ask the teacher! ~ alla professoressa>la professoressa ; dubbi/dubbio/risposta/domanda
+L'esame scritto{scritto|written} dura tre ore. = The written exam lasts three hours. ~ L'esame scritto>L'esame scrivuto ; scritto/scritte/severa/orali
+Le domande scritte{scritto|written} erano più facili. = The written questions were easier. ~ erano più facili>erano più facile ; scritte
+All'esame orale parlo sempre troppo. = I always talk too much in oral exams. ~ All'esame>A l'esame ; orale
+Le prove{-|tests} orali cominciano martedì. = The oral tests start on Tuesday. ~ orali>orale ; orali
+Mi hanno bocciato in matematica. = I failed maths. ~ Mi hanno>Mi sono ; bocciato
+Se non studio, mi bocciano. = If I don't study, they'll fail me. ~ mi bocciano>io bocciano ; bocciano
+Tutta la classe è stata promossa. = The whole class passed. ~ è stata promossa>ha stata promossa ; promossa
+Se prendo un bel voto, mi promuovono. = If I get a good mark, I'll pass the year. ~ un bel voto>un bello voto ; voto
+Prima degli esami mi viene{venire} l'ansia. = I get nervous before exams. ~ Prima degli esami>Prima gli esami ; l'ansia/l'amico/l'errore/l'orologio
+Per calmare l'ansia respiro a fondo{-|deeply}. = I breathe deeply to calm my nerves. ~ Per calmare>Per calmo ; respiro
+Ho passato l'esame al primo tentativo. = I passed the exam at the first attempt. ~ al primo>a il primo ; tentativo
+Dopo tre tentativi ce l'ha fatta{fare|managed it}. = After three tries she managed it. ~ tre tentativi>tre tentativo ; tentativi
+È andato tutto liscio, sono contenta! = It all went smoothly, I'm happy! ~ È andato>Ha andato ; contenta
+Non sempre va{andare|goes} tutto liscio{-|smooth}. = Things don't always go smoothly. ~ Non sempre>No sempre ; sempre/mai/niente/nessuno
+La commissione era gentile con i candidati. = The exam board was kind to the candidates. ~ era gentile>era gentili ; commissione
+Il sabato faccio sempre le commissioni. = On Saturdays I always run errands. ~ le commissioni>i commissioni ; commissioni
+All'orale mi sono bloccata alla prima domanda. = In the oral exam I froze at the first question. ~ mi sono bloccata>mi ho bloccata ; bloccata
+L'ascensore si blocca almeno una volta al mese. = The lift gets stuck at least once a month. ~ si blocca>si bloccano ; blocca
+Chi copia non impara niente. = People who copy don't learn anything. ~ Chi copia>Chi copiano ; copia
+Ha copiato l'esercizio da un compagno. = He copied the exercise from a classmate. ~ Ha copiato>È copiato ; copiato
+Se ho passato l'esame è merito tuo. = If I've passed the exam, it's thanks to you. ~ è merito tuo>è merito tua ; merito/ansia/memoria/conseguenza
+Il merito è di tutta la squadra. = The credit goes to the whole team. ~ di tutta la>di tutto la ; merito
+
+lesson: imparare-sempre | Imparare sempre | work
+concept: contrasto-idee | anche se lavoro, studio la sera; lavoro, però studio: the obstacle and what happens all the same.
++ formazione (la) = training, education ; say for-ma-TSYOH-neh
++ pubblico [pubblico/pubblica/pubblici/pubbliche] = public ; the plural is pubblici; stress: PUB-blee-ko
++ privato [privato/privata] = private
++ crescita (la) = growth ; stress on the first part: KREH-shee-ta; from crescere ^ a small plant growing taller
++ stimolante [stimolante/stimolanti] = stimulating, inspiring
++p mettere-in-pratica | mettere in pratica | to put into practice | pratica = practice.
++p a-distanza | a distanza | remote, at a distance | un corso a distanza = an online course
++ adulto [adulto/adulta] (l'm) = adult ; say a-DOOL-to
++ scopo (il) = purpose, aim ; a scopo di = for the purpose of
++ sforzo (lo) = effort ; say SFOR-tso ^ a person pushing a big stone
++ continuo [continuo/continua] = continuous ; stress: kon-TEE-nwo
+Anche se lavoro, studio la sera. = Even though I work, I study in the evenings. ~ Anche se>Anche ; studio
+Ho settanta anni, però voglio imparare ancora. = I'm seventy, but I still want to learn. ~ Ho settanta anni>Sono settanta anni ; imparare
+La formazione dura due anni. = The training lasts two years. ~ La formazione>Il formazione ; formazione
+Per questo mestiere ci vuole una buona formazione. = For this trade you need good training. ~ una buona>un buona ; formazione
+Frequenta una scuola pubblica{pubblico|public}. = She goes to a state school. ~ pubblica>pubblico ; pubblica/pubblico/privati/pubblicare
+I concerti nei giardini pubblici sono gratuiti. = The concerts in the public gardens are free. ~ giardini pubblici>giardini pubblica ; pubblici/pubblica/pubblicare/pubblico
+Prende lezioni private di pianoforte. = He takes private piano lessons. ~ lezioni private>lezioni privati ; private
+È una strada privata, non si può passare. = It's a private road, you can't go through. ~ privata>privato ; privata
+La crescita di un bambino è veloce. = A child grows fast. ~ La crescita>Il crescita ; crescita
+Ogni difficoltà{-|difficulty} è un'occasione di crescita. = Every difficulty is a chance to grow. ~ un'occasione>un occasione ; crescita/commissione/ansia/memoria
+Il corso era davvero stimolante. = The course was really inspiring. ~ era davvero>aveva davvero ; stimolante
+Cerco un ambiente stimolante. = I'm looking for a stimulating environment. ~ un ambiente>un'ambiente ; stimolante
+Adesso devo [mettere in pratica|put into practice]mettere-in-pratica quello che{|what} ho imparato. = Now I have to put what I've learned into practice. ~ ho imparato>sono imparato ; imparato
+È facile da dire, difficile da mettere in pratica. = It's easy to say, hard to put into practice. ~ facile da dire>facile a dire ; difficile
+Seguo un corso [a distanza|online]a-distanza. = I'm taking an online course. ~ Seguo>Seguisco ; corso
+Le lezioni a distanza mi stancano{-|tire} di più. = Online lessons tire me more. ~ mi stancano>mi stanca ; lezioni
+Gli adulti imparano in modo{-|way} diverso. = Adults learn in a different way. ~ Gli adulti>I adulti ; adulti
+C'è un corso di nuoto{-|swimming} per adulti. = There's a swimming course for adults. ~ C'è>Ci sono ; corso
+Lo scopo del corso è parlare senza paura{-|fear}. = The aim of the course is to speak without fear. ~ Lo scopo>Il scopo ; scopo/formazione/crescita/memoria
+Studio solo per piacere, senza uno scopo preciso. = I study just for pleasure, without a precise aim. ~ uno scopo>un scopo ; scopo
+Con un piccolo sforzo si può fare. = With a little effort it can be done. ~ un piccolo sforzo>uno piccolo sforzo ; sforzo
+Tutti i tuoi sforzi sono serviti{servire|have been useful}. = All your efforts have paid off. ~ Tutti i tuoi>Tutti tuoi ; sforzi
+La formazione continua{continuo|continuous} è importante in ogni lavoro. = Continuous training is important in every job. ~ in ogni lavoro>in ogni lavori ; continua
+Il rumore continuo{continuo|constant} del traffico mi dà fastidio. = The constant noise of the traffic bothers me. ~ mi dà fastidio>mi do fastidio ; traffico
+
+task: spiega-le-tue-scelte | Someone asks why you are studying Italian, or another subject. Explain your reasons, say how you study, what is difficult and what you do about it, what will happen if you keep going, and what you'd like to do with it.
+- give your reasons: perché | dato che | siccome | perciò | motivo | per lavoro | mi piace | voglio | per parlare | per capire | famiglia
+- say how you study: prendo appunti | ripasso | corso | esercizi | metodo | ogni giorno | a memoria | a distanza | ascolto | leggo | guardo | applicazione
+- say what is difficult and what you do about it: difficile | anche se | però | mi distraggo | mi blocco | non riesco | errori | dimentico | ansia | sforzo | memoria | concentrarmi
+- say what will happen if you keep going: se studio | se continuo | se imparo | se passo | potrò | sarò | riuscirò | farò | parlerò | capirò | andrò
+- say what you'd like to do: vorrei | mi piacerebbe | spero di | sogno | voglio | lavorare | viaggiare | vivere | scopo
+model: Studio italiano perché mia nonna è nata a Palermo. Ripasso ogni giorno e prendo appunti. I tempi dei verbi{-|verbs} sono difficili, però non mi arrabbio quando sbaglio. Se continuo così, l'estate prossima potrò parlare con i miei cugini. Un giorno vorrei vivere in Italia per qualche mese.
