@@ -3,18 +3,20 @@
 | Level | Units | Lessons | Our new items (words, phrases, ideas) | Official words (running total) | State |
 | --- | --- | --- | --- | --- | --- |
 | A1 | 15 | 63 | 633 (577 words, 31 phrases, 25 ideas) | 690 | written |
-| A2 | 12 | 60 | about 600 | 1,270 | planned |
-| B1 | 15 | 75 | about 750 | 2,040 | planned |
+| A2 | 12 | 60 | 689 (637 words, 8 phrases, 44 ideas) | 1,270 | written |
+| B1 | 15 | 75 | 799 (750 words, 21 phrases, 28 ideas) | 2,040 | written |
+
+In all: 42 units, 198 lessons, 1,964 words and 60 phrases, about 4,000 sentences, 42 stories, 44 tasks.
 
 Each unit has 4 or 5 lessons of 8–12 new items, a story, a speaking task that also works in writing, a speed round and one unit test at the end.
-Our running total ends a little below the official one at each level, which counts words only.
+Our running total of words and phrases (608, 1,253, 2,024) ends a little below the official one at each level.
 The order is a single line for now: each unit needs the one before. That keeps every sentence safe, since it only uses words already taught.
-The strategy asks for a network with forks and optional dead ends. That changes which words a unit may use, so it has to be decided before A2 is written (questions in `progress.md`).
+The strategy asks for a network with forks and optional dead ends. Opening it into a network means deciding which units may skip which others, and checking their sentences for words from the skipped ones; the check names every such word (questions in `progress.md`).
 Most units keep five lessons, as the Italian course does, though the strategy speaks of three or four.
 
 **Kept neutral:** family stories, borders, languages and services are treated as everyday life, without politics. In the eagle hunter’s unit the bird and its training are shown, no killing.
 
-**The people:** Anna, from London, learns Kazakh in Almaty. Asan and his sister Asel, their grandfather Saken and Apa, Anna’s fellow student Tom. All are invented. The journey starts in Almaty and ends A1 in Ulgii.
+**The people:** Anna, from London, learns Kazakh in Almaty. Asan and his sister Asel, their grandfather Saken and Apa, Anna’s fellow student Tom. All are invented. The journey starts in Almaty and ends A1 in Ulgii. Dana, a neighbour, joins them in A2.
 
 ## The script
 
@@ -63,7 +65,7 @@ The nine special letters: ә қ і ң ұ ғ in units 1 and 2, ү ө in unit 3, �
 | Post a short greeting or invitation online | 12, 15 (the tasks, written) |
 | Pass on a simple time, place or price | 5, 6, 7 |
 
-## The CEFR can-dos of A2 and B1 and where they are planned
+## The CEFR can-dos of A2 and B1 and where they are
 
 | A2 | Unit |
 | --- | --- |

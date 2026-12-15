@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Writes ../plan.md from courses/kk.json, the A1 pack, planned.json and plan-intro.md."""
+"""Writes ../plan.md from courses/kk.json, the A1 pack, the packs, planned.json and plan-intro.md."""
 import json, os
 H = os.path.dirname(os.path.abspath(__file__)); R = os.path.dirname(H)
 J = lambda p: json.load(open(p, encoding="utf8"))
@@ -16,7 +16,14 @@ for n, u in enumerate(course["units"][:len(pack["units"])], 1):
     st = next(x for x in pack["stories"] if any(s.get("story", "").endswith("/" + x["id"]) for s in u["path"])); tk = next(x for x in pack["tasks"] if any(s.get("speaking", "").endswith("/" + x["id"]) for s in u["path"]))
     o += ["", f"Story: *{st['title']}*. Task: {tk['prompt']}", ""]
 for lv, name in (("a2", "A2"), ("b1", "B1")):
+    pk = J(f"{R}/packs/kk-{lv}.json"); cat = {**cat, **pk["patterns"]}; of = J(f"{H}/stops-{lv}.json")
     us = [u for u in course["units"] if planned.get(u["id"], {}).get("level") == lv]
-    o += [f"## {name}, planned ({len(us)} units, 5 lessons each)", "", "| Unit | Place | Can do | Grammar | Lessons |", "| --- | --- | --- | --- | --- |"]
-    o += [f"| **{u['title']}** | {places[u['place']]['name']} | {u['canDo']} | {planned[u['id']]['grammar']} | {'; '.join(planned[u['id']]['lessons'])} |" for u in us] + [""]
+    o += [f"## {name}, unit by unit (written)", ""]
+    for n, u in enumerate(us, 1):
+        o += [f"### {n}. {u['title']} · {places[u['place']]['name']}", "", f"**Can do:** {u['canDo']}.", "", "| Lesson | Idea | New words and phrases |", "| --- | --- | --- |"]
+        for l in (x for x in pk["lessons"] if x["unit"] == u["id"]):
+            c = l["concept"] and l["concept"]["pattern"]
+            o.append(f"| {l['title']} | {(cat[c]['name'] if c in cat else names[c]) if c else '–'} | {', '.join([pk['chunks'][p]['text'] for p in l['phrases']] + [w['lemma'] for w in l['words']])} |")
+        st = next(x for x in pk["stories"] if x["id"] == of[u["id"]]["story"]); tk = [x for x in pk["tasks"] if x["id"] in of[u["id"]]["tasks"]]
+        o += ["", f"Story: *{st['title']}*. Task: {' / '.join(t['prompt'] for t in tk)}", ""]
 open(f"{R}/plan.md", "w", encoding="utf8").write("\n".join(o) + "\n")
