@@ -177,11 +177,11 @@ l Әсел | Бұл — көзқарас емес, карта! | That’s not a 
 l Дана | Бір жағынан, тау алыс, екінші жағынан, мұражай жабық… | On the one hand the mountains are far, on the other the museum is closed…
 l Апа | Балалар, менде бауырсақ бар. | Children, I have bauyrsaq.
 l Асан | Апа! Сіз де осы чатта ма едіңіз? | Apa! Are you in this chat too?
-l Апа | Иә. Екі күн бойы дауласып жатырсыңдар. Келесіңдер ме? | Yes. You’ve been arguing for two days. Are you coming?
+l Апа | Иә. Екі күн дауласып жатырсыңдар. Келесіңдер ме? | Yes. You’ve been arguing for two days. Are you coming?
 l Том | Толығымен келісемін! | I fully agree!
 g чат | chat
 g дауласу | to argue
-g бойы | for, throughout
+~
 q Where does Asan want to go? | to the mountains; to the sea; to the museum
 q Why can’t they go to the sea? | There’s no sea in Almaty.; It’s too cold.; Tom is ill.
 q Who was reading the chat all along? | Apa; the teacher; Saken

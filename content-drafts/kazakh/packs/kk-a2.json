@@ -80522,16 +80522,20 @@
     },
     {
      "who": "Асан",
-     "text": "Енді төбені көріп тұрмын.",
-     "means": "Now I can see the ceiling.",
+     "text": "Енді тек шамды көріп тұрмын.",
+     "means": "Now I can only see the lamp.",
      "words": [
       [
        "Енді",
        "енді"
       ],
       [
-       "төбені",
-       "төбе"
+       "тек",
+       "тек"
+      ],
+      [
+       "шамды",
+       "шам"
       ],
       [
        "көріп",
@@ -80576,24 +80580,24 @@
     },
     {
      "who": "Асан",
-     "text": "Камераны төмен қаратыңыз. Міне, палауды көрдім!",
-     "means": "Point the camera down. There, I can see the pilaf!",
+     "text": "Телефонды төмен ұстаңыз. Жақсы, палауды көрдім!",
+     "means": "Hold the phone lower. Good, I can see the pilaf!",
      "words": [
       [
-       "Камераны",
-       "камера"
+       "Телефонды",
+       "телефон"
       ],
       [
        "төмен",
        "төмен"
       ],
       [
-       "қаратыңыз.",
-       "қарату"
+       "ұстаңыз.",
+       "ұстау"
       ],
       [
-       "Міне,",
-       "міне"
+       "Жақсы,",
+       "жақсы"
       ],
       [
        "палауды",
@@ -80653,19 +80657,15 @@
     },
     {
      "who": "Апа",
-     "text": "Онда өзің кел. Бес минуттан кейін күтемін!",
+     "text": "Өзің кел! Бес минуттан кейін күтемін!",
      "means": "Then come yourself. I’m expecting you in five minutes!",
      "words": [
       [
-       "Онда",
-       "онда"
-      ],
-      [
-       "өзің",
+       "Өзің",
        "өз"
       ],
       [
-       "кел.",
+       "кел!",
        "келу"
       ],
       [
@@ -80687,19 +80687,13 @@
      ]
     }
    ],
-   "glossed": {
-    "төбе": "ceiling",
-    "камера": "camera",
-    "қарату": "to point towards",
-    "міне": "here, there it is",
-    "онда": "then"
-   },
+   "glossed": {},
    "questions": [
     {
      "q": "What does Asan see first?",
      "options": [
       "the pilaf",
-      "the ceiling",
+      "her kitchen",
       "Apa’s ear"
      ],
      "answer": 2

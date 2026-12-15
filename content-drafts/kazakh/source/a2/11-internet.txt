@@ -174,18 +174,13 @@ l Асан | Апа, мен тек сіздің құлағыңызды көрі�
 l Апа | Не? Қаттырақ айт! | What? Say it louder!
 l Асан | Телефонды құлағыңыздан алыңыз! Бұл — бейнеқоңырау! | Take the phone away from your ear! This is a video call!
 l Апа | Ой! Енді қалай? | Ah! And now?
-l Асан | Енді төбені көріп тұрмын. | Now I can see the ceiling.
+l Асан | Енді тек шамды көріп тұрмын. | Now I can only see the lamp.
 l Апа | Балам, мен саған палау көрсеткім келді… | My child, I wanted to show you the pilaf…
-l Асан | Камераны төмен қаратыңыз. Міне, палауды көрдім! | Point the camera down. There, I can see the pilaf!
+l Асан | Телефонды төмен ұстаңыз. Жақсы, палауды көрдім! | Hold the phone lower. Good, I can see the pilaf!
 l Апа | Дәмі қалай? | How does it taste?
 l Асан | Апа, дәм интернет арқылы келмейді ғой! | Apa, taste doesn’t come over the internet!
-l Апа | Онда өзің кел. Бес минуттан кейін күтемін! | Then come yourself. I’m expecting you in five minutes!
-g төбе | ceiling
-g камера | camera
-g қарату | to point towards
-g міне | here, there it is
-g онда | then
-q What does Asan see first? | Apa’s ear; the pilaf; the ceiling
+l Апа | Өзің кел! Бес минуттан кейін күтемін! | Then come yourself. I’m expecting you in five minutes!
+q What does Asan see first? | Apa’s ear; the pilaf; her kitchen
 q What does Apa want to show him? | the pilaf; a photo; her new phone
 q What doesn’t the internet carry? | taste; sound; pictures
 q What should Asan do? | come himself; call again; send a photo

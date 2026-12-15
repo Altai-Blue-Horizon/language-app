@@ -701,25 +701,25 @@
    ],
    "path": [
     {
-     "lesson": "kk-a2/zhol-1"
+     "lesson": "kk-a2/bilet-keste"
     },
     {
-     "lesson": "kk-a2/zhol-2"
+     "lesson": "kk-a2/habarlandyru"
     },
     {
-     "story": "kk-a2/zhol-story"
+     "speaking": "kk-a2/zhol-vokzal"
     },
     {
-     "lesson": "kk-a2/zhol-3"
+     "lesson": "kk-a2/vokzalda"
     },
     {
-     "lesson": "kk-a2/zhol-4"
+     "lesson": "kk-a2/kolikpen"
     },
     {
-     "speaking": "kk-a2/zhol-task"
+     "lesson": "kk-a2/zhogalgan-zhuk"
     },
     {
-     "lesson": "kk-a2/zhol-5"
+     "story": "kk-a2/kimnin-shamadany"
     },
     {
      "speed": true
@@ -739,25 +739,25 @@
    ],
    "path": [
     {
-     "lesson": "kk-a2/auyl-1"
+     "lesson": "kk-a2/auyl-omiri"
     },
     {
-     "lesson": "kk-a2/auyl-2"
+     "lesson": "kk-a2/mal"
     },
     {
-     "story": "kk-a2/auyl-story"
+     "lesson": "kk-a2/ui-sharuasy"
     },
     {
-     "lesson": "kk-a2/auyl-3"
+     "lesson": "kk-a2/ozen-kol"
     },
     {
-     "lesson": "kk-a2/auyl-4"
+     "lesson": "kk-a2/qala-men-auyl"
     },
     {
-     "speaking": "kk-a2/auyl-task"
+     "story": "kk-a2/eshki"
     },
     {
-     "lesson": "kk-a2/auyl-5"
+     "speaking": "kk-a2/auyl-qala"
     },
     {
      "speed": true
@@ -777,25 +777,25 @@
    ],
    "path": [
     {
-     "lesson": "kk-a2/oqu-1"
+     "lesson": "kk-a2/pander"
     },
     {
-     "lesson": "kk-a2/oqu-2"
+     "lesson": "kk-a2/emtihan"
     },
     {
-     "story": "kk-a2/oqu-story"
+     "speaking": "kk-a2/oqu-zhospar"
     },
     {
-     "lesson": "kk-a2/oqu-3"
+     "lesson": "kk-a2/mektep-erezhesi"
     },
     {
-     "lesson": "kk-a2/oqu-4"
+     "story": "kk-a2/tarih-emtihany"
     },
     {
-     "speaking": "kk-a2/oqu-task"
+     "lesson": "kk-a2/zhosparym"
     },
     {
-     "lesson": "kk-a2/oqu-5"
+     "lesson": "kk-a2/kitaphanada"
     },
     {
      "speed": true
@@ -815,25 +815,28 @@
    ],
    "path": [
     {
-     "lesson": "kk-a2/zhumys-izdeu-1"
+     "lesson": "kk-a2/qyzmetter"
     },
     {
-     "lesson": "kk-a2/zhumys-izdeu-2"
+     "lesson": "kk-a2/tazhiribe"
     },
     {
-     "story": "kk-a2/zhumys-izdeu-story"
+     "speaking": "kk-a2/zhumys-suhbat"
     },
     {
-     "lesson": "kk-a2/zhumys-izdeu-3"
+     "lesson": "kk-a2/suhbat"
     },
     {
-     "lesson": "kk-a2/zhumys-izdeu-4"
+     "lesson": "kk-a2/zhumystagy-hat"
     },
     {
-     "speaking": "kk-a2/zhumys-izdeu-task"
+     "speaking": "kk-a2/zhumys-habar"
     },
     {
-     "lesson": "kk-a2/zhumys-izdeu-5"
+     "lesson": "kk-a2/aripter"
+    },
+    {
+     "story": "kk-a2/tomnyn-suhbaty"
     },
     {
      "speed": true
@@ -853,25 +856,25 @@
    ],
    "path": [
     {
-     "lesson": "kk-a2/dariger-1"
+     "lesson": "kk-a2/qabyldau"
     },
     {
-     "lesson": "kk-a2/dariger-2"
+     "lesson": "kk-a2/belgiler"
     },
     {
-     "story": "kk-a2/dariger-story"
+     "speaking": "kk-a2/dariger-keneh"
     },
     {
-     "lesson": "kk-a2/dariger-3"
+     "lesson": "kk-a2/darihanada"
     },
     {
-     "lesson": "kk-a2/dariger-4"
+     "lesson": "kk-a2/daryger-kenesi"
     },
     {
-     "speaking": "kk-a2/dariger-task"
+     "lesson": "kk-a2/oqigha"
     },
     {
-     "lesson": "kk-a2/dariger-5"
+     "story": "kk-a2/asannyn-tizesi"
     },
     {
      "speed": true
@@ -891,25 +894,25 @@
    ],
    "path": [
     {
-     "lesson": "kk-a2/mereke-1"
+     "lesson": "kk-a2/uilenu-toiy"
     },
     {
-     "lesson": "kk-a2/mereke-2"
+     "lesson": "kk-a2/nauryz-toiy"
     },
     {
-     "story": "kk-a2/mereke-story"
+     "story": "kk-a2/at-pen-tort"
     },
     {
-     "lesson": "kk-a2/mereke-3"
+     "lesson": "kk-a2/syilyq-tilek"
     },
     {
-     "lesson": "kk-a2/mereke-4"
+     "lesson": "kk-a2/oyin-sauyq"
     },
     {
-     "speaking": "kk-a2/mereke-task"
+     "lesson": "kk-a2/toidan-son"
     },
     {
-     "lesson": "kk-a2/mereke-5"
+     "speaking": "kk-a2/mereke-aityp"
     },
     {
      "speed": true
@@ -929,25 +932,25 @@
    ],
    "path": [
     {
-     "lesson": "kk-a2/internet-1"
+     "lesson": "kk-a2/qonyrau"
     },
     {
-     "lesson": "kk-a2/internet-2"
+     "lesson": "kk-a2/habar-qaldyru"
     },
     {
-     "story": "kk-a2/internet-story"
+     "story": "kk-a2/apa-qoniraui"
     },
     {
-     "lesson": "kk-a2/internet-3"
+     "lesson": "kk-a2/sait-qupiiasoz"
     },
     {
-     "lesson": "kk-a2/internet-4"
+     "speaking": "kk-a2/internet-qonyrau"
     },
     {
-     "speaking": "kk-a2/internet-task"
+     "lesson": "kk-a2/foto-beine"
     },
     {
-     "lesson": "kk-a2/internet-5"
+     "lesson": "kk-a2/masele-komek"
     },
     {
      "speed": true
@@ -967,25 +970,25 @@
    ],
    "path": [
     {
-     "lesson": "kk-a2/altai-1"
+     "lesson": "kk-a2/dayindyq"
     },
     {
-     "lesson": "kk-a2/altai-2"
+     "lesson": "kk-a2/zholda-tauda"
     },
     {
-     "story": "kk-a2/altai-story"
+     "lesson": "kk-a2/tabigat"
     },
     {
-     "lesson": "kk-a2/altai-3"
+     "lesson": "kk-a2/kutpegen-oqigha"
     },
     {
-     "lesson": "kk-a2/altai-4"
+     "lesson": "kk-a2/eske-alu"
     },
     {
-     "speaking": "kk-a2/altai-task"
+     "story": "kk-a2/tundegi-qonaq"
     },
     {
-     "lesson": "kk-a2/altai-5"
+     "speaking": "kk-a2/altai-sapar"
     },
     {
      "speed": true
@@ -1005,25 +1008,25 @@
    ],
    "path": [
     {
-     "lesson": "kk-b1/tarih-1"
+     "lesson": "kk-b1/zheti-ata"
     },
     {
-     "lesson": "kk-b1/tarih-2"
+     "lesson": "kk-b1/konystanu"
     },
     {
-     "story": "kk-b1/tarih-story"
+     "lesson": "kk-b1/eski-foto"
     },
     {
-     "lesson": "kk-b1/tarih-3"
+     "story": "kk-b1/fotodagy-kim"
     },
     {
-     "lesson": "kk-b1/tarih-4"
+     "lesson": "kk-b1/estelikter"
     },
     {
-     "speaking": "kk-b1/tarih-task"
+     "speaking": "kk-b1/tarih-otbasy"
     },
     {
-     "lesson": "kk-b1/tarih-5"
+     "lesson": "kk-b1/alystagy-qazaqtar"
     },
     {
      "speed": true
@@ -1043,25 +1046,25 @@
    ],
    "path": [
     {
-     "lesson": "kk-b1/pikir-1"
+     "lesson": "kk-b1/pikirim"
     },
     {
-     "lesson": "kk-b1/pikir-2"
+     "lesson": "kk-b1/kelisemin"
     },
     {
-     "story": "kk-b1/pikir-story"
+     "speaking": "kk-b1/pikir-qala-auyl"
     },
     {
-     "lesson": "kk-b1/pikir-3"
+     "lesson": "kk-b1/sebepter"
     },
     {
-     "lesson": "kk-b1/pikir-4"
+     "lesson": "kk-b1/qaida-turgan-zhaqsy"
     },
     {
-     "speaking": "kk-b1/pikir-task"
+     "lesson": "kk-b1/zhelide-talqylau"
     },
     {
-     "lesson": "kk-b1/pikir-5"
+     "story": "kk-b1/chattagy-dau"
     },
     {
      "speed": true
@@ -1081,25 +1084,25 @@
    ],
    "path": [
     {
-     "lesson": "kk-b1/zhumys-alemi-1"
+     "lesson": "kk-b1/tuiindeme"
     },
     {
-     "lesson": "kk-b1/zhumys-alemi-2"
+     "lesson": "kk-b1/zhumysqa-suhbat"
     },
     {
-     "story": "kk-b1/zhumys-alemi-story"
+     "speaking": "kk-b1/zhumys-hat"
     },
     {
-     "lesson": "kk-b1/zhumys-alemi-3"
+     "lesson": "kk-b1/zhauapkershilik"
     },
     {
-     "lesson": "kk-b1/zhumys-alemi-4"
+     "lesson": "kk-b1/zhinalysta"
     },
     {
-     "speaking": "kk-b1/zhumys-alemi-task"
+     "lesson": "kk-b1/kelisimshart"
     },
     {
-     "lesson": "kk-b1/zhumys-alemi-5"
+     "story": "kk-b1/tuiindeme-mysyq"
     },
     {
      "speed": true
@@ -1119,25 +1122,25 @@
    ],
    "path": [
     {
-     "lesson": "kk-b1/bilim-1"
+     "lesson": "kk-b1/zertteu"
     },
     {
-     "lesson": "kk-b1/bilim-2"
+     "lesson": "kk-b1/qalai-zhasalady"
     },
     {
-     "story": "kk-b1/bilim-story"
+     "lesson": "kk-b1/onertabys"
     },
     {
-     "lesson": "kk-b1/bilim-3"
+     "lesson": "kk-b1/qashyqtan-oqu"
     },
     {
-     "lesson": "kk-b1/bilim-4"
+     "lesson": "kk-b1/baiandama"
     },
     {
-     "speaking": "kk-b1/bilim-task"
+     "story": "kk-b1/tomnyn-onertabysy"
     },
     {
-     "lesson": "kk-b1/bilim-5"
+     "speaking": "kk-b1/bilim-tusindir"
     },
     {
      "speed": true
@@ -1157,25 +1160,25 @@
    ],
    "path": [
     {
-     "lesson": "kk-b1/salt-dastur-1"
+     "lesson": "kk-b1/tusaukeser"
     },
     {
-     "lesson": "kk-b1/salt-dastur-2"
+     "lesson": "kk-b1/suiinshi"
     },
     {
-     "story": "kk-b1/salt-dastur-story"
+     "story": "kk-b1/suiinshige-ne"
     },
     {
-     "lesson": "kk-b1/salt-dastur-3"
+     "lesson": "kk-b1/qonaqasy"
     },
     {
-     "lesson": "kk-b1/salt-dastur-4"
+     "lesson": "kk-b1/at-atau"
     },
     {
-     "speaking": "kk-b1/salt-dastur-task"
+     "lesson": "kk-b1/manin-tusindiru"
     },
     {
-     "lesson": "kk-b1/salt-dastur-5"
+     "speaking": "kk-b1/salt-tusindir"
     },
     {
      "speed": true
@@ -1195,25 +1198,25 @@
    ],
    "path": [
     {
-     "lesson": "kk-b1/koshpendiler-1"
+     "lesson": "kk-b1/kiiz-ui"
     },
     {
-     "lesson": "kk-b1/koshpendiler-2"
+     "lesson": "kk-b1/kosh-zholy"
     },
     {
-     "story": "kk-b1/koshpendiler-story"
+     "speaking": "kk-b1/koshpendi-omir"
     },
     {
-     "lesson": "kk-b1/koshpendiler-3"
+     "lesson": "kk-b1/tort-tulik"
     },
     {
-     "lesson": "kk-b1/koshpendiler-4"
+     "lesson": "kk-b1/kiiz-basu"
     },
     {
-     "speaking": "kk-b1/koshpendiler-task"
+     "lesson": "kk-b1/qoloner"
     },
     {
-     "lesson": "kk-b1/koshpendiler-5"
+     "story": "kk-b1/ui-qurdyq"
     },
     {
      "speed": true
@@ -1233,25 +1236,25 @@
    ],
    "path": [
     {
-     "lesson": "kk-b1/tabigat-1"
+     "lesson": "kk-b1/aral"
     },
     {
-     "lesson": "kk-b1/tabigat-2"
+     "lesson": "kk-b1/su-men-topyraq"
     },
     {
-     "story": "kk-b1/tabigat-story"
+     "story": "kk-b1/aral-kemesi"
     },
     {
-     "lesson": "kk-b1/tabigat-3"
+     "lesson": "kk-b1/qaldyq"
     },
     {
-     "lesson": "kk-b1/tabigat-4"
+     "speaking": "kk-b1/tabigat-oi"
     },
     {
-     "speaking": "kk-b1/tabigat-task"
+     "lesson": "kk-b1/an-qorgau"
     },
     {
-     "lesson": "kk-b1/tabigat-5"
+     "lesson": "kk-b1/klimat"
     },
     {
      "speed": true
@@ -1271,25 +1274,25 @@
    ],
    "path": [
     {
-     "lesson": "kk-b1/densaulyq-omir-1"
+     "lesson": "kk-b1/uiqy-kuizelis"
     },
     {
-     "lesson": "kk-b1/densaulyq-omir-2"
+     "lesson": "kk-b1/tamaq-adeti"
     },
     {
-     "story": "kk-b1/densaulyq-omir-story"
+     "speaking": "kk-b1/densaulyq-kenes"
     },
     {
-     "lesson": "kk-b1/densaulyq-omir-3"
+     "lesson": "kk-b1/sport-kush"
     },
     {
-     "lesson": "kk-b1/densaulyq-omir-4"
+     "lesson": "kk-b1/aurukhanada"
     },
     {
-     "speaking": "kk-b1/densaulyq-omir-task"
+     "lesson": "kk-b1/aqyl-kenes"
     },
     {
-     "lesson": "kk-b1/densaulyq-omir-5"
+     "story": "kk-b1/salauatty-apta"
     },
     {
      "speed": true
@@ -1309,25 +1312,25 @@
    ],
    "path": [
     {
-     "lesson": "kk-b1/oner-1"
+     "lesson": "kk-b1/abai-sozi"
     },
     {
-     "lesson": "kk-b1/oner-2"
+     "lesson": "kk-b1/dombyra-kui"
     },
     {
-     "story": "kk-b1/oner-story"
+     "lesson": "kk-b1/film-turaly"
     },
     {
-     "lesson": "kk-b1/oner-3"
+     "speaking": "kk-b1/oner-film"
     },
     {
-     "lesson": "kk-b1/oner-4"
+     "lesson": "kk-b1/teatrda"
     },
     {
-     "speaking": "kk-b1/oner-task"
+     "story": "kk-b1/fantastika-ma"
     },
     {
-     "lesson": "kk-b1/oner-5"
+     "lesson": "kk-b1/kitap-oqu"
     },
     {
      "speed": true
@@ -1347,25 +1350,25 @@
    ],
    "path": [
     {
-     "lesson": "kk-b1/sayahat-1"
+     "lesson": "kk-b1/brondau"
     },
     {
-     "lesson": "kk-b1/sayahat-2"
+     "lesson": "kk-b1/keshigu"
     },
     {
-     "story": "kk-b1/sayahat-story"
+     "speaking": "kk-b1/sayahat-shagym"
     },
     {
-     "lesson": "kk-b1/sayahat-3"
+     "lesson": "kk-b1/shagym-aitu"
     },
     {
-     "lesson": "kk-b1/sayahat-4"
+     "story": "kk-b1/kimnin-bolmesi"
     },
     {
-     "speaking": "kk-b1/sayahat-task"
+     "lesson": "kk-b1/saqtandyru-politsiia"
     },
     {
-     "lesson": "kk-b1/sayahat-5"
+     "lesson": "kk-b1/kenester"
     },
     {
      "speed": true
@@ -1385,25 +1388,25 @@
    ],
    "path": [
     {
-     "lesson": "kk-b1/aqparat-1"
+     "lesson": "kk-b1/taqyryptar"
     },
     {
-     "lesson": "kk-b1/aqparat-2"
+     "lesson": "kk-b1/qysqa-habar"
     },
     {
-     "story": "kk-b1/aqparat-story"
+     "speaking": "kk-b1/aqparat-jetkizu"
     },
     {
-     "lesson": "kk-b1/aqparat-3"
+     "lesson": "kk-b1/aua-raiy-men-zhol"
     },
     {
-     "lesson": "kk-b1/aqparat-4"
+     "lesson": "kk-b1/tilshi"
     },
     {
-     "speaking": "kk-b1/aqparat-task"
+     "story": "kk-b1/sensatsiia"
     },
     {
-     "lesson": "kk-b1/aqparat-5"
+     "lesson": "kk-b1/shyn-ba"
     },
     {
      "speed": true
@@ -1423,25 +1426,25 @@
    ],
    "path": [
     {
-     "lesson": "kk-b1/qogam-1"
+     "lesson": "kk-b1/qyzmetter"
     },
     {
-     "lesson": "kk-b1/qogam-2"
+     "lesson": "kk-b1/eriktiler"
     },
     {
-     "story": "kk-b1/qogam-story"
+     "lesson": "kk-b1/qala-tilderi"
     },
     {
-     "lesson": "kk-b1/qogam-3"
+     "lesson": "kk-b1/ortaq-erezhe"
     },
     {
-     "lesson": "kk-b1/qogam-4"
+     "lesson": "kk-b1/ozgeris-ideialary"
     },
     {
-     "speaking": "kk-b1/qogam-task"
+     "story": "kk-b1/bos-alan"
     },
     {
-     "lesson": "kk-b1/qogam-5"
+     "speaking": "kk-b1/qogam-usynys"
     },
     {
      "speed": true
@@ -1461,25 +1464,25 @@
    ],
    "path": [
     {
-     "lesson": "kk-b1/anyz-1"
+     "lesson": "kk-b1/aldar-kose"
     },
     {
-     "lesson": "kk-b1/anyz-2"
+     "lesson": "kk-b1/angdar-ertegisi"
     },
     {
-     "story": "kk-b1/anyz-story"
+     "lesson": "kk-b1/maqaldar"
     },
     {
-     "lesson": "kk-b1/anyz-3"
+     "lesson": "kk-b1/batyrlar"
     },
     {
-     "lesson": "kk-b1/anyz-4"
+     "lesson": "kk-b1/ertegi-aitu"
     },
     {
-     "speaking": "kk-b1/anyz-task"
+     "story": "kk-b1/tesik-ton"
     },
     {
-     "lesson": "kk-b1/anyz-5"
+     "speaking": "kk-b1/anyz-ertegi"
     },
     {
      "speed": true
@@ -1499,25 +1502,25 @@
    ],
    "path": [
     {
-     "lesson": "kk-b1/burkit-1"
+     "lesson": "kk-b1/burkit-baulu"
     },
     {
-     "lesson": "kk-b1/burkit-2"
+     "lesson": "kk-b1/burkit-zhyly"
     },
     {
-     "story": "kk-b1/burkit-story"
+     "lesson": "kk-b1/burkit-toiy"
     },
     {
-     "lesson": "kk-b1/burkit-3"
+     "story": "kk-b1/burkitshi-qyz"
     },
     {
-     "lesson": "kk-b1/burkit-4"
+     "lesson": "kk-b1/olgii-zhastary"
     },
     {
-     "speaking": "kk-b1/burkit-task"
+     "lesson": "kk-b1/suhbat-alu"
     },
     {
-     "lesson": "kk-b1/burkit-5"
+     "speaking": "kk-b1/burkit-suhbat"
     },
     {
      "speed": true
@@ -1537,25 +1540,25 @@
    ],
    "path": [
     {
-     "lesson": "kk-b1/bolashaq-1"
+     "lesson": "kk-b1/zhosparlar"
     },
     {
-     "lesson": "kk-b1/bolashaq-2"
+     "lesson": "kk-b1/armandar"
     },
     {
-     "story": "kk-b1/bolashaq-story"
+     "lesson": "kk-b1/dosqa-hat"
     },
     {
-     "lesson": "kk-b1/bolashaq-3"
+     "lesson": "kk-b1/qosh-bol"
     },
     {
-     "lesson": "kk-b1/bolashaq-4"
+     "story": "kk-b1/songy-hat"
     },
     {
-     "speaking": "kk-b1/bolashaq-task"
+     "lesson": "kk-b1/ari-qarai"
     },
     {
-     "lesson": "kk-b1/bolashaq-5"
+     "speaking": "kk-b1/bolashaq-hat"
     },
     {
      "speed": true

@@ -178,10 +178,10 @@ w тамыр | root | root; also a blood vessel
 s Ағаштың тамыры терең. | The roots of the tree are deep.
 story fotodagy-kim | Фотодағы кім?
 l Анна | Апа, мына қалпақ киген жігіт кім? | Apa, who’s this young man in the hat?
-l Апа | Бұл — менің ағам Сәкен. Ол кезде он сегізде еді. | That’s my older brother Saken. He was eighteen then.
+l Апа | Бұл — менің ағам Марат. Ол кезде он сегізде еді. | That’s my older brother Marat. He was eighteen then.
 l Анна | Ал қасындағы түйе? | And the camel beside him?
 l Апа | Ол түйе — біздің отбасымыздың батыры! | That camel is the hero of our family!
-l Анна | Қалайша? | How so?
+l Анна | Қалай? | How so?
 l Апа | Біз көшкенде, боран соғып, жолдан адасып қалған едік. Ешкім жолды білмеді. | When we were moving, there was a snowstorm and we had lost our way. Nobody knew the road.
 l Анна | Сосын не болды? | And then what happened?
 l Апа | Ағам түйені бос жіберді. Түйе үйге өзі барды, біз артынан жүрдік. | My brother let the camel go. It went home by itself, and we followed it.
@@ -189,7 +189,7 @@ l Анна | Керемет! Содан кейін оған не бердіңі�
 l Апа | Менің жаңа қалпағымды. Оның өзі алды. Жеп қойды! | My new hat. It took it by itself. It ate it up!
 l Анна | Қазір түсіндім… Томның қалпағын жеген түйе де осы әулеттен шығар! | Now I understand… The camel that ate Tom’s hat must be from the same family!
 g батыр | hero
-g қалайша | how so
+~
 g боран | snowstorm
 g керемет | wonderful
 q Who is the young man in the photo? | Apa’s brother; Apa’s husband; a stranger

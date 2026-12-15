@@ -301,7 +301,7 @@ def ing(v): return ING.get(v) or (v[:-1] + "ing" if v.endswith("e") and not v.en
 def past(v): return PAST.get(v) or (v + "d" if v.endswith("e") else v[:-1] + "ied" if re.search(r"[^aeiou]y$", v) else v + "ed")
 SUBJ = {("p1", "sg"): "I", ("p1", "pl"): "we", ("p2", "sg"): "you", ("p2", "pl"): "you"}
 def short(g): return re.split(r"[,;(]", g)[0].strip()
-ENGLISH = {k: v for k, v in (x.split(":") for x in "көсе:Kose,алдар:Aldar,улаанбаатар:Ulaanbaatar,абай:Abai,ұлыбритания:Great Britain,петропавл:Petropavl,шымкент:Shymkent,алматы:Almaty,астана:Astana,лондон:London,тараз:Taraz,қызылорда:Qyzylorda,түркістан:Turkistan,семей:Semei,ақтөбе:Aqtobe,қарағанды:Qaragandy,павлодар:Pavlodar,өскемен:Oskemen,талдықорған:Taldyqorgan,катонқарағай:Katonqaragai,америка:America,англия:England,германия:Germany,алтай:the Altai,өлгий:Ulgii,әсел:Asel,асан:Asan,анна:Anna,сәкен:Saken,арал:Aral,дана:Dana,том:Tom".split(","))}
+ENGLISH = {k: v for k, v in (x.split(":") for x in "көсе:Kose,алдар:Aldar,улаанбаатар:Ulaanbaatar,марат:Marat,абай:Abai,ұлыбритания:Great Britain,петропавл:Petropavl,шымкент:Shymkent,алматы:Almaty,астана:Astana,лондон:London,тараз:Taraz,қызылорда:Qyzylorda,түркістан:Turkistan,семей:Semei,ақтөбе:Aqtobe,қарағанды:Qaragandy,павлодар:Pavlodar,өскемен:Oskemen,талдықорған:Taldyqorgan,катонқарағай:Katonqaragai,америка:America,англия:England,германия:Germany,алтай:the Altai,өлгий:Ulgii,әсел:Asel,асан:Asan,анна:Anna,сәкен:Saken,арал:Aral,дана:Dana,том:Tom".split(","))}
 LIT = {"олар": "they", "ол": "he/she", "мен": "I", "сен": "you", "сіз": "you", "біз": "we"}
 OBJ = {"олар": "them", "ол": "him/her", "мен": "me", "біз": "us"}
 OWN = {"олар": "their", "ол": "his/her", "мен": "my", "сен": "your", "сіз": "your", "біз": "our"}
