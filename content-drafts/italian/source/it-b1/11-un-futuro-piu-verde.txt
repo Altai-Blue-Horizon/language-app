@@ -15,7 +15,7 @@ concept: se-futuro | se useremo meno acqua, risparmieremo: after se the future, 
 + sostenibile [sostenibile/sostenibili] = sustainable ; say sos-teh-NEE-bee-leh
 Se useremo meno la macchina, l'aria sarà più pulita. = If we use the car less, the air will be cleaner. ~ Se useremo>Se useremmo ; pulita
 Se tutti faranno qualcosa, il futuro sarà migliore. = If everyone does something, the future will be better. ~ tutti faranno>tutti farà ; faranno
-Il clima sta cambiando molto velocemente{-|quickly}. = The climate is changing very fast. ~ Il clima>La clima ; clima
+Il clima sta cambiando velocemente. = The climate is changing fast. ~ Il clima>La clima ; clima
 In Sicilia il clima è caldo e asciutto. = In Sicily the climate is hot and dry. ~ è caldo>ha caldo ; clima/pianeta/legge/energia
 Il consumo di acqua aumenta in estate. = Water consumption goes up in summer. ~ aumenta>aumentano ; consumo
 Dobbiamo controllare i nostri consumi. = We have to check how much we use. ~ i nostri>nostri ; consumi
@@ -29,13 +29,13 @@ La nuova legge protegge gli animali. = The new law protects animals. ~ protegge>
 Le leggi devono essere uguali per tutti. = Laws must be the same for everyone. ~ Le leggi>I leggi ; uguali
 Il nostro pianeta ha bisogno di noi. = Our planet needs us. ~ Il nostro>La nostra ; pianeta
 Che tempo fa sugli altri pianeti? = What's the weather like on other planets? ~ sugli altri>sui altri ; pianeti/pianeta/leggi/clima
-L'energia solare non inquina{-|pollutes}. = Solar energy doesn't pollute. ~ non inquina>non inquinano ; solare
+L'energia solare costa sempre meno. = Solar energy costs less and less. ~ L'energia>Il energia ; solare
 Il telefono ha una batteria solare. = The phone has a solar battery. ~ una batteria>un batteria ; solare
 Abbiamo messo i pannelli solari sul tetto. = We've put solar panels on the roof. ~ solari>solare ; pannelli
 Ogni pannello dura almeno venti anni. = Each panel lasts at least twenty years. ~ Ogni pannello>Ogni pannelli ; pannello
 I piccoli gesti hanno un grande effetto. = Small gestures have a big effect. ~ un grande>una grande ; effetto
 La medicina fa effetto dopo mezz'ora{ora|half an hour}. = The medicine takes effect after half an hour. ~ La medicina>Il medicina ; medicina
-Cerchiamo una moda{-|fashion} più sostenibile. = We're looking for more sustainable fashion. ~ una moda>un moda ; sostenibile
+Vorrei una vita più sostenibile. = I'd like a more sustainable life. ~ una vita>un vita ; sostenibile
 Viaggiare in treno è una scelta sostenibile. = Travelling by train is a sustainable choice. ~ in treno>con treno in ; sostenibile
 
 lesson: si-potrebbe | Si potrebbe... | talk
@@ -71,26 +71,27 @@ Abbiamo piantato venti alberi nel cortile. = We've planted twenty trees in the c
 In autunno si piantano i fiori per la primavera. = In autumn you plant the flowers for spring. ~ si piantano>si pianta ; piantano
 Porto sempre una borsa di stoffa. = I always carry a cloth bag. ~ una borsa>un borsa ; stoffa/proposta/vestito/effetto
 Con questa stoffa faccio una gonna. = I'll make a skirt with this cloth. ~ Con questa>Con questo ; stoffa
-Per le distanze brevi{-|short} vado a piedi. = For short distances I walk. ~ le distanze>i distanze ; distanze
+Per le distanze brevi vado a piedi. = For short distances I walk. ~ le distanze>i distanze ; distanze
 Qual è la distanza tra Trento e Verona? = What's the distance between Trento and Verona? ~ Qual è>Quale sono ; distanza
 È un rimedio semplice, ma efficace. = It's a simple but effective remedy. ~ un rimedio>una rimedio ; efficace
 Cerchiamo soluzioni più efficaci. = We're looking for more effective solutions. ~ efficaci>efficace ; efficaci
 
 story: il-giardino-sul-tetto | Il giardino sul tetto
-gloss: zucca/zucche = pumpkin
+gloss: terra = soil, earth
+gloss: salsa = sauce
 Sofia: Buonasera a tutti! Primo punto della riunione: il tetto del condominio. = Good evening, everyone! First point of the meeting: the roof of our building.
 Signora Bruni: Il tetto? Che c'è, una perdita? = The roof? What's the matter, a leak?
 Sofia: No, signora, una proposta. Si potrebbe fare un orto! = No, Mrs Bruni, a proposal. We could make a vegetable garden!
-Walter: Un orto sul tetto? E chi porta su{-|up} la terra{-|soil}? = A vegetable garden on the roof? And who's going to carry the soil up?
+Walter: Un orto sul tetto? E chi porta la terra? = A vegetable garden on the roof? And who's going to carry the soil?
 Emma: Se ognuno porterà un sacco, finiremo in un'ora. = If everyone carries one sack, we'll finish in an hour.
 Walter: Io ho sempre mal di{|-} schiena. Da un lato l'idea è bella, dall'altro... = I've always got a bad back. On the one hand it's a nice idea, on the other...
 Sofia: Se pianteremo i pomodori, avremo la verdura a chilometro zero. = If we plant tomatoes, we'll have locally grown vegetables.
-Signora Bruni: E io farò la salsa{-|sauce} per tutto il condominio! = And I'll make tomato sauce for the whole building!
+Signora Bruni: E io farò la salsa per tutto il condominio! = And I'll make tomato sauce for the whole building!
 Walter: Per tutti? Anche per me? = For everyone? For me too?
 Signora Bruni: Solo per chi porta i sacchi. = Only for those who carry the sacks.
 Walter: Innanzitutto, dove sono questi sacchi? Ne porto tre! = First of all, where are these sacks? I'll carry three!
 Emma: E il mal di schiena, signor Walter? = And your bad back, Walter?
-Walter: Con una buona salsa{-|sauce} si guarisce{guarire|recovers} subito! = A good sauce cures you straight away!
+Walter: Con una buona salsa passa{passare} tutto! = A good sauce cures everything!
 ? What does Sofia suggest? | repairing the roof | *a vegetable garden on the roof | a party for the building
 ? Why does Walter hesitate? | He doesn't like tomatoes | The roof is leaking | *His back hurts
 ? What changes his mind? | *Mrs Bruni's sauce | the price | Emma's help
@@ -130,8 +131,8 @@ Il tuo giudizio è troppo severo. = Your judgement is too harsh. ~ Il tuo>Tuo ; 
 Non ho ancora un giudizio chiaro. = I don't have a clear opinion yet. ~ un giudizio>una giudizio ; giudizio
 La nostra preoccupazione è il traffico. = Our concern is traffic. ~ La nostra>Nostra ; preoccupazione
 Capisco le vostre preoccupazioni. = I understand your concerns. ~ le vostre>vostre ; preoccupazioni
-Un albero ha un impatto enorme{-|huge} sul caldo. = A tree has a huge impact on the heat. ~ un impatto>un'impatto ; impatto/legge/proposta/preoccupazione
-Quale impatto avrà il nuovo stadio{-|stadium}? = What impact will the new stadium have? ~ Quale impatto>Quali impatto ; avrà
+Un albero ha un grande impatto sulla temperatura. = A tree has a big impact on the temperature. ~ un grande>una grande ; impatto/legge/proposta/preoccupazione
+Quale impatto avrà il nuovo parcheggio? = What impact will the new car park have? ~ Quale impatto>Quali impatto ; avrà
 
 lesson: il-mio-quartiere-verde | Il mio quartiere verde | places
 concept: se-futuro | perché non piantiamo un albero? Se lo pianteremo, avremo ombra: a suggestion and what comes of it.
@@ -156,7 +157,7 @@ Vogliamo coinvolgere tutto il quartiere. = We want to involve the whole neighbou
 Le scuole sono state coinvolte nel progetto. = The schools were involved in the project. ~ sono state coinvolte>hanno state coinvolte ; coinvolte
 Nel parco ci sono troppe macchine! = There are too many cars in the park! ~ ci sono>c'è ; parco
 I parchi devono restare aperti la sera. = The parks must stay open in the evening. ~ devono restare>devono restano ; parchi
-Ci siamo seduti{-|sat down} all'ombra di un albero. = We sat down in the shade of a tree. ~ un albero>un'albero ; albero
+Mangiamo all'ombra di un albero. = We're eating in the shade of a tree. ~ un albero>un'albero ; albero
 Ho paura della mia ombra! = I'm afraid of my own shadow! ~ della mia>di mia ; ombra/panchina/prati/parco
 La nonna legge sulla panchina. = Grandma is reading on the bench. ~ sulla panchina>sul panchina ; panchina
 [Facciamo la nostra parte|let's do our bit]fare-la-propria-parte per il quartiere! = Let's do our bit for the neighbourhood! ~ il quartiere>lo quartiere ; quartiere

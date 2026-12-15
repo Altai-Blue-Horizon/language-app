@@ -12,7 +12,7 @@ concept: cui | uno zaino con due tasche, di cui una rotta: cui helps to describe
 + spalla (la) = shoulder ; hold the double l ^ a shoulder with a bag strap
 + chiedersi [chiedo/chiedi/chiede/chiesto] = to wonder ; literally to ask oneself: mi chiedo dove sia
 + ritrovare [ritrovo/ritrovi/ritrova/ritrovato] = to find again, to get back
-+ medio [medio/media] = medium, average ; say MEH-dyo
++ valore (il) = value ; di valore = valuable; say va-LO-reh
 È uno zaino con tre tasche, di cui una rotta. = It's a rucksack with three pockets, one of which is torn. ~ uno zaino>un zaino ; zaino
 La borsa in cui avevo i documenti è sparita. = The bag I had my documents in has disappeared. ~ in cui>in che ; documenti
 C'è stato un imprevisto: arrivo più tardi. = Something came up: I'll arrive later. ~ C'è stato>Ha stato ; imprevisto
@@ -24,20 +24,20 @@ Nella denuncia bisogna scrivere l'ora esatta. = In the report you have to write 
 Sull'etichetta c'è il mio indirizzo. = My address is on the label. ~ c'è>ci sono ; indirizzo
 Ha perso l'etichetta durante il volo. = It lost its label during the flight. ~ durante il>durante del ; l'etichetta/l'aereo/l'ufficio/l'errore
 Può descrivere il contenuto della valigia? = Can you describe the contents of the suitcase? ~ Può descrivere>Può descrive ; contenuto
-Il contenuto non era di valore{-|value}. = The contents weren't valuable. ~ Il contenuto>La contenuto ; contenuto
+Il contenuto era quasi tutto bagnato. = The contents were almost all wet. ~ Il contenuto>La contenuto ; contenuto
 Riconosco la mia valigia dal colore. = I recognise my suitcase by its colour. ~ dal colore>dalla colore ; Riconosco/Riconoscere/Riconosciuto/Riconosce
 Scusa, non ti avevo riconosciuto! = Sorry, I hadn't recognised you! ~ ti avevo>ti ero ; riconosciuto
-La cerniera è rotta da una parte{-|side}. = The zip is broken on one side. ~ è rotta>ha rotta ; cerniera
+La cerniera è rotta da ieri. = The zip has been broken since yesterday. ~ è rotta>ha rotta ; cerniera
 Chiudi la cerniera, fa freddo! = Do up your zip, it's cold! ~ la cerniera>il cerniera ; cerniera
-Porto lo zaino su una spalla sola{-|single}. = I carry my rucksack on one shoulder. ~ lo zaino>il zaino ; spalla
-Mi fanno male le spalle. = My shoulders hurt. ~ Mi fanno>Mi fa ; spalle
+Porto sempre lo zaino sulle spalle. = I always carry my rucksack on my shoulders. ~ lo zaino>il zaino ; spalle
+Mi fa male una spalla. = My shoulder hurts. ~ una spalla>un spalla ; spalla
 Mi chiedo dove sia finita la mia borsa. = I wonder where my bag has ended up. ~ Mi chiedo>Mi domanda io ; chiedo
 Ci chiediamo se il treno arriverà. = We're wondering whether the train will come. ~ Ci chiediamo>Si chiediamo ; chiediamo
 Ti sei mai chiesto{chiedersi|asked} perché viaggi? = Have you ever wondered why you travel? ~ Ti sei mai chiesto>Ti hai mai chiesto ; chiesto
 Dopo tre giorni ho ritrovato la valigia. = After three days I got my suitcase back. ~ ho ritrovato>sono ritrovato ; ritrovato
 Non ritrovo più gli occhiali. = I can't find my glasses any more. ~ gli occhiali>i occhiali ; ritrovo
-È una valigia di media grandezza{-|size}. = It's a medium-sized suitcase. ~ di media>di medio ; valigia
-La temperatura media è di venti gradi. = The average temperature is twenty degrees. ~ media>medio ; media
+Nello zaino non c'era niente di valore. = There was nothing valuable in the rucksack. ~ Nello zaino>Nel zaino ; valore/denuncia/spalla/cerniera
+Questa foto ha un grande valore per me. = This photo means a great deal to me. ~ un grande>una grande ; valore
 
 lesson: cambio-di-programma | Cambio di programma | travel
 concept: si-potrebbe | sarebbe meglio partire subito, piuttosto che aspettare: weighing one way against another.
@@ -55,9 +55,9 @@ concept: si-potrebbe | sarebbe meglio partire subito, piuttosto che aspettare: w
 Sarebbe meglio partire domani. = It would be better to leave tomorrow. ~ Sarebbe meglio>Sarebbe migliore ; partire
 Sarebbe stato meglio prendere il treno. = It would have been better to take the train. ~ Sarebbe stato>Avrebbe stato ; prendere
 Cambio di programma: si parte lunedì! = Change of plan: we're leaving on Monday! ~ si parte lunedì>si parti lunedì ; lunedì/settimana/pomeriggio/notte
-Un cambio di programma può portare fortuna{-|luck}. = A change of plan can bring good luck. ~ può portare>può porta ; portare
+Un cambio di programma può essere un'avventura. = A change of plan can be an adventure. ~ può essere>può è ; essere
 Si sieda, signora, il treno è in ritardo. = Please sit down, madam, the train is late. ~ Si sieda>Si siedi ; signora/signore/signori/donna
-Ci siamo seduti per terra{-|the ground} ad{-|to} aspettare. = We sat down on the ground to wait. ~ Ci siamo seduti>Ci abbiamo seduti ; seduti
+Ci siamo seduti vicino al finestrino. = We sat down next to the window. ~ Ci siamo seduti>Ci abbiamo seduti ; seduti
 Con il mare mosso il traghetto non parte. = When the sea is rough the ferry doesn't sail. ~ non parte>non parti ; parte
 Ieri c'era mare mosso e molto vento. = Yesterday the sea was rough and it was very windy. ~ molto vento>molta vento ; c'era
 Hanno sospeso tutti i voli per la neve. = They've suspended all flights because of the snow. ~ tutti i voli>tutti voli ; sospeso
@@ -67,33 +67,34 @@ Non abbiamo molte alternative. = We don't have many alternatives. ~ molte altern
 Cammino piuttosto che aspettare l'autobus. = I'll walk rather than wait for the bus. ~ che aspettare>che aspetto ; aspettare
 Restiamo qui, piuttosto che viaggiare di notte. = Let's stay here rather than travel at night. ~ che viaggiare>che viaggiamo ; viaggiare
 Non c'è l'hotel? Ci arrangiamo in tenda. = There's no hotel? We'll manage in a tent. ~ Ci arrangiamo>Si arrangiamo ; arrangiamo
-Mi sono arrangiata con due parole di sardo{-|Sardinian}. = I got by with two words of Sardinian. ~ Mi sono>Mi ho ; arrangiata
+Mi sono arrangiata con poche parole di francese. = I got by with a few words of French. ~ Mi sono>Mi ho ; arrangiata
 Cerchiamo un alloggio per una notte. = We're looking for accommodation for one night. ~ un alloggio>un'alloggio ; alloggio/alternativa/denuncia/spalla
 L'alloggio è compreso nel prezzo. = Accommodation is included in the price. ~ è compreso>ha compreso ; compreso
 Siamo partiti di fretta e ho dimenticato tutto. = We left in a hurry and I forgot everything. ~ Siamo partiti>Abbiamo partiti ; partiti
 Perché vai sempre di fretta? = Why are you always in a hurry? ~ vai sempre>vada sempre ; vai
-Abbiamo dormito in un villaggio di pescatori{-|fishermen}. = We slept in a fishing village. ~ Abbiamo dormito>Siamo dormiti ; villaggio
+Abbiamo dormito in un piccolo villaggio. = We slept in a little village. ~ Abbiamo dormito>Siamo dormiti ; villaggio
 Nel villaggio c'è solo un negozio. = There's only one shop in the village. ~ Nel villaggio>Nella villaggio ; villaggio
 Facciamo una sosta ogni due ore. = We take a break every two hours. ~ una sosta>un sosta ; sosta
 Qui la sosta è vietata. = No parking here. ~ è vietata>è vietato ; vietata
 
 story: il-cane-della-valigia | La valigia rossa
-gloss: aprire/apro = to open
+gloss: cravatta = tie
+gloss: matrimonio = wedding
 Impiegata: Buongiorno. Può descrivere la valigia? = Good morning. Can you describe the suitcase?
-Emma: È rossa, di media grandezza{-|size}, con un'etichetta gialla. = It's red, medium-sized, with a yellow label.
+Emma: È rossa, non molto grande, con un'etichetta gialla. = It's red, not very big, with a yellow label.
 Impiegata: Eccola{ecco|here it is}! È l'ultima valigia rossa di oggi. = Here it is! It's the last red suitcase today.
-Emma: Grazie! Che fortuna{-|luck}! = Thank you! What luck!
+Emma: Grazie mille! = Thank you so much!
 Paolo: Finalmente in hotel! Apri la valigia, così andiamo al mare. = At the hotel at last! Open the suitcase, then we can go to the beach.
-Emma: Paolo... qui ci sono dieci formaggi e una cravatta{-|tie}! = Paolo... there are ten cheeses and a tie in here!
+Emma: Paolo... qui ci sono dieci formaggi e una cravatta! = Paolo... there are ten cheeses and a tie in here!
 Paolo: Hai preso la valigia di un altro! = You've taken somebody else's suitcase!
 Emma: Leggo l'etichetta: "Signor Melis, hotel Il Nido, al villaggio". È qui vicino! = I'm reading the label: "Mr Melis, Hotel Il Nido, in the village". It's near here!
-Signor Melis: Signorina{-|miss}! Credevo{credere|I thought} di averla{avere|having it} persa per sempre! = Miss! I thought I had lost it for ever!
+Signor Melis: Signora! Avevo quasi perso la speranza! = Madam! I had almost lost hope!
 Emma: Mi dispiace, sono uguali. E la mia? = I'm so sorry, they look the same. And mine?
 Signor Melis: È qui. Mi sono arrangiato con il Suo asciugamano: è comodissimo! = It's here. I made do with your towel: it's very comfortable!
 Paolo: E i formaggi? Tutti per Lei? = And the cheeses? All for you?
-Signor Melis: Per il matrimonio{-|wedding} di mia figlia, stasera. Venite anche voi! = For my daughter's wedding, tonight. You must come too!
+Signor Melis: Per il matrimonio di mia figlia, stasera. Venite anche voi! = For my daughter's wedding, tonight. You must come too!
 Emma: Ma... non abbiamo un vestito elegante! = But... we haven't got anything smart to wear!
-Signor Melis: C'è la cravatta{-|tie}, nella valigia! = There's a tie in the suitcase!
+Signor Melis: C'è la cravatta, nella valigia! = There's a tie in the suitcase!
 ? What went wrong? | The suitcase was broken | *Emma took the wrong suitcase | The hotel was full
 ? What was in the suitcase? | *cheeses and a tie | towels | presents for children
 ? How does it end? | Emma goes to the police | They fly home | *They are invited to a wedding
@@ -108,10 +109,10 @@ concept: prima-dopo | dopo aver perso il treno = after missing the train; prima 
 +p colpo-di-fortuna | colpo di fortuna | stroke of luck | fortuna = luck; colpo = blow, stroke.
 + fortuna (la) = luck ; portare fortuna = to bring luck ^ a four-leaf clover
 + passaggio (il) = lift; passage ; mi dai un passaggio? = can you give me a lift?
-+ paura (la) = fear ; far paura = to be scary; avere paura
++ terra (la) = ground, earth ; per terra = on the ground ^ a hand holding soil
 + salvare [salvo/salvi/salva/salvato] = to save, to rescue ^ a lifebelt thrown into the sea
 + benzina (la) = petrol ; say ben-DZEE-na ^ a petrol pump
-Dopo aver{avere|having} perso il treno, siamo andati in autostop{-|hitchhiking}. = After missing the train we hitchhiked. ~ aver perso>essere perso ; perso
+Dopo aver{avere|having} perso il treno, abbiamo cercato un autobus. = After missing the train we looked for a bus. ~ aver perso>essere perso ; perso
 Prima di chiedere aiuto abbiamo guardato la mappa. = Before asking for help we looked at the map. ~ Prima di chiedere>Prima di chiediamo ; chiedere
 L'ho incontrata per caso al mercato. = I met her by chance at the market. ~ L'ho incontrata>L'ho incontrato lei ; incontrata
 Hai per caso una penna? = Do you happen to have a pen? ~ una penna>un penna ; penna
@@ -121,7 +122,7 @@ Non mi sono accorta dell'errore. = I didn't notice the mistake. ~ Non mi sono>No
 Nessuno si accorge mai di niente! = Nobody ever notices anything! ~ si accorge>si accorgono ; accorge
 Uno sconosciuto ci ha aiutati. = A stranger helped us. ~ Uno sconosciuto>Un sconosciuto ; aiutati
 Siamo arrivati in un posto sconosciuto. = We ended up in an unknown place. ~ Siamo arrivati>Abbiamo arrivati ; sconosciuto
-L'ospitalità dei sardi{-|Sardinians} è famosa. = The hospitality of the Sardinians is famous. ~ è famosa>ha famosa ; famosa
+L'ospitalità qui è una tradizione. = Hospitality is a tradition here. ~ una tradizione>un tradizione ; tradizione
 Vi ringraziamo per la vostra ospitalità. = Thank you for your hospitality. ~ la vostra>vostra ; ospitalità
 Trovare una camera è stato un [colpo di fortuna|stroke of luck]colpo-di-fortuna. = Finding a room was a stroke of luck. ~ è stato>ha stato ; camera
 Che colpo di fortuna incontrarti{incontrare|to meet you} qui! = What a stroke of luck meeting you here! ~ Che colpo>Che un colpo ; Che/Chi/Quale/Cosa
@@ -129,8 +130,8 @@ Questa moneta{moneta|coin} mi porta fortuna. = This coin brings me luck. ~ mi po
 Senza fortuna non si vince. = You can't win without luck. ~ non si vince>non si vincono ; vince
 Mi dai un passaggio fino al villaggio? = Will you give me a lift to the village? ~ un passaggio>una passaggio ; passaggio
 Un contadino ci ha dato un passaggio. = A farmer gave us a lift. ~ ci ha dato>ci è dato ; contadino
-La paura è passata dopo un minuto. = The fear went away after a minute. ~ è passata>è passato ; paura
-La strada di notte faceva paura. = The road was scary at night. ~ faceva paura>faceva paurosa ; faceva
+Abbiamo dormito per terra in stazione. = We slept on the floor at the station. ~ in stazione>in la stazione ; terra/benzina/fortuna/passaggi
+La terra era ancora calda dopo il tramonto. = The ground was still warm after sunset. ~ era ancora>aveva ancora ; terra
 Il cane ha salvato il bambino. = The dog saved the child. ~ ha salvato>è salvato ; salvato
 Ci hai salvato la vacanza! = You've saved our holiday! ~ Ci hai>Ci sei ; vacanza
 Siamo rimasti senza benzina. = We ran out of petrol. ~ Siamo rimasti>Abbiamo rimasti ; benzina/sosta/passaggio/fortunato
@@ -165,7 +166,7 @@ Tutto sommato è stata una bella avventura. = All in all it was a great adventur
 Tutto sommato non ci possiamo lamentare. = All in all we can't complain. ~ non ci possiamo lamentare>non ci possiamo lamentiamo ; lamentare/lamentarsi/lamento/possiamo
 Ho fatto un respiro e sono entrata. = I took a breath and went in. ~ sono entrata>ho entrata ; respiro/paura/bussola/luce
 È in cima alla montagna, senza respiro. = He's at the top of the mountain, out of breath. ~ alla montagna>la montagna ; montagna
-Un fulmine ha colpito{-|struck} l'albero. = Lightning struck the tree. ~ l'albero>il albero ; fulmine
+Un fulmine è caduto su un albero. = Lightning struck a tree. ~ è caduto>ha caduto ; fulmine
 I fulmini mi fanno paura. = Lightning scares me. ~ mi fanno>mi fa ; fulmini
 Tremavo dal freddo. = I was shivering with cold. ~ dal freddo>da il freddo ; Tremavo/Tremare/Tremato/Trema
 Mi trema la voce quando parlo in pubblico. = My voice shakes when I speak in public. ~ Mi trema>Mi tremo ; trema

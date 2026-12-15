@@ -19,7 +19,7 @@ Spero che il treno arrivi in orario. = I hope the train arrives on time. ~ arriv
 Spero che Sara abbia tempo domani. = I hope Sara has time tomorrow. ~ abbia tempo>ha tempo ; abbia/ha/hanno/avere
 Speriamo che abbiano una camera libera. = Let's hope they have a free room. ~ abbiano>hanno ; abbiano/hanno/abbiamo/avere
 Non perdere{perdere|lose} la speranza! = Don't lose hope! ~ Non perdere>Non perdi ; speranza
-La speranza è l'ultima a morire{-|to die}. = Hope is the last to die. ~ l'ultima>l'ultimo ; speranza
+Ogni lettera era piena di speranza. = Every letter was full of hope. ~ Ogni lettera>Ogni lettere ; piena
 Mi auguro che il viaggio sia tranquillo. = I hope the journey is a quiet one. ~ sia tranquillo>è tranquillo ; viaggio
 Mi auguro che abbiate una bella giornata. = I hope you have a nice day. ~ abbiate>avete ; giornata
 Spero che il tuo progetto abbia successo{successo}. = I hope your project is a success. ~ abbia successo>ha successo ; successo/speranza/bugia/rabbia
@@ -45,7 +45,7 @@ concept: congiuntivo-opinione | credo che sia tardi (an opinion), but so che è 
 + evidente [evidente/evidenti] = obvious ; è evidente che + the normal verb
 +p avere-l-impressione | avere l'impressione | to have the impression | ho l'impressione che + congiuntivo
 + sbagliarsi [sbaglio/sbagli/sbaglia/sbagliato/sbagliata] = to be mistaken ; mi sbaglio = I'm wrong; say zba-LYAR-si
-+ certezza (la) = certainty ; from certo
++ verità (la) = truth ; stress on the last letter: veh-ree-TA
 + dubitare [dubito/dubiti/dubita/dubitato] = to doubt ; io dubito: say DOO-bee-to
 + realtà (la) = reality ; in realtà = actually; say reh-al-TA
 + esistere [esisto/esisti/esiste] = to exist ; say eh-ZEES-teh-reh
@@ -65,22 +65,22 @@ L'errore è evidente a tutti. = The mistake is obvious to everyone. ~ L'errore>L
 [Avevo l'impressione|I had the impression]avere-l-impressione di conoscere quella donna. = I had the impression I knew that woman. ~ di conoscere>a conoscere ; conoscere
 Se non mi sbaglio, la farmacia è a destra. = If I'm not mistaken, the pharmacy is on the right. ~ è a destra>ha a destra ; sbaglio
 Ti sbagli, la festa è sabato. = You're mistaken, the party is on Saturday. ~ Ti sbagli>Te sbagli ; sbagli
-Non ho la certezza, ma credo di sì. = I'm not certain, but I think so. ~ credo di sì>credo che sì ; certezza
-Nella vita non ci sono molte certezze. = There aren't many certainties in life. ~ molte certezze>molti certezze ; certezze
+Dimmi la verità, per favore! = Tell me the truth, please! ~ la verità>il verità ; verità
+Credo che dica la verità. = I think he's telling the truth. ~ dica>dice ; verità
 Dubito che il museo sia aperto oggi. = I doubt the museum is open today. ~ sia aperto>è aperto ; Dubito/Dubitare/Dubiti/Dubitato
 Non ho mai dubitato di te. = I've never doubted you. ~ di te>a te ; dubitato
 Sembra facile, ma in realtà è difficile. = It looks easy, but actually it's hard. ~ in realtà>in la realtà ; difficile
 Il sogno è diventato realtà. = The dream came true. ~ è diventato>ha diventato ; realtà/difficile/sognare/pregio
 Secondo te esistono gli animali che parlano? = Do you think animals that talk exist? ~ esistono>esiste | gli animali>i animali ; esistono
 Quel negozio non esiste più. = That shop doesn't exist any more. ~ Quel negozio>Quello negozio ; esiste
-Ho scoperto la verità{-|truth} per{|by} caso{-|chance}. = I found out the truth by chance. ~ Ho scoperto>Sono scoperto ; scoperto
+Ho scoperto la verità ieri sera. = I found out the truth last night. ~ Ho scoperto>Sono scoperto ; scoperto
 Camminando si scoprono posti nuovi. = You discover new places by walking. ~ Camminando>Camminare ; scoprono
 
 story: il-messaggio-di-yuki | Il messaggio di Yuki
 Luca: Emma, guarda! Yuki ha scritto: "Vi devo dire una cosa importante". = Emma, look! Yuki has written: "I've got something important to tell you".
 Emma: E poi? = And then?
 Luca: E poi niente. Ho l'impressione che sia una brutta notizia. = And then nothing. I have a feeling it's bad news.
-Emma: Non ti preoccupare. Credo che il telefono sia scarico{-|flat}. = Don't worry. I think her phone's battery is flat.
+Emma: Non ti preoccupare. Credo che il telefono non funzioni. = Don't worry. I think her phone isn't working.
 Luca: Immagino che torni in Giappone. Non ci vedremo più! = I bet she's going back to Japan. We won't see each other any more!
 Emma: Ma no! È probabile che abbia un nuovo lavoro. = No! She's probably got a new job.
 Luca: In Giappone! = In Japan!
@@ -121,8 +121,8 @@ Penso che gli ospiti vengano alle otto. = I think the guests are coming at eight
 Peccato che tu non possa restare. = It's a pity you can't stay. ~ tu non possa>tu non puoi ; restare
 Peccato che piova proprio oggi! = What a pity it's raining today of all days! ~ piova>piove ; oggi/ieri/domani/dopodomani
 È ora che tu vada a letto. = It's time you went to bed. ~ tu vada>tu vai ; tu/te/ti/tuo
-È ora che qualcuno dica la verità{-|truth}. = It's time someone told the truth. ~ dica>dice ; qualcuno/qualcosa/alcuni/quale
-Senza giustizia non c'è pace{-|peace}. = Without justice there's no peace. ~ non c'è>non ci sono ; giustizia/giusto/giusta/sincero
+È ora che qualcuno dica la verità. = It's time someone told the truth. ~ dica>dice ; qualcuno/qualcosa/alcuni/quale
+Crediamo tutti nella giustizia. = We all believe in justice. ~ nella giustizia>in la giustizia ; giustizia/giusto/giusta/sincero
 Chiediamo solo un po' di giustizia. = We're only asking for a little justice. ~ un po' di>un po' ; giustizia/giusto/inutile/utili
 È inutile che tu pianga per un gelato! = There's no point crying over an ice cream! ~ tu pianga>tu piangi ; inutile/inutili/utili/normali
 Ho comprato molte cose inutili. = I've bought lots of useless things. ~ molte cose>molti cose ; inutili
@@ -154,7 +154,7 @@ Ho approfittato degli sconti per comprare un cappotto. = I took advantage of the
 [Ci siamo messi d'accordo|we agreed]mettersi-d-accordo sul prezzo. = We agreed on the price. ~ Ci siamo messi>Ci abbiamo messo ; prezzo
 Dovete [mettervi d'accordo|agree]mettersi-d-accordo prima che arrivi Sara. = You have to come to an agreement before Sara arrives. ~ arrivi>arriva ; Dovete/Dovere/Devono/Deve
 La scadenza è venerdì a mezzogiorno. = The deadline is Friday at noon. ~ La scadenza>Il scadenza ; scadenza
-Controlla{-|check} la scadenza del latte! = Check the date on the milk! ~ del latte>della latte ; scadenza
+La scadenza è scritta sulla scatola. = The expiry date is written on the box. ~ è scritta>ha scritta ; scadenza
 Siamo arrivati in tempo per l'inizio. = We got there in time for the beginning. ~ Siamo arrivati>Abbiamo arrivati ; l'inizio/l'uovo/l'aereo/l'albergo
 Non so se finirò in tempo. = I don't know if I'll finish in time. ~ finirò>finerò ; finirò
 Il miele è un rimedio per la tosse. = Honey is a remedy for coughs. ~ Il miele>La miele ; rimedio
@@ -165,9 +165,9 @@ Mi preparo in cinque minuti. = I'll get ready in five minutes. ~ Mi preparo>Me p
 Ci siamo preparati bene per l'esame. = We prepared well for the exam. ~ Ci siamo>Ci abbiamo ; preparati
 Preparo la cena prima che tornino i ragazzi. = I'll make dinner before the kids come back. ~ tornino>tornano ; Preparo/Preparare/Preparato/Prepara
 Hai preparato la valigia? = Have you packed your suitcase? ~ Hai preparato>Sei preparato ; preparato
-Non è un addio, ci rivediamo{-|we'll see each other again} presto. = It isn't goodbye for ever, we'll see each other again soon. ~ Non è>Non ha ; addio/speranza/certezza/scadenza
-Ha detto addio a tutti ed{-|and} è partito. = He said farewell to everyone and left. ~ è partito>ha partito ; partito
-Le chiavi sono sparite di{|of} nuovo{-|new}! = The keys have disappeared again! ~ sono sparite>hanno sparite ; sparite
+Non è un addio, ci vediamo in estate! = It isn't goodbye for ever, see you in the summer! ~ Non è>Non ha ; addio/speranza/verità/scadenza
+Ha detto addio a tutti, poi è partito. = He said farewell to everyone, then he left. ~ è partito>ha partito ; partito
+Le mie chiavi sono sparite! = My keys have disappeared! ~ sono sparite>hanno sparite ; sparite
 Mangia il dolce prima che sparisca! = Eat the cake before it disappears! ~ prima che sparisca>prima di sparisca ; dolce
 
 task: spera-e-dubita | A friend tells you about a big plan, such as moving abroad or opening a shop. React: say you're happy or worried, what you hope, what you think about the idea, what is important to do before, and wish your friend luck.

@@ -5,30 +5,28 @@ concept: chi | chi studia impara = people who study learn; chi can stand for who
 + apprendere [apprendo/apprendi/apprende/appreso] = to learn ; more formal than imparare
 + metodo (il) = method ; stress on the first part: MEH-to-do
 + appunto (l'm) = note ; prendere appunti = to take notes ^ a notebook with handwritten notes
-+ riassunto (il) = summary ; say ryas-SOON-to
 + ripassare [ripasso/ripassi/ripassa/ripassato] = to revise, to go over again
 + memoria (la) = memory ; imparare a memoria = to learn by heart; say meh-MO-rya
 + distrarsi [distraggo/distrai/distrae/distratto/distratta] = to get distracted ; say dees-TRAR-si
 + concentrarsi [concentro/concentri/concentra/concentrato/concentrata] = to concentrate
 + argomento (l'm) = topic, subject ; not an argument!
 + esercizio (l'm) = exercise ; say eh-zer-CHEE-tsyo; plural esercizi
++ velocemente = quickly, fast ; from veloce: say veh-lo-cheh-MEN-teh
 + correggere [correggo/correggi/corregge/corretto] = to correct ; stress: kor-REJ-jeh-reh ^ a red pen on a page
 Chi studia impara. = People who study learn. ~ impara>imparano ; impara
-Chi dorme non piglia{-|catches} pesci. = The early bird catches the worm. ~ non piglia>non pigliano ; dorme/dormono/dormire/dormito
+Chi dorme a lezione non impara. = People who sleep in class don't learn. ~ non impara>non imparano ; dorme/dormono/dormire/dormito
 Chi ha finito può uscire. = Anyone who has finished can leave. ~ può uscire>possono uscire ; Chi/Che/Cui/Quale
-I bambini apprendono velocemente{-|quickly}. = Children learn quickly. ~ apprendono>apprende ; apprendono
+I bambini apprendono velocemente. = Children learn quickly. ~ apprendono>apprende ; apprendono
 Ho appreso la notizia dal giornale. = I learned the news from the paper. ~ Ho appreso>Ho apprenduto ; appreso
-Ognuno ha il suo metodo di studio{-|study}. = Everyone has their own way of studying. ~ Ognuno ha>Ognuno hanno ; metodo
+Ognuno ha il suo metodo per studiare. = Everyone has their own way of studying. ~ Ognuno ha>Ognuno hanno ; metodo
 Questo metodo funziona, provalo! = This method works, try it! ~ Questo metodo>Questa metodo ; metodo
 Durante la lezione prendo appunti. = I take notes during the lesson. ~ Durante la>Durante alla ; lezione
 Mi presti i tuoi appunti di storia? = Will you lend me your history notes? ~ i tuoi>tuoi ; appunti
-Scrivete un breve{-|short} riassunto del libro. = Write a short summary of the book. ~ del libro>di il libro ; riassunto/riassunti/lezione/memoria
-I riassunti mi aiutano a ricordare. = Summaries help me to remember. ~ mi aiutano>mi aiuta ; riassunti
 Prima dell'esame ripasso sempre con Sara. = Before an exam I always revise with Sara. ~ Prima dell'esame>Prima l'esame ; ripasso
 Hai ripassato la lezione di ieri? = Have you gone over yesterday's lesson? ~ Hai ripassato>Sei ripassato ; ripassato
 Nonna Rosa ha una memoria incredibile. = Nonna Rosa has an incredible memory. ~ una memoria>un memoria ; memoria
 Ho imparato la canzone a memoria. = I've learned the song by heart. ~ Ho imparato>Sono imparato ; canzone
-Mi distraggo facilmente{-|easily} con il telefono. = I easily get distracted by my phone. ~ Mi distraggo>Mi distraio ; distraggo
+Mi distraggo sempre con il telefono. = I always get distracted by my phone. ~ Mi distraggo>Mi distraio ; distraggo
 Mi sono distratta e ho perso la fermata. = I got distracted and missed my stop. ~ Mi sono distratta>Mi ho distratta ; distratta
 
 Con questo rumore non riesco a concentrarmi. = I can't concentrate with this noise. ~ a concentrarmi>a concentro ; rumore
@@ -37,6 +35,7 @@ Di che argomento parla il libro? = What topic is the book about? ~ Di che argome
 È un argomento interessante per tutti. = It's an interesting topic for everybody. ~ un argomento>un'argomento ; interessante
 Facciamo un esercizio alla volta. = Let's do one exercise at a time. ~ un esercizio>un'esercizio ; esercizio/memoria/idea/gioventù
 Gli esercizi sono a pagina venti. = The exercises are on page twenty. ~ Gli esercizi>I esercizi ; esercizi
+Non parlare così velocemente! = Don't speak so fast! ~ Non parlare>No parlare ; velocemente/distratto/obiettivo/memoria
 La professoressa corregge i compiti la sera. = The teacher marks homework in the evening. ~ i compiti>le compiti ; corregge
 Correggimi quando sbaglio, per favore! = Correct me when I make a mistake, please! ~ quando sbaglio>quando sbaglia io ; Correggimi/Correggere/Corretto/Corregge
 
@@ -63,7 +62,7 @@ Ogni scelta ha delle conseguenze. = Every choice has consequences. ~ delle conse
 La conseguenza è che devo ripetere l'esame. = The consequence is that I have to retake the exam. ~ devo ripetere>devo ripeto ; conseguenza
 L'inglese è obbligatorio in tutte le scuole. = English is compulsory in all schools. ~ è obbligatorio>ha obbligatorio ; obbligatorio
 La divisa non è obbligatoria. = Uniform isn't compulsory. ~ non è>non ha ; obbligatoria
-Frequento un corso di fotografia{-|photography}. = I'm attending a photography course. ~ un corso>una corso ; Frequento/Frequentare/Frequentato/Frequenta
+Frequento un corso di cucina. = I'm attending a cookery course. ~ un corso>una corso ; Frequento/Frequentare/Frequentato/Frequenta
 Da giovane frequentava il teatro. = When he was young he used to go to the theatre a lot. ~ il teatro>al teatro ; teatro
 Hai fatto troppe assenze quest'anno{anno}. = You've been absent too often this year. ~ troppe assenze>troppo assenze ; assenze
 La sua assenza non è una sorpresa. = His absence is no surprise. ~ La sua>Sua ; assenza
@@ -77,20 +76,21 @@ Ha scelto informatica perché le piacciono i computer. = She chose computer scie
 L'informatica è utile in molti lavori{|jobs}. = Computer science is useful in many jobs. ~ L'informatica>Il informatica ; L'informatica/L'esercizio/L'appunto/L'errore
 
 story: la-biblioteca-di-torino | Tutti in biblioteca
-gloss: spegnere/spegnete = to switch off
-Yuki: Emma, domani ho l'esame di storia della musica. Ho una paura{-|fear}! = Emma, I've got my music history exam tomorrow. I'm so scared!
+gloss: trecento = three hundred
+gloss: inventore = inventor
+Yuki: Emma, domani ho l'esame di storia della musica. Sono nervosissima{nervoso|very nervous}! = Emma, I've got my music history exam tomorrow. I'm so nervous!
 Emma: Chi studia non deve preoccuparsi. Hai ripassato tutto? = People who study don't have to worry. Have you revised everything?
 Yuki: Quasi. Siccome i vicini suonavano, sono venuta in biblioteca. = Almost. As the neighbours were playing music, I came to the library.
 Emma: Buona idea! Qui c'è silenzio. = Good idea! It's quiet here.
 Yuki: C'era silenzio. Poi è arrivato Luca. = It was quiet. Then Luca arrived.
 Luca: Ragazze! Anche voi qui? Vi faccio le domande io! Chi ha scritto... = Girls! You're here too? I'll ask you the questions! Who wrote...
-Bibliotecaria: Ssst{-|Shh}! Silenzio, per favore. = Shh! Quiet, please.
+Bibliotecaria: Silenzio, per favore! = Quiet, please!
 Luca: Scusi! Allora, piano piano: chi ha inventato il pianoforte? = Sorry! Right, very quietly: who invented the piano?
-Yuki: Lo so a memoria: un italiano di Padova, più di trecento{-|three hundred} anni fa{-|ago}! = I know it by heart: an Italian from Padova, more than three hundred years ago!
+Yuki: Lo so a memoria: un italiano di Padova, più di trecento anni fa{|ago}! = I know it by heart: an Italian from Padova, more than three hundred years ago!
 Luca: Esatto! Brava! = Exactly! Well done!
 Bibliotecaria: Signori{signore|ladies and gentlemen}! Chi parla deve uscire. = Please! People who talk have to leave.
 Emma: Ha ragione, ci scusi. Luca, spegni almeno la voce! = You're right, we're sorry. Luca, at least switch off your voice!
-Bibliotecaria: Un momento... Padova? Il pianoforte è nato a Firenze! Lì lavorava l'inventore{-|inventor}. = One moment... Padova? The piano was born in Florence! That's where the inventor worked.
+Bibliotecaria: Un momento... Padova? Il pianoforte è nato a Firenze! Lì lavorava l'inventore. = One moment... Padova? The piano was born in Florence! That's where the inventor worked.
 Yuki: Davvero? Grazie! Venga a studiare con noi, per favore! = Really? Thank you! Please, come and study with us!
 ? Why did Yuki go to the library? | She works there | *It was noisy at home | She had lost her book
 ? What does Luca do? | He plays the piano | He reads in silence | *He asks questions too loudly
@@ -108,33 +108,32 @@ concept: se-presente | se studi, passi; se piove, resteremo a casa: after se the
 + commissione (la) = exam board; errand ; fare commissioni = to run errands
 + bloccarsi [blocco/blocchi/blocca/bloccato/bloccata] = to freeze, to get stuck ^ a lift stuck between two floors
 + copiare [copio/copi/copia/copiato] = to copy ^ a pupil looking at a neighbour's paper
-+ merito (il) = merit, credit ; è merito tuo = it's thanks to you
++ paura (la) = fear ; avere paura, fare paura; say pa-OO-ra
 Se studi un po' ogni giorno, passi l'esame. = If you study a bit every day, you'll pass the exam. ~ Se studi>Se studieresti ; studi
 Se domani piove, prenderemo l'autobus. = If it rains tomorrow, we'll take the bus. ~ Se domani piove>Se domani pioverebbe ; prenderemo
 Se hai dubbi, chiedi alla professoressa! = If you have any doubts, ask the teacher! ~ alla professoressa>la professoressa ; dubbi/dubbio/risposta/domanda
 L'esame scritto{scritto|written} dura tre ore. = The written exam lasts three hours. ~ L'esame scritto>L'esame scrivuto ; scritto/scritte/severa/orali
 Le domande scritte{scritto|written} erano più facili. = The written questions were easier. ~ erano più facili>erano più facile ; scritte
 All'esame orale parlo sempre troppo. = I always talk too much in oral exams. ~ All'esame>A l'esame ; orale
-Le prove{-|tests} orali cominciano martedì. = The oral tests start on Tuesday. ~ orali>orale ; orali
+Gli esami orali cominciano martedì. = The oral exams start on Tuesday. ~ Gli esami>I esami ; orali
 Mi hanno bocciato in matematica. = I failed maths. ~ Mi hanno>Mi sono ; bocciato
 Se non studio, mi bocciano. = If I don't study, they'll fail me. ~ mi bocciano>io bocciano ; bocciano
 Tutta la classe è stata promossa. = The whole class passed. ~ è stata promossa>ha stata promossa ; promossa
 Se prendo un bel voto, mi promuovono. = If I get a good mark, I'll pass the year. ~ un bel voto>un bello voto ; voto
 Prima degli esami mi viene{venire} l'ansia. = I get nervous before exams. ~ Prima degli esami>Prima gli esami ; l'ansia/l'amico/l'errore/l'orologio
-Per calmare l'ansia respiro a fondo{-|deeply}. = I breathe deeply to calm my nerves. ~ Per calmare>Per calmo ; respiro
+Prima di un esame l'ansia è normale. = It's normal to be nervous before an exam. ~ è normale>ha normale ; normale
 Ho passato l'esame al primo tentativo. = I passed the exam at the first attempt. ~ al primo>a il primo ; tentativo
 Dopo tre tentativi ce l'ha fatta{fare|managed it}. = After three tries she managed it. ~ tre tentativi>tre tentativo ; tentativi
 Per fortuna il trasloco [è andato tutto liscio|went smoothly]va-tutto-liscio. = Luckily the move went smoothly. ~ è andato>ha andato ; trasloco
 È andato tutto liscio, sono contenta! = It all went smoothly, I'm happy! ~ È andato>Ha andato ; contenta
-Non sempre va{andare|goes} tutto liscio{-|smooth}. = Things don't always go smoothly. ~ Non sempre>No sempre ; sempre/mai/niente/nessuno
 La commissione era gentile con i candidati. = The exam board was kind to the candidates. ~ era gentile>era gentili ; commissione
 Il sabato faccio sempre le commissioni. = On Saturdays I always run errands. ~ le commissioni>i commissioni ; commissioni
 All'orale mi sono bloccata alla prima domanda. = In the oral exam I froze at the first question. ~ mi sono bloccata>mi ho bloccata ; bloccata
 L'ascensore si blocca almeno una volta al mese. = The lift gets stuck at least once a month. ~ si blocca>si bloccano ; blocca
 Chi copia non impara niente. = People who copy don't learn anything. ~ Chi copia>Chi copiano ; copia
 Ha copiato l'esercizio da un compagno. = He copied the exercise from a classmate. ~ Ha copiato>È copiato ; copiato
-Se ho passato l'esame è merito tuo. = If I've passed the exam, it's thanks to you. ~ è merito tuo>è merito tua ; merito/ansia/memoria/conseguenza
-Il merito è di tutta la squadra. = The credit goes to the whole team. ~ di tutta la>di tutto la ; merito
+La paura passa quando cominci. = The fear goes away once you start. ~ La paura>Il paura ; paura
+Ho paura di dimenticare tutto. = I'm afraid of forgetting everything. ~ di dimenticare>a dimenticare ; dimenticare
 
 lesson: imparare-sempre | Imparare sempre | work
 concept: contrasto-idee | anche se lavoro, studio la sera; lavoro, però studio: the obstacle and what happens all the same.
@@ -158,16 +157,16 @@ I concerti nei giardini pubblici sono gratuiti. = The concerts in the public gar
 Prende lezioni private di pianoforte. = He takes private piano lessons. ~ lezioni private>lezioni privati ; private
 È una strada privata, non si può passare. = It's a private road, you can't go through. ~ privata>privato ; privata
 La crescita di un bambino è veloce. = A child grows fast. ~ La crescita>Il crescita ; crescita
-Ogni difficoltà{-|difficulty} è un'occasione di crescita. = Every difficulty is a chance to grow. ~ un'occasione>un occasione ; crescita/commissione/ansia/memoria
+Ogni errore è un'occasione di crescita. = Every mistake is a chance to grow. ~ un'occasione>un occasione ; crescita/commissione/ansia/memoria
 Il corso era davvero stimolante. = The course was really inspiring. ~ era davvero>aveva davvero ; stimolante
 Cerco un ambiente stimolante. = I'm looking for a stimulating environment. ~ un ambiente>un'ambiente ; stimolante
 Adesso devo [mettere in pratica|put into practice]mettere-in-pratica quello che{|what} ho imparato. = Now I have to put what I've learned into practice. ~ ho imparato>sono imparato ; imparato
 È facile da dire, difficile da mettere in pratica. = It's easy to say, hard to put into practice. ~ facile da dire>facile a dire ; difficile
 Seguo un corso [a distanza|online]a-distanza. = I'm taking an online course. ~ Seguo>Seguisco ; corso
-Le lezioni a distanza mi stancano{-|tire} di più. = Online lessons tire me more. ~ mi stancano>mi stanca ; lezioni
-Gli adulti imparano in modo{-|way} diverso. = Adults learn in a different way. ~ Gli adulti>I adulti ; adulti
-C'è un corso di nuoto{-|swimming} per adulti. = There's a swimming course for adults. ~ C'è>Ci sono ; corso
-Lo scopo del corso è parlare senza paura{-|fear}. = The aim of the course is to speak without fear. ~ Lo scopo>Il scopo ; scopo/formazione/crescita/memoria
+Le lezioni a distanza non mi piacciono. = I don't like online lessons. ~ non mi piacciono>non mi piace ; lezioni
+Gli adulti hanno meno tempo dei ragazzi. = Adults have less time than teenagers. ~ Gli adulti>I adulti ; adulti
+C'è un corso di chitarra per adulti. = There's a guitar course for adults. ~ C'è>Ci sono ; corso
+Lo scopo del corso è parlare senza paura. = The aim of the course is to speak without fear. ~ Lo scopo>Il scopo ; scopo/formazione/crescita/memoria
 Studio solo per piacere, senza uno scopo preciso. = I study just for pleasure, without a precise aim. ~ uno scopo>un scopo ; scopo
 Con un piccolo sforzo si può fare. = With a little effort it can be done. ~ un piccolo sforzo>uno piccolo sforzo ; sforzo
 Tutti i tuoi sforzi sono serviti{servire|have been useful}. = All your efforts have paid off. ~ Tutti i tuoi>Tutti tuoi ; sforzi
@@ -180,4 +179,4 @@ task: spiega-le-tue-scelte | Someone asks why you are studying Italian, or anoth
 - say what is difficult and what you do about it: difficile | anche se | però | mi distraggo | mi blocco | non riesco | errori | dimentico | ansia | sforzo | memoria | concentrarmi
 - say what will happen if you keep going: se studio | se continuo | se imparo | se passo | potrò | sarò | riuscirò | farò | parlerò | capirò | andrò
 - say what you'd like to do: vorrei | mi piacerebbe | spero di | sogno | voglio | lavorare | viaggiare | vivere | scopo
-model: Studio italiano perché mia nonna è nata a Palermo. Ripasso ogni giorno e prendo appunti. I tempi dei verbi{-|verbs} sono difficili, però non mi arrabbio quando sbaglio. Se continuo così, l'estate prossima potrò parlare con i miei cugini. Un giorno vorrei vivere in Italia per qualche mese.
+model: Studio italiano perché mia nonna è nata a Palermo. Ripasso ogni giorno e prendo appunti. Scrivere è difficile, però non mi arrabbio quando sbaglio. Se continuo così, l'estate prossima potrò parlare con i miei cugini. Un giorno vorrei vivere in Italia per qualche mese.

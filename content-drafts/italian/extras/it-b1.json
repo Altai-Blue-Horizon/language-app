@@ -61,7 +61,7 @@
    "whole": [
     "vita-7",
     "vita-8",
-    "carat-58",
+    "carat-59",
     "cultu-64"
    ],
    "choices": [
@@ -263,9 +263,9 @@
    "whole": [
     "vita-17",
     "vita-19",
-    "carat-20",
-    "carat-26",
-    "carat-55",
+    "carat-21",
+    "carat-27",
+    "carat-56",
     "bene-4",
     "prest-38",
     "sapor-67",
@@ -324,8 +324,8 @@
     "vita-30",
     "vita-31",
     "vita-37",
-    "vita-70",
-    "studi-32",
+    "vita-69",
+    "studi-31",
     "verde-24"
    ],
    "choices": [
@@ -529,7 +529,7 @@
    ],
    "whole": [
     "vita-41",
-    "prest-90",
+    "prest-92",
     "sapor-11",
     "candi-21"
    ],
@@ -592,12 +592,12 @@
      "talent"
     ],
     [
-     "passione",
-     "passion"
+     "teatro",
+     "theatre"
     ],
     [
-     "canzone",
-     "song"
+     "passione",
+     "passion"
     ]
    ]
   },
@@ -613,16 +613,16 @@
    ],
    "choices": [
     [
-     "abbandonare",
-     "to give up"
-    ],
-    [
      "iniziare",
      "to begin"
     ],
     [
      "allenarsi",
      "to train"
+    ],
+    [
+     "dedicarsi",
+     "to devote oneself"
     ]
    ]
   },
@@ -667,12 +667,12 @@
      "to go on"
     ],
     [
-     "abbandonare",
-     "to give up"
-    ],
-    [
      "allenarsi",
      "to train"
+    ],
+    [
+     "insegnare",
+     "to teach"
     ]
    ]
   },
@@ -688,16 +688,16 @@
    ],
    "choices": [
     [
-     "abbandonare",
-     "to give up"
-    ],
-    [
      "continuare",
      "to go on"
     ],
     [
      "allenarsi",
      "to train"
+    ],
+    [
+     "insegnare",
+     "to teach"
     ]
    ]
   },
@@ -712,18 +712,46 @@
    ],
    "choices": [
     [
+     "teatro",
+     "theatre"
+    ],
+    [
      "talento",
      "talent"
     ],
     [
      "inizio",
      "beginning"
-    ],
-    [
-     "trama",
-     "plot"
     ]
    ]
+  },
+  "ho-cominciato-a/w:teatro": {
+   "lesson": "ho-cominciato-a",
+   "gap": [
+    "studi-36"
+   ],
+   "whole": [
+    "vita-60",
+    "vita-68",
+    "studi-36",
+    "arte-66",
+    "cultu-35"
+   ],
+   "choices": [
+    [
+     "passione",
+     "passion"
+    ],
+    [
+     "inizio",
+     "beginning"
+    ],
+    [
+     "talento",
+     "talent"
+    ]
+   ],
+   "picture": "a stage with red curtains"
   },
   "ho-cominciato-a/w:talento": {
    "lesson": "ho-cominciato-a",
@@ -746,8 +774,8 @@
      "passion"
     ],
     [
-     "attore",
-     "actor"
+     "teatro",
+     "theatre"
     ]
    ]
   },
@@ -806,39 +834,14 @@
    ],
    "picture": "a teacher showing letters on a board"
   },
-  "ho-cominciato-a/w:abbandonare": {
-   "lesson": "ho-cominciato-a",
-   "gap": [
-    "vita-68",
-    "vita-69"
-   ],
-   "whole": [
-    "vita-68",
-    "vita-69"
-   ],
-   "choices": [
-    [
-     "insegnare",
-     "to teach"
-    ],
-    [
-     "riprendere",
-     "to start again"
-    ],
-    [
-     "continuare",
-     "to go on"
-    ]
-   ]
-  },
   "guardando-indietro/w:indietro": {
    "lesson": "guardando-indietro",
    "gap": [
-    "vita-72"
+    "vita-71"
    ],
    "whole": [
-    "vita-70",
-    "vita-72",
+    "vita-69",
+    "vita-71",
     "impre-85"
    ],
    "choices": [
@@ -859,13 +862,13 @@
   "guardando-indietro/w:commuoversi": {
    "lesson": "guardando-indietro",
    "gap": [
-    "vita-73",
-    "vita-74"
+    "vita-72",
+    "vita-73"
    ],
    "whole": [
+    "vita-72",
     "vita-73",
-    "vita-74",
-    "carat-17"
+    "carat-18"
    ],
    "choices": [
     [
@@ -885,12 +888,12 @@
   "guardando-indietro/w:orgoglioso": {
    "lesson": "guardando-indietro",
    "gap": [
-    "vita-75",
-    "vita-76"
+    "vita-74",
+    "vita-75"
    ],
    "whole": [
-    "vita-75",
-    "vita-76"
+    "vita-74",
+    "vita-75"
    ],
    "choices": [
     [
@@ -898,26 +901,30 @@
      "naive"
     ],
     [
-     "triste",
-     "sad"
+     "breve",
+     "short"
     ],
     [
-     "emozionato",
-     "excited"
+     "triste",
+     "sad"
     ]
    ]
   },
   "guardando-indietro/w:maturo": {
    "lesson": "guardando-indietro",
    "gap": [
-    "vita-77",
-    "vita-78"
+    "vita-76",
+    "vita-77"
    ],
    "whole": [
-    "vita-77",
-    "vita-78"
+    "vita-76",
+    "vita-77"
    ],
    "choices": [
+    [
+     "breve",
+     "short"
+    ],
     [
      "orgoglioso",
      "proud"
@@ -925,24 +932,24 @@
     [
      "ingenuo",
      "naive"
-    ],
-    [
-     "triste",
-     "sad"
     ]
    ]
   },
   "guardando-indietro/w:ingenuo": {
    "lesson": "guardando-indietro",
    "gap": [
-    "vita-79",
-    "vita-80"
+    "vita-78",
+    "vita-79"
    ],
    "whole": [
-    "vita-79",
-    "vita-80"
+    "vita-78",
+    "vita-79"
    ],
    "choices": [
+    [
+     "breve",
+     "short"
+    ],
     [
      "orgoglioso",
      "proud"
@@ -950,21 +957,17 @@
     [
      "arrabbiato",
      "angry"
-    ],
-    [
-     "sorpreso",
-     "surprised"
     ]
    ]
   },
   "guardando-indietro/w:gratitudine": {
    "lesson": "guardando-indietro",
    "gap": [
-    "vita-81"
+    "vita-80"
    ],
    "whole": [
-    "vita-81",
-    "vita-82"
+    "vita-80",
+    "vita-81"
    ],
    "choices": [
     [
@@ -984,13 +987,14 @@
   "guardando-indietro/w:errore": {
    "lesson": "guardando-indietro",
    "gap": [
-    "vita-83",
-    "vita-84"
+    "vita-82",
+    "vita-83"
    ],
    "whole": [
+    "vita-82",
     "vita-83",
-    "vita-84",
     "spero-34",
+    "studi-81",
     "senti-9",
     "impre-56"
    ],
@@ -1010,16 +1014,45 @@
    ],
    "picture": "a word crossed out in red"
   },
+  "guardando-indietro/w:breve": {
+   "lesson": "guardando-indietro",
+   "gap": [
+    "vita-84",
+    "vita-85"
+   ],
+   "whole": [
+    "vita-84",
+    "vita-85",
+    "carat-59",
+    "candi-29",
+    "verde-45"
+   ],
+   "choices": [
+    [
+     "orgoglioso",
+     "proud"
+    ],
+    [
+     "ingenuo",
+     "naive"
+    ],
+    [
+     "importante",
+     "important"
+    ]
+   ]
+  },
   "guardando-indietro/c:a-poco-a-poco": {
    "lesson": "guardando-indietro",
    "phraseGap": [
-    "vita-85",
-    "vita-86"
+    "vita-86",
+    "vita-87"
    ],
    "whole": [
-    "vita-85",
     "vita-86",
-    "candi-79"
+    "vita-87",
+    "sapor-57",
+    "candi-78"
    ],
    "choices": [
     [
@@ -1039,12 +1072,12 @@
   "guardando-indietro/c:in-fondo": {
    "lesson": "guardando-indietro",
    "phraseGap": [
-    "vita-87",
-    "vita-88"
+    "vita-88",
+    "vita-89"
    ],
    "whole": [
-    "vita-87",
-    "vita-88"
+    "vita-88",
+    "vita-89"
    ],
    "choices": [
     [
@@ -1064,12 +1097,12 @@
   "guardando-indietro/w:affrontare": {
    "lesson": "guardando-indietro",
    "gap": [
-    "vita-89",
-    "vita-90"
+    "vita-90",
+    "vita-91"
    ],
    "whole": [
-    "vita-89",
-    "vita-90"
+    "vita-90",
+    "vita-91"
    ],
    "choices": [
     [
@@ -1091,12 +1124,12 @@
    "gap": [
     "carat-3",
     "carat-4",
-    "carat-48"
+    "carat-49"
    ],
    "whole": [
     "carat-3",
     "carat-4",
-    "carat-48",
+    "carat-49",
     "bene-79"
    ],
    "choices": [
@@ -1109,8 +1142,8 @@
      "good quality"
     ],
     [
-     "compleanno",
-     "birthday"
+     "pazienza",
+     "patience"
     ]
    ]
   },
@@ -1130,24 +1163,24 @@
      "lie"
     ],
     [
-     "carattere",
-     "character"
+     "pazienza",
+     "patience"
     ],
     [
-     "donna",
-     "woman"
+     "carattere",
+     "character"
     ]
    ]
   },
   "pregi-e-difetti/w:sincero": {
    "lesson": "pregi-e-difetti",
    "gap": [
-    "carat-7",
-    "carat-8"
+    "carat-8",
+    "carat-9"
    ],
    "whole": [
-    "carat-7",
-    "carat-8"
+    "carat-8",
+    "carat-9"
    ],
    "choices": [
     [
@@ -1167,14 +1200,14 @@
   "pregi-e-difetti/w:bugia": {
    "lesson": "pregi-e-difetti",
    "gap": [
-    "carat-9",
     "carat-10",
-    "carat-47"
+    "carat-11",
+    "carat-48"
    ],
    "whole": [
-    "carat-9",
     "carat-10",
-    "carat-47"
+    "carat-11",
+    "carat-48"
    ],
    "choices": [
     [
@@ -1186,20 +1219,20 @@
      "good quality"
     ],
     [
-     "marito",
-     "husband"
+     "pazienza",
+     "patience"
     ]
    ]
   },
   "pregi-e-difetti/w:generoso": {
    "lesson": "pregi-e-difetti",
    "gap": [
-    "carat-11",
-    "carat-12"
+    "carat-12",
+    "carat-13"
    ],
    "whole": [
-    "carat-11",
-    "carat-12"
+    "carat-12",
+    "carat-13"
    ],
    "choices": [
     [
@@ -1217,15 +1250,43 @@
    ],
    "picture": "a person handing out slices of cake"
   },
+  "pregi-e-difetti/w:pazienza": {
+   "lesson": "pregi-e-difetti",
+   "gap": [
+    "carat-7"
+   ],
+   "whole": [
+    "carat-5",
+    "carat-7",
+    "bene-54",
+    "candi-49",
+    "cultu-58"
+   ],
+   "choices": [
+    [
+     "pregio",
+     "good quality"
+    ],
+    [
+     "carattere",
+     "character"
+    ],
+    [
+     "bugia",
+     "lie"
+    ]
+   ]
+  },
   "pregi-e-difetti/w:testardo": {
    "lesson": "pregi-e-difetti",
    "gap": [
-    "carat-13",
-    "carat-14"
+    "carat-14",
+    "carat-15"
    ],
    "whole": [
-    "carat-13",
-    "carat-14"
+    "carat-14",
+    "carat-15",
+    "arte-30"
    ],
    "choices": [
     [
@@ -1246,12 +1307,12 @@
   "pregi-e-difetti/w:affidabile": {
    "lesson": "pregi-e-difetti",
    "gap": [
-    "carat-15",
-    "carat-16"
+    "carat-16",
+    "carat-17"
    ],
    "whole": [
-    "carat-15",
     "carat-16",
+    "carat-17",
     "senti-13"
    ],
    "choices": [
@@ -1272,12 +1333,12 @@
   "pregi-e-difetti/w:sensibile": {
    "lesson": "pregi-e-difetti",
    "gap": [
-    "carat-17",
-    "carat-18"
+    "carat-18",
+    "carat-19"
    ],
    "whole": [
-    "carat-17",
-    "carat-18"
+    "carat-18",
+    "carat-19"
    ],
    "choices": [
     [
@@ -1297,13 +1358,13 @@
   "pregi-e-difetti/w:egoista": {
    "lesson": "pregi-e-difetti",
    "gap": [
-    "carat-19",
-    "carat-20"
+    "carat-20",
+    "carat-21"
    ],
    "whole": [
-    "carat-19",
     "carat-20",
-    "carat-69"
+    "carat-21",
+    "carat-70"
    ],
    "choices": [
     [
@@ -1323,12 +1384,14 @@
   "pregi-e-difetti/w:normale": {
    "lesson": "pregi-e-difetti",
    "gap": [
-    "carat-21",
-    "carat-22"
+    "carat-22",
+    "carat-23",
+    "studi-59"
    ],
    "whole": [
-    "carat-21",
-    "carat-22"
+    "carat-22",
+    "carat-23",
+    "studi-59"
    ],
    "choices": [
     [
@@ -1348,12 +1411,12 @@
   "un-amico-vero/w:fidarsi": {
    "lesson": "un-amico-vero",
    "gap": [
-    "carat-25",
-    "carat-26"
+    "carat-26",
+    "carat-27"
    ],
    "whole": [
-    "carat-25",
-    "carat-26"
+    "carat-26",
+    "carat-27"
    ],
    "choices": [
     [
@@ -1373,12 +1436,13 @@
   "un-amico-vero/w:contare": {
    "lesson": "un-amico-vero",
    "gap": [
-    "carat-27",
-    "carat-28"
+    "carat-28",
+    "carat-29"
    ],
    "whole": [
-    "carat-27",
-    "carat-28"
+    "carat-28",
+    "carat-29",
+    "prest-85"
    ],
    "choices": [
     [
@@ -1398,12 +1462,12 @@
   "un-amico-vero/w:confidarsi": {
    "lesson": "un-amico-vero",
    "gap": [
-    "carat-29",
-    "carat-30"
+    "carat-30",
+    "carat-31"
    ],
    "whole": [
-    "carat-29",
-    "carat-30"
+    "carat-30",
+    "carat-31"
    ],
    "choices": [
     [
@@ -1423,12 +1487,12 @@
   "un-amico-vero/w:sostenere": {
    "lesson": "un-amico-vero",
    "gap": [
-    "carat-31",
-    "carat-32"
+    "carat-32",
+    "carat-33"
    ],
    "whole": [
-    "carat-31",
-    "carat-32"
+    "carat-32",
+    "carat-33"
    ],
    "choices": [
     [
@@ -1448,12 +1512,12 @@
   "un-amico-vero/w:legame": {
    "lesson": "un-amico-vero",
    "gap": [
-    "carat-33",
-    "carat-34"
+    "carat-34",
+    "carat-35"
    ],
    "whole": [
-    "carat-33",
-    "carat-34"
+    "carat-34",
+    "carat-35"
    ],
    "choices": [
     [
@@ -1473,12 +1537,12 @@
   "un-amico-vero/c:volersi-bene": {
    "lesson": "un-amico-vero",
    "phraseGap": [
-    "carat-35",
-    "carat-36"
+    "carat-36",
+    "carat-37"
    ],
    "whole": [
-    "carat-35",
-    "carat-36"
+    "carat-36",
+    "carat-37"
    ],
    "choices": [
     [
@@ -1498,12 +1562,12 @@
   "un-amico-vero/c:essere-in-contatto": {
    "lesson": "un-amico-vero",
    "phraseGap": [
-    "carat-37",
-    "carat-38"
+    "carat-38",
+    "carat-39"
    ],
    "whole": [
-    "carat-37",
-    "carat-38"
+    "carat-38",
+    "carat-39"
    ],
    "choices": [
     [
@@ -1523,12 +1587,12 @@
   "un-amico-vero/w:lontananza": {
    "lesson": "un-amico-vero",
    "gap": [
-    "carat-39",
-    "carat-40"
+    "carat-40",
+    "carat-41"
    ],
    "whole": [
-    "carat-39",
-    "carat-40"
+    "carat-40",
+    "carat-41"
    ],
    "choices": [
     [
@@ -1548,12 +1612,14 @@
   "un-amico-vero/w:quasi": {
    "lesson": "un-amico-vero",
    "gap": [
-    "carat-42"
+    "carat-43"
    ],
    "whole": [
-    "carat-41",
     "carat-42",
-    "guast-19"
+    "carat-43",
+    "bene-46",
+    "guast-19",
+    "impre-12"
    ],
    "choices": [
     [
@@ -1573,12 +1639,12 @@
   "un-amico-vero/w:conoscersi": {
    "lesson": "un-amico-vero",
    "gap": [
-    "carat-43",
-    "carat-44"
+    "carat-44",
+    "carat-45"
    ],
    "whole": [
-    "carat-43",
-    "carat-44"
+    "carat-44",
+    "carat-45"
    ],
    "choices": [
     [
@@ -1598,12 +1664,12 @@
   "un-amico-vero/w:segreto": {
    "lesson": "un-amico-vero",
    "gap": [
-    "carat-45",
-    "carat-46"
+    "carat-46",
+    "carat-47"
    ],
    "whole": [
-    "carat-45",
     "carat-46",
+    "carat-47",
     "bene-86"
    ],
    "choices": [
@@ -1625,13 +1691,13 @@
   "abbiamo-litigato/c:dare-fastidio": {
    "lesson": "abbiamo-litigato",
    "phraseGap": [
-    "carat-49",
-    "carat-50"
+    "carat-50",
+    "carat-51"
    ],
    "whole": [
-    "carat-49",
     "carat-50",
-    "studi-97"
+    "carat-51",
+    "studi-95"
    ],
    "choices": [
     [
@@ -1651,13 +1717,13 @@
   "abbiamo-litigato/w:arrabbiarsi": {
    "lesson": "abbiamo-litigato",
    "gap": [
-    "carat-51",
-    "carat-52"
+    "carat-52",
+    "carat-53"
    ],
    "whole": [
-    "carat-47",
-    "carat-51",
-    "carat-52"
+    "carat-48",
+    "carat-52",
+    "carat-53"
    ],
    "choices": [
     [
@@ -1677,12 +1743,12 @@
   "abbiamo-litigato/w:gridare": {
    "lesson": "abbiamo-litigato",
    "gap": [
-    "carat-53",
-    "carat-54"
+    "carat-54",
+    "carat-55"
    ],
    "whole": [
-    "carat-53",
     "carat-54",
+    "carat-55",
     "impre-78"
    ],
    "choices": [
@@ -1704,12 +1770,12 @@
   "abbiamo-litigato/w:offendere": {
    "lesson": "abbiamo-litigato",
    "gap": [
-    "carat-55",
-    "carat-56"
+    "carat-56",
+    "carat-57"
    ],
    "whole": [
-    "carat-55",
-    "carat-56"
+    "carat-56",
+    "carat-57"
    ],
    "choices": [
     [
@@ -1729,12 +1795,12 @@
   "abbiamo-litigato/w:malinteso": {
    "lesson": "abbiamo-litigato",
    "gap": [
-    "carat-57",
-    "carat-58"
+    "carat-58",
+    "carat-59"
    ],
    "whole": [
-    "carat-57",
-    "carat-58"
+    "carat-58",
+    "carat-59"
    ],
    "choices": [
     [
@@ -1754,13 +1820,13 @@
   "abbiamo-litigato/c:avere-torto": {
    "lesson": "abbiamo-litigato",
    "phraseGap": [
-    "carat-59",
-    "carat-60"
+    "carat-60",
+    "carat-61"
    ],
    "whole": [
-    "carat-59",
     "carat-60",
-    "carat-76",
+    "carat-61",
+    "carat-77",
     "senti-8"
    ],
    "choices": [
@@ -1781,12 +1847,12 @@
   "abbiamo-litigato/w:chiarire": {
    "lesson": "abbiamo-litigato",
    "gap": [
-    "carat-61",
-    "carat-62"
+    "carat-62",
+    "carat-63"
    ],
    "whole": [
-    "carat-61",
-    "carat-62"
+    "carat-62",
+    "carat-63"
    ],
    "choices": [
     [
@@ -1806,12 +1872,12 @@
   "abbiamo-litigato/w:perdonare": {
    "lesson": "abbiamo-litigato",
    "gap": [
-    "carat-63",
-    "carat-64"
+    "carat-64",
+    "carat-65"
    ],
    "whole": [
-    "carat-63",
-    "carat-64"
+    "carat-64",
+    "carat-65"
    ],
    "choices": [
     [
@@ -1831,11 +1897,11 @@
   "abbiamo-litigato/w:rabbia": {
    "lesson": "abbiamo-litigato",
    "gap": [
-    "carat-66"
+    "carat-67"
    ],
    "whole": [
-    "carat-65",
-    "carat-66"
+    "carat-66",
+    "carat-67"
    ],
    "choices": [
     [
@@ -1855,12 +1921,12 @@
   "abbiamo-litigato/w:piangere": {
    "lesson": "abbiamo-litigato",
    "gap": [
-    "carat-67",
-    "carat-68"
+    "carat-68",
+    "carat-69"
    ],
    "whole": [
-    "carat-67",
     "carat-68",
+    "carat-69",
     "arte-64"
    ],
    "choices": [
@@ -1882,12 +1948,12 @@
   "abbiamo-litigato/w:sopportare": {
    "lesson": "abbiamo-litigato",
    "gap": [
-    "carat-69",
-    "carat-70"
+    "carat-70",
+    "carat-71"
    ],
    "whole": [
-    "carat-69",
-    "carat-70"
+    "carat-70",
+    "carat-71"
    ],
    "choices": [
     [
@@ -1907,12 +1973,12 @@
   "ci-siamo-chiariti/w:eppure": {
    "lesson": "ci-siamo-chiariti",
    "gap": [
-    "carat-73"
+    "carat-74"
    ],
    "whole": [
-    "carat-72",
     "carat-73",
-    "carat-74"
+    "carat-74",
+    "carat-75"
    ],
    "choices": [
     [
@@ -1932,11 +1998,11 @@
   "ci-siamo-chiariti/w:tuttavia": {
    "lesson": "ci-siamo-chiariti",
    "gap": [
-    "carat-76"
+    "carat-77"
    ],
    "whole": [
-    "carat-75",
-    "carat-76"
+    "carat-76",
+    "carat-77"
    ],
    "choices": [
     [
@@ -1956,12 +2022,12 @@
   "ci-siamo-chiariti/w:calmarsi": {
    "lesson": "ci-siamo-chiariti",
    "gap": [
-    "carat-77",
-    "carat-78"
+    "carat-78",
+    "carat-79"
    ],
    "whole": [
-    "carat-77",
-    "carat-78"
+    "carat-78",
+    "carat-79"
    ],
    "choices": [
     [
@@ -1981,12 +2047,12 @@
   "ci-siamo-chiariti/w:calmo": {
    "lesson": "ci-siamo-chiariti",
    "gap": [
-    "carat-79",
-    "carat-80"
+    "carat-80",
+    "carat-81"
    ],
    "whole": [
-    "carat-79",
     "carat-80",
+    "carat-81",
     "cultu-69"
    ],
    "choices": [
@@ -2007,12 +2073,12 @@
   "ci-siamo-chiariti/w:compromesso": {
    "lesson": "ci-siamo-chiariti",
    "gap": [
-    "carat-81",
-    "carat-82"
+    "carat-82",
+    "carat-83"
    ],
    "whole": [
-    "carat-81",
-    "carat-82"
+    "carat-82",
+    "carat-83"
    ],
    "choices": [
     [
@@ -2032,12 +2098,12 @@
   "ci-siamo-chiariti/w:rispetto": {
    "lesson": "ci-siamo-chiariti",
    "gap": [
-    "carat-83",
-    "carat-84"
+    "carat-84",
+    "carat-85"
    ],
    "whole": [
-    "carat-83",
-    "carat-84"
+    "carat-84",
+    "carat-85"
    ],
    "choices": [
     [
@@ -2057,12 +2123,12 @@
   "ci-siamo-chiariti/c:fare-il-primo-passo": {
    "lesson": "ci-siamo-chiariti",
    "phraseGap": [
-    "carat-85",
-    "carat-86"
+    "carat-86",
+    "carat-87"
    ],
    "whole": [
-    "carat-85",
-    "carat-86"
+    "carat-86",
+    "carat-87"
    ],
    "choices": [
     [
@@ -2082,12 +2148,12 @@
   "ci-siamo-chiariti/c:ricominciare-da-capo": {
    "lesson": "ci-siamo-chiariti",
    "phraseGap": [
-    "carat-87",
-    "carat-88"
+    "carat-88",
+    "carat-89"
    ],
    "whole": [
-    "carat-87",
-    "carat-88"
+    "carat-88",
+    "carat-89"
    ],
    "choices": [
     [
@@ -2107,12 +2173,12 @@
   "ci-siamo-chiariti/w:scusarsi": {
    "lesson": "ci-siamo-chiariti",
    "gap": [
-    "carat-89",
-    "carat-90"
+    "carat-90",
+    "carat-91"
    ],
    "whole": [
-    "carat-89",
-    "carat-90"
+    "carat-90",
+    "carat-91"
    ],
    "choices": [
     [
@@ -2132,12 +2198,12 @@
   "ci-siamo-chiariti/c:punto-di-vista": {
    "lesson": "ci-siamo-chiariti",
    "phraseGap": [
-    "carat-91",
-    "carat-92"
+    "carat-92",
+    "carat-93"
    ],
    "whole": [
-    "carat-91",
-    "carat-92"
+    "carat-92",
+    "carat-93"
    ],
    "choices": [
     [
@@ -2157,12 +2223,12 @@
   "ci-siamo-chiariti/w:gesto": {
    "lesson": "ci-siamo-chiariti",
    "gap": [
-    "carat-93",
-    "carat-94"
+    "carat-94",
+    "carat-95"
    ],
    "whole": [
-    "carat-93",
     "carat-94",
+    "carat-95",
     "verde-21",
     "cultu-45"
    ],
@@ -2251,8 +2317,7 @@
   "spero-che-sia-vero/w:speranza": {
    "lesson": "spero-che-sia-vero",
    "gap": [
-    "spero-6",
-    "spero-7"
+    "spero-6"
    ],
    "whole": [
     "spero-6",
@@ -2358,7 +2423,7 @@
    "whole": [
     "spero-14",
     "spero-15",
-    "candi-74"
+    "candi-73"
    ],
    "choices": [
     [
@@ -2621,7 +2686,7 @@
     ]
    ]
   },
-  "credo-che-abbia-ragione/w:certezza": {
+  "credo-che-abbia-ragione/w:verità": {
    "lesson": "credo-che-abbia-ragione",
    "gap": [
     "spero-39",
@@ -2629,7 +2694,11 @@
    ],
    "whole": [
     "spero-39",
-    "spero-40"
+    "spero-40",
+    "spero-47",
+    "spero-63",
+    "prest-46",
+    "prest-77"
    ],
    "choices": [
     [
@@ -2637,12 +2706,12 @@
      "reality"
     ],
     [
-     "cartolina",
-     "postcard"
+     "pubblicità",
+     "advertising"
     ],
     [
-     "intervista",
-     "interview"
+     "professione",
+     "occupation"
     ]
    ]
   },
@@ -2682,8 +2751,8 @@
    ],
    "choices": [
     [
-     "certezza",
-     "certainty"
+     "verità",
+     "truth"
     ],
     [
      "cittadinanza",
@@ -2705,7 +2774,8 @@
    "whole": [
     "spero-45",
     "spero-46",
-    "impre-4"
+    "impre-4",
+    "arte-25"
    ],
    "choices": [
     [
@@ -3154,11 +3224,14 @@
    "lesson": "prima-che-sia-tardi",
    "gap": [
     "spero-85",
-    "spero-86"
+    "spero-86",
+    "bene-5"
    ],
    "whole": [
     "spero-85",
     "spero-86",
+    "bene-5",
+    "bene-34",
     "verde-47"
    ],
    "choices": [
@@ -3359,7 +3432,7 @@
    "whole": [
     "bene-8",
     "bene-9",
-    "studi-27"
+    "studi-26"
    ],
    "choices": [
     [
@@ -3562,7 +3635,7 @@
    "whole": [
     "bene-24",
     "bene-25",
-    "studi-19"
+    "studi-17"
    ],
    "choices": [
     [
@@ -3921,7 +3994,8 @@
    ],
    "whole": [
     "bene-57",
-    "bene-58"
+    "bene-58",
+    "bene-64"
    ],
    "choices": [
     [
@@ -4459,13 +4533,13 @@
    "gap": [
     "prest-7",
     "prest-8",
-    "prest-73"
+    "prest-75"
    ],
    "whole": [
     "prest-7",
     "prest-8",
     "prest-21",
-    "prest-73"
+    "prest-75"
    ],
    "choices": [
     [
@@ -4619,12 +4693,12 @@
    "gap": [
     "prest-19",
     "prest-20",
-    "candi-90"
+    "candi-89"
    ],
    "whole": [
     "prest-19",
     "prest-20",
-    "candi-90"
+    "candi-89"
    ],
    "choices": [
     [
@@ -4676,10 +4750,11 @@
     "prest-23",
     "prest-24",
     "prest-35",
-    "prest-71",
-    "prest-83",
+    "prest-73",
+    "prest-85",
     "sapor-48",
     "guast-15",
+    "impre-31",
     "cultu-17",
     "cultu-24"
    ],
@@ -5028,8 +5103,8 @@
      "gate"
     ],
     [
-     "inquilino",
-     "tenant"
+     "anziano",
+     "elderly person"
     ]
    ],
    "picture": "a five-storey block of flats"
@@ -5054,8 +5129,8 @@
      "doorbell"
     ],
     [
-     "muro",
-     "wall"
+     "anziano",
+     "elderly person"
     ]
    ]
   },
@@ -5070,16 +5145,16 @@
    ],
    "choices": [
     [
+     "anziano",
+     "elderly person"
+    ],
+    [
      "cancello",
      "gate"
     ],
     [
      "muro",
      "wall"
-    ],
-    [
-     "regolamento",
-     "rules"
     ]
    ]
   },
@@ -5115,6 +5190,7 @@
     "prest-62"
    ],
    "whole": [
+    "prest-61",
     "prest-62"
    ],
    "choices": [
@@ -5161,11 +5237,11 @@
    "lesson": "tra-vicini",
    "gap": [
     "prest-65",
-    "prest-66"
+    "prest-68"
    ],
    "whole": [
     "prest-65",
-    "prest-66"
+    "prest-68"
    ],
    "choices": [
     [
@@ -5183,15 +5259,41 @@
    ],
    "picture": "a doorbell button"
   },
+  "tra-vicini/w:anziano": {
+   "lesson": "tra-vicini",
+   "gap": [
+    "prest-66",
+    "prest-67"
+   ],
+   "whole": [
+    "prest-66",
+    "prest-67",
+    "candi-38"
+   ],
+   "choices": [
+    [
+     "cancello",
+     "gate"
+    ],
+    [
+     "campanello",
+     "doorbell"
+    ],
+    [
+     "inquilino",
+     "tenant"
+    ]
+   ]
+  },
   "tra-vicini/w:muro": {
    "lesson": "tra-vicini",
    "gap": [
-    "prest-67",
-    "prest-68"
+    "prest-69",
+    "prest-70"
    ],
    "whole": [
-    "prest-67",
-    "prest-68"
+    "prest-69",
+    "prest-70"
    ],
    "choices": [
     [
@@ -5212,12 +5314,12 @@
   "tra-vicini/w:cancello": {
    "lesson": "tra-vicini",
    "gap": [
-    "prest-69",
-    "prest-70"
+    "prest-71",
+    "prest-72"
    ],
    "whole": [
-    "prest-69",
-    "prest-70"
+    "prest-71",
+    "prest-72"
    ],
    "choices": [
     [
@@ -5238,12 +5340,12 @@
   "tra-vicini/w:educato": {
    "lesson": "tra-vicini",
    "gap": [
-    "prest-71",
-    "prest-72"
+    "prest-73",
+    "prest-74"
    ],
    "whole": [
-    "prest-71",
-    "prest-72"
+    "prest-73",
+    "prest-74"
    ],
    "choices": [
     [
@@ -5263,12 +5365,12 @@
   "scambio-di-favori/w:scambio": {
    "lesson": "scambio-di-favori",
    "gap": [
-    "prest-76",
-    "prest-77"
+    "prest-78",
+    "prest-79"
    ],
    "whole": [
-    "prest-76",
-    "prest-77"
+    "prest-78",
+    "prest-79"
    ],
    "choices": [
     [
@@ -5288,12 +5390,12 @@
   "scambio-di-favori/w:ricambiare": {
    "lesson": "scambio-di-favori",
    "gap": [
-    "prest-78",
-    "prest-79"
+    "prest-80",
+    "prest-81"
    ],
    "whole": [
-    "prest-78",
-    "prest-79",
+    "prest-80",
+    "prest-81",
     "guast-40"
    ],
    "choices": [
@@ -5314,11 +5416,11 @@
   "scambio-di-favori/c:in-cambio": {
    "lesson": "scambio-di-favori",
    "phraseGap": [
-    "prest-80",
-    "prest-81"
+    "prest-82",
+    "prest-83"
    ],
    "whole": [
-    "prest-81"
+    "prest-83"
    ],
    "choices": [
     [
@@ -5338,12 +5440,12 @@
   "scambio-di-favori/w:disponibilità": {
    "lesson": "scambio-di-favori",
    "gap": [
-    "prest-82",
-    "prest-83"
+    "prest-84",
+    "prest-85"
    ],
    "whole": [
-    "prest-82",
-    "prest-83"
+    "prest-84",
+    "prest-85"
    ],
    "choices": [
     [
@@ -5363,12 +5465,12 @@
   "scambio-di-favori/c:dare-una-mano": {
    "lesson": "scambio-di-favori",
    "phraseGap": [
-    "prest-84",
-    "prest-85"
+    "prest-86",
+    "prest-87"
    ],
    "whole": [
-    "prest-84",
-    "prest-85"
+    "prest-86",
+    "prest-87"
    ],
    "choices": [
     [
@@ -5388,12 +5490,12 @@
   "scambio-di-favori/w:badare": {
    "lesson": "scambio-di-favori",
    "gap": [
-    "prest-86",
-    "prest-87"
+    "prest-88",
+    "prest-89"
    ],
    "whole": [
-    "prest-86",
-    "prest-87"
+    "prest-88",
+    "prest-89"
    ],
    "choices": [
     [
@@ -5413,11 +5515,11 @@
   "scambio-di-favori/w:annaffiare": {
    "lesson": "scambio-di-favori",
    "gap": [
-    "prest-88"
+    "prest-90"
    ],
    "whole": [
-    "prest-88",
-    "prest-89"
+    "prest-90",
+    "prest-91"
    ],
    "choices": [
     [
@@ -5438,12 +5540,12 @@
   "scambio-di-favori/w:riserva": {
    "lesson": "scambio-di-favori",
    "gap": [
-    "prest-90",
-    "prest-91"
+    "prest-92",
+    "prest-93"
    ],
    "whole": [
-    "prest-90",
-    "prest-91"
+    "prest-92",
+    "prest-93"
    ],
    "choices": [
     [
@@ -5464,12 +5566,12 @@
   "scambio-di-favori/w:rifiutare": {
    "lesson": "scambio-di-favori",
    "gap": [
-    "prest-92",
-    "prest-93"
+    "prest-94",
+    "prest-95"
    ],
    "whole": [
-    "prest-92",
-    "prest-93"
+    "prest-94",
+    "prest-95"
    ],
    "choices": [
     [
@@ -5489,12 +5591,12 @@
   "scambio-di-favori/w:debito": {
    "lesson": "scambio-di-favori",
    "gap": [
-    "prest-94",
-    "prest-95"
+    "prest-96",
+    "prest-97"
    ],
    "whole": [
-    "prest-94",
-    "prest-95"
+    "prest-96",
+    "prest-97"
    ],
    "choices": [
     [
@@ -5514,12 +5616,12 @@
   "scambio-di-favori/w:impegnarsi": {
    "lesson": "scambio-di-favori",
    "gap": [
-    "prest-96",
-    "prest-97"
+    "prest-98",
+    "prest-99"
    ],
    "whole": [
-    "prest-96",
-    "prest-97"
+    "prest-98",
+    "prest-99"
    ],
    "choices": [
     [
@@ -6671,7 +6773,9 @@
    ],
    "whole": [
     "guast-4",
-    "guast-5"
+    "guast-5",
+    "guast-93",
+    "senti-66"
    ],
    "choices": [
     [
@@ -6679,12 +6783,12 @@
      "leak"
     ],
     [
-     "goccia",
-     "drop"
-    ],
-    [
      "tubo",
      "pipe"
+    ],
+    [
+     "presa",
+     "socket"
     ]
    ]
   },
@@ -6703,12 +6807,12 @@
      "plug"
     ],
     [
-     "goccia",
-     "drop"
-    ],
-    [
      "perdita",
      "leak"
+    ],
+    [
+     "tubo",
+     "pipe"
     ]
    ]
   },
@@ -6729,17 +6833,17 @@
      "breakdown"
     ],
     [
-     "goccia",
-     "drop"
-    ],
-    [
      "perdita",
      "leak"
+    ],
+    [
+     "corrente",
+     "electric current"
     ]
    ],
    "picture": "a pipe with a drop of water"
   },
-  "si-e-rotto-tutto/w:goccia": {
+  "si-e-rotto-tutto/w:pavimento": {
    "lesson": "si-e-rotto-tutto",
    "gap": [
     "guast-10",
@@ -6747,23 +6851,24 @@
    ],
    "whole": [
     "guast-10",
-    "guast-11"
+    "guast-11",
+    "senti-44"
    ],
    "choices": [
     [
-     "guasto",
-     "breakdown"
-    ],
-    [
-     "presa",
-     "socket"
-    ],
-    [
      "corrente",
      "electric current"
+    ],
+    [
+     "tubo",
+     "pipe"
+    ],
+    [
+     "perdita",
+     "leak"
     ]
    ],
-   "picture": "a drop falling from a tap"
+   "picture": "a tiled floor"
   },
   "si-e-rotto-tutto/w:togliere": {
    "lesson": "si-e-rotto-tutto",
@@ -6805,16 +6910,16 @@
    ],
    "choices": [
     [
-     "goccia",
-     "drop"
-    ],
-    [
      "perdita",
      "leak"
     ],
     [
      "corrente",
      "electric current"
+    ],
+    [
+     "tubo",
+     "pipe"
     ]
    ],
    "picture": "a wall socket"
@@ -6836,12 +6941,12 @@
      "breakdown"
     ],
     [
-     "goccia",
-     "drop"
-    ],
-    [
      "presa",
      "socket"
+    ],
+    [
+     "perdita",
+     "leak"
     ]
    ],
    "picture": "an electric plug"
@@ -6888,12 +6993,12 @@
      "breakdown"
     ],
     [
-     "goccia",
-     "drop"
-    ],
-    [
      "tubo",
      "pipe"
+    ],
+    [
+     "pavimento",
+     "floor"
     ]
    ]
   },
@@ -6933,7 +7038,8 @@
    "whole": [
     "guast-23",
     "guast-24",
-    "senti-44"
+    "senti-44",
+    "impre-12"
    ],
    "choices": [
     [
@@ -7865,7 +7971,7 @@
     "candi-10",
     "candi-11",
     "candi-40",
-    "candi-81"
+    "candi-80"
    ],
    "choices": [
     [
@@ -7996,7 +8102,8 @@
     "candi-3",
     "senti-87",
     "impre-2",
-    "arte-24"
+    "arte-24",
+    "arte-25"
    ],
    "choices": [
     [
@@ -8022,8 +8129,8 @@
    "whole": [
     "candi-7",
     "candi-20",
-    "studi-51",
-    "studi-76",
+    "studi-50",
+    "studi-74",
     "verde-20",
     "cultu-56"
    ],
@@ -8411,8 +8518,8 @@
      "initiative"
     ],
     [
-     "teatro",
-     "theatre"
+     "sfida",
+     "challenge"
     ]
    ]
   },
@@ -8421,12 +8528,12 @@
    "gap": [
     "candi-55",
     "candi-56",
-    "candi-71"
+    "candi-70"
    ],
    "whole": [
     "candi-55",
     "candi-56",
-    "candi-71"
+    "candi-70"
    ],
    "choices": [
     [
@@ -8510,12 +8617,12 @@
      "candidate"
     ],
     [
-     "teatro",
-     "theatre"
-    ],
-    [
      "sfida",
      "challenge"
+    ],
+    [
+     "capacità",
+     "ability"
     ]
    ]
   },
@@ -8552,7 +8659,8 @@
    "whole": [
     "candi-65",
     "candi-66",
-    "studi-66"
+    "candi-69",
+    "studi-64"
    ],
    "choices": [
     [
@@ -8564,8 +8672,8 @@
      "challenge"
     ],
     [
-     "teatro",
-     "theatre"
+     "iniziativa",
+     "initiative"
     ]
    ],
    "picture": "a person waiting outside an office with a folder"
@@ -8590,48 +8698,20 @@
      "initiative"
     ],
     [
-     "teatro",
-     "theatre"
+     "candidato",
+     "candidate"
     ]
    ],
    "picture": "a climber looking up at a rock face"
   },
-  "punti-di-forza/w:teatro": {
-   "lesson": "punti-di-forza",
-   "gap": [
-    "studi-37"
-   ],
-   "whole": [
-    "candi-69",
-    "candi-70",
-    "studi-37",
-    "arte-66",
-    "cultu-35"
-   ],
-   "choices": [
-    [
-     "capacità",
-     "ability"
-    ],
-    [
-     "iniziativa",
-     "initiative"
-    ],
-    [
-     "sfida",
-     "challenge"
-    ]
-   ],
-   "picture": "a stage with red curtains"
-  },
   "condizioni-di-lavoro/w:aumento": {
    "lesson": "condizioni-di-lavoro",
    "gap": [
-    "candi-73"
+    "candi-72"
    ],
    "whole": [
-    "candi-73",
-    "candi-74"
+    "candi-72",
+    "candi-73"
    ],
    "choices": [
     [
@@ -8652,11 +8732,11 @@
   "condizioni-di-lavoro/w:straordinario": {
    "lesson": "condizioni-di-lavoro",
    "gap": [
-    "candi-75"
+    "candi-74"
    ],
    "whole": [
-    "candi-75",
-    "candi-76"
+    "candi-74",
+    "candi-75"
    ],
    "choices": [
     [
@@ -8676,12 +8756,12 @@
   "condizioni-di-lavoro/w:carriera": {
    "lesson": "condizioni-di-lavoro",
    "gap": [
-    "candi-77",
-    "candi-78"
+    "candi-76",
+    "candi-77"
    ],
    "whole": [
-    "candi-77",
-    "candi-78"
+    "candi-76",
+    "candi-77"
    ],
    "choices": [
     [
@@ -8701,12 +8781,12 @@
   "condizioni-di-lavoro/w:fiducia": {
    "lesson": "condizioni-di-lavoro",
    "gap": [
-    "candi-79",
-    "candi-80"
+    "candi-78",
+    "candi-79"
    ],
    "whole": [
-    "candi-79",
-    "candi-80"
+    "candi-78",
+    "candi-79"
    ],
    "choices": [
     [
@@ -8726,12 +8806,12 @@
   "condizioni-di-lavoro/w:trattare": {
    "lesson": "condizioni-di-lavoro",
    "gap": [
-    "candi-81",
-    "candi-82"
+    "candi-80",
+    "candi-81"
    ],
    "whole": [
-    "candi-81",
-    "candi-82"
+    "candi-80",
+    "candi-81"
    ],
    "choices": [
     [
@@ -8751,12 +8831,12 @@
   "condizioni-di-lavoro/w:condizione": {
    "lesson": "condizioni-di-lavoro",
    "gap": [
-    "candi-83",
-    "candi-84"
+    "candi-82",
+    "candi-83"
    ],
    "whole": [
-    "candi-83",
-    "candi-84"
+    "candi-82",
+    "candi-83"
    ],
    "choices": [
     [
@@ -8776,12 +8856,12 @@
   "condizioni-di-lavoro/w:settore": {
    "lesson": "condizioni-di-lavoro",
    "gap": [
-    "candi-85",
-    "candi-86"
+    "candi-84",
+    "candi-85"
    ],
    "whole": [
-    "candi-85",
-    "candi-86"
+    "candi-84",
+    "candi-85"
    ],
    "choices": [
     [
@@ -8801,12 +8881,12 @@
   "condizioni-di-lavoro/c:prendere-una-decisione": {
    "lesson": "condizioni-di-lavoro",
    "phraseGap": [
-    "candi-87",
-    "candi-88"
+    "candi-86",
+    "candi-87"
    ],
    "whole": [
-    "candi-87",
-    "candi-88"
+    "candi-86",
+    "candi-87"
    ],
    "choices": [
     [
@@ -8826,11 +8906,11 @@
   "condizioni-di-lavoro/w:opportunità": {
    "lesson": "condizioni-di-lavoro",
    "gap": [
-    "candi-89"
+    "candi-88"
    ],
    "whole": [
-    "candi-89",
-    "candi-90"
+    "candi-88",
+    "candi-89"
    ],
    "choices": [
     [
@@ -8850,13 +8930,13 @@
   "condizioni-di-lavoro/w:guadagnare": {
    "lesson": "condizioni-di-lavoro",
    "gap": [
-    "candi-91",
-    "candi-92"
+    "candi-90",
+    "candi-91"
    ],
    "whole": [
-    "candi-79",
-    "candi-91",
-    "candi-92"
+    "candi-78",
+    "candi-90",
+    "candi-91"
    ],
    "choices": [
     [
@@ -8876,13 +8956,13 @@
   "condizioni-di-lavoro/w:mestiere": {
    "lesson": "condizioni-di-lavoro",
    "gap": [
-    "candi-93",
-    "candi-94"
+    "candi-92",
+    "candi-93"
    ],
    "whole": [
+    "candi-92",
     "candi-93",
-    "candi-94",
-    "studi-77"
+    "studi-75"
    ],
    "choices": [
     [
@@ -8975,40 +9055,15 @@
    ],
    "picture": "a notebook with handwritten notes"
   },
-  "chi-studia-impara/w:riassunto": {
-   "lesson": "chi-studia-impara",
-   "gap": [
-    "studi-10",
-    "studi-11"
-   ],
-   "whole": [
-    "studi-10",
-    "studi-11"
-   ],
-   "choices": [
-    [
-     "appunto",
-     "note"
-    ],
-    [
-     "argomento",
-     "topic"
-    ],
-    [
-     "esercizio",
-     "exercise"
-    ]
-   ]
-  },
   "chi-studia-impara/w:ripassare": {
    "lesson": "chi-studia-impara",
    "gap": [
-    "studi-12",
-    "studi-13"
+    "studi-10",
+    "studi-11"
    ],
    "whole": [
-    "studi-12",
-    "studi-13"
+    "studi-10",
+    "studi-11"
    ],
    "choices": [
     [
@@ -9028,14 +9083,15 @@
   "chi-studia-impara/w:memoria": {
    "lesson": "chi-studia-impara",
    "gap": [
-    "studi-14",
+    "studi-12",
     "arte-31"
    ],
    "whole": [
-    "studi-14",
-    "studi-15",
+    "studi-12",
+    "studi-13",
     "arte-31",
-    "arte-40"
+    "arte-40",
+    "arte-68"
    ],
    "choices": [
     [
@@ -9043,24 +9099,24 @@
      "exercise"
     ],
     [
-     "riassunto",
-     "summary"
-    ],
-    [
      "metodo",
      "method"
+    ],
+    [
+     "argomento",
+     "topic"
     ]
    ]
   },
   "chi-studia-impara/w:distrarsi": {
    "lesson": "chi-studia-impara",
    "gap": [
-    "studi-16",
-    "studi-17"
+    "studi-14",
+    "studi-15"
    ],
    "whole": [
-    "studi-16",
-    "studi-17"
+    "studi-14",
+    "studi-15"
    ],
    "choices": [
     [
@@ -9080,11 +9136,11 @@
   "chi-studia-impara/w:concentrarsi": {
    "lesson": "chi-studia-impara",
    "gap": [
-    "studi-19"
+    "studi-17"
    ],
    "whole": [
-    "studi-18",
-    "studi-19"
+    "studi-16",
+    "studi-17"
    ],
    "choices": [
     [
@@ -9104,11 +9160,11 @@
   "chi-studia-impara/w:argomento": {
    "lesson": "chi-studia-impara",
    "gap": [
-    "studi-20"
+    "studi-18"
    ],
    "whole": [
-    "studi-20",
-    "studi-21"
+    "studi-18",
+    "studi-19"
    ],
    "choices": [
     [
@@ -9116,25 +9172,25 @@
      "memory"
     ],
     [
-     "riassunto",
-     "summary"
-    ],
-    [
      "esercizio",
      "exercise"
+    ],
+    [
+     "metodo",
+     "method"
     ]
    ]
   },
   "chi-studia-impara/w:esercizio": {
    "lesson": "chi-studia-impara",
    "gap": [
-    "studi-22",
-    "studi-23"
+    "studi-20",
+    "studi-21"
    ],
    "whole": [
-    "studi-22",
-    "studi-23",
-    "studi-71"
+    "studi-20",
+    "studi-21",
+    "studi-69"
    ],
    "choices": [
     [
@@ -9151,15 +9207,41 @@
     ]
    ]
   },
+  "chi-studia-impara/w:velocemente": {
+   "lesson": "chi-studia-impara",
+   "gap": [
+    "studi-22"
+   ],
+   "whole": [
+    "studi-4",
+    "studi-22",
+    "senti-61",
+    "verde-3"
+   ],
+   "choices": [
+    [
+     "perché",
+     "why"
+    ],
+    [
+     "solo",
+     "only"
+    ],
+    [
+     "come",
+     "how"
+    ]
+   ]
+  },
   "chi-studia-impara/w:correggere": {
    "lesson": "chi-studia-impara",
    "gap": [
-    "studi-24",
-    "studi-25"
+    "studi-23",
+    "studi-24"
    ],
    "whole": [
-    "studi-24",
-    "studi-25"
+    "studi-23",
+    "studi-24"
    ],
    "choices": [
     [
@@ -9180,11 +9262,11 @@
   "dato-che/w:siccome": {
    "lesson": "dato-che",
    "gap": [
-    "studi-26"
+    "studi-25"
    ],
    "whole": [
-    "studi-26",
-    "studi-27"
+    "studi-25",
+    "studi-26"
    ],
    "choices": [
     [
@@ -9192,24 +9274,24 @@
      "so"
     ],
     [
-     "come",
-     "how"
+     "velocemente",
+     "quickly"
     ],
     [
-     "cosa",
-     "what"
+     "come",
+     "how"
     ]
    ]
   },
   "dato-che/c:dato-che": {
    "lesson": "dato-che",
    "phraseGap": [
-    "studi-28",
-    "studi-29"
+    "studi-27",
+    "studi-28"
    ],
    "whole": [
-    "studi-28",
-    "studi-29"
+    "studi-27",
+    "studi-28"
    ],
    "choices": [
     [
@@ -9229,11 +9311,11 @@
   "dato-che/w:perciò": {
    "lesson": "dato-che",
    "gap": [
-    "studi-30",
-    "studi-31"
+    "studi-29",
+    "studi-30"
    ],
    "whole": [
-    "studi-30"
+    "studi-29"
    ],
    "choices": [
     [
@@ -9253,12 +9335,12 @@
   "dato-che/w:conseguenza": {
    "lesson": "dato-che",
    "gap": [
-    "studi-32",
-    "studi-33"
+    "studi-31",
+    "studi-32"
    ],
    "whole": [
-    "studi-32",
-    "studi-33"
+    "studi-31",
+    "studi-32"
    ],
    "choices": [
     [
@@ -9278,12 +9360,12 @@
   "dato-che/w:obbligatorio": {
    "lesson": "dato-che",
    "gap": [
-    "studi-34",
-    "studi-35"
+    "studi-33",
+    "studi-34"
    ],
    "whole": [
-    "studi-34",
-    "studi-35"
+    "studi-33",
+    "studi-34"
    ],
    "choices": [
     [
@@ -9303,12 +9385,12 @@
   "dato-che/w:frequentare": {
    "lesson": "dato-che",
    "gap": [
-    "studi-36"
+    "studi-35"
    ],
    "whole": [
+    "studi-35",
     "studi-36",
-    "studi-37",
-    "studi-78"
+    "studi-76"
    ],
    "choices": [
     [
@@ -9328,12 +9410,12 @@
   "dato-che/w:assenza": {
    "lesson": "dato-che",
    "gap": [
-    "studi-38",
-    "studi-39"
+    "studi-37",
+    "studi-38"
    ],
    "whole": [
-    "studi-38",
-    "studi-39"
+    "studi-37",
+    "studi-38"
    ],
    "choices": [
     [
@@ -9354,12 +9436,12 @@
   "dato-che/w:rinunciare": {
    "lesson": "dato-che",
    "gap": [
-    "studi-40",
-    "studi-41"
+    "studi-39",
+    "studi-40"
    ],
    "whole": [
-    "studi-40",
-    "studi-41"
+    "studi-39",
+    "studi-40"
    ],
    "choices": [
     [
@@ -9379,12 +9461,12 @@
   "dato-che/w:iscrizione": {
    "lesson": "dato-che",
    "gap": [
-    "studi-43"
+    "studi-42"
    ],
    "whole": [
-    "studi-28",
-    "studi-42",
-    "studi-43"
+    "studi-27",
+    "studi-41",
+    "studi-42"
    ],
    "choices": [
     [
@@ -9404,12 +9486,12 @@
   "dato-che/w:scientifico": {
    "lesson": "dato-che",
    "gap": [
-    "studi-44",
-    "studi-45"
+    "studi-43",
+    "studi-44"
    ],
    "whole": [
-    "studi-44",
-    "studi-45"
+    "studi-43",
+    "studi-44"
    ],
    "choices": [
     [
@@ -9429,11 +9511,11 @@
   "dato-che/w:informatica": {
    "lesson": "dato-che",
    "gap": [
-    "studi-47"
+    "studi-46"
    ],
    "whole": [
+    "studi-45",
     "studi-46",
-    "studi-47",
     "senti-62"
    ],
    "choices": [
@@ -9455,12 +9537,12 @@
   "l-esame/w:scritto": {
    "lesson": "l-esame",
    "gap": [
-    "studi-51",
-    "studi-52"
+    "studi-50",
+    "studi-51"
    ],
    "whole": [
+    "studi-50",
     "studi-51",
-    "studi-52",
     "cultu-40"
    ],
    "choices": [
@@ -9481,13 +9563,13 @@
   "l-esame/w:orale": {
    "lesson": "l-esame",
    "gap": [
-    "studi-53",
-    "studi-54"
+    "studi-52",
+    "studi-53"
    ],
    "whole": [
+    "studi-52",
     "studi-53",
-    "studi-54",
-    "studi-68"
+    "studi-66"
    ],
    "choices": [
     [
@@ -9507,12 +9589,12 @@
   "l-esame/w:bocciare": {
    "lesson": "l-esame",
    "gap": [
-    "studi-55",
-    "studi-56"
+    "studi-54",
+    "studi-55"
    ],
    "whole": [
-    "studi-55",
-    "studi-56"
+    "studi-54",
+    "studi-55"
    ],
    "choices": [
     [
@@ -9532,11 +9614,11 @@
   "l-esame/w:promuovere": {
    "lesson": "l-esame",
    "gap": [
-    "studi-57"
+    "studi-56"
    ],
    "whole": [
-    "studi-57",
-    "studi-58"
+    "studi-56",
+    "studi-57"
    ],
    "choices": [
     [
@@ -9556,11 +9638,11 @@
   "l-esame/w:ansia": {
    "lesson": "l-esame",
    "gap": [
-    "studi-59"
+    "studi-58"
    ],
    "whole": [
-    "studi-59",
-    "studi-60"
+    "studi-58",
+    "studi-59"
    ],
    "choices": [
     [
@@ -9568,29 +9650,29 @@
      "attempt"
     ],
     [
-     "merito",
-     "merit"
-    ],
-    [
      "commissione",
      "exam board"
+    ],
+    [
+     "paura",
+     "fear"
     ]
    ]
   },
   "l-esame/w:tentativo": {
    "lesson": "l-esame",
    "gap": [
-    "studi-61",
-    "studi-62"
+    "studi-60",
+    "studi-61"
    ],
    "whole": [
-    "studi-61",
-    "studi-62"
+    "studi-60",
+    "studi-61"
    ],
    "choices": [
     [
-     "merito",
-     "merit"
+     "paura",
+     "fear"
     ],
     [
      "ansia",
@@ -9605,12 +9687,12 @@
   "l-esame/c:va-tutto-liscio": {
    "lesson": "l-esame",
    "phraseGap": [
-    "studi-63",
-    "studi-64"
+    "studi-62",
+    "studi-63"
    ],
    "whole": [
-    "studi-63",
-    "studi-64"
+    "studi-62",
+    "studi-63"
    ],
    "choices": [
     [
@@ -9630,12 +9712,12 @@
   "l-esame/w:commissione": {
    "lesson": "l-esame",
    "gap": [
-    "studi-66",
-    "studi-67"
+    "studi-64",
+    "studi-65"
    ],
    "whole": [
-    "studi-66",
-    "studi-67"
+    "studi-64",
+    "studi-65"
    ],
    "choices": [
     [
@@ -9643,8 +9725,8 @@
      "attempt"
     ],
     [
-     "merito",
-     "merit"
+     "paura",
+     "fear"
     ],
     [
      "ansia",
@@ -9655,12 +9737,12 @@
   "l-esame/w:bloccarsi": {
    "lesson": "l-esame",
    "gap": [
-    "studi-68",
-    "studi-69"
+    "studi-66",
+    "studi-67"
    ],
    "whole": [
-    "studi-68",
-    "studi-69"
+    "studi-66",
+    "studi-67"
    ],
    "choices": [
     [
@@ -9681,12 +9763,12 @@
   "l-esame/w:copiare": {
    "lesson": "l-esame",
    "gap": [
-    "studi-70",
-    "studi-71"
+    "studi-68",
+    "studi-69"
    ],
    "whole": [
-    "studi-70",
-    "studi-71"
+    "studi-68",
+    "studi-69"
    ],
    "choices": [
     [
@@ -9704,21 +9786,18 @@
    ],
    "picture": "a pupil looking at a neighbour's paper"
   },
-  "l-esame/w:merito": {
+  "l-esame/w:paura": {
    "lesson": "l-esame",
    "gap": [
-    "studi-72",
-    "studi-73"
+    "studi-70"
    ],
    "whole": [
-    "studi-72",
-    "studi-73"
+    "studi-70",
+    "studi-90",
+    "impre-91",
+    "cultu-64"
    ],
    "choices": [
-    [
-     "commissione",
-     "exam board"
-    ],
     [
      "tentativo",
      "attempt"
@@ -9726,19 +9805,23 @@
     [
      "ansia",
      "anxiety"
+    ],
+    [
+     "commissione",
+     "exam board"
     ]
    ]
   },
   "imparare-sempre/w:formazione": {
    "lesson": "imparare-sempre",
    "gap": [
-    "studi-76",
-    "studi-77"
+    "studi-74",
+    "studi-75"
    ],
    "whole": [
-    "studi-76",
-    "studi-77",
-    "studi-96"
+    "studi-74",
+    "studi-75",
+    "studi-94"
    ],
    "choices": [
     [
@@ -9758,12 +9841,12 @@
   "imparare-sempre/w:pubblico": {
    "lesson": "imparare-sempre",
    "gap": [
-    "studi-78",
-    "studi-79"
+    "studi-76",
+    "studi-77"
    ],
    "whole": [
-    "studi-78",
-    "studi-79",
+    "studi-76",
+    "studi-77",
     "impre-93"
    ],
    "choices": [
@@ -9784,12 +9867,12 @@
   "imparare-sempre/w:privato": {
    "lesson": "imparare-sempre",
    "gap": [
-    "studi-80",
-    "studi-81"
+    "studi-78",
+    "studi-79"
    ],
    "whole": [
-    "studi-80",
-    "studi-81"
+    "studi-78",
+    "studi-79"
    ],
    "choices": [
     [
@@ -9809,12 +9892,12 @@
   "imparare-sempre/w:crescita": {
    "lesson": "imparare-sempre",
    "gap": [
-    "studi-82",
-    "studi-83"
+    "studi-80",
+    "studi-81"
    ],
    "whole": [
-    "studi-82",
-    "studi-83"
+    "studi-80",
+    "studi-81"
    ],
    "choices": [
     [
@@ -9835,12 +9918,12 @@
   "imparare-sempre/w:stimolante": {
    "lesson": "imparare-sempre",
    "gap": [
-    "studi-84",
-    "studi-85"
+    "studi-82",
+    "studi-83"
    ],
    "whole": [
-    "studi-84",
-    "studi-85"
+    "studi-82",
+    "studi-83"
    ],
    "choices": [
     [
@@ -9860,12 +9943,12 @@
   "imparare-sempre/c:mettere-in-pratica": {
    "lesson": "imparare-sempre",
    "phraseGap": [
-    "studi-86",
-    "studi-87"
+    "studi-84",
+    "studi-85"
    ],
    "whole": [
-    "studi-86",
-    "studi-87"
+    "studi-84",
+    "studi-85"
    ],
    "choices": [
     [
@@ -9885,12 +9968,12 @@
   "imparare-sempre/c:a-distanza": {
    "lesson": "imparare-sempre",
    "phraseGap": [
-    "studi-88",
-    "studi-89"
+    "studi-86",
+    "studi-87"
    ],
    "whole": [
-    "studi-88",
-    "studi-89"
+    "studi-86",
+    "studi-87"
    ],
    "choices": [
     [
@@ -9910,11 +9993,11 @@
   "imparare-sempre/w:adulto": {
    "lesson": "imparare-sempre",
    "gap": [
-    "studi-90"
+    "studi-88"
    ],
    "whole": [
-    "studi-90",
-    "studi-91"
+    "studi-88",
+    "studi-89"
    ],
    "choices": [
     [
@@ -9934,12 +10017,12 @@
   "imparare-sempre/w:scopo": {
    "lesson": "imparare-sempre",
    "gap": [
-    "studi-92",
-    "studi-93"
+    "studi-90",
+    "studi-91"
    ],
    "whole": [
-    "studi-92",
-    "studi-93"
+    "studi-90",
+    "studi-91"
    ],
    "choices": [
     [
@@ -9959,12 +10042,12 @@
   "imparare-sempre/w:sforzo": {
    "lesson": "imparare-sempre",
    "gap": [
-    "studi-94",
-    "studi-95"
+    "studi-92",
+    "studi-93"
    ],
    "whole": [
-    "studi-94",
-    "studi-95"
+    "studi-92",
+    "studi-93"
    ],
    "choices": [
     [
@@ -9985,11 +10068,11 @@
   "imparare-sempre/w:continuo": {
    "lesson": "imparare-sempre",
    "gap": [
-    "studi-96"
+    "studi-94"
    ],
    "whole": [
-    "studi-96",
-    "studi-97"
+    "studi-94",
+    "studi-95"
    ],
    "choices": [
     [
@@ -10096,12 +10179,12 @@
      "minister"
     ],
     [
-     "dichiarazione",
-     "statement"
+     "calma",
+     "calm"
     ],
     [
-     "verità",
-     "truth"
+     "dichiarazione",
+     "statement"
     ]
    ],
    "picture": "a person pointing at something, a policeman taking notes"
@@ -10123,25 +10206,31 @@
      "version"
     ],
     [
-     "verità",
-     "truth"
-    ],
-    [
      "testimone",
      "witness"
+    ],
+    [
+     "calma",
+     "calm"
     ]
    ]
   },
-  "ha-detto-che/w:verità": {
+  "ha-detto-che/w:calma": {
    "lesson": "ha-detto-che",
    "gap": [
-    "senti-14"
-   ],
-   "whole": [
     "senti-14",
     "senti-15"
    ],
+   "whole": [
+    "senti-14",
+    "senti-15",
+    "senti-21"
+   ],
    "choices": [
+    [
+     "dichiarazione",
+     "statement"
+    ],
     [
      "ministro",
      "minister"
@@ -10149,10 +10238,6 @@
     [
      "versione",
      "version"
-    ],
-    [
-     "dichiarazione",
-     "statement"
     ]
    ]
   },
@@ -10172,12 +10257,12 @@
      "statement"
     ],
     [
-     "ministro",
-     "minister"
+     "calma",
+     "calm"
     ],
     [
-     "testimone",
-     "witness"
+     "ministro",
+     "minister"
     ]
    ]
   },
@@ -10193,16 +10278,16 @@
    ],
    "choices": [
     [
+     "calma",
+     "calm"
+    ],
+    [
      "versione",
      "version"
     ],
     [
      "ministro",
      "minister"
-    ],
-    [
-     "testimone",
-     "witness"
     ]
    ]
   },
@@ -10240,7 +10325,8 @@
    "whole": [
     "senti-18",
     "senti-22",
-    "senti-23"
+    "senti-23",
+    "senti-55"
    ],
    "choices": [
     [
@@ -10252,8 +10338,8 @@
      "statement"
     ],
     [
-     "verità",
-     "truth"
+     "calma",
+     "calm"
     ]
    ]
   },
@@ -10488,7 +10574,8 @@
    "whole": [
     "senti-37",
     "senti-38",
-    "senti-39"
+    "senti-39",
+    "senti-68"
    ],
    "choices": [
     [
@@ -12257,8 +12344,8 @@
      "contents"
     ],
     [
-     "spalla",
-     "shoulder"
+     "valore",
+     "value"
     ]
    ]
   },
@@ -12273,16 +12360,16 @@
    ],
    "choices": [
     [
+     "valore",
+     "value"
+    ],
+    [
      "cerniera",
      "zip"
     ],
     [
      "denuncia",
      "report"
-    ],
-    [
-     "imprevisto",
-     "unexpected problem"
     ]
    ],
    "picture": "a suitcase tag"
@@ -12349,16 +12436,16 @@
    ],
    "choices": [
     [
+     "valore",
+     "value"
+    ],
+    [
      "contenuto",
      "contents"
     ],
     [
      "etichetta",
      "label"
-    ],
-    [
-     "denuncia",
-     "report"
     ]
    ],
    "picture": "a zip half open"
@@ -12375,16 +12462,16 @@
    ],
    "choices": [
     [
+     "valore",
+     "value"
+    ],
+    [
      "imprevisto",
      "unexpected problem"
     ],
     [
      "etichetta",
      "label"
-    ],
-    [
-     "denuncia",
-     "report"
     ]
    ],
    "picture": "a shoulder with a bag strap"
@@ -12441,9 +12528,10 @@
     ]
    ]
   },
-  "il-bagaglio-smarrito/w:medio": {
+  "il-bagaglio-smarrito/w:valore": {
    "lesson": "il-bagaglio-smarrito",
    "gap": [
+    "impre-24",
     "impre-25"
    ],
    "whole": [
@@ -12452,16 +12540,16 @@
    ],
    "choices": [
     [
-     "rilassante",
-     "relaxing"
+     "denuncia",
+     "report"
     ],
     [
-     "pesante",
-     "heavy"
+     "cerniera",
+     "zip"
     ],
     [
-     "svizzero",
-     "Swiss"
+     "imprevisto",
+     "unexpected problem"
     ]
    ]
   },
@@ -12898,16 +12986,16 @@
    ],
    "choices": [
     [
-     "paura",
-     "fear"
-    ],
-    [
      "passaggio",
      "lift"
     ],
     [
      "benzina",
      "petrol"
+    ],
+    [
+     "terra",
+     "ground"
     ]
    ],
    "picture": "a four-leaf clover"
@@ -12936,31 +13024,31 @@
     ]
    ]
   },
-  "per-caso/w:paura": {
+  "per-caso/w:terra": {
    "lesson": "per-caso",
    "gap": [
-    "impre-68"
+    "impre-68",
+    "impre-69"
    ],
    "whole": [
     "impre-68",
-    "impre-69",
-    "impre-91",
-    "cultu-64"
+    "impre-69"
    ],
    "choices": [
     [
-     "fortuna",
-     "luck"
+     "passaggio",
+     "lift"
     ],
     [
      "ospitalità",
      "hospitality"
     ],
     [
-     "passaggio",
-     "lift"
+     "benzina",
+     "petrol"
     ]
-   ]
+   ],
+   "picture": "a hand holding soil"
   },
   "per-caso/w:salvare": {
    "lesson": "per-caso",
@@ -13007,8 +13095,8 @@
      "luck"
     ],
     [
-     "paura",
-     "fear"
+     "ospitalità",
+     "hospitality"
     ]
    ],
    "picture": "a petrol pump"
@@ -13622,6 +13710,7 @@
     "arte-30"
    ],
    "whole": [
+    "arte-25",
     "arte-30",
     "arte-31"
    ],
@@ -14113,8 +14202,8 @@
      "disturbing"
     ],
     [
-     "stupendo",
-     "wonderful"
+     "breve",
+     "short"
     ]
    ]
   },
@@ -15233,16 +15322,16 @@
    ],
    "choices": [
     [
+     "felicità",
+     "happiness"
+    ],
+    [
      "destino",
      "destiny"
     ],
     [
      "matrimonio",
      "wedding"
-    ],
-    [
-     "tappa",
-     "stage"
     ]
    ]
   },
@@ -15363,12 +15452,12 @@
      "tear"
     ],
     [
-     "sentimento",
-     "feeling"
+     "felicità",
+     "happiness"
     ],
     [
-     "tappa",
-     "stage"
+     "sentimento",
+     "feeling"
     ]
    ],
    "picture": "two wedding rings"
@@ -15389,12 +15478,12 @@
      "destiny"
     ],
     [
-     "tappa",
-     "stage"
+     "felicità",
+     "happiness"
     ],
     [
-     "bilancio",
-     "balance"
+     "tappa",
+     "stage"
     ]
    ],
    "picture": "a tear on a cheek"
@@ -15402,12 +15491,12 @@
   "arrivederci-italia/w:destino": {
    "lesson": "arrivederci-italia",
    "gap": [
-    "cultu-89",
-    "cultu-90"
+    "cultu-90",
+    "cultu-91"
    ],
    "whole": [
-    "cultu-89",
-    "cultu-90"
+    "cultu-90",
+    "cultu-91"
    ],
    "choices": [
     [
@@ -15424,14 +15513,39 @@
     ]
    ]
   },
+  "arrivederci-italia/w:felicità": {
+   "lesson": "arrivederci-italia",
+   "gap": [
+    "cultu-82",
+    "cultu-89"
+   ],
+   "whole": [
+    "cultu-82",
+    "cultu-89"
+   ],
+   "choices": [
+    [
+     "sentimento",
+     "feeling"
+    ],
+    [
+     "matrimonio",
+     "wedding"
+    ],
+    [
+     "tappa",
+     "stage"
+    ]
+   ]
+  },
   "arrivederci-italia/w:nostalgico": {
    "lesson": "arrivederci-italia",
    "gap": [
-    "cultu-91"
+    "cultu-92"
    ],
    "whole": [
-    "cultu-91",
-    "cultu-92"
+    "cultu-92",
+    "cultu-93"
    ],
    "choices": [
     [
@@ -15451,11 +15565,11 @@
   "arrivederci-italia/w:semplicemente": {
    "lesson": "arrivederci-italia",
    "gap": [
-    "cultu-93"
+    "cultu-94"
    ],
    "whole": [
-    "cultu-93",
-    "cultu-94"
+    "cultu-94",
+    "cultu-95"
    ],
    "choices": [
     [

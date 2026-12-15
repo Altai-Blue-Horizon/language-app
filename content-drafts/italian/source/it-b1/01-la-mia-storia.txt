@@ -20,7 +20,7 @@ La nonna parla spesso della sua infanzia. = Grandma often talks about her childh
 Durante l'adolescenza ascoltavo musica tutto il giorno. = As a teenager I listened to music all day long. ~ ascoltavo musica>ascoltavo alla musica ; l'adolescenza/l'uovo/l'aereo/l'ufficio
 L'adolescenza non è un'età facile. = Being a teenager isn't easy. ~ un'età>un età | facile>facili ; l'adolescenza/l'uovo/l'aereo/l'ufficio
 Mia madre è nata a Perugia. = My mother was born in Perugia. ~ è nata>ha nata | Mia madre>La mia madre ; nata
-Ogni anno nascono molti cuccioli{-|puppies} nella fattoria. = Lots of puppies are born on the farm every year. ~ nascono>nasce ; nascono
+Ogni primavera nascono molti animali nella fattoria. = Lots of animals are born on the farm every spring. ~ nascono>nasce ; nascono
 Mio nonno è tornato nel suo paese natale. = My grandfather went back to the village he was born in. ~ è tornato>ha tornato | nel suo>in suo ; tornato
 Il mio paese natale ha solo cento abitanti. = My home village has only a hundred inhabitants. ~ ha>è ; abitanti/generazione/persona/ragazzo
 In gioventù mio padre suonava la batteria{batteria|drums}. = When he was young, my father played the drums. ~ suonava>giocava | mio padre>il mio padre ; gioventù/giovane/giovani/nascono
@@ -101,25 +101,25 @@ concept: verbo-infinito | ho cominciato a correre, ho smesso di correre: each ve
 + riprendere [riprendo/riprendi/riprende/ripreso] = to start again, to take up again ; like prendere
 + dedicarsi [dedico/dedichi/dedica/dedicato/dedicata] = to devote oneself ; with a: si dedica alla musica
 + passione (la) = passion ; say pas-SYOH-neh
++ teatro (il) = theatre ; stress on the second part: teh-A-tro ^ a stage with red curtains
 + talento (il) = talent ; avere talento per = to have a gift for
 + allenarsi [alleno/alleni/allena/allenato/allenata] = to train, to practise (a sport) ^ a person running on a track
 + insegnare [insegno/insegni/insegna/insegnato] = to teach ; insegnare a nuotare = to teach to swim ^ a teacher showing letters on a board
-+ abbandonare [abbandono/abbandoni/abbandona/abbandonato] = to give up, to abandon
 Ho cominciato a suonare a dieci anni. = I started playing at ten. ~ a suonare>di suonare | a dieci>ai dieci ; suonare
 Ha smesso di studiare troppo presto. = He stopped studying too early. ~ di studiare>a studiare ; studiare
 Ho iniziato a correre per stare meglio. = I started running to feel better. ~ iniziato a correre>iniziato di correre | meglio>migliore ; iniziato
 Il corso inizia lunedì prossimo. = The course starts next Monday. ~ inizia>iniziano | prossimo>prossima ; inizia
 All'inizio non capivo niente. = At first I didn't understand anything. ~ non capivo>capivo | capivo>ho capivo ; capivo
-L'inizio del film era un po' lento{-|slow}. = The beginning of the film was a bit slow. ~ del film>di il film ; l'inizio/l'idea/l'adolescenza/l'uscita
+L'inizio del film era un po' noioso. = The beginning of the film was a bit boring. ~ del film>di il film ; l'inizio/l'idea/l'adolescenza/l'uscita
 Continua a piovere da tre giorni. = It's been raining on and off for three days. ~ a piovere>di piovere | da tre giorni>per da tre giorni ; Continua
 Dopo la pausa abbiamo continuato a lavorare. = After the break we went on working. ~ a lavorare>di lavorare | abbiamo continuato>siamo continuato ; continuato
 [Stavo per|I was about to]stare-per uscire quando ha chiamato Sara. = I was about to go out when Sara called. ~ Stavo per uscire>Stavo per uscito ; chiamato
-Sbrigati{-|hurry up}, il film [sta per|is about to]stare-per cominciare! = Hurry up, the film is about to start! ~ sta per cominciare>sta a cominciare ; cominciare
+Vieni, il film [sta per|is about to]stare-per cominciare! = Come on, the film is about to start! ~ sta per cominciare>sta a cominciare ; cominciare
 Dopo la pausa riprendiamo la lezione. = We'll go on with the lesson after the break. ~ la lezione>il lezione ; riprendiamo
 A trenta anni ho ripreso a studiare. = At thirty I went back to studying. ~ ho ripreso>sono ripreso | ripreso>riprenduto ; ripreso
 Adesso mi dedico solo alla famiglia. = Now I devote myself only to my family. ~ alla famiglia>la famiglia ; dedico
 Si è dedicata alla musica tutta la vita. = She has devoted her whole life to music. ~ Si è dedicata>Si ha dedicata ; dedicata
-La sua passione è la fotografia{-|photography}. = Her passion is photography. ~ La sua>Sua | è>sono ; passione
+La sua passione è il teatro. = Her passion is the theatre. ~ La sua>Sua | è>sono ; passione
 Cucina{cucinare|he cooks} con grande passione. = He cooks with great passion. ~ con grande>con grandi ; Cucina/Cucinare/Cucinato/Cucino
 Tua figlia ha molto talento. = Your daughter is very talented. ~ molto talento>molta talento | ha>è ; talento/passione/generazione/gioventù
 Il talento non basta, bisogna lavorare. = Talent isn't enough, you have to work. ~ non basta>non bastano ; talento
@@ -127,8 +127,7 @@ Mi alleno due volte alla settimana. = I train twice a week. ~ alla settimana>all
 Prima{prima|before} si{|themselves} allenavano tutti i giorni. = They used to train every day. ~ tutti i giorni>tutti giorni ; allenavano
 Mia nonna mi ha insegnato a cucinare. = My grandmother taught me to cook. ~ a cucinare>di cucinare | Mia nonna>La mia nonna ; insegnato
 Mio padre insegna matematica al liceo. = My father teaches maths at a secondary school. ~ Mio padre>Il mio padre ; insegna
-Non abbandonare il tuo sogno! = Don't give up your dream! ~ Non abbandonare>No abbandonare | il tuo>tuo ; abbandonare/abbandonato/dedicata/ripreso
-Ha abbandonato la squadra l'anno scorso. = She left the team last year. ~ Ha abbandonato>È abbandonato | scorso>scorsa ; abbandonato
+Da ragazza recitavo in teatro. = When I was a girl I acted in the theatre. ~ recitavo>recitavi io ; recitavo
 
 lesson: guardando-indietro | Guardando indietro | feelings
 concept: gerundio | Guardando la foto, ho sorriso: looking at the photo. -ando, -endo say how or while doing what.
@@ -139,6 +138,7 @@ concept: gerundio | Guardando la foto, ho sorriso: looking at the photo. -ando, 
 + ingenuo [ingenuo/ingenua] = naive ; say een-JEH-nwo
 + gratitudine (la) = gratitude ; stress on the third part: gra-tee-TOO-dee-neh
 + errore (l'm) = mistake ; fare un errore = to make a mistake; say er-ROH-reh ^ a word crossed out in red
++ breve [breve/brevi] = short, brief ; for time and texts: un breve messaggio
 +p a-poco-a-poco | a poco a poco | little by little | Also poco a poco.
 +p in-fondo | in fondo | after all, deep down | Also in fondo a = at the end of: in fondo al corridoio.
 + affrontare [affronto/affronti/affronta/affrontato] = to face, to deal with ; affrontare un problema
@@ -146,7 +146,7 @@ Guardando indietro, sono contenta delle mie scelte. = Looking back, I'm happy wi
 Ho imparato l'italiano parlando con la gente. = I learned Italian by talking to people. ~ parlando>parlare | la gente>le gente ; parlando/parlare/parlato/parla
 Non tornare indietro, la strada è chiusa. = Don't go back, the road is closed. ~ è chiusa>ha chiusa | chiusa>chiuso ; indietro/nessuno/molto/cosa
 Leggendo la tua lettera mi sono commossa. = Reading your letter, I was moved. ~ Leggendo>Leggere | mi sono commossa>mi ho commossa ; commossa
-Mio nonno si commuove sempre ai matrimoni{-|weddings}. = My grandfather always gets emotional at weddings. ~ si commuove>si commuovono | Mio nonno>Il mio nonno ; commuove
+Mio nonno si commuove sempre alle feste. = My grandfather always gets emotional at parties. ~ si commuove>si commuovono | Mio nonno>Il mio nonno ; commuove
 Siamo molto orgogliosi di te. = We're very proud of you. ~ orgogliosi>orgoglioso | di te>a te ; orgogliosi
 Era orgogliosa del suo lavoro. = She was proud of her work. ~ del suo>di suo | Era>Aveva ; orgogliosa
 Per la sua età è molto matura. = She's very mature for her age. ~ La sua>Sua | è>ha ; matura
@@ -157,6 +157,8 @@ Provo{provare|I feel} molta gratitudine per i miei genitori. = I feel very grate
 Ha ringraziato tutti con gratitudine. = She thanked everyone gratefully. ~ Ha ringraziato>È ringraziato | con>di ; ringraziato
 Sbagliando si impara{imparare}: ogni errore è utile. = You learn by making mistakes: every mistake is useful. ~ Sbagliando>Sbagliare | ogni errore>ogni errori ; errore/errori/scelte/rischi
 Ho fatto un grande errore. = I made a big mistake. ~ Ho fatto>Sono fatto | un grande>una grande ; errore
+È stato un viaggio breve, ma bellissimo. = It was a short but wonderful trip. ~ È stato>Ha stato ; breve
+Le mie lettere erano sempre brevi. = My letters were always short. ~ Le mie>Mie | brevi>breve ; brevi
 A poco a poco ho capito tutto. = Little by little I understood everything. ~ ho capito>sono capito ; capito
 A poco a poco la città è cambiata. = Little by little the city has changed. ~ è cambiata>è cambiato ; città/quartiere/mondo/paese
 In fondo sono ancora un bambino. = Deep down I'm still a child. ~ un bambino>uno bambino ; bambino
