@@ -278,7 +278,61 @@
   "ерекшелік": "special feature",
   "қазіргі": "present-day",
   "ұғым": "concept",
-  "аймақтық": "regional"
+  "аймақтық": "regional",
+  "кереге": "lattice wall",
+  "уық": "roof pole",
+  "босаға": "door frame",
+  "ошақ": "hearth",
+  "сандық": "chest",
+  "құру": "to set up",
+  "бау": "strap, string",
+  "қабырға": "wall",
+  "көшпенді": "nomad",
+  "берік": "firm, solid",
+  "жану": "to burn",
+  "айнала": "around",
+  "қыстау": "winter place",
+  "көктеу": "spring pasture",
+  "күздеу": "autumn pasture",
+  "арту": "to load; to grow",
+  "жетектеу": "to lead",
+  "аттану": "to set off",
+  "жылжу": "to move slowly",
+  "қорғану": "to shelter",
+  "боран": "snowstorm",
+  "түнеу": "to spend the night",
+  "түлік": "kind of livestock",
+  "бие": "mare",
+  "айғыр": "stallion",
+  "тай": "yearling horse",
+  "бота": "camel calf",
+  "бұзау": "calf",
+  "лақ": "kid",
+  "үйір": "herd of horses",
+  "отар": "flock",
+  "жүйрік": "fast",
+  "ноқта": "halter",
+  "қырқу": "to shear",
+  "сырмақ": "sewn felt rug",
+  "текемет": "pressed felt rug",
+  "ою": "ornament",
+  "өрнек": "pattern",
+  "домалату": "to roll",
+  "сабау": "to beat",
+  "төсеу": "to spread out",
+  "қошқар": "ram",
+  "мүйіз": "horn",
+  "қолөнер": "handicraft",
+  "ұста": "smith",
+  "зергер": "jeweller",
+  "күміс": "silver",
+  "былғары": "leather",
+  "тері": "skin, hide",
+  "тоқу": "to weave",
+  "қамшы": "riding whip",
+  "білезік": "bracelet",
+  "көрме": "exhibition",
+  "мұра": "heritage"
  },
  "chunks": {
   "meninoyymsha": {
@@ -344,7 +398,7 @@
   "bir-birin": {
    "text": "бір-бірін",
    "en": "one another",
-   "about": "each other, literally one its-one: Олар бір-бірін жақсы біледі."
+   "about": "each other, literally one its-one: Олар бір-бірін жақсы таниды."
   },
   "bolmaidy": {
    "text": "болмайды",
@@ -4514,8 +4568,7 @@
    "concepts": [
     "possessive",
     "genitive",
-    "locative",
-    "kk-a1.imperative"
+    "locative"
    ],
    "text": "Атамның қасында інісі тұр.",
    "means": "My grandfather’s younger brother is standing beside him.",
@@ -6310,7 +6363,7 @@
     "dative",
     "want",
     "possessive",
-    "plural"
+    "present-future"
    ],
    "text": "Ол Отанына қайтқысы келеді.",
    "means": "He wants to go back to his homeland.",
@@ -11764,8 +11817,7 @@
    "id": "pikir-71",
    "topic": "places",
    "concepts": [
-    "kk-a2.may-it",
-    "kk-a1.imperative"
+    "kk-a2.may-it"
    ],
    "text": "Қоршаған орта таза болсын!",
    "means": "May the environment be clean!",
@@ -14188,7 +14240,6 @@
    "concepts": [
     "kk-a2.if",
     "kk-b1.each-other",
-    "plural",
     "kk-a1.imperative"
    ],
    "text": "Қосымша мәлімет керек болса, хабарласыңыз.",
@@ -19546,7 +19597,6 @@
    "id": "zhumys-alemi-99",
    "topic": "work",
    "concepts": [
-    "dative",
     "past",
     "question"
    ],
@@ -23247,7 +23297,7 @@
     "kk-a2.if",
     "kk-b1.each-other",
     "negation",
-    "plural"
+    "question"
    ],
    "text": "Электр болмаса, не істейміз?",
    "means": "What do we do if there’s no electricity?",
@@ -24390,8 +24440,7 @@
    "topic": "school",
    "concepts": [
     "kk-a2.may-it",
-    "plural",
-    "kk-a1.imperative"
+    "plural"
    ],
    "text": "Кітаптар қолжетімді болсын!",
    "means": "May books be within everyone’s reach!",
@@ -26006,6 +26055,63 @@
    "id": "salt-dastur-5",
    "topic": "people",
    "concepts": [
+    "dative",
+    "present-future"
+   ],
+   "text": "Атқа да тұсау салады.",
+   "means": "Horses are hobbled too.",
+   "words": [
+    [
+     "Атқа",
+     "ат"
+    ],
+    [
+     "да",
+     "да"
+    ],
+    [
+     "тұсау",
+     "тұсау"
+    ],
+    [
+     "салады",
+     "салу"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "to horse"
+    ],
+    [
+     "also"
+    ],
+    [
+     "hobble"
+    ],
+    [
+     "puts"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Атқа да тусау салады.",
+    "Атқа да тұсау саледі."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "тұсау",
+     "тұсауды",
+     "тұсаудың"
+    ]
+   }
+  },
+  {
+   "id": "salt-dastur-6",
+   "topic": "people",
+   "concepts": [
     "accusative",
     "question",
     "present-future"
@@ -26054,7 +26160,7 @@
    }
   },
   {
-   "id": "salt-dastur-6",
+   "id": "salt-dastur-7",
    "topic": "people",
    "concepts": [
     "copula"
@@ -26110,7 +26216,7 @@
    }
   },
   {
-   "id": "salt-dastur-7",
+   "id": "salt-dastur-8",
    "topic": "people",
    "concepts": [
     "accusative",
@@ -26168,7 +26274,7 @@
    }
   },
   {
-   "id": "salt-dastur-8",
+   "id": "salt-dastur-9",
    "topic": "people",
    "concepts": [
     "accusative",
@@ -26227,7 +26333,7 @@
    }
   },
   {
-   "id": "salt-dastur-9",
+   "id": "salt-dastur-10",
    "topic": "people",
    "concepts": [
     "kk-a2.helpers",
@@ -26272,7 +26378,7 @@
    }
   },
   {
-   "id": "salt-dastur-10",
+   "id": "salt-dastur-11",
    "topic": "people",
    "concepts": [
     "kk-a2.may-it",
@@ -26332,7 +26438,7 @@
    }
   },
   {
-   "id": "salt-dastur-11",
+   "id": "salt-dastur-12",
    "topic": "people",
    "concepts": [
     "dative",
@@ -26398,7 +26504,7 @@
    }
   },
   {
-   "id": "salt-dastur-12",
+   "id": "salt-dastur-13",
    "topic": "people",
    "concepts": [
     "past",
@@ -26467,7 +26573,7 @@
    }
   },
   {
-   "id": "salt-dastur-13",
+   "id": "salt-dastur-14",
    "topic": "people",
    "concepts": [
     "accusative",
@@ -26533,7 +26639,7 @@
    }
   },
   {
-   "id": "salt-dastur-14",
+   "id": "salt-dastur-15",
    "topic": "people",
    "concepts": [
     "kk-a2.has-done",
@@ -26591,7 +26697,7 @@
    }
   },
   {
-   "id": "salt-dastur-15",
+   "id": "salt-dastur-16",
    "topic": "people",
    "concepts": [
     "genitive",
@@ -26641,7 +26747,7 @@
    }
   },
   {
-   "id": "salt-dastur-16",
+   "id": "salt-dastur-17",
    "topic": "people",
    "concepts": [
     "past",
@@ -26693,13 +26799,12 @@
    }
   },
   {
-   "id": "salt-dastur-17",
+   "id": "salt-dastur-18",
    "topic": "people",
    "concepts": [
     "kk-a1.place-words",
     "possessive",
-    "locative",
-    "kk-a1.imperative"
+    "locative"
    ],
    "text": "Ала мысық есік алдында отыр.",
    "means": "The striped cat is sitting at the door.",
@@ -26759,7 +26864,7 @@
    }
   },
   {
-   "id": "salt-dastur-18",
+   "id": "salt-dastur-19",
    "topic": "people",
    "concepts": [
     "dative",
@@ -26815,7 +26920,7 @@
    }
   },
   {
-   "id": "salt-dastur-19",
+   "id": "salt-dastur-20",
    "topic": "people",
    "concepts": [
     "kk-b1.in-progress",
@@ -26868,7 +26973,7 @@
    }
   },
   {
-   "id": "salt-dastur-20",
+   "id": "salt-dastur-21",
    "topic": "people",
    "concepts": [
     "possessive",
@@ -26925,7 +27030,7 @@
    }
   },
   {
-   "id": "salt-dastur-21",
+   "id": "salt-dastur-22",
    "topic": "people",
    "concepts": [
     "accusative"
@@ -26980,7 +27085,7 @@
    }
   },
   {
-   "id": "salt-dastur-22",
+   "id": "salt-dastur-23",
    "topic": "people",
    "concepts": [],
    "chunks": [
@@ -27032,7 +27137,7 @@
    }
   },
   {
-   "id": "salt-dastur-23",
+   "id": "salt-dastur-24",
    "topic": "people",
    "concepts": [
     "past",
@@ -27089,7 +27194,7 @@
    }
   },
   {
-   "id": "salt-dastur-24",
+   "id": "salt-dastur-25",
    "topic": "people",
    "concepts": [
     "dative",
@@ -27141,7 +27246,7 @@
    }
   },
   {
-   "id": "salt-dastur-25",
+   "id": "salt-dastur-26",
    "topic": "people",
    "concepts": [
     "accusative",
@@ -27206,7 +27311,7 @@
    }
   },
   {
-   "id": "salt-dastur-26",
+   "id": "salt-dastur-27",
    "topic": "people",
    "concepts": [
     "dative",
@@ -27259,7 +27364,7 @@
    }
   },
   {
-   "id": "salt-dastur-27",
+   "id": "salt-dastur-28",
    "topic": "people",
    "concepts": [
     "dative",
@@ -27325,7 +27430,7 @@
    }
   },
   {
-   "id": "salt-dastur-28",
+   "id": "salt-dastur-29",
    "topic": "people",
    "concepts": [
     "accusative",
@@ -27383,7 +27488,7 @@
    }
   },
   {
-   "id": "salt-dastur-29",
+   "id": "salt-dastur-30",
    "topic": "people",
    "concepts": [
     "dative",
@@ -27443,7 +27548,7 @@
    }
   },
   {
-   "id": "salt-dastur-30",
+   "id": "salt-dastur-31",
    "topic": "people",
    "concepts": [
     "accusative",
@@ -27508,7 +27613,7 @@
    }
   },
   {
-   "id": "salt-dastur-31",
+   "id": "salt-dastur-32",
    "topic": "people",
    "concepts": [
     "present-future"
@@ -27564,7 +27669,7 @@
    }
   },
   {
-   "id": "salt-dastur-32",
+   "id": "salt-dastur-33",
    "topic": "people",
    "concepts": [
     "possessive",
@@ -27623,7 +27728,7 @@
    }
   },
   {
-   "id": "salt-dastur-33",
+   "id": "salt-dastur-34",
    "topic": "people",
    "concepts": [
     "plural"
@@ -27672,7 +27777,7 @@
    }
   },
   {
-   "id": "salt-dastur-34",
+   "id": "salt-dastur-35",
    "topic": "people",
    "concepts": [
     "dative",
@@ -27738,7 +27843,7 @@
    }
   },
   {
-   "id": "salt-dastur-35",
+   "id": "salt-dastur-36",
    "topic": "people",
    "concepts": [
     "dative",
@@ -27792,7 +27897,7 @@
    }
   },
   {
-   "id": "salt-dastur-36",
+   "id": "salt-dastur-37",
    "topic": "people",
    "concepts": [
     "accusative",
@@ -27857,7 +27962,7 @@
    }
   },
   {
-   "id": "salt-dastur-37",
+   "id": "salt-dastur-38",
    "topic": "people",
    "concepts": [
     "kk-a2.when",
@@ -27916,7 +28021,7 @@
    }
   },
   {
-   "id": "salt-dastur-38",
+   "id": "salt-dastur-39",
    "topic": "people",
    "concepts": [
     "accusative",
@@ -27974,7 +28079,7 @@
    }
   },
   {
-   "id": "salt-dastur-39",
+   "id": "salt-dastur-40",
    "topic": "people",
    "concepts": [
     "copula"
@@ -28022,7 +28127,7 @@
    }
   },
   {
-   "id": "salt-dastur-40",
+   "id": "salt-dastur-41",
    "topic": "people",
    "concepts": [
     "past"
@@ -28070,7 +28175,7 @@
    }
   },
   {
-   "id": "salt-dastur-41",
+   "id": "salt-dastur-42",
    "topic": "people",
    "concepts": [
     "past",
@@ -28136,7 +28241,7 @@
    }
   },
   {
-   "id": "salt-dastur-42",
+   "id": "salt-dastur-43",
    "topic": "people",
    "concepts": [
     "dative",
@@ -28210,7 +28315,7 @@
    }
   },
   {
-   "id": "salt-dastur-43",
+   "id": "salt-dastur-44",
    "topic": "food",
    "concepts": [
     "dative",
@@ -28276,7 +28381,7 @@
    }
   },
   {
-   "id": "salt-dastur-44",
+   "id": "salt-dastur-45",
    "topic": "food",
    "concepts": [
     "ablative",
@@ -28327,7 +28432,7 @@
    }
   },
   {
-   "id": "salt-dastur-45",
+   "id": "salt-dastur-46",
    "topic": "food",
    "concepts": [
     "present-future"
@@ -28380,7 +28485,7 @@
    }
   },
   {
-   "id": "salt-dastur-46",
+   "id": "salt-dastur-47",
    "topic": "food",
    "concepts": [
     "dative"
@@ -28435,7 +28540,7 @@
    }
   },
   {
-   "id": "salt-dastur-47",
+   "id": "salt-dastur-48",
    "topic": "food",
    "concepts": [
     "accusative",
@@ -28501,7 +28606,7 @@
    }
   },
   {
-   "id": "salt-dastur-48",
+   "id": "salt-dastur-49",
    "topic": "food",
    "concepts": [
     "dative",
@@ -28553,7 +28658,7 @@
    }
   },
   {
-   "id": "salt-dastur-49",
+   "id": "salt-dastur-50",
    "topic": "food",
    "concepts": [
     "kk-a1.numbers",
@@ -28618,7 +28723,7 @@
    }
   },
   {
-   "id": "salt-dastur-50",
+   "id": "salt-dastur-51",
    "topic": "food",
    "concepts": [
     "accusative",
@@ -28677,7 +28782,7 @@
    }
   },
   {
-   "id": "salt-dastur-51",
+   "id": "salt-dastur-52",
    "topic": "food",
    "concepts": [
     "kk-a1.imperative"
@@ -28719,7 +28824,7 @@
    }
   },
   {
-   "id": "salt-dastur-52",
+   "id": "salt-dastur-53",
    "topic": "food",
    "concepts": [
     "genitive",
@@ -28784,7 +28889,7 @@
    }
   },
   {
-   "id": "salt-dastur-53",
+   "id": "salt-dastur-54",
    "topic": "food",
    "concepts": [
     "accusative",
@@ -28844,7 +28949,7 @@
    }
   },
   {
-   "id": "salt-dastur-54",
+   "id": "salt-dastur-55",
    "topic": "food",
    "concepts": [
     "accusative",
@@ -28896,7 +29001,7 @@
    }
   },
   {
-   "id": "salt-dastur-55",
+   "id": "salt-dastur-56",
    "topic": "food",
    "concepts": [
     "accusative",
@@ -28962,7 +29067,7 @@
    }
   },
   {
-   "id": "salt-dastur-56",
+   "id": "salt-dastur-57",
    "topic": "food",
    "concepts": [
     "accusative",
@@ -29013,7 +29118,7 @@
    }
   },
   {
-   "id": "salt-dastur-57",
+   "id": "salt-dastur-58",
    "topic": "food",
    "concepts": [
     "kk-a2.is-done",
@@ -29072,7 +29177,7 @@
    }
   },
   {
-   "id": "salt-dastur-58",
+   "id": "salt-dastur-59",
    "topic": "food",
    "concepts": [
     "dative",
@@ -29130,7 +29235,7 @@
    }
   },
   {
-   "id": "salt-dastur-59",
+   "id": "salt-dastur-60",
    "topic": "food",
    "concepts": [
     "accusative",
@@ -29189,7 +29294,7 @@
    }
   },
   {
-   "id": "salt-dastur-60",
+   "id": "salt-dastur-61",
    "topic": "food",
    "concepts": [
     "kk-a2.with-without",
@@ -29241,7 +29346,7 @@
    }
   },
   {
-   "id": "salt-dastur-61",
+   "id": "salt-dastur-62",
    "topic": "food",
    "concepts": [
     "past"
@@ -29290,7 +29395,7 @@
    }
   },
   {
-   "id": "salt-dastur-62",
+   "id": "salt-dastur-63",
    "topic": "food",
    "concepts": [
     "copula"
@@ -29339,7 +29444,7 @@
    }
   },
   {
-   "id": "salt-dastur-63",
+   "id": "salt-dastur-64",
    "topic": "food",
    "concepts": [
     "accusative",
@@ -29389,7 +29494,7 @@
    }
   },
   {
-   "id": "salt-dastur-64",
+   "id": "salt-dastur-65",
    "topic": "people",
    "concepts": [
     "accusative",
@@ -29454,7 +29559,7 @@
    }
   },
   {
-   "id": "salt-dastur-65",
+   "id": "salt-dastur-66",
    "topic": "people",
    "concepts": [
     "accusative",
@@ -29513,7 +29618,7 @@
    }
   },
   {
-   "id": "salt-dastur-66",
+   "id": "salt-dastur-67",
    "topic": "people",
    "concepts": [
     "dative",
@@ -29563,7 +29668,7 @@
    }
   },
   {
-   "id": "salt-dastur-67",
+   "id": "salt-dastur-68",
    "topic": "people",
    "concepts": [
     "accusative",
@@ -29622,7 +29727,7 @@
    }
   },
   {
-   "id": "salt-dastur-68",
+   "id": "salt-dastur-69",
    "topic": "people",
    "concepts": [
     "past",
@@ -29680,7 +29785,7 @@
    }
   },
   {
-   "id": "salt-dastur-69",
+   "id": "salt-dastur-70",
    "topic": "people",
    "concepts": [
     "kk-a2.helpers",
@@ -29737,7 +29842,7 @@
    }
   },
   {
-   "id": "salt-dastur-70",
+   "id": "salt-dastur-71",
    "topic": "people",
    "concepts": [
     "genitive",
@@ -29794,7 +29899,7 @@
    }
   },
   {
-   "id": "salt-dastur-71",
+   "id": "salt-dastur-72",
    "topic": "people",
    "concepts": [
     "kk-a2.has-done",
@@ -29860,7 +29965,7 @@
    }
   },
   {
-   "id": "salt-dastur-72",
+   "id": "salt-dastur-73",
    "topic": "people",
    "concepts": [
     "accusative",
@@ -29926,7 +30031,7 @@
    }
   },
   {
-   "id": "salt-dastur-73",
+   "id": "salt-dastur-74",
    "topic": "people",
    "concepts": [
     "accusative",
@@ -29977,7 +30082,7 @@
    }
   },
   {
-   "id": "salt-dastur-74",
+   "id": "salt-dastur-75",
    "topic": "people",
    "concepts": [
     "kk-b1.each-other",
@@ -30021,7 +30126,7 @@
    }
   },
   {
-   "id": "salt-dastur-75",
+   "id": "salt-dastur-76",
    "topic": "people",
    "concepts": [
     "past",
@@ -30088,7 +30193,7 @@
    }
   },
   {
-   "id": "salt-dastur-76",
+   "id": "salt-dastur-77",
    "topic": "people",
    "concepts": [
     "kk-b1.each-other",
@@ -30139,7 +30244,7 @@
    }
   },
   {
-   "id": "salt-dastur-77",
+   "id": "salt-dastur-78",
    "topic": "people",
    "concepts": [
     "kk-b1.each-other",
@@ -30184,7 +30289,7 @@
    }
   },
   {
-   "id": "salt-dastur-78",
+   "id": "salt-dastur-79",
    "topic": "people",
    "concepts": [
     "negation",
@@ -30227,7 +30332,7 @@
    }
   },
   {
-   "id": "salt-dastur-79",
+   "id": "salt-dastur-80",
    "topic": "people",
    "concepts": [
     "genitive",
@@ -30285,7 +30390,7 @@
    }
   },
   {
-   "id": "salt-dastur-80",
+   "id": "salt-dastur-81",
    "topic": "people",
    "concepts": [
     "dative",
@@ -30344,7 +30449,7 @@
    }
   },
   {
-   "id": "salt-dastur-81",
+   "id": "salt-dastur-82",
    "topic": "people",
    "concepts": [
     "copula"
@@ -30393,7 +30498,7 @@
    }
   },
   {
-   "id": "salt-dastur-82",
+   "id": "salt-dastur-83",
    "topic": "people",
    "concepts": [
     "accusative",
@@ -30453,7 +30558,7 @@
    }
   },
   {
-   "id": "salt-dastur-83",
+   "id": "salt-dastur-84",
    "topic": "people",
    "concepts": [
     "accusative",
@@ -30497,7 +30602,7 @@
    }
   },
   {
-   "id": "salt-dastur-84",
+   "id": "salt-dastur-85",
    "topic": "people",
    "concepts": [
     "possessive",
@@ -30548,7 +30653,7 @@
    }
   },
   {
-   "id": "salt-dastur-85",
+   "id": "salt-dastur-86",
    "topic": "talk",
    "concepts": [
     "genitive",
@@ -30607,7 +30712,7 @@
    }
   },
   {
-   "id": "salt-dastur-86",
+   "id": "salt-dastur-87",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -30666,7 +30771,7 @@
    }
   },
   {
-   "id": "salt-dastur-87",
+   "id": "salt-dastur-88",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -30725,7 +30830,7 @@
    }
   },
   {
-   "id": "salt-dastur-88",
+   "id": "salt-dastur-89",
    "topic": "talk",
    "concepts": [
     "dative",
@@ -30791,7 +30896,7 @@
    }
   },
   {
-   "id": "salt-dastur-89",
+   "id": "salt-dastur-90",
    "topic": "talk",
    "concepts": [
     "accusative"
@@ -30840,7 +30945,7 @@
    }
   },
   {
-   "id": "salt-dastur-90",
+   "id": "salt-dastur-91",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -30899,7 +31004,7 @@
    }
   },
   {
-   "id": "salt-dastur-91",
+   "id": "salt-dastur-92",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -30957,7 +31062,7 @@
    }
   },
   {
-   "id": "salt-dastur-92",
+   "id": "salt-dastur-93",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -31014,7 +31119,7 @@
    }
   },
   {
-   "id": "salt-dastur-93",
+   "id": "salt-dastur-94",
    "topic": "talk",
    "concepts": [
     "kk-a2.has-done",
@@ -31072,7 +31177,7 @@
    }
   },
   {
-   "id": "salt-dastur-94",
+   "id": "salt-dastur-95",
    "topic": "talk",
    "concepts": [
     "past",
@@ -31122,7 +31227,7 @@
    }
   },
   {
-   "id": "salt-dastur-95",
+   "id": "salt-dastur-96",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -31194,7 +31299,7 @@
    }
   },
   {
-   "id": "salt-dastur-96",
+   "id": "salt-dastur-97",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -31253,7 +31358,7 @@
    }
   },
   {
-   "id": "salt-dastur-97",
+   "id": "salt-dastur-98",
    "topic": "talk",
    "concepts": [
     "genitive",
@@ -31318,7 +31423,7 @@
    }
   },
   {
-   "id": "salt-dastur-98",
+   "id": "salt-dastur-99",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -31398,7 +31503,7 @@
    }
   },
   {
-   "id": "salt-dastur-99",
+   "id": "salt-dastur-100",
    "topic": "talk",
    "concepts": [
     "plural",
@@ -31455,7 +31560,7 @@
    }
   },
   {
-   "id": "salt-dastur-100",
+   "id": "salt-dastur-101",
    "topic": "talk",
    "concepts": [
     "question",
@@ -31512,7 +31617,7 @@
    }
   },
   {
-   "id": "salt-dastur-101",
+   "id": "salt-dastur-102",
    "topic": "talk",
    "concepts": [
     "kk-a1.numbers"
@@ -31569,7 +31674,7 @@
    }
   },
   {
-   "id": "salt-dastur-102",
+   "id": "salt-dastur-103",
    "topic": "talk",
    "concepts": [
     "accusative"
@@ -31625,7 +31730,7 @@
    }
   },
   {
-   "id": "salt-dastur-103",
+   "id": "salt-dastur-104",
    "topic": "talk",
    "concepts": [
     "plural",
@@ -31682,7 +31787,7 @@
    }
   },
   {
-   "id": "salt-dastur-104",
+   "id": "salt-dastur-105",
    "topic": "talk",
    "concepts": [
     "copula"
@@ -31727,6 +31832,6028 @@
      "аймақтық",
      "аймақтықты",
      "аймақтықтың"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-1",
+   "topic": "home",
+   "concepts": [
+    "genitive",
+    "possessive"
+   ],
+   "text": "Киіз үйдің қабырғасы— кереге.",
+   "means": "The wall of a yurt is the kerege.",
+   "words": [
+    [
+     "Киіз",
+     "киіз"
+    ],
+    [
+     "үйдің",
+     "үй"
+    ],
+    [
+     "қабырғасы—",
+     "қабырға"
+    ],
+    [
+     "кереге",
+     "кереге"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "felt"
+    ],
+    [
+     "of house"
+    ],
+    [
+     "its wall"
+    ],
+    [
+     "lattice wall"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Киіз үйдің қабырғасі— кереге.",
+    "Киіз үйдың қабырғасы— кереге."
+   ],
+   "gap": {
+    "index": 3,
+    "options": [
+     "кереге",
+     "керегені",
+     "кэреге"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-2",
+   "topic": "home",
+   "concepts": [
+    "kk-a2.is-done",
+    "present-future",
+    "kk-a1.postpositions"
+   ],
+   "text": "Алдымен кереге жайылады, содан кейін есік қойылады.",
+   "means": "First the lattice is spread out, then the door is put in.",
+   "words": [
+    [
+     "Алдымен",
+     "алдымен"
+    ],
+    [
+     "кереге",
+     "кереге"
+    ],
+    [
+     "жайылады,",
+     "жаю"
+    ],
+    [
+     "содан",
+     "содан"
+    ],
+    [
+     "кейін",
+     "кейін"
+    ],
+    [
+     "есік",
+     "есік"
+    ],
+    [
+     "қойылады",
+     "қою"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "first of all"
+    ],
+    [
+     "lattice wall"
+    ],
+    [
+     "is spreaded"
+    ],
+    [
+     "from that"
+    ],
+    [
+     "after"
+    ],
+    [
+     "door"
+    ],
+    [
+     "is put"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Алдымен кереге жайіледі, содан кейін есік қойылады.",
+    "Алдымен кереге жайылады, содан кейін есік қойіледі."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "кереге",
+     "керегені",
+     "керегенің"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-3",
+   "topic": "home",
+   "concepts": [
+    "accusative",
+    "plural",
+    "present-future"
+   ],
+   "text": "Уықтар шаңырақты ұстап тұрады.",
+   "means": "The poles hold up the shangyraq.",
+   "words": [
+    [
+     "Уықтар",
+     "уық"
+    ],
+    [
+     "шаңырақты",
+     "шаңырақ"
+    ],
+    [
+     "ұстап",
+     "ұстау"
+    ],
+    [
+     "тұрады",
+     "тұру"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "roof poles"
+    ],
+    [
+     "top ring of a yurt"
+    ],
+    [
+     "holding"
+    ],
+    [
+     "stand"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Уықтер шаңырақты ұстап тұрады.",
+    "Уықтар шаңырақті ұстап тұрады."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Уықтар",
+     "Уықтарды",
+     "Уықтардың"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-4",
+   "topic": "home",
+   "concepts": [
+    "locative",
+    "kk-a1.numbers",
+    "present-future"
+   ],
+   "text": "Үлкен үйде алпыс уық болады.",
+   "means": "A big yurt has sixty poles.",
+   "words": [
+    [
+     "Үлкен",
+     "үлкен"
+    ],
+    [
+     "үйде",
+     "үй"
+    ],
+    [
+     "алпыс",
+     "алпыс"
+    ],
+    [
+     "уық",
+     "уық"
+    ],
+    [
+     "болады",
+     "болу"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "big"
+    ],
+    [
+     "at house"
+    ],
+    [
+     "sixty"
+    ],
+    [
+     "roof pole"
+    ],
+    [
+     "will be"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Үлкен үйде алпыс уык болады.",
+    "Үлкен үйде алпыс уық боледі."
+   ],
+   "gap": {
+    "index": 3,
+    "options": [
+     "уық",
+     "уықты",
+     "уықтың"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-5",
+   "topic": "home",
+   "concepts": [
+    "dative",
+    "locative",
+    "negation",
+    "kk-a1.imperative"
+   ],
+   "text": "Босағада тұрма, төрге шық.",
+   "means": "Don’t stand by the door, take the place of honour.",
+   "words": [
+    [
+     "Босағада",
+     "босаға"
+    ],
+    [
+     "тұрма,",
+     "тұру"
+    ],
+    [
+     "төрге",
+     "төр"
+    ],
+    [
+     "шық",
+     "шығу"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "at door frame"
+    ],
+    [
+     "don’t live"
+    ],
+    [
+     "to place of honour"
+    ],
+    [
+     "go out"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Босағаде тұрма, төрге шық.",
+    "Босағада тұрме, төрге шық."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Босағада",
+     "Босағаны",
+     "Босағаның"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-6",
+   "topic": "home",
+   "concepts": [
+    "kk-a2.has-done",
+    "genitive",
+    "possessive",
+    "locative"
+   ],
+   "text": "Босағаның оң жағында асүй болған.",
+   "means": "To the right of the door was the kitchen.",
+   "words": [
+    [
+     "Босағаның",
+     "босаға"
+    ],
+    [
+     "оң",
+     "оң"
+    ],
+    [
+     "жағында",
+     "жақ"
+    ],
+    [
+     "асүй",
+     "асүй"
+    ],
+    [
+     "болған",
+     "болу"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "of door frame"
+    ],
+    [
+     "right"
+    ],
+    [
+     "at its side"
+    ],
+    [
+     "kitchen"
+    ],
+    [
+     "was"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Босағанің оң жағында асүй болған.",
+    "Босағаның оң жағінде асүй болған."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Босағаның",
+     "Босағаны",
+     "Босағаға"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-7",
+   "topic": "home",
+   "concepts": [
+    "present-continuous",
+    "locative"
+   ],
+   "text": "Ошақта от жанып тұр.",
+   "means": "A fire is burning in the hearth.",
+   "words": [
+    [
+     "Ошақта",
+     "ошақ"
+    ],
+    [
+     "от",
+     "от"
+    ],
+    [
+     "жанып",
+     "жану"
+    ],
+    [
+     "тұр",
+     "тұру"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "at hearth"
+    ],
+    [
+     "fire"
+    ],
+    [
+     "burning"
+    ],
+    [
+     "is"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Ошақте от жанып тұр.",
+    "Ошақта от жаніп тұр."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "жанып",
+     "жаніп"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-8",
+   "topic": "home",
+   "concepts": [
+    "dative",
+    "past",
+    "kk-a2.is-done",
+    "possessive"
+   ],
+   "text": "Бәрі ошақтың айналасына жиналды.",
+   "means": "Everyone gathered around the hearth.",
+   "words": [
+    [
+     "Бәрі",
+     "бәрі"
+    ],
+    [
+     "ошақтың",
+     "ошақ"
+    ],
+    [
+     "айналасына",
+     "айнала"
+    ],
+    [
+     "жиналды",
+     "жиналу"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "all"
+    ],
+    [
+     "of hearth"
+    ],
+    [
+     "to its around"
+    ],
+    [
+     "gathered"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Бәрі ошақтың айналасіне жиналды.",
+    "Бәрі ошақтің айналасына жиналды."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "айналасына",
+     "айналасының",
+     "айналасіне"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-9",
+   "topic": "home",
+   "concepts": [
+    "possessive",
+    "genitive",
+    "locative",
+    "question"
+   ],
+   "text": "Әжемнің сандығында не бар?",
+   "means": "What’s in my grandmother’s chest?",
+   "words": [
+    [
+     "Әжемнің",
+     "әже"
+    ],
+    [
+     "сандығында",
+     "сандық"
+    ],
+    [
+     "не",
+     "не"
+    ],
+    [
+     "бар",
+     "бар"
+    ]
+   ],
+   "punct": "?",
+   "literal": [
+    [
+     "of my grandmother"
+    ],
+    [
+     "at its chest"
+    ],
+    [
+     "what"
+    ],
+    [
+     "there is"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Әжемнің сандығінде не бар?",
+    "Әжемның сандығында не бар?"
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "сандығында",
+     "сандығын",
+     "сандығының"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-10",
+   "topic": "home",
+   "concepts": [
+    "kk-a2.has-done",
+    "kk-a2.is-done",
+    "locative",
+    "plural"
+   ],
+   "text": "Сандықта көйлектер мен сыйлықтар сақталған.",
+   "means": "Dresses and presents were kept in the chest.",
+   "words": [
+    [
+     "Сандықта",
+     "сандық"
+    ],
+    [
+     "көйлектер",
+     "көйлек"
+    ],
+    [
+     "мен",
+     "пен"
+    ],
+    [
+     "сыйлықтар",
+     "сыйлық"
+    ],
+    [
+     "сақталған",
+     "сақтау"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "at chest"
+    ],
+    [
+     "dress"
+    ],
+    [
+     "and"
+    ],
+    [
+     "presents"
+    ],
+    [
+     "kept"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Сандықте көйлектер мен сыйлықтар сақталған.",
+    "Сандықта көйлектар мен сыйлықтар сақталған."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Сандықта",
+     "Сандықты",
+     "Сандықтың"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-11",
+   "topic": "home",
+   "concepts": [
+    "accusative",
+    "dative",
+    "kk-a1.numbers",
+    "locative"
+   ],
+   "text": "Киіз үйді бір сағатта құруға болады.",
+   "means": "A yurt can be set up in an hour.",
+   "words": [
+    [
+     "Киіз",
+     "киіз"
+    ],
+    [
+     "үйді",
+     "үй"
+    ],
+    [
+     "бір",
+     "бір"
+    ],
+    [
+     "сағатта",
+     "сағат"
+    ],
+    [
+     "құруға",
+     "құру"
+    ],
+    [
+     "болады",
+     "болу"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "felt"
+    ],
+    [
+     "house"
+    ],
+    [
+     "one"
+    ],
+    [
+     "at hour"
+    ],
+    [
+     "to set up"
+    ],
+    [
+     "will be"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Киіз үйді бір сағатта құруге болады.",
+    "Киіз үйді бір сағатте құруға болады."
+   ],
+   "gap": {
+    "index": 4,
+    "options": [
+     "құруға",
+     "құруге",
+     "құруқа",
+     "кұруға"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-12",
+   "topic": "home",
+   "concepts": [
+    "dative",
+    "past",
+    "genitive",
+    "possessive"
+   ],
+   "text": "Олар өзеннің бойына ауыл құрды.",
+   "means": "They founded a village along the river.",
+   "words": [
+    [
+     "Олар",
+     "олар"
+    ],
+    [
+     "өзеннің",
+     "өзен"
+    ],
+    [
+     "бойына",
+     "бой"
+    ],
+    [
+     "ауыл",
+     "ауыл"
+    ],
+    [
+     "құрды",
+     "құру"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "they"
+    ],
+    [
+     "of river"
+    ],
+    [
+     "to its height"
+    ],
+    [
+     "village"
+    ],
+    [
+     "seted up"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Олар өзеннің бойына ауыл құрді.",
+    "Олар өзенның бойына ауыл құрды."
+   ],
+   "gap": {
+    "index": 4,
+    "options": [
+     "құрды",
+     "құрді",
+     "кұрды",
+     "қурды"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-13",
+   "topic": "home",
+   "concepts": [
+    "accusative",
+    "instrumental",
+    "present-future"
+   ],
+   "text": "Киізді баумен байлайды.",
+   "means": "The felt is tied with straps.",
+   "words": [
+    [
+     "Киізді",
+     "киіз"
+    ],
+    [
+     "баумен",
+     "бау"
+    ],
+    [
+     "байлайды",
+     "байлау"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "felt"
+    ],
+    [
+     "with strap"
+    ],
+    [
+     "ties"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Киізді бауман байлайды.",
+    "Киізді баумен байлайді."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "баумен",
+     "баудың",
+     "бауға"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-14",
+   "topic": "home",
+   "concepts": [
+    "past",
+    "kk-a2.is-done",
+    "kk-a2.helpers",
+    "possessive"
+   ],
+   "chunks": [
+    "ayaq-kiim"
+   ],
+   "text": "Аяқ киімнің бауы үзіліп кетті.",
+   "means": "My shoelace broke.",
+   "words": [
+    [
+     "Аяқ"
+    ],
+    [
+     "киімнің"
+    ],
+    [
+     "бауы",
+     "бау"
+    ],
+    [
+     "үзіліп",
+     "үзілу"
+    ],
+    [
+     "кетті",
+     "кету"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "of shoes"
+    ],
+    [
+     "its strap"
+    ],
+    [
+     "being cut off"
+    ],
+    [
+     "left"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Аяқ киімнің бауи үзіліп кетті.",
+    "Аяқ киімнін бауы үзіліп кетті."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "бауы",
+     "бауының",
+     "бауына"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-15",
+   "topic": "home",
+   "concepts": [
+    "locative"
+   ],
+   "text": "Қабырғада әдемі кілем тұр.",
+   "means": "There’s a beautiful carpet on the wall.",
+   "words": [
+    [
+     "Қабырғада",
+     "қабырға"
+    ],
+    [
+     "әдемі",
+     "әдемі"
+    ],
+    [
+     "кілем",
+     "кілем"
+    ],
+    [
+     "тұр",
+     "тұру"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "at wall"
+    ],
+    [
+     "beautiful"
+    ],
+    [
+     "carpet"
+    ],
+    [
+     "stands"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Қабырғаде әдемі кілем тұр.",
+    "Қабырғада адемі кілем тұр."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Қабырғада",
+     "Қабырғаны",
+     "Қабырғаның"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-16",
+   "topic": "home",
+   "concepts": [
+    "accusative",
+    "kk-a2.has-done",
+    "plural",
+    "possessive"
+   ],
+   "text": "Көшпенділер үйін түйемен тасыған.",
+   "means": "The nomads carried their homes on camels.",
+   "words": [
+    [
+     "Көшпенділер",
+     "көшпенді"
+    ],
+    [
+     "үйін",
+     "үй"
+    ],
+    [
+     "түйемен",
+     "түйе"
+    ],
+    [
+     "тасыған",
+     "тасу"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "nomads"
+    ],
+    [
+     "its house"
+    ],
+    [
+     "with camel"
+    ],
+    [
+     "carried"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Көшпенділар үйін түйемен тасыған.",
+    "Көшпенділер үйін түйеман тасыған."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Көшпенділер",
+     "Көшпенділерді",
+     "Көшпенділар",
+     "Көшпендідер"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-17",
+   "topic": "home",
+   "concepts": [
+    "kk-a2.has-done",
+    "genitive",
+    "possessive"
+   ],
+   "text": "Біздің ата-бабамыз көшпенді болған.",
+   "means": "Our ancestors were nomads.",
+   "words": [
+    [
+     "Біздің",
+     "біз"
+    ],
+    [
+     "ата-бабамыз",
+     "ата-баба"
+    ],
+    [
+     "көшпенді",
+     "көшпенді"
+    ],
+    [
+     "болған",
+     "болу"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "our"
+    ],
+    [
+     "our ancestors"
+    ],
+    [
+     "nomad"
+    ],
+    [
+     "was"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Біздің ата-бабамыз кошпенді болған.",
+    "Біздің ата-бабаміз көшпенді болған."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "көшпенді",
+     "көшпендіні",
+     "көшпендінің"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-18",
+   "topic": "home",
+   "concepts": [
+    "kk-a2.if",
+    "present-future"
+   ],
+   "text": "Жел қатты соқса да, киіз үй берік тұрады.",
+   "means": "Even in a strong wind the yurt stands firm.",
+   "words": [
+    [
+     "Жел",
+     "жел"
+    ],
+    [
+     "қатты",
+     "қатты"
+    ],
+    [
+     "соқса",
+     "соғу"
+    ],
+    [
+     "да,",
+     "да"
+    ],
+    [
+     "киіз",
+     "киіз"
+    ],
+    [
+     "үй",
+     "үй"
+    ],
+    [
+     "берік",
+     "берік"
+    ],
+    [
+     "тұрады",
+     "тұру"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "wind"
+    ],
+    [
+     "strong"
+    ],
+    [
+     "if blows"
+    ],
+    [
+     "also"
+    ],
+    [
+     "felt"
+    ],
+    [
+     "house"
+    ],
+    [
+     "firm"
+    ],
+    [
+     "stands"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Жел қатты соқса да, киіз үй берик тұрады.",
+    "Жел қатты соқса да, киіз үй берік тұреді."
+   ],
+   "gap": {
+    "index": 6,
+    "options": [
+     "берік",
+     "беріктің",
+     "берікке"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-19",
+   "topic": "home",
+   "concepts": [
+    "accusative",
+    "kk-a1.imperative"
+   ],
+   "text": "Арқанды берік байла.",
+   "means": "Tie the rope firmly.",
+   "words": [
+    [
+     "Арқанды",
+     "арқан"
+    ],
+    [
+     "берік",
+     "берік"
+    ],
+    [
+     "байла",
+     "байлау"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "rope"
+    ],
+    [
+     "firm"
+    ],
+    [
+     "tie"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Арқанды берик байла.",
+    "Арқанді берік байла."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "берік",
+     "беріктің",
+     "берікке"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-20",
+   "topic": "home",
+   "concepts": [
+    "question",
+    "negation",
+    "present-future"
+   ],
+   "text": "Шам неге жанбайды?",
+   "means": "Why isn’t the lamp on?",
+   "words": [
+    [
+     "Шам",
+     "шам"
+    ],
+    [
+     "неге",
+     "не"
+    ],
+    [
+     "жанбайды",
+     "жану"
+    ]
+   ],
+   "punct": "?",
+   "literal": [
+    [
+     "lamp"
+    ],
+    [
+     "why"
+    ],
+    [
+     "doesn’t burn"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Шам неге жанбейді?",
+    "Шам неға жанбайды?"
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "жанбайды",
+     "жанбейді",
+     "жанмайды"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-21",
+   "topic": "home",
+   "concepts": [
+    "locative"
+   ],
+   "text": "Айналада тыныштық.",
+   "means": "There’s silence all around.",
+   "words": [
+    [
+     "Айналада",
+     "айнала"
+    ],
+    [
+     "тыныштық",
+     "тыныштық"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "at around"
+    ],
+    [
+     "silence"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Айналаде тыныштық.",
+    "Айналада тыныштык."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Айналада",
+     "Айналаны",
+     "Айналаның"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-22",
+   "topic": "travel",
+   "concepts": [
+    "kk-a1.place-words",
+    "past",
+    "genitive",
+    "possessive"
+   ],
+   "text": "Қыстау таудың астында болды.",
+   "means": "The winter place was at the foot of the mountain.",
+   "words": [
+    [
+     "Қыстау",
+     "қыстау"
+    ],
+    [
+     "таудың",
+     "тау"
+    ],
+    [
+     "астында",
+     "аст"
+    ],
+    [
+     "болды",
+     "болу"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "winter place"
+    ],
+    [
+     "of mountain"
+    ],
+    [
+     "at its underside"
+    ],
+    [
+     "was"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Кыстау таудың астында болды.",
+    "Қыстау таудың астінде болды."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Қыстау",
+     "Қыстауды",
+     "Қыстаудың"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-23",
+   "topic": "travel",
+   "concepts": [
+    "kk-b1.in-progress",
+    "locative",
+    "present-future"
+   ],
+   "text": "Қыста мал қыстауда тұрады.",
+   "means": "In winter the animals stay at the winter place.",
+   "words": [
+    [
+     "Қыста",
+     "қыс"
+    ],
+    [
+     "мал",
+     "мал"
+    ],
+    [
+     "қыстауда",
+     "қыстау"
+    ],
+    [
+     "тұрады",
+     "тұру"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "at winter"
+    ],
+    [
+     "livestock"
+    ],
+    [
+     "at winter place"
+    ],
+    [
+     "stands"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Қыста мал қыстауде тұрады.",
+    "Қыста мал қыстауда тұреді."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "қыстауда",
+     "қыстауды",
+     "қыстаудың"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-24",
+   "topic": "travel",
+   "concepts": [
+    "kk-a2.compare",
+    "kk-b1.in-progress",
+    "locative",
+    "present-future"
+   ],
+   "text": "Көктеуде төл туады.",
+   "means": "The young are born on the spring pasture.",
+   "words": [
+    [
+     "Көктеуде",
+     "көктеу"
+    ],
+    [
+     "төл",
+     "төл"
+    ],
+    [
+     "туады",
+     "туу"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "at spring pasture"
+    ],
+    [
+     "young animals"
+    ],
+    [
+     "is born"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Көктеуда төл туады.",
+    "Көктеуде төл туеді."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Көктеуде",
+     "Көктеуді",
+     "Көктеудің"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-25",
+   "topic": "travel",
+   "concepts": [
+    "dative",
+    "kk-a2.compare",
+    "locative",
+    "present-future"
+   ],
+   "text": "Көктемде көктеуге көшеміз.",
+   "means": "In spring we move to the spring pasture.",
+   "words": [
+    [
+     "Көктемде",
+     "көктем"
+    ],
+    [
+     "көктеуге",
+     "көктеу"
+    ],
+    [
+     "көшеміз",
+     "көшу"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "at spring"
+    ],
+    [
+     "to spring pasture"
+    ],
+    [
+     "we move"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Көктемде көктеуға көшеміз.",
+    "Көктемда көктеуге көшеміз."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "көктеуге",
+     "көктеудің",
+     "көктеуға",
+     "көктеуке"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-26",
+   "topic": "travel",
+   "concepts": [
+    "kk-a2.compare",
+    "kk-b1.in-progress",
+    "locative",
+    "present-future"
+   ],
+   "text": "Қыркүйекте біз күздеуде боламыз.",
+   "means": "In September we’re on the autumn pasture.",
+   "words": [
+    [
+     "Қыркүйекте",
+     "қыркүйек"
+    ],
+    [
+     "біз",
+     "біз"
+    ],
+    [
+     "күздеуде",
+     "күздеу"
+    ],
+    [
+     "боламыз",
+     "болу"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "at September"
+    ],
+    [
+     "we"
+    ],
+    [
+     "at autumn pasture"
+    ],
+    [
+     "we will be"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Қыркүйекте біз күздеуде болады.",
+    "Қыркүйекте біз күздеуда боламыз."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "күздеуде",
+     "күздеуді",
+     "күздеудің"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-27",
+   "topic": "travel",
+   "concepts": [
+    "kk-a2.compare",
+    "kk-b1.in-progress",
+    "locative"
+   ],
+   "text": "Күздеуде ауа салқын.",
+   "means": "The air is cool on the autumn pasture.",
+   "words": [
+    [
+     "Күздеуде",
+     "күздеу"
+    ],
+    [
+     "ауа",
+     "ауа"
+    ],
+    [
+     "салқын",
+     "салқын"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "at autumn pasture"
+    ],
+    [
+     "air"
+    ],
+    [
+     "cool"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Күздеуда ауа салқын.",
+    "Күздеуде ауа салкын."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Күздеуде",
+     "Күздеуді",
+     "Күздеудің"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-28",
+   "topic": "travel",
+   "concepts": [
+    "accusative",
+    "dative",
+    "past"
+   ],
+   "text": "Жүкті түйеге артты.",
+   "means": "They loaded the luggage onto the camel.",
+   "words": [
+    [
+     "Жүкті",
+     "жүк"
+    ],
+    [
+     "түйеге",
+     "түйе"
+    ],
+    [
+     "артты",
+     "арту"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "load"
+    ],
+    [
+     "to camel"
+    ],
+    [
+     "loaded"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Жүкті түйеге артті.",
+    "Жүкті түйеға артты."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "артты",
+     "артті",
+     "артды"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-29",
+   "topic": "travel",
+   "concepts": [
+    "kk-a2.has-done",
+    "kk-b1.which-i"
+   ],
+   "text": "Түйе артқан жүк ауыр екен.",
+   "means": "The load the camel carries is heavy.",
+   "words": [
+    [
+     "Түйе",
+     "түйе"
+    ],
+    [
+     "артқан",
+     "арту"
+    ],
+    [
+     "жүк",
+     "жүк"
+    ],
+    [
+     "ауыр",
+     "ауыр"
+    ],
+    [
+     "екен",
+     "екен"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "camel"
+    ],
+    [
+     "loaded"
+    ],
+    [
+     "load"
+    ],
+    [
+     "heavy"
+    ],
+    [
+     "it turns out"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Түйе арткен жүк ауыр екен.",
+    "Туйе артқан жүк ауыр екен."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "артқан",
+     "арткен",
+     "артған",
+     "арткан"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-30",
+   "topic": "travel",
+   "concepts": [
+    "accusative",
+    "past",
+    "kk-a2.these-days",
+    "possessive"
+   ],
+   "text": "Апам көшті жетектеп жүрді.",
+   "means": "My apa walked leading the caravan.",
+   "words": [
+    [
+     "Апам",
+     "апа"
+    ],
+    [
+     "көшті",
+     "көш"
+    ],
+    [
+     "жетектеп",
+     "жетектеу"
+    ],
+    [
+     "жүрді",
+     "жүру"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "my apa"
+    ],
+    [
+     "moving caravan"
+    ],
+    [
+     "leading"
+    ],
+    [
+     "went"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Апам көшты жетектеп жүрді.",
+    "Апам көшті жетектеп жүрды."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "жетектеп",
+     "жэтектеп"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-31",
+   "topic": "travel",
+   "concepts": [
+    "accusative",
+    "past",
+    "possessive",
+    "ablative"
+   ],
+   "text": "Баланы қолынан жетектеді.",
+   "means": "He led the child by the hand.",
+   "words": [
+    [
+     "Баланы",
+     "бала"
+    ],
+    [
+     "қолынан",
+     "қол"
+    ],
+    [
+     "жетектеді",
+     "жетектеу"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "child"
+    ],
+    [
+     "from its hand"
+    ],
+    [
+     "led"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Баланы қолынан жетектеды.",
+    "Баланы қолінен жетектеді."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "жетектеді",
+     "жетектеды",
+     "жетектеті",
+     "жетектеди"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-32",
+   "topic": "travel",
+   "concepts": [
+    "dative",
+    "kk-a2.compare",
+    "present-future"
+   ],
+   "text": "Ертең таңертең жайлауға аттанамыз.",
+   "means": "Tomorrow morning we set off for the summer pasture.",
+   "words": [
+    [
+     "Ертең",
+     "ертең"
+    ],
+    [
+     "таңертең",
+     "таңертең"
+    ],
+    [
+     "жайлауға",
+     "жайлау"
+    ],
+    [
+     "аттанамыз",
+     "аттану"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "tomorrow"
+    ],
+    [
+     "in the morning"
+    ],
+    [
+     "to summer pasture"
+    ],
+    [
+     "we set off"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Ертең таңертең жайлауға аттанеміз.",
+    "Ертең танертең жайлауға аттанамыз."
+   ],
+   "gap": {
+    "index": 3,
+    "options": [
+     "аттанамыз",
+     "аттанеміз"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-33",
+   "topic": "travel",
+   "concepts": [
+    "dative",
+    "past"
+   ],
+   "text": "Олар жолға ерте аттанды.",
+   "means": "They set off early.",
+   "words": [
+    [
+     "Олар",
+     "олар"
+    ],
+    [
+     "жолға",
+     "жол"
+    ],
+    [
+     "ерте",
+     "ерте"
+    ],
+    [
+     "аттанды",
+     "аттану"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "they"
+    ],
+    [
+     "to road"
+    ],
+    [
+     "early"
+    ],
+    [
+     "seted off"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Олар жолға ерте аттанді.",
+    "Олар жолге ерте аттанды."
+   ],
+   "gap": {
+    "index": 3,
+    "options": [
+     "аттанды",
+     "аттанамыз",
+     "аттанді",
+     "аттанты"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-34",
+   "topic": "travel",
+   "concepts": [
+    "past"
+   ],
+   "text": "Көш баяу жылжыды.",
+   "means": "The caravan moved slowly.",
+   "words": [
+    [
+     "Көш",
+     "көш"
+    ],
+    [
+     "баяу",
+     "баяу"
+    ],
+    [
+     "жылжыды",
+     "жылжу"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "moving caravan"
+    ],
+    [
+     "slowly"
+    ],
+    [
+     "moved slowly"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Көш баяу жылжіді.",
+    "Кош баяу жылжыды."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "жылжыды",
+     "жылжіді"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-35",
+   "topic": "travel",
+   "concepts": [
+    "kk-a1.imperative"
+   ],
+   "text": "Сәл жылжыңызшы, орын керек.",
+   "means": "Move up a little, please, we need room. (polite)",
+   "words": [
+    [
+     "Сәл",
+     "сәл"
+    ],
+    [
+     "жылжыңызшы,",
+     "жылжу"
+    ],
+    [
+     "орын",
+     "орын"
+    ],
+    [
+     "керек",
+     "керек"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "a little"
+    ],
+    [
+     "move slowly"
+    ],
+    [
+     "place"
+    ],
+    [
+     "need"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Сәл жылжіңізші, орын керек.",
+    "Сәл жылжыңызшы, орин керек."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "жылжыңызшы,",
+     "жылжіңізші,",
+     "жылжынызшы,"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-36",
+   "topic": "travel",
+   "concepts": [
+    "dative",
+    "past",
+    "kk-a2.has-done",
+    "kk-b1.which-i"
+   ],
+   "text": "Біз қонған жер орманға жақын еді.",
+   "means": "The place where we stayed was near the forest.",
+   "words": [
+    [
+     "Біз",
+     "біз"
+    ],
+    [
+     "қонған",
+     "қону"
+    ],
+    [
+     "жер",
+     "жер"
+    ],
+    [
+     "орманға",
+     "орман"
+    ],
+    [
+     "жақын",
+     "жақын"
+    ],
+    [
+     "еді",
+     "еді"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "we"
+    ],
+    [
+     "stayed the night"
+    ],
+    [
+     "land"
+    ],
+    [
+     "to forest"
+    ],
+    [
+     "near"
+    ],
+    [
+     "was"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Біз қондық жер орманға жақын еді.",
+    "Біз қонған жер орманға жақын едік."
+   ],
+   "gap": {
+    "index": 4,
+    "options": [
+     "жақын",
+     "жақынның",
+     "жақынға"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-37",
+   "topic": "travel",
+   "concepts": [
+    "ablative",
+    "question",
+    "present-future"
+   ],
+   "text": "Бораннан қалай қорғанамыз?",
+   "means": "How do we shelter from the snowstorm?",
+   "words": [
+    [
+     "Бораннан",
+     "боран"
+    ],
+    [
+     "қалай",
+     "қалай"
+    ],
+    [
+     "қорғанамыз",
+     "қорғану"
+    ]
+   ],
+   "punct": "?",
+   "literal": [
+    [
+     "from snowstorm"
+    ],
+    [
+     "how"
+    ],
+    [
+     "we shelter"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Бораннан қалай қорғанеміз?",
+    "Бораннен қалай қорғанамыз?"
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "қорғанамыз",
+     "қорғанеміз",
+     "корғанамыз",
+     "қорганамыз"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-38",
+   "topic": "travel",
+   "concepts": [
+    "kk-a1.place-words",
+    "genitive",
+    "possessive",
+    "locative"
+   ],
+   "text": "Мал таудың астында желден қорғанады.",
+   "means": "The animals shelter from the wind at the foot of the mountain.",
+   "words": [
+    [
+     "Мал",
+     "мал"
+    ],
+    [
+     "таудың",
+     "тау"
+    ],
+    [
+     "астында",
+     "аст"
+    ],
+    [
+     "желден",
+     "жел"
+    ],
+    [
+     "қорғанады",
+     "қорғану"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "livestock"
+    ],
+    [
+     "of mountain"
+    ],
+    [
+     "at its underside"
+    ],
+    [
+     "from wind"
+    ],
+    [
+     "shelters"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Мал таудың астында желден қорғанеді.",
+    "Мал таудың астінде желден қорғанады."
+   ],
+   "gap": {
+    "index": 4,
+    "options": [
+     "қорғанады",
+     "қорғанеді",
+     "корғанады",
+     "қорганады"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-39",
+   "topic": "travel",
+   "concepts": [
+    "dative",
+    "locative",
+    "negation",
+    "kk-a1.imperative"
+   ],
+   "text": "Боранда далаға шықпаңыз.",
+   "means": "Don’t go out in a snowstorm. (polite)",
+   "words": [
+    [
+     "Боранда",
+     "боран"
+    ],
+    [
+     "далаға",
+     "дала"
+    ],
+    [
+     "шықпаңыз",
+     "шығу"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "at snowstorm"
+    ],
+    [
+     "to steppe"
+    ],
+    [
+     "don’t go out"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Боранде далаға шықпаңыз.",
+    "Боранда далаға шыкпеңіз."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Боранда",
+     "Боранды",
+     "Боранның"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-40",
+   "topic": "travel",
+   "concepts": [
+    "past"
+   ],
+   "text": "Кеше қатты боран соқты.",
+   "means": "There was a heavy snowstorm yesterday.",
+   "words": [
+    [
+     "Кеше",
+     "кеше"
+    ],
+    [
+     "қатты",
+     "қатты"
+    ],
+    [
+     "боран",
+     "боран"
+    ],
+    [
+     "соқты",
+     "соғу"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "yesterday"
+    ],
+    [
+     "strong"
+    ],
+    [
+     "snowstorm"
+    ],
+    [
+     "blew"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Кеше катты боран соқты.",
+    "Кеше қатты боран сокті."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "боран",
+     "боранды",
+     "боранның"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-41",
+   "topic": "travel",
+   "concepts": [
+    "past",
+    "possessive",
+    "locative"
+   ],
+   "text": "Біз өзен бойында түнедік.",
+   "means": "We spent the night by the river.",
+   "words": [
+    [
+     "Біз",
+     "біз"
+    ],
+    [
+     "өзен",
+     "өзен"
+    ],
+    [
+     "бойында",
+     "бой"
+    ],
+    [
+     "түнедік",
+     "түнеу"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "we"
+    ],
+    [
+     "river"
+    ],
+    [
+     "at its height"
+    ],
+    [
+     "we spent the night"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Біз өзен бойында түнедық.",
+    "Біз өзен бойінде түнедік."
+   ],
+   "gap": {
+    "index": 3,
+    "options": [
+     "түнедік",
+     "түнедық",
+     "түнетік",
+     "тунедік"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-42",
+   "topic": "travel",
+   "concepts": [
+    "past",
+    "kk-a2.and-then",
+    "locative"
+   ],
+   "text": "Қонақ бізде түнеп шықты.",
+   "means": "The guest spent the night with us.",
+   "words": [
+    [
+     "Қонақ",
+     "қонақ"
+    ],
+    [
+     "бізде",
+     "біз"
+    ],
+    [
+     "түнеп",
+     "түнеу"
+    ],
+    [
+     "шықты",
+     "шығу"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "guest"
+    ],
+    [
+     "at us"
+    ],
+    [
+     "spending the night"
+    ],
+    [
+     "went out"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Қонақ бізде тунеп шықты.",
+    "Конақ бізде түнеп шықты."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "түнеп",
+     "тунеп"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-43",
+   "topic": "nature",
+   "concepts": [
+    "kk-a1.numbers"
+   ],
+   "text": "Төрт түлік: жылқы, түйе, сиыр, қой мен ешкі.",
+   "means": "The four kinds of livestock: horses, camels, cattle, sheep and goats.",
+   "words": [
+    [
+     "Төрт",
+     "төрт"
+    ],
+    [
+     "түлік:",
+     "түлік"
+    ],
+    [
+     "жылқы,",
+     "жылқы"
+    ],
+    [
+     "түйе,",
+     "түйе"
+    ],
+    [
+     "сиыр,",
+     "сиыр"
+    ],
+    [
+     "қой",
+     "қой"
+    ],
+    [
+     "мен",
+     "пен"
+    ],
+    [
+     "ешкі",
+     "ешкі"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "four"
+    ],
+    [
+     "kind of livestock"
+    ],
+    [
+     "horse"
+    ],
+    [
+     "camel"
+    ],
+    [
+     "cow"
+    ],
+    [
+     "sheep"
+    ],
+    [
+     "and"
+    ],
+    [
+     "goat"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Төрт тулік: жылқы, түйе, сиыр, қой мен ешкі.",
+    "Төрт түлік: жылкы, түйе, сиыр, қой мен ешкі."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "түлік:",
+     "түлікті:",
+     "түліктің:"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-44",
+   "topic": "nature",
+   "concepts": [
+    "accusative",
+    "possessive",
+    "kk-a1.numbers",
+    "present-future"
+   ],
+   "text": "Атам төрт түлікті жақсы біледі.",
+   "means": "My grandfather knows all about livestock.",
+   "words": [
+    [
+     "Атам",
+     "ата"
+    ],
+    [
+     "төрт",
+     "төрт"
+    ],
+    [
+     "түлікті",
+     "түлік"
+    ],
+    [
+     "жақсы",
+     "жақсы"
+    ],
+    [
+     "біледі",
+     "білу"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "my grandfather"
+    ],
+    [
+     "four"
+    ],
+    [
+     "kind of livestock"
+    ],
+    [
+     "good"
+    ],
+    [
+     "knows"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Атам төрт түлікты жақсы біледі.",
+    "Атам төрт түлікті жақсы білады."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "түлікті",
+     "түлікке",
+     "түліктің"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-45",
+   "topic": "nature",
+   "concepts": [
+    "kk-a2.is-done",
+    "possessive",
+    "ablative",
+    "present-future"
+   ],
+   "text": "Бие сүтінен қымыз жасалады.",
+   "means": "Kumis is made from mare’s milk.",
+   "words": [
+    [
+     "Бие",
+     "бие"
+    ],
+    [
+     "сүтінен",
+     "сүт"
+    ],
+    [
+     "қымыз",
+     "қымыз"
+    ],
+    [
+     "жасалады",
+     "жасау"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "mare"
+    ],
+    [
+     "from its milk"
+    ],
+    [
+     "kumis"
+    ],
+    [
+     "is made"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Бие сүтінен қымыз жасаледі.",
+    "Бие сүтынан қымыз жасалады."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Бие",
+     "Биені",
+     "Биэ"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-46",
+   "topic": "nature",
+   "concepts": [
+    "possessive",
+    "locative"
+   ],
+   "text": "Бие мен құлын өзен жағасында жүр.",
+   "means": "The mare and the foal are by the river.",
+   "words": [
+    [
+     "Бие",
+     "бие"
+    ],
+    [
+     "мен",
+     "пен"
+    ],
+    [
+     "құлын",
+     "құлын"
+    ],
+    [
+     "өзен",
+     "өзен"
+    ],
+    [
+     "жағасында",
+     "жаға"
+    ],
+    [
+     "жүр",
+     "жүру"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "mare"
+    ],
+    [
+     "and"
+    ],
+    [
+     "foal"
+    ],
+    [
+     "river"
+    ],
+    [
+     "at its shore"
+    ],
+    [
+     "goes about"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Бие мен құлын өзен жағасінде жүр.",
+    "Бие мен кұлын өзен жағасында жүр."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Бие",
+     "Биені",
+     "Биенің"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-47",
+   "topic": "nature",
+   "concepts": [
+    "accusative",
+    "possessive",
+    "ablative",
+    "present-future"
+   ],
+   "text": "Айғыр үйірін қасқырдан сақтайды.",
+   "means": "The stallion guards his herd from the wolf.",
+   "words": [
+    [
+     "Айғыр",
+     "айғыр"
+    ],
+    [
+     "үйірін",
+     "үйір"
+    ],
+    [
+     "қасқырдан",
+     "қасқыр"
+    ],
+    [
+     "сақтайды",
+     "сақтау"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "stallion"
+    ],
+    [
+     "its herd of horses"
+    ],
+    [
+     "from wolf"
+    ],
+    [
+     "keeps"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Айғыр үйірын қасқырдан сақтайды.",
+    "Айгыр үйірін қасқырдан сақтайды."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "үйірін",
+     "үйіріне",
+     "үйірінің"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-48",
+   "topic": "nature",
+   "concepts": [
+    "possessive",
+    "genitive",
+    "bar-zhoq"
+   ],
+   "text": "Атамның ақ айғыры бар.",
+   "means": "My grandfather has a white stallion.",
+   "words": [
+    [
+     "Атамның",
+     "ата"
+    ],
+    [
+     "ақ",
+     "ақ"
+    ],
+    [
+     "айғыры",
+     "айғыр"
+    ],
+    [
+     "бар",
+     "бар"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "of my grandfather"
+    ],
+    [
+     "white"
+    ],
+    [
+     "its stallion"
+    ],
+    [
+     "there is"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Атамның ақ айгыры бар.",
+    "Атамнің ақ айғыры бар."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "айғыры",
+     "айғырын",
+     "айғырының"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-49",
+   "topic": "nature",
+   "concepts": [
+    "dative",
+    "past"
+   ],
+   "text": "Бала алғаш тайға мінді.",
+   "means": "The child rode a young horse for the first time.",
+   "words": [
+    [
+     "Бала",
+     "бала"
+    ],
+    [
+     "алғаш",
+     "алғаш"
+    ],
+    [
+     "тайға",
+     "тай"
+    ],
+    [
+     "мінді",
+     "міну"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "child"
+    ],
+    [
+     "for the first time"
+    ],
+    [
+     "to yearling horse"
+    ],
+    [
+     "rode"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Бала алғаш тайге мінді.",
+    "Бала алгаш тайға мінді."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "тайға",
+     "тайдың",
+     "тайге",
+     "тайқа"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-50",
+   "topic": "nature",
+   "concepts": [
+    "copula"
+   ],
+   "text": "Бұл тай әлі жас.",
+   "means": "This young horse is still small.",
+   "words": [
+    [
+     "Бұл",
+     "бұл"
+    ],
+    [
+     "тай",
+     "тай"
+    ],
+    [
+     "әлі",
+     "әлі"
+    ],
+    [
+     "жас",
+     "жас"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "this"
+    ],
+    [
+     "yearling horse"
+    ],
+    [
+     "still"
+    ],
+    [
+     "age"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Бул тай әлі жас.",
+    "Бұл тай алі жас."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "тай",
+     "тайды",
+     "тайдың"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-51",
+   "topic": "nature",
+   "concepts": [
+    "accusative",
+    "past",
+    "kk-a2.and-then",
+    "possessive"
+   ],
+   "text": "Бота анасын іздеп жылады.",
+   "means": "The camel calf cried, looking for its mother.",
+   "words": [
+    [
+     "Бота",
+     "бота"
+    ],
+    [
+     "анасын",
+     "ана"
+    ],
+    [
+     "іздеп",
+     "іздеу"
+    ],
+    [
+     "жылады",
+     "жылау"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "camel calf"
+    ],
+    [
+     "its mother"
+    ],
+    [
+     "looking for"
+    ],
+    [
+     "cried"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Бота анасін іздеп жылады.",
+    "Бота анасын іздеп жыладі."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Бота",
+     "Ботаны",
+     "Ботә",
+     "Бөта"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-52",
+   "topic": "nature",
+   "concepts": [
+    "kk-a2.like",
+    "genitive",
+    "possessive",
+    "question"
+   ],
+   "text": "Ботаның көзі қандай әдемі!",
+   "means": "How beautiful the camel calf’s eyes are!",
+   "words": [
+    [
+     "Ботаның",
+     "бота"
+    ],
+    [
+     "көзі",
+     "көз"
+    ],
+    [
+     "қандай",
+     "қандай"
+    ],
+    [
+     "әдемі",
+     "әдемі"
+    ]
+   ],
+   "punct": "!",
+   "literal": [
+    [
+     "of camel calf"
+    ],
+    [
+     "its eye"
+    ],
+    [
+     "what kind of"
+    ],
+    [
+     "beautiful"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Ботанің көзі қандай әдемі!",
+    "Ботаның көзі кандай әдемі!"
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Ботаның",
+     "Ботаны",
+     "Ботаға"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-53",
+   "topic": "nature",
+   "concepts": [
+    "dative",
+    "past",
+    "kk-a2.and-then"
+   ],
+   "text": "Бұзау қораға қашып кірді.",
+   "means": "The calf ran into the barn.",
+   "words": [
+    [
+     "Бұзау",
+     "бұзау"
+    ],
+    [
+     "қораға",
+     "қора"
+    ],
+    [
+     "қашып",
+     "қашу"
+    ],
+    [
+     "кірді",
+     "кіру"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "calf"
+    ],
+    [
+     "to barn"
+    ],
+    [
+     "running away"
+    ],
+    [
+     "entered"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Бузау қораға қашып кірді.",
+    "Бұзау қораге қашып кірді."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Бұзау",
+     "Бұзауды",
+     "Бұзаудың"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-54",
+   "topic": "nature",
+   "concepts": [
+    "accusative",
+    "dative",
+    "possessive",
+    "kk-a1.imperative"
+   ],
+   "text": "Бұзауды анасына жібер.",
+   "means": "Let the calf go to its mother.",
+   "words": [
+    [
+     "Бұзауды",
+     "бұзау"
+    ],
+    [
+     "анасына",
+     "ана"
+    ],
+    [
+     "жібер",
+     "жіберу"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "calf"
+    ],
+    [
+     "to its mother"
+    ],
+    [
+     "send"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Бұзауді анасына жібер.",
+    "Бұзауды анасіне жібер."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Бұзауды",
+     "Бұзауға",
+     "Бұзаудың"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-55",
+   "topic": "nature",
+   "concepts": [
+    "plural",
+    "possessive",
+    "present-future"
+   ],
+   "text": "Лақтар күні бойы ойнайды.",
+   "means": "The kids play all day long.",
+   "words": [
+    [
+     "Лақтар",
+     "лақ"
+    ],
+    [
+     "күні",
+     "күн"
+    ],
+    [
+     "бойы",
+     "бой"
+    ],
+    [
+     "ойнайды",
+     "ойнау"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "kids"
+    ],
+    [
+     "its day"
+    ],
+    [
+     "its height"
+    ],
+    [
+     "play"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Лақтер күні бойы ойнайды.",
+    "Лақтар күні бойы ойнайді."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Лақтар",
+     "Лақтарды",
+     "Лақтер",
+     "Лақдар"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-56",
+   "topic": "nature",
+   "concepts": [
+    "accusative",
+    "dative",
+    "kk-a1.imperative"
+   ],
+   "text": "Ақ лақты маған беріңізші.",
+   "means": "Give me the white kid, please. (polite)",
+   "words": [
+    [
+     "Ақ",
+     "ақ"
+    ],
+    [
+     "лақты",
+     "лақ"
+    ],
+    [
+     "маған",
+     "мен"
+    ],
+    [
+     "беріңізші",
+     "беру"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "white"
+    ],
+    [
+     "kid"
+    ],
+    [
+     "to me"
+    ],
+    [
+     "give"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Ақ лақті маған беріңізші.",
+    "Ақ лақты маған берыңызшы."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "лақты",
+     "лаққа",
+     "лақтың"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-57",
+   "topic": "nature",
+   "concepts": [
+    "kk-a1.numbers",
+    "locative",
+    "present-future"
+   ],
+   "text": "Бір үйірде жиырма жылқы болады.",
+   "means": "There are twenty horses in one herd.",
+   "words": [
+    [
+     "Бір",
+     "бір"
+    ],
+    [
+     "үйірде",
+     "үйір"
+    ],
+    [
+     "жиырма",
+     "жиырма"
+    ],
+    [
+     "жылқы",
+     "жылқы"
+    ],
+    [
+     "болады",
+     "болу"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "one"
+    ],
+    [
+     "at herd of horses"
+    ],
+    [
+     "twenty"
+    ],
+    [
+     "horse"
+    ],
+    [
+     "will be"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Бір үйірда жиырма жылқы болады.",
+    "Бір үйірде жиирма жылқы болады."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "үйірде",
+     "үйірді",
+     "үйірдің"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-58",
+   "topic": "nature",
+   "concepts": [
+    "past",
+    "ablative"
+   ],
+   "text": "Үйір өзеннен өтті.",
+   "means": "The herd crossed the river.",
+   "words": [
+    [
+     "Үйір",
+     "үйір"
+    ],
+    [
+     "өзеннен",
+     "өзен"
+    ],
+    [
+     "өтті",
+     "өту"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "herd of horses"
+    ],
+    [
+     "from river"
+    ],
+    [
+     "passed"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Уйір өзеннен өтті.",
+    "Үйір өзеннан өтті."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Үйір",
+     "Үйірді",
+     "Үйірдің"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-59",
+   "topic": "nature",
+   "concepts": [
+    "locative",
+    "kk-a1.numbers",
+    "bar-zhoq"
+   ],
+   "text": "Отарда жүз қой бар.",
+   "means": "There are a hundred sheep in the flock.",
+   "words": [
+    [
+     "Отарда",
+     "отар"
+    ],
+    [
+     "жүз",
+     "жүз"
+    ],
+    [
+     "қой",
+     "қой"
+    ],
+    [
+     "бар",
+     "бар"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "at flock"
+    ],
+    [
+     "hundred"
+    ],
+    [
+     "sheep"
+    ],
+    [
+     "there is"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Отарде жүз қой бар.",
+    "Отарда жуз қой бар."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Отарда",
+     "Отарды",
+     "Отардың"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-60",
+   "topic": "nature",
+   "concepts": [
+    "accusative",
+    "dative",
+    "past",
+    "possessive"
+   ],
+   "text": "Қойшы отарын тауға шығарды.",
+   "means": "The shepherd took his flock up into the mountains.",
+   "words": [
+    [
+     "Қойшы",
+     "қойшы"
+    ],
+    [
+     "отарын",
+     "отар"
+    ],
+    [
+     "тауға",
+     "тау"
+    ],
+    [
+     "шығарды",
+     "шығару"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "shepherd"
+    ],
+    [
+     "its flock"
+    ],
+    [
+     "to mountain"
+    ],
+    [
+     "took out"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Қойшы отарін тауға шығарды.",
+    "Қойшы отарын тауға шығарді."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "отарын",
+     "отарына",
+     "отарының"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-61",
+   "topic": "nature",
+   "concepts": [
+    "copula"
+   ],
+   "text": "Бұл ат өте жүйрік.",
+   "means": "This horse is very fast.",
+   "words": [
+    [
+     "Бұл",
+     "бұл"
+    ],
+    [
+     "ат",
+     "ат"
+    ],
+    [
+     "өте",
+     "өте"
+    ],
+    [
+     "жүйрік",
+     "жүйрік"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "this"
+    ],
+    [
+     "horse"
+    ],
+    [
+     "very"
+    ],
+    [
+     "fast"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Бұл ат өте жуйрік.",
+    "Бул ат өте жүйрік."
+   ],
+   "gap": {
+    "index": 3,
+    "options": [
+     "жүйрік",
+     "жүйрікті",
+     "жуйрік",
+     "жүйрик"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-62",
+   "topic": "nature",
+   "concepts": [
+    "past",
+    "locative"
+   ],
+   "text": "Жүйрік ат жарыста жеңді.",
+   "means": "The fast horse won the race.",
+   "words": [
+    [
+     "Жүйрік",
+     "жүйрік"
+    ],
+    [
+     "ат",
+     "ат"
+    ],
+    [
+     "жарыста",
+     "жарыс"
+    ],
+    [
+     "жеңді",
+     "жеңу"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "fast"
+    ],
+    [
+     "horse"
+    ],
+    [
+     "at race"
+    ],
+    [
+     "won"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Жуйрік ат жарыста жеңді.",
+    "Жүйрік ат жарысте жеңді."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Жүйрік",
+     "Жүйрікті",
+     "Жүйріктің"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-63",
+   "topic": "nature",
+   "concepts": [
+    "accusative",
+    "genitive",
+    "possessive",
+    "kk-a1.imperative"
+   ],
+   "text": "Аттың ноқтасын ұста.",
+   "means": "Hold the horse’s halter.",
+   "words": [
+    [
+     "Аттың",
+     "ат"
+    ],
+    [
+     "ноқтасын",
+     "ноқта"
+    ],
+    [
+     "ұста",
+     "ұстау"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "of horse"
+    ],
+    [
+     "its halter"
+    ],
+    [
+     "hold"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Аттың ноқтасін ұста.",
+    "Аттің ноқтасын ұста."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "ноқтасын",
+     "ноқтасына",
+     "ноқтасының"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-64",
+   "topic": "nature",
+   "concepts": [
+    "accusative",
+    "kk-a2.with-without"
+   ],
+   "text": "Ноқтасыз атты ұстау қиын.",
+   "means": "It’s hard to hold a horse without a halter.",
+   "words": [
+    [
+     "Ноқтасыз",
+     "ноқта"
+    ],
+    [
+     "атты",
+     "ат"
+    ],
+    [
+     "ұстау",
+     "ұстау"
+    ],
+    [
+     "қиын",
+     "қиын"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "without halter"
+    ],
+    [
+     "horse"
+    ],
+    [
+     "to hold"
+    ],
+    [
+     "difficult"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Ноқтасіз атты ұстау қиын.",
+    "Ноқтасыз атты устау қиын."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Ноқтасыз",
+     "Ноқтасіз",
+     "Ноктасыз"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-65",
+   "topic": "things",
+   "concepts": [
+    "accusative",
+    "locative",
+    "genitive",
+    "possessive"
+   ],
+   "text": "Көктемде қойдың жүнін қырқады.",
+   "means": "In spring the sheep’s wool is shorn.",
+   "words": [
+    [
+     "Көктемде",
+     "көктем"
+    ],
+    [
+     "қойдың",
+     "қой"
+    ],
+    [
+     "жүнін",
+     "жүн"
+    ],
+    [
+     "қырқады",
+     "қырқу"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "at spring"
+    ],
+    [
+     "of sheep"
+    ],
+    [
+     "its wool"
+    ],
+    [
+     "shears"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Көктемде қойдың жүнін қырқеді.",
+    "Көктемда қойдың жүнін қырқады."
+   ],
+   "gap": {
+    "index": 3,
+    "options": [
+     "қырқады",
+     "қырқеді",
+     "кырқады"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-66",
+   "topic": "things",
+   "concepts": [
+    "past",
+    "kk-a2.is-done",
+    "kk-a1.numbers",
+    "locative"
+   ],
+   "text": "Бір күнде қырық қой қырқылды.",
+   "means": "Forty sheep were shorn in one day.",
+   "words": [
+    [
+     "Бір",
+     "бір"
+    ],
+    [
+     "күнде",
+     "күн"
+    ],
+    [
+     "қырық",
+     "қырық"
+    ],
+    [
+     "қой",
+     "қой"
+    ],
+    [
+     "қырқылды",
+     "қырқу"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "one"
+    ],
+    [
+     "at day"
+    ],
+    [
+     "forty"
+    ],
+    [
+     "sheep"
+    ],
+    [
+     "was sheared"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Бір күнде қырық қой қырқілді.",
+    "Бір күнда қырық қой қырқылды."
+   ],
+   "gap": {
+    "index": 4,
+    "options": [
+     "қырқылды",
+     "қырқілді",
+     "кырқылды"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-67",
+   "topic": "things",
+   "concepts": [
+    "accusative",
+    "present-future"
+   ],
+   "text": "Алдымен жүнді сабайды.",
+   "means": "First the wool is beaten.",
+   "words": [
+    [
+     "Алдымен",
+     "алдымен"
+    ],
+    [
+     "жүнді",
+     "жүн"
+    ],
+    [
+     "сабайды",
+     "сабау"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "first of all"
+    ],
+    [
+     "wool"
+    ],
+    [
+     "beats"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Алдымен жүнді сабайді.",
+    "Алдымен жүнды сабайды."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "сабайды",
+     "сабайді"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-68",
+   "topic": "things",
+   "concepts": [
+    "dative",
+    "plural"
+   ],
+   "text": "Жүн сабау— балаларға ойын.",
+   "means": "For children beating wool is a game.",
+   "words": [
+    [
+     "Жүн",
+     "жүн"
+    ],
+    [
+     "сабау—",
+     "сабау"
+    ],
+    [
+     "балаларға",
+     "бала"
+    ],
+    [
+     "ойын",
+     "ойын"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "wool"
+    ],
+    [
+     "to beat"
+    ],
+    [
+     "to children"
+    ],
+    [
+     "game"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Жүн сабау— балалерге ойын.",
+    "Жүн сабау— балаларға ойин."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "сабау—",
+     "сәбау—",
+     "сабаұ—"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-69",
+   "topic": "things",
+   "concepts": [
+    "accusative",
+    "kk-a2.and-then",
+    "present-future"
+   ],
+   "text": "Киізді су құйып, домалатады.",
+   "means": "Water is poured on the felt and it is rolled.",
+   "words": [
+    [
+     "Киізді",
+     "киіз"
+    ],
+    [
+     "су",
+     "су"
+    ],
+    [
+     "құйып,",
+     "құю"
+    ],
+    [
+     "домалатады",
+     "домалату"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "felt"
+    ],
+    [
+     "water"
+    ],
+    [
+     "pouring"
+    ],
+    [
+     "rolls"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Киізді су құйып, домалатеді.",
+    "Киізды су құйып, домалатады."
+   ],
+   "gap": {
+    "index": 3,
+    "options": [
+     "домалатады",
+     "домалатеді"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-70",
+   "topic": "things",
+   "concepts": [
+    "accusative",
+    "dative",
+    "kk-a1.imperative"
+   ],
+   "text": "Допты маған домалат!",
+   "means": "Roll the ball to me!",
+   "words": [
+    [
+     "Допты",
+     "доп"
+    ],
+    [
+     "маған",
+     "мен"
+    ],
+    [
+     "домалат",
+     "домалату"
+    ]
+   ],
+   "punct": "!",
+   "literal": [
+    [
+     "ball"
+    ],
+    [
+     "to me"
+    ],
+    [
+     "roll"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Допті маған домалат!",
+    "Допты маган домалат!"
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "домалат",
+     "домәлат",
+     "дөмалат"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-71",
+   "topic": "things",
+   "concepts": [
+    "present-continuous",
+    "possessive"
+   ],
+   "text": "Әжем сырмақ тігіп отыр.",
+   "means": "My grandmother is sewing a felt rug.",
+   "words": [
+    [
+     "Әжем",
+     "әже"
+    ],
+    [
+     "сырмақ",
+     "сырмақ"
+    ],
+    [
+     "тігіп",
+     "тігу"
+    ],
+    [
+     "отыр",
+     "отыру"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "my grandmother"
+    ],
+    [
+     "sewn felt rug"
+    ],
+    [
+     "sewing"
+    ],
+    [
+     "is"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Әжем сырмак тігіп отыр.",
+    "Әжем сырмақ тігып отыр."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "сырмақ",
+     "сырмак"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-72",
+   "topic": "things",
+   "concepts": [
+    "accusative",
+    "past",
+    "kk-a1.numbers"
+   ],
+   "text": "Бұл текеметті үш әйел жасады.",
+   "means": "Three women made this felt rug.",
+   "words": [
+    [
+     "Бұл",
+     "бұл"
+    ],
+    [
+     "текеметті",
+     "текемет"
+    ],
+    [
+     "үш",
+     "үш"
+    ],
+    [
+     "әйел",
+     "әйел"
+    ],
+    [
+     "жасады",
+     "жасау"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "this"
+    ],
+    [
+     "pressed felt rug"
+    ],
+    [
+     "three"
+    ],
+    [
+     "woman"
+    ],
+    [
+     "made"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Бұл текеметты үш әйел жасады.",
+    "Бұл текеметті үш әйел жасаді."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "текеметті",
+     "текеметке",
+     "текеметтің"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-73",
+   "topic": "things",
+   "concepts": [
+    "dative",
+    "kk-a2.is-done",
+    "present-future"
+   ],
+   "text": "Текеметке ою салынады.",
+   "means": "An ornament is put on the felt rug.",
+   "words": [
+    [
+     "Текеметке",
+     "текемет"
+    ],
+    [
+     "ою",
+     "ою"
+    ],
+    [
+     "салынады",
+     "салу"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "to pressed felt rug"
+    ],
+    [
+     "ornament"
+    ],
+    [
+     "is put"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Текеметқа ою салынады.",
+    "Текеметке өю салынады."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "ою",
+     "оюды",
+     "оюдың"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-74",
+   "topic": "things",
+   "concepts": [
+    "genitive",
+    "possessive",
+    "bar-zhoq"
+   ],
+   "text": "Әр оюдың өз мәні бар.",
+   "means": "Every ornament has its own meaning.",
+   "words": [
+    [
+     "Әр",
+     "әр"
+    ],
+    [
+     "оюдың",
+     "ою"
+    ],
+    [
+     "өз",
+     "өз"
+    ],
+    [
+     "мәні",
+     "мән"
+    ],
+    [
+     "бар",
+     "бар"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "every"
+    ],
+    [
+     "of ornament"
+    ],
+    [
+     "self"
+    ],
+    [
+     "its meaning"
+    ],
+    [
+     "there is"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Әр оюдің өз мәні бар.",
+    "Әр оюдың өз мані бар."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "оюдың",
+     "оюды",
+     "оюге"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-75",
+   "topic": "things",
+   "concepts": [
+    "kk-a2.like",
+    "possessive",
+    "genitive",
+    "question"
+   ],
+   "text": "Шапаныңның оюы қандай әдемі!",
+   "means": "How beautiful the ornament on your chapan is!",
+   "words": [
+    [
+     "Шапаныңның",
+     "шапан"
+    ],
+    [
+     "оюы",
+     "ою"
+    ],
+    [
+     "қандай",
+     "қандай"
+    ],
+    [
+     "әдемі",
+     "әдемі"
+    ]
+   ],
+   "punct": "!",
+   "literal": [
+    [
+     "of your chapan"
+    ],
+    [
+     "its ornament"
+    ],
+    [
+     "what kind of"
+    ],
+    [
+     "beautiful"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Шапаныңның оюи қандай әдемі!",
+    "Шапаніңнің оюы қандай әдемі!"
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "оюы",
+     "оюын",
+     "оюының"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-76",
+   "topic": "things",
+   "concepts": [
+    "accusative",
+    "past",
+    "kk-a2.and-then",
+    "kk-b1.they-say"
+   ],
+   "text": "Бұл өрнекті кім ойлап тапты?",
+   "means": "Who invented this pattern?",
+   "words": [
+    [
+     "Бұл",
+     "бұл"
+    ],
+    [
+     "өрнекті",
+     "өрнек"
+    ],
+    [
+     "кім",
+     "кім"
+    ],
+    [
+     "ойлап",
+     "ойлау"
+    ],
+    [
+     "тапты",
+     "табу"
+    ]
+   ],
+   "punct": "?",
+   "literal": [
+    [
+     "this"
+    ],
+    [
+     "pattern"
+    ],
+    [
+     "who"
+    ],
+    [
+     "thinking"
+    ],
+    [
+     "found"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Бұл өрнекты кім ойлап тапты?",
+    "Бұл өрнекті кім ойлап тапті?"
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "өрнекті",
+     "өрнекке",
+     "өрнектің"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-77",
+   "topic": "things",
+   "concepts": [
+    "genitive",
+    "possessive"
+   ],
+   "text": "Кілемнің өрнегі ескі.",
+   "means": "The pattern of the carpet is old.",
+   "words": [
+    [
+     "Кілемнің",
+     "кілем"
+    ],
+    [
+     "өрнегі",
+     "өрнек"
+    ],
+    [
+     "ескі",
+     "ескі"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "of carpet"
+    ],
+    [
+     "its pattern"
+    ],
+    [
+     "old"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Кілемнің орнегі ескі.",
+    "Кілемның өрнегі ескі."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "өрнегі",
+     "өрнегін",
+     "өрнегінің"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-78",
+   "topic": "things",
+   "concepts": [
+    "dative",
+    "kk-a1.imperative"
+   ],
+   "text": "Еденге сырмақ төсе.",
+   "means": "Lay the felt rug on the floor.",
+   "words": [
+    [
+     "Еденге",
+     "еден"
+    ],
+    [
+     "сырмақ",
+     "сырмақ"
+    ],
+    [
+     "төсе",
+     "төсеу"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "to floor"
+    ],
+    [
+     "sewn felt rug"
+    ],
+    [
+     "spread out"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Еденге сырмак төсе.",
+    "Еденге сырмақ тосе."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "төсе",
+     "тосе"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-79",
+   "topic": "things",
+   "concepts": [
+    "dative",
+    "past"
+   ],
+   "text": "Қонаққа төсек төседік.",
+   "means": "We made up a bed for the guest.",
+   "words": [
+    [
+     "Қонаққа",
+     "қонақ"
+    ],
+    [
+     "төсек",
+     "төсек"
+    ],
+    [
+     "төседік",
+     "төсеу"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "to guest"
+    ],
+    [
+     "bed"
+    ],
+    [
+     "we spreaded out"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Қонаққа төсек төседық.",
+    "Қонақке төсек төседік."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "төседік",
+     "төседық",
+     "төсетік",
+     "тоседік"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-80",
+   "topic": "things",
+   "concepts": [
+    "kk-a2.compare"
+   ],
+   "text": "«Қошқар мүйіз»— ең белгілі өрнек.",
+   "means": "“Ram’s horns” is the best-known pattern.",
+   "words": [
+    [
+     "«Қошқар",
+     "қошқар"
+    ],
+    [
+     "мүйіз»—",
+     "мүйіз"
+    ],
+    [
+     "ең",
+     "ең"
+    ],
+    [
+     "белгілі",
+     "белгілі"
+    ],
+    [
+     "өрнек",
+     "өрнек"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "ram"
+    ],
+    [
+     "horn"
+    ],
+    [
+     "most"
+    ],
+    [
+     "known"
+    ],
+    [
+     "pattern"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "«Кошқар мүйіз»— ең белгілі өрнек.",
+    "«Қошқар муйіз»— ең белгілі өрнек."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "мүйіз»—",
+     "мүйізді»—",
+     "мүйіздің»—"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-81",
+   "topic": "things",
+   "concepts": [
+    "dative",
+    "present-continuous"
+   ],
+   "text": "Қошқар бізге қарап тұр.",
+   "means": "The ram is looking at us.",
+   "words": [
+    [
+     "Қошқар",
+     "қошқар"
+    ],
+    [
+     "бізге",
+     "біз"
+    ],
+    [
+     "қарап",
+     "қарау"
+    ],
+    [
+     "тұр",
+     "тұру"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "ram"
+    ],
+    [
+     "to us"
+    ],
+    [
+     "looking"
+    ],
+    [
+     "is"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Кошқар бізге қарап тұр.",
+    "Қошқар бізға қарап тұр."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Қошқар",
+     "Қошқарды",
+     "Қошқардың"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-82",
+   "topic": "things",
+   "concepts": [
+    "genitive",
+    "possessive"
+   ],
+   "text": "Ешкінің мүйізі үлкен.",
+   "means": "The goat’s horns are big.",
+   "words": [
+    [
+     "Ешкінің",
+     "ешкі"
+    ],
+    [
+     "мүйізі",
+     "мүйіз"
+    ],
+    [
+     "үлкен",
+     "үлкен"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "of goat"
+    ],
+    [
+     "its horn"
+    ],
+    [
+     "big"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Ешкінің муйізі үлкен.",
+    "Ешкіның мүйізі үлкен."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "мүйізі",
+     "мүйізін",
+     "мүйізінің"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-83",
+   "topic": "things",
+   "concepts": [
+    "dative",
+    "past",
+    "kk-a2.have-done",
+    "possessive"
+   ],
+   "text": "Мен апама шапан тіктірдім.",
+   "means": "I had a chapan made by my apa.",
+   "words": [
+    [
+     "Мен",
+     "мен"
+    ],
+    [
+     "апама",
+     "апа"
+    ],
+    [
+     "шапан",
+     "шапан"
+    ],
+    [
+     "тіктірдім",
+     "тігу"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "I"
+    ],
+    [
+     "to my apa"
+    ],
+    [
+     "chapan"
+    ],
+    [
+     "I sewed"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Мен апама шапан тігеді.",
+    "Мен апама шапан тіқтырдым."
+   ],
+   "gap": {
+    "index": 3,
+    "options": [
+     "тіктірдім",
+     "тігеді",
+     "тіқтырдым",
+     "тігтірдім"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-84",
+   "topic": "work",
+   "concepts": [
+    "kk-a2.is-done",
+    "locative",
+    "present-future"
+   ],
+   "text": "Қолөнер базарда жақсы сатылады.",
+   "means": "Handicrafts sell well at the market.",
+   "words": [
+    [
+     "Қолөнер",
+     "қолөнер"
+    ],
+    [
+     "базарда",
+     "базар"
+    ],
+    [
+     "жақсы",
+     "жақсы"
+    ],
+    [
+     "сатылады",
+     "сату"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "handicraft"
+    ],
+    [
+     "at market"
+    ],
+    [
+     "good"
+    ],
+    [
+     "is sold"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Колөнер базарда жақсы сатылады.",
+    "Қолөнер базарда жақсы сатіледі."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Қолөнер",
+     "Қолөнерді",
+     "Қолөнердің"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-85",
+   "topic": "work",
+   "concepts": [
+    "dative",
+    "present-continuous",
+    "kk-a2.these-days"
+   ],
+   "text": "Мен қолөнерге қызығып жүрмін.",
+   "means": "I’ve become interested in handicrafts.",
+   "words": [
+    [
+     "Мен",
+     "мен"
+    ],
+    [
+     "қолөнерге",
+     "қолөнер"
+    ],
+    [
+     "қызығып",
+     "қызығу"
+    ],
+    [
+     "жүрмін",
+     "жүру"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "I"
+    ],
+    [
+     "to handicraft"
+    ],
+    [
+     "being interested"
+    ],
+    [
+     "I-am"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Мен қолөнерға қызығып жүрмін.",
+    "Мен қолөнерге қызығіп жүрмін."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "қолөнерге",
+     "қолөнердің",
+     "қолөнерға",
+     "қолөнерке"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-86",
+   "topic": "work",
+   "concepts": [
+    "accusative",
+    "dative",
+    "past"
+   ],
+   "text": "Ұста темірді отқа қойды.",
+   "means": "The smith put the iron into the fire.",
+   "words": [
+    [
+     "Ұста",
+     "ұста"
+    ],
+    [
+     "темірді",
+     "темір"
+    ],
+    [
+     "отқа",
+     "от"
+    ],
+    [
+     "қойды",
+     "қою"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "smith"
+    ],
+    [
+     "iron"
+    ],
+    [
+     "to fire"
+    ],
+    [
+     "put"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Уста темірді отқа қойды.",
+    "Ұста темірды отқа қойды."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Ұста",
+     "Ұстаны",
+     "Ұстаның"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-87",
+   "topic": "work",
+   "concepts": [
+    "present-continuous",
+    "possessive"
+   ],
+   "text": "Ағаш ұстасы есік жасап жатыр.",
+   "means": "The carpenter is making a door.",
+   "words": [
+    [
+     "Ағаш",
+     "ағаш"
+    ],
+    [
+     "ұстасы",
+     "ұста"
+    ],
+    [
+     "есік",
+     "есік"
+    ],
+    [
+     "жасап",
+     "жасау"
+    ],
+    [
+     "жатыр",
+     "жату"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "tree"
+    ],
+    [
+     "its smith"
+    ],
+    [
+     "door"
+    ],
+    [
+     "making"
+    ],
+    [
+     "is"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Ағаш ұстасі есік жасап жатыр.",
+    "Ағаш ұстасы есік жасап жатір."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "ұстасы",
+     "ұстасын",
+     "ұстасының"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-88",
+   "topic": "work",
+   "concepts": [
+    "dative",
+    "past",
+    "kk-a2.helpers"
+   ],
+   "text": "Зергер маған сақина жасап берді.",
+   "means": "The jeweller made me a ring.",
+   "words": [
+    [
+     "Зергер",
+     "зергер"
+    ],
+    [
+     "маған",
+     "мен"
+    ],
+    [
+     "сақина",
+     "сақина"
+    ],
+    [
+     "жасап",
+     "жасау"
+    ],
+    [
+     "берді",
+     "беру"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "jeweller"
+    ],
+    [
+     "to me"
+    ],
+    [
+     "ring"
+    ],
+    [
+     "making"
+    ],
+    [
+     "gave"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Зергер маған сакина жасап берді.",
+    "Зергер маган сақина жасап берді."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Зергер",
+     "Зергерді",
+     "Зергердің"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-89",
+   "topic": "work",
+   "concepts": [
+    "genitive",
+    "possessive"
+   ],
+   "text": "Бұл зергердің жұмысы қымбат.",
+   "means": "This jeweller’s work is expensive.",
+   "words": [
+    [
+     "Бұл",
+     "бұл"
+    ],
+    [
+     "зергердің",
+     "зергер"
+    ],
+    [
+     "жұмысы",
+     "жұмыс"
+    ],
+    [
+     "қымбат",
+     "қымбат"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "this"
+    ],
+    [
+     "of jeweller"
+    ],
+    [
+     "its work"
+    ],
+    [
+     "expensive"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Бұл зергердың жұмысы қымбат.",
+    "Бұл зергердің жумысы қымбат."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "зергердің",
+     "зергерді",
+     "зергерге"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-90",
+   "topic": "work",
+   "concepts": [
+    "possessive",
+    "genitive",
+    "bar-zhoq"
+   ],
+   "text": "Апамның күміс білезігі бар.",
+   "means": "My apa has a silver bracelet.",
+   "words": [
+    [
+     "Апамның",
+     "апа"
+    ],
+    [
+     "күміс",
+     "күміс"
+    ],
+    [
+     "білезігі",
+     "білезік"
+    ],
+    [
+     "бар",
+     "бар"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "of my apa"
+    ],
+    [
+     "silver"
+    ],
+    [
+     "its bracelet"
+    ],
+    [
+     "there is"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Апамның күміс билезігі бар.",
+    "Апамның куміс білезігі бар."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "білезігі",
+     "білезігін",
+     "білезігінің"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-91",
+   "topic": "work",
+   "concepts": [
+    "accusative",
+    "question",
+    "present-future"
+   ],
+   "text": "Күмісті қалай тазалайды?",
+   "means": "How do you clean silver?",
+   "words": [
+    [
+     "Күмісті",
+     "күміс"
+    ],
+    [
+     "қалай",
+     "қалай"
+    ],
+    [
+     "тазалайды",
+     "тазалау"
+    ]
+   ],
+   "punct": "?",
+   "literal": [
+    [
+     "silver"
+    ],
+    [
+     "how"
+    ],
+    [
+     "cleans"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Күмісты қалай тазалайды?",
+    "Күмісті қалай тазалайді?"
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Күмісті",
+     "Күміске",
+     "Күмістің"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-92",
+   "topic": "work",
+   "concepts": [
+    "kk-a2.has-done",
+    "kk-a2.is-done",
+    "ablative"
+   ],
+   "text": "Сөмке былғарыдан тігілген.",
+   "means": "The bag is made of leather.",
+   "words": [
+    [
+     "Сөмке",
+     "сөмке"
+    ],
+    [
+     "былғарыдан",
+     "былғары"
+    ],
+    [
+     "тігілген",
+     "тігу"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "bag"
+    ],
+    [
+     "from leather"
+    ],
+    [
+     "sewed"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Сөмке былғарыден тігілген.",
+    "Сөмке былғарыдан тігылған."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "былғарыдан",
+     "былғарыны",
+     "былғарының"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-93",
+   "topic": "work",
+   "concepts": [
+    "dative"
+   ],
+   "text": "Былғары қолғап қысқа керек.",
+   "means": "Leather gloves are for the winter.",
+   "words": [
+    [
+     "Былғары",
+     "былғары"
+    ],
+    [
+     "қолғап",
+     "қолғап"
+    ],
+    [
+     "қысқа",
+     "қыс"
+    ],
+    [
+     "керек",
+     "керек"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "leather"
+    ],
+    [
+     "gloves"
+    ],
+    [
+     "to winter"
+    ],
+    [
+     "need"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Былгары қолғап қысқа керек.",
+    "Былғары колғап қысқа керек."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Былғары",
+     "Былғарыны",
+     "Былғарының"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-94",
+   "topic": "work",
+   "concepts": [
+    "kk-a2.is-done",
+    "present-future"
+   ],
+   "text": "Тері алдымен кептіріледі.",
+   "means": "The hide is dried first.",
+   "words": [
+    [
+     "Тері",
+     "тері"
+    ],
+    [
+     "алдымен",
+     "алдымен"
+    ],
+    [
+     "кептіріледі",
+     "кептіру"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "skin"
+    ],
+    [
+     "first of all"
+    ],
+    [
+     "is dried"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Тери алдымен кептіріледі.",
+    "Тері алдымен кептірылады."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Тері",
+     "Теріні",
+     "Терінің"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-95",
+   "topic": "work",
+   "concepts": [
+    "ablative",
+    "present-future"
+   ],
+   "text": "Теріден киім тігеді.",
+   "means": "Clothes are sewn from hides.",
+   "words": [
+    [
+     "Теріден",
+     "тері"
+    ],
+    [
+     "киім",
+     "киім"
+    ],
+    [
+     "тігеді",
+     "тігу"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "from skin"
+    ],
+    [
+     "clothes"
+    ],
+    [
+     "sews"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Терідан киім тігеді.",
+    "Теріден киім тігады."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Теріден",
+     "Теріні",
+     "Терінің"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-96",
+   "topic": "work",
+   "concepts": [
+    "dative",
+    "past",
+    "possessive"
+   ],
+   "text": "Әжем маған шұлық тоқыды.",
+   "means": "My grandmother knitted me socks.",
+   "words": [
+    [
+     "Әжем",
+     "әже"
+    ],
+    [
+     "маған",
+     "мен"
+    ],
+    [
+     "шұлық",
+     "шұлық"
+    ],
+    [
+     "тоқыды",
+     "тоқу"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "my grandmother"
+    ],
+    [
+     "to me"
+    ],
+    [
+     "socks"
+    ],
+    [
+     "weaved"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Әжем маған шұлық тоқіді.",
+    "Әжем маган шұлық тоқыды."
+   ],
+   "gap": {
+    "index": 3,
+    "options": [
+     "тоқыды",
+     "тоқіді",
+     "токыды"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-97",
+   "topic": "work",
+   "concepts": [
+    "dative",
+    "past",
+    "kk-a2.is-done",
+    "kk-a1.numbers"
+   ],
+   "text": "Кілем тоқу екі айға созылды.",
+   "means": "Weaving the carpet took two months.",
+   "words": [
+    [
+     "Кілем",
+     "кілем"
+    ],
+    [
+     "тоқу",
+     "тоқу"
+    ],
+    [
+     "екі",
+     "екі"
+    ],
+    [
+     "айға",
+     "ай"
+    ],
+    [
+     "созылды",
+     "созылу"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "carpet"
+    ],
+    [
+     "to weave"
+    ],
+    [
+     "two"
+    ],
+    [
+     "to month"
+    ],
+    [
+     "lasted"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Кілем току екі айға созылды.",
+    "Кілем тоқу екі айға созылді."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "тоқу",
+     "току"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-98",
+   "topic": "work",
+   "concepts": [
+    "possessive",
+    "genitive",
+    "locative"
+   ],
+   "text": "Атамның қамшысы қабырғада тұр.",
+   "means": "My grandfather’s whip is on the wall.",
+   "words": [
+    [
+     "Атамның",
+     "ата"
+    ],
+    [
+     "қамшысы",
+     "қамшы"
+    ],
+    [
+     "қабырғада",
+     "қабырға"
+    ],
+    [
+     "тұр",
+     "тұру"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "of my grandfather"
+    ],
+    [
+     "its riding whip"
+    ],
+    [
+     "at wall"
+    ],
+    [
+     "stands"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Атамның қамшысі қабырғада тұр.",
+    "Атамның қамшысы қабырғаде тұр."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "қамшысы",
+     "қамшысын",
+     "қамшысының"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-99",
+   "topic": "work",
+   "concepts": [
+    "possessive",
+    "ablative"
+   ],
+   "text": "Бұл қамшы— атамнан қалған мұра.",
+   "means": "This whip was left to me by my grandfather.",
+   "words": [
+    [
+     "Бұл",
+     "бұл"
+    ],
+    [
+     "қамшы—",
+     "қамшы"
+    ],
+    [
+     "атамнан",
+     "ата"
+    ],
+    [
+     "қалған",
+     "қалған"
+    ],
+    [
+     "мұра",
+     "мұра"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "this"
+    ],
+    [
+     "riding whip"
+    ],
+    [
+     "from my grandfather"
+    ],
+    [
+     "the rest"
+    ],
+    [
+     "heritage"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Бұл камшы— атамнан қалған мұра.",
+    "Бұл қамшы— атамнан қалған мура."
+   ],
+   "gap": {
+    "index": 4,
+    "options": [
+     "мұра",
+     "мұраны",
+     "мура"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-100",
+   "topic": "work",
+   "concepts": [
+    "dative",
+    "kk-a1.postpositions"
+   ],
+   "text": "Көрме жексенбіге дейін ашық.",
+   "means": "The exhibition is open until Sunday.",
+   "words": [
+    [
+     "Көрме",
+     "көрме"
+    ],
+    [
+     "жексенбіге",
+     "жексенбі"
+    ],
+    [
+     "дейін",
+     "дейін"
+    ],
+    [
+     "ашық",
+     "ашық"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "exhibition"
+    ],
+    [
+     "to Sunday"
+    ],
+    [
+     "until"
+    ],
+    [
+     "open"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Корме жексенбіге дейін ашық.",
+    "Көрме жексенбіға дейін ашық."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Көрме",
+     "Көрмені",
+     "Көрменің"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-101",
+   "topic": "work",
+   "concepts": [
+    "locative",
+    "plural",
+    "bar-zhoq"
+   ],
+   "text": "Көрмеде киіз үйлер де бар.",
+   "means": "There are yurts at the exhibition too.",
+   "words": [
+    [
+     "Көрмеде",
+     "көрме"
+    ],
+    [
+     "киіз",
+     "киіз"
+    ],
+    [
+     "үйлер",
+     "үй"
+    ],
+    [
+     "де",
+     "да"
+    ],
+    [
+     "бар",
+     "бар"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "at exhibition"
+    ],
+    [
+     "felt"
+    ],
+    [
+     "houses"
+    ],
+    [
+     "also"
+    ],
+    [
+     "there is"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Көрмеда киіз үйлер де бар.",
+    "Көрмеде киіз үйлар де бар."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Көрмеде",
+     "Көрмені",
+     "Көрменің"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-102",
+   "topic": "work",
+   "concepts": [
+    "accusative",
+    "past",
+    "genitive",
+    "possessive"
+   ],
+   "text": "Әнші халықтың мұрасын жинады.",
+   "means": "The singer collected the people’s heritage.",
+   "words": [
+    [
+     "Әнші",
+     "әнші"
+    ],
+    [
+     "халықтың",
+     "халық"
+    ],
+    [
+     "мұрасын",
+     "мұра"
+    ],
+    [
+     "жинады",
+     "жинау"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "singer"
+    ],
+    [
+     "of people"
+    ],
+    [
+     "its heritage"
+    ],
+    [
+     "tidied"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Әнші халықтың мұрасін жинады.",
+    "Әнші халықтің мұрасын жинады."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "мұрасын",
+     "мұрасына",
+     "мұрасының"
+    ]
+   }
+  },
+  {
+   "id": "koshpendiler-103",
+   "topic": "work",
+   "concepts": [
+    "possessive",
+    "question"
+   ],
+   "text": "Білезігің күміс пе?",
+   "means": "Is your bracelet silver?",
+   "words": [
+    [
+     "Білезігің",
+     "білезік"
+    ],
+    [
+     "күміс",
+     "күміс"
+    ],
+    [
+     "пе",
+     "ма"
+    ]
+   ],
+   "punct": "?",
+   "literal": [
+    [
+     "your bracelet"
+    ],
+    [
+     "silver"
+    ],
+    [
+     "(question)"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Білезігың күміс пе?",
+    "Білезігің куміс пе?"
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "күміс",
+     "күмісті",
+     "күмістің"
     ]
    }
   }
@@ -34014,7 +40141,8 @@
     {
      "lemma": "тұсау",
      "forms": [
-      "тұсауды"
+      "тұсауды",
+      "тұсау"
      ],
      "means": "a cord around a horse’s front feet, or a child’s at the tusaukeser"
     },
@@ -34101,8 +40229,9 @@
     "salt-dastur-1",
     "salt-dastur-2",
     "salt-dastur-5",
-    "salt-dastur-3",
+    "salt-dastur-4",
     "salt-dastur-6",
+    "salt-dastur-3",
     "salt-dastur-7",
     "salt-dastur-8",
     "salt-dastur-9",
@@ -34111,15 +40240,15 @@
     "salt-dastur-12",
     "salt-dastur-13",
     "salt-dastur-14",
-    "salt-dastur-16",
     "salt-dastur-15",
-    "salt-dastur-4",
+    "salt-dastur-16",
     "salt-dastur-17",
     "salt-dastur-18",
     "salt-dastur-19",
     "salt-dastur-20",
     "salt-dastur-21",
-    "salt-dastur-22"
+    "salt-dastur-22",
+    "salt-dastur-23"
    ]
   },
   {
@@ -34206,9 +40335,8 @@
     "line": "Politely and unreal: -ар едім, would: Келер едім, бірақ уақытым жоқ, I would come, but I have no time."
    },
    "items": [
-    "salt-dastur-24",
-    "salt-dastur-23",
     "salt-dastur-25",
+    "salt-dastur-24",
     "salt-dastur-26",
     "salt-dastur-27",
     "salt-dastur-28",
@@ -34219,13 +40347,14 @@
     "salt-dastur-33",
     "salt-dastur-34",
     "salt-dastur-35",
-    "salt-dastur-37",
     "salt-dastur-36",
     "salt-dastur-38",
+    "salt-dastur-37",
     "salt-dastur-39",
     "salt-dastur-40",
     "salt-dastur-41",
-    "salt-dastur-42"
+    "salt-dastur-42",
+    "salt-dastur-43"
    ]
   },
   {
@@ -34318,7 +40447,6 @@
    ],
    "concept": null,
    "items": [
-    "salt-dastur-43",
     "salt-dastur-44",
     "salt-dastur-45",
     "salt-dastur-46",
@@ -34338,7 +40466,8 @@
     "salt-dastur-60",
     "salt-dastur-61",
     "salt-dastur-62",
-    "salt-dastur-63"
+    "salt-dastur-63",
+    "salt-dastur-64"
    ]
   },
   {
@@ -34441,7 +40570,6 @@
     "line": "Do it to each other: -с: сендесу, to say сен to each other; сіздесу, to say сіз: Кел, сендесейік! Let’s say сен to each other!"
    },
    "items": [
-    "salt-dastur-64",
     "salt-dastur-65",
     "salt-dastur-66",
     "salt-dastur-67",
@@ -34449,9 +40577,9 @@
     "salt-dastur-69",
     "salt-dastur-70",
     "salt-dastur-71",
-    "salt-dastur-73",
     "salt-dastur-72",
     "salt-dastur-74",
+    "salt-dastur-73",
     "salt-dastur-75",
     "salt-dastur-76",
     "salt-dastur-77",
@@ -34461,7 +40589,8 @@
     "salt-dastur-81",
     "salt-dastur-82",
     "salt-dastur-83",
-    "salt-dastur-84"
+    "salt-dastur-84",
+    "salt-dastur-85"
    ]
   },
   {
@@ -34550,7 +40679,6 @@
    "phrases": [],
    "concept": null,
    "items": [
-    "salt-dastur-85",
     "salt-dastur-86",
     "salt-dastur-87",
     "salt-dastur-88",
@@ -34569,7 +40697,606 @@
     "salt-dastur-101",
     "salt-dastur-102",
     "salt-dastur-103",
-    "salt-dastur-104"
+    "salt-dastur-104",
+    "salt-dastur-105"
+   ]
+  },
+  {
+   "id": "kiiz-ui",
+   "title": "Киіз үй",
+   "unit": "koshpendiler",
+   "theme": "home",
+   "words": [
+    {
+     "lemma": "кереге",
+     "forms": [
+      "кереге"
+     ],
+     "means": "the folding wooden lattice that makes the wall of a yurt"
+    },
+    {
+     "lemma": "уық",
+     "forms": [
+      "уықтар",
+      "уық"
+     ],
+     "means": "one of the long bent poles between the wall and the shangyraq"
+    },
+    {
+     "lemma": "босаға",
+     "forms": [
+      "босағада",
+      "босағаның"
+     ],
+     "means": "door frame, the place beside the door"
+    },
+    {
+     "lemma": "ошақ",
+     "forms": [
+      "ошақта",
+      "ошақтың"
+     ],
+     "means": "hearth, the fireplace in the middle of a yurt"
+    },
+    {
+     "lemma": "сандық",
+     "forms": [
+      "сандығында",
+      "сандықта"
+     ],
+     "means": "a wooden chest for clothes and valuables"
+    },
+    {
+     "lemma": "құру",
+     "forms": [
+      "құруға",
+      "құрды"
+     ],
+     "means": "to set up, to build, to found"
+    },
+    {
+     "lemma": "бау",
+     "forms": [
+      "баумен",
+      "бауы"
+     ],
+     "means": "strap, string, lace"
+    },
+    {
+     "lemma": "қабырға",
+     "forms": [
+      "қабырғасы",
+      "қабырғада"
+     ],
+     "means": "wall; also a rib"
+    },
+    {
+     "lemma": "көшпенді",
+     "forms": [
+      "көшпенділер",
+      "көшпенді"
+     ],
+     "means": "nomad, from көшу, to move"
+    },
+    {
+     "lemma": "берік",
+     "forms": [
+      "берік"
+     ],
+     "means": "firm, solid"
+    },
+    {
+     "lemma": "жану",
+     "forms": [
+      "жанып",
+      "жанбайды"
+     ],
+     "means": "to burn, to be alight"
+    },
+    {
+     "lemma": "айнала",
+     "forms": [
+      "айналасына",
+      "айналада"
+     ],
+     "means": "around, the surroundings: үйдің айналасында"
+    }
+   ],
+   "phrases": [],
+   "concept": null,
+   "items": [
+    "koshpendiler-2",
+    "koshpendiler-1",
+    "koshpendiler-3",
+    "koshpendiler-4",
+    "koshpendiler-5",
+    "koshpendiler-6",
+    "koshpendiler-9",
+    "koshpendiler-10",
+    "koshpendiler-11",
+    "koshpendiler-12",
+    "koshpendiler-13",
+    "koshpendiler-14",
+    "koshpendiler-15",
+    "koshpendiler-16",
+    "koshpendiler-17",
+    "koshpendiler-18",
+    "koshpendiler-19",
+    "koshpendiler-20",
+    "koshpendiler-7",
+    "koshpendiler-8",
+    "koshpendiler-21"
+   ]
+  },
+  {
+   "id": "kosh-zholy",
+   "title": "Көш жолы",
+   "unit": "koshpendiler",
+   "theme": "travel",
+   "words": [
+    {
+     "lemma": "қыстау",
+     "forms": [
+      "қыстау",
+      "қыстауда"
+     ],
+     "means": "the place where a family and its animals spend the winter"
+    },
+    {
+     "lemma": "көктеу",
+     "forms": [
+      "көктеуде",
+      "көктеуге"
+     ],
+     "means": "spring pasture"
+    },
+    {
+     "lemma": "күздеу",
+     "forms": [
+      "күздеуде"
+     ],
+     "means": "autumn pasture"
+    },
+    {
+     "lemma": "арту",
+     "forms": [
+      "артты",
+      "артқан"
+     ],
+     "means": "to load onto an animal or cart; also to grow, to increase"
+    },
+    {
+     "lemma": "жетектеу",
+     "forms": [
+      "жетектеп",
+      "жетектеді"
+     ],
+     "means": "to lead by the hand or by a rope"
+    },
+    {
+     "lemma": "аттану",
+     "forms": [
+      "аттанамыз",
+      "аттанды"
+     ],
+     "means": "to set off, literally to take one’s horse"
+    },
+    {
+     "lemma": "жылжу",
+     "forms": [
+      "жылжыды",
+      "жылжыңызшы"
+     ],
+     "means": "to move slowly, to shift"
+    },
+    {
+     "lemma": "қорғану",
+     "forms": [
+      "қорғанамыз",
+      "қорғанады"
+     ],
+     "means": "to protect oneself, to shelter; with -дан"
+    },
+    {
+     "lemma": "боран",
+     "forms": [
+      "бораннан",
+      "боранда",
+      "боран"
+     ],
+     "means": "snowstorm"
+    },
+    {
+     "lemma": "түнеу",
+     "forms": [
+      "түнедік",
+      "түнеп"
+     ],
+     "means": "to spend the night"
+    }
+   ],
+   "phrases": [],
+   "concept": {
+    "pattern": "kk-b1.which-i",
+    "line": "A whole sentence before the noun: біз қонған жер, the place where we stayed; түйе артқан жүк, the load the camel carries. The doer stands plain, біз, or with -ның."
+   },
+   "items": [
+    "koshpendiler-22",
+    "koshpendiler-23",
+    "koshpendiler-24",
+    "koshpendiler-25",
+    "koshpendiler-26",
+    "koshpendiler-27",
+    "koshpendiler-28",
+    "koshpendiler-29",
+    "koshpendiler-30",
+    "koshpendiler-31",
+    "koshpendiler-32",
+    "koshpendiler-33",
+    "koshpendiler-34",
+    "koshpendiler-35",
+    "koshpendiler-36",
+    "koshpendiler-38",
+    "koshpendiler-37",
+    "koshpendiler-39",
+    "koshpendiler-40",
+    "koshpendiler-41",
+    "koshpendiler-42"
+   ]
+  },
+  {
+   "id": "tort-tulik",
+   "title": "Төрт түлік мал",
+   "unit": "koshpendiler",
+   "theme": "nature",
+   "words": [
+    {
+     "lemma": "түлік",
+     "forms": [
+      "түлік",
+      "түлікті"
+     ],
+     "means": "төрт түлік, the four kinds: horses, camels, cattle, and sheep with goats"
+    },
+    {
+     "lemma": "бие",
+     "forms": [
+      "бие"
+     ],
+     "means": "mare"
+    },
+    {
+     "lemma": "айғыр",
+     "forms": [
+      "айғыр",
+      "айғыры"
+     ],
+     "means": "stallion"
+    },
+    {
+     "lemma": "тай",
+     "forms": [
+      "тайға",
+      "тай"
+     ],
+     "means": "a horse of one to two years"
+    },
+    {
+     "lemma": "бота",
+     "forms": [
+      "бота",
+      "ботаның"
+     ],
+     "means": "camel calf; боташым, a pet word for a child"
+    },
+    {
+     "lemma": "бұзау",
+     "forms": [
+      "бұзау",
+      "бұзауды"
+     ],
+     "means": "calf"
+    },
+    {
+     "lemma": "лақ",
+     "forms": [
+      "лақтар",
+      "лақты"
+     ],
+     "means": "kid, young of a goat"
+    },
+    {
+     "lemma": "үйір",
+     "forms": [
+      "үйірін",
+      "үйірде",
+      "үйір"
+     ],
+     "means": "a herd of horses led by a stallion"
+    },
+    {
+     "lemma": "отар",
+     "forms": [
+      "отарда",
+      "отарын"
+     ],
+     "means": "a flock of sheep"
+    },
+    {
+     "lemma": "жүйрік",
+     "forms": [
+      "жүйрік"
+     ],
+     "means": "fast, of a horse; a fast horse"
+    },
+    {
+     "lemma": "ноқта",
+     "forms": [
+      "ноқтасын",
+      "ноқтасыз"
+     ],
+     "means": "halter"
+    }
+   ],
+   "phrases": [],
+   "concept": null,
+   "items": [
+    "koshpendiler-43",
+    "koshpendiler-44",
+    "koshpendiler-45",
+    "koshpendiler-46",
+    "koshpendiler-48",
+    "koshpendiler-47",
+    "koshpendiler-49",
+    "koshpendiler-50",
+    "koshpendiler-51",
+    "koshpendiler-52",
+    "koshpendiler-53",
+    "koshpendiler-54",
+    "koshpendiler-55",
+    "koshpendiler-56",
+    "koshpendiler-57",
+    "koshpendiler-58",
+    "koshpendiler-59",
+    "koshpendiler-60",
+    "koshpendiler-61",
+    "koshpendiler-62",
+    "koshpendiler-63",
+    "koshpendiler-64"
+   ]
+  },
+  {
+   "id": "kiiz-basu",
+   "title": "Киіз басу",
+   "unit": "koshpendiler",
+   "theme": "things",
+   "words": [
+    {
+     "lemma": "қырқу",
+     "forms": [
+      "қырқады",
+      "қырқылды"
+     ],
+     "means": "to shear sheep"
+    },
+    {
+     "lemma": "сырмақ",
+     "forms": [
+      "сырмақ"
+     ],
+     "means": "a thick felt rug sewn from two colours"
+    },
+    {
+     "lemma": "текемет",
+     "forms": [
+      "текеметті",
+      "текеметке"
+     ],
+     "means": "a felt rug with a pattern pressed into it"
+    },
+    {
+     "lemma": "ою",
+     "forms": [
+      "ою",
+      "оюдың",
+      "оюы"
+     ],
+     "means": "traditional ornament; also to cut out"
+    },
+    {
+     "lemma": "өрнек",
+     "forms": [
+      "өрнекті",
+      "өрнегі",
+      "өрнек"
+     ],
+     "means": "pattern"
+    },
+    {
+     "lemma": "домалату",
+     "forms": [
+      "домалатады",
+      "домалат"
+     ],
+     "means": "to roll something"
+    },
+    {
+     "lemma": "сабау",
+     "forms": [
+      "сабайды",
+      "сабау"
+     ],
+     "means": "to beat wool with sticks to loosen it"
+    },
+    {
+     "lemma": "төсеу",
+     "forms": [
+      "төсе",
+      "төседік"
+     ],
+     "means": "to lay out, to spread a rug or a bed"
+    },
+    {
+     "lemma": "қошқар",
+     "forms": [
+      "қошқар"
+     ],
+     "means": "ram; қошқар мүйіз, ram’s horns, is the best-known ornament"
+    },
+    {
+     "lemma": "мүйіз",
+     "forms": [
+      "мүйіз",
+      "мүйізі"
+     ],
+     "means": "horn"
+    }
+   ],
+   "phrases": [],
+   "concept": {
+    "pattern": "kk-a2.have-done",
+    "line": "Two ways a verb grows: -дыр, -т, -ғыз, have it done: тіктіру, to have sewn; -н, -ін, do it to oneself: киіну, to dress oneself, жуыну, to wash oneself."
+   },
+   "items": [
+    "koshpendiler-65",
+    "koshpendiler-66",
+    "koshpendiler-67",
+    "koshpendiler-68",
+    "koshpendiler-69",
+    "koshpendiler-70",
+    "koshpendiler-71",
+    "koshpendiler-72",
+    "koshpendiler-73",
+    "koshpendiler-74",
+    "koshpendiler-75",
+    "koshpendiler-76",
+    "koshpendiler-77",
+    "koshpendiler-78",
+    "koshpendiler-79",
+    "koshpendiler-81",
+    "koshpendiler-80",
+    "koshpendiler-82",
+    "koshpendiler-83"
+   ]
+  },
+  {
+   "id": "qoloner",
+   "title": "Қолөнер",
+   "unit": "koshpendiler",
+   "theme": "work",
+   "words": [
+    {
+     "lemma": "қолөнер",
+     "forms": [
+      "қолөнер",
+      "қолөнерге"
+     ],
+     "means": "handicraft, from қол, hand, and өнер, art"
+    },
+    {
+     "lemma": "ұста",
+     "forms": [
+      "ұста",
+      "ұстасы"
+     ],
+     "means": "smith, craftsman: ағаш ұстасы, carpenter"
+    },
+    {
+     "lemma": "зергер",
+     "forms": [
+      "зергер",
+      "зергердің"
+     ],
+     "means": "jeweller, silversmith"
+    },
+    {
+     "lemma": "күміс",
+     "forms": [
+      "күміс",
+      "күмісті"
+     ],
+     "means": "silver"
+    },
+    {
+     "lemma": "былғары",
+     "forms": [
+      "былғарыдан",
+      "былғары"
+     ],
+     "means": "leather"
+    },
+    {
+     "lemma": "тері",
+     "forms": [
+      "тері",
+      "теріден"
+     ],
+     "means": "skin, hide"
+    },
+    {
+     "lemma": "тоқу",
+     "forms": [
+      "тоқыды",
+      "тоқу"
+     ],
+     "means": "to weave, to knit"
+    },
+    {
+     "lemma": "қамшы",
+     "forms": [
+      "қамшысы",
+      "қамшы"
+     ],
+     "means": "riding whip, a craftsman’s piece"
+    },
+    {
+     "lemma": "білезік",
+     "forms": [
+      "білезігі",
+      "білезігің"
+     ],
+     "means": "bracelet"
+    },
+    {
+     "lemma": "көрме",
+     "forms": [
+      "көрме",
+      "көрмеде"
+     ],
+     "means": "exhibition, from көру"
+    },
+    {
+     "lemma": "мұра",
+     "forms": [
+      "мұра",
+      "мұрасын"
+     ],
+     "means": "heritage, inheritance"
+    }
+   ],
+   "phrases": [],
+   "concept": null,
+   "items": [
+    "koshpendiler-84",
+    "koshpendiler-85",
+    "koshpendiler-86",
+    "koshpendiler-87",
+    "koshpendiler-88",
+    "koshpendiler-89",
+    "koshpendiler-91",
+    "koshpendiler-90",
+    "koshpendiler-92",
+    "koshpendiler-93",
+    "koshpendiler-94",
+    "koshpendiler-95",
+    "koshpendiler-96",
+    "koshpendiler-97",
+    "koshpendiler-98",
+    "koshpendiler-99",
+    "koshpendiler-100",
+    "koshpendiler-101",
+    "koshpendiler-102",
+    "koshpendiler-103"
    ]
   }
  ],
@@ -34593,6 +41320,10 @@
   {
    "id": "salt-dastur",
    "title": "Салт-дәстүр"
+  },
+  {
+   "id": "koshpendiler",
+   "title": "Көшпенділер"
   }
  ],
  "stories": [
@@ -36491,6 +43222,386 @@
      "answer": 0
     }
    ]
+  },
+  {
+   "id": "ui-qurdyq",
+   "title": "Біз үй құрдық",
+   "lines": [
+    {
+     "who": "Ата",
+     "text": "Қане, балалар, бүгін киіз үй құрамыз. Том, керегені ұста!",
+     "means": "Well, children, today we’re putting up a yurt. Tom, hold the lattice!",
+     "words": [
+      [
+       "Қане,",
+       "қане"
+      ],
+      [
+       "балалар,",
+       "бала"
+      ],
+      [
+       "бүгін",
+       "бүгін"
+      ],
+      [
+       "киіз",
+       "киіз"
+      ],
+      [
+       "үй",
+       "үй"
+      ],
+      [
+       "құрамыз.",
+       "құру"
+      ],
+      [
+       "Том,"
+      ],
+      [
+       "керегені",
+       "кереге"
+      ],
+      [
+       "ұста!",
+       "ұста"
+      ]
+     ]
+    },
+    {
+     "who": "Том",
+     "text": "Ұстап тұрмын! Ал енді не істеймін?",
+     "means": "I’m holding it! And what do I do now?",
+     "words": [
+      [
+       "Ұстап",
+       "ұстау"
+      ],
+      [
+       "тұрмын!",
+       "тұру"
+      ],
+      [
+       "Ал",
+       "ал"
+      ],
+      [
+       "енді",
+       "енді"
+      ],
+      [
+       "не",
+       "не"
+      ],
+      [
+       "істеймін?",
+       "істеу"
+      ]
+     ]
+    },
+    {
+     "who": "Ата",
+     "text": "Ештеңе. Тек ұста.",
+     "means": "Nothing. Just hold it.",
+     "words": [
+      [
+       "Ештеңе.",
+       "ештеңе"
+      ],
+      [
+       "Тек",
+       "тек"
+      ],
+      [
+       "ұста.",
+       "ұста"
+      ]
+     ]
+    },
+    {
+     "who": "Әсел",
+     "text": "Уықтар дайын. Шаңырақты кім көтереді?",
+     "means": "The poles are ready. Who’s lifting the shangyraq?",
+     "words": [
+      [
+       "Уықтар",
+       "уық"
+      ],
+      [
+       "дайын.",
+       "дайын"
+      ],
+      [
+       "Шаңырақты",
+       "шаңырақ"
+      ],
+      [
+       "кім",
+       "кім"
+      ],
+      [
+       "көтереді?",
+       "көтеру"
+      ]
+     ]
+    },
+    {
+     "who": "Асан",
+     "text": "Мен! Ой, ауыр екен!",
+     "means": "Me! Oh, it’s heavy!",
+     "words": [
+      [
+       "Мен!",
+       "мен"
+      ],
+      [
+       "Ой,"
+      ],
+      [
+       "ауыр",
+       "ауыр"
+      ],
+      [
+       "екен!",
+       "екен"
+      ]
+     ]
+    },
+    {
+     "who": "Ата",
+     "text": "Жақсы. Енді киізді жабамыз, баумен байлаймыз.",
+     "means": "Good. Now we cover it with felt and tie it with straps.",
+     "words": [
+      [
+       "Жақсы.",
+       "жақсы"
+      ],
+      [
+       "Енді",
+       "енді"
+      ],
+      [
+       "киізді",
+       "киіз"
+      ],
+      [
+       "жабамыз,",
+       "жабу"
+      ],
+      [
+       "баумен",
+       "бау"
+      ],
+      [
+       "байлаймыз.",
+       "байлау"
+      ]
+     ]
+    },
+    {
+     "who": "Әсел",
+     "text": "Болды! Бір сағатта үй дайын!",
+     "means": "Done! A home in one hour!",
+     "words": [
+      [
+       "Болды!",
+       "болу"
+      ],
+      [
+       "Бір",
+       "бір"
+      ],
+      [
+       "сағатта",
+       "сағат"
+      ],
+      [
+       "үй",
+       "үй"
+      ],
+      [
+       "дайын!",
+       "дайын"
+      ]
+     ]
+    },
+    {
+     "who": "Ата",
+     "text": "Апаң шай қайнатты. Бәрің кіріңдер!",
+     "means": "Your apa has boiled tea. Come in, all of you!",
+     "words": [
+      [
+       "Апаң",
+       "апа"
+      ],
+      [
+       "шай",
+       "шай"
+      ],
+      [
+       "қайнатты.",
+       "қайнату"
+      ],
+      [
+       "Бәрің",
+       "бәрі"
+      ],
+      [
+       "кіріңдер!",
+       "кір"
+      ]
+     ]
+    },
+    {
+     "who": "Асан",
+     "text": "Ата… Том қайда?",
+     "means": "Grandfather… Where’s Tom?",
+     "words": [
+      [
+       "Ата…",
+       "ата"
+      ],
+      [
+       "Том"
+      ],
+      [
+       "қайда?",
+       "қайда"
+      ]
+     ]
+    },
+    {
+     "who": "Том",
+     "text": "Мен мұндамын! Керегені әлі ұстап тұрмын! Жіберсем бола ма?",
+     "means": "I’m here! I’m still holding the lattice! May I let go?",
+     "words": [
+      [
+       "Мен",
+       "мен"
+      ],
+      [
+       "мұндамын!",
+       "бұл"
+      ],
+      [
+       "Керегені",
+       "кереге"
+      ],
+      [
+       "әлі",
+       "әлі"
+      ],
+      [
+       "ұстап",
+       "ұстау"
+      ],
+      [
+       "тұрмын!",
+       "тұру"
+      ],
+      [
+       "Жіберсем",
+       "жіберу"
+      ],
+      [
+       "бола",
+       "болу"
+      ],
+      [
+       "ма?",
+       "ма"
+      ]
+     ]
+    },
+    {
+     "who": "Ата",
+     "text": "Ой, балам, сені ұмытып кетіппіз! Сен — біздің ең берік керегеміз!",
+     "means": "Oh, my child, we forgot you! You’re our firmest wall!",
+     "words": [
+      [
+       "Ой,"
+      ],
+      [
+       "балам,",
+       "бала"
+      ],
+      [
+       "сені",
+       "сен"
+      ],
+      [
+       "ұмытып",
+       "ұмыту"
+      ],
+      [
+       "кетіппіз!",
+       "кету"
+      ],
+      [
+       "Сен—",
+       "сен"
+      ],
+      [
+       "біздің",
+       "біз"
+      ],
+      [
+       "ең",
+       "ең"
+      ],
+      [
+       "берік",
+       "берік"
+      ],
+      [
+       "керегеміз!",
+       "кереге"
+      ]
+     ]
+    }
+   ],
+   "glossed": {
+    "қане": "well, come on"
+   },
+   "questions": [
+    {
+     "q": "What is Tom’s job?",
+     "options": [
+      "to hold the lattice wall",
+      "to lift the shangyraq",
+      "to boil the tea"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How long does it take to put up the yurt?",
+     "options": [
+      "a day",
+      "three hours",
+      "an hour"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where is Tom when the tea is ready?",
+     "options": [
+      "on the roof",
+      "still holding the wall",
+      "by the river"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the grandfather call him?",
+     "options": [
+      "the firmest wall",
+      "the best guest",
+      "the tallest pole"
+     ],
+     "answer": 0
+    }
+   ]
   }
  ],
  "tasks": [
@@ -37280,6 +44391,192 @@
      [
       "тілейміз.",
       "тілеу"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "koshpendi-omir",
+   "kind": "speaking",
+   "prompt": "Describe the life of the nomads to a friend. Say where they lived, say when and why they moved, name some of their animals or crafts, and say what is different today.",
+   "parts": [
+    {
+     "says": "say where they lived",
+     "accept": [
+      "киіз үй",
+      "киіз үйде",
+      "далада",
+      "жайлауда",
+      "қыстауда",
+      "жайлау",
+      "қыстау"
+     ]
+    },
+    {
+     "says": "say when and why they moved",
+     "accept": [
+      "көктемде",
+      "жазда",
+      "күзде",
+      "қыста",
+      "көшкен",
+      "көшті",
+      "көшетін",
+      "жайылым",
+      "себебі",
+      "өйткені"
+     ]
+    },
+    {
+     "says": "name animals or crafts",
+     "accept": [
+      "жылқы",
+      "түйе",
+      "қой",
+      "мал",
+      "мал баққан",
+      "ешкі",
+      "сиыр",
+      "киіз",
+      "сырмақ",
+      "қолөнер"
+     ]
+    },
+    {
+     "says": "say what is different today",
+     "accept": [
+      "қазір",
+      "бүгін",
+      "қазіргі"
+     ]
+    }
+   ],
+   "model": {
+    "text": "Көшпенділер киіз үйде тұрған. Олар жазда жайлауға, қыста қыстауға көшетін, өйткені малға жайылым керек болды. Олар жылқы, түйе, қой баққан. Қазір көп адам қалада тұрады, бірақ киіз үй әлі ұмытылған жоқ.",
+    "words": [
+     [
+      "Көшпенділер",
+      "көшпенді"
+     ],
+     [
+      "киіз",
+      "киіз"
+     ],
+     [
+      "үйде",
+      "үй"
+     ],
+     [
+      "тұрған.",
+      "тұру"
+     ],
+     [
+      "Олар",
+      "олар"
+     ],
+     [
+      "жазда",
+      "жаз"
+     ],
+     [
+      "жайлауға,",
+      "жайлау"
+     ],
+     [
+      "қыста",
+      "қыс"
+     ],
+     [
+      "қыстауға",
+      "қыстау"
+     ],
+     [
+      "көшетін,",
+      "көшу"
+     ],
+     [
+      "өйткені",
+      "өйткені"
+     ],
+     [
+      "малға",
+      "мал"
+     ],
+     [
+      "жайылым",
+      "жайылым"
+     ],
+     [
+      "керек",
+      "керек"
+     ],
+     [
+      "болды.",
+      "болу"
+     ],
+     [
+      "Олар",
+      "олар"
+     ],
+     [
+      "жылқы,",
+      "жылқы"
+     ],
+     [
+      "түйе,",
+      "түйе"
+     ],
+     [
+      "қой",
+      "қой"
+     ],
+     [
+      "баққан.",
+      "бағу"
+     ],
+     [
+      "Қазір",
+      "қазір"
+     ],
+     [
+      "көп",
+      "көп"
+     ],
+     [
+      "адам",
+      "адам"
+     ],
+     [
+      "қалада",
+      "қала"
+     ],
+     [
+      "тұрады,",
+      "тұру"
+     ],
+     [
+      "бірақ",
+      "бірақ"
+     ],
+     [
+      "киіз",
+      "киіз"
+     ],
+     [
+      "үй",
+      "үй"
+     ],
+     [
+      "әлі",
+      "әлі"
+     ],
+     [
+      "ұмытылған",
+      "ұмыту"
+     ],
+     [
+      "жоқ.",
+      "жоқ"
      ]
     ]
    }

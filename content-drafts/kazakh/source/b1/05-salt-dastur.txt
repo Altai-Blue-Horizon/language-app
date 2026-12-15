@@ -15,6 +15,7 @@ s Бүгін жиенімнің тұсаукесері. | Today is my sister’s
 s Тұсаукесерге көршілер де шақырылды. | The neighbours were invited to the tusaukeser too.
 s Баланың аяғын ала жіппен байлайды. | They tie the child’s feet with a striped cord.
 s Тұсауды жылдам әрі батыл әйел кеседі. | The cord is cut by a quick and brave woman.
+s Атқа да тұсау салады. | Horses are hobbled too.
 s Жіпті кім кеседі? | Who cuts the cord?
 s Бұл жіп тым жұқа. | This thread is too thin.
 s Бала алғашқы қадамын жасады. | The child took its first steps.

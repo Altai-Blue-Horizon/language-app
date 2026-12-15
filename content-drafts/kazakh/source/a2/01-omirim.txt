@@ -13,7 +13,7 @@ w маңызды | important | important
 s Мен Таразда туғанмын.{туу} | I was born in Taraz. | w=Мен Таразда туғансың.; Мен Таразда туғанмін.
 s Сіз қайда туғансыз?{туу} | Where were you born? (polite) | w=Сіз қайда туғансың?; Сіз қайда туғанмын?
 s Бұл — менің туған{туған} жерім. | This is the place where I was born. | w=Бұл — менің туған жерің.; Бұл — менің туған жер.
-s Туған{туған} жер әрқашан жақын. | The place where you were born is always close.
+s Туған{туған} жер әрқашан жүрекке жақын. | Your native land is always close to your heart.
 s Мен ауылда өскенмін.{өсу} | I grew up in a village. | w=Мен ауылда өскенсің.; Мен ауылда өсгенмін.
 s Балалық шағымда көп ойнадым. | In my childhood I played a lot. | w=Балалық шағымда көп ойнадым мен бе.; Балалық шақымда көп ойнадым.
 s Бұл — балалық емес пе? | Isn’t this childish?
@@ -28,7 +28,7 @@ s Атам — зейнеткер. | My grandfather is retired.
 s Зейнеткерлер таңертең серуендейді. | The pensioners go for a walk in the morning.
 s Отбасы — ең маңызды. | Family is the most important thing.
 s Бұл — маңызды сұрақ. | This is an important question.
-s Бұл жерде көп адам тұрады. | A lot of people live in this place.
+s Бұл жерде көп адам тұрады. | A lot of people live in this place. | l=this/at place/many/person/live
 == oqu-zhyldary | Оқу жылдары | school | -
 c kk-a2.and-then | First did this, then that: the first verb takes -ып, -іп, after a vowel -п, and no person. Мектепті бітіріп, қалаға көштім, I finished school and moved to the city.
 w осы | this | this one here, this very: осы қала, this city
@@ -42,8 +42,8 @@ w курс | course, year of study | course; a year at university: бірінш�
 w тарих | history | history
 w жатақхана | student hostel | student hostel, from жату, to lie, and хана, a house for something
 s Мектепті бітіріп, Алматыға көштім. | I finished school and moved to Almaty. | w=Мектепті бітірдім, Алматыға көшіп.; Мектепті бітірып, Алматыға көштім.
-s Университетке түсіп, тарих оқыдым. | I got into university and studied history. | w=Университетке түсып, тарих оқыдым.; Университетте түсіп, тарих оқыдым.
-s Асан осы университетте оқиды. | Asan studies at this university.
+s Университетке түсіп, тарих оқыдым. | I got into university and studied history. | w=Университетке түсып, тарих оқыдым.; Университетте түсіп, тарих оқыдым. | l=to university/entering/history/I studied
+s Асан осы университетте оқиды. | Asan studies at this university. | l=Asan/this/at university/studies
 s Осы аялдамада түсеміз. | We’re getting off at this stop. | w=Осы аялдамада түсемін біз.; Осы аялдамаға түсеміз бе.
 s Ол бірінші курста. | She’s in her first year.
 s Мен бұл курсты бітірдім. | I finished this course. | w=Мен бұл курсты бітірдің.; Мен бұл курсды бітірдім.
@@ -58,7 +58,7 @@ s Жатақхана университетке жақын. | The hostel is clos
 s Маған тарих пен тілдер ұнайды. | I like history and languages.
 s Әсел мен Асан осы университетте. | Asel and Asan are at this university.
 s Дәптерді ашып, мағынасын жаздым. | I opened the notebook and wrote the meaning.
-p bir-birin | бір-бірін | one another | each other, literally one its-one: Олар бір-бірін жақсы біледі.
+p bir-birin | бір-бірін | one another | each other, literally one its-one: Олар бір-бірін жақсы таниды.
 == zhyldar | Жылдар | time | -
 c kk-a1.numbers | A year is an order number with жылы: екі мың бесінші жылы, in 2005. Only the last number takes -ыншы, -інші.
 w ғасыр | century | century: жиырма бірінші ғасыр, the 21st century
@@ -104,7 +104,7 @@ s Әкем он жыл зауытта жұмыс істеген. | My father wor
 s Зауыт қаланың шетінде. | The factory is on the edge of the city.
 s Мен аудармашы болғанмын. | I’ve worked as a translator. | w=Мен аудармашы болғансың.; Мен аудармашы болғанмін.
 s Аудармашы екі тілді жақсы біледі. | A translator knows two languages well.
-s Бұл хатты қазақшаға аударыңыз.{аудару} | Translate this letter into Kazakh. (polite)
+s Бұл хатты қазақшаға аударыңыз.{аудару} | Translate this letter into Kazakh. (polite) | l=this/letter/into Kazakh/translate
 s Мен өлең аударған емеспін. | I’ve never translated a poem. | w=Мен өлең аударған емессің.; Мен өлең аударған емесмін.
 s Ол басқа жұмысқа ауысты. | He moved to another job. | w=Ол басқа жұмысқа ауыстым.; Ол басқа жұмыста ауысты.
 s Мен екінші курсқа ауыстым. | I moved up to the second year.
@@ -113,14 +113,14 @@ s Табыс оңай келмейді. | Success doesn’t come easily.
 s Бұл компанияда жүз адам жұмыс істейді. | A hundred people work at this company.
 s Компанияның кеңсесі орталықта. | The company’s office is in the centre.
 s Еңбек ету маңызды. | Working hard is important.
-s Сіз әлі осы зауытта ма? | Are you still at this factory? (polite)
+s Сіз әлі осы зауыттасыз ба? | Are you still at this factory? (polite)
 s Мен Астанада болған емеспін. | I’ve never been to Astana.
 s Ол әлі жұмыс тапқан жоқ. | He hasn’t found a job yet.
 w әлі | still, yet | still; with not, yet: әлі келген жоқ, hasn’t come yet
 w ету | to do | to do, to make, with a noun: еңбек ету, to work hard
 w өлең | poem; song | poem, verse; also a song
 s Маған оның{ол} өлеңдері ұнайды. | I like his poems.
-w шет | edge; abroad | edge: қаланың шетінде, on the edge of the city; шет ел, abroad
+w шет | edge | edge: қаланың шетінде, on the edge of the city; шетел, abroad, comes from it
 s Біз көшенің шетінде күттік. | We waited at the side of the street.
 == zhana-mekenge | Жаңа мекенге | home | -
 c kk-a2.place-adjective | -дағы, -дегі, -тағы, -тегі turn a place into a describing word: қаладағы үй, the house in the city; бөлмедегі шкаф, the wardrobe in the room.
@@ -140,18 +140,18 @@ s Кітапты осы жерге қой.{қою} | Put the book here.
 s Жүк көп, көмектесші! | There’s a lot of luggage, help please!
 s Жүкті бесінші қабатқа шығардық. | We took the load up to the fifth floor. | w=Жүкті бесінші қабатқа шығардым біз.; Жүкты бесінші қабатқа шығардық.
 s Үй өзеннің жанында орналасқан. | The house is located by the river. | w=Үй өзеннің жанында орналасқанмын.; Үй өзеннің жанында орналасген.
-s Мен жаңа бөлмеде орналастым. | I settled into the new room.
+s Мен жаңа бөлмеде орналастым. | I settled into the new room. | l=I/new/at room/I settled
 s Бізде шағын, бірақ жарық пәтер бар. | We have a small but bright flat.
 s Жаңа мекенің ұнай ма? | Do you like your new home?
-s Қызды мектепке кім шығарады? | Who takes the girl out to school?
+s Қоқысты кім шығарады? | Who takes out the rubbish?
 s Пәтер арзан әрі ыңғайлы. | The flat is cheap and comfortable.
 s Шағын бөлмеде тек бір төсек бар. | In the small room there’s only one bed.
 s Ол пәтерін жиі ауыстырады. | He often changes flats. | w=Ол пәтерін жиі ауыстырамын.; Ол пәтерін жиі ауыстыреді.
 s Осы ақшаны ауыстыра аламын ба? | Can I change this money?
-s Алғашқы жылы қиындық көп болды. | In the first year there were many difficulties.
+s Алғашқы жылы{жыл} қиындық көп болды. | In the first year there were many difficulties.
 s Қиындықтан кейін табыс келеді. | After difficulty comes success.
-s Қаладағы өмір тез. | Life in the city is fast. | w=Қаладағы өмірмін тез.; Қаладегі өмір тез.
-s Бөлмедегі шкаф ескі. | The wardrobe in the room is old. | w=Бөлмедағы шкаф ескі.; Бөлмедегі шкафты ескі.
+s Қаладағы өмір қызықты. | Life in the city is interesting. | w=Қаладағы өмірмін қызықты.; Қаладегі өмір қызықты. | l=in-the-city/life/interesting
+s Бөлмедегі шкаф ескі. | The wardrobe in the room is old. | w=Бөлмедағы шкаф ескі.; Бөлмедегі шкафты ескі. | l=in-the-room/wardrobe/old
 w шығару | to take out | to take out, to take up; to publish
 w жарық | light, bright | light; bright
 s Бөлме жарық әрі кең. | The room is bright and spacious.
@@ -159,7 +159,7 @@ w әрі | and also | and at the same time: арзан әрі дәмді, cheap 
 story apanyn-omiri | Апаның өмірі
 l Анна | Апа, сіз қайда туғансыз?{туу} | Apa, where were you born?
 l Апа | Мен шағын ауылда туғанмын.{туу} Біздің үйде жеті бала болды! | I was born in a small village. There were seven children in our house!
-l Анна | Жеті! Кім ең үлкен болды? | Seven! Who was the eldest?
+l Анна | Жеті! Ең үлкені кім болды? | Seven! Who was the eldest?
 l Апа | Мен. Кішкентай інілерім бәрін жоғалтты: кітапты, қаламды, қалпақты… | Me. My little brothers lost everything: books, pens, hats…
 l Апа | Мектепті бітіріп, Алматыға келдім. Университетке түстім. | I finished school and came to Almaty. I got into university.
 l Анна | Қайда тұрдыңыз? | Where did you live?
@@ -173,9 +173,9 @@ q How many children were there at home? | seven; four; three
 q What did the student lose? | her notebook; her lamp; her hat
 q Who was the student? | Asan’s grandfather; Apa’s brother; her teacher
 task omirim-aityp | Tell a new friend about your life so far. Say where you were born, where you grew up or studied, and what work you have done or what you do now.
-a say where you were born | туғанмын; тудым
-a say where you grew up or studied | өскенмін; өстім; оқыдым; оқығанмын; бітірдім; бітіріп; оқимын; түстім
-a say what work you have done or do | жұмыс істедім; жұмыс істегенмін; жұмыс істеймін; жұмыс таптым; болғанмын; студентпін; зейнеткермін; оқушымын
+a say where you were born | туған жерім; туғанмын; тудым; туылдым; туылғанмын
+a say where you grew up or studied | балалық шағым; өскенмін; өстім; оқыдым; оқығанмын; бітірдім; бітіргенмін; бітіріп; оқимын; оқып; түстім
+a say what work you have done or do | істедім; істегенмін; істеймін; істеп; таптым; болдым; болғанмын; студентпін; зейнеткермін; оқушымын; аудармашымын; мұғаліммін; дәрігермін; мейірбикемін; инженермін; сатушымын; жүргізушімін; аспазбын; әншімін; суретшімін
 m Мен Лондонда туғанмын.{туу} Шағын қалада өскенмін.{өсу} Университетті бітіріп, аудармашы болдым. Қазір мектепте жұмыс істеймін.
 f Мен Таразда туған. | Мен Таразда туғанмын. | In the life story the person ending stays: -мын, -сың, -быз.
 f Мектепті бітірдім, көшіп. | Мектепті бітіріп, көштім. | The first action takes -ып, the last one the full ending.

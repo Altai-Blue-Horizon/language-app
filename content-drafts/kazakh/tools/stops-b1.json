@@ -28,5 +28,11 @@
 "tasks": [
 "salt-tusindir"
 ]
+},
+"koshpendiler": {
+"story": "ui-qurdyq",
+"tasks": [
+"koshpendi-omir"
+]
 }
 }

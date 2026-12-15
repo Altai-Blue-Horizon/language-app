@@ -16,7 +16,7 @@ s Бауырсақ пісіру үшін ұн керек. | To make bauyrsaq you
 s Нан сатып алу үшін дүкенге бардым. | I went to the shop to buy bread.
 s Қазақша үйрену үшін Алматыға келдім. | I came to Almaty to learn Kazakh. | w=Қазақша үйрену үшін Алматыда келдім.; Қазақша үйрену үшін Алматыға келдің.
 s Шайға сүт қос. | Add milk to the tea.
-s Шамды қосыңыз. | Switch on the light. (polite)
+s Шамды қосыңыз. | Switch on the light. (polite) | l=lamp/switch on
 s Үйде екі кило ұн бар. | There are two kilos of flour at home.
 s Палауға сәбіз бен пияз керек. | Pilaf needs carrots and onions.
 s Пияздан мен жиі жылаймын. | Onions often make me cry.
@@ -46,7 +46,7 @@ w кесу | to cut | to cut
 w сосын | then | then, after that; short for содан соң
 s Алдымен қол жуамыз. | First of all we wash our hands.
 s Алдымен етті тура.{турау} | First chop the meat. | w=Алдымен етты тура.; Алдымен еттің тура.
-s Пиязды турап, майға салыңыз. | Chop the onion and put it in the oil. (polite) | w=Пиязды туріп, майға салыңыз.; Пиязды турап, майда салыңыз.
+s Пиязды турап, майға салыңыз. | Chop the onion and put it in the oil. (polite) | w=Пиязды туріп, майға салыңыз.; Пиязды турап, майда салыңыз. | l=onion/chopping/to oil/put
 s Етті пиязбен қуырамыз. | We fry the meat with the onion.
 s Картоп қуырып берейін бе? | Shall I fry you some potatoes?
 s Сүтті қайнату керек. | The milk has to be boiled.
@@ -75,26 +75,26 @@ w сүлгі | towel | towel
 w ұстау | to hold | to hold, to keep hold of
 w қайнау | to boil | to boil: су қайнады, the water has boiled
 w абайлау | to be careful | to be careful: абайла! careful!
-s Мына сорпаны жеп көр. | Try this soup. | w=Мына сорпаны жеп көріп.; Мына сорпаға жеп көр.
+s Мына сорпаны ішіп көр. | Try this soup. | w=Мына сорпаны ішіп көріп.; Мына сорпаға ішіп көр.
 s Қақпақты ашып берші. | Open the lid for me, please.
 s Шәйнектің қақпағы қайда? | Where’s the lid of the teapot?
-s Табаға май салыңыз. | Put some oil in the pan. (polite)
-s Таба тым ыстық, ұстама! | The pan is too hot, don’t hold it!
+s Табаға май салыңыз. | Put some oil in the pan. (polite) | l=to frying pan/oil/put
+s Таба тым ыстық, ұстама! | The pan is too hot, don’t touch it!
 s Нан пеште пісіп жатыр. | The bread is baking in the oven.
-s Пешті қосып берші. | Switch on the oven for me, please.
+s Пешті қосып берші. | Switch on the oven for me, please. | l=oven/switching on/give
 s Сүт тоңазытқышта тұр. | The milk is in the fridge.
 s Тоңазытқышта қаймақ қалды ма? | Is there any cream left in the fridge?
 s Шәйнек қайнады! | The kettle’s boiling!
-s Су қайнаса, күріш салыңыз. | When the water boils, put in the rice. (polite)
+s Су қайнаса, күріш салыңыз. | When the water boils, put in the rice. (polite) | l=water/if it boils/rice/put
 s Таза сүлгі бар ма? | Is there a clean towel?
 s Сүлгіні терезенің жанына қой.{қою} | Put the towel by the window.
 s Кесені екі қолмен ұстаңыз. | Hold the bowl with both hands. (polite)
 s Абайлаңыз, шай ыстық! | Careful, the tea is hot! (polite)
-s Қоқысты терезеден тастама! | Don’t throw rubbish out of the window!
-s Абайла, тәрелкені тастама! | Careful, don’t drop the plate!
+s Қоқысты терезеден тастама! | Don’t throw rubbish out of the window! | l=rubbish/from window/don’t throw
+s Нанды тастама! | Don’t throw bread away! | l=bread/don’t throw
 w пісу | to cook, to ripen | to be cooked, to be ready; of fruit, to ripen. Пісіру is to cook something
-w тастау | to drop, to throw | to throw, to drop; to give something up
-s Алма пісті, жеп көріңіз! | The apples are ripe, try one! (polite)
+w тастау | to throw, to give up | to throw, to throw away; to give something up
+s Алма пісті, жеп көріңіз! | The apples are ripe, try one! (polite) | l=apple/ripened/eating/see
 == qonaq-kutu | Қонақ күту | food | -
 c kk-a2.is-done | Was made: -ыл-, -ін- before the ending: жасалған, made; пісірілген, cooked. You’ll see it on menus; you don’t have to say it yet.
 w қонақжай | hospitable | hospitable, from қонақ, guest, and жай, place
@@ -109,7 +109,7 @@ w әдет | habit, custom | habit, custom: әдетте, usually
 s Қазақтар — қонақжай халық. | The Kazakhs are a hospitable people.
 s Бұл үй өте қонақжай екен! | What a hospitable home this is!
 s Қонаққа құрмет көрсетеміз. | We show respect to the guest. | w=Қонақты құрмет көрсетеміз.; Қонаққа құрмет көрсетеді біз.
-s Төр — құрметті қонақтың орны. | The place of honour is the seat of the respected guest.
+s Төр — құрметті қонақтың орны. | The place of honour is the seat of the respected guest. | l=place of honour/respected/of guest/its place
 s Бұл — үлкен құрмет. | It’s a great honour.
 s Маған рецептіңізді көрсетіңізші. | Show me your recipe, please. (polite)
 s Құрт сүттен жасалады. | Qurt is made from milk.
@@ -148,7 +148,7 @@ s Әумин! Ас болсын! | Amen! Enjoy your meal!
 s Қазақтарда ырым көп. | The Kazakhs have many folk beliefs.
 s Бұл — ескі ырым. | This is an old belief.
 s Табалдырықты баспа! | Don’t step on the threshold!
-s Табалдырықта тұрмаңыз, кіріңіз. | Don’t stand on the threshold, come in. (polite)
+s Табалдырықта тұрмаңыз, кіріңіз. | Don’t stand on the threshold, come in. (polite) | l=at threshold/don’t stand/enter
 s Нанды төңкеруге болмайды. | You mustn’t turn bread upside down.
 s Кесесін төңкерсе, ол тойған.{тою} | If he turns his bowl over, he’s had enough.
 s Мына батырманы бас.{басу} | Press this button.
@@ -166,7 +166,7 @@ l Әсел | Жақсы! Мен көмектесейін бе? | Great! Shall I 
 l Том | Жоқ, өзім. Алдымен етті қуырамын, сосын пияз бен сәбіз қосамын. | No, I’ll do it myself. First I fry the meat, then I add onion and carrots.
 l Әсел | Қақпақты жабуды ұмытпа! | Don’t forget to put the lid on!
 l Том | Дайын! Дәмін көріңіздер! | It’s ready! Have a taste!
-l Апа | Қызықты дәм. Том, сен бұған не қостың? | Mm… An interesting taste. Tom, what did you put in it?
+l Апа | Қызықты дәм. Том, сен бұған не қостың? | An interesting taste. Tom, what did you put in it?
 l Том | Бір қасық тұз… ақ қорапта тұрған. | A spoon of salt… it was in the white box.
 l Апа | Балам, ақ қорапта қант бар! | My child, there’s sugar in the white box!
 l Әсел | Тәтті палау! Біз мұны ешқашан жеген емеспіз. | Sweet pilaf! We’ve never eaten that before.
@@ -176,11 +176,11 @@ q Who gave Tom the recipe? | Apa; Asel; a shop
 q What did Tom put in by mistake? | sugar; flour; pepper
 q Where was it? | in the white box; in the fridge; in the teapot
 q What does Apa ask for? | tea without sugar; more pilaf; salt
-task asui-rezept | A friend wants to cook a dish you know. Say what it’s called or what is needed, give two or three steps, and invite him or her to taste it.
+task asui-rezept | A friend wants to cook a dish you know. Say what is needed for it, give two or three steps, and invite him or her to taste it.
 a say what is needed | керек; жеткілікті
-a give the steps | алдымен; сосын; содан кейін; қуырыңыз; қайнатыңыз; араластырыңыз; қосыңыз; салыңыз
-a invite to taste | дәмін; жеп көр; жеп көріңіз; ас болсын
-m Палау пісіру үшін ет, күріш, сәбіз керек. Алдымен етті пиязбен қуырыңыз. Сосын күріш пен су қосыңыз. Дәмін көріңіз, ас болсын!
+a give the steps | содан кейін; алдымен; сосын; қуыр; қайнат; араластыр; қос; сал; құй; тура; кес; қуырыңыз; қайнатыңыз; араластырыңыз; қосыңыз; салыңыз; құйыңыз; тураңыз; кесіңіз; қуырамыз; қайнатамыз; қосамыз; саламыз; турап; кесіп; қуырып
+a invite to taste | дәмін; жеп көр; жеп көрші; жеп көріңіз; жеп көріңізші; ас болсын
+m Палау пісіру үшін ет, күріш, сәбіз керек. Алдымен етті пиязбен қуыр. Сосын күріш пен су қос. Дәмін көр, ас болсын!
 f Нан алу үшінге бардым. | Нан алу үшін бардым. | Үшін takes no ending; the verb before it stays in -у.
 f Етті турап, қазанға салып. | Етті турап, қазанға саламыз. | Only the last verb closes the sentence, with its full ending.
 u қаймақ | өрөм | In Mongolia clotted cream from boiled milk is өрөм in Mongolian; Kazakhs in Bayan-Ulgii know the word. | to check

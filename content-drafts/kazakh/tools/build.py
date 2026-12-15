@@ -27,7 +27,7 @@ def an(tok):
     r = an_(low)
     if not r and b[:1].isupper(): r = an_(b)
     return r
-IRREGULAR = {"қорық": "қорқу"}
+IRREGULAR = {"қорық": "қорқу", "қырқ": "қырқу"}
 def infinitive(st):
     if st in IRREGULAR: return IRREGULAR[st]
     last = st[-1]
@@ -37,7 +37,7 @@ def infinitive(st):
     if last in "қкп": return st[:-1] + {"қ": "ғ", "к": "г", "п": "б"}[last] + "у"  # шық- шығу, тап- табу
     return st + "у"
 VERB = re.compile(r"<(v|vaux|vbser)>")
-UNKNOWN = {"тұсаукесер": "дәптер", "тұсау": "тау", "жеңге": "кесе", "шілдехана": "бала", "қонақасы": "қозы", "қонақкәде": "кесе", "үлкендік": "көлік", "сүйінші": "әнші", "слайд": "сайт", "қымбатшылық": "артықшылық", "фонарь": "өзен", "бейнеқоңырау": "қоңырау", "қолданба": "бала", "тойхана": "бала", "шамадан": "қазан", "құрылысшы": "балықшы", "жақпа": "бала", "таблетка": "бала", "кептеліс": "жеміс", "каталог": "аналог"}
+UNKNOWN = {"қолшам": "шам", "текемет": "билет", "күздеу": "көктеу", "тұсаукесер": "дәптер", "тұсау": "тау", "жеңге": "кесе", "шілдехана": "бала", "қонақасы": "қозы", "қонақкәде": "кесе", "үлкендік": "көлік", "сүйінші": "әнші", "слайд": "сайт", "қымбатшылық": "артықшылық", "фонарь": "өзен", "бейнеқоңырау": "қоңырау", "қолданба": "бала", "тойхана": "бала", "шамадан": "қазан", "құрылысшы": "балықшы", "жақпа": "бала", "таблетка": "бала", "кептеліс": "жеміс", "каталог": "аналог"}
 UNKNOWN_VERBS = {"сендес": "кездес", "сіздес": "кездес", "сақтан": "қуан", "күтін": "киін"}
 def readings(tok):
     """[(headword, tags)] for a word as written."""
@@ -51,6 +51,7 @@ def readings(tok):
         lemma = first.split("<")[0]; tags = re.findall(r"<([^>]+)>", a)
         if lemma == "е" and "cop" in tags: lemma = "емес" if "neg" in tags else "еді" if "ifi" in tags else "екен" if "ger_past" in tags or "evid" in tags else lemma
         elif VERB.search(first): lemma = infinitive(lemma)
+        if lemma == "тіктіру": lemma, tags = "тігу", tags + ["caus"]
         out.append((lemma.lower(), tags))
     return out
 
@@ -217,8 +218,8 @@ def concepts_of(words, used):
         if "ifi" in g: add("past")
         if any(x.startswith("px") for x in g) and "ord" not in g: add("possessive")
         for t, n in (("loc", "locative"), ("dat", "dative"), ("abl", "ablative"), ("acc", "accusative"), ("gen", "genitive"), ("ins", "instrumental"), ("pl", "plural")):
-            if t in g and not (t == "pl" and l == "жату") and not (t == "pl" and g & {"aor", "ifi", "imp", "opt", "prs", "prn", "ord"}): add(n)
-        if "imp" in g or ("opt" in g and "p1" not in g): add(P("imperative"))
+            if t in g and not (t == "pl" and (l == "жату" or LEVEL != "a1" and not re.search(r"[лдт][ае]р", low[i]))) and not (LEVEL != "a1" and low[i] == "неге") and not (t == "pl" and g & {"aor", "ifi", "imp", "opt", "prs", "prn", "ord"}): add(n)
+        if ("imp" in g and not (LEVEL != "a1" and low[i] in ("отыр", "тұр", "жатыр", "жүр") and not w.endswith("!"))) or ("opt" in g and "p1" not in g and not (LEVEL != "a1" and "p3" in g)): add(P("imperative"))
         if l in ("кім", "не", "қайда", "қайдан", "қашан", "қанша", "неше", "қандай", "қай", "неге", "қалай"): add("question")
         if l in ("үшін", "дейін", "кейін", "туралы", "соң", "сияқты"): add(P("postpositions"))
         if l in ("үст", "аст", "жан", "іш", "алд", "арт", "ара"): add(P("place-words"))

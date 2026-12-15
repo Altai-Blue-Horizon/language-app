@@ -7,16 +7,16 @@ w күзетші | guard | guard, watchman
 w құрылысшы | builder | builder, from құрылыс, construction
 w жалақы | wage, salary | wage, salary
 w жауапты | responsible | responsible; with -ға: бұған кім жауапты?
-w толық | full | full, complete: толық жұмыс күні, full-time
+w толық | full | full, complete: толық күн жұмыс істеу, to work full-time
 w ауысым | shift | shift: түнгі ауысым, night shift
 w түнгі | of the night | of the night, from түн
 w кәсіп | trade, profession | trade, profession; also a business
 s Мен қазір дүкенде жұмыс істеп жүрмін. | I’m working in a shop at the moment. | w=Мен қазір дүкенде жұмыс істеп жүрсің.; Мен қазір дүкенде жұмыс істеіп жүрмін.
-s Ағам Астанада оқып жүр. | My older brother is studying in Astana these days.
+s Ағам Астанада оқып жүр. | My older brother is studying in Astana these days. | l=my older brother/in Astana/studying/is
 s Әсел жазда даяшы болып істеді. | Asel worked as a waitress in the summer.
 s Даяшыға рақмет айттық. | We thanked the waiter.
 s Бағдарламашы болу қиын ба? | Is it hard to be a programmer?
-s Сәкен — жақсы бағдарламашы. | Saken is a good programmer.
+s Дана — жақсы бағдарламашы. | Dana is a good programmer.
 s Күзетші түнде ұйықтамайды. | A guard doesn’t sleep at night.
 s Кіреберісте күзетші отыр. | There’s a guard sitting at the entrance.
 s Әкем — құрылысшы. | My father is a builder.
@@ -26,13 +26,13 @@ s Жалақысы қандай? | What’s the pay like?
 s Жалақы айына бір рет беріледі. | The wages are paid once a month.
 s Бұл жұмысқа кім жауапты? | Who’s responsible for this work?
 s Анам — өте жауапты адам. | My mother is a very responsible person.
-s Маған толық жұмыс күні керек. | I need a full-time job.
+s Мен толық күн жұмыс істеймін. | I work full-time.
 s Толық есіміңізді жазыңыз. | Write your full name. (polite)
 s Түнгі ауысым таңғы алтыда бітеді. | The night shift ends at six in the morning.
 s Менің ауысымым кешке басталады. | My shift starts in the evening.
 s Түнгі қала әдемі. | The city is beautiful at night.
 s Кәсібіңіз қандай? | What’s your profession? (polite)
-s Аспаз — қызықты кәсіп. | Cooking is an interesting profession.
+s Аспаз — қызықты кәсіп. | Being a cook is an interesting profession.
 w біту | to end | to come to an end, to run out; бітіру is to finish something
 s Жұмыс кешке бітеді. | Work ends in the evening.
 == tazhiribe | Тәжірибе | work | -
@@ -55,11 +55,11 @@ s Мектепті бітіргелі жұмыс істеп жүрмін. | I’
 s Бұрынғы жұмысым маған ұнайтын. | I used to like my former job.
 s Бұрынғы бастығым мейірімді болды. | My former boss was kind.
 s Бұл — біздің үлкен жетістігіміз. | This is a great achievement of ours.
-s Жетістікпен құттықтаймын! | Congratulations on your achievement!
+s Жетістігіңмен құттықтаймын! | Congratulations on your achievement!
 s Жаңа жоба қашан басталады? | When does the new project begin?
 s Біз екі жобаны бітірдік. | We finished two projects.
 s Топта жеті адам бар. | There are seven people in the team.
-s Топпен жұмыс істеген ұнайды. | I like working in a team.
+s Маған топпен жұмыс істеген ұнайды. | I like working in a team. | l=to me/with group/work/doing/pleases
 s Мен шағын топты басқардым. | I ran a small team.
 s Дүкенді кім басқарады? | Who runs the shop?
 s Бұл — пайдалы дағды. | It’s a useful skill.
@@ -88,23 +88,23 @@ s Ертең маңызды сұхбатым бар. | I have an important inter
 s Сұхбат жарты сағат болды. | The interview lasted half an hour.
 s Өзіңізді таныстырыңызшы. | Introduce yourself, please. (polite)
 s Досымды таныстырайын. | Let me introduce my friend.
-s Сұхбатқа бес қатысушы келді. | Five people came to the interview.
+s Сұхбатқа бес қатысушы келді. | Five participants came to the interview.
 s Қатысушылар залда күтіп отыр. | The participants are waiting in the hall.
 s Күшті жағыңыз қандай? | What’s your strong side? (polite)
 s Бұл бала өте күшті. | This boy is very strong.
-s Әлсіз жағым — асығамын. | My weak side is that I hurry.
-s Ауырғаннан кейін ол әлсіз болды. | After being ill she was weak.
+s Әлсіз жағым — көп асығу. | My weak side is hurrying too much.
+s Ауырғаннан кейін ол әлсіз болып қалды. | After being ill she was weak.
 s Жақсы қасиеттерің көп. | You have many good qualities.
 s Ең маңызды қасиет — еңбекқор болу. | The most important quality is to be hard-working.
 s Сеніміңізге рақмет! | Thank you for your trust! (polite)
 s Сенім оңай келмейді. | Trust doesn’t come easily.
-s Сенімді сөйлеңіз. | Speak with confidence. (polite)
+s Сенімді сөйлеңіз. | Speak with confidence. (polite) | l=confidently/speak
 s Бізге сенімді адам керек. | We need a reliable person.
 s Жұмыс шарттары қандай? | What are the working conditions?
 s Менің бір шартым бар. | I have one condition.
 s Екі жақ келісімге келді. | The two sides came to an agreement.
 s Келісіміңізді күтеміз. | We await your agreement. (polite)
-s Ұялма, сұрай бер! | Don’t be shy, go ahead and ask!
+s Ұялма, сұрай бер! | Don’t be shy, go ahead and ask! | l=don’t be shy/asking/give
 s Ол бастықтан ұялады. | She’s shy of the boss.
 w жарты | half | half
 s Жарты нан қалды. | Half a loaf is left.
@@ -126,7 +126,7 @@ s Жиналыс сағат онда басталады. | The meeting starts at
 s Бүгін жиналыс болмайды. | There’s no meeting today.
 s Ол «кешігемін» деп жазды. | He wrote that he’d be late. | w=Ол «кешігемін» дегенде жазды.; Ол «кешігемін» деп жаздым.
 s Дана «келісемін» деді. | Dana said she agreed.
-s Уақытын кейін хабарлаймын. | I’ll let you know the time later.
+s Уақытын кейін хабарлаймын. | I’ll let you know the time later. | l=its time/later/I inform
 s Бәріне хабарладың ба? | Have you informed everyone?
 s Файлды қосып жолдадым. | I’ve sent it with the file attached.
 s Бұл файл ашылмайды. | This file won’t open.
@@ -142,7 +142,7 @@ s «Дала» деген дүкен қайда? | Where’s the shop called “
 s Осыны ескеріңіз. | Please bear this in mind. (polite)
 s Сіздің пікіріңізді ескердік. | We’ve taken your opinion into account. (polite)
 w сырқат | illness | illness; ill
-s Сырқатыңыз қалай? | How’s your illness? (polite)
+s Ол сырқат себепті келмеді. | He didn’t come because of illness.
 == aripter | Әріптестер | people | -
 w ұжым | team, staff | staff, the people who work together
 w көмекші | assistant | assistant, from көмек, help
@@ -161,16 +161,16 @@ s Директордың көмекшісі кім? | Who’s the director’s a
 s Директор жиналыста. | The director is in a meeting.
 s Мектеп директоры шетелге кетті. | The head of the school has gone abroad.
 s Бастықтың мерейтойы жақындап қалды. | The boss’s jubilee is coming up.
-s Мерейтойға сыйлық жинадық. | We collected money for a jubilee present.
+s Мерейтойға сыйлық алуға ақша жинадық. | We collected money for a jubilee present. | l=to anniversary/present/to buy/money/we collected
 s Бұл — әзіл ғой! | It’s a joke!
 s Ол әзілді түсінбейді. | He doesn’t get jokes.
 s Мен қалжыңдап тұрмын. | I’m joking.
 s Бастығымыз жиі қалжыңдайды. | Our boss often jokes.
-s Немен айналысасыз? | What do you do? (polite) | w=Нені айналысасыз?; Немен айналысасың сіз?
+s Немен айналысасыз? | What do you do? (polite) | w=Нені айналысасыз?; Неден айналысасыз?
 s Мен спортпен айналысамын. | I do sport.
 s Сіз қай бөлімде істейсіз? | Which department do you work in? (polite)
 s Біздің бөлім үшінші қабатта. | Our department is on the third floor.
-s Қолдауыңызға рақмет! | Thank you for your support! (polite)
+s Қолдауыңызға рақмет! | Thank you for your support! (polite) | l=to your support/thank you
 s Әріптестерім мені қолдады. | My colleagues supported me.
 s Бұл біртүрлі сұрақ екен. | What a strange question!
 s Кеше біртүрлі түс көрдім. | I had a strange dream last night. | l=yesterday/strange/dream/I saw
@@ -196,7 +196,13 @@ task zhumys-suhbat | You’re at a short job interview in Kazakh. Introduce your
 a introduce yourself | есімім; атым; мен
 a say what you do now | қазір; жүрмін; істеймін; оқимын
 a say what experience you have | тәжірибем; болдым; істедім; болғанмын; істегенмін; басқардым; ұйымдастырдым
-a name a strong side | күшті; сенімді; еңбекқор; еңбекқормын; жауапты; жауаптымын; ынталы; ынталымын; қасиетім
-m Сәлеметсіз бе! Менің есімім — Анна. Қазір мектепте жұмыс істеп жүрмін. Тәжірибем бар: бес жыл мұғалім болдым. Күшті жағым — мен жауаптымын.
+a name a strong side | күшті; сенімді; сенімдімін; еңбекқор; еңбекқормын; жауапты; жауаптымын; ынталы; ынталымын; мықты; мықтымын; қасиетім; үйренемін; мейірімді; мейірімдімін; ақылды; ақылдымын
+m Сәлеметсіз бе! Менің есімім — Анна. Қазір мектепте жұмыс істеп жүрмін. Тәжірибем бар: бес жыл мұғалім болдым. Мен жауапты әрі еңбекқор адаммын.
+task zhumys-habar | Write a short message to your colleagues: greet them, say you’ll be late or can’t come, say why, and say when the meeting starts.
+a greet your colleagues | әріптестер; сәлеметсіздер ме; сәлем
+a say you’ll be late or can’t come | кешігемін; келе алмаймын; бара алмаймын
+a say why | себепті; өйткені; сондықтан
+a say when the meeting starts | жиналыс
+m Құрметті әріптестер! Ауа райы себепті кешігемін. Жиналыс сағат он бірде басталады. Рақмет!
 f Мен спортты айналысамын. | Мен спортпен айналысамын. | Айналысу takes -мен, -бен, -пен.
 f Ол келемін айтты. | Ол «келемін» деп айтты. | Between the words said and айту stands деп.

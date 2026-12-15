@@ -11,13 +11,13 @@ w сапа | quality | quality: сапасы жақсы, good quality; сапа�
 w жеңілдік | discount | discount, from жеңіл, light
 w таңдау | to choose | to choose
 s Бұл етік анадан{анау} арзан. | These boots are cheaper than those. | l=this/boots/than that/cheap | w=Бұл етік анада арзан.; Бұл етік анаден арзан.
-s Қысқа{қыс} етік керек. | I need boots for the winter.
+s Қысқа{қыс} жылы етік керек. | I need warm boots for the winter. | l=for winter/warm/boots/need
 s Маған үлкенірек өлшем керек. | I need a bigger size. | w=Маған үлкенрақ өлшем керек.; Мені үлкенірек өлшем керек.
 s Ең арзан қолғап қанша тұрады? | How much are the cheapest gloves?
-s Далада суық, қолғабыңды ки! | It’s cold out, put on your gloves!
+s Далада суық, қолғабыңды ки! | It’s cold out, put on your gloves! | l=outdoors/cold/your gloves/put on
 s Жүн шұлық жылырақ. | Woollen socks are warmer.
-s Бір шұлығым қайда? | Where’s my other sock?
-s Мынау маған кішкентай. | This one is too small for me.
+s Бір шұлығым қайда? | Where’s one of my socks?
+s Мынау маған тар. | This one is too tight for me.
 s Қолғапты киіп көрейін. | Let me try on the gloves.
 s Бұл қандай мата? | What material is this?
 s Апам көйлекке әдемі мата алды. | My apa bought beautiful cloth for a dress.
@@ -50,7 +50,7 @@ s Телефонның қуаты аз қалды. | The phone has little charge
 s Қуаты екі күнге жетеді. | The charge lasts two days.
 s Бір сағат жетеді. | An hour is enough.
 s Телефонды зарядтау керек. | I need to charge my phone.
-s Мұнда зарядтауға бола ма? | Can I charge it here?
+s Мұнда зарядтауға бола ма? | Can I charge it here? | l=here/to charge/is it allowed/(question)
 s Құлаққаппен музыка тыңдаймын. | I listen to music with headphones.
 s Құлаққабым қайда қалды? | Where did I leave my headphones?
 s Салмағы бір килодан аз. | It weighs less than a kilo.
@@ -73,7 +73,7 @@ w пікір | opinion | opinion
 w айырмашылық | difference | difference
 w бірдей | the same | the same, equal
 w қайсы | which one | which one; mostly қайсысы, which of them
-w ал | and, while | while, and on the other hand: Бұл арзан, ал анау қымбат. After a verb ал is take
+w ал | and, while | while, and on the other hand; it opens the second half: Бұл арзан, ал анау қымбат. At the end of a sentence ал is the verb, take
 w екеу | the two | two of them together; екеуі, both of them
 w әлде | or | or, in a question: Шай ма, әлде су ма?
 p meninshe | меніңше | in my opinion | in my opinion; сеніңше in yours, сіздіңше, politely
@@ -87,9 +87,9 @@ s Мен мұндай үлкен базар көрген емеспін. | I’v
 s Мұндай киім жазға ыңғайлы. | Clothes like this are comfortable for summer.
 s Екеуінің айырмашылығы неде? | What’s the difference between the two?
 s Айырмашылық үлкен емес. | The difference isn’t big.
-s Қайсысы арзан? | Which one is cheap?
+s Қайсысы арзанырақ? | Which one is cheaper?
 s Бұл арзан, ал анау қымбат. | This one is cheap, while that one is expensive.
-s Мен қызылын алдым, ал сен? | I took the red one, and you?
+s Мен қызылын алдым, ал сен? | I took the red one, and you? | l=I/the red one/I took/and/you
 s Екеуі де үйде. | They’re both at home.
 s Екеуін де аламын. | I’ll take them both.
 s Екеуі бірдей тұрады. | Both cost the same. | l=both of them/the same/cost
@@ -117,20 +117,20 @@ s Ақауы жоқ па, қараңызшы. | Please check that it has no defe
 s Тәрелке жолда сынып{сыну} қалды. | The plate broke on the way.
 s Телефонның экраны сынды. | The phone’s screen broke.
 s Абайла, шыны сынады! | Careful, the glass will break!
-s Түбіртегіңіз сақталды ма? | Have you kept your receipt? (polite)
+s Түбіртегіңізді сақтадыңыз ба? | Have you kept your receipt? (polite)
 s Түбіртексіз ақша қайтармаймыз. | We don’t give money back without a receipt.
 s Кітабыңды ертең қайтарамын. | I’ll give your book back tomorrow. | w=Кітабыңды ертең қайтамын.; Кітапыңды ертең қайтарамын.
 s Көршілеріміз кілтті қайтарды. | Our neighbours returned the key.
 s Менің шағымым бар. | I have a complaint.
 s Шағымды қайда жазамын? | Where do I write a complaint?
 s Етігімді жөндеп бере аласыз ба? | Can you repair my boots? (polite)
-s Ағам велосипедті өзі жөндеді. | My older brother repaired the bicycle himself.
+s Ағам велосипедті өзі жөндеді. | My older brother repaired the bicycle himself. | l=my older brother/bicycle/himself/repaired
 s Мәселе неде? | What’s the problem?
 s Бұл — үлкен мәселе емес. | It’s not a big problem.
 s Қайтарудың себебі қандай? | What’s the reason for the return?
 s Себебін түсінбеймін. | I don’t understand the reason.
 s Ауыстыруға қарсы емеспін. | I don’t mind an exchange.
-s Дүкен банкке қарсы тұр. | The shop is opposite the bank.
+s Дүкен банкке қарсы орналасқан. | The shop is opposite the bank. | l=shop/to bank/opposite/is located
 s Сатушы кінәлі емес. | The shop assistant isn’t to blame.
 s Кім кінәлі? | Whose fault is it?
 s Мен бұл дүкенге күн сайын келемін. | I come to this shop every day.
@@ -174,7 +174,7 @@ l Асан | Керемет! Киіп көрдің бе? | Wonderful! Have you t
 l Том | Қазір киемін. Мынау — жақсы… Ал мынау… тар! | I’ll put them on now. This one’s fine… And this one… is tight!
 l Асан | Көрсетші. Том, екеуі де сол аяққа арналған!{арнау} | Show me. Tom, they’re both for the left foot!
 l Том | Не? Мүмкін емес! | What? Impossible!
-l Асан | Енді түсінемін, жеңілдік неге сондай үлкен болды. | Now I understand why the discount was so big.
+l Асан | Енді түсіндім, жеңілдік неге сондай үлкен болды! | Now I understand why the discount was so big!
 l Том | Дүкенге хат жазайық. «Құрметті дүкен, менде екі сол етік бар…» | Let’s write to the shop. “Dear shop, I have two left boots…”
 l Асан | Жауап келді: «Кешіріңіз! Бір адам екі оң етік алыпты. Ол да бізге хат жазды!» | An answer’s come: “We’re sorry! Somebody got two right boots. He’s written to us too!”
 l Том | Ол қай қалада тұрады екен? | I wonder which city he lives in?
@@ -182,12 +182,12 @@ l Асан | Алматыда. Біздің көшеде! | In Almaty. In our st
 g керемет | wonderful
 q What was wrong with Tom’s boots? | Both were for the left foot.; They were old.; They were too big.
 q How big was the discount? | fifty per cent; ten per cent; five per cent
-q What did Tom write to? | the shop; the post office; his neighbour
+q Who did Tom want to write to? | the shop; the post office; his neighbour
 q Where does the other buyer live? | in their street; in another city; in London
 task dukender-qaitaru | You bought a phone yesterday and it doesn’t work. In the shop, say when you bought it, say what’s wrong, and ask to exchange it or to get your money back.
 a say when you bought it | кеше
-a say what is wrong | ақау; ақауы; сынып; істемейді; қосылмайды
-a ask for an exchange or your money | ауыстырып; ауыстыра; ауыстыруға; қайтарып; қайтара; қайтаруға
+a say what is wrong | ақау; ақауы; сынып; сынды; сынған; істемейді; істемей; қосылмайды; қосылмай
+a ask for an exchange or your money | ауыстырып; ауыстыра; ауыстыруға; ауыстырыңыз; ауыстырыңызшы; ауыстырғым; қайтарып; қайтара; қайтаруға; қайтарыңыз; қайтарыңызшы; қайтарғым
 m Сәлеметсіз бе! Мен кеше осы телефонды алдым, бірақ ол жұмыс істемейді. Түбіртегім бар. Ауыстырып беріңізші.
-f Бұл арзанырақ анадан көп. | Бұл анадан арзанырақ. | The thing compared with comes first, with -дан, -ден.
+f Бұл анау арзанырақ. | Бұл анадан арзанырақ. | The thing compared with takes -дан, -ден.
 f Мынау ең жақсырақ. | Мынау ең жақсы. | Ең stands with the plain word, without -рақ.

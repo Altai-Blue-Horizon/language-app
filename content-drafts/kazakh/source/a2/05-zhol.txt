@@ -35,11 +35,11 @@ s Жоғарғы орында ұйықтадым. | I slept in the upper berth.
 s Келесі пойыз қашан? | When’s the next train?
 s Келесі аялдамада түсемін. | I’m getting off at the next stop.
 == habarlandyru | Назар аударыңыз! | travel | -
-c kk-a2.when | When: -ғанда, -генде, -қанда, -кенде: Пойыз тоқтағанда түсіңіз, get off when the train stops. With who: мен келгенде, when I came.
+c kk-a2.when | When: -ғанда, -генде, -қанда, -кенде: Пойыз тоқтағанда, түсіңіз, get off when the train stops. With who: мен келгенде, when I came.
 w хабарландыру | announcement | announcement, notice
 w назар | attention | attention
 w платформа | platform | platform
-w бекет | station | a small station, a stop on the line
+w бекет | station | a station or stop on the line, often a small one
 w тоқтау | to stop | to stop, to come to a halt
 w белбеу | belt | belt
 w тағу | to fasten, to put on | to fasten; to wear glasses, a ring, a badge
@@ -56,17 +56,17 @@ s Пойыз екінші платформаға келеді. | The train is ar
 s Платформада адам көп. | There are a lot of people on the platform.
 s Бұл бекетте пойыз екі минут тұрады. | The train stands at this station for two minutes.
 s Келесі бекет — Түркістан. | The next station is Turkistan.
-s Пойыз тоқтағанда түсіңіз. | Get off when the train stops. (polite) | w=Пойыз тоқтаған түсіңіз.; Пойыз тоқтағанда түсіңыз.
+s Пойыз тоқтағанда, түсіңіз. | Get off when the train stops. (polite) | w=Пойыз тоқтаған, түсіңіз.; Пойыз тоқтағанда, түсіңыз.
 s Автобус мұнда тоқтамайды. | The bus doesn’t stop here.
 s Белбеуіңізді тағыңыз. | Fasten your belt. (polite)
 s Белбеуім қайда? | Where’s my belt?
-s Балаға қалпағын тақ. | Put the child’s hat on for him.
+s Балаға белбеуін тақ. | Fasten the child’s belt.
 s Біз қалаға жақындап қалдық. | We’re getting close to the city.
 s Бекетке жақындағанда, ол ұйықтап кетті. | As we came near the station, she fell asleep.
-s Үйге жеткенде, қоңырау шал. | Call me when you get home. | w=Үйге жеткен, қоңырау шал.; Үйге жеткенда, қоңырау шал.
+s Үйге жеткенде қоңырау шал. | Call me when you get home. | w=Үйге жеткен қоңырау шал.; Үйге жеткенда қоңырау шал.
 s Біз таңертең жеттік. | We arrived in the morning.
 s Дауысы әдемі екен. | What a beautiful voice she has!
-s Дауысыңды естігенде, қуандым. | I was glad when I heard your voice.
+s Дауысыңды естігенде қуандым. | I was glad when I heard your voice.
 w есту | to hear | to hear
 == vokzalda | Вокзалда | travel | -
 c kk-a2.until-doing | Until, before: -ғанша, -генше, -қанша, -кенше: Пойыз келгенше, шай ішейік, let’s have tea until the train comes.
@@ -90,7 +90,7 @@ s Анықтама қайда? | Where’s the information desk?
 s Анықтамадан сұрап көрейік. | Let’s ask at the information desk.
 s Шамаданым тым ауыр. | My suitcase is too heavy.
 s Мына шамадан кімдікі? | Whose suitcase is this?
-s Достарым мені вокзалға дейін ұзатты. | My friends saw me off at the station.
+s Достарым мені вокзалға дейін ұзатты. | My friends came with me as far as the station to see me off.
 s Қонақты ұзатып, үйге қайттық. | We saw the guest off and went home.
 s Пойызға үлгердің бе? | Did you catch the train? | w=Пойызды үлгердің бе?; Пойызға үлгердім бе?
 s Асықпа, үлгереміз! | Don’t hurry, we’ll make it!
@@ -122,7 +122,7 @@ s Мен түнде көлік жүргізбеймін. | I don’t drive at ni
 s Аралға дейін екі жүз шақырым. | It’s two hundred kilometres to Aral.
 s Біз бүгін жүз шақырым жүрдік. | We did a hundred kilometres today.
 s Жылдамдығың тым жоғары! | You’re going too fast!
-s Мұнда жылдамдық — елу шақырым. | The speed here is fifty kilometres.
+s Мұнда жылдамдық — елу шақырым. | The speed limit here is fifty kilometres an hour.
 s Мына белгінің мағынасы қандай? | What does this sign mean?
 s Жол белгісіне қара.{қарау} | Look at the road sign.
 s Екінші бұрылыстан солға бұрылыңыз. | Turn left at the second turning. (polite)
@@ -137,9 +137,9 @@ s Көлікті осы жерде тоқтатыңыз. | Stop the car here, pl
 s Жаңбыр бізді тоқтатпайды. | Rain won’t stop us.
 s Сақ бол, жолда қар көп! | Be careful, there’s a lot of snow on the road!
 s Сақ жүргізуші асықпайды. | A careful driver doesn’t hurry.
-s Өзенге қарай төмен түсеміз. | We’re going down towards the river.
+s Өзенге қарай төмен түсеміз. | We’re going down towards the river. | l=to river/towards/down/we go down
 s Бағасы төмен екен. | The price is low.
-s Тауға жоғары көтерілдік. | We climbed up the mountain.
+s Тауға жоғары көтерілдік. | We climbed up the mountain. | l=to mountain/up/we climbed
 == zhogalgan-zhuk | Жоғалған жүк | travel | -
 w жоғалу | to get lost | to get lost, to go missing; жоғалту is to lose something
 w табылу | to be found | to be found
@@ -153,7 +153,7 @@ w көлем | size, volume | size, volume
 w қызметкер | employee | employee, member of staff, from қызмет, service
 s Менің шамаданым жоғалып кетті. | My suitcase has got lost. | w=Менің шамаданым жоғалтып кетті.; Менің шамаданым жоғалып кеттім.
 s Құжаттар жоғалған жоқ. | The documents aren’t lost.
-s Кілтің табылды ма? | Have your keys been found?
+s Кілтің табылды ма? | Has your key been found?
 s Бәрі табылады, уайымдамаңыз. | Everything will be found, don’t worry. (polite)
 s Шамаданыңызды сипаттап беріңізші. | Describe your suitcase, please. (polite)
 s Ол адамды сипаттай аласыз ба? | Can you describe that person? (polite) | l=that/person/describe/you can/(question)
@@ -191,8 +191,8 @@ q Why were the suitcases mixed up? | They looked alike.; They had no handles.; A
 q What is the old man doing? | drinking tea from the teapot; reading her books; eating her qurt
 task zhol-vokzal | You’re at a railway station in Kazakhstan. Ask when the next train to Aral leaves, ask for a ticket, ask which platform it leaves from, and thank the clerk.
 a ask about the next train | келесі пойыз; қашан; нешеде
-a ask for a ticket | билет; билетті
-a ask which platform | платформа; платформадан; платформаға; платформада
+a ask for a ticket | билет; билетті; билеті; билетін; билеттер
+a ask which platform | платформа; платформадан; платформаға; платформада; платформасы; қай жолдан
 a thank the clerk | рақмет; рахмет
 m Сәлеметсіз бе! Аралға келесі пойыз қашан? Маған бір билет беріңізші, төменгі орын. Қай платформадан кетеді? Рақмет!
 f Астанадан арқылы бардық. | Астана арқылы бардық. | Арқылы stands after the plain word, with no ending.

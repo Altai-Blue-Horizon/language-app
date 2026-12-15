@@ -11,13 +11,13 @@ w оқулық | textbook | textbook
 w тапсырма | task, exercise | task, exercise: үй тапсырмасы, homework
 w түсіндіру | to explain | to explain, from түсіну, to understand
 w жаттау | to learn by heart | to learn by heart
-s Сүйікті пәнің қандай? | What’s your favourite subject?
+s Сүйікті пәнің қайсы? | What’s your favourite subject?
 s Мектепте он пән бар. | There are ten subjects at school.
 s Маған математика қиын. | Maths is hard for me.
-s Математикадан бес алдым. | I got a five in maths.
+s Математикадан бес алдым. | I got a five, the top mark, in maths.
 s Тарихты жақсы көремін, өйткені ол қызықты. | I like history because it’s interesting. | w=Тарихты жақсы көремін, бірақта ол қызықты.; Тарихқа жақсы көремін, өйткені ол қызықты.
-s Мен келмедім, өйткені ауырдым. | I didn’t come because I was ill.
-s Ауырдым, сондықтан үйде қалдым. | I was ill, so I stayed at home.
+s Мен келмедім, өйткені ауырдым. | I didn’t come because I was ill. | l=I/I didn’t come/because/I was ill
+s Ауырдым, сондықтан үйде қалдым. | I was ill, so I stayed at home. | l=I was ill/so/at house/I stayed
 s Жаңбыр жауды, сондықтан біз кешіктік. | It rained, so we were late.
 s Ғылымға қызығасың ба? | Are you interested in science?
 s Домбыра тарту — үлкен өнер. | Playing the dombyra is a great art.
@@ -48,13 +48,13 @@ s Ертең емтиханым бар. | I have an exam tomorrow.
 s Емтиханды қашан тапсырасың? | When are you taking the exam?
 s Мен бес емтихан тапсырдым. | I took five exams.
 s Дәптеріңізді тапсырыңыз. | Hand in your exercise book. (polite)
-s Көп оқысаң, бәрі сәтті болады. | If you study a lot, everything will go well. | w=Көп оқысаңыз сен, бәрі сәтті болады.; Көп оқысам, бәрі сәтті болдым.
+s Көп оқысаң, бәрі сәтті болады. | If you study a lot, everything will go well. | w=Көп оқысаңыз сен, бәрі сәтті болады.; Көп оқысам, бәрі сәтті болдым. | l=many/if you study/all/successful/will be
 s Бұл жыл мен үшін сәтті болды. | This year was a good one for me.
 s Қорытындысы жұмада белгілі болады. | The result will be known on Friday.
 s Қорытынды жаман емес. | The result isn’t bad.
 s Әсел — үздік оқушы. | Asel is an excellent pupil.
 s Мектепті үздік бітірдім. | I finished school with top marks.
-s Уайым керек емес. | There’s no need to worry.
+s Уайым жоқ! | No worries!
 s Менің бір ғана уайымым бар. | I have only one worry.
 s Емтихан алдында қатты қобалжимын. | I’m very nervous before an exam.
 s Қобалжыма, сен дайынсың! | Don’t be nervous, you’re ready!
@@ -85,8 +85,8 @@ s Сабаққа уақытында келуге тиіспіз. | We must come 
 s Оқушы ережені білуі тиіс. | A pupil must know the rule.
 s Форма міндетті емес. | The uniform isn’t obligatory.
 s Тарих пәні міндетті ме? | Is history compulsory?
-s Бізде форма көк түсті.{түс} | Our uniform is blue.
-s Мына форманы толтырыңыз. | Fill in this form. (polite)
+s Бізде форма көк түсті.{түс} | Our uniform is blue. | l=at us/uniform/blue/coloured
+s Мына форманы толтырыңыз. | Fill in this form. (polite) | l=this/form/fill in
 s Үзілісте тамақ ішеміз. | We eat during the break.
 s Үзіліс он минут. | The break is ten minutes.
 s Сыныпта тәртіп бар. | There’s order in the classroom.
@@ -104,7 +104,7 @@ s Маған ертең ескертіп жіберші. | Remind me tomorrow, p
 w осында | here | here, in this place
 s Осында кел. | Come here.
 == zhosparym | Жоспарым бар | school | -
-c kk-a2.intend | I’m planning to: -мақшы, -мекші, -пақшы, -пекші, then who: Мен шетелде оқымақшымын, I’m planning to study abroad.
+c kk-a2.intend | I’m planning to: -мақшы, -мекші, also -бақшы, -бекші, -пақшы, -пекші (as in -ма, -ба, -па), then who: Мен шетелде оқымақшымын, I’m planning to study abroad.
 w мақсат | aim, goal | aim, goal
 w шешім | decision | decision: шешім қабылдау, to make a decision
 w қабылдау | to accept, to receive | to accept, to receive
@@ -114,7 +114,7 @@ w магистратура | master’s course | master’s course
 w әрекет | action, effort | action, effort
 w үміт | hope | hope
 w орындау | to carry out | to carry out, to fulfil; to perform a song
-s Мен Астанада оқымақшымын. | I’m planning to study in Astana. | w=Мен Астанада оқымақшысың.; Мен Астанада оқымекшімін.
+s Мен Астанада оқымақшымын. | I’m planning to study in Astana. | w=Мен Астанада оқымақшысың.; Мен Астанада оқымекшімін. | l=I/in Astana/I intend to study
 s Жазда не істемекшісің? | What are you planning to do in the summer?
 s Басты мақсатым — қазақша сөйлеу. | My main aim is to speak Kazakh.
 s Мақсатың бар ма? | Do you have a goal?
@@ -122,12 +122,12 @@ s Бұл — қиын шешім. | It’s a hard decision.
 s Біз бірге шешім қабылдадық. | We made a decision together.
 s Мені университетке қабылдады! | The university has accepted me!
 s Әсел грант алды. | Asel won a scholarship.
-s Грантсыз оқу қымбат. | Studying without a grant is expensive.
-s Шетелде оқығың келе ме? | Do you want to study abroad?
-s Шетелге шығу арман болды. | Going abroad was a dream.
+s Грантсыз оқу қымбат. | Studying without a grant is expensive. | l=without grant/to study/expensive
+s Шетелде оқығың келе ме? | Do you want to study abroad? | l=at abroad/your wish to study/comes/(question)
+s Шетелге шығу — менің арманым. | Going abroad is my dream.
 s Бағдарлама екі жылға арналған. | The programme lasts two years.
 s Бағдарламада не бар? | What’s in the programme?
-s Магистратураға түспекшімін. | I’m planning to do a master’s.
+s Магистратураға түспекшімін. | I’m planning to do a master’s. | l=to master’s course/I intend to enter
 s Магистратура ағылшынша ма? | Is the master’s in English?
 s Әрекет етсең, бәрі болады. | If you make an effort, everything works out.
 s Әрекетсіз арман — тек арман. | A dream without action is only a dream.
@@ -146,7 +146,7 @@ w тіркелу | to register | to register, to sign up
 w роман | novel | novel
 w ертегі | fairy tale | fairy tale
 w аударма | translation | translation
-w парақ | page, sheet | sheet of paper, page
+w парақ | sheet | sheet of paper; the page of a book is бет
 w автор | author | author
 s Оқырман билетіңіз бар ма? | Do you have a library card? (polite)
 s Бұл кітаптың оқырмандары көп. | This book has many readers.
@@ -164,8 +164,9 @@ s Романды бір күнде оқып шықтым. | I read the novel in 
 s Әжем ертегі айтатын. | My grandmother used to tell fairy tales.
 s Аудармасы бар ма? | Is there a translation?
 s Аударма жақсы шықты. | The translation came out well.
-s Бұл романда үш жүз парақ бар. | There are three hundred pages in this novel.
+s Бұл романда үш жүз бет бар. | There are three hundred pages in this novel.
 s Бір парақ қағаз беріңізші. | Give me a sheet of paper, please. (polite)
+s Бос парақ бар ма? | Is there a blank sheet?
 s Автор қай елден? | Which country is the author from?
 s Авторының есімін ұмыттым. | I’ve forgotten the author’s name.
 w қағаз | paper | paper
@@ -174,7 +175,7 @@ story tarih-emtihany | Тарих емтиханы
 l Том | Асан, ертең тарихтан емтихан бар! Мен қатты қобалжып жүрмін. | Asan, there’s a history exam tomorrow! I’m really nervous.
 l Асан | Уайымдама. Қайталасақ, бәрі сәтті болады. | Don’t worry. If we revise, it’ll all go well.
 l Том | Мен бүкіл оқулықты жаттап алмақшымын! | I’m planning to learn the whole textbook by heart!
-l Асан | Бір түнде ме? Үш жүз парақ бар ғой! | In one night? There are three hundred pages!
+l Асан | Бір түнде ме? Үш жүз бет бар ғой! | In one night? There are three hundred pages!
 l Том | Сондықтан кофе ішіп, таңертеңге дейін оқимын. | So I’ll drink coffee and read until morning.
 l Асан | (ертеңіне) Том, емтихан қалай өтті? | (the next day) Tom, how did the exam go?
 l Том | Білмеймін. Мен оны тапсырған жоқпын. | I don’t know. I didn’t take it.
@@ -187,9 +188,9 @@ q What was Tom’s plan? | to learn the whole textbook by heart; to sleep early;
 q Why didn’t he take the exam? | He overslept.; He was ill.; He forgot the room.
 q Where did he get ninety points? | in his dream; in the exam; at home with Asan
 task oqu-zhospar | Talk to a friend about your studies or something you’re learning. Say what you study, say why, and say what you plan to do next.
-a say what you study | оқимын; үйренемін; үйреніп жүрмін; оқып жүрмін; пәнім; тапсырамын
-a say why | өйткені; сондықтан; үшін
-a say what you plan | мақшымын/мекшімін/оқымақшымын/бармақшымын; жоспарым; мақсатым; келеді; тапсырмақшымын; түспекшімін; істемекшімін; үйренбекшімін
+a say what you study | оқимын; оқып жүрмін; оқып жатырмын; үйренемін; үйреніп жүрмін; үйреніп жатырмын; дайындалып жүрмін; жаттаймын; тапсырамын; пәнім; студентпін; оқушымын
+a say why | өйткені; сондықтан; үшін; себебі
+a say what you plan | жоспарым; мақсатым; келеді; бармақшымын; оқымақшымын; тапсырмақшымын; алмақшымын; болмақшымын; қалмақшымын; жаттамақшымын; сөйлемекшімін; істемекшімін; бітірмекшімін; көрмекшімін; үйренбекшімін; жазбақшымын; түспекшімін; көшпекшімін; кетпекшімін; айтпақшымын; таппақшымын; ашпақшымын; жасамақшымын; бастамақшымын
 m Мен қазақ тілін үйреніп жүрмін, өйткені отбасымен қазақша сөйлескім келеді. Келесі жылы Алматыға бармақшымын.
 f Мен келмедім, өйткені ауырғаннан. | Мен келмедім, өйткені ауырдым. | After өйткені comes a whole sentence of its own.
 f Мен оқымақшы. | Мен оқымақшымын. | The ending -мын stays after -мақшы.

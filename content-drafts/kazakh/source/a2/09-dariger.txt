@@ -15,6 +15,7 @@ s Емхана сағат нешеде ашылады? | What time does the clin
 s Емханаға барып келдім. | I’ve been to the clinic.
 s Дәрігерге жазылғым келеді. | I’d like to make an appointment with a doctor. | w=Дәрігерде жазылғым келеді.; Дәрігерге жазылғың келемін.
 s Сәрсенбіге жазылдым. | I made an appointment for Wednesday.
+s Ертеңге жазылуға бола ма? | Could I get an appointment for tomorrow?
 s Сақтандыруыңыз бар ма? | Do you have insurance? (polite)
 s Сақтандырусыз дәрігер қымбат. | Without insurance a doctor is expensive.
 s Тіркеу бірінші қабатта. | The registration desk is on the ground floor.
@@ -45,7 +46,7 @@ w тәбет | appetite | appetite
 w мұздау | to freeze | to get very cold, from мұз, ice
 w кеуде | chest | chest
 s Қай жеріңіз ауырады? | Where does it hurt? (polite)
-s Тіземнің жоғарғы жағы ауырады. | It hurts above my knee.
+s Тіземнің жоғарғы жағы ауырады. | The upper part of my knee hurts.
 s Тізем кеше ауыра бастады. | My knee began to hurt yesterday.
 s Иығым ауырып тұр. | My shoulder hurts.
 s Бала әкесінің иығында отыр. | The child is sitting on his father’s shoulders.
@@ -75,7 +76,7 @@ w жақпа | ointment | ointment, something you spread, from жағу
 w термометр | thermometer | thermometer
 w аллергия | allergy | allergy; with -ға: сүтке аллергиям бар
 w әсер | effect | effect: әсер ету, to have an effect
-w нұсқау | instruction | instructions
+w нұсқаулық | instructions, leaflet | the leaflet with the instructions, from нұсқау, instruction
 w балама | substitute | substitute, something used instead
 w мөлшер | amount | amount, dose
 s Басым ауырып тұр, таблетка бар ма? | I have a headache, do you have a tablet?
@@ -94,8 +95,8 @@ s Менің сүтке аллергиям бар. | I’m allergic to milk.
 s Аллергияңыз бар ма? | Do you have any allergies? (polite)
 s Дәрі тез әсер етті. | The medicine worked quickly.
 s Ауа райы маған қатты әсер етеді. | The weather affects me a lot.
-s Нұсқауды оқыңыз. | Read the instructions. (polite)
-s Нұсқау қазақша жазылған. | The instructions are written in Kazakh.
+s Нұсқаулықты оқыңыз. | Read the instructions. (polite)
+s Нұсқаулық қазақша жазылған. | The instructions are written in Kazakh. | l=instructions/in Kazakh/are written
 s Арзанырақ баламасы бар ма? | Is there a cheaper substitute?
 s Бал — қанттың баламасы. | Honey is a substitute for sugar.
 s Дәрінің мөлшерін дәрігер айтады. | The doctor says how much medicine to take.
@@ -118,9 +119,9 @@ w созылу | to last | to last, to stretch
 s Дәрігер маған жақсы кеңес берді. | The doctor gave me good advice.
 s Кеңесіңізге рақмет! | Thank you for your advice! (polite)
 s Бүгін үйде қалған{қалу} жөн. | It would be best to stay at home today. | w=Бүгін үйде қалу жөн бар.; Бүгін үйде қалған жөнмін.
-s Суық су ішпеген жөн. | Better not drink cold water.
+s Суық су ішпеген жөн. | Better not drink cold water. | l=cold/water/not drunk/right
 s Көбірек қозғалған жөн. | You’d better move more.
-s Күн сайын қозғаламын. | I get some exercise every day.
+s Күн сайын қозғаламын. | I move about every day.
 s Дұрыс тамақтану маңызды. | Eating properly is important.
 s Біз түскі бірде тамақтанамыз. | We eat at one in the afternoon.
 s Жемісте витамин көп. | There are a lot of vitamins in fruit.
@@ -128,13 +129,13 @@ s Қыста витамин ішемін. | In winter I take vitamins.
 s Ұйқың қалай? | How’s your sleep?
 s Ұйқы — ең жақсы дәрі. | Sleep is the best medicine.
 s Өмірімді өзгерттім. | I changed my life.
-s Дағдыны өзгерту қиын. | It’s hard to change a habit.
-s Тұзды азайтыңыз. | Cut down on salt. (polite)
+s Дағдыны өзгерту қиын. | It’s hard to change a habit. | l=habit/to change something/difficult
+s Тұзды азайтыңыз. | Cut down on salt. (polite) | l=salt/reduce
 s Жұмысты азайтқан жөн. | It would be best to work less.
 s Күтініңіз, әже! | Look after yourself, grandmother! (polite)
 s Ауырсаң, күтінуің керек. | If you’re ill, you need to look after yourself.
 s Суықтан сақтаныңыз. | Beware of the cold. (polite)
-s Ауырған адам күтінеді. | A sick person takes care of themselves.
+s Ауырған адам күтінеді. | A sick person takes care of themselves. | l=fallen ill/person/looks after himself or herself
 s Тұмаудан қалай сақтанамыз? | How do we protect ourselves from flu?
 s Жөтел ұзаққа созылды. | The cough lasted a long time.
 s Жиналыс екі сағатқа созылды. | The meeting lasted two hours.
@@ -175,7 +176,7 @@ s Спортта жарақат жиі болады. | Injuries are common in sp
 story asannyn-tizesi | Асанның тізесі
 l Дәрігер | Сәлеметсіз бе! Не болды? | Hello! What happened?
 l Асан | Кеше мұзда{мұз} құлап қалдым. Тізем қатты ауырады. | Yesterday I fell on the ice. My knee hurts a lot.
-l Дәрігер | Отырыңыз. Мұнда ауыра ма? | Sit down. Does it hurt here?
+l Дәрігер | Отырыңыз. Мына жеріңіз ауыра ма? | Sit down. Does it hurt here?
 l Асан | Ой! Иә! | Ow! Yes!
 l Дәрігер | Сынық жоқ. Үш күн үйде демалған жөн. | There’s no fracture. It would be best to rest at home for three days.
 l Асан | Бірақ ертең футбол ойнамақшымын! | But I’m planning to play football tomorrow!
@@ -189,10 +190,10 @@ q What does the doctor advise? | three days’ rest; an operation; a walk every 
 q What had Asan planned for tomorrow? | football; a concert; a trip
 q What does Asan find harder than football? | helping his grandmother; reading; listening to music
 task dariger-keneh | You’re at the doctor’s. Say what hurts and since when, say whether you have a temperature or a cough, and ask for advice.
-a say what hurts | ауырады; ауыра; ауырып; айналады
-a say since when | кеше; бері; бүгін; күн; апта; таңертең
-a say whether you have a temperature or a cough | қызуым; қызу; жөтел; жөтелім; жөтеліп; жөтелемін
-a ask for advice | кеңес; не істеуім; керек; жөн; бола ма
-m Сәлеметсіз бе! Кеше асқазаным ауыра бастады. Қызуым жоқ. Маған не істеу керек?
+a say what hurts | ауырады; ауыра; ауырып; ауырды; айналады; айналып
+a say since when | кеше; кешеден; бері; бүгін; күн; апта; таңертең
+a say whether you have a temperature or a cough | қызуым; қызу; жөтел; жөтелім; жөтеліп; жөтелемін; жөтелдім; жөтелмеймін
+a ask for advice | кеңес; кеңесіңіз; не істеуім; не істеймін; не істейін; керек; жөн; бола ма
+m Сәлеметсіз бе! Кеше асқазаным ауыра бастады. Қызуым жоқ. Не істеуім керек?
 f Менің бас ауырады. | Менің басым ауырады. | The body part takes my: басым, тізем, қолым.
-f Демалу жөн. | Демалған жөн. | With жөн the verb stands in -ған, -ген.
+f Мен демалған жөнмін. | Маған демалған жөн. | Жөн takes no person ending; who it is for takes -ға, -ге.

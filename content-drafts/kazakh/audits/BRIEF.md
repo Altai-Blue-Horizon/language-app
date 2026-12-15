@@ -56,3 +56,9 @@ Level A2 (`source/a2/*.txt`, `python3 show.py a2 <unit id>`): 12 units, 60 lesso
 The English always stands beside the sentence in every game, so a choice that makes a sentence with another meaning is no must-fix.
 Must-fix means: wrong or clearly unnatural Kazakh, a learner taught something false, or marked wrong for something right (tasks included: run them through `partsSaid`).
 Give each fix as the exact new source line or part, so it can be pasted: `05:34 → s … | …`.
+
+## A2, second round
+
+The first report of your share (`6-a2-r1-…md`) has been applied. Check that each must-fix was really carried out, then read `show.py` for the whole share again with fresh eyes.
+Run each unit task through `partsSaid` with three answers of your own. Report must-fix points (learner taught something false, wrong or unnatural Kazakh, marked wrong for something right) and only the should-fix points that matter.
+Write every fix as `NN:LL → `new source line`` with one code span per line number, and insertions as `after NN:LL add → …`, so they can be applied by script.

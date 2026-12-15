@@ -3,39 +3,39 @@
 w келін | bride, daughter-in-law | bride; daughter-in-law, wife of a younger relative
 w күйеу | husband, groom | husband; groom: күйеу жігіт
 w жігіт | young man | young man
-w құда | in-law | the parents and relatives of the other family, after a wedding
+w құда | in-law | a man of the other family after a wedding; a woman is құдағи; құдалар, all of them
 w шашу | shower of sweets | sweets and coins thrown over people at a celebration; everyone picks them up for luck
 w тұрмыс | daily life; marriage | daily life; тұрмысқа шығу, of a woman, to get married
 w сақина | ring | ring
-w асаба | host of a feast | the person who leads a feast and gives the word to the guests
+w асаба | host of a feast | the person who leads a feast and invites the guests to speak
 w жиналу | to gather | to gather, to come together
 w бесік | cradle | cradle: бесік той, the feast when a baby is first laid in the cradle
 w тойхана | feast hall | feast hall, from той, feast, and хана
 s Келін бәріне шай құйды. | The bride poured tea for everyone.
-s Апам келінін жақсы көреді. | My apa loves her daughter-in-law.
+s Апам келінін жақсы көреді. | My apa loves her daughter-in-law. | l=my apa/her daughter-in-law/good/sees
 s Күйеу жігіт қалпақ киген. | The groom is wearing a hat.
 s Әпкемнің күйеуі — аспаз. | My older sister’s husband is a cook.
 s Бұл жігіт кім? | Who’s this young man?
 s Жігіттер домбыра тартты. | The young men played the dombyra.
 s Құдалар сыйлық әкелді. | The in-laws brought presents.
-s Құда, төрге шығыңыз! | Please take the place of honour! (to an in-law, polite)
-s Балалар шашуды жинап жүр. | The children are picking up the sweets.
+s Құда, төрге шығыңыз! | Please take the place of honour! (to an in-law, polite) | l=in-law/to place of honour/go up
+s Балалар шашуды жинап жүр. | The children are picking up the sweets. | l=children/shower of sweets/picking up/are
 s Шашу — бақытты күннің дәстүрі. | Shashu is a tradition of happy days.
 s Әпкем өткен жылы{жыл} тұрмысқа шықты. | My older sister got married last year.
 s Ауыл тұрмысы қиын емес. | Village life isn’t hard.
 s Сақинаң әдемі екен! | What a beautiful ring!
 s Сақинаны үйде ұмытып кеттім! | I forgot the ring at home!
-s Асаба қонақтарға сөз берді. | The host gave the guests the word.
+s Асаба қонақтарға сөз берді. | The host invited the guests to speak.
 s Асаба көп қалжыңдайды. | The host jokes a lot.
 s Тойға екі жүз адам жиналды. | Two hundred people gathered for the feast.
 s Бәріміз апамның үйінде жиналдық. | We all gathered at my apa’s house.
 s Нәресте бесікте ұйықтап жатыр. | The baby is sleeping in the cradle.
-s Бесік тойға шақырды. | We were invited to a cradle feast.
+s Бізді бесік тойға шақырды. | We were invited to a cradle feast. | l=us/cradle/to feast/they invited
 s Тойхана қаланың шетінде. | The feast hall is on the edge of the city.
 s Тойхана бос па? | Is the feast hall free?
 s Тойханада жүз үстел бар. | There are a hundred tables in the feast hall.
 == nauryz-toiy | Наурыз тойы | time | -
-c kk-a2.habit | What people always do at a feast: -атын, -етін болған, -йтын: Біз жыл сайын наурыз көже пісіретінбіз, we used to cook nauryz kozhe every year.
+c kk-a2.habit | What you used to do at every feast: -атын, -етін, after a vowel -йтын, plus who: Біз жыл сайын наурыз көже пісіретінбіз, we used to cook nauryz kozhe every year.
 w көже | kozhe | a soup of grain and milk; наурыз көже has seven ingredients
 w жаңару | to be renewed | to be renewed, from жаңа, new
 w жарыс | race, contest | race, competition
@@ -57,10 +57,10 @@ s Көктемгі мереке — Наурыз. | The spring holiday is Nauryz
 s Көктемгі жел әлі суық. | The spring wind is still cold.
 s Балалар әткеншекке мінді. | The children got on the swing.
 s Аулада әткеншек жасадық. | We made a swing in the yard.
-s Көршілеріміз тату тұрады. | Our neighbours live in peace.
+s Көршілеріміз тату тұрады. | Our neighbours live in peace. | l=our neighbours/in peace/live
 s Тату болыңыздар!{болу} | Live in peace! (several people, polite)
 s Үйіңізге береке тілейміз! | We wish your home plenty! (polite)
-s Дастарқанда береке болсын! | May there be plenty on the table!
+s Дастарқаныңызға береке берсін! | May your table always have plenty! (polite)
 s Бұл — біздің жеңісіміз! | This is our victory!
 s Жеңіс оңай келген жоқ. | The victory didn’t come easily.
 s Дүниеде не көп? | What is there a lot of in the world?
@@ -86,7 +86,7 @@ s Ғұмырың бақытты болсын! | May your life be happy!
 s Аман болыңыз,{болу} апа! | Keep well, apa! (polite)
 s Бәріміз аманбыз. | We’re all safe and well.
 s Ол — менің адал досым. | He’s my loyal friend.
-s Адал адам ұзақ ұйықтайды. | An honest person sleeps well.
+s Адал адам тыныш ұйықтайды. | An honest person sleeps peacefully.
 s Арманың орындалсын! | May your dream come true!
 s Тілегім орындалды. | My wish came true.
 s Сізді әрдайым күтеміз. | You’re always welcome. (polite)
@@ -107,7 +107,7 @@ w би | dance | dance
 w күлдіру | to make laugh | to make someone laugh
 w айтыс | aitys | a contest in which two poets answer each other in song, made up on the spot
 w ақын | poet | poet
-w көкпар | kokpar | a game on horseback: riders fight over a goatskin and carry it to the goal
+w көкпар | kokpar | a game on horseback: two teams fight over a goat’s body, today often a dummy, and carry it to the goal
 w шабандоз | rider | skilled rider
 w қуу | to chase | to chase: қыз қуу, a game in which a young man on horseback chases a girl
 w көрермен | spectator | spectator, from көру, to see
@@ -151,8 +151,8 @@ s Қысқасы, мен келемін. | In short, I’m coming.
 s Біріншіден, тамақ дәмді болды. | Firstly, the food was delicious.
 s Екіншіден, музыка жақсы болды. | Secondly, the music was good.
 s Біріншіден, уақытым жоқ, екіншіден, шаршадым. | Firstly I have no time, secondly I’m tired.
-s Тойдың соңында бәрі биледі. | At the end of the feast everyone danced.
-s Жылдың соңында елге қайтамын. | At the end of the year I’m going back home.
+s Тойдың соңында бәрі биледі. | At the end of the feast everyone danced. | l=of feast/at the end/all/danced
+s Жылдың соңында елге қайтамын. | At the end of the year I’m going back home. | l=of year/at the end/to home country/I go back
 s Бұл бейнені көрдің бе? | Have you seen this video?
 s Бейнеде атам билеп жүр. | My grandfather is dancing in the video.
 s Бізді фотоға түсіріп беріңізші. | Take a photo of us, please. (polite)
@@ -177,10 +177,10 @@ q Why does the host call Tom? | to sing; to dance; to carry the presents
 q What kind of song does Tom know? | a lullaby; a wedding song; a song about horses
 q What happens to the guests? | They fall asleep.; They start to dance.; They go home.
 task mereke-aityp | Tell a friend about a celebration you were at. Say what celebration it was, say what people did there, say how it was, and finish with a wish.
-a say what celebration it was | той; тойға; тойы; тойда; наурыз; наурызда; мереке; мерекеге; мерекеде; туған күн; туған күні
-a say what people did | биледі; айтты; жиналды; берді; әкелді; ойнады; биледік; жиналдық; жедік; ішті; тілеймін; сыйладық
-a say how it was | болды; өтті; ұнады
-a finish with a wish | болсын; тілеймін; тілейміз; орындалсын
+a say what celebration it was | той; тойға; тойы; тойда; тойына; тойында; наурыз; наурызда; наурызды; мереке; мерекеге; мерекеде; туған күн; туған күні; туған күніне; туған күнінде; тұрмысқа шықты
+a say what people did | биледі; айтты; жиналды; берді; әкелді; ойнады; келді; ішті; жеді; тартты; биледік; жиналдық; жедік; іштік; айттық; ойнадық; сыйладық; биледім; жедім; іштім; айттым; ән салды; алып келді
+a say how it was | болды; өтті; ұнады; екен; әсерлі; тамаша; көңілді
+a finish with a wish | болсын; болыңыз; болыңыздар; тілеймін; тілейміз; орындалсын
 m Өткен жылы{жыл} әпкем тұрмысқа шықты. Тойға екі жүз адам жиналды. Бәрі ән айтты, биледі. Той өте әсерлі болды. Жас жұп бақытты болсын!
 f Асаба бәрін күлді. | Асаба бәрін күлдірді. | Күлу is to laugh, күлдіру to make someone laugh.
-f Арманың орындалады! | Арманың орындалсын! | A wish ends in -сын, -сін.
+f Арманың орындалсың! | Арманың орындалсын! | The dream is an “it”: the wish ends in -сын, -сін.

@@ -61,6 +61,18 @@
    "wrong": "Шайды бас тарттым.",
    "right": "Шайдан бас тарттым.",
    "reason": "Бас тарту wants -дан, -ден."
+  },
+  {
+   "unit": "koshpendiler",
+   "wrong": "Біз қонамыз жер әдемі еді.",
+   "right": "Біз қонған жер әдемі еді.",
+   "reason": "Before a noun the verb stands in -ған or -атын."
+  },
+  {
+   "unit": "koshpendiler",
+   "wrong": "Апама шапан тіктім.",
+   "right": "Апама шапан тіктірдім.",
+   "reason": "Тіктім: I sewed it for her; тіктірдім: I had her sew it."
   }
  ]
 }

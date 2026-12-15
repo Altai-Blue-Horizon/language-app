@@ -40,9 +40,9 @@
   },
   {
    "unit": "dukender",
-   "wrong": "Бұл арзанырақ анадан көп.",
+   "wrong": "Бұл анау арзанырақ.",
    "right": "Бұл анадан арзанырақ.",
-   "reason": "The thing compared with comes first, with -дан, -ден."
+   "reason": "The thing compared with takes -дан, -ден."
   },
   {
    "unit": "dukender",
@@ -100,9 +100,9 @@
   },
   {
    "unit": "dariger",
-   "wrong": "Демалу жөн.",
-   "right": "Демалған жөн.",
-   "reason": "With жөн the verb stands in -ған, -ген."
+   "wrong": "Мен демалған жөнмін.",
+   "right": "Маған демалған жөн.",
+   "reason": "Жөн takes no person ending; who it is for takes -ға, -ге."
   },
   {
    "unit": "mereke",
@@ -112,9 +112,9 @@
   },
   {
    "unit": "mereke",
-   "wrong": "Арманың орындалады!",
+   "wrong": "Арманың орындалсың!",
    "right": "Арманың орындалсын!",
-   "reason": "A wish ends in -сын, -сін."
+   "reason": "The dream is an “it”: the wish ends in -сын, -сін."
   },
   {
    "unit": "internet",
