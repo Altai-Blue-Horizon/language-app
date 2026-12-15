@@ -14,6 +14,7 @@ p meninoyymsha | менің ойымша | in my opinion | a little fuller than 
 s Менің ойымша, бұл кітап тым ұзақ. | In my opinion this book is too long.
 s Бұл дұрыс шешім деп ойлаймын. | I think it’s the right decision. | w=Бұл дұрыс шешім дегенмен ойлаймын.; Бұл дұрыс шешім деп ойлаймыз мен.
 s Мен мұны маңызды деп есептеймін. | I consider this important. | l=I/this/important/saying/I consider
+s Ертең жаңбыр жауады деп ойлаймын. | I think it will rain tomorrow.
 s Менің ойымша, ол келмейді. | In my opinion he won’t come.
 s Ақшаны тағы бір рет есептейік. | Let’s count the money once more.
 s Шынында, мен оны бұрын көрмегенмін. | In fact, I’d never seen him before.
@@ -53,6 +54,7 @@ s Бәрі түсінікті, рақмет. | It’s all clear, thank you.
 s Сізді дұрыс түсіндім бе? | Have I understood you correctly? (polite)
 s Қымбат болғанымен, сапалы. | Although it’s expensive, it’s good quality.
 s Шаршағанымен, ол жұмысын бітірді. | Although she was tired, she finished her work.
+s Жас болғанымен, ол көп біледі. | Although he’s young, he knows a lot. | l=young/although was/he/many/knows
 s Кітап қиын болғанымен, маған ұнады. | Although the book was difficult, I liked it.
 s Сапалы аяқ киім ұзаққа шыдайды. | Good shoes last a long time.
 s Жоспар жақсы, алайда уақыт аз. | The plan is good, however there’s little time.

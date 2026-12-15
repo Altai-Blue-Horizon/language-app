@@ -52,6 +52,8 @@ s Тәжірибеңіз бар ма? | Do you have any experience? (polite)
 s Тәжірибем аз, бірақ тез үйренемін. | I have little experience, but I learn fast.
 s Осында келгелі екі жыл болды. | It’s two years since I came here. | w=Осында келгенде екі жыл болды.; Осында келгалы екі жыл болды.
 s Мектепті бітіргелі жұмыс істеп жүрмін. | I’ve been working since I finished school.
+s Сен кеткелі көп уақыт болды. | It’s been a long time since you left.
+s Қазақша үйренгелі бір жыл болды. | It’s a year since I began learning Kazakh.
 s Бұрынғы жұмысым маған ұнайтын. | I used to like my former job.
 s Бұрынғы бастығым мейірімді болды. | My former boss was kind.
 s Бұл — біздің үлкен жетістігіміз. | This is a great achievement of ours.

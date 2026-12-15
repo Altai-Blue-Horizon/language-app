@@ -82,6 +82,8 @@ w көтеру | to lift | to lift, to carry
 w терминал | terminal | terminal
 s Пойыз келгенше, шай ішейік. | Let’s have tea until the train comes. | w=Пойыз келгенде дейін, шай ішейік.; Пойыз келгенша, шай ішейік.
 s Мен қайтқанша, осы жерде күт. | Wait here until I come back. | l=I/until going back/this/at place/wait
+s Автобус келгенше сөйлесейік. | Let’s talk until the bus comes.
+s Жаңбыр басталғанша үйге жетейік. | Let’s get home before it starts to rain.
 s Күту залы екінші қабатта. | The waiting room is on the second floor.
 s Залда орын жоқ. | There are no seats in the hall.
 s Кезек ұзын екен. | What a long queue!

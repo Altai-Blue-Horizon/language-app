@@ -15,6 +15,8 @@ s Бүгін қандай жаңалық бар? | What’s the news today?
 s Жаңалықты радиодан естідім. | I heard the news on the radio.
 s Қалада жаңа мектеп ашылмақ. | A new school is to open in the city. | l=at city/new/school/is to open
 s Көпір құрылысы күзде бітпек. | The construction of the bridge is to finish in autumn. | l=bridge/its construction/in autumn/is to finish
+s Концерт алаңда өтпек. | The concert is to take place on the square.
+s Сабақ ертең басталмақ. | The lesson is to begin tomorrow.
 s Баспасөз бұл туралы көп жазды. | The press wrote a lot about this.
 s Баспасөзде түрлі пікір бар. | There are various opinions in the press.
 s Мектеп директоры жаңа ереже туралы мәлімдеді. | The head of the school made a statement about the new rule.

@@ -46,6 +46,8 @@ w ақырындап | gradually | slowly, bit by bit
 w тастақ | stony | stony, from тас, stone
 s Көпірден өткеннен кейін солға бұрылдық. | After crossing the bridge we turned left. | w=Көпірден өткеннен бұрын солға бұрылдық.; Көпірден өткенге кейін солға бұрылдық.
 s Шай ішкен соң жолға шықтық. | After tea we set out.
+s Жұмыс біткеннен кейін үйге қайттық. | After work finished we went home.
+s Сен кеткен соң жаңбыр жауды. | After you left, it rained.
 s Жаңбырдан соң күн шықты. | After the rain the sun came out. | l=from rain/after/sun/came out
 s Асуға кешке жеттік. | We reached the pass in the evening.
 s Асуда қатты жел соқты. | A strong wind blew on the pass.

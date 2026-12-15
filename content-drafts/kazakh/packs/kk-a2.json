@@ -25615,6 +25615,115 @@
    "id": "zhol-46",
    "topic": "travel",
    "concepts": [
+    "kk-a2.until-doing",
+    "kk-a2.lets"
+   ],
+   "text": "Автобус келгенше сөйлесейік.",
+   "means": "Let’s talk until the bus comes.",
+   "words": [
+    [
+     "Автобус",
+     "автобус"
+    ],
+    [
+     "келгенше",
+     "келу"
+    ],
+    [
+     "сөйлесейік",
+     "сөйлесу"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "bus"
+    ],
+    [
+     "until coming"
+    ],
+    [
+     "let us talk together"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Автобус келгенше сөйлесайық.",
+    "Автобус келғанша сөйлесейік."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Автобус",
+     "Автобусты",
+     "Автобустың"
+    ]
+   }
+  },
+  {
+   "id": "zhol-47",
+   "topic": "travel",
+   "concepts": [
+    "kk-a2.until-doing",
+    "kk-a2.lets",
+    "dative"
+   ],
+   "text": "Жаңбыр басталғанша үйге жетейік.",
+   "means": "Let’s get home before it starts to rain.",
+   "words": [
+    [
+     "Жаңбыр",
+     "жаңбыр"
+    ],
+    [
+     "басталғанша",
+     "басталу"
+    ],
+    [
+     "үйге",
+     "үй"
+    ],
+    [
+     "жетейік",
+     "жету"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "rain"
+    ],
+    [
+     "until beginning"
+    ],
+    [
+     "to house"
+    ],
+    [
+     "let us reach"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Жаңбыр басталгенше үйге жетейік.",
+    "Жаңбыр басталғанша үйге жетайық."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "үйге",
+     "үйдің",
+     "үйға",
+     "үйке"
+    ]
+   }
+  },
+  {
+   "id": "zhol-48",
+   "topic": "travel",
+   "concepts": [
     "possessive",
     "locative"
    ],
@@ -25669,7 +25778,7 @@
    }
   },
   {
-   "id": "zhol-47",
+   "id": "zhol-49",
    "topic": "travel",
    "concepts": [
     "locative",
@@ -25719,7 +25828,7 @@
    }
   },
   {
-   "id": "zhol-48",
+   "id": "zhol-50",
    "topic": "travel",
    "concepts": [
     "kk-a1.verb-last"
@@ -25768,7 +25877,7 @@
    }
   },
   {
-   "id": "zhol-49",
+   "id": "zhol-51",
    "topic": "travel",
    "concepts": [
     "genitive",
@@ -25819,7 +25928,7 @@
    }
   },
   {
-   "id": "zhol-50",
+   "id": "zhol-52",
    "topic": "travel",
    "concepts": [
     "question"
@@ -25861,7 +25970,7 @@
    }
   },
   {
-   "id": "zhol-51",
+   "id": "zhol-53",
    "topic": "travel",
    "concepts": [
     "kk-a2.helpers",
@@ -25912,7 +26021,7 @@
    }
   },
   {
-   "id": "zhol-52",
+   "id": "zhol-54",
    "topic": "travel",
    "concepts": [
     "possessive"
@@ -25961,7 +26070,7 @@
    }
   },
   {
-   "id": "zhol-53",
+   "id": "zhol-55",
    "topic": "travel",
    "concepts": [
     "genitive",
@@ -26011,7 +26120,7 @@
    }
   },
   {
-   "id": "zhol-54",
+   "id": "zhol-56",
    "topic": "travel",
    "concepts": [
     "accusative",
@@ -26078,7 +26187,7 @@
    }
   },
   {
-   "id": "zhol-55",
+   "id": "zhol-57",
    "topic": "travel",
    "concepts": [
     "kk-a2.and-then",
@@ -26137,7 +26246,7 @@
    }
   },
   {
-   "id": "zhol-56",
+   "id": "zhol-58",
    "topic": "travel",
    "concepts": [
     "dative",
@@ -26189,7 +26298,7 @@
    }
   },
   {
-   "id": "zhol-57",
+   "id": "zhol-59",
    "topic": "travel",
    "concepts": [
     "negation",
@@ -26234,7 +26343,7 @@
    }
   },
   {
-   "id": "zhol-58",
+   "id": "zhol-60",
    "topic": "travel",
    "concepts": [
     "accusative",
@@ -26286,7 +26395,7 @@
    }
   },
   {
-   "id": "zhol-59",
+   "id": "zhol-61",
    "topic": "travel",
    "concepts": [
     "kk-a2.and-then",
@@ -26345,7 +26454,7 @@
    }
   },
   {
-   "id": "zhol-60",
+   "id": "zhol-62",
    "topic": "travel",
    "concepts": [
     "past",
@@ -26394,7 +26503,7 @@
    }
   },
   {
-   "id": "zhol-61",
+   "id": "zhol-63",
    "topic": "travel",
    "concepts": [
     "copula"
@@ -26449,7 +26558,7 @@
    }
   },
   {
-   "id": "zhol-62",
+   "id": "zhol-64",
    "topic": "travel",
    "concepts": [
     "kk-a2.lets",
@@ -26501,7 +26610,7 @@
    }
   },
   {
-   "id": "zhol-63",
+   "id": "zhol-65",
    "topic": "travel",
    "concepts": [
     "accusative",
@@ -26560,7 +26669,7 @@
    }
   },
   {
-   "id": "zhol-64",
+   "id": "zhol-66",
    "topic": "travel",
    "concepts": [
     "kk-a1.numbers",
@@ -26623,7 +26732,7 @@
    }
   },
   {
-   "id": "zhol-65",
+   "id": "zhol-67",
    "topic": "travel",
    "concepts": [
     "question",
@@ -26673,7 +26782,7 @@
    }
   },
   {
-   "id": "zhol-66",
+   "id": "zhol-68",
    "topic": "travel",
    "concepts": [
     "locative"
@@ -26729,7 +26838,7 @@
    }
   },
   {
-   "id": "zhol-67",
+   "id": "zhol-69",
    "topic": "travel",
    "concepts": [
     "ability",
@@ -26787,7 +26896,7 @@
    }
   },
   {
-   "id": "zhol-68",
+   "id": "zhol-70",
    "topic": "travel",
    "concepts": [
     "negation",
@@ -26845,7 +26954,7 @@
    }
   },
   {
-   "id": "zhol-69",
+   "id": "zhol-71",
    "topic": "travel",
    "concepts": [
     "dative",
@@ -26909,7 +27018,7 @@
    }
   },
   {
-   "id": "zhol-70",
+   "id": "zhol-72",
    "topic": "travel",
    "concepts": [
     "past",
@@ -26973,7 +27082,7 @@
    }
   },
   {
-   "id": "zhol-71",
+   "id": "zhol-73",
    "topic": "travel",
    "concepts": [
     "possessive"
@@ -27022,7 +27131,7 @@
    }
   },
   {
-   "id": "zhol-72",
+   "id": "zhol-74",
    "topic": "travel",
    "concepts": [
     "kk-a1.numbers"
@@ -27078,7 +27187,7 @@
    }
   },
   {
-   "id": "zhol-73",
+   "id": "zhol-75",
    "topic": "travel",
    "concepts": [
     "kk-a2.like",
@@ -27137,7 +27246,7 @@
    }
   },
   {
-   "id": "zhol-74",
+   "id": "zhol-76",
    "topic": "travel",
    "concepts": [
     "dative",
@@ -27189,7 +27298,7 @@
    }
   },
   {
-   "id": "zhol-75",
+   "id": "zhol-77",
    "topic": "travel",
    "concepts": [
     "dative",
@@ -27247,7 +27356,7 @@
    }
   },
   {
-   "id": "zhol-76",
+   "id": "zhol-78",
    "topic": "travel",
    "concepts": [
     "kk-a1.place-words",
@@ -27305,7 +27414,7 @@
    }
   },
   {
-   "id": "zhol-77",
+   "id": "zhol-79",
    "topic": "travel",
    "concepts": [
     "dative",
@@ -27363,7 +27472,7 @@
    }
   },
   {
-   "id": "zhol-78",
+   "id": "zhol-80",
    "topic": "travel",
    "concepts": [
     "copula"
@@ -27419,7 +27528,7 @@
    }
   },
   {
-   "id": "zhol-79",
+   "id": "zhol-81",
    "topic": "travel",
    "concepts": [
     "past",
@@ -27462,7 +27571,7 @@
    }
   },
   {
-   "id": "zhol-80",
+   "id": "zhol-82",
    "topic": "travel",
    "concepts": [
     "kk-a2.is-done",
@@ -27513,7 +27622,7 @@
    }
   },
   {
-   "id": "zhol-81",
+   "id": "zhol-83",
    "topic": "travel",
    "concepts": [
     "accusative",
@@ -27563,7 +27672,7 @@
    }
   },
   {
-   "id": "zhol-82",
+   "id": "zhol-84",
    "topic": "travel",
    "concepts": [
     "genitive",
@@ -27622,7 +27731,7 @@
    }
   },
   {
-   "id": "zhol-83",
+   "id": "zhol-85",
    "topic": "travel",
    "concepts": [
     "accusative",
@@ -27681,7 +27790,7 @@
    }
   },
   {
-   "id": "zhol-84",
+   "id": "zhol-86",
    "topic": "travel",
    "concepts": [
     "accusative",
@@ -27733,7 +27842,7 @@
    }
   },
   {
-   "id": "zhol-85",
+   "id": "zhol-87",
    "topic": "travel",
    "concepts": [
     "kk-a1.imperative",
@@ -27797,7 +27906,7 @@
    }
   },
   {
-   "id": "zhol-86",
+   "id": "zhol-88",
    "topic": "travel",
    "concepts": [
     "negation",
@@ -27847,7 +27956,7 @@
    }
   },
   {
-   "id": "zhol-87",
+   "id": "zhol-89",
    "topic": "travel",
    "concepts": [
     "dative",
@@ -27904,7 +28013,7 @@
    }
   },
   {
-   "id": "zhol-88",
+   "id": "zhol-90",
    "topic": "travel",
    "concepts": [
     "possessive"
@@ -27953,7 +28062,7 @@
    }
   },
   {
-   "id": "zhol-89",
+   "id": "zhol-91",
    "topic": "travel",
    "concepts": [
     "kk-a2.is-done",
@@ -28004,7 +28113,7 @@
    }
   },
   {
-   "id": "zhol-90",
+   "id": "zhol-92",
    "topic": "travel",
    "concepts": [
     "kk-a2.helpers",
@@ -28063,7 +28172,7 @@
    }
   },
   {
-   "id": "zhol-91",
+   "id": "zhol-93",
    "topic": "travel",
    "concepts": [
     "kk-a2.has-done",
@@ -28115,7 +28224,7 @@
    }
   },
   {
-   "id": "zhol-92",
+   "id": "zhol-94",
    "topic": "travel",
    "concepts": [
     "past",
@@ -28166,7 +28275,7 @@
    }
   },
   {
-   "id": "zhol-93",
+   "id": "zhol-95",
    "topic": "travel",
    "concepts": [
     "possessive",
@@ -28217,7 +28326,7 @@
    }
   },
   {
-   "id": "zhol-94",
+   "id": "zhol-96",
    "topic": "travel",
    "concepts": [
     "kk-a2.helpers",
@@ -28268,7 +28377,7 @@
    }
   },
   {
-   "id": "zhol-95",
+   "id": "zhol-97",
    "topic": "travel",
    "concepts": [
     "accusative",
@@ -28333,7 +28442,7 @@
    }
   },
   {
-   "id": "zhol-96",
+   "id": "zhol-98",
    "topic": "travel",
    "concepts": [
     "possessive"
@@ -28390,7 +28499,7 @@
    }
   },
   {
-   "id": "zhol-97",
+   "id": "zhol-99",
    "topic": "travel",
    "concepts": [
     "kk-a2.like",
@@ -28434,7 +28543,7 @@
    }
   },
   {
-   "id": "zhol-98",
+   "id": "zhol-100",
    "topic": "travel",
    "concepts": [
     "dative",
@@ -28500,7 +28609,7 @@
    }
   },
   {
-   "id": "zhol-99",
+   "id": "zhol-101",
    "topic": "travel",
    "concepts": [
     "kk-a1.numbers"
@@ -28556,7 +28665,7 @@
    }
   },
   {
-   "id": "zhol-100",
+   "id": "zhol-102",
    "topic": "travel",
    "concepts": [
     "possessive",
@@ -28599,7 +28708,7 @@
    }
   },
   {
-   "id": "zhol-101",
+   "id": "zhol-103",
    "topic": "travel",
    "concepts": [
     "past",
@@ -28650,7 +28759,7 @@
    }
   },
   {
-   "id": "zhol-102",
+   "id": "zhol-104",
    "topic": "travel",
    "concepts": [
     "kk-a2.has-done",
@@ -28702,7 +28811,7 @@
    }
   },
   {
-   "id": "zhol-103",
+   "id": "zhol-105",
    "topic": "travel",
    "concepts": [
     "possessive",
@@ -28753,7 +28862,7 @@
    }
   },
   {
-   "id": "zhol-104",
+   "id": "zhol-106",
    "topic": "travel",
    "concepts": [
     "kk-a2.has-done",
@@ -28796,7 +28905,7 @@
    }
   },
   {
-   "id": "zhol-105",
+   "id": "zhol-107",
    "topic": "travel",
    "concepts": [
     "possessive",
@@ -28840,7 +28949,7 @@
    }
   },
   {
-   "id": "zhol-106",
+   "id": "zhol-108",
    "topic": "travel",
    "concepts": [
     "instrumental",
@@ -28897,7 +29006,7 @@
    }
   },
   {
-   "id": "zhol-107",
+   "id": "zhol-109",
    "topic": "travel",
    "concepts": [
     "past",
@@ -28950,7 +29059,7 @@
    }
   },
   {
-   "id": "zhol-108",
+   "id": "zhol-110",
    "topic": "travel",
    "concepts": [
     "dative",
@@ -29000,7 +29109,7 @@
    }
   },
   {
-   "id": "zhol-109",
+   "id": "zhol-111",
    "topic": "travel",
    "concepts": [
     "locative",
@@ -29065,7 +29174,7 @@
    }
   },
   {
-   "id": "zhol-110",
+   "id": "zhol-112",
    "topic": "travel",
    "concepts": [
     "genitive",
@@ -42449,6 +42558,135 @@
    "id": "zhumys-izdeu-28",
    "topic": "work",
    "concepts": [
+    "kk-a2.since",
+    "past"
+   ],
+   "text": "Сен кеткелі көп уақыт болды.",
+   "means": "It’s been a long time since you left.",
+   "words": [
+    [
+     "Сен",
+     "сен"
+    ],
+    [
+     "кеткелі",
+     "кету"
+    ],
+    [
+     "көп",
+     "көп"
+    ],
+    [
+     "уақыт",
+     "уақыт"
+    ],
+    [
+     "болды",
+     "болу"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "you"
+    ],
+    [
+     "since leaving"
+    ],
+    [
+     "many"
+    ],
+    [
+     "time"
+    ],
+    [
+     "was"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Сен кеткелі көп уақыт боласың.",
+    "Сен кетқалы көп уақыт болды."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "көп",
+     "көпті",
+     "көптің"
+    ]
+   }
+  },
+  {
+   "id": "zhumys-izdeu-29",
+   "topic": "work",
+   "concepts": [
+    "kk-a2.since",
+    "past",
+    "kk-a1.numbers"
+   ],
+   "text": "Қазақша үйренгелі бір жыл болды.",
+   "means": "It’s a year since I began learning Kazakh.",
+   "words": [
+    [
+     "Қазақша",
+     "қазақша"
+    ],
+    [
+     "үйренгелі",
+     "үйрену"
+    ],
+    [
+     "бір",
+     "бір"
+    ],
+    [
+     "жыл",
+     "жыл"
+    ],
+    [
+     "болды",
+     "болу"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "in Kazakh"
+    ],
+    [
+     "since learning"
+    ],
+    [
+     "one"
+    ],
+    [
+     "year"
+    ],
+    [
+     "was"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Қазақша үйренғалы бір жыл болды.",
+    "Қазақша үйренгелі бір жыл болді."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "бір",
+     "бірді",
+     "бірдің"
+    ]
+   }
+  },
+  {
+   "id": "zhumys-izdeu-30",
+   "topic": "work",
+   "concepts": [
     "kk-a2.habit",
     "dative",
     "possessive"
@@ -42505,7 +42743,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-29",
+   "id": "zhumys-izdeu-31",
    "topic": "work",
    "concepts": [
     "past",
@@ -42563,7 +42801,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-30",
+   "id": "zhumys-izdeu-32",
    "topic": "work",
    "concepts": [
     "genitive",
@@ -42621,7 +42859,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-31",
+   "id": "zhumys-izdeu-33",
    "topic": "work",
    "concepts": [
     "possessive",
@@ -42665,7 +42903,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-32",
+   "id": "zhumys-izdeu-34",
    "topic": "work",
    "concepts": [
     "question",
@@ -42722,7 +42960,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-33",
+   "id": "zhumys-izdeu-35",
    "topic": "work",
    "concepts": [
     "accusative",
@@ -42780,7 +43018,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-34",
+   "id": "zhumys-izdeu-36",
    "topic": "work",
    "concepts": [
     "locative",
@@ -42838,7 +43076,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-35",
+   "id": "zhumys-izdeu-37",
    "topic": "work",
    "concepts": [
     "kk-a2.has-done",
@@ -42904,7 +43142,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-36",
+   "id": "zhumys-izdeu-38",
    "topic": "work",
    "concepts": [
     "accusative",
@@ -42962,7 +43200,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-37",
+   "id": "zhumys-izdeu-39",
    "topic": "work",
    "concepts": [
     "accusative",
@@ -43013,7 +43251,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-38",
+   "id": "zhumys-izdeu-40",
    "topic": "work",
    "concepts": [
     "copula"
@@ -43062,7 +43300,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-39",
+   "id": "zhumys-izdeu-41",
    "topic": "work",
    "concepts": [
     "kk-a1.must",
@@ -43112,7 +43350,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-40",
+   "id": "zhumys-izdeu-42",
    "topic": "work",
    "concepts": [
     "past"
@@ -43167,7 +43405,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-41",
+   "id": "zhumys-izdeu-43",
    "topic": "work",
    "concepts": [
     "possessive",
@@ -43216,7 +43454,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-42",
+   "id": "zhumys-izdeu-44",
    "topic": "work",
    "concepts": [
     "kk-a2.with-without",
@@ -43281,7 +43519,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-43",
+   "id": "zhumys-izdeu-45",
    "topic": "work",
    "concepts": [
     "kk-a2.with-without"
@@ -43330,7 +43568,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-44",
+   "id": "zhumys-izdeu-46",
    "topic": "work",
    "concepts": [
     "kk-a2.these-days",
@@ -43394,7 +43632,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-45",
+   "id": "zhumys-izdeu-47",
    "topic": "work",
    "concepts": [
     "copula"
@@ -43451,7 +43689,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-46",
+   "id": "zhumys-izdeu-48",
    "topic": "work",
    "concepts": [
     "past"
@@ -43494,7 +43732,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-47",
+   "id": "zhumys-izdeu-49",
    "topic": "work",
    "concepts": [
     "accusative",
@@ -43546,7 +43784,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-48",
+   "id": "zhumys-izdeu-50",
    "topic": "work",
    "concepts": [
     "possessive",
@@ -43603,7 +43841,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-49",
+   "id": "zhumys-izdeu-51",
    "topic": "work",
    "concepts": [
     "past"
@@ -43659,7 +43897,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-50",
+   "id": "zhumys-izdeu-52",
    "topic": "work",
    "concepts": [
     "accusative",
@@ -43703,7 +43941,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-51",
+   "id": "zhumys-izdeu-53",
    "topic": "work",
    "concepts": [
     "kk-a2.lets",
@@ -43746,7 +43984,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-52",
+   "id": "zhumys-izdeu-54",
    "topic": "work",
    "concepts": [
     "dative",
@@ -43804,7 +44042,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-53",
+   "id": "zhumys-izdeu-55",
    "topic": "work",
    "concepts": [
     "present-continuous",
@@ -43862,7 +44100,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-54",
+   "id": "zhumys-izdeu-56",
    "topic": "work",
    "concepts": [
     "kk-a2.like",
@@ -43914,7 +44152,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-55",
+   "id": "zhumys-izdeu-57",
    "topic": "work",
    "concepts": [
     "copula"
@@ -43971,7 +44209,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-56",
+   "id": "zhumys-izdeu-58",
    "topic": "work",
    "concepts": [
     "kk-a2.with-without",
@@ -44029,7 +44267,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-57",
+   "id": "zhumys-izdeu-59",
    "topic": "work",
    "concepts": [
     "kk-a2.after-doing",
@@ -44102,7 +44340,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-58",
+   "id": "zhumys-izdeu-60",
    "topic": "work",
    "concepts": [
     "possessive",
@@ -44152,7 +44390,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-59",
+   "id": "zhumys-izdeu-61",
    "topic": "work",
    "concepts": [
     "kk-a2.compare"
@@ -44215,7 +44453,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-60",
+   "id": "zhumys-izdeu-62",
    "topic": "work",
    "concepts": [
     "dative",
@@ -44261,7 +44499,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-61",
+   "id": "zhumys-izdeu-63",
    "topic": "work",
    "concepts": [
     "negation",
@@ -44311,7 +44549,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-62",
+   "id": "zhumys-izdeu-64",
    "topic": "work",
    "concepts": [
     "kk-a1.imperative"
@@ -44353,7 +44591,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-63",
+   "id": "zhumys-izdeu-65",
    "topic": "work",
    "concepts": [
     "dative"
@@ -44409,7 +44647,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-64",
+   "id": "zhumys-izdeu-66",
    "topic": "work",
    "concepts": [
     "kk-a2.like",
@@ -44461,7 +44699,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-65",
+   "id": "zhumys-izdeu-67",
    "topic": "work",
    "concepts": [
     "genitive",
@@ -44520,7 +44758,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-66",
+   "id": "zhumys-izdeu-68",
    "topic": "work",
    "concepts": [
     "dative",
@@ -44579,7 +44817,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-67",
+   "id": "zhumys-izdeu-69",
    "topic": "work",
    "concepts": [
     "accusative",
@@ -44623,7 +44861,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-68",
+   "id": "zhumys-izdeu-70",
    "topic": "work",
    "concepts": [
     "negation",
@@ -44674,7 +44912,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-69",
+   "id": "zhumys-izdeu-71",
    "topic": "work",
    "concepts": [
     "ablative",
@@ -44724,7 +44962,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-70",
+   "id": "zhumys-izdeu-72",
    "topic": "work",
    "concepts": [
     "past"
@@ -44773,7 +45011,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-71",
+   "id": "zhumys-izdeu-73",
    "topic": "work",
    "concepts": [
     "dative",
@@ -44823,7 +45061,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-72",
+   "id": "zhumys-izdeu-74",
    "topic": "work",
    "concepts": [
     "accusative",
@@ -44867,7 +45105,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-73",
+   "id": "zhumys-izdeu-75",
    "topic": "work",
    "concepts": [
     "locative",
@@ -44925,7 +45163,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-74",
+   "id": "zhumys-izdeu-76",
    "topic": "work",
    "concepts": [
     "negation",
@@ -44975,7 +45213,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-75",
+   "id": "zhumys-izdeu-77",
    "topic": "work",
    "concepts": [
     "kk-a2.and-then",
@@ -45034,7 +45272,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-76",
+   "id": "zhumys-izdeu-78",
    "topic": "work",
    "concepts": [
     "past",
@@ -45083,7 +45321,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-77",
+   "id": "zhumys-izdeu-79",
    "topic": "work",
    "concepts": [
     "accusative",
@@ -45134,7 +45372,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-78",
+   "id": "zhumys-izdeu-80",
    "topic": "work",
    "concepts": [
     "dative",
@@ -45187,7 +45425,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-79",
+   "id": "zhumys-izdeu-81",
    "topic": "work",
    "concepts": [
     "kk-a2.and-then",
@@ -45238,7 +45476,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-80",
+   "id": "zhumys-izdeu-82",
    "topic": "work",
    "concepts": [
     "kk-a2.is-done",
@@ -45289,7 +45527,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-81",
+   "id": "zhumys-izdeu-83",
    "topic": "work",
    "concepts": [
     "accusative",
@@ -45340,7 +45578,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-82",
+   "id": "zhumys-izdeu-84",
    "topic": "work",
    "concepts": [
     "dative",
@@ -45399,7 +45637,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-83",
+   "id": "zhumys-izdeu-85",
    "topic": "work",
    "concepts": [
     "accusative",
@@ -45450,7 +45688,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-84",
+   "id": "zhumys-izdeu-86",
    "topic": "work",
    "concepts": [
     "plural"
@@ -45493,7 +45731,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-85",
+   "id": "zhumys-izdeu-87",
    "topic": "work",
    "concepts": [
     "dative",
@@ -45544,7 +45782,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-86",
+   "id": "zhumys-izdeu-88",
    "topic": "work",
    "concepts": [
     "past"
@@ -45605,7 +45843,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-87",
+   "id": "zhumys-izdeu-89",
    "topic": "work",
    "concepts": [
     "ability",
@@ -45663,7 +45901,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-88",
+   "id": "zhumys-izdeu-90",
    "topic": "work",
    "concepts": [
     "accusative",
@@ -45725,7 +45963,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-89",
+   "id": "zhumys-izdeu-91",
    "topic": "work",
    "concepts": [
     "question"
@@ -45780,7 +46018,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-90",
+   "id": "zhumys-izdeu-92",
    "topic": "work",
    "concepts": [
     "accusative",
@@ -45824,7 +46062,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-91",
+   "id": "zhumys-izdeu-93",
    "topic": "work",
    "concepts": [
     "accusative",
@@ -45877,7 +46115,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-92",
+   "id": "zhumys-izdeu-94",
    "topic": "work",
    "concepts": [
     "past",
@@ -45934,7 +46172,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-93",
+   "id": "zhumys-izdeu-95",
    "topic": "people",
    "concepts": [
     "genitive"
@@ -45997,7 +46235,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-94",
+   "id": "zhumys-izdeu-96",
    "topic": "people",
    "concepts": [
     "locative",
@@ -46062,7 +46300,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-95",
+   "id": "zhumys-izdeu-97",
    "topic": "people",
    "concepts": [
     "accusative",
@@ -46114,7 +46352,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-96",
+   "id": "zhumys-izdeu-98",
    "topic": "people",
    "concepts": [
     "genitive",
@@ -46165,7 +46403,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-97",
+   "id": "zhumys-izdeu-99",
    "topic": "people",
    "concepts": [
     "locative"
@@ -46207,7 +46445,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-98",
+   "id": "zhumys-izdeu-100",
    "topic": "people",
    "concepts": [
     "dative",
@@ -46265,7 +46503,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-99",
+   "id": "zhumys-izdeu-101",
    "topic": "people",
    "concepts": [
     "kk-a2.helpers",
@@ -46324,7 +46562,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-100",
+   "id": "zhumys-izdeu-102",
    "topic": "people",
    "concepts": [
     "dative",
@@ -46389,7 +46627,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-101",
+   "id": "zhumys-izdeu-103",
    "topic": "people",
    "concepts": [
     "copula"
@@ -46438,7 +46676,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-102",
+   "id": "zhumys-izdeu-104",
    "topic": "people",
    "concepts": [
     "accusative",
@@ -46489,7 +46727,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-103",
+   "id": "zhumys-izdeu-105",
    "topic": "people",
    "concepts": [
     "present-continuous"
@@ -46538,7 +46776,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-104",
+   "id": "zhumys-izdeu-106",
    "topic": "people",
    "concepts": [
     "possessive",
@@ -46589,7 +46827,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-105",
+   "id": "zhumys-izdeu-107",
    "topic": "people",
    "concepts": [
     "instrumental",
@@ -46632,7 +46870,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-106",
+   "id": "zhumys-izdeu-108",
    "topic": "people",
    "concepts": [
     "instrumental",
@@ -46682,7 +46920,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-107",
+   "id": "zhumys-izdeu-109",
    "topic": "people",
    "concepts": [
     "question",
@@ -46740,7 +46978,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-108",
+   "id": "zhumys-izdeu-110",
    "topic": "people",
    "concepts": [
     "genitive",
@@ -46798,7 +47036,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-109",
+   "id": "zhumys-izdeu-111",
    "topic": "people",
    "concepts": [
     "dative",
@@ -46844,7 +47082,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-110",
+   "id": "zhumys-izdeu-112",
    "topic": "people",
    "concepts": [
     "accusative",
@@ -46897,7 +47135,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-111",
+   "id": "zhumys-izdeu-113",
    "topic": "people",
    "concepts": [
     "kk-a1.verb-last"
@@ -46953,7 +47191,7 @@
    }
   },
   {
-   "id": "zhumys-izdeu-112",
+   "id": "zhumys-izdeu-114",
    "topic": "people",
    "concepts": [
     "past"
@@ -56682,6 +56920,107 @@
    "id": "mereke-72",
    "topic": "free",
    "concepts": [
+    "kk-a2.have-done",
+    "accusative",
+    "question"
+   ],
+   "text": "Сені көп күттірдім бе?",
+   "means": "Did I keep you waiting long?",
+   "words": [
+    [
+     "Сені",
+     "сен"
+    ],
+    [
+     "көп",
+     "көп"
+    ],
+    [
+     "күттірдім",
+     "күту"
+    ],
+    [
+     "бе",
+     "ма"
+    ]
+   ],
+   "punct": "?",
+   "literal": [
+    [
+     "you"
+    ],
+    [
+     "many"
+    ],
+    [
+     "I made wait"
+    ],
+    [
+     "(question)"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Сені көп күттырдым бе?",
+    "Сени көп күттірдім бе?"
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Сені",
+     "Саған",
+     "Сенің"
+    ]
+   }
+  },
+  {
+   "id": "mereke-73",
+   "topic": "free",
+   "concepts": [
+    "kk-a2.have-done",
+    "accusative"
+   ],
+   "text": "Баланы жылатпа!",
+   "means": "Don’t make the child cry!",
+   "words": [
+    [
+     "Баланы",
+     "бала"
+    ],
+    [
+     "жылатпа",
+     "жылау"
+    ]
+   ],
+   "punct": "!",
+   "literal": [
+    [
+     "child"
+    ],
+    [
+     "don’t make cry"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Баланы жылатпе!",
+    "Балані жылатпа!"
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Баланы",
+     "Балаға",
+     "Баланың"
+    ]
+   }
+  },
+  {
+   "id": "mereke-74",
+   "topic": "free",
+   "concepts": [
     "past",
     "kk-a1.postpositions"
    ],
@@ -56736,7 +57075,7 @@
    }
   },
   {
-   "id": "mereke-73",
+   "id": "mereke-75",
    "topic": "free",
    "concepts": [
     "past",
@@ -56794,7 +57133,7 @@
    }
   },
   {
-   "id": "mereke-74",
+   "id": "mereke-76",
    "topic": "free",
    "concepts": [
     "copula"
@@ -56842,7 +57181,7 @@
    }
   },
   {
-   "id": "mereke-75",
+   "id": "mereke-77",
    "topic": "free",
    "concepts": [
     "genitive",
@@ -56900,7 +57239,7 @@
    }
   },
   {
-   "id": "mereke-76",
+   "id": "mereke-78",
    "topic": "free",
    "concepts": [
     "dative",
@@ -56951,7 +57290,7 @@
    }
   },
   {
-   "id": "mereke-77",
+   "id": "mereke-79",
    "topic": "free",
    "concepts": [
     "past",
@@ -57001,7 +57340,7 @@
    }
   },
   {
-   "id": "mereke-78",
+   "id": "mereke-80",
    "topic": "free",
    "concepts": [
     "past"
@@ -57050,7 +57389,7 @@
    }
   },
   {
-   "id": "mereke-79",
+   "id": "mereke-81",
    "topic": "free",
    "concepts": [
     "kk-a2.these-days",
@@ -57108,7 +57447,7 @@
    }
   },
   {
-   "id": "mereke-80",
+   "id": "mereke-82",
    "topic": "free",
    "concepts": [
     "kk-a2.and-then",
@@ -57166,7 +57505,7 @@
    }
   },
   {
-   "id": "mereke-81",
+   "id": "mereke-83",
    "topic": "free",
    "concepts": [
     "past",
@@ -57217,7 +57556,7 @@
    }
   },
   {
-   "id": "mereke-82",
+   "id": "mereke-84",
    "topic": "free",
    "concepts": [
     "past"
@@ -57266,7 +57605,7 @@
    }
   },
   {
-   "id": "mereke-83",
+   "id": "mereke-85",
    "topic": "free",
    "concepts": [
     "present-continuous",
@@ -57323,7 +57662,7 @@
    }
   },
   {
-   "id": "mereke-84",
+   "id": "mereke-86",
    "topic": "talk",
    "concepts": [
     "past"
@@ -57379,7 +57718,7 @@
    }
   },
   {
-   "id": "mereke-85",
+   "id": "mereke-87",
    "topic": "talk",
    "concepts": [
     "copula"
@@ -57428,7 +57767,7 @@
    }
   },
   {
-   "id": "mereke-86",
+   "id": "mereke-88",
    "topic": "talk",
    "concepts": [
     "copula"
@@ -57477,7 +57816,7 @@
    }
   },
   {
-   "id": "mereke-87",
+   "id": "mereke-89",
    "topic": "talk",
    "concepts": [
     "dative",
@@ -57541,7 +57880,7 @@
    }
   },
   {
-   "id": "mereke-88",
+   "id": "mereke-90",
    "topic": "talk",
    "concepts": [
     "kk-a2.has-done",
@@ -57597,7 +57936,7 @@
    }
   },
   {
-   "id": "mereke-89",
+   "id": "mereke-91",
    "topic": "talk",
    "concepts": [
     "question"
@@ -57644,7 +57983,7 @@
    }
   },
   {
-   "id": "mereke-90",
+   "id": "mereke-92",
    "topic": "talk",
    "concepts": [
     "past",
@@ -57700,7 +58039,7 @@
    }
   },
   {
-   "id": "mereke-91",
+   "id": "mereke-93",
    "topic": "talk",
    "concepts": [
     "present-future"
@@ -57748,7 +58087,7 @@
    }
   },
   {
-   "id": "mereke-92",
+   "id": "mereke-94",
    "topic": "talk",
    "concepts": [
     "past"
@@ -57803,7 +58142,7 @@
    }
   },
   {
-   "id": "mereke-93",
+   "id": "mereke-95",
    "topic": "talk",
    "concepts": [
     "past"
@@ -57858,7 +58197,7 @@
    }
   },
   {
-   "id": "mereke-94",
+   "id": "mereke-96",
    "topic": "talk",
    "concepts": [
     "past",
@@ -57921,7 +58260,7 @@
    }
   },
   {
-   "id": "mereke-95",
+   "id": "mereke-97",
    "topic": "talk",
    "concepts": [
     "past",
@@ -57978,7 +58317,7 @@
    }
   },
   {
-   "id": "mereke-96",
+   "id": "mereke-98",
    "topic": "talk",
    "concepts": [
     "dative",
@@ -58035,7 +58374,7 @@
    }
   },
   {
-   "id": "mereke-97",
+   "id": "mereke-99",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -58093,7 +58432,7 @@
    }
   },
   {
-   "id": "mereke-98",
+   "id": "mereke-100",
    "topic": "talk",
    "concepts": [
     "kk-a2.these-days",
@@ -58152,7 +58491,7 @@
    }
   },
   {
-   "id": "mereke-99",
+   "id": "mereke-101",
    "topic": "talk",
    "concepts": [
     "kk-a2.helpers",
@@ -58212,7 +58551,7 @@
    }
   },
   {
-   "id": "mereke-100",
+   "id": "mereke-102",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -58270,7 +58609,7 @@
    }
   },
   {
-   "id": "mereke-101",
+   "id": "mereke-103",
    "topic": "talk",
    "concepts": [
     "copula"
@@ -58326,7 +58665,7 @@
    }
   },
   {
-   "id": "mereke-102",
+   "id": "mereke-104",
    "topic": "talk",
    "concepts": [
     "past",
@@ -65299,6 +65638,137 @@
    "id": "altai-24",
    "topic": "travel",
    "concepts": [
+    "kk-a2.after-doing",
+    "dative",
+    "past",
+    "ablative"
+   ],
+   "text": "Жұмыс біткеннен кейін үйге қайттық.",
+   "means": "After work finished we went home.",
+   "words": [
+    [
+     "Жұмыс",
+     "жұмыс"
+    ],
+    [
+     "біткеннен",
+     "біту"
+    ],
+    [
+     "кейін",
+     "кейін"
+    ],
+    [
+     "үйге",
+     "үй"
+    ],
+    [
+     "қайттық",
+     "қайту"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "work"
+    ],
+    [
+     "from having ended"
+    ],
+    [
+     "after"
+    ],
+    [
+     "to house"
+    ],
+    [
+     "we went back"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Жұмыс бітқаннан кейін үйге қайттық.",
+    "Жұмыс біткеннен кейін үйге кайттық."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "кейін",
+     "кейінді",
+     "кейіннің"
+    ]
+   }
+  },
+  {
+   "id": "altai-25",
+   "topic": "travel",
+   "concepts": [
+    "kk-a2.has-done",
+    "past",
+    "kk-a1.postpositions"
+   ],
+   "text": "Сен кеткен соң жаңбыр жауды.",
+   "means": "After you left, it rained.",
+   "words": [
+    [
+     "Сен",
+     "сен"
+    ],
+    [
+     "кеткен",
+     "кету"
+    ],
+    [
+     "соң",
+     "соң"
+    ],
+    [
+     "жаңбыр",
+     "жаңбыр"
+    ],
+    [
+     "жауды",
+     "жауу"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "you"
+    ],
+    [
+     "left"
+    ],
+    [
+     "after"
+    ],
+    [
+     "rain"
+    ],
+    [
+     "fell"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Сен кеткен сон жаңбыр жауды.",
+    "Сен кетқан соң жаңбыр жауды."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "соң",
+     "соңды",
+     "соңның"
+    ]
+   }
+  },
+  {
+   "id": "altai-26",
+   "topic": "travel",
+   "concepts": [
     "past",
     "ablative",
     "kk-a1.postpositions"
@@ -65354,7 +65824,7 @@
    }
   },
   {
-   "id": "altai-25",
+   "id": "altai-27",
    "topic": "travel",
    "concepts": [
     "dative",
@@ -65405,7 +65875,7 @@
    }
   },
   {
-   "id": "altai-26",
+   "id": "altai-28",
    "topic": "travel",
    "concepts": [
     "past",
@@ -65462,7 +65932,7 @@
    }
   },
   {
-   "id": "altai-27",
+   "id": "altai-29",
    "topic": "travel",
    "concepts": [
     "dative",
@@ -65512,7 +65982,7 @@
    }
   },
   {
-   "id": "altai-28",
+   "id": "altai-30",
    "topic": "travel",
    "concepts": [
     "copula"
@@ -65575,7 +66045,7 @@
    }
   },
   {
-   "id": "altai-29",
+   "id": "altai-31",
    "topic": "travel",
    "concepts": [
     "past"
@@ -65625,7 +66095,7 @@
    }
   },
   {
-   "id": "altai-30",
+   "id": "altai-32",
    "topic": "travel",
    "concepts": [
     "plural",
@@ -65683,7 +66153,7 @@
    }
   },
   {
-   "id": "altai-31",
+   "id": "altai-33",
    "topic": "travel",
    "concepts": [
     "kk-a2.helpers",
@@ -65740,7 +66210,7 @@
    }
   },
   {
-   "id": "altai-32",
+   "id": "altai-34",
    "topic": "travel",
    "concepts": [
     "ablative",
@@ -65792,7 +66262,7 @@
    }
   },
   {
-   "id": "altai-33",
+   "id": "altai-35",
    "topic": "travel",
    "concepts": [
     "kk-a2.lets",
@@ -65843,7 +66313,7 @@
    }
   },
   {
-   "id": "altai-34",
+   "id": "altai-36",
    "topic": "travel",
    "concepts": [
     "kk-a2.helpers",
@@ -65909,7 +66379,7 @@
    }
   },
   {
-   "id": "altai-35",
+   "id": "altai-37",
    "topic": "travel",
    "concepts": [
     "kk-a2.compare"
@@ -65965,7 +66435,7 @@
    }
   },
   {
-   "id": "altai-36",
+   "id": "altai-38",
    "topic": "travel",
    "concepts": [
     "locative"
@@ -66021,7 +66491,7 @@
    }
   },
   {
-   "id": "altai-37",
+   "id": "altai-39",
    "topic": "travel",
    "concepts": [
     "dative",
@@ -66072,7 +66542,7 @@
    }
   },
   {
-   "id": "altai-38",
+   "id": "altai-40",
    "topic": "travel",
    "concepts": [
     "past"
@@ -66122,7 +66592,7 @@
    }
   },
   {
-   "id": "altai-39",
+   "id": "altai-41",
    "topic": "travel",
    "concepts": [
     "present-future"
@@ -66163,7 +66633,7 @@
    }
   },
   {
-   "id": "altai-40",
+   "id": "altai-42",
    "topic": "travel",
    "concepts": [
     "locative",
@@ -66227,7 +66697,7 @@
    }
   },
   {
-   "id": "altai-41",
+   "id": "altai-43",
    "topic": "nature",
    "concepts": [
     "present-future"
@@ -66276,7 +66746,7 @@
    }
   },
   {
-   "id": "altai-42",
+   "id": "altai-44",
    "topic": "nature",
    "concepts": [
     "ablative",
@@ -66328,7 +66798,7 @@
    }
   },
   {
-   "id": "altai-43",
+   "id": "altai-45",
    "topic": "nature",
    "concepts": [
     "accusative",
@@ -66387,7 +66857,7 @@
    }
   },
   {
-   "id": "altai-44",
+   "id": "altai-46",
    "topic": "nature",
    "concepts": [
     "kk-a2.helpers",
@@ -66445,7 +66915,7 @@
    }
   },
   {
-   "id": "altai-45",
+   "id": "altai-47",
    "topic": "nature",
    "concepts": [
     "present-continuous"
@@ -66501,7 +66971,7 @@
    }
   },
   {
-   "id": "altai-46",
+   "id": "altai-48",
    "topic": "nature",
    "concepts": [
     "past",
@@ -66551,7 +67021,7 @@
    }
   },
   {
-   "id": "altai-47",
+   "id": "altai-49",
    "topic": "nature",
    "concepts": [
     "locative"
@@ -66599,7 +67069,7 @@
    }
   },
   {
-   "id": "altai-48",
+   "id": "altai-50",
    "topic": "nature",
    "concepts": [
     "kk-a2.like",
@@ -66658,7 +67128,7 @@
    }
   },
   {
-   "id": "altai-49",
+   "id": "altai-51",
    "topic": "nature",
    "concepts": [
     "locative"
@@ -66707,7 +67177,7 @@
    }
   },
   {
-   "id": "altai-50",
+   "id": "altai-52",
    "topic": "nature",
    "concepts": [
     "copula"
@@ -66763,7 +67233,7 @@
    }
   },
   {
-   "id": "altai-51",
+   "id": "altai-53",
    "topic": "nature",
    "concepts": [
     "past"
@@ -66812,7 +67282,7 @@
    }
   },
   {
-   "id": "altai-52",
+   "id": "altai-54",
    "topic": "nature",
    "concepts": [
     "kk-a2.helpers",
@@ -66864,7 +67334,7 @@
    }
   },
   {
-   "id": "altai-53",
+   "id": "altai-55",
    "topic": "nature",
    "concepts": [
     "ablative",
@@ -66915,7 +67385,7 @@
    }
   },
   {
-   "id": "altai-54",
+   "id": "altai-56",
    "topic": "nature",
    "concepts": [
     "kk-a1.place-words",
@@ -66981,7 +67451,7 @@
    }
   },
   {
-   "id": "altai-55",
+   "id": "altai-57",
    "topic": "nature",
    "concepts": [
     "genitive",
@@ -67039,7 +67509,7 @@
    }
   },
   {
-   "id": "altai-56",
+   "id": "altai-58",
    "topic": "nature",
    "concepts": [
     "dative",
@@ -67098,7 +67568,7 @@
    }
   },
   {
-   "id": "altai-57",
+   "id": "altai-59",
    "topic": "nature",
    "concepts": [
     "genitive",
@@ -67157,7 +67627,7 @@
    }
   },
   {
-   "id": "altai-58",
+   "id": "altai-60",
    "topic": "nature",
    "concepts": [
     "kk-a1.verb-last"
@@ -67206,7 +67676,7 @@
    }
   },
   {
-   "id": "altai-59",
+   "id": "altai-61",
    "topic": "nature",
    "concepts": [
     "past",
@@ -67256,7 +67726,7 @@
    }
   },
   {
-   "id": "altai-60",
+   "id": "altai-62",
    "topic": "nature",
    "concepts": [
     "past",
@@ -67306,7 +67776,7 @@
    }
   },
   {
-   "id": "altai-61",
+   "id": "altai-63",
    "topic": "travel",
    "concepts": [
     "kk-a2.when",
@@ -67369,16 +67839,16 @@
     "Біз ұйықтап жатқанда, бір дыбыс естілдік."
    ],
    "gap": {
-    "index": 3,
+    "index": 1,
     "options": [
-     "бір",
-     "бірді",
-     "бірдің"
+     "ұйықтап",
+     "ұйыктап",
+     "уйықтап"
     ]
    }
   },
   {
-   "id": "altai-62",
+   "id": "altai-64",
    "topic": "travel",
    "concepts": [
     "kk-a2.and-then",
@@ -67436,7 +67906,7 @@
    }
   },
   {
-   "id": "altai-63",
+   "id": "altai-65",
    "topic": "travel",
    "concepts": [
     "negation",
@@ -67488,7 +67958,7 @@
    }
   },
   {
-   "id": "altai-64",
+   "id": "altai-66",
    "topic": "travel",
    "concepts": [
     "kk-a2.helpers",
@@ -67538,7 +68008,7 @@
    }
   },
   {
-   "id": "altai-65",
+   "id": "altai-67",
    "topic": "travel",
    "concepts": [
     "ablative",
@@ -67583,7 +68053,7 @@
    }
   },
   {
-   "id": "altai-66",
+   "id": "altai-68",
    "topic": "travel",
    "concepts": [
     "dative",
@@ -67633,7 +68103,7 @@
    }
   },
   {
-   "id": "altai-67",
+   "id": "altai-69",
    "topic": "travel",
    "concepts": [
     "dative",
@@ -67693,7 +68163,7 @@
    }
   },
   {
-   "id": "altai-68",
+   "id": "altai-70",
    "topic": "travel",
    "concepts": [
     "kk-a2.and-then",
@@ -67750,7 +68220,7 @@
    }
   },
   {
-   "id": "altai-69",
+   "id": "altai-71",
    "topic": "travel",
    "concepts": [
     "past"
@@ -67820,7 +68290,7 @@
    }
   },
   {
-   "id": "altai-70",
+   "id": "altai-72",
    "topic": "travel",
    "concepts": [
     "past",
@@ -67892,7 +68362,7 @@
    }
   },
   {
-   "id": "altai-71",
+   "id": "altai-73",
    "topic": "travel",
    "concepts": [
     "dative",
@@ -67944,7 +68414,7 @@
    }
   },
   {
-   "id": "altai-72",
+   "id": "altai-74",
    "topic": "travel",
    "concepts": [
     "accusative",
@@ -67995,7 +68465,7 @@
    }
   },
   {
-   "id": "altai-73",
+   "id": "altai-75",
    "topic": "travel",
    "concepts": [
     "kk-a1.place-words",
@@ -68054,7 +68524,7 @@
    }
   },
   {
-   "id": "altai-74",
+   "id": "altai-76",
    "topic": "travel",
    "concepts": [
     "present-future"
@@ -68103,7 +68573,7 @@
    }
   },
   {
-   "id": "altai-75",
+   "id": "altai-77",
    "topic": "travel",
    "concepts": [
     "dative",
@@ -68168,7 +68638,7 @@
    }
   },
   {
-   "id": "altai-76",
+   "id": "altai-78",
    "topic": "travel",
    "concepts": [
     "dative",
@@ -68220,7 +68690,7 @@
    }
   },
   {
-   "id": "altai-77",
+   "id": "altai-79",
    "topic": "travel",
    "concepts": [
     "past"
@@ -68269,7 +68739,7 @@
    }
   },
   {
-   "id": "altai-78",
+   "id": "altai-80",
    "topic": "travel",
    "concepts": [
     "dative",
@@ -68318,7 +68788,7 @@
    }
   },
   {
-   "id": "altai-79",
+   "id": "altai-81",
    "topic": "travel",
    "concepts": [
     "kk-a2.helpers",
@@ -68374,7 +68844,7 @@
    }
   },
   {
-   "id": "altai-80",
+   "id": "altai-82",
    "topic": "travel",
    "concepts": [
     "accusative",
@@ -68425,7 +68895,7 @@
    }
   },
   {
-   "id": "altai-81",
+   "id": "altai-83",
    "topic": "travel",
    "concepts": [
     "kk-a2.and-then",
@@ -68492,7 +68962,7 @@
    }
   },
   {
-   "id": "altai-82",
+   "id": "altai-84",
    "topic": "travel",
    "concepts": [
     "kk-a1.verb-last"
@@ -68547,7 +69017,7 @@
    }
   },
   {
-   "id": "altai-83",
+   "id": "altai-85",
    "topic": "travel",
    "concepts": [
     "kk-a1.imperative",
@@ -68597,7 +69067,7 @@
    }
   },
   {
-   "id": "altai-84",
+   "id": "altai-86",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -68663,7 +69133,7 @@
    }
   },
   {
-   "id": "altai-85",
+   "id": "altai-87",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -68728,7 +69198,7 @@
    }
   },
   {
-   "id": "altai-86",
+   "id": "altai-88",
    "topic": "talk",
    "concepts": [
     "past",
@@ -68785,7 +69255,7 @@
    }
   },
   {
-   "id": "altai-87",
+   "id": "altai-89",
    "topic": "talk",
    "concepts": [
     "kk-a2.if",
@@ -68850,7 +69320,7 @@
    }
   },
   {
-   "id": "altai-88",
+   "id": "altai-90",
    "topic": "talk",
    "concepts": [
     "copula"
@@ -68906,7 +69376,7 @@
    }
   },
   {
-   "id": "altai-89",
+   "id": "altai-91",
    "topic": "talk",
    "concepts": [
     "dative",
@@ -68965,7 +69435,7 @@
    }
   },
   {
-   "id": "altai-90",
+   "id": "altai-92",
    "topic": "talk",
    "concepts": [
     "dative",
@@ -69022,7 +69492,7 @@
    }
   },
   {
-   "id": "altai-91",
+   "id": "altai-93",
    "topic": "talk",
    "concepts": [
     "past",
@@ -69086,7 +69556,7 @@
    }
   },
   {
-   "id": "altai-92",
+   "id": "altai-94",
    "topic": "talk",
    "concepts": [
     "past"
@@ -69142,7 +69612,7 @@
    }
   },
   {
-   "id": "altai-93",
+   "id": "altai-95",
    "topic": "talk",
    "concepts": [
     "copula"
@@ -69191,7 +69661,7 @@
    }
   },
   {
-   "id": "altai-94",
+   "id": "altai-96",
    "topic": "talk",
    "concepts": [
     "copula"
@@ -69240,7 +69710,7 @@
    }
   },
   {
-   "id": "altai-95",
+   "id": "altai-97",
    "topic": "talk",
    "concepts": [
     "past",
@@ -69290,7 +69760,7 @@
    }
   },
   {
-   "id": "altai-96",
+   "id": "altai-98",
    "topic": "talk",
    "concepts": [
     "kk-a2.habit",
@@ -69355,7 +69825,7 @@
    }
   },
   {
-   "id": "altai-97",
+   "id": "altai-99",
    "topic": "talk",
    "concepts": [
     "possessive",
@@ -69406,7 +69876,7 @@
    }
   },
   {
-   "id": "altai-98",
+   "id": "altai-100",
    "topic": "talk",
    "concepts": [
     "negation",
@@ -69450,7 +69920,7 @@
    }
   },
   {
-   "id": "altai-99",
+   "id": "altai-101",
    "topic": "talk",
    "concepts": [
     "past"
@@ -69506,7 +69976,7 @@
    }
   },
   {
-   "id": "altai-100",
+   "id": "altai-102",
    "topic": "talk",
    "concepts": [
     "kk-a2.may-it",
@@ -69558,7 +70028,7 @@
    }
   },
   {
-   "id": "altai-101",
+   "id": "altai-103",
    "topic": "talk",
    "concepts": [
     "past",
@@ -69615,7 +70085,7 @@
    }
   },
   {
-   "id": "altai-102",
+   "id": "altai-104",
    "topic": "talk",
    "concepts": [
     "dative",
@@ -72367,7 +72837,9 @@
     "zhol-63",
     "zhol-64",
     "zhol-65",
-    "zhol-66"
+    "zhol-66",
+    "zhol-67",
+    "zhol-68"
    ]
   },
   {
@@ -72470,14 +72942,12 @@
    "phrases": [],
    "concept": null,
    "items": [
-    "zhol-67",
-    "zhol-68",
     "zhol-69",
     "zhol-70",
-    "zhol-72",
     "zhol-71",
-    "zhol-73",
+    "zhol-72",
     "zhol-74",
+    "zhol-73",
     "zhol-75",
     "zhol-76",
     "zhol-77",
@@ -72492,7 +72962,9 @@
     "zhol-86",
     "zhol-87",
     "zhol-88",
-    "zhol-89"
+    "zhol-89",
+    "zhol-90",
+    "zhol-91"
    ]
   },
   {
@@ -72588,16 +73060,14 @@
    "phrases": [],
    "concept": null,
    "items": [
-    "zhol-90",
-    "zhol-91",
     "zhol-92",
     "zhol-93",
     "zhol-94",
     "zhol-95",
-    "zhol-97",
     "zhol-96",
-    "zhol-98",
+    "zhol-97",
     "zhol-99",
+    "zhol-98",
     "zhol-100",
     "zhol-101",
     "zhol-102",
@@ -72608,7 +73078,9 @@
     "zhol-107",
     "zhol-108",
     "zhol-109",
-    "zhol-110"
+    "zhol-110",
+    "zhol-111",
+    "zhol-112"
    ]
   },
   {
@@ -74047,7 +74519,9 @@
     "zhumys-izdeu-44",
     "zhumys-izdeu-45",
     "zhumys-izdeu-46",
-    "zhumys-izdeu-47"
+    "zhumys-izdeu-47",
+    "zhumys-izdeu-48",
+    "zhumys-izdeu-49"
    ]
   },
   {
@@ -74153,8 +74627,6 @@
    "phrases": [],
    "concept": null,
    "items": [
-    "zhumys-izdeu-48",
-    "zhumys-izdeu-49",
     "zhumys-izdeu-50",
     "zhumys-izdeu-51",
     "zhumys-izdeu-52",
@@ -74175,7 +74647,9 @@
     "zhumys-izdeu-67",
     "zhumys-izdeu-68",
     "zhumys-izdeu-69",
-    "zhumys-izdeu-70"
+    "zhumys-izdeu-70",
+    "zhumys-izdeu-71",
+    "zhumys-izdeu-72"
    ]
   },
   {
@@ -74275,18 +74749,16 @@
     "line": "What was said stays as it is, then деп and a verb: Ол «кешігемін» деп жазды, he wrote that he’d be late."
    },
    "items": [
-    "zhumys-izdeu-71",
-    "zhumys-izdeu-72",
     "zhumys-izdeu-73",
     "zhumys-izdeu-74",
     "zhumys-izdeu-75",
     "zhumys-izdeu-76",
     "zhumys-izdeu-77",
     "zhumys-izdeu-78",
-    "zhumys-izdeu-80",
     "zhumys-izdeu-79",
-    "zhumys-izdeu-81",
+    "zhumys-izdeu-80",
     "zhumys-izdeu-82",
+    "zhumys-izdeu-81",
     "zhumys-izdeu-83",
     "zhumys-izdeu-84",
     "zhumys-izdeu-85",
@@ -74296,7 +74768,9 @@
     "zhumys-izdeu-89",
     "zhumys-izdeu-90",
     "zhumys-izdeu-91",
-    "zhumys-izdeu-92"
+    "zhumys-izdeu-92",
+    "zhumys-izdeu-93",
+    "zhumys-izdeu-94"
    ]
   },
   {
@@ -74389,8 +74863,6 @@
    "phrases": [],
    "concept": null,
    "items": [
-    "zhumys-izdeu-93",
-    "zhumys-izdeu-94",
     "zhumys-izdeu-95",
     "zhumys-izdeu-96",
     "zhumys-izdeu-97",
@@ -74408,7 +74880,9 @@
     "zhumys-izdeu-109",
     "zhumys-izdeu-110",
     "zhumys-izdeu-111",
-    "zhumys-izdeu-112"
+    "zhumys-izdeu-112",
+    "zhumys-izdeu-113",
+    "zhumys-izdeu-114"
    ]
   },
   {
@@ -75463,9 +75937,11 @@
     "mereke-78",
     "mereke-79",
     "mereke-80",
-    "mereke-82",
     "mereke-81",
-    "mereke-83"
+    "mereke-82",
+    "mereke-84",
+    "mereke-83",
+    "mereke-85"
    ]
   },
   {
@@ -75551,8 +76027,6 @@
    "phrases": [],
    "concept": null,
    "items": [
-    "mereke-84",
-    "mereke-85",
     "mereke-86",
     "mereke-87",
     "mereke-88",
@@ -75569,7 +76043,9 @@
     "mereke-99",
     "mereke-100",
     "mereke-101",
-    "mereke-102"
+    "mereke-102",
+    "mereke-103",
+    "mereke-104"
    ]
   },
   {
@@ -76364,10 +76840,12 @@
     "altai-34",
     "altai-35",
     "altai-36",
-    "altai-38",
     "altai-37",
+    "altai-38",
+    "altai-40",
     "altai-39",
-    "altai-40"
+    "altai-41",
+    "altai-42"
    ]
   },
   {
@@ -76465,10 +76943,8 @@
    "phrases": [],
    "concept": null,
    "items": [
-    "altai-42",
-    "altai-41",
-    "altai-43",
     "altai-44",
+    "altai-43",
     "altai-45",
     "altai-46",
     "altai-47",
@@ -76484,7 +76960,9 @@
     "altai-57",
     "altai-58",
     "altai-59",
-    "altai-60"
+    "altai-60",
+    "altai-61",
+    "altai-62"
    ]
   },
   {
@@ -76578,19 +77056,17 @@
     "line": "The story in order: алдымен… сосын… Біз ұйықтап жатқанда, while we were sleeping. The past in -ып жатты sets the scene: қар жауып жатты."
    },
    "items": [
-    "altai-61",
-    "altai-62",
     "altai-63",
     "altai-64",
     "altai-65",
     "altai-66",
     "altai-67",
-    "altai-70",
-    "altai-71",
     "altai-68",
     "altai-69",
     "altai-72",
     "altai-73",
+    "altai-70",
+    "altai-71",
     "altai-74",
     "altai-75",
     "altai-76",
@@ -76600,7 +77076,9 @@
     "altai-80",
     "altai-81",
     "altai-82",
-    "altai-83"
+    "altai-83",
+    "altai-84",
+    "altai-85"
    ]
   },
   {
@@ -76684,8 +77162,6 @@
     "line": "Telling it afterwards: -ды for what you saw, -ған for what had happened, -атын for what you used to do. Сонда, then, and ақыры, in the end, hold the story together."
    },
    "items": [
-    "altai-84",
-    "altai-85",
     "altai-86",
     "altai-87",
     "altai-88",
@@ -76702,7 +77178,9 @@
     "altai-99",
     "altai-100",
     "altai-101",
-    "altai-102"
+    "altai-102",
+    "altai-103",
+    "altai-104"
    ]
   }
  ],

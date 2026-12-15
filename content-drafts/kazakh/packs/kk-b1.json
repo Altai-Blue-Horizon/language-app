@@ -8492,6 +8492,71 @@
    "id": "pikir-4",
    "topic": "talk",
    "concepts": [
+    "kk-b1.i-think",
+    "kk-a2.and-then",
+    "kk-a2.said-that",
+    "present-future"
+   ],
+   "text": "Ертең жаңбыр жауады деп ойлаймын.",
+   "means": "I think it will rain tomorrow.",
+   "words": [
+    [
+     "Ертең",
+     "ертең"
+    ],
+    [
+     "жаңбыр",
+     "жаңбыр"
+    ],
+    [
+     "жауады",
+     "жауу"
+    ],
+    [
+     "деп",
+     "деу"
+    ],
+    [
+     "ойлаймын",
+     "ойлау"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "tomorrow"
+    ],
+    [
+     "rain"
+    ],
+    [
+     "falls"
+    ],
+    [
+     "saying"
+    ],
+    [
+     "I think"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Ертең жаңбыр жауады деп ойлаймін.",
+    "Ертең жанбыр жауады деп ойлаймын."
+   ],
+   "gap": {
+    "index": 3,
+    "options": [
+     "деп",
+     "дэп"
+    ]
+   }
+  },
+  {
+   "id": "pikir-5",
+   "topic": "talk",
+   "concepts": [
     "negation",
     "present-future"
    ],
@@ -8545,7 +8610,7 @@
    }
   },
   {
-   "id": "pikir-5",
+   "id": "pikir-6",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -8610,7 +8675,7 @@
    }
   },
   {
-   "id": "pikir-6",
+   "id": "pikir-7",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -8675,7 +8740,7 @@
    }
   },
   {
-   "id": "pikir-7",
+   "id": "pikir-8",
    "topic": "talk",
    "concepts": [
     "kk-a1.verb-last"
@@ -8731,7 +8796,7 @@
    }
   },
   {
-   "id": "pikir-8",
+   "id": "pikir-9",
    "topic": "talk",
    "concepts": [
     "dative",
@@ -8789,7 +8854,7 @@
    }
   },
   {
-   "id": "pikir-9",
+   "id": "pikir-10",
    "topic": "talk",
    "concepts": [
     "possessive",
@@ -8862,7 +8927,7 @@
    }
   },
   {
-   "id": "pikir-10",
+   "id": "pikir-11",
    "topic": "talk",
    "concepts": [
     "kk-b1.i-think",
@@ -8928,7 +8993,7 @@
    }
   },
   {
-   "id": "pikir-11",
+   "id": "pikir-12",
    "topic": "talk",
    "concepts": [
     "possessive"
@@ -8977,7 +9042,7 @@
    }
   },
   {
-   "id": "pikir-12",
+   "id": "pikir-13",
    "topic": "talk",
    "concepts": [
     "dative",
@@ -9036,7 +9101,7 @@
    }
   },
   {
-   "id": "pikir-13",
+   "id": "pikir-14",
    "topic": "talk",
    "concepts": [
     "genitive",
@@ -9086,7 +9151,7 @@
    }
   },
   {
-   "id": "pikir-14",
+   "id": "pikir-15",
    "topic": "talk",
    "concepts": [
     "genitive",
@@ -9143,7 +9208,7 @@
    }
   },
   {
-   "id": "pikir-15",
+   "id": "pikir-16",
    "topic": "talk",
    "concepts": [
     "kk-a2.lets",
@@ -9209,7 +9274,7 @@
    }
   },
   {
-   "id": "pikir-16",
+   "id": "pikir-17",
    "topic": "talk",
    "concepts": [
     "kk-a1.imperative"
@@ -9258,7 +9323,7 @@
    }
   },
   {
-   "id": "pikir-17",
+   "id": "pikir-18",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -9310,7 +9375,7 @@
    }
   },
   {
-   "id": "pikir-18",
+   "id": "pikir-19",
    "topic": "talk",
    "concepts": [
     "kk-b1.each-other",
@@ -9360,7 +9425,7 @@
    }
   },
   {
-   "id": "pikir-19",
+   "id": "pikir-20",
    "topic": "talk",
    "concepts": [
     "kk-b1.each-other",
@@ -9419,7 +9484,7 @@
    }
   },
   {
-   "id": "pikir-20",
+   "id": "pikir-21",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -9464,7 +9529,7 @@
    }
   },
   {
-   "id": "pikir-21",
+   "id": "pikir-22",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -9516,7 +9581,7 @@
    }
   },
   {
-   "id": "pikir-22",
+   "id": "pikir-23",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -9588,7 +9653,7 @@
    }
   },
   {
-   "id": "pikir-23",
+   "id": "pikir-24",
    "topic": "talk",
    "concepts": [
     "instrumental",
@@ -9645,7 +9710,7 @@
    }
   },
   {
-   "id": "pikir-24",
+   "id": "pikir-25",
    "topic": "talk",
    "concepts": [
     "past"
@@ -9694,7 +9759,7 @@
    }
   },
   {
-   "id": "pikir-25",
+   "id": "pikir-26",
    "topic": "talk",
    "concepts": [
     "kk-a2.lets",
@@ -9758,7 +9823,7 @@
    }
   },
   {
-   "id": "pikir-26",
+   "id": "pikir-27",
    "topic": "talk",
    "concepts": [
     "possessive"
@@ -9809,7 +9874,7 @@
    }
   },
   {
-   "id": "pikir-27",
+   "id": "pikir-28",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -9868,7 +9933,7 @@
    }
   },
   {
-   "id": "pikir-28",
+   "id": "pikir-29",
    "topic": "talk",
    "concepts": [
     "kk-b1.although",
@@ -9919,7 +9984,7 @@
    }
   },
   {
-   "id": "pikir-29",
+   "id": "pikir-30",
    "topic": "talk",
    "concepts": [
     "kk-b1.although",
@@ -9979,7 +10044,74 @@
    }
   },
   {
-   "id": "pikir-30",
+   "id": "pikir-31",
+   "topic": "talk",
+   "concepts": [
+    "kk-b1.although",
+    "possessive",
+    "instrumental",
+    "present-future"
+   ],
+   "text": "Жас болғанымен, ол көп біледі.",
+   "means": "Although he’s young, he knows a lot.",
+   "words": [
+    [
+     "Жас",
+     "жас"
+    ],
+    [
+     "болғанымен,",
+     "болу"
+    ],
+    [
+     "ол",
+     "ол"
+    ],
+    [
+     "көп",
+     "көп"
+    ],
+    [
+     "біледі",
+     "білу"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "young"
+    ],
+    [
+     "although was"
+    ],
+    [
+     "he"
+    ],
+    [
+     "many"
+    ],
+    [
+     "knows"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Жас болғанымен, ол көп білемін.",
+    "Жас болгеніман, ол көп біледі."
+   ],
+   "gap": {
+    "index": 4,
+    "options": [
+     "біледі",
+     "білемін",
+     "білесің",
+     "білады"
+    ]
+   }
+  },
+  {
+   "id": "pikir-32",
    "topic": "talk",
    "concepts": [
     "kk-b1.although",
@@ -10046,7 +10178,7 @@
    }
   },
   {
-   "id": "pikir-31",
+   "id": "pikir-33",
    "topic": "talk",
    "concepts": [
     "dative",
@@ -10108,7 +10240,7 @@
    }
   },
   {
-   "id": "pikir-32",
+   "id": "pikir-34",
    "topic": "talk",
    "concepts": [
     "copula"
@@ -10170,7 +10302,7 @@
    }
   },
   {
-   "id": "pikir-33",
+   "id": "pikir-35",
    "topic": "talk",
    "concepts": [
     "past",
@@ -10227,7 +10359,7 @@
    }
   },
   {
-   "id": "pikir-34",
+   "id": "pikir-36",
    "topic": "talk",
    "concepts": [
     "past"
@@ -10289,7 +10421,7 @@
    }
   },
   {
-   "id": "pikir-35",
+   "id": "pikir-37",
    "topic": "talk",
    "concepts": [
     "present-future"
@@ -10351,7 +10483,7 @@
    }
   },
   {
-   "id": "pikir-36",
+   "id": "pikir-38",
    "topic": "talk",
    "concepts": [
     "kk-a2.has-done",
@@ -10402,7 +10534,7 @@
    }
   },
   {
-   "id": "pikir-37",
+   "id": "pikir-39",
    "topic": "talk",
    "concepts": [
     "possessive",
@@ -10453,7 +10585,7 @@
    }
   },
   {
-   "id": "pikir-38",
+   "id": "pikir-40",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -10496,7 +10628,7 @@
    }
   },
   {
-   "id": "pikir-39",
+   "id": "pikir-41",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -10549,7 +10681,7 @@
    }
   },
   {
-   "id": "pikir-40",
+   "id": "pikir-42",
    "topic": "talk",
    "concepts": [
     "past"
@@ -10598,7 +10730,7 @@
    }
   },
   {
-   "id": "pikir-41",
+   "id": "pikir-43",
    "topic": "talk",
    "concepts": [
     "kk-a1.postpositions"
@@ -10661,7 +10793,7 @@
    }
   },
   {
-   "id": "pikir-42",
+   "id": "pikir-44",
    "topic": "talk",
    "concepts": [
     "genitive",
@@ -10712,7 +10844,7 @@
    }
   },
   {
-   "id": "pikir-43",
+   "id": "pikir-45",
    "topic": "talk",
    "concepts": [
     "kk-a2.with-without",
@@ -10777,7 +10909,7 @@
    }
   },
   {
-   "id": "pikir-44",
+   "id": "pikir-46",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -10828,7 +10960,7 @@
    }
   },
   {
-   "id": "pikir-45",
+   "id": "pikir-47",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -10872,7 +11004,7 @@
    }
   },
   {
-   "id": "pikir-46",
+   "id": "pikir-48",
    "topic": "talk",
    "concepts": [
     "kk-a2.like",
@@ -10924,7 +11056,7 @@
    }
   },
   {
-   "id": "pikir-47",
+   "id": "pikir-49",
    "topic": "talk",
    "concepts": [
     "copula"
@@ -10973,7 +11105,7 @@
    }
   },
   {
-   "id": "pikir-48",
+   "id": "pikir-50",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -11025,7 +11157,7 @@
    }
   },
   {
-   "id": "pikir-49",
+   "id": "pikir-51",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -11077,7 +11209,7 @@
    }
   },
   {
-   "id": "pikir-50",
+   "id": "pikir-52",
    "topic": "talk",
    "concepts": [
     "genitive",
@@ -11135,7 +11267,7 @@
    }
   },
   {
-   "id": "pikir-51",
+   "id": "pikir-53",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -11187,7 +11319,7 @@
    }
   },
   {
-   "id": "pikir-52",
+   "id": "pikir-54",
    "topic": "talk",
    "concepts": [
     "kk-a2.has-done",
@@ -11244,7 +11376,7 @@
    }
   },
   {
-   "id": "pikir-53",
+   "id": "pikir-55",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -11295,7 +11427,7 @@
    }
   },
   {
-   "id": "pikir-54",
+   "id": "pikir-56",
    "topic": "talk",
    "concepts": [
     "past",
@@ -11366,7 +11498,7 @@
    }
   },
   {
-   "id": "pikir-55",
+   "id": "pikir-57",
    "topic": "talk",
    "concepts": [
     "past",
@@ -11437,7 +11569,7 @@
    }
   },
   {
-   "id": "pikir-56",
+   "id": "pikir-58",
    "topic": "talk",
    "concepts": [
     "bar-zhoq"
@@ -11499,7 +11631,7 @@
    }
   },
   {
-   "id": "pikir-57",
+   "id": "pikir-59",
    "topic": "talk",
    "concepts": [
     "present-future"
@@ -11568,7 +11700,7 @@
    }
   },
   {
-   "id": "pikir-58",
+   "id": "pikir-60",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -11632,7 +11764,7 @@
    }
   },
   {
-   "id": "pikir-59",
+   "id": "pikir-61",
    "topic": "talk",
    "concepts": [
     "past",
@@ -11697,7 +11829,7 @@
    }
   },
   {
-   "id": "pikir-60",
+   "id": "pikir-62",
    "topic": "talk",
    "concepts": [],
    "chunks": [
@@ -11741,7 +11873,7 @@
    }
   },
   {
-   "id": "pikir-61",
+   "id": "pikir-63",
    "topic": "talk",
    "concepts": [
     "kk-a2.has-done",
@@ -11804,7 +11936,7 @@
    }
   },
   {
-   "id": "pikir-62",
+   "id": "pikir-64",
    "topic": "talk",
    "concepts": [
     "possessive"
@@ -11859,7 +11991,7 @@
    }
   },
   {
-   "id": "pikir-63",
+   "id": "pikir-65",
    "topic": "talk",
    "concepts": [
     "kk-b1.someone",
@@ -11917,7 +12049,7 @@
    }
   },
   {
-   "id": "pikir-64",
+   "id": "pikir-66",
    "topic": "talk",
    "concepts": [
     "genitive",
@@ -11968,7 +12100,7 @@
    }
   },
   {
-   "id": "pikir-65",
+   "id": "pikir-67",
    "topic": "talk",
    "concepts": [
     "dative",
@@ -12032,7 +12164,7 @@
    }
   },
   {
-   "id": "pikir-66",
+   "id": "pikir-68",
    "topic": "talk",
    "concepts": [
     "kk-a2.with-without",
@@ -12089,7 +12221,7 @@
    }
   },
   {
-   "id": "pikir-67",
+   "id": "pikir-69",
    "topic": "talk",
    "concepts": [
     "kk-a2.with-without"
@@ -12145,7 +12277,7 @@
    }
   },
   {
-   "id": "pikir-68",
+   "id": "pikir-70",
    "topic": "places",
    "concepts": [
     "locative"
@@ -12206,7 +12338,7 @@
    }
   },
   {
-   "id": "pikir-69",
+   "id": "pikir-71",
    "topic": "places",
    "concepts": [
     "possessive",
@@ -12276,7 +12408,7 @@
    }
   },
   {
-   "id": "pikir-70",
+   "id": "pikir-72",
    "topic": "places",
    "concepts": [
     "genitive",
@@ -12342,7 +12474,7 @@
    }
   },
   {
-   "id": "pikir-71",
+   "id": "pikir-73",
    "topic": "places",
    "concepts": [
     "kk-a2.may-it"
@@ -12398,7 +12530,7 @@
    }
   },
   {
-   "id": "pikir-72",
+   "id": "pikir-74",
    "topic": "places",
    "concepts": [
     "accusative",
@@ -12455,7 +12587,7 @@
    }
   },
   {
-   "id": "pikir-73",
+   "id": "pikir-75",
    "topic": "places",
    "concepts": [
     "past",
@@ -12514,7 +12646,7 @@
    }
   },
   {
-   "id": "pikir-74",
+   "id": "pikir-76",
    "topic": "places",
    "concepts": [
     "possessive",
@@ -12557,7 +12689,7 @@
    }
   },
   {
-   "id": "pikir-75",
+   "id": "pikir-77",
    "topic": "places",
    "concepts": [
     "possessive",
@@ -12621,7 +12753,7 @@
    }
   },
   {
-   "id": "pikir-76",
+   "id": "pikir-78",
    "topic": "places",
    "concepts": [
     "possessive",
@@ -12679,7 +12811,7 @@
    }
   },
   {
-   "id": "pikir-77",
+   "id": "pikir-79",
    "topic": "places",
    "concepts": [
     "locative",
@@ -12737,7 +12869,7 @@
    }
   },
   {
-   "id": "pikir-78",
+   "id": "pikir-80",
    "topic": "places",
    "concepts": [
     "copula"
@@ -12789,7 +12921,7 @@
    }
   },
   {
-   "id": "pikir-79",
+   "id": "pikir-81",
    "topic": "places",
    "concepts": [
     "accusative",
@@ -12855,7 +12987,7 @@
    }
   },
   {
-   "id": "pikir-80",
+   "id": "pikir-82",
    "topic": "places",
    "concepts": [
     "plural",
@@ -12913,7 +13045,7 @@
    }
   },
   {
-   "id": "pikir-81",
+   "id": "pikir-83",
    "topic": "places",
    "concepts": [
     "dative",
@@ -12971,7 +13103,7 @@
    }
   },
   {
-   "id": "pikir-82",
+   "id": "pikir-84",
    "topic": "places",
    "concepts": [
     "question",
@@ -13021,7 +13153,7 @@
    }
   },
   {
-   "id": "pikir-83",
+   "id": "pikir-85",
    "topic": "places",
    "concepts": [
     "dative",
@@ -13086,7 +13218,7 @@
    }
   },
   {
-   "id": "pikir-84",
+   "id": "pikir-86",
    "topic": "places",
    "concepts": [
     "dative",
@@ -13145,7 +13277,7 @@
    }
   },
   {
-   "id": "pikir-85",
+   "id": "pikir-87",
    "topic": "places",
    "concepts": [
     "locative",
@@ -13216,7 +13348,7 @@
    }
   },
   {
-   "id": "pikir-86",
+   "id": "pikir-88",
    "topic": "places",
    "concepts": [
     "dative",
@@ -13273,7 +13405,7 @@
    }
   },
   {
-   "id": "pikir-87",
+   "id": "pikir-89",
    "topic": "places",
    "concepts": [
     "dative",
@@ -13330,7 +13462,7 @@
    }
   },
   {
-   "id": "pikir-88",
+   "id": "pikir-90",
    "topic": "places",
    "concepts": [
     "accusative",
@@ -13382,7 +13514,7 @@
    }
   },
   {
-   "id": "pikir-89",
+   "id": "pikir-91",
    "topic": "talk",
    "concepts": [
     "past",
@@ -13446,7 +13578,7 @@
    }
   },
   {
-   "id": "pikir-90",
+   "id": "pikir-92",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -13504,7 +13636,7 @@
    }
   },
   {
-   "id": "pikir-91",
+   "id": "pikir-93",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -13554,7 +13686,7 @@
    }
   },
   {
-   "id": "pikir-92",
+   "id": "pikir-94",
    "topic": "talk",
    "concepts": [
     "dative",
@@ -13611,7 +13743,7 @@
    }
   },
   {
-   "id": "pikir-93",
+   "id": "pikir-95",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -13654,7 +13786,7 @@
    }
   },
   {
-   "id": "pikir-94",
+   "id": "pikir-96",
    "topic": "talk",
    "concepts": [
     "locative"
@@ -13710,7 +13842,7 @@
    }
   },
   {
-   "id": "pikir-95",
+   "id": "pikir-97",
    "topic": "talk",
    "concepts": [
     "copula"
@@ -13766,7 +13898,7 @@
    }
   },
   {
-   "id": "pikir-96",
+   "id": "pikir-98",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -13818,7 +13950,7 @@
    }
   },
   {
-   "id": "pikir-97",
+   "id": "pikir-99",
    "topic": "talk",
    "concepts": [
     "kk-a1.imperative"
@@ -13860,7 +13992,7 @@
    }
   },
   {
-   "id": "pikir-98",
+   "id": "pikir-100",
    "topic": "talk",
    "concepts": [
     "kk-a2.has-done",
@@ -13917,7 +14049,7 @@
    }
   },
   {
-   "id": "pikir-99",
+   "id": "pikir-101",
    "topic": "talk",
    "concepts": [
     "negation",
@@ -13974,7 +14106,7 @@
    }
   },
   {
-   "id": "pikir-100",
+   "id": "pikir-102",
    "topic": "talk",
    "concepts": [
     "negation",
@@ -14024,7 +14156,7 @@
    }
   },
   {
-   "id": "pikir-101",
+   "id": "pikir-103",
    "topic": "talk",
    "concepts": [
     "past",
@@ -14082,7 +14214,7 @@
    }
   },
   {
-   "id": "pikir-102",
+   "id": "pikir-104",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -14141,7 +14273,7 @@
    }
   },
   {
-   "id": "pikir-103",
+   "id": "pikir-105",
    "topic": "talk",
    "concepts": [
     "locative",
@@ -14209,7 +14341,7 @@
    }
   },
   {
-   "id": "pikir-104",
+   "id": "pikir-106",
    "topic": "talk",
    "concepts": [
     "present-future"
@@ -14265,7 +14397,7 @@
    }
   },
   {
-   "id": "pikir-105",
+   "id": "pikir-107",
    "topic": "talk",
    "concepts": [
     "dative",
@@ -14310,7 +14442,7 @@
    }
   },
   {
-   "id": "pikir-106",
+   "id": "pikir-108",
    "topic": "talk",
    "concepts": [
     "negation"
@@ -14373,7 +14505,7 @@
    }
   },
   {
-   "id": "pikir-107",
+   "id": "pikir-109",
    "topic": "talk",
    "concepts": [
     "past",
@@ -15609,10 +15741,11 @@
     "Хатты «құрметпен» деп бітірамын."
    ],
    "gap": {
-    "index": 2,
+    "index": 0,
     "options": [
-     "деп",
-     "дэп"
+     "Хатты",
+     "Хатқа",
+     "Хаттың"
     ]
    }
   },
@@ -28688,8 +28821,8 @@
    "concepts": [
     "kk-b1.would",
     "past",
-    "kk-a2.probably",
-    "plural"
+    "plural",
+    "possessive"
    ],
    "text": "Келер едім, бірақ уақытым жоқ.",
    "means": "I would come, but I have no time.",
@@ -43450,7 +43583,7 @@
     "kk-b1.would",
     "past",
     "kk-a2.if",
-    "kk-a2.probably"
+    "negation"
    ],
    "text": "Қорық болмаса, киік қалмас еді.",
    "means": "If there were no reserve, there would be no saiga left.",
@@ -43516,7 +43649,7 @@
     "kk-b1.would",
     "past",
     "kk-a2.if",
-    "kk-a2.probably"
+    "possessive"
    ],
    "text": "Уақытым болса, ерікті болар едім.",
    "means": "If I had time, I’d be a volunteer.",
@@ -43582,7 +43715,7 @@
     "kk-b1.would",
     "past",
     "kk-a2.if",
-    "kk-a2.probably"
+    "negation"
    ],
    "text": "Заң болмаса, аң азаяр еді.",
    "means": "If there were no law, there’d be fewer wild animals.",
@@ -53436,11 +53569,11 @@
     "Ол ескі үйден бір хат тауіпті."
    ],
    "gap": {
-    "index": 4,
+    "index": 3,
     "options": [
-     "хат",
-     "хаттың",
-     "хатқа"
+     "бір",
+     "бірді",
+     "бірдің"
     ]
    }
   },
@@ -62824,6 +62957,108 @@
    "id": "aqparat-5",
    "topic": "talk",
    "concepts": [
+    "kk-b1.about-to",
+    "kk-a2.intend",
+    "locative"
+   ],
+   "text": "Концерт алаңда өтпек.",
+   "means": "The concert is to take place on the square.",
+   "words": [
+    [
+     "Концерт",
+     "концерт"
+    ],
+    [
+     "алаңда",
+     "алаң"
+    ],
+    [
+     "өтпек",
+     "өту"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "concert"
+    ],
+    [
+     "at square"
+    ],
+    [
+     "he/she intends to pass"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Концерт алаңде өтпек.",
+    "Концерт алаңда өтпақ."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "өтпек",
+     "өтпақ",
+     "өтмек",
+     "отпек"
+    ]
+   }
+  },
+  {
+   "id": "aqparat-6",
+   "topic": "talk",
+   "concepts": [
+    "kk-b1.about-to",
+    "kk-a2.intend"
+   ],
+   "text": "Сабақ ертең басталмақ.",
+   "means": "The lesson is to begin tomorrow.",
+   "words": [
+    [
+     "Сабақ",
+     "сабақ"
+    ],
+    [
+     "ертең",
+     "ертең"
+    ],
+    [
+     "басталмақ",
+     "басталу"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "lesson"
+    ],
+    [
+     "tomorrow"
+    ],
+    [
+     "he/she intends to begin"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Сабақ ертең басталмек.",
+    "Сабак ертең басталмақ."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "ертең",
+     "ертеңді",
+     "ертеңнің"
+    ]
+   }
+  },
+  {
+   "id": "aqparat-7",
+   "topic": "talk",
+   "concepts": [
     "past",
     "kk-a1.postpositions"
    ],
@@ -62885,7 +63120,7 @@
    }
   },
   {
-   "id": "aqparat-6",
+   "id": "aqparat-8",
    "topic": "talk",
    "concepts": [
     "locative",
@@ -62942,7 +63177,7 @@
    }
   },
   {
-   "id": "aqparat-7",
+   "id": "aqparat-9",
    "topic": "talk",
    "concepts": [
     "past",
@@ -63015,7 +63250,7 @@
    }
   },
   {
-   "id": "aqparat-8",
+   "id": "aqparat-10",
    "topic": "talk",
    "concepts": [
     "past"
@@ -63064,7 +63299,7 @@
    }
   },
   {
-   "id": "aqparat-9",
+   "id": "aqparat-11",
    "topic": "talk",
    "concepts": [
     "kk-b1.inside-question",
@@ -63130,7 +63365,7 @@
    }
   },
   {
-   "id": "aqparat-10",
+   "id": "aqparat-12",
    "topic": "talk",
    "concepts": [
     "dative",
@@ -63196,7 +63431,7 @@
    }
   },
   {
-   "id": "aqparat-11",
+   "id": "aqparat-13",
    "topic": "talk",
    "concepts": [
     "past",
@@ -63261,7 +63496,7 @@
    }
   },
   {
-   "id": "aqparat-12",
+   "id": "aqparat-14",
    "topic": "talk",
    "concepts": [
     "present-continuous",
@@ -63332,7 +63567,7 @@
    }
   },
   {
-   "id": "aqparat-13",
+   "id": "aqparat-15",
    "topic": "talk",
    "concepts": [
     "past",
@@ -63383,7 +63618,7 @@
    }
   },
   {
-   "id": "aqparat-14",
+   "id": "aqparat-16",
    "topic": "talk",
    "concepts": [
     "question"
@@ -63439,7 +63674,7 @@
    }
   },
   {
-   "id": "aqparat-15",
+   "id": "aqparat-17",
    "topic": "talk",
    "concepts": [
     "kk-a2.like",
@@ -63491,7 +63726,7 @@
    }
   },
   {
-   "id": "aqparat-16",
+   "id": "aqparat-18",
    "topic": "talk",
    "concepts": [
     "dative",
@@ -63550,7 +63785,7 @@
    }
   },
   {
-   "id": "aqparat-17",
+   "id": "aqparat-19",
    "topic": "talk",
    "concepts": [
     "present-future"
@@ -63607,7 +63842,7 @@
    }
   },
   {
-   "id": "aqparat-18",
+   "id": "aqparat-20",
    "topic": "talk",
    "concepts": [
     "kk-b1.in-progress",
@@ -63667,7 +63902,7 @@
    }
   },
   {
-   "id": "aqparat-19",
+   "id": "aqparat-21",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -63725,7 +63960,7 @@
    }
   },
   {
-   "id": "aqparat-20",
+   "id": "aqparat-22",
    "topic": "talk",
    "concepts": [
     "genitive",
@@ -63783,7 +64018,7 @@
    }
   },
   {
-   "id": "aqparat-21",
+   "id": "aqparat-23",
    "topic": "talk",
    "concepts": [
     "dative"
@@ -63840,7 +64075,7 @@
    }
   },
   {
-   "id": "aqparat-22",
+   "id": "aqparat-24",
    "topic": "talk",
    "concepts": [
     "kk-a2.is-done",
@@ -63899,7 +64134,7 @@
    }
   },
   {
-   "id": "aqparat-23",
+   "id": "aqparat-25",
    "topic": "talk",
    "concepts": [
     "past",
@@ -63956,7 +64191,7 @@
    }
   },
   {
-   "id": "aqparat-24",
+   "id": "aqparat-26",
    "topic": "talk",
    "concepts": [
     "dative"
@@ -64006,7 +64241,7 @@
    }
   },
   {
-   "id": "aqparat-25",
+   "id": "aqparat-27",
    "topic": "talk",
    "concepts": [
     "dative",
@@ -64066,7 +64301,7 @@
    }
   },
   {
-   "id": "aqparat-26",
+   "id": "aqparat-28",
    "topic": "talk",
    "concepts": [
     "past",
@@ -64124,7 +64359,7 @@
    }
   },
   {
-   "id": "aqparat-27",
+   "id": "aqparat-29",
    "topic": "talk",
    "concepts": [
     "past",
@@ -64182,7 +64417,7 @@
    }
   },
   {
-   "id": "aqparat-28",
+   "id": "aqparat-30",
    "topic": "talk",
    "concepts": [
     "past",
@@ -64241,7 +64476,7 @@
    }
   },
   {
-   "id": "aqparat-29",
+   "id": "aqparat-31",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -64306,7 +64541,7 @@
    }
   },
   {
-   "id": "aqparat-30",
+   "id": "aqparat-32",
    "topic": "talk",
    "concepts": [
     "copula"
@@ -64355,7 +64590,7 @@
    }
   },
   {
-   "id": "aqparat-31",
+   "id": "aqparat-33",
    "topic": "talk",
    "concepts": [
     "kk-a1.numbers",
@@ -64419,7 +64654,7 @@
    }
   },
   {
-   "id": "aqparat-32",
+   "id": "aqparat-34",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -64471,7 +64706,7 @@
    }
   },
   {
-   "id": "aqparat-33",
+   "id": "aqparat-35",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -64522,7 +64757,7 @@
    }
   },
   {
-   "id": "aqparat-34",
+   "id": "aqparat-36",
    "topic": "talk",
    "concepts": [
     "kk-b1.had-done",
@@ -64589,7 +64824,7 @@
    }
   },
   {
-   "id": "aqparat-35",
+   "id": "aqparat-37",
    "topic": "talk",
    "concepts": [
     "dative",
@@ -64647,7 +64882,7 @@
    }
   },
   {
-   "id": "aqparat-36",
+   "id": "aqparat-38",
    "topic": "talk",
    "concepts": [
     "kk-b1.inside-question",
@@ -64707,7 +64942,7 @@
    }
   },
   {
-   "id": "aqparat-37",
+   "id": "aqparat-39",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -64759,7 +64994,7 @@
    }
   },
   {
-   "id": "aqparat-38",
+   "id": "aqparat-40",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -64819,7 +65054,7 @@
    }
   },
   {
-   "id": "aqparat-39",
+   "id": "aqparat-41",
    "topic": "talk",
    "concepts": [
     "copula"
@@ -64867,7 +65102,7 @@
    }
   },
   {
-   "id": "aqparat-40",
+   "id": "aqparat-42",
    "topic": "talk",
    "concepts": [
     "past"
@@ -64922,7 +65157,7 @@
    }
   },
   {
-   "id": "aqparat-41",
+   "id": "aqparat-43",
    "topic": "nature",
    "concepts": [
     "ablative",
@@ -64980,7 +65215,7 @@
    }
   },
   {
-   "id": "aqparat-42",
+   "id": "aqparat-44",
    "topic": "nature",
    "concepts": [
     "dative",
@@ -65039,7 +65274,7 @@
    }
   },
   {
-   "id": "aqparat-43",
+   "id": "aqparat-45",
    "topic": "nature",
    "concepts": [
     "present-future"
@@ -65095,7 +65330,7 @@
    }
   },
   {
-   "id": "aqparat-44",
+   "id": "aqparat-46",
    "topic": "nature",
    "concepts": [
     "copula"
@@ -65151,7 +65386,7 @@
    }
   },
   {
-   "id": "aqparat-45",
+   "id": "aqparat-47",
    "topic": "nature",
    "concepts": [
     "locative",
@@ -65208,7 +65443,7 @@
    }
   },
   {
-   "id": "aqparat-46",
+   "id": "aqparat-48",
    "topic": "nature",
    "concepts": [
     "dative",
@@ -65265,7 +65500,7 @@
    }
   },
   {
-   "id": "aqparat-47",
+   "id": "aqparat-49",
    "topic": "nature",
    "concepts": [
     "locative"
@@ -65314,7 +65549,7 @@
    }
   },
   {
-   "id": "aqparat-48",
+   "id": "aqparat-50",
    "topic": "nature",
    "concepts": [
     "present-future"
@@ -65370,7 +65605,7 @@
    }
   },
   {
-   "id": "aqparat-49",
+   "id": "aqparat-51",
    "topic": "nature",
    "concepts": [
     "dative",
@@ -65427,7 +65662,7 @@
    }
   },
   {
-   "id": "aqparat-50",
+   "id": "aqparat-52",
    "topic": "nature",
    "concepts": [
     "past"
@@ -65476,7 +65711,7 @@
    }
   },
   {
-   "id": "aqparat-51",
+   "id": "aqparat-53",
    "topic": "nature",
    "concepts": [
     "past"
@@ -65518,7 +65753,7 @@
    }
   },
   {
-   "id": "aqparat-52",
+   "id": "aqparat-54",
    "topic": "nature",
    "concepts": [
     "dative",
@@ -65583,7 +65818,7 @@
    }
   },
   {
-   "id": "aqparat-53",
+   "id": "aqparat-55",
    "topic": "nature",
    "concepts": [
     "locative",
@@ -65646,7 +65881,7 @@
    }
   },
   {
-   "id": "aqparat-54",
+   "id": "aqparat-56",
    "topic": "nature",
    "concepts": [
     "past",
@@ -65696,7 +65931,7 @@
    }
   },
   {
-   "id": "aqparat-55",
+   "id": "aqparat-57",
    "topic": "nature",
    "concepts": [
     "present-future"
@@ -65759,7 +65994,7 @@
    }
   },
   {
-   "id": "aqparat-56",
+   "id": "aqparat-58",
    "topic": "nature",
    "concepts": [
     "possessive",
@@ -65817,7 +66052,7 @@
    }
   },
   {
-   "id": "aqparat-57",
+   "id": "aqparat-59",
    "topic": "nature",
    "concepts": [
     "locative",
@@ -65873,7 +66108,7 @@
    }
   },
   {
-   "id": "aqparat-58",
+   "id": "aqparat-60",
    "topic": "nature",
    "concepts": [
     "plural",
@@ -65936,7 +66171,7 @@
    }
   },
   {
-   "id": "aqparat-59",
+   "id": "aqparat-61",
    "topic": "nature",
    "concepts": [
     "instrumental",
@@ -65986,7 +66221,7 @@
    }
   },
   {
-   "id": "aqparat-60",
+   "id": "aqparat-62",
    "topic": "nature",
    "concepts": [
     "kk-a2.compare",
@@ -66050,7 +66285,7 @@
    }
   },
   {
-   "id": "aqparat-61",
+   "id": "aqparat-63",
    "topic": "nature",
    "concepts": [
     "dative",
@@ -66129,7 +66364,7 @@
    }
   },
   {
-   "id": "aqparat-62",
+   "id": "aqparat-64",
    "topic": "nature",
    "concepts": [
     "dative",
@@ -66200,7 +66435,7 @@
    }
   },
   {
-   "id": "aqparat-63",
+   "id": "aqparat-65",
    "topic": "talk",
    "concepts": [
     "past",
@@ -66257,7 +66492,7 @@
    }
   },
   {
-   "id": "aqparat-64",
+   "id": "aqparat-66",
    "topic": "talk",
    "concepts": [
     "genitive",
@@ -66313,7 +66548,7 @@
    }
   },
   {
-   "id": "aqparat-65",
+   "id": "aqparat-67",
    "topic": "talk",
    "concepts": [
     "kk-b1.each-other",
@@ -66372,7 +66607,7 @@
    }
   },
   {
-   "id": "aqparat-66",
+   "id": "aqparat-68",
    "topic": "talk",
    "concepts": [
     "kk-b1.each-other",
@@ -66425,7 +66660,7 @@
    }
   },
   {
-   "id": "aqparat-67",
+   "id": "aqparat-69",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -66482,7 +66717,7 @@
    }
   },
   {
-   "id": "aqparat-68",
+   "id": "aqparat-70",
    "topic": "talk",
    "concepts": [
     "ablative",
@@ -66532,7 +66767,7 @@
    }
   },
   {
-   "id": "aqparat-69",
+   "id": "aqparat-71",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -66589,7 +66824,7 @@
    }
   },
   {
-   "id": "aqparat-70",
+   "id": "aqparat-72",
    "topic": "talk",
    "concepts": [
     "question",
@@ -66667,7 +66902,7 @@
    }
   },
   {
-   "id": "aqparat-71",
+   "id": "aqparat-73",
    "topic": "talk",
    "concepts": [
     "copula"
@@ -66716,7 +66951,7 @@
    }
   },
   {
-   "id": "aqparat-72",
+   "id": "aqparat-74",
    "topic": "talk",
    "concepts": [
     "kk-a1.must"
@@ -66772,7 +67007,7 @@
    }
   },
   {
-   "id": "aqparat-73",
+   "id": "aqparat-75",
    "topic": "talk",
    "concepts": [
     "locative"
@@ -66821,7 +67056,7 @@
    }
   },
   {
-   "id": "aqparat-74",
+   "id": "aqparat-76",
    "topic": "talk",
    "concepts": [
     "locative",
@@ -66878,7 +67113,7 @@
    }
   },
   {
-   "id": "aqparat-75",
+   "id": "aqparat-77",
    "topic": "talk",
    "concepts": [
     "dative",
@@ -66942,7 +67177,7 @@
    }
   },
   {
-   "id": "aqparat-76",
+   "id": "aqparat-78",
    "topic": "talk",
    "concepts": [
     "kk-a2.is-done",
@@ -66992,7 +67227,7 @@
    }
   },
   {
-   "id": "aqparat-77",
+   "id": "aqparat-79",
    "topic": "talk",
    "concepts": [
     "past",
@@ -67044,7 +67279,7 @@
    }
   },
   {
-   "id": "aqparat-78",
+   "id": "aqparat-80",
    "topic": "talk",
    "concepts": [
     "present-future"
@@ -67101,7 +67336,7 @@
    }
   },
   {
-   "id": "aqparat-79",
+   "id": "aqparat-81",
    "topic": "talk",
    "concepts": [
     "plural",
@@ -67161,7 +67396,7 @@
    }
   },
   {
-   "id": "aqparat-80",
+   "id": "aqparat-82",
    "topic": "talk",
    "concepts": [
     "kk-a1.postpositions"
@@ -67224,7 +67459,7 @@
    }
   },
   {
-   "id": "aqparat-81",
+   "id": "aqparat-83",
    "topic": "talk",
    "concepts": [
     "present-continuous"
@@ -67273,7 +67508,7 @@
    }
   },
   {
-   "id": "aqparat-82",
+   "id": "aqparat-84",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -67345,7 +67580,7 @@
    }
   },
   {
-   "id": "aqparat-83",
+   "id": "aqparat-85",
    "topic": "talk",
    "concepts": [
     "genitive",
@@ -67400,7 +67635,7 @@
    }
   },
   {
-   "id": "aqparat-84",
+   "id": "aqparat-86",
    "topic": "talk",
    "concepts": [
     "kk-a1.verb-last"
@@ -67456,7 +67691,7 @@
    }
   },
   {
-   "id": "aqparat-85",
+   "id": "aqparat-87",
    "topic": "talk",
    "concepts": [
     "dative",
@@ -67514,7 +67749,7 @@
    }
   },
   {
-   "id": "aqparat-86",
+   "id": "aqparat-88",
    "topic": "talk",
    "concepts": [
     "negation",
@@ -67557,7 +67792,7 @@
    }
   },
   {
-   "id": "aqparat-87",
+   "id": "aqparat-89",
    "topic": "talk",
    "concepts": [
     "genitive",
@@ -67614,7 +67849,7 @@
    }
   },
   {
-   "id": "aqparat-88",
+   "id": "aqparat-90",
    "topic": "talk",
    "concepts": [
     "kk-b1.inside-question",
@@ -67679,7 +67914,7 @@
    }
   },
   {
-   "id": "aqparat-89",
+   "id": "aqparat-91",
    "topic": "talk",
    "concepts": [
     "kk-b1.inside-question",
@@ -67745,7 +67980,7 @@
    }
   },
   {
-   "id": "aqparat-90",
+   "id": "aqparat-92",
    "topic": "talk",
    "concepts": [
     "dative",
@@ -67797,7 +68032,7 @@
    }
   },
   {
-   "id": "aqparat-91",
+   "id": "aqparat-93",
    "topic": "talk",
    "concepts": [
     "kk-b1.without-doing",
@@ -67849,7 +68084,7 @@
    }
   },
   {
-   "id": "aqparat-92",
+   "id": "aqparat-94",
    "topic": "talk",
    "concepts": [
     "dative",
@@ -67907,7 +68142,7 @@
    }
   },
   {
-   "id": "aqparat-93",
+   "id": "aqparat-95",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -67959,7 +68194,7 @@
    }
   },
   {
-   "id": "aqparat-94",
+   "id": "aqparat-96",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -68014,7 +68249,7 @@
    }
   },
   {
-   "id": "aqparat-95",
+   "id": "aqparat-97",
    "topic": "talk",
    "concepts": [
     "copula"
@@ -68063,7 +68298,7 @@
    }
   },
   {
-   "id": "aqparat-96",
+   "id": "aqparat-98",
    "topic": "talk",
    "concepts": [
     "want",
@@ -68120,7 +68355,7 @@
    }
   },
   {
-   "id": "aqparat-97",
+   "id": "aqparat-99",
    "topic": "talk",
    "concepts": [
     "dative"
@@ -68177,7 +68412,7 @@
    }
   },
   {
-   "id": "aqparat-98",
+   "id": "aqparat-100",
    "topic": "talk",
    "concepts": [
     "kk-b1.without-doing",
@@ -68243,7 +68478,7 @@
    }
   },
   {
-   "id": "aqparat-99",
+   "id": "aqparat-101",
    "topic": "talk",
    "concepts": [
     "past",
@@ -68308,7 +68543,7 @@
    }
   },
   {
-   "id": "aqparat-100",
+   "id": "aqparat-102",
    "topic": "talk",
    "concepts": [
     "ablative",
@@ -68358,7 +68593,7 @@
    }
   },
   {
-   "id": "aqparat-101",
+   "id": "aqparat-103",
    "topic": "talk",
    "concepts": [
     "kk-b1.without-doing",
@@ -68411,7 +68646,7 @@
    }
   },
   {
-   "id": "aqparat-102",
+   "id": "aqparat-104",
    "topic": "talk",
    "concepts": [
     "kk-b1.inside-question",
@@ -68463,7 +68698,7 @@
    }
   },
   {
-   "id": "aqparat-103",
+   "id": "aqparat-105",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -68528,7 +68763,7 @@
    }
   },
   {
-   "id": "aqparat-104",
+   "id": "aqparat-106",
    "topic": "talk",
    "concepts": [
     "kk-b1.someone",
@@ -70961,6 +71196,72 @@
    "id": "qogam-42",
    "topic": "talk",
    "concepts": [
+    "kk-b1.as-much",
+    "kk-a2.if",
+    "question",
+    "kk-a1.imperative"
+   ],
+   "text": "Қанша керек болса, сонша ал.",
+   "means": "Take as much as you need.",
+   "words": [
+    [
+     "Қанша",
+     "қанша"
+    ],
+    [
+     "керек",
+     "керек"
+    ],
+    [
+     "болса,",
+     "болу"
+    ],
+    [
+     "сонша",
+     "сонша"
+    ],
+    [
+     "ал",
+     "алу"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "how much"
+    ],
+    [
+     "need"
+    ],
+    [
+     "if is"
+    ],
+    [
+     "so much"
+    ],
+    [
+     "take"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Канша керек болса, сонша ал.",
+    "Қанша керек болсе, сонша ал."
+   ],
+   "gap": {
+    "index": 3,
+    "options": [
+     "сонша",
+     "соншә",
+     "сөнша"
+    ]
+   }
+  },
+  {
+   "id": "qogam-43",
+   "topic": "talk",
+   "concepts": [
     "copula"
    ],
    "text": "Алматы— көптілді қала.",
@@ -71006,7 +71307,7 @@
    }
   },
   {
-   "id": "qogam-43",
+   "id": "qogam-44",
    "topic": "talk",
    "concepts": [
     "copula"
@@ -71055,7 +71356,7 @@
    }
   },
   {
-   "id": "qogam-44",
+   "id": "qogam-45",
    "topic": "talk",
    "concepts": [],
    "chunks": [
@@ -71107,7 +71408,7 @@
    }
   },
   {
-   "id": "qogam-45",
+   "id": "qogam-46",
    "topic": "talk",
    "concepts": [
     "kk-a2.is-done",
@@ -71173,7 +71474,7 @@
    }
   },
   {
-   "id": "qogam-46",
+   "id": "qogam-47",
    "topic": "talk",
    "concepts": [
     "copula"
@@ -71222,7 +71523,7 @@
    }
   },
   {
-   "id": "qogam-47",
+   "id": "qogam-48",
    "topic": "talk",
    "concepts": [
     "present-future"
@@ -71278,7 +71579,7 @@
    }
   },
   {
-   "id": "qogam-48",
+   "id": "qogam-49",
    "topic": "talk",
    "concepts": [
     "dative",
@@ -71344,7 +71645,7 @@
    }
   },
   {
-   "id": "qogam-49",
+   "id": "qogam-50",
    "topic": "talk",
    "concepts": [
     "locative",
@@ -71408,7 +71709,7 @@
    }
   },
   {
-   "id": "qogam-50",
+   "id": "qogam-51",
    "topic": "talk",
    "concepts": [
     "kk-b1.each-other",
@@ -71468,7 +71769,7 @@
    }
   },
   {
-   "id": "qogam-51",
+   "id": "qogam-52",
    "topic": "talk",
    "concepts": [
     "kk-b1.each-other",
@@ -71527,7 +71828,7 @@
    }
   },
   {
-   "id": "qogam-52",
+   "id": "qogam-53",
    "topic": "talk",
    "concepts": [
     "possessive",
@@ -71578,7 +71879,7 @@
    }
   },
   {
-   "id": "qogam-53",
+   "id": "qogam-54",
    "topic": "talk",
    "concepts": [
     "genitive",
@@ -71643,7 +71944,7 @@
    }
   },
   {
-   "id": "qogam-54",
+   "id": "qogam-55",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -71702,7 +72003,7 @@
    }
   },
   {
-   "id": "qogam-55",
+   "id": "qogam-56",
    "topic": "talk",
    "concepts": [
     "kk-a2.helpers",
@@ -71753,7 +72054,7 @@
    }
   },
   {
-   "id": "qogam-56",
+   "id": "qogam-57",
    "topic": "talk",
    "concepts": [
     "genitive",
@@ -71803,7 +72104,7 @@
    }
   },
   {
-   "id": "qogam-57",
+   "id": "qogam-58",
    "topic": "talk",
    "concepts": [
     "past",
@@ -71853,7 +72154,7 @@
    }
   },
   {
-   "id": "qogam-58",
+   "id": "qogam-59",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -71911,7 +72212,7 @@
    }
   },
   {
-   "id": "qogam-59",
+   "id": "qogam-60",
    "topic": "talk",
    "concepts": [
     "bar-zhoq",
@@ -71982,7 +72283,7 @@
    }
   },
   {
-   "id": "qogam-60",
+   "id": "qogam-61",
    "topic": "home",
    "concepts": [
     "negation"
@@ -72038,7 +72339,7 @@
    }
   },
   {
-   "id": "qogam-61",
+   "id": "qogam-62",
    "topic": "home",
    "concepts": [
     "accusative",
@@ -72090,7 +72391,7 @@
    }
   },
   {
-   "id": "qogam-62",
+   "id": "qogam-63",
    "topic": "home",
    "concepts": [
     "kk-a2.if",
@@ -72148,7 +72449,7 @@
    }
   },
   {
-   "id": "qogam-63",
+   "id": "qogam-64",
    "topic": "home",
    "concepts": [
     "kk-a1.numbers"
@@ -72211,7 +72512,7 @@
    }
   },
   {
-   "id": "qogam-64",
+   "id": "qogam-65",
    "topic": "home",
    "concepts": [
     "accusative",
@@ -72268,7 +72569,7 @@
    }
   },
   {
-   "id": "qogam-65",
+   "id": "qogam-66",
    "topic": "home",
    "concepts": [
     "accusative",
@@ -72326,7 +72627,7 @@
    }
   },
   {
-   "id": "qogam-66",
+   "id": "qogam-67",
    "topic": "home",
    "concepts": [
     "locative",
@@ -72376,7 +72677,7 @@
    }
   },
   {
-   "id": "qogam-67",
+   "id": "qogam-68",
    "topic": "home",
    "concepts": [
     "dative",
@@ -72434,7 +72735,7 @@
    }
   },
   {
-   "id": "qogam-68",
+   "id": "qogam-69",
    "topic": "home",
    "concepts": [
     "locative",
@@ -72491,7 +72792,7 @@
    }
   },
   {
-   "id": "qogam-69",
+   "id": "qogam-70",
    "topic": "home",
    "concepts": [
     "dative",
@@ -72549,7 +72850,7 @@
    }
   },
   {
-   "id": "qogam-70",
+   "id": "qogam-71",
    "topic": "home",
    "concepts": [
     "locative",
@@ -72606,7 +72907,7 @@
    }
   },
   {
-   "id": "qogam-71",
+   "id": "qogam-72",
    "topic": "home",
    "concepts": [
     "locative",
@@ -72663,7 +72964,7 @@
    }
   },
   {
-   "id": "qogam-72",
+   "id": "qogam-73",
    "topic": "home",
    "concepts": [
     "dative",
@@ -72729,7 +73030,7 @@
    }
   },
   {
-   "id": "qogam-73",
+   "id": "qogam-74",
    "topic": "home",
    "concepts": [
     "dative",
@@ -72794,7 +73095,7 @@
    }
   },
   {
-   "id": "qogam-74",
+   "id": "qogam-75",
    "topic": "home",
    "concepts": [
     "kk-a2.if",
@@ -72846,7 +73147,7 @@
    }
   },
   {
-   "id": "qogam-75",
+   "id": "qogam-76",
    "topic": "home",
    "concepts": [
     "genitive",
@@ -72911,7 +73212,7 @@
    }
   },
   {
-   "id": "qogam-76",
+   "id": "qogam-77",
    "topic": "home",
    "concepts": [
     "genitive",
@@ -72970,7 +73271,7 @@
    }
   },
   {
-   "id": "qogam-77",
+   "id": "qogam-78",
    "topic": "home",
    "concepts": [
     "dative",
@@ -73028,7 +73329,7 @@
    }
   },
   {
-   "id": "qogam-78",
+   "id": "qogam-79",
    "topic": "home",
    "concepts": [
     "kk-b1.someone",
@@ -73081,7 +73382,7 @@
    }
   },
   {
-   "id": "qogam-79",
+   "id": "qogam-80",
    "topic": "home",
    "concepts": [
     "accusative",
@@ -73138,7 +73439,7 @@
    }
   },
   {
-   "id": "qogam-80",
+   "id": "qogam-81",
    "topic": "home",
    "concepts": [
     "kk-a2.if"
@@ -73201,7 +73502,7 @@
    }
   },
   {
-   "id": "qogam-81",
+   "id": "qogam-82",
    "topic": "places",
    "concepts": [
     "accusative",
@@ -73259,7 +73560,7 @@
    }
   },
   {
-   "id": "qogam-82",
+   "id": "qogam-83",
    "topic": "places",
    "concepts": [
     "kk-a1.postpositions"
@@ -73322,7 +73623,7 @@
    }
   },
   {
-   "id": "qogam-83",
+   "id": "qogam-84",
    "topic": "places",
    "concepts": [
     "dative"
@@ -73371,7 +73672,7 @@
    }
   },
   {
-   "id": "qogam-84",
+   "id": "qogam-85",
    "topic": "places",
    "concepts": [
     "kk-a1.numbers",
@@ -73429,7 +73730,7 @@
    }
   },
   {
-   "id": "qogam-85",
+   "id": "qogam-86",
    "topic": "places",
    "concepts": [
     "accusative",
@@ -73493,7 +73794,7 @@
    }
   },
   {
-   "id": "qogam-86",
+   "id": "qogam-87",
    "topic": "places",
    "concepts": [
     "accusative",
@@ -73551,7 +73852,7 @@
    }
   },
   {
-   "id": "qogam-87",
+   "id": "qogam-88",
    "topic": "places",
    "concepts": [
     "dative",
@@ -73609,7 +73910,7 @@
    }
   },
   {
-   "id": "qogam-88",
+   "id": "qogam-89",
    "topic": "places",
    "concepts": [
     "copula"
@@ -73672,7 +73973,7 @@
    }
   },
   {
-   "id": "qogam-89",
+   "id": "qogam-90",
    "topic": "places",
    "concepts": [
     "locative",
@@ -73723,7 +74024,7 @@
    }
   },
   {
-   "id": "qogam-90",
+   "id": "qogam-91",
    "topic": "places",
    "concepts": [
     "dative",
@@ -73774,7 +74075,7 @@
    }
   },
   {
-   "id": "qogam-91",
+   "id": "qogam-92",
    "topic": "places",
    "concepts": [
     "accusative",
@@ -73825,7 +74126,7 @@
    }
   },
   {
-   "id": "qogam-92",
+   "id": "qogam-93",
    "topic": "places",
    "concepts": [
     "accusative",
@@ -73891,7 +74192,7 @@
    }
   },
   {
-   "id": "qogam-93",
+   "id": "qogam-94",
    "topic": "places",
    "concepts": [
     "dative",
@@ -73948,7 +74249,7 @@
    }
   },
   {
-   "id": "qogam-94",
+   "id": "qogam-95",
    "topic": "places",
    "concepts": [
     "locative"
@@ -73997,7 +74298,7 @@
    }
   },
   {
-   "id": "qogam-95",
+   "id": "qogam-96",
    "topic": "places",
    "concepts": [
     "locative",
@@ -74054,7 +74355,7 @@
    }
   },
   {
-   "id": "qogam-96",
+   "id": "qogam-97",
    "topic": "places",
    "concepts": [
     "locative",
@@ -74111,7 +74412,7 @@
    }
   },
   {
-   "id": "qogam-97",
+   "id": "qogam-98",
    "topic": "places",
    "concepts": [
     "possessive",
@@ -74168,7 +74469,7 @@
    }
   },
   {
-   "id": "qogam-98",
+   "id": "qogam-99",
    "topic": "places",
    "concepts": [
     "locative",
@@ -86919,6 +87220,122 @@
    "id": "bolashaq-25",
    "topic": "feelings",
    "concepts": [
+    "kk-b1.if-only",
+    "accusative",
+    "kk-a2.if"
+   ],
+   "text": "Сені тағы көрсем екен!",
+   "means": "If only I could see you again!",
+   "words": [
+    [
+     "Сені",
+     "сен"
+    ],
+    [
+     "тағы",
+     "тағы"
+    ],
+    [
+     "көрсем",
+     "көру"
+    ],
+    [
+     "екен",
+     "екен"
+    ]
+   ],
+   "punct": "!",
+   "literal": [
+    [
+     "you"
+    ],
+    [
+     "again"
+    ],
+    [
+     "if I see"
+    ],
+    [
+     "it turns out"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Сені тағы көрсам екен!",
+    "Сени тағы көрсем екен!"
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "көрсем",
+     "көрсам",
+     "корсем"
+    ]
+   }
+  },
+  {
+   "id": "bolashaq-26",
+   "topic": "feelings",
+   "concepts": [
+    "kk-b1.if-only",
+    "kk-a2.if",
+    "possessive",
+    "locative"
+   ],
+   "text": "Ол уақытында келсе екен!",
+   "means": "If only he would come on time!",
+   "words": [
+    [
+     "Ол",
+     "ол"
+    ],
+    [
+     "уақытында",
+     "уақыт"
+    ],
+    [
+     "келсе",
+     "келу"
+    ],
+    [
+     "екен",
+     "екен"
+    ]
+   ],
+   "punct": "!",
+   "literal": [
+    [
+     "he/she"
+    ],
+    [
+     "at its time"
+    ],
+    [
+     "if comes"
+    ],
+    [
+     "it turns out"
+    ]
+   ],
+   "english": null,
+   "moved": [],
+   "wrong": [
+    "Ол уақытында келсе екенсің!",
+    "Ол уақытінде келсе екен!"
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Ол",
+     "Оны"
+    ]
+   }
+  },
+  {
+   "id": "bolashaq-27",
+   "topic": "feelings",
+   "concepts": [
     "accusative",
     "past",
     "possessive",
@@ -86975,7 +87392,7 @@
    }
   },
   {
-   "id": "bolashaq-26",
+   "id": "bolashaq-28",
    "topic": "feelings",
    "concepts": [
     "question",
@@ -87026,7 +87443,7 @@
    }
   },
   {
-   "id": "bolashaq-27",
+   "id": "bolashaq-29",
    "topic": "feelings",
    "concepts": [
     "genitive",
@@ -87076,7 +87493,7 @@
    }
   },
   {
-   "id": "bolashaq-28",
+   "id": "bolashaq-30",
    "topic": "feelings",
    "concepts": [
     "question"
@@ -87132,7 +87549,7 @@
    }
   },
   {
-   "id": "bolashaq-29",
+   "id": "bolashaq-31",
    "topic": "feelings",
    "concepts": [
     "dative",
@@ -87183,7 +87600,7 @@
    }
   },
   {
-   "id": "bolashaq-30",
+   "id": "bolashaq-32",
    "topic": "feelings",
    "concepts": [
     "accusative",
@@ -87249,7 +87666,7 @@
    }
   },
   {
-   "id": "bolashaq-31",
+   "id": "bolashaq-33",
    "topic": "feelings",
    "concepts": [
     "kk-a1.must",
@@ -87321,7 +87738,7 @@
    }
   },
   {
-   "id": "bolashaq-32",
+   "id": "bolashaq-34",
    "topic": "feelings",
    "concepts": [
     "possessive",
@@ -87386,7 +87803,7 @@
    }
   },
   {
-   "id": "bolashaq-33",
+   "id": "bolashaq-35",
    "topic": "feelings",
    "concepts": [
     "copula"
@@ -87428,7 +87845,7 @@
    }
   },
   {
-   "id": "bolashaq-34",
+   "id": "bolashaq-36",
    "topic": "feelings",
    "concepts": [
     "kk-a1.verb-last"
@@ -87484,7 +87901,7 @@
    }
   },
   {
-   "id": "bolashaq-35",
+   "id": "bolashaq-37",
    "topic": "feelings",
    "concepts": [
     "accusative",
@@ -87540,7 +87957,7 @@
    }
   },
   {
-   "id": "bolashaq-36",
+   "id": "bolashaq-38",
    "topic": "feelings",
    "concepts": [
     "accusative",
@@ -87599,7 +88016,7 @@
    }
   },
   {
-   "id": "bolashaq-37",
+   "id": "bolashaq-39",
    "topic": "feelings",
    "concepts": [
     "accusative",
@@ -87657,7 +88074,7 @@
    }
   },
   {
-   "id": "bolashaq-38",
+   "id": "bolashaq-40",
    "topic": "feelings",
    "concepts": [
     "past",
@@ -87707,7 +88124,7 @@
    }
   },
   {
-   "id": "bolashaq-39",
+   "id": "bolashaq-41",
    "topic": "feelings",
    "concepts": [
     "dative"
@@ -87756,7 +88173,7 @@
    }
   },
   {
-   "id": "bolashaq-40",
+   "id": "bolashaq-42",
    "topic": "feelings",
    "concepts": [
     "accusative",
@@ -87806,7 +88223,7 @@
    }
   },
   {
-   "id": "bolashaq-41",
+   "id": "bolashaq-43",
    "topic": "feelings",
    "concepts": [
     "dative",
@@ -87872,7 +88289,7 @@
    }
   },
   {
-   "id": "bolashaq-42",
+   "id": "bolashaq-44",
    "topic": "feelings",
    "concepts": [
     "kk-a2.with-without",
@@ -87923,7 +88340,7 @@
    }
   },
   {
-   "id": "bolashaq-43",
+   "id": "bolashaq-45",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -87982,7 +88399,7 @@
    }
   },
   {
-   "id": "bolashaq-44",
+   "id": "bolashaq-46",
    "topic": "talk",
    "concepts": [
     "dative",
@@ -88040,7 +88457,7 @@
    }
   },
   {
-   "id": "bolashaq-45",
+   "id": "bolashaq-47",
    "topic": "talk",
    "concepts": [
     "kk-b1.each-other",
@@ -88112,7 +88529,7 @@
    }
   },
   {
-   "id": "bolashaq-46",
+   "id": "bolashaq-48",
    "topic": "talk",
    "concepts": [
     "kk-b1.each-other",
@@ -88154,7 +88571,7 @@
    }
   },
   {
-   "id": "bolashaq-47",
+   "id": "bolashaq-49",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -88213,7 +88630,7 @@
    }
   },
   {
-   "id": "bolashaq-48",
+   "id": "bolashaq-50",
    "topic": "talk",
    "concepts": [
     "locative",
@@ -88263,7 +88680,7 @@
    }
   },
   {
-   "id": "bolashaq-49",
+   "id": "bolashaq-51",
    "topic": "talk",
    "concepts": [
     "dative",
@@ -88323,7 +88740,7 @@
    }
   },
   {
-   "id": "bolashaq-50",
+   "id": "bolashaq-52",
    "topic": "talk",
    "concepts": [
     "dative",
@@ -88376,7 +88793,7 @@
    }
   },
   {
-   "id": "bolashaq-51",
+   "id": "bolashaq-53",
    "topic": "talk",
    "concepts": [
     "dative",
@@ -88429,7 +88846,7 @@
    }
   },
   {
-   "id": "bolashaq-52",
+   "id": "bolashaq-54",
    "topic": "talk",
    "concepts": [
     "dative",
@@ -88495,7 +88912,7 @@
    }
   },
   {
-   "id": "bolashaq-53",
+   "id": "bolashaq-55",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -88545,7 +88962,7 @@
    }
   },
   {
-   "id": "bolashaq-54",
+   "id": "bolashaq-56",
    "topic": "talk",
    "concepts": [
     "accusative",
@@ -88610,7 +89027,7 @@
    }
   },
   {
-   "id": "bolashaq-55",
+   "id": "bolashaq-57",
    "topic": "talk",
    "concepts": [
     "bar-zhoq"
@@ -88659,7 +89076,7 @@
    }
   },
   {
-   "id": "bolashaq-56",
+   "id": "bolashaq-58",
    "topic": "talk",
    "concepts": [
     "copula"
@@ -88708,7 +89125,7 @@
    }
   },
   {
-   "id": "bolashaq-57",
+   "id": "bolashaq-59",
    "topic": "talk",
    "concepts": [
     "possessive",
@@ -88764,7 +89181,7 @@
    }
   },
   {
-   "id": "bolashaq-58",
+   "id": "bolashaq-60",
    "topic": "talk",
    "concepts": [
     "copula"
@@ -88817,7 +89234,7 @@
    }
   },
   {
-   "id": "bolashaq-59",
+   "id": "bolashaq-61",
    "topic": "talk",
    "concepts": [
     "dative",
@@ -88877,7 +89294,7 @@
    }
   },
   {
-   "id": "bolashaq-60",
+   "id": "bolashaq-62",
    "topic": "talk",
    "concepts": [
     "kk-a2.lets",
@@ -88927,7 +89344,7 @@
    }
   },
   {
-   "id": "bolashaq-61",
+   "id": "bolashaq-63",
    "topic": "feelings",
    "concepts": [
     "accusative",
@@ -88986,7 +89403,7 @@
    }
   },
   {
-   "id": "bolashaq-62",
+   "id": "bolashaq-64",
    "topic": "feelings",
    "concepts": [
     "accusative",
@@ -89039,7 +89456,7 @@
    }
   },
   {
-   "id": "bolashaq-63",
+   "id": "bolashaq-65",
    "topic": "feelings",
    "concepts": [
     "dative",
@@ -89083,7 +89500,7 @@
    }
   },
   {
-   "id": "bolashaq-64",
+   "id": "bolashaq-66",
    "topic": "feelings",
    "concepts": [
     "dative",
@@ -89134,7 +89551,7 @@
    }
   },
   {
-   "id": "bolashaq-65",
+   "id": "bolashaq-67",
    "topic": "feelings",
    "concepts": [
     "kk-a1.imperative"
@@ -89181,7 +89598,7 @@
    }
   },
   {
-   "id": "bolashaq-66",
+   "id": "bolashaq-68",
    "topic": "feelings",
    "concepts": [
     "kk-a1.imperative",
@@ -89231,7 +89648,7 @@
    }
   },
   {
-   "id": "bolashaq-67",
+   "id": "bolashaq-69",
    "topic": "feelings",
    "concepts": [
     "kk-b1.each-other",
@@ -89281,7 +89698,7 @@
    }
   },
   {
-   "id": "bolashaq-68",
+   "id": "bolashaq-70",
    "topic": "feelings",
    "concepts": [
     "kk-b1.each-other",
@@ -89333,7 +89750,7 @@
    }
   },
   {
-   "id": "bolashaq-69",
+   "id": "bolashaq-71",
    "topic": "feelings",
    "concepts": [
     "kk-b1.which-i",
@@ -89398,7 +89815,7 @@
    }
   },
   {
-   "id": "bolashaq-70",
+   "id": "bolashaq-72",
    "topic": "feelings",
    "concepts": [
     "present-future"
@@ -89448,7 +89865,7 @@
    }
   },
   {
-   "id": "bolashaq-71",
+   "id": "bolashaq-73",
    "topic": "feelings",
    "concepts": [],
    "chunks": [
@@ -89492,7 +89909,7 @@
    }
   },
   {
-   "id": "bolashaq-72",
+   "id": "bolashaq-74",
    "topic": "feelings",
    "concepts": [
     "locative"
@@ -89540,7 +89957,7 @@
    }
   },
   {
-   "id": "bolashaq-73",
+   "id": "bolashaq-75",
    "topic": "feelings",
    "concepts": [
     "genitive",
@@ -89598,7 +90015,7 @@
    }
   },
   {
-   "id": "bolashaq-74",
+   "id": "bolashaq-76",
    "topic": "feelings",
    "concepts": [
     "possessive",
@@ -89648,7 +90065,7 @@
    }
   },
   {
-   "id": "bolashaq-75",
+   "id": "bolashaq-77",
    "topic": "feelings",
    "concepts": [
     "dative",
@@ -89700,7 +90117,7 @@
    }
   },
   {
-   "id": "bolashaq-76",
+   "id": "bolashaq-78",
    "topic": "feelings",
    "concepts": [
     "kk-a2.is-done",
@@ -89751,7 +90168,7 @@
    }
   },
   {
-   "id": "bolashaq-77",
+   "id": "bolashaq-79",
    "topic": "feelings",
    "concepts": [
     "possessive"
@@ -89807,7 +90224,7 @@
    }
   },
   {
-   "id": "bolashaq-78",
+   "id": "bolashaq-80",
    "topic": "feelings",
    "concepts": [
     "plural",
@@ -89866,7 +90283,7 @@
    }
   },
   {
-   "id": "bolashaq-79",
+   "id": "bolashaq-81",
    "topic": "feelings",
    "concepts": [
     "possessive"
@@ -89913,7 +90330,7 @@
    }
   },
   {
-   "id": "bolashaq-80",
+   "id": "bolashaq-82",
    "topic": "feelings",
    "concepts": [
     "kk-a2.may-it",
@@ -89968,7 +90385,7 @@
    }
   },
   {
-   "id": "bolashaq-81",
+   "id": "bolashaq-83",
    "topic": "school",
    "concepts": [
     "kk-a2.with-without"
@@ -90024,7 +90441,7 @@
    }
   },
   {
-   "id": "bolashaq-82",
+   "id": "bolashaq-84",
    "topic": "school",
    "concepts": [
     "past",
@@ -90089,7 +90506,7 @@
    }
   },
   {
-   "id": "bolashaq-83",
+   "id": "bolashaq-85",
    "topic": "school",
    "concepts": [
     "kk-a1.numbers",
@@ -90153,7 +90570,7 @@
    }
   },
   {
-   "id": "bolashaq-84",
+   "id": "bolashaq-86",
    "topic": "school",
    "concepts": [
     "dative",
@@ -90202,7 +90619,7 @@
    }
   },
   {
-   "id": "bolashaq-85",
+   "id": "bolashaq-87",
    "topic": "school",
    "concepts": [
     "dative",
@@ -90267,7 +90684,7 @@
    }
   },
   {
-   "id": "bolashaq-86",
+   "id": "bolashaq-88",
    "topic": "school",
    "concepts": [
     "kk-a1.postpositions"
@@ -90322,7 +90739,7 @@
    }
   },
   {
-   "id": "bolashaq-87",
+   "id": "bolashaq-89",
    "topic": "school",
    "concepts": [
     "dative",
@@ -90375,7 +90792,7 @@
    }
   },
   {
-   "id": "bolashaq-88",
+   "id": "bolashaq-90",
    "topic": "school",
    "concepts": [
     "copula"
@@ -90425,7 +90842,7 @@
    }
   },
   {
-   "id": "bolashaq-89",
+   "id": "bolashaq-91",
    "topic": "school",
    "concepts": [
     "dative",
@@ -90483,7 +90900,7 @@
    }
   },
   {
-   "id": "bolashaq-90",
+   "id": "bolashaq-92",
    "topic": "school",
    "concepts": [
     "past",
@@ -90533,7 +90950,7 @@
    }
   },
   {
-   "id": "bolashaq-91",
+   "id": "bolashaq-93",
    "topic": "school",
    "concepts": [
     "locative",
@@ -90590,7 +91007,7 @@
    }
   },
   {
-   "id": "bolashaq-92",
+   "id": "bolashaq-94",
    "topic": "school",
    "concepts": [
     "accusative",
@@ -90647,7 +91064,7 @@
    }
   },
   {
-   "id": "bolashaq-93",
+   "id": "bolashaq-95",
    "topic": "school",
    "concepts": [
     "accusative",
@@ -90705,7 +91122,7 @@
    }
   },
   {
-   "id": "bolashaq-94",
+   "id": "bolashaq-96",
    "topic": "school",
    "concepts": [
     "kk-a2.has-done",
@@ -90756,7 +91173,7 @@
    }
   },
   {
-   "id": "bolashaq-95",
+   "id": "bolashaq-97",
    "topic": "school",
    "concepts": [
     "past"
@@ -90812,7 +91229,7 @@
    }
   },
   {
-   "id": "bolashaq-96",
+   "id": "bolashaq-98",
    "topic": "school",
    "concepts": [
     "present-future"
@@ -90868,7 +91285,7 @@
    }
   },
   {
-   "id": "bolashaq-97",
+   "id": "bolashaq-99",
    "topic": "school",
    "concepts": [
     "accusative",
@@ -90919,7 +91336,7 @@
    }
   },
   {
-   "id": "bolashaq-98",
+   "id": "bolashaq-100",
    "topic": "school",
    "concepts": [
     "kk-a2.if"
@@ -90975,7 +91392,7 @@
    }
   },
   {
-   "id": "bolashaq-99",
+   "id": "bolashaq-101",
    "topic": "school",
    "concepts": [
     "accusative",
@@ -91046,7 +91463,7 @@
    }
   },
   {
-   "id": "bolashaq-100",
+   "id": "bolashaq-102",
    "topic": "school",
    "concepts": [
     "accusative",
@@ -91112,7 +91529,7 @@
    }
   },
   {
-   "id": "bolashaq-101",
+   "id": "bolashaq-103",
    "topic": "school",
    "concepts": [
     "question",
@@ -91886,13 +92303,14 @@
     "pikir-13",
     "pikir-14",
     "pikir-15",
-    "pikir-17",
     "pikir-16",
     "pikir-18",
+    "pikir-17",
     "pikir-19",
     "pikir-20",
     "pikir-21",
-    "pikir-22"
+    "pikir-22",
+    "pikir-23"
    ]
   },
   {
@@ -91982,7 +92400,6 @@
     "line": "Although: -ғанымен, -генімен, -қанымен: Қымбат болғанымен, сапалы, although it’s expensive, it’s good quality."
    },
    "items": [
-    "pikir-23",
     "pikir-24",
     "pikir-25",
     "pikir-26",
@@ -92004,7 +92421,9 @@
     "pikir-42",
     "pikir-43",
     "pikir-44",
-    "pikir-45"
+    "pikir-45",
+    "pikir-46",
+    "pikir-47"
    ]
   },
   {
@@ -92099,8 +92518,6 @@
    "phrases": [],
    "concept": null,
    "items": [
-    "pikir-46",
-    "pikir-47",
     "pikir-48",
     "pikir-49",
     "pikir-50",
@@ -92120,7 +92537,9 @@
     "pikir-64",
     "pikir-65",
     "pikir-66",
-    "pikir-67"
+    "pikir-67",
+    "pikir-68",
+    "pikir-69"
    ]
   },
   {
@@ -92214,8 +92633,6 @@
     "line": "To weigh up: бір жағынан… екінші жағынан, on the one hand, on the other. Қалада жұмыс көп, ал ауылда тыныштық."
    },
    "items": [
-    "pikir-68",
-    "pikir-69",
     "pikir-70",
     "pikir-71",
     "pikir-72",
@@ -92225,16 +92642,18 @@
     "pikir-76",
     "pikir-77",
     "pikir-78",
-    "pikir-80",
     "pikir-79",
-    "pikir-81",
+    "pikir-80",
     "pikir-82",
+    "pikir-81",
     "pikir-83",
     "pikir-84",
     "pikir-85",
     "pikir-86",
     "pikir-87",
-    "pikir-88"
+    "pikir-88",
+    "pikir-89",
+    "pikir-90"
    ]
   },
   {
@@ -92323,10 +92742,8 @@
    "phrases": [],
    "concept": null,
    "items": [
-    "pikir-90",
-    "pikir-89",
-    "pikir-91",
     "pikir-92",
+    "pikir-91",
     "pikir-93",
     "pikir-94",
     "pikir-95",
@@ -92341,7 +92758,9 @@
     "pikir-104",
     "pikir-105",
     "pikir-106",
-    "pikir-107"
+    "pikir-107",
+    "pikir-108",
+    "pikir-109"
    ]
   },
   {
@@ -96932,7 +97351,9 @@
     "aqparat-19",
     "aqparat-20",
     "aqparat-21",
-    "aqparat-22"
+    "aqparat-22",
+    "aqparat-23",
+    "aqparat-24"
    ]
   },
   {
@@ -97016,8 +97437,6 @@
    "phrases": [],
    "concept": null,
    "items": [
-    "aqparat-23",
-    "aqparat-24",
     "aqparat-25",
     "aqparat-26",
     "aqparat-27",
@@ -97033,7 +97452,9 @@
     "aqparat-37",
     "aqparat-38",
     "aqparat-39",
-    "aqparat-40"
+    "aqparat-40",
+    "aqparat-41",
+    "aqparat-42"
    ]
   },
   {
@@ -97121,8 +97542,6 @@
    ],
    "concept": null,
    "items": [
-    "aqparat-41",
-    "aqparat-42",
     "aqparat-43",
     "aqparat-44",
     "aqparat-45",
@@ -97142,7 +97561,9 @@
     "aqparat-59",
     "aqparat-60",
     "aqparat-61",
-    "aqparat-62"
+    "aqparat-62",
+    "aqparat-63",
+    "aqparat-64"
    ]
   },
   {
@@ -97237,8 +97658,6 @@
    "phrases": [],
    "concept": null,
    "items": [
-    "aqparat-63",
-    "aqparat-64",
     "aqparat-65",
     "aqparat-66",
     "aqparat-67",
@@ -97257,7 +97676,9 @@
     "aqparat-80",
     "aqparat-81",
     "aqparat-82",
-    "aqparat-83"
+    "aqparat-83",
+    "aqparat-84",
+    "aqparat-85"
    ]
   },
   {
@@ -97347,8 +97768,6 @@
     "line": "A question inside a sentence: кім айтқанын, қайдан келгенін, шын екенін: Мұны кім айтқанын білесің бе? Do you know who said this?"
    },
    "items": [
-    "aqparat-84",
-    "aqparat-85",
     "aqparat-86",
     "aqparat-87",
     "aqparat-88",
@@ -97367,7 +97786,9 @@
     "aqparat-101",
     "aqparat-102",
     "aqparat-103",
-    "aqparat-104"
+    "aqparat-104",
+    "aqparat-105",
+    "aqparat-106"
    ]
   },
   {
@@ -97692,7 +98113,8 @@
     "qogam-56",
     "qogam-57",
     "qogam-58",
-    "qogam-59"
+    "qogam-59",
+    "qogam-60"
    ]
   },
   {
@@ -97779,7 +98201,6 @@
    "phrases": [],
    "concept": null,
    "items": [
-    "qogam-60",
     "qogam-61",
     "qogam-62",
     "qogam-63",
@@ -97799,7 +98220,8 @@
     "qogam-77",
     "qogam-78",
     "qogam-79",
-    "qogam-80"
+    "qogam-80",
+    "qogam-81"
    ]
   },
   {
@@ -97879,7 +98301,6 @@
    "phrases": [],
    "concept": null,
    "items": [
-    "qogam-81",
     "qogam-82",
     "qogam-83",
     "qogam-84",
@@ -97896,7 +98317,8 @@
     "qogam-95",
     "qogam-96",
     "qogam-97",
-    "qogam-98"
+    "qogam-98",
+    "qogam-99"
    ]
   },
   {
@@ -99183,7 +99605,9 @@
     "bolashaq-39",
     "bolashaq-40",
     "bolashaq-41",
-    "bolashaq-42"
+    "bolashaq-42",
+    "bolashaq-43",
+    "bolashaq-44"
    ]
   },
   {
@@ -99263,8 +99687,6 @@
    "phrases": [],
    "concept": null,
    "items": [
-    "bolashaq-43",
-    "bolashaq-44",
     "bolashaq-45",
     "bolashaq-46",
     "bolashaq-47",
@@ -99280,7 +99702,9 @@
     "bolashaq-57",
     "bolashaq-58",
     "bolashaq-59",
-    "bolashaq-60"
+    "bolashaq-60",
+    "bolashaq-61",
+    "bolashaq-62"
    ]
   },
   {
@@ -99363,8 +99787,6 @@
    ],
    "concept": null,
    "items": [
-    "bolashaq-61",
-    "bolashaq-62",
     "bolashaq-63",
     "bolashaq-64",
     "bolashaq-65",
@@ -99382,7 +99804,9 @@
     "bolashaq-77",
     "bolashaq-78",
     "bolashaq-79",
-    "bolashaq-80"
+    "bolashaq-80",
+    "bolashaq-81",
+    "bolashaq-82"
    ]
   },
   {
@@ -99472,8 +99896,6 @@
    "phrases": [],
    "concept": null,
    "items": [
-    "bolashaq-81",
-    "bolashaq-82",
     "bolashaq-83",
     "bolashaq-84",
     "bolashaq-85",
@@ -99492,7 +99914,9 @@
     "bolashaq-98",
     "bolashaq-99",
     "bolashaq-100",
-    "bolashaq-101"
+    "bolashaq-101",
+    "bolashaq-102",
+    "bolashaq-103"
    ]
   }
  ],

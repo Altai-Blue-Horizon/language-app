@@ -71,3 +71,11 @@ WRONG versions or GAP choices that are right, words whose gloss misleads, cultur
 Run each task through `partsSaid` (end node scripts with process.exit(), use `timeout 60`) with three answers of your own; the app allows any number of single words in a part.
 Write every fix as `NN:LL → `new source line`` (the complete line, or only the `w=`, `g=` or `l=` part) with one code span per line number, and insertions as `after NN:LL add → …`, so they can be applied by script.
 `NN:LL` is the source file's number and line. Must-fix and should-fix as defined in "A2, first round".
+
+## B1, second round
+
+The first report of your share (`8-b1-r1-…md`) has been applied by script. Check that each must-fix was really carried out, then read `show.py` for the whole share again with fresh eyes
+(`cd tools; python3 show.py b1 <unit id>`). Run each unit task through `partsSaid` with three answers of your own (end node scripts with process.exit(), use `timeout 60`).
+Report must-fix points (learner taught something false, wrong or unnatural Kazakh, marked wrong for something right) and only the should-fix points that matter.
+Write every fix as `NN:LL → `new source line`` (the complete line, or only the `w=`, `g=` or `l=` part) with one code span per line number, and insertions as `after NN:LL add → …`, so they can be applied by script.
+Change no file except your report. End with a verdict: does an open point still block learning?

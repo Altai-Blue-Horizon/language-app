@@ -258,7 +258,7 @@ def concepts_of(words, used):
             if "gna_after" in G: x.append("kk-a2.since")
             if l == "жөн" and i and "ger_past" in {y for _, gg in readings(words[i - 1][0]) for y in gg}: x.append("kk-a2.should")
             if l == "болу" and i and "gna_cond" in {y for _, gg in readings(words[i - 1][0]) for y in gg}: x.append("kk-a2.may")
-            if l == "шығар" or "fut" in g: x.append("kk-a2.probably")
+            if l == "шығар" or "fut" in g and not (i + 1 < len(low) and low[i + 1].startswith("ед")): x.append("kk-a2.probably")
             prev_l = words[i - 1][1] if i else None; prev_g = {y for _, gg in readings(words[i - 1][0]) for y in gg} if i else set()
             if l == "еді": x.append("kk-b1.would" if "fut" in prev_g else "kk-b1.should-have" if prev_l == "керек" else "kk-b1.had-done")
             if "evid" in G and l != "екен": x.append("kk-b1.they-say")
@@ -283,7 +283,7 @@ def concepts_of(words, used):
             elif "gna_perf" in G and nxt not in ("жату", "отыру", "тұру", "жүру"): x.append("kk-a2.and-then")
             elif "gna_perf" in G and nxt == "жүру": x.append("kk-a2.these-days")
             if l == "деу" and "gna_perf" in G: x.append("kk-a2.said-that")
-            if "caus" in G: x.append("kk-a2.have-done")
+            if "caus" in G or low[i] in ("күттірдім", "жылатпа"): x.append("kk-a2.have-done")
             if "attr" in G and "loc" in G: x.append("kk-a2.place-adjective")
         x = [y for y in dict.fromkeys(x) if y in PATTERNS]; c[:0] = x
     if not c and not used: add("copula" if not any(set(g) & {"aor", "ifi", "imp"} for _, _, g in words) else P("verb-last"))

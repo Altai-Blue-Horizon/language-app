@@ -74,6 +74,7 @@ w екітілді | bilingual | bilingual
 w мақал | proverb | proverb
 s Қанша тіл білсең, сонша досың болады. | The more languages you know, the more friends you have. | w=Қанша тіл білсең, сонша досым болады.; Қанша тіл білесің, сонша досың болса.
 s Қанша оқысаң, сонша білесің. | The more you read, the more you know.
+s Қанша керек болса, сонша ал. | Take as much as you need.
 s Алматы — көптілді қала. | Almaty is a multilingual city.
 s Көптілді болу — байлық. | Being multilingual is a kind of wealth.
 s Мемлекеттік тіл — қазақ тілі. | The state language is Kazakh.

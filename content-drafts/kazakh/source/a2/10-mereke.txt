@@ -118,6 +118,8 @@ s Би басталды! | The dance has begun!
 s Бұл биді қайда үйрендің? | Where did you learn this dance?
 s Асаба бәрін күлдірді. | The host made everyone laugh. | w=Асаба бәрі күлдірді.; Асаба бәрін күлді.
 s Мені күлдірме! | Don’t make me laugh!
+s Сені көп күттірдім{күту} бе? | Did I keep you waiting long? | l=you/many/I made wait/(question)
+s Баланы жылатпа{жылау}! | Don’t make the child cry! | l=child/don’t make cry
 s Айтыс кешке дейін созылды. | The aitys lasted until evening.
 s Айтыста екі ақын кездесті. | Two poets met in the aitys.
 s Абай — белгілі ақын. | Abai is a well-known poet.
