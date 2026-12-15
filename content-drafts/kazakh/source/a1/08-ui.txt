@@ -4,7 +4,7 @@ c plural | More than one is -лар, -лер; after л, м, н, ң, з -дар, 
 w пәтер | flat, apartment | flat, apartment
 w бөлме | room | room
 w асүй | kitchen | kitchen; literally food-house. Also written ас үй.
-w жатын | (for) lying down | in жатын бөлме, bedroom: literally lying-down room
+w жатын | lying-down | in жатын бөлме, bedroom: literally lying-down room
 w қонақ | guest | guest; қонақ бөлме is the living room, the guests’ room
 w қабат | floor, storey | floor, storey: үшінші қабат, the third floor (the ground floor is the first)
 w есік | door | door
@@ -43,7 +43,7 @@ s Бұл үстел ескі. | This table is old.
 s Бұл жиһаз жаңа. | This furniture is new.
 s Бізге жиһаз керек. | We need furniture.
 s Асүйде үстел, төрт орындық бар. | In the kitchen there’s a table and four chairs. | w=Асүйде үстел, төрт орындықтар бар.; Асүйда үстел, төрт орындық бар.
-s Орындыққа отырыңыз. | Sit on the chair, please. (polite) | w=Орындықта отырсыз.; Орындықға отырыңыз.
+s Орындыққа отырыңыз. | Sit on the chair, please. (polite) | w=Орындықты отырыңыз.; Орындықға отырыңыз.
 s Менің төсегім жаңа. | My bed is new. | w=Менің төсекім жаңа.; Менің төсек жаңамын.
 s Төсекте екі көрпе бар. | There are two quilts on the bed.
 s Түнде суық, көрпе керек. | It’s cold at night, I need a quilt.
@@ -76,7 +76,7 @@ s Үстелдің үстінде не бар? | What’s on the table?
 s Мысық төсектің астында. | The cat is under the bed. | w=Мысық төсек астымын.; Мысық төсектың астында.
 s Аяқ киім диванның астында емес. | The shoes aren’t under the sofa.
 s Телефон кітаптың жанында. | The phone is beside the book. | w=Телефон кітаптің жанында.; Телефон кітап жаны.
-s Менің жанымда отырыңыз. | Sit beside me, please. (polite) | w=Мен жанында отырсыз.; Менің жанымға отыр ба.
+s Әжем менің жанымда отырады. | My grandmother sits beside me. | w=Әжем мен жанында отырады.; Әжем менің жанымде отырады.
 s Кілт сөмкенің ішінде. | The key is inside the bag. | w=Кілт сөмкенің ішінда.; Кілт сөмке іші.
 s Шкафтың ішінде көрпелер бар. | There are quilts in the wardrobe. | w=Шкафтің ішінде көрпелер бар.; Шкафтың ішінде көрпелар бар.
 s Автобус вокзалдың алдында. | The bus is in front of the station.
@@ -104,7 +104,7 @@ s Киіз үйдің ішінде кілемдер көп. | There are many car
 s Төрге шығыңыз! | Come to the place of honour! (polite) | w=Төрде шығыңыз!; Төрге шықыңыз!
 s Ата төрде отырады. | Grandfather sits in the place of honour.
 s Шаңырақ киіз үйдің үстінде. | The ring is at the top of the yurt.
-s Шаңырақтан айды көремін. | Through the ring I can see the moon. | w=Шаңырақдан айды көремін.; Шаңырақтан айны көремін.
+s Шаңырақтан айды көремін. | Through the ring I can see the moon. | w=Шаңырақдан айды көремін.; Шаңырақтан айны көремін. | l=from the yurt’s top ring/moon/I see
 s Терезені ашыңыз. | Open the window, please. (polite) | w=Терезені ашсыз.; Терезеді ашыңыз.
 s Есікті жабамын, суық. | I’ll close the door, it’s cold. | w=Есікті жапамын, суық.; Есікді жабамын, суық.
 s Терезені жабасың ба? | Will you close the window? | w=Терезені жабасың ма?; Терезені жабамын ба сен?
@@ -116,17 +116,17 @@ s Бір айда отыз күн бар. | There are thirty days in a month.
 s Бұл пәтерді жалға бересіз бе? | Do you rent this flat out? (polite) | w=Бұл пәтерді жалға бересіз ба?; Бұл пәтерті жалға бересіз бе?
 s Қонаққа — төр, балаға — кәмпит. | The place of honour for the guest, sweets for the child.
 story zhana-pater | Жаңа пәтер
-l Айгүл | Есік ашық, кіріңіз! Бұл — пәтер. | The door is open, come in! This is the flat. (polite)
+l Гүлнар | Есік ашық, кіріңіз! Бұл — пәтер. | The door is open, come in! This is the flat. (polite)
 l Анна | Сәлеметсіз бе! Неше бөлме бар? | Hello! How many rooms are there?
-l Айгүл | Екі бөлме: жатын бөлме, қонақ бөлме. Асүй оң жақта. | Two rooms: a bedroom and a living room. The kitchen is on the right.
+l Гүлнар | Екі бөлме: жатын бөлме, қонақ бөлме. Асүй оң жақта. | Two rooms: a bedroom and a living room. The kitchen is on the right.
 l Анна | Асүй кең! Үстел, орындықтар бар. Төсек қайда? | The kitchen is spacious! There’s a table and chairs. Where’s the bed?
-l Айгүл | Төсек жатын бөлмеде. Бұл жиһаз жаңа. | The bed is in the bedroom. This furniture is new.
+l Гүлнар | Төсек жатын бөлмеде. Бұл жиһаз жаңа. | The bed is in the bedroom. This furniture is new.
 l Анна | Балкон бар ма? | Is there a balcony?
-l Айгүл | Бар. Балконнан тауды көресіз. | There is. You’ll see the mountain from the balcony.
+l Гүлнар | Бар. Балконнан тауды көресіз. | There is. You’ll see the mountain from the balcony. (polite)
 l Анна | Өте әдемі! Бір айға қанша тұрады? | Very beautiful! How much is it for a month?
-l Айгүл | Жүз елу мың теңге. | A hundred and fifty thousand tenge.
+l Гүлнар | Жүз елу мың теңге. | A hundred and fifty thousand tenge.
 l Анна | Жақсы. Диванның астында не бар? | Good. What’s that under the sofa?
-l Айгүл | О, бұл — біздің мысық! Ол әр күні{күн} диванның астында. | Oh, that’s our cat! It’s under the sofa every day.
+l Гүлнар | О, бұл — біздің мысық! Ол әр күні{күн} диванның астында. | Oh, that’s our cat! It’s under the sofa every day.
 l Анна | Мысық та бар ма? Жарайды, пәтерді аламын! | There’s a cat too? All right, I’ll take the flat!
 q Where is the kitchen? | on the right; beside the balcony; on the left
 q What can you see from the balcony? | the mountain; the market; the station
@@ -141,4 +141,4 @@ u шкаф | чүге | Mongolian шүүгээ. | Turkic Studies Journal (ENU), 
 u орындық | сандыл | Mongolian сандал. | Turkic Studies Journal (ENU), as above
 u телефон | ұтыс | Mongolian утас, wire, telephone. | Turkic Studies Journal (ENU), as above
 f Үш бөлмелер бар. | Үш бөлме бар. | After a number the noun stays singular.
-f Кілт үстел үстінде. | Кілт үстелдің үстінде. | The careful form gives the owner its ending; without it the phrase is also heard.
+f Кілт үстелнің үстінде. | Кілт үстелдің үстінде. | After л the owner’s ending is -дің.

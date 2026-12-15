@@ -1,21 +1,25 @@
 # The Kazakh course, A1 to B1
 
-| Level | Units | Lessons | New items | Official word count (running total) | State |
+| Level | Units | Lessons | Our new items (words, phrases, ideas) | Official words (running total) | State |
 | --- | --- | --- | --- | --- | --- |
-| A1 | 15 | 63 | 628 (576 words, 27 phrases, 25 ideas) | 690 | written |
+| A1 | 15 | 63 | 633 (577 words, 31 phrases, 25 ideas) | 690 | written |
 | A2 | 12 | 60 | about 600 | 1,270 | planned |
 | B1 | 15 | 75 | about 750 | 2,040 | planned |
 
 Each unit has 4 or 5 lessons of 8–12 new items, a story, a speaking task that also works in writing, a speed round and one unit test at the end.
+Our running total ends a little below the official one at each level, which counts words only.
 The order is a single line for now: each unit needs the one before. That keeps every sentence safe, since it only uses words already taught.
-Forks and optional dead ends can be added once the map is decided.
+The strategy asks for a network with forks and optional dead ends. That changes which words a unit may use, so it has to be decided before A2 is written (questions in `progress.md`).
+Most units keep five lessons, as the Italian course does, though the strategy speaks of three or four.
+
+**Kept neutral:** family stories, borders, languages and services are treated as everyday life, without politics. In the eagle hunter’s unit the bird and its training are shown, no killing.
 
 **The people:** Anna, from London, learns Kazakh in Almaty. Asan and his sister Asel, their grandfather Saken and Apa, Anna’s fellow student Tom. All are invented. The journey starts in Almaty and ends A1 in Ulgii.
 
 ## The script
 
 Lesson 1 teaches 8 letters that already make real words (с ә л е м а н т: сәлем, алма, нан). Each later lesson adds at most 2, only as its words need them.
-No word, phrase, title or sentence uses a letter before its lesson; the build refuses it. Apart from ю, the letters after the second unit are either frequent (ү, ө, х) or belong to borrowed words.
+No word, phrase, title or sentence uses a letter before its lesson; the build refuses it. The letters after the second unit are frequent in Kazakh words (ү, г, ө, х), rare in them (я, щ, ю, һ), or only in borrowed words (ф, ц, ч, в, ъ, ь, ё, э). Г and ү are frequent and still wait for lesson 11, because the first greetings do not need them.
 
 | When | Letters |
 | --- | --- |
@@ -30,11 +34,11 @@ The nine special letters: ә қ і ң ұ ғ in units 1 and 2, ү ө in unit 3, �
 ## Сен and сіз
 
 - **Lesson 1:** сен and сәлем, between friends only.
-- **Lesson 3:** сіз, with a culture note: to anyone older, to strangers, in many families to parents; when in doubt, сіз.
+- **Lesson 3:** сіз, with a culture note: to anyone older, to strangers, in some families to parents; when in doubt, сіз.
 - **Lesson 4 and 5:** сәлеметсіз бе, and both ways to ask a name side by side.
 - **Unit 2:** qalaisyn teaches қалайсың and қалайсыз together; from here every verb is met in both.
 - **After that** the scene decides: сен with Asan, Asel and Tom, сіз with Apa, Ata, officials, and in shops. English sentences with сіз say “(polite)” where nothing else shows it.
-- **A2:** the plurals сендер and сіздер. **B1:** formal letters and changing from сіз to сен.
+- **A2, Достар мен көршілер:** the plurals сендер and сіздер; A1 speaks to one person at a time. **B1:** formal letters (Жұмыс әлемі) and changing from сіз to сен (Салт-дәстүр).
 
 ## The CEFR can-dos of A1 and where they are
 
@@ -56,3 +60,38 @@ The nine special letters: ә қ і ң ұ ғ in units 1 and 2, ү ө in unit 3, �
 | Fill in a form with personal details | 15 |
 | Write a short postcard or message | 15 |
 | Read a very short story or message | the story of every unit |
+| Post a short greeting or invitation online | 12, 15 (the tasks, written) |
+| Pass on a simple time, place or price | 5, 6, 7 |
+
+## The CEFR can-dos of A2 and B1 and where they are planned
+
+| A2 | Unit |
+| --- | --- |
+| Background, studies, work; a simple story | Менің өмірім, Алтай бойымен |
+| Social talk, invitations, thanks, apologies, feelings | Достар мен көршілер, Той мен мереке |
+| Shops, comparing, returning; agreeing and disagreeing | Сауда |
+| Meals, recipes, simple instructions | Асүйде |
+| Travel, timetables, announcements, directions | Жолда |
+| Surroundings and living conditions | Ауылда |
+| Plans, simple reasons | Оқу мен емтихан |
+| Work, a short interview, a routine message | Жұмыс іздеу |
+| Health, an appointment | Дәрігерде |
+| Phone, online exchange, forms, a short clip, passing on a message | Телефон мен интернет |
+| Short letters and notes | Достар мен көршілер |
+| A short rehearsed talk | Той мен мереке |
+
+| B1 | Unit |
+| --- | --- |
+| A connected account of experiences | Отбасы тарихы, Үлкен саяхат |
+| Opinions, discussion (also online), checking understanding | Менің ойымша |
+| Formal letters, interview, meetings | Жұмыс әлемі |
+| Explaining, detailed instructions, notes, a prepared talk | Білім мен ғылым |
+| Describing customs and how people live | Салт-дәстүр, Көшпенділер |
+| Reasons and proposals | Табиғат және біз |
+| Advice | Салауатты өмір |
+| The plot of a book or film, reactions; creative writing | Өнер мен музыка, Аңыз бен ертегі |
+| Problems, complaints, travel | Үлкен саяхат |
+| News, main points, a short report, passing them on | Жаңалықтар |
+| Services and community life | Қоғам |
+| Interviewing and writing it up | Бүркітшілер елі |
+| Personal letters, hopes and plans | Болашақ |

@@ -4,7 +4,7 @@ p sagat-neshe | сағат неше | what time is it | Literally hour how-many.
 w сағат | hour; clock, watch | hour; also clock and watch. With the time it comes first: сағат бес, five o’clock.
 w минут | minute | minute
 w жарым | half past; and a half | and a half: сағат екі жарым, half past two
-w таңертең | in the morning | in the morning; literally at dawn tomorrow
+w таңертең | in the morning | in the morning; from таң, dawn
 w түсте | at noon | at noon
 w кешке | in the evening | in the evening; from кеш, evening
 w түнде | at night | at night; from түн, night
@@ -34,7 +34,7 @@ w бейсенбі | Thursday | Thursday
 w жұма | Friday | Friday
 w сенбі | Saturday | Saturday
 w жексенбі | Sunday | Sunday
-w бүгін | today | today; often said with a g in the middle
+w бүгін | today | today; grown together from бұл күн, this day
 s Бүгін базар бар. | There’s a market today.
 s Бүгін бос емеспін. | I’m not free today. | w=Бүгін бос емессің мен.; Бүгін бос емесмін.
 s Бүгін қандай күн? | What day is it today?
@@ -52,17 +52,17 @@ s Сенбіде біз бірге шай ішеміз. | On Saturday we have te
 s Жексенбіде әжем үйде. | On Sunday my grandmother is at home.
 s Бүгін жұма, жұмыс аз. | Today is Friday, there’s little work.
 s Бұл апта өте ауыр. | This week is very hard.
-s Сейсенбі, сәрсенбі, бейсенбі — жұмыс. | Tuesday, Wednesday and Thursday are work.
+s Сейсенбі, сәрсенбі, бейсенбі — жұмыс күні. | Tuesday, Wednesday and Thursday are working days.
 == qashan | Сабақ қашан? | school | -
 w қашан | when | when
 w ертең | tomorrow | tomorrow
 w ерте | early | early
 w кеш | late; evening | late; also evening
 w сабақ | lesson, class | lesson, class
-w басталу | to begin | to begin (by itself): Сабақ сағат онда{он} басталады
+w басталу | to begin | to begin (by itself): Сабақ сағат онда басталады
 w аяқталу | to end | to end, to finish (by itself)
 w кездесу | to meet | to meet (someone); also a meeting
-c kk-a1.verb-last | The order is when, where, what, verb: Мен ертең мектепте сабақ беремін. The verb closes the sentence, like a full stop.
+c kk-a1.verb-last | The usual order is who, when, where, what, verb: Мен ертең мектепте сабақ беремін. The verb closes the sentence, like a full stop.
 s Бүгін сабақ бар. | There’s a lesson today.
 s Сабақ қашан? | When is the lesson?
 s Сабақ қашан басталады? | When does the lesson begin? | w=Сабақ қашан басталамын?; Қашан басталады сабақ ма?
@@ -76,16 +76,16 @@ s Біз сағат бесте кездесеміз. | We’re meeting at five. 
 s Сағат алты — өте ерте. | Six o’clock is very early.
 s Сағат он бір — кеш емес пе? | Isn’t eleven o’clock late? | w=Сағат он бір кеш емес бе?; Сағат он бір емес кеш пе?
 s Бүгін сабақ ерте басталады. | Today the lesson begins early.
-s Сен кеш тұрасың, мен ерте тұрамын. | You get up late, I get up early. | w=Сен кеш тұрасың, мен ерте тұрасың.; Сен кеш тұрамын, мен ерте тұрамын.
+s Сен кеш тұрасың, мен ерте тұрамын. | You get up late, I get up early. | w=Сен кеш тұрасың, мен ерте тұрасың.; Сен кеш тұрамын, мен ерте тұрамын. | l=you/late/you get up/I/early/I get up
 s Кешке бос емеспін, ертең кездесеміз. | I’m not free this evening, we’ll meet tomorrow. | w=Кешке бос емессің, ертең кездесеміз.; Кешке емес боспын, ертең кездесеміз.
 == deiin-keiin | Бестен кейін | time | -
 c kk-a1.postpositions | Until and after come behind the word: сағат беске дейін, until five; сағат бестен кейін, after five. Дейін wants -ға, -ге; кейін wants -дан, -ден.
 w дейін | until, up to | until, up to; after a word with -ға, -ге, -қа, -ке: кешке дейін
 w кейін | after, later | after, with -дан, -ден: сабақтан кейін; alone, later
-w бірінші | first | first. -ыншы, -інші makes a number an order: екінші, үшінші.
+w бірінші | first | first. -ыншы, -інші makes a number an order, -ншы, -нші after a vowel: үшінші, екінші.
 w екінші | second | second
 w содан | from that; then | from that; содан кейін is after that, then
-w әр | every | every, each: әр күн, every day
+w әр | every | every, each: әр адам, every person; әр күні, every day
 w бастап | from (a time) | starting from: сағат тоғыздан бастап, from nine
 w жақында | soon | soon; also recently
 w демалыс | rest, day off | rest, a day off, holiday: демалыс күні
@@ -98,12 +98,12 @@ s Содан кейін үйде кітап оқимын. | Then I read a book a
 s Бірінші сабақ сағат тоғызда. | The first lesson is at nine.
 s Бірінші — сорпа, екінші — палау. | First, the soup; second, the pilaf.
 s Екінші сабақ қашан басталады? | When does the second lesson begin?
-s Мен әр күні{күн} ерте тұрамын. | I get up early every day. | w=Мен әр күні ерте тұрасың.; Мен әр күні ерте тұремін.
+s Мен әр күні{күн} ерте тұрамын. | I get up early every day. | w=Мен әр күні ерте тұрасың.; Мен әр күні ерте тұремін. | l=I/every/its day/early/I get up
 s Әр сенбіде біз бірге тамақ жейміз. | Every Saturday we eat together.
 s Жақында демалыс! | The holidays are soon!
-s Демалыс күні мен кеш тұрамын. | On my day off I get up late. | w=Демалыс күн мен кеш тұрамын.; Демалыс күні мен кеш тұрады.
+s Демалыс күні мен кеш тұрамын. | On my day off I get up late. | w=Демалыс күн мен кеш тұрамын.; Демалыс күні мен кеш тұрады. | l=rest/its day/I/late/I get up
 s Жексенбі — демалыс күні. | Sunday is a day off.
-s Дүйсенбіден бастап ерте тұрамын. | From Monday on I’ll get up early. | w=Дүйсенбіге бастап ерте тұрамын.; Дүйсенбіден бастап ерте тұрасың.
+s Дүйсенбіден бастап ерте тұрамын. | From Monday on I’ll get up early. | w=Дүйсенбіге бастап ерте тұрамын.; Дүйсенбіден бастап ерте тұрасың. | l=from Monday/on/early/I get up
 s Сабақ жақында аяқталады. | The lesson will end soon.
 s Асан кешке дейін мектепте. | Asan is at school until the evening. | w=Асан кештен дейін мектепте.; Асан дейін кешке мектепте.
 s Екінші сабақ сағат он жарымда. | The second lesson is at half past ten.
@@ -126,12 +126,11 @@ l Анна | Асан, сағат оннан кейін емес, онда!{он
 q Why can’t Asan meet on Wednesday? | He has lessons and work.; It’s his day off.; He is at the market.
 q When do they decide to meet? | on Saturday at ten; on Friday evening; on Thursday after ten
 q What does Anna say about Asan? | He gets up late.; He works too little.; He has no watch.
-task uaqyt-kezdesu | Arrange to meet a friend. Ask if he or she is free tomorrow, suggest a day and a time, and say where.
+task uaqyt-kezdesu | Arrange to meet a friend. Ask if he or she is free tomorrow, suggest a time, and say where.
 a ask about tomorrow | ертең
 a suggest a time | сағат
 a say where | базарда; асханада; үйде; мектепте; дүкенде
 a suggest meeting | кездесеміз
 m Сәлем! Ертең бос уақытың бар ма? Сағат алтыда асханада кездесеміз бе?
-u бүгін | бүйін | A spoken variant heard in several regions; whether it is usual in Bayan-Ulgii is open. | to check
 f Сабақтан дейін | Сабаққа дейін | Дейін wants -ға, -ге, -қа, -ке.
-f Сағат он басталады. | Сағат онда{он} басталады. | At a time takes -да, -де, -та, -те.
+f Сабақ сағат он басталады. | Сабақ сағат онда басталады. | At a time takes -да, -де, -та, -те.

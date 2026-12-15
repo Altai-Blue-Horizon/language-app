@@ -20,10 +20,10 @@
   "title": "Достар мен көршілер",
   "place": "taldyqorgan",
   "canDo": "Meet neighbours, thank, apologise, congratulate and make small talk",
-  "grammar": "сендер, сіздер and their verb endings, -йық (let’s), -сын (let him), full set of possessives in the plural",
+  "grammar": "сендер, сіздер and their verb endings, -йық (let’s), -сын (let him), all possessives; ғой in small talk",
   "lessons": [
-   "neighbours",
-   "thanks and apologies",
+   "neighbours, plural you",
+   "thanks and apologies, a thank-you note",
    "congratulations",
    "feelings",
    "phone calls"
@@ -32,10 +32,10 @@
  {
   "level": "a2",
   "id": "as-uide",
-  "title": "Ас үйде",
+  "title": "Асүйде",
   "place": "shymkent",
   "canDo": "Follow and give a simple recipe, and host guests at a Kazakh table",
-  "grammar": "-у үшін (in order to), -ып бер/-ып көр, quantities with -лап, passive-looking есімдік -ылған in recipes read only",
+  "grammar": "-у үшін (in order to), -ып бер/-ып көр (helper verbs), quantities with -лап; the participle -ылған, -ілген in recipes, read only",
   "lessons": [
    "ingredients",
    "cooking steps",
@@ -54,7 +54,7 @@
   "lessons": [
    "clothes and sizes",
    "electronics",
-   "comparing",
+   "comparing, agreeing and disagreeing",
    "complaints and returns",
    "online orders"
   ]
@@ -80,7 +80,7 @@
   "title": "Ауылда",
   "place": "aral",
   "canDo": "Describe a village, its animals and daily work, and compare it with a city",
-  "grammar": "-атын/-етін (used to, the one who), көптеген, барлық, word-building -шы, -лық, -сыз, -лы",
+  "grammar": "-атын with a person ending (used to); -атын and -ған before a noun (the one who does, did); көптеген, барлық; word-building -шы, -лық, -сыз, -лы",
   "lessons": [
    "village life",
    "herding",
@@ -94,8 +94,8 @@
   "id": "oqu",
   "title": "Оқу мен емтихан",
   "place": "aqtobe",
-  "canDo": "Talk about studying: subjects, exams, rules, plans",
-  "grammar": "керек, тиіс, болады/болмайды, -мақ/-мақшы (intend), егер -са (if, first use)",
+  "canDo": "Talk about your studies, exams, rules and plans, with simple reasons",
+  "grammar": "өйткені, сондықтан (because, so), тиіс, болады/болмайды, -мақшы (intend), -са (if, first use)",
   "lessons": [
    "subjects",
    "exams",
@@ -110,7 +110,7 @@
   "title": "Жұмыс іздеу",
   "place": "qaragandy",
   "canDo": "Answer simple questions about your job and experience and write a short message at work",
-  "grammar": "-ып жүр (these days), -ғалы (since), reported words with деп айтты (first use)",
+  "grammar": "-ып жүр (these days), -ғалы (since), деп, деген (said that, called)",
   "lessons": [
    "jobs and tasks",
    "experience",
@@ -145,8 +145,8 @@
    "weddings and births",
    "Nauryz in full",
    "gifts and wishes",
-   "music and dance",
-   "sports on horseback"
+   "music and dance, sports on horseback",
+   "a short talk about a celebration"
   ]
  },
  {
@@ -157,10 +157,10 @@
   "canDo": "Make phone calls, leave messages and arrange things online",
   "grammar": "-ып қой, -ып кет, -ып ал (aspect helpers, first use), сияқты, туралы, үшін with pronouns",
   "lessons": [
-   "phone calls",
-   "messages",
+   "phone calls, asking to repeat",
+   "messages, passing one on",
    "websites and passwords",
-   "photos and video",
+   "photos and video, a short clip",
    "problems and help"
   ]
  },
@@ -170,7 +170,7 @@
   "title": "Алтай бойымен",
   "place": "katonqaragai",
   "canDo": "Tell the story of a journey: what happened, in order, and how it was",
-  "grammar": "past in stories: -ды, -ған, -атын together; сонда, кейін, ақырында; -ған соң",
+  "grammar": "the past in stories: -ды, -ған, -атын together; сонда, кейін, ақырында; -ған соң; -ар (will probably), шығар, мүмкін",
   "lessons": [
    "getting ready",
    "on the road",
@@ -185,7 +185,7 @@
   "title": "Отбасы тарихы",
   "place": "olgii",
   "canDo": "Tell your family’s story, with causes and times",
-  "grammar": "-ған еді/-ып еді (had done), себебі, сондықтан, -ғандықтан",
+  "grammar": "-ған еді/-ып еді (had done), себебі, -ғандықтан",
   "lessons": [
    "ancestors and the custom of жеті ата",
    "moves and borders",
@@ -203,10 +203,10 @@
   "grammar": "менің ойымша, деп ойлаймын, -ғанымен (although), бірақ/алайда",
   "lessons": [
    "opinions",
-   "agreeing and disagreeing",
+   "agreeing and disagreeing, checking that you understood",
    "reasons",
    "city and village",
-   "media"
+   "media and an online discussion"
   ]
  },
  {
@@ -232,11 +232,11 @@
   "canDo": "Explain how something works and describe a course of study",
   "grammar": "passive -ыл/-ін, -у арқылы, -ып табылады (read only)",
   "lessons": [
-   "subjects",
-   "how things are made",
-   "research",
+   "subjects and research, taking notes",
+   "how things are made, following instructions",
    "inventions",
-   "online learning"
+   "online learning",
+   "a short prepared talk with questions"
   ]
  },
  {
@@ -245,13 +245,13 @@
   "title": "Салт-дәстүр",
   "place": "turkistan",
   "canDo": "Explain a custom: who does it, when and why",
-  "grammar": "-атын болған, -са керек (must be), reciprocal -с (кездесу, хабарласу)",
+  "grammar": "-атын болған, -са керек (must be), reciprocal -с (көрісу, сөйлесу, жазысу)",
   "lessons": [
    "тұсаукесер",
-   "шілдехана",
-   "сүйінші",
+   "шілдехана, сүйінші",
    "hospitality",
-   "names and forms of address"
+   "names and forms of address, changing from сіз to сен",
+   "explaining a custom"
   ]
  },
  {
@@ -260,7 +260,7 @@
   "title": "Көшпенділер",
   "place": "zhezqazgan",
   "canDo": "Describe nomadic life then and now",
-  "grammar": "relative clauses: мен көрген адам, ол айтқан сөз; -ғандағы",
+  "grammar": "relative clauses (мен көрген адам, ол айтқан сөз), -ғандағы; causative -т, -дыр, -ғыз and reflexive -н in full",
   "lessons": [
    "parts of the yurt",
    "the yearly move",
@@ -290,7 +290,7 @@
   "title": "Салауатты өмір",
   "place": "burabai",
   "canDo": "Give advice about health and habits",
-  "grammar": "-сайшы, -ған дұрыс, -май (without doing), -майынша",
+  "grammar": "-сайшы, -ған дұрыс, -май (without doing), -майынша (unless, until)",
   "lessons": [
    "sleep and stress",
    "food habits",
@@ -309,7 +309,7 @@
   "lessons": [
    "Abai and the word",
    "домбыра and күй",
-   "film plots",
+   "film plots, a programme",
    "theatre",
    "reading for pleasure"
   ]
@@ -320,7 +320,7 @@
   "title": "Үлкен саяхат",
   "place": "aqtau",
   "canDo": "Deal with problems on a trip and make a complaint",
-  "grammar": "-ып қалу, -ып жіберу, indefinite бір нәрсе, әлдекім, ешкім",
+  "grammar": "-ып қалу, -ып жіберу; indefinite бір нәрсе, біреу, әлдекім; negative ешкім, ештеңе with a negative verb",
   "lessons": [
    "bookings that go wrong",
    "delays",
@@ -334,11 +334,11 @@
   "id": "aqparat",
   "title": "Жаңалықтар",
   "place": "oral",
-  "canDo": "Understand the main points of simple news and retell them",
+  "canDo": "Understand the main points of simple news and pass them on to someone else",
   "grammar": "news style -ған, хабарлады, -уда, numbers and statistics",
   "lessons": [
    "headlines",
-   "events",
+   "events, a short report",
    "weather and traffic",
    "interviews",
    "checking what is true"
@@ -350,7 +350,7 @@
   "title": "Қоғам",
   "place": "atyrau",
   "canDo": "Talk about your town, its services and volunteering",
-  "grammar": "бір-бірі, өз, -ушылар, as … as: соншалықты",
+  "grammar": "бір-бірі, өз, -ушылар, қанша … сонша (as much … as), соншалықты (so)",
   "lessons": [
    "public services",
    "volunteering",
@@ -378,12 +378,12 @@
   "level": "b1",
   "id": "burkit",
   "title": "Бүркітшілер елі",
-  "place": "sagsai",
+  "place": "tsengel",
   "canDo": "Interview someone about their life and write it up",
   "grammar": "questions inside sentences: қайда тұратынын білемін, -ғанын, -атынын",
   "lessons": [
    "training an eagle",
-   "seasons of the hunt",
+   "the eagle through the year",
    "the autumn festival",
    "young people in Ulgii",
    "an interview"
@@ -395,7 +395,7 @@
   "title": "Болашақ",
   "place": "olgii",
   "canDo": "Talk about dreams, hopes and plans, and write a personal letter",
-  "grammar": "future -ар/-мақ, тілеймін, -са екен, linking a longer text",
+  "grammar": "-мақ, -ар in full, тілеймін, -са екен (if only); linking a longer text",
   "lessons": [
    "plans",
    "dreams",

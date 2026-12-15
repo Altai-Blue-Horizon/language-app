@@ -55,17 +55,17 @@ s Жаңа дос, жақсы дос! | A new friend, a good friend!
 s Жаңа терезе керек. | We need a new window.
 s Қант жаман, бал жақсы. | Sugar is bad, honey is good.
 == shai | Шай ішесің бе? | food | ш у
-c present-future | -а, -е or -й plus who: ішемін I drink, ішесің you drink, ішеді he or she drinks. The same form says what you usually do and what you will do.
+c present-future | -а, -е or -й plus who: ішемін I drink, ішесің you drink, ішеді he or she drinks, біз ішеміз we drink. The same form says what you usually do and what you will do.
 w ішу | to drink | to drink. The dictionary form ends in -у; take it off and you have the stem: іш-.
 w жеу | to eat | to eat. The stem is же-, so the form has й: жеймін, жейсің, жейді.
 w шай | tea | tea, the heart of every Kazakh visit, usually with milk. у is w after a vowel (тау) and oo elsewhere (су).
 w су | water | water; also river in some names
 w не | what | what; Не? on its own is What?
-w тау | mountain | mountain; say taw
+w тау | mountain | mountain; the end sounds like the tow of towel
 p qaiyrly-kesh | қайырлы кеш | good evening | From late afternoon on, for everyone
 p sau-bol | сау бол | bye, goodbye | To a friend. Literally be healthy; it also thanks someone warmly.
 p sau-bolynyz | сау болыңыз | goodbye (polite) | To anyone you call сіз
-s Шай жақсы. | Tea is good.
+s Шай жақсы. | Tea is good. | w=Шай жаксы.; Жақсы ма шай.
 s Шай бар ма? | Is there any tea? | w=Шай бар ба?; Ма шай бар?
 s Мен шай ішемін. | I drink tea. | w=Мен шай ішесің.; Мен шай ішамын.
 s Сен не ішесің? | What do you drink? | w=Сен не ішеміз?; Сен не ішесің ме?
@@ -75,25 +75,25 @@ s Біз шай ішеміз. | We drink tea. | w=Біз шай ішемін.; �
 s Ата шай ішеді. | Grandfather drinks tea. | w=Ата шай ішемін.; Ата шай ішеды.
 s Мен ет жеймін. | I eat meat. | w=Мен ет жейді.; Мен ет жемін.
 s Сен не жейсің? | What do you eat? | w=Сен не жейді?; Сен не жесің?
-s Мысық балық жейді. | The cat eats fish. | w=Мысық балық жейсің.; Мысық балық жеді ме.
-s Су бар ма? | Is there any water? | w=Су бар ба?; Су ма бар?
+s Мысық балық жейді. | The cat eats fish. | w=Мысық балық жейсің.; Мысық балық жеймін.
+s Су бар ма? | Is there any water? | w=Су бар ба?; Ма су бар?
 s Тау ақ, су қара. | The mountain is white, the water is black.
 s Алматы — жақсы қала, тау да бар. | Almaty is a good city, there are mountains too.
 s Қайырлы кеш, Әсел! | Good evening, Asel!
-s Қайырлы кеш, шай ішесіз бе? | Good evening, will you have some tea? (polite)
+s Қайырлы кеш, шай ішесіз бе? | Good evening, will you have some tea? (polite) | w=Қайырлы кеш, шай ішесіз ба?; Қайырлы кеш, шай ішесыз бе?
 s Сау бол, Асан! | Bye, Asan!
 s Рақмет, сау бол! | Thanks, bye!
 s Сау болыңыз, ата! | Goodbye, grandfather! (polite)
 s Рақмет, сау болыңыз! | Thank you, goodbye! (polite)
 == kitap | Кітап оқисың ба? | school | и п
-c negation | Not is -ма or -ме inside the verb, before the endings: ішпеймін I don’t drink, жемейсің you don’t eat. After a hard sound it is -па, -пе: ішпейді.
+c negation | Not is -ма or -ме inside the verb, before the endings: жемейсің you don’t eat. After з, ж, м, н, ң it is -ба, -бе, after a hard sound -па, -пе: ішпеймін I don’t drink.
 p ia | иә | yes | Two sounds, ee-YA; short and friendly. The opposite is жоқ.
 w ит | dog | dog
 w апа | older sister; grandmother | older sister in much of Kazakhstan, grandmother or mother in other families and regions: listen to what your hosts say. Also a polite way to call any older woman.
 w кітап | book | book
 w мектеп | school | school
 w кәмпит | sweet, candy | sweet, candy: always on the table with tea
-w оқу | to read; to study | to read; also to study. Say o-KOO. The stem оқы- gives оқимын, оқисың, оқиды.
+w оқу | to read; to study | to read; also to study. The stem оқы- gives оқимын, оқисың, оқиды.
 w қиын | difficult | difficult, hard
 w оңай | easy | easy
 s Бір кітап, екі кітап. | One book, two books.
@@ -117,12 +117,12 @@ s Қазақ тілі қиын емес. | Kazakh isn’t difficult.
 s Оңай кітап бар ма? | Is there an easy book? | w=Оңай кітап бар ба?; Бар ма оңай кітап ба?
 == turamyn | Алматыда тұрамын | places | ұ ғ
 c locative | In, at and on are one ending: -да, -де; after a hard sound -та, -те: Алматыда in Almaty, мектепте at school.
-w бұл | this | this; ұ is short, with round lips: bull without the l at first. Also he or she, when you point someone out.
+w бұл | this | this; ұ is short, with round lips, like the u of put. Also he or she, when you point someone out.
 w тұру | to live; to stand | to live (somewhere); also to stand, to cost, to get up. Stem тұр-: тұрамын, тұрасың, тұрады.
 w білу | to know | to know; with a language, to speak it: Қазақша білемін, I know Kazakh
 w қазақша | in Kazakh | in Kazakh, the Kazakh way. -ша or -ше after a people gives its language.
 w ағылшынша | in English | in English. ғ is soft and gargled, like a French r.
-w қайда | where | where; say kai-DA
+w қайда | where | where
 w аға | older brother; sir | older brother; also how you politely call a man older than you
 w ұл | boy, son | boy, son
 s Бұл — Асан, бұл — Әсел. | This is Asan, this is Asel.
@@ -131,8 +131,8 @@ s Бұл кім? Бұл — Сәкен ата. | Who’s this? This is Grandpa S
 s Мен Алматыда тұрамын. | I live in Almaty. | w=Мен Алматыде тұрамын.; Мен Алматыда тұрасың.
 s Сен қайда тұрасың? | Where do you live? | w=Сен қайда тұрамын?; Сен қайда тұресің?
 s Сіз қайда тұрасыз? | Where do you live? (polite) | w=Сіз қайда тұрасың?; Сіз қайдан тұрасыз ба?
-s Анна Лондонда тұрады. | Anna lives in London. | w=Анна Лондонта тұрады.; Анна Лондонда тұрамын.
-s Асан мектепте оқиды. | Asan studies at school. | w=Асан мектепде оқиды.; Асан мектепта оқиды.
+s Сіз Лондонда тұрасыз ба? | Do you live in London? (polite) | w=Сіз Лондонта тұрасыз ба?; Сіз Лондонда тұрасың ба?
+s Әсел мектепте оқиды. | Asel goes to school. | w=Әсел мектепде оқиды.; Әсел мектепта оқиды.
 s Кітап қайда? | Where’s the book? | w=Қайда ба кітап?; Кітап кайда?
 s Мен қазақша білемін. | I know Kazakh. | w=Мен қазақша білесің.; Мен қазақша біламын.
 s Сен ағылшынша білесің бе? | Do you speak English? | w=Сен ағылшынша білесің ба?; Сен ағылшынша білемін бе?
@@ -140,11 +140,11 @@ s Иә, ағылшынша жақсы білемін. | Yes, I speak English wel
 s Мен қазақша аз білемін. | I know a little Kazakh.
 s Ол қазақша оқиды. | She reads in Kazakh.
 s Аға, сіз ағылшынша білесіз бе? | Excuse me, sir, do you speak English? (polite) | w=Аға, сіз ағылшынша білесің бе?; Аға, сіз ағылшынша білесіз ба?
-s Аға Астанада тұрады. | My older brother lives in Astana.
+s Асан Астанада тұрмайды. | Asan doesn’t live in Astana. | w=Асан Астанада тұрмаймын.; Асан Астанаде тұрмайды.
 s Бұл ұл — Асан. | This boy is Asan.
 s Ұл да, қыз да мектепте оқиды. | Both the boy and the girl go to school. | w=Ұл де, қыз да мектепте оқиды.; Ұл да, қыз да мектепде оқиды.
 story apanyn-shaiy | Шай ішесіз бе?
-l Апа | Қайырлы кеш! Сіз қайдансыз? | Good evening! Where are you from? (polite)
+l Апа | Қайырлы кеш! Сіз қайдансыз?{қайдан} | Good evening! Where are you from? (polite)
 l Анна | Қайырлы кеш! Мен Лондоннанмын, бірақ қазір Алматыда тұрамын. | Good evening! I’m from London, but I live in Almaty now.
 l Апа | О, жақсы! Шай ішесіз бе? | Oh, nice! Will you have some tea? (polite)
 l Анна | Иә, рақмет. Мен шай ішемін. | Yes, thank you. I’ll have some tea.
@@ -156,18 +156,18 @@ l Апа | Сіз қазақша жақсы білесіз! | You speak Kazakh w
 l Анна | Жоқ, аз білемін. Қазақ тілі қиын! | No, I know a little. Kazakh is difficult!
 l Асан | Қиын емес, оңай! Сәлем, Анна! | It isn’t difficult, it’s easy! Hi, Anna!
 l Анна | Сәлем, Асан! Қалайсың? | Hi, Asan! How are you?
-l Асан | Жақсымын. Апа, мысық балық жейді! | I’m fine. Apa, the cat is eating the fish!
+l Асан | Жақсымын. Апа, мысық та балық жейді! | I’m fine. Apa, the cat eats fish too!
 q Where does Anna live now? | in Almaty; in London; in Astana
 q What doesn’t Anna eat? | meat; fish; sweets
 q What does Anna say about Kazakh? | It’s difficult.; It’s easy.; She doesn’t know it.
-q Why does Asan call his grandmother at the end? | The cat is eating the fish.; The tea is bad.; There is no bread.
+q What does Asan say about the cat? | It eats fish too.; It drinks tea.; It doesn’t eat fish.
 task qalaisyn-tanysu | You meet Asan, a student your age, at a friend’s home in Almaty. Greet him, ask how he is, say where you are from, and ask where he lives.
 a greet him | сәлем; қайырлы кеш; қайырлы таң
-a ask how he is | қалайсың; қалайсыз
-a say where you are from | …данмын; …денмін; …нанмын; …ненмін; …танмын; …тенмін; тұрамын
-a ask where he lives | қайда тұрасың; қайда тұрасыз
+a ask how he is | қалайсың
+a say where you are from | …данмын; …денмін; …нанмын; …ненмін; …танмын; …тенмін
+a ask where he lives | қайда тұрасың
 m Сәлем, Асан! Қалайсың? Мен Лондоннанмын. Сен қайда тұрасың?
 u ағылшынша | әнгілше | In Bayan-Ulgii the English are also called әнгіл, after Mongolian англи. | Bulletin of Karaganda University, Philology 3(115)/2024 (әнгіл); the form әнгілше: to check
-u шай | чай | Many speakers in Bayan-Ulgii say ч where the standard has ш, and дж for ж (джақсы). | Brill, Status of Kazakh Language in Mongolia
+u шай | чай | Many speakers in Bayan-Ulgii say ч where the standard has ш. | Brill, Status of Kazakh Language in Mongolia
 f Мен Алматыде тұрамын. | Мен Алматыда тұрамын. | Алматы ends in a back vowel (ы), so the ending is -да.
 f Сен қайда тұрады? | Сен қайда тұрасың? | With сен the verb ends in -сың.

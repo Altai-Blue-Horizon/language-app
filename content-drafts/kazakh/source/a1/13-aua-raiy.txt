@@ -10,8 +10,8 @@ w аспан | sky | sky
 w градус | degree | degree: он градус жылы, ten degrees above zero
 w қатты | strong(ly); hard | hard; strongly, loudly: қатты жел, a strong wind
 w қолшатыр | umbrella | umbrella; literally hand-tent
-s Бүгін жаңбыр, ертең — күн. | Rain today, sun tomorrow.
-s Жаңбыр көп. | There’s a lot of rain.
+s Бүгін жаңбыр, ертең күн ашық. | Rain today, clear tomorrow. | l=today/rain/tomorrow/sun/open
+s Жаңбыр көп жауады. | It rains a lot. | w=Жаңбыр көп жауамын.; Жаңбыр көп жауеді.
 s Жел бар ма? | Is there any wind?
 s Аспан көк. | The sky is blue.
 s Бүгін ауа райы қандай? | What’s the weather like today?
@@ -19,7 +19,7 @@ s Ауа райы жақсы. | The weather is good.
 s Бүгін жылы, ертең суық. | It’s warm today, tomorrow will be cold.
 s Жаңбыр жауып{жауу} тұр. | It’s raining. | w=Жаңбыр жауіп тұр.; Жаңбыр жауып тұрмын.
 s Қар жауа ма? | Will it snow? | w=Қар жауа ме?; Қар жауады ма?
-s Тауда көп қар жауады. | It snows a lot in the mountains. | w=Тауда көп қар жауамын.; Тауде көп қар жауады.
+s Тауда қар көп жауады. | It snows a lot in the mountains. | w=Тауда қар көп жауамын.; Тауде қар көп жауады.
 s Жел соғып тұр. | The wind is blowing. | w=Жел соғіп тұр.; Жел соғып тұрмын.
 s Жел қатты, қалпақ жоқ. | The wind is strong, the hat is gone.
 s Қатты жел соғады. | A strong wind blows.
@@ -44,7 +44,7 @@ w ағаш | tree; wood | tree; also wood
 w жапырақ | leaf | leaf
 s Бұл жыл жақсы. | This year is good.
 s Бір жылда төрт мезгіл бар. | There are four seasons in a year. | w=Бір жылда төрт мезгілдер бар.; Бір жылде төрт мезгіл бар.
-s Қандай мезгіл саған ұнайды? | Which season do you like?
+s Қай мезгіл саған ұнайды? | Which season do you like? | w=Қай мезгіл сен ұнайды?; Қай мезгіл саған ұнайсың?
 s Маған көктем ұнайды. | I like spring.
 s Көктемде гүлдер өседі. | In spring the flowers grow. | w=Көктемда гүлдер өседі.; Көктемде гүлдар өседі.
 s Жазда ыстық, қыста суық. | In summer it’s hot, in winter it’s cold. | w=Жазте ыстық, қысда суық.; Жазға ыстық, қысқа суық.
@@ -71,20 +71,20 @@ w тамыз | August | August
 w қыркүйек | September | September
 w қазан | October | October; also a big cooking pot
 w қараша | November | November
-w желтоқсан | December | December; literally ninety winds
+w желтоқсан | December | December; often explained as тоқсан жел, ninety winds
 s Қаңтар, ақпан, желтоқсан — қыс. | January, February and December are winter.
 s Наурыз, сәуір, мамыр — көктем. | March, April and May are spring.
 s Маусым, шілде, тамыз — жаз. | June, July and August are summer.
 s Қыркүйек, қазан, қараша — күз. | September, October and November are autumn.
 s Қаңтарда өте суық. | In January it’s very cold. | w=Қаңтарте өте суық.; Қаңтар өте суықпын.
 s Ақпанда қар көп. | In February there’s a lot of snow.
-s Наурызда күн жылы. | In March the days are warm.
+s Мамырда күн жылы. | In May the weather is warm. | l=in May/sun/warm
 s Сәуірде гүлдер өседі. | In April the flowers grow.
 s Мамырда демалыс көп. | In May there are a lot of days off.
 s Маусымда сабақ жоқ. | There are no lessons in June. | w=Маусымде сабақ жоқ.; Маусымға сабақ жоқпын.
 s Шілдеде қарбыз арзан. | In July watermelons are cheap.
 s Тамызда біз саяхатқа шығамыз. | In August we’re going on a trip. | w=Тамызда біз саяхатқа шықамыз.; Тамызде біз саяхатта шығамыз.
-s Қыркүйекте мектеп басталады. | School begins in September. | w=Қыркүйекде мектеп басталады.; Қыркүйекте мектеп басталамын.
+s Қыркүйекте сабақ басталады. | Lessons begin in September. | w=Қыркүйекде сабақ басталады.; Қыркүйекте сабақ басталамын.
 s Қазанда жапырақтар қызыл. | In October the leaves are red.
 s Қарашада жиі жел соғады. | In November the wind often blows.
 s Желтоқсанда бізге қонақтар келеді. | In December guests come to our place.
@@ -100,7 +100,7 @@ w жылқы | horse | horse, horses, the animal and the herd; the one you ride 
 w түйе | camel | camel
 w сиыр | cow | cow
 w бүркіт | golden eagle | golden eagle; hunters in Bayan-Ulgii still train them
-w ұшу | to fly | to fly
+w ұшу | to fly | to fly; ұшып жүр, is flying about: жүр works like жатыр for something that moves around
 w құс | bird | bird
 w жануар | animal | animal
 s Анау — бүркіт! | That’s a golden eagle over there!
@@ -108,19 +108,19 @@ s Далада жылқылар бар. | There are horses on the steppe. | w=Д
 s Дала кең, аспан көк. | The steppe is wide, the sky is blue.
 s Далада суық, киініңіз! | It’s cold outside, put something on! (polite)
 s Өзенде балық көп. | There are lots of fish in the river.
-s Өзеннің жанында киіз үй тұр. | There’s a yurt standing beside the river. | w=Өзендің жанында киіз үй тұр.; Өзеннің жанында киіз үй тұрмын.
+s Өзеннің жанында киіз үй тұр. | There’s a yurt standing beside the river. | w=Өзендің жанында киіз үй тұр.; Өзеннің жанында киіз үй тұрмын. | l=of river/at its side/felt/house/stands
 s Біз көлде жүземіз. | We swim in the lake. | w=Біз көлда жүземіз.; Біз көлге жүземін.
 s Көлдің суы суық. | The lake’s water is cold. | w=Көлнің суы суық.; Көлдің су суықпын.
 s Орманда ағаш көп. | There are many trees in the forest.
 s Орманға барғың келе ме? | Do you want to go to the forest?
-s Түйе ыстықта көп су ішпейді. | In the heat a camel doesn’t drink much water. | w=Түйе ыстықта көп су ішмейді.; Түйе ыстықта көп су ішпеймін.
+s Түйе ыстықта жүре алады. | A camel can walk in the heat. | w=Түйе ыстықта жүру алады.; Түйе ыстықта жүре аламын.
 s Түйенің мінезі қиын. | A camel has a difficult temper.
 s Сиыр сүт береді. | A cow gives milk.
 s Апамның үш сиыры бар. | Apa has three cows. | w=Апам үш сиыры бар.; Апамның үш сиырлары бар ма.
 s Бүркіт — мықты құс. | The golden eagle is a strong bird.
 s Бүркіт таудың үстінде ұшып жүр. | A golden eagle is flying over the mountain. | w=Бүркіт тауның үстінде ұшып жүр.; Бүркіт таудың үстінде ұшып жүрмін.
-s Құстар күзде ұшады. | The birds fly away in autumn. | w=Құслар күзде ұшады.; Құстар күзде ұшамын.
-s Қандай жануар саған ұнайды? | Which animal do you like?
+s Құстар көлдің үстінде ұшып жүр. | Birds are flying over the lake. | w=Құслар көлдің үстінде ұшып жүр.; Құстар көлнің үстінде ұшып жүр.
+s Қай жануар саған ұнайды? | Which animal do you like? | w=Қай жануар сен ұнайды?; Қай жануар саған ұнайсың?
 s Жылқы — ең ақылды жануар. | The horse is the cleverest animal.
 s Орманда құстар көп. | There are many birds in the forest. | w=Орманта құстар көп.; Орманда құслар көп.
 s Сиыр, жылқы, түйе, қой — үй жануарлары. | Cows, horses, camels and sheep are farm animals.
@@ -128,15 +128,15 @@ s Құс ұша алады, сиыр ұша алмайды. | A bird can fly, a 
 story zhanbyr | Жаңбыр
 l Апа | Анна, бүгін тауға барасың ба? | Anna, are you going to the mountains today?
 l Анна | Иә, апа. Ауа райы өте жақсы, аспан ашық. | Yes, apa. The weather is very good, the sky is clear.
-l Апа | Мен анау кішкентай бұлтты көремін. Қолшатыр ал.{алу} | I can see that little cloud over there. Take an umbrella.
+l Апа | Анау кішкентай бұлтты көресің бе? Қолшатыр ал.{алу} | Do you see that little cloud over there? Take an umbrella.
 l Анна | Қолшатыр керек емес! Қазір жиырма бес градус. | I don’t need an umbrella! It’s twenty-five degrees now.
-l Апа | Күрте де киесің. Тауда жел қатты. | You’ll put on a jacket too. The wind is strong in the mountains.
+l Апа | Күрте де керек. Тауда жел қатты. | You need a jacket too. The wind is strong in the mountains.
 l Анна | Жарайды, апа. Сау болыңыз! | All right, apa. Goodbye!
 l Том | Анна, қара{қарау}, өзеннің жанында жылқылар! | Anna, look, horses beside the river!
 l Анна | Анау не? Бүркіт пе? | What’s that over there? Is it a golden eagle?
 l Том | Иә, бүркіт! Ол бұлттың астында ұшып жүр. | Yes, a golden eagle! It’s flying under the cloud.
 l Анна | Том, бұл бұлт енді үлкен... | Tom, that cloud is big now...
-l Том | Жаңбыр жауып{жауу} тұр! Қолшатыр бар ма? | It’s raining! Is there an umbrella?
+l Том | Жаңбыр жауып{жауу} тұр! Қолшатыр бар ма? | It’s raining! Do we have an umbrella?
 l Анна | Бар! Апам — ең ақылды адам! | There is! Apa is the cleverest person!
 q What does Apa see in the sky? | a little cloud; an eagle; the moon
 q What do they see beside the river? | horses; camels; a yurt

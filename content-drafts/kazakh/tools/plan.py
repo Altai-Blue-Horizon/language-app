@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """Writes ../courses/kk.json: the written level's units from its pack, the planned ones from PLANNED below.   python3 plan.py
-A story or speaking task stands right after the first lesson that has taught everything it uses (at the earliest after the second)."""
+A story or speaking task stands after the first lesson, from the second on, that has taught everything it uses, and never two between the same lessons."""
 import json, os
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 A1 = dict(  # unit: (place, can-do)
  salem=("almaty", "Greet people, say who you are, and ask someone’s name politely or as a friend"),
- qalaisyn=("taldyqorgan", "Ask how people are, say where you’re from and live, and which languages you speak, with сен or сіз"),
+ qalaisyn=("taldyqorgan", "Ask how people are, say where you’re from and where you live, and which languages you speak, with сен or сіз"),
  otbasy=("taraz", "Talk about your family: who they are, how old they are and what they do"),
  dastarqan=("shymkent", "Order food and drink politely, ask for things at the table and say what you like"),
- bazar=("turkistan", "Shop at a market: ask prices, name colours and quantities, and buy or say no"),
+ bazar=("turkistan", "Shop at a market: ask prices, name colours and quantities, and buy something or say no politely"),
  uaqyt=("qyzylorda", "Tell the time, name the days and arrange to meet"),
  qalada=("astana", "Find places in a town, ask the way and use buses, trains and taxis"),
  ui=("aqtobe", "Describe a home and say where things are"),
@@ -32,10 +32,10 @@ for u in pack["units"]:
     ls = [l for l in pack["lessons"] if l["unit"] == u["id"]]
     for n, l in enumerate(ls, 1):
         path.append({"lesson": f"kk-a1/{l['id']}"}); known |= {w["lemma"] for w in l["words"]} | {"c:" + p for p in l["phrases"]}
-        if n >= 2:
-            for kind in list(left):
-                if need[kind] <= known and not (kind == "speaking" and "story" in left) and not (kind == "speaking" and list(path[-1])[0] == "story" and n < len(ls)):
-                    path.append({kind: f"kk-a1/{ref[kind]}"}); left.remove(kind)
+        if n >= 2 and n < len(ls) or n == len(ls):
+            ready = [k for k in left if need[k] <= known]
+            # one of the two between lessons where its words allow (the strands mixed), the other later; both at the end otherwise
+            for kind in ready if n == len(ls) else ready[:1]: path.append({kind: f"kk-a1/{ref[kind]}"}); left.remove(kind)
     assert not left, (u["id"], left, need["story"] - known)
     units.append(dict(id=u["id"], title=u["title"], canDo=A1[u["id"]][1], place=A1[u["id"]][0], needs=[prev] if prev else [], path=path + [{"speed": True}, {"test": True}])); prev = u["id"]
 for p in PLANNED:

@@ -155,7 +155,7 @@
   "letter": "о",
   "latin": "o",
   "say": "o",
-  "sound": "like o in more; at the start of a word almost wo",
+  "sound": "like o in more; at the start of a word some speakers begin it with a light w",
   "example": "ол",
   "means": "he, she, it"
  },
@@ -163,7 +163,7 @@
   "letter": "ө",
   "latin": "ö",
   "say": "ö",
-  "sound": "like the German ö, lips round; at the start of a word almost wö",
+  "sound": "like the German ö, lips round; at the start of a word some speakers begin it with a light w",
   "example": "өте",
   "means": "very"
  },
@@ -257,7 +257,7 @@
  },
  {
   "letter": "ч",
-  "latin": "ch",
+  "latin": "tş",
   "say": "ch",
   "sound": "like ch in church, only in borrowed words (in Bayan-Ulgii also where standard has ш)",
   "example": "чемодан",
@@ -273,7 +273,7 @@
  },
  {
   "letter": "щ",
-  "latin": "ş",
+  "latin": "ştş",
   "say": "sh",
   "sound": "a long sh, in a few words",
   "example": "ащы",

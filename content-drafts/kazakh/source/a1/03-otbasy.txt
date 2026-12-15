@@ -1,6 +1,6 @@
 # unit otbasy | Отбасы
 == otbasym | Менің отбасым | people | ү г
-c possessive | My, your, his are endings on the thing owned: анам my mother, анаң your mother, анаңыз your mother (polite). After a consonant: үйім, үйің, үйіңіз.
+c possessive | My, your, his are endings on the thing owned: анам my mother, анаң your mother, анаңыз (polite), анасы his or her mother. After a consonant: үйім, үйің, үйіңіз, үйі. After біздің, our, people often leave it off: біздің үй.
 w отбасы | family | family; literally the place by the fire
 w ана | mother | mother. With an ending: анам, my mother.
 w әке | father | father: әкем, my father
@@ -30,7 +30,7 @@ s Біздің үй үлкен. | Our house is big. | w=Біз үй үлкен.;
 s Үлкен үй, жаңа терезе. | A big house, a new window.
 s Үйде кім бар? | Who’s at home? | w=Үйда кім бар?; Үй кім бар?
 == aga-ini | Ағаң бар ма? | people | ө
-c bar-zhoq | There is no verb for have. Say my-brother there-is: Менің ағам бар, I have an older brother. Жоқ says the opposite: Менің ағам жоқ.
+c bar-zhoq | There is no verb for have. Say my-brother there-is: Менің ағам бар, I have an older brother. For things you can also say at-me there-is: Менде кітап бар, I have a book. Жоқ says the opposite.
 w үш | three | three
 w төрт | four | four; ө is like the German ö
 w алты | six | six; бес is five
@@ -57,10 +57,10 @@ s Үйде тоғыз терезе бар. | There are nine windows in the house
 s Сенде неше кітап бар? | How many books do you have? | w=Сен неше кітап бар?; Сенде неше кітап барсың?
 s Менде көп кітап бар. | I have a lot of books. | w=Мен көп кітап бар.; Менде көп кітап бармын.
 s Менің досым көп. | I have many friends. | w=Менің дос көп.; Мен досым көппін.
-== jasym | Неше жастасың? | people | -
+== zhasym | Неше жастасың? | people | -
 c kk-a1.numbers | Build numbers from left to right: он бір 11, жиырма бес 25, отыз тоғыз 39. The noun after a number stays singular.
 w жас | age; young | age, year of life; also young. Жиырма жастамын: I’m twenty (literally I’m at twenty age).
-w жиырма | twenty | twenty; say zhyir-MA
+w жиырма | twenty | twenty
 w отыз | thirty | thirty
 w қырық | forty | forty
 w елу | fifty | fifty
@@ -74,8 +74,8 @@ s Мен жиырма бес жастамын. | I’m twenty-five. | w=Мен �
 s Ағам отыз жаста. | My older brother is thirty.
 s Әпкем отыз төрт жаста. | My older sister is thirty-four.
 s Анам қырық алты жаста. | My mother is forty-six.
-s Әкем елу жаста. | My father is fifty.
-s Елу — көп, қырық — аз ба? | Fifty is a lot, is forty a little?
+s Бұл адам елу жаста. | This person is fifty.
+s Әкем қырық жаста, елу емес. | My father is forty, not fifty.
 s Сіңлім он бір жаста. | My younger sister is eleven.
 s Әжем өте жақсы адам. | My grandmother is a very good person.
 s Бұл үй өте үлкен. | This house is very big.
@@ -85,32 +85,34 @@ s Бұл адам кім? | Who is this person?
 s Үйде неше адам бар? | How many people are there in the house? | w=Үйде неше адам бар ма?; Үйде неше адамбыз бар?
 s Қырық бес, елу екі. | Forty-five, fifty-two.
 == foto | Отбасы фотосы | work | ф
-c genitive | Of is -ның, -нің, -дың, -дің, -тың, -тің on the owner, and the thing owned takes -ы, -і, -сы, -сі: Асанның әкесі, Asan’s father.
+c genitive | Of goes on the owner, and the thing owned takes -ы, -і, -сы, -сі: Асанның әкесі. The owner has -ның, -нің after a vowel or м, н, ң; -тың, -тің after a hard sound; -дың, -дің after the rest.
 w фото | photo | photo, picture
 w жұмыс | work, job | work, job
 w істеу | to do | to do. Жұмыс істеу is to work: Мен мектепте жұмыс істеймін.
 w дәрігер | doctor | doctor
-w мұғалім | teacher | teacher; stress on the end, mu-gha-LIM
+w тану | to know (a person) | to know a person; білу is to know a fact: Сен Асанды танисың ба?
+w мұғалім | teacher | teacher
 w оқушы | pupil | pupil, schoolchild. -шы, -ші makes a person who does something: оқу, to study.
-w студент | student | student at a university
+w студент | student | student at a university. After a hard sound I am is -пын, -пін: студентпін.
 w бірге | together | together
-w және | and | and, between words or whole sentences; a little formal. In speech people also join two nouns with мен, бен, пен: ата мен әже.
+w және | and | and, between words or whole sentences; more at home in writing. In speech people join two nouns with мен after a vowel: атам мен әжем.
 s Бұл — отбасымның фотосы. | This is a photo of my family. | w=Бұл отбасым фото.; Бұл отбасымнің фотосы.
 s Әсел, бұл фото жаңа ма? | Asel, is this photo new?
 s Асанның әкесі — дәрігер. | Asan’s father is a doctor. | w=Асан әкесі дәрігер.; Асанның әке дәрігер.
 s Әселдің анасы — мұғалім. | Asel’s mother is a teacher. | w=Әселнің анасы мұғалім.; Әселдің ана мұғалім.
 s Мен дәрігермін, әпкем де дәрігер. | I’m a doctor, my older sister is a doctor too.
 s Мен мектепте жұмыс істеймін, мен мұғаліммін. | I work at a school, I’m a teacher. | w=Мен мектепте жұмыс істейсің, мен мұғаліммін.; Мен мектепте жұмыс істеймін, мен мұғалімпін.
-s Сен не істейсің? | What do you do? | w=Сен не істеймін?; Сен не істейсың?
+s Сен не істейсің? | What are you going to do? | w=Сен не істеймін?; Сен не істейсың?
 s Сіз қайда жұмыс істейсіз? | Where do you work? (polite) | w=Сіз қайда жұмыс істейсің?; Сіз қайдан жұмыс істейсіз бе?
 s Сізде жұмыс көп пе? | Do you have a lot of work? (polite) | w=Сіз жұмыс көп пе?; Сізде жұмыс көп бе?
 s Інім — оқушы, мен — студент. | My younger brother is a pupil, I’m a student.
 s Мен студентпін. | I’m a student. | w=Мен студентмін.; Мен студентсің.
+s Мен бұл адамды танимын. | I know this person. | w=Мен бұл адамды танисың.; Мен бұл адамға танимын.
 s Сіз студентсіз бе? | Are you a student? (polite) | w=Сіз студентсің бе?; Сіз студентсыз ба?
-s Бұл — оқушының{оқушы} кітабы. | This is the pupil’s book. | w=Бұл оқушы кітабы ма.; Бұл оқушының кітапы.
+s Бұл — оқушының{оқушы} кітабы. | This is the pupil’s book. | w=Бұл — оқушының кітап.; Бұл — оқушының кітапы.
 s Біз бірге тұрамыз. | We live together. | w=Біз бірге тұрамын.; Біз бірге тұрасыз.
 s Атам және әжем бірге тұрады. | My grandfather and my grandmother live together.
-s Дәрігер және мұғалім бірге шай ішеді. | The doctor and the teacher are having tea together.
+s Дәрігер және мұғалім бірге шай ішеді. | The doctor and the teacher have tea together.
 s Анам және әкем фотода. | My mother and my father are in the photo.
 story otbasy-foto | Бұл кім?
 l Анна | Әсел, бұл кім? | Asel, who’s this?
@@ -118,8 +120,8 @@ l Әсел | Бұл — менің әкем. Ол дәрігер. | This is my f
 l Анна | Бұл кім? Сенің әпкең бе? | Who’s this? Your older sister?
 l Әсел | Жоқ, бұл — анам! Ол қырық жаста. | No, this is my mother! She’s forty.
 l Анна | Өте жас! Бұл бала кім? | So young! Who is this child?
-l Әсел | Бұл — Асан, ол кішкентай. | This is Asan, he’s little here.
-l Анна | Асан! Бұл қой кімнің қойы? | Asan! Whose sheep is this?
+l Әсел | Бұл — Асан, ол кішкентай. | This is Asan, he’s little.
+l Анна | Асан! Бұл кімнің қойы? | Asan! Whose sheep is this?
 l Әсел | Асанның қойы. Ол — Асанның жақсы досы. | Asan’s sheep. It’s Asan’s good friend.
 l Анна | Сенің отбасың үлкен бе? | Is your family big?
 l Әсел | Иә, үйде он адам бар. Сенің ағаң бар ма? | Yes, there are ten people at home. Do you have an older brother?

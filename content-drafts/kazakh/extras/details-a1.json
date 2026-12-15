@@ -40,9 +40,9 @@
   },
   {
    "unit": "bazar",
-   "wrong": "Мен алманы аламын?",
-   "right": "Мен алма аламын.",
-   "reason": "Without -ны it is any apple; with -ны a particular one."
+   "wrong": "Мына алма аламын.",
+   "right": "Мына алманы аламын.",
+   "reason": "With мына you mean one particular thing, so it takes -ны."
   },
   {
    "unit": "bazar",
@@ -58,8 +58,8 @@
   },
   {
    "unit": "uaqyt",
-   "wrong": "Сағат он басталады.",
-   "right": "Сағат онда{он} басталады.",
+   "wrong": "Сабақ сағат он басталады.",
+   "right": "Сабақ сағат онда басталады.",
    "reason": "At a time takes -да, -де, -та, -те."
   },
   {
@@ -82,9 +82,9 @@
   },
   {
    "unit": "ui",
-   "wrong": "Кілт үстел үстінде.",
+   "wrong": "Кілт үстелнің үстінде.",
    "right": "Кілт үстелдің үстінде.",
-   "reason": "The careful form gives the owner its ending; without it the phrase is also heard."
+   "reason": "After л the owner’s ending is -дің."
   },
   {
    "unit": "kun",

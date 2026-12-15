@@ -1,6 +1,6 @@
 # unit salem | Сәлем!
 == salem | Сәлем! | talk | с ә л е м а н т
-p salem | сәлем | hello | Hi, to friends and people your age; older people get another greeting (lesson 4). Say sa-LEM, with ә like the a in cat.
+p salem | сәлем | hello | Hi, to friends and people your age; older people get another greeting (lesson 4). Say sa-lem, with ә like the a in cat and the end a little stronger.
 w мен | I | I. Among friends you can say just Сәлем, мен Асан; the full form comes in lesson 3.
 w сен | you | you, to one friend, a child or someone younger. Anyone older is сіз (lesson 3).
 w ата | grandfather | grandfather; also how you politely call any old man
@@ -8,7 +8,7 @@ w мама | mum | mum, the everyday word in most families; the dictionary word 
 w нан | bread | bread. In a Kazakh home it is never thrown away or put upside down.
 w ет | meat | meat; е at the start of a word sounds like ye, as in yet
 w алма | apple | apple. Almaty, the biggest city, has this word in its name.
-w емес | not | not: it comes after the word it denies. Say ye-MES.
+w емес | not | not: it comes after the word it denies. Say ye-mes.
 p al | ал | take it | Here you are, take it: to a friend or a child. Stress nothing, it is one short sound.
 s Ата, ата! | Grandfather, grandfather! | w=Ата, әта!
 s Сәлем, Асан! | Hi, Asan!
@@ -16,32 +16,32 @@ s Сәлем, Әсел! | Hi, Asel!
 s Сәлем, мен Асан. | Hi, I’m Asan.
 s Сәлем, Асан, мен Әсел. | Hi, Asan, I’m Asel.
 s Мен, мен! | Me, me! | w=Мэн, мен!
-s Сен, Асан, сен! | You, Asan, you! | w=Сэн, Асан, сен!
-s Мен емес, сен. | Not me, you. | w=Емес мен, сен.
-s Ата, нан! | Grandfather, some bread! | w=Ата, нән!; Ата, наан!
+s Сен, Асан, сен! | You, Asan, you! | w=Сэн, Асан, сен! | g=сен: сэн; сенн
+s Мен емес, сен. | Not me, you. | w=Емес мен, сен. | g=мен: мэн; мань
+s Ата, нан! | Grandfather, some bread! | w=Ата, нән!; Ата, наан! | g=нан: нань; наан
 s Мама емес, ата. | Not mum, grandfather. | w=Емес мама, ата.
-s Мама, алма! | Mum, an apple! | w=Мама, әлма!
+s Мама, алма! | Mum, an apple! | w=Мама, әлма! | g=алма: алмаа; алмма
 s Асан, нан ал! | Asan, take some bread! | w=Асан, нән ал!
 s Әсел, алма ал! | Asel, take an apple!
 s Сен ет ал, Асан. | You take some meat, Asan. | w=Сен эт ал, Асан.
-s Нан емес, ет. | Not bread, meat. | w=Емес нан, ет.
+s Нан емес, ет. | Not bread, meat. | w=Емес нан, ет. | g=ет: эт; етт
 s Ет емес, алма. | Not meat, an apple. | w=Емес ет, алма.
 == qala | Қала | places | қ р
-p raqmet | рақмет | thank you | Many people also write рахмет; both are understood everywhere. Say rak-MET.
+p raqmet | рақмет | thank you | Many people also write рахмет; both are understood everywhere. Say rak-met.
 w қала | city | city, town. қ is a k made far back in the throat.
 w астана | capital | capital city. Астана with a capital letter is the capital of Kazakhstan: its name says what it is.
 w қар | snow | snow
 w ақ | white | white. An adjective never changes: ақ қар, white snow.
-w қара | black | black; stress the end, ka-RA. Қара нан is dark bread.
+w қара | black | black; the end is a little stronger. Қара нан is dark bread.
 w қант | sugar | sugar, in lumps or loose
 w тас | stone | stone
-w ма | (makes a question) | makes a yes-or-no question. It stands after the word you ask about and is written apart: Қар ақ па? Нан қара ма? It changes to fit that word; after а it is ма.
+w ма | (makes a question) | makes a yes-or-no question. It stands after the word you ask about and is written apart: Нан қара ма? Its first sound and its vowel change to fit that word; after а it is ма.
 s Қар, қар! | Snow, snow! | w=Қар, кар!
 s Рақмет, мама! | Thank you, mum!
 s Рақмет, Асан! | Thank you, Asan!
 s Астана — қала. | Astana is a city.
-s Астана — астана. | Astana is the capital.
-s Арал — қала, астана емес. | Aral is a town, not the capital. | w=Арал — қала, емес астана.
+s Арал — астана ма? | Is Aral the capital? | w=Ма Арал — астана?; Арал — астана ме?
+s Арал — қала, астана емес. | Aral is a town, not the capital. | w=Арал — қала, емес астана.; Арал — кала, астана емес.
 s Қар ақ. | Snow is white.
 s Ақ қар, қара тас. | White snow, a black stone.
 s Қант ақ. | Sugar is white.
@@ -54,11 +54,11 @@ s Тас қара емес, ақ. | The stone isn’t black, it’s white.
 s Астана — ақ қала. | Astana is a white city.
 == siz | Сіз | talk | і з
 c copula | After a name or noun, -мін says I am and -сіз says you are (polite): Мен Әселмін, Сіз Әселсіз. Is has no word at all: Қар ақ.
-w сіз | you (polite) | you, to anyone older, to strangers, to your teacher, and in many families to your own parents. When in doubt say сіз: it is never rude.
+w сіз | you (polite) | you, to anyone older, to strangers, to your teacher, and in some families to your own parents. When in doubt say сіз: it is never rude.
 w тіл | language | language; also tongue
 w тәтті | sweet | sweet; also tasty, of food
 w аз | little, few | little, not much; few
-w қазір | now | now, right now; stress on the end
+w қазір | now | now, right now
 w терезе | window | window
 w ән | song | song
 w тез | quickly | quickly, fast; Тез, тез! hurries people along
@@ -68,14 +68,14 @@ s Ән, ән! | A song, a song! | w=Ән, ан!
 s Мен Әселмін. | I’m Asel. | w=Мен Әселсіз.; Мен Әселмын.
 s Сіз Әселсіз. | You’re Asel. (polite) | w=Сіз Әселмін.; Сіз Әселсыз.
 s Сіз Асан емессіз. | You aren’t Asan. (polite) | w=Сіз емессіз Асан.; Сіз Асан емесмін.
-s Сен емес, сіз! | Not you (to a friend), you (polite)! | w=Сен емес, сиз!
+s Сен емес, сіз! | Not you (to a friend), you (polite)! | w=Сен емес, сиз! | g=сіз: сиз; емессіз
 s Алма тәтті. | The apple is sweet.
-s Қант тәтті, ет тәтті емес. | Sugar is sweet, meat isn’t sweet.
+s Қант тәтті, қар тәтті емес. | Sugar is sweet, snow isn’t.
 s Қазір қар аз. | There isn’t much snow now.
-s Қант аз емес, рақмет. | There’s quite enough sugar, thank you.
-s Терезе қазір қара. | The window is black now.
+s Қант аз емес. | There’s quite a lot of sugar.
+s Терезе қара емес. | The window isn’t black. | w=Терезе емес қара.; Терэзе қара емес.
 s Терезе ақ емес. | The window isn’t white.
-s Ән тез емес. | The song isn’t fast.
+s Асан, тез ал! | Quick, Asan, take it! | w=Асан, тэз ал!; Асан, ал тез ма!
 s Ән, тіл, тас, қала. | Song, language, stone, city.
 s Тез, тез, Асан! | Quick, quick, Asan! | w=Тэз, тез, Асан!
 s Мен, сен, сіз. | I, you (to a friend), you (polite). | w=Мен, сен, сиз.
@@ -83,12 +83,12 @@ s Мен, сен, сіз. | I, you (to a friend), you (polite). | w=Мен, се
 p salemetsiz-be | сәлеметсіз бе | hello (polite) | Hello to anyone you call сіз: older people, strangers, in shops and offices. It really asks Are you well?, and the answer is the same Сәлеметсіз бе. Say sa-le-MET-siz be.
 w кім | who | who
 w біз | we | we
-w бала | child | child; with a name, someone’s son or daughter
+w бала | child | child; with an ending, someone’s son or daughter: балам, my child
 w бір | one; a | one; also a, an, when you need it
 w екі | two | two. After a number the noun stays as it is: екі алма, two apples.
 w бес | five | five
 w бал | honey | honey
-w бірақ | but | but; say bi-RAK, with the k far back
+w бірақ | but | but; say bi-rak, with the k far back
 s Бір алма, бір нан. | One apple, one loaf of bread.
 s Сәлеметсіз бе, ата! | Hello, grandfather! (polite)
 s Сәлеметсіз бе, мен Әселмін. | Hello, I’m Asel. (polite)
@@ -102,11 +102,11 @@ s Бес тас, екі терезе. | Five stones, two windows.
 s Бал тәтті. | Honey is sweet.
 s Бал тәтті, бірақ аз. | The honey is sweet, but there isn’t much.
 s Біз емес, сіз. | Not us, you. (polite)
-s Біз бес бала, бір ата, бір мама. | We’re five children, one grandfather and one mum.
+s Біз бес бала. | We’re five children.
 s Бал — нан емес, бірақ тәтті. | Honey isn’t bread, but it’s sweet.
 == atym | Менің атым | talk | ы ң
 c vowel-harmony | An ending copies the vowels of its word. After а, о, ұ, ы it has ы or а: Асанмын, Асансың. After е, і, ә, ө, ү it has і or е: Әселмін, Әселсің.
-p menin-atym | менің атым | my name is | Literally my name-my. The ң is the ng of sing: me-NING a-TYM.
+p menin-atym | менің атым | my name is | Literally my name-my. The ң is the ng of sing.
 p atyn-kim | атың кім | what’s your name | To a friend or a child. Kazakh asks Your name is who? The polite form is Атыңыз кім?
 p atynyz-kim | атыңыз кім | what’s your name (polite) | To anyone you call сіз. The syllable -ыз is what makes it polite.
 w қыз | girl, daughter | girl; also daughter. ы is a short dark sound, like the a in about, further back.
@@ -130,9 +130,9 @@ s Қазақ тілі — тәтті тіл. | Kazakh is a sweet language.
 s Атың кім, бала? | What’s your name, child?
 s Мен Сәкенмін, атыңыз кім? | I’m Saken, what’s your name? (polite)
 s Әсел — қазақ, бірақ Анна қазақ емес. | Asel is Kazakh, but Anna isn’t.
-s Бір тіл — қазақ тілі. | One of the languages is Kazakh.
+s Бір тіл — қазақ тілі. | One language: Kazakh.
 s Бір тіл аз, екі тіл аз емес. | One language isn’t much, two languages is quite a lot.
-s Қазақ қыз, қазақ бала. | A Kazakh girl, a Kazakh child.
+s Қазақ қызы, қазақ баласы. | A Kazakh girl, a Kazakh child. | w=Қазақ қызы, қазақ баласи.; Қазақ кызы, қазақ баласы.
 story salem-tanysu | Сіз кімсіз?
 l Анна | Сәлеметсіз бе! | Hello! (polite)
 l Ата | Сәлем, қызым! Сен кімсің? | Hi, my girl! Who are you?

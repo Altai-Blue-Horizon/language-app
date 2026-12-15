@@ -43,7 +43,7 @@
   {
    "id": "qalaisyn",
    "title": "Қалайсың?",
-   "canDo": "Ask how people are, say where you’re from and live, and which languages you speak, with сен or сіз",
+   "canDo": "Ask how people are, say where you’re from and where you live, and which languages you speak, with сен or сіз",
    "place": "taldyqorgan",
    "needs": [
     "salem"
@@ -94,7 +94,7 @@
      "lesson": "kk-a1/aga-ini"
     },
     {
-     "lesson": "kk-a1/jasym"
+     "lesson": "kk-a1/zhasym"
     },
     {
      "lesson": "kk-a1/foto"
@@ -151,7 +151,7 @@
   {
    "id": "bazar",
    "title": "Базарда",
-   "canDo": "Shop at a market: ask prices, name colours and quantities, and buy or say no",
+   "canDo": "Shop at a market: ask prices, name colours and quantities, and buy something or say no politely",
    "place": "turkistan",
    "needs": [
     "dastarqan"
@@ -167,7 +167,7 @@
      "lesson": "kk-a1/myna"
     },
     {
-     "lesson": "kk-a1/audarma"
+     "lesson": "kk-a1/qymbat-emes-pe"
     },
     {
      "story": "kk-a1/bazarda"
@@ -202,13 +202,13 @@
      "lesson": "kk-a1/qashan"
     },
     {
+     "speaking": "kk-a1/uaqyt-kezdesu"
+    },
+    {
      "lesson": "kk-a1/deiin-keiin"
     },
     {
      "story": "kk-a1/qashan-kezdesemiz"
-    },
-    {
-     "speaking": "kk-a1/uaqyt-kezdesu"
     },
     {
      "speed": true
@@ -234,16 +234,16 @@
      "lesson": "kk-a1/qalai-baramyn"
     },
     {
+     "speaking": "kk-a1/qala-zhol-surau"
+    },
+    {
      "lesson": "kk-a1/kolik"
     },
     {
      "lesson": "kk-a1/qalany-koru"
     },
     {
-     "story": "kk-a1/muzhai-qaida"
-    },
-    {
-     "speaking": "kk-a1/qala-zhol-surau"
+     "story": "kk-a1/murazhai-qaida"
     },
     {
      "speed": true
@@ -307,13 +307,13 @@
      "lesson": "kk-a1/ne-istep-zhatyrsyn"
     },
     {
+     "speaking": "kk-a1/kun-aityp-beru"
+    },
+    {
      "lesson": "kk-a1/ui-sharuasy"
     },
     {
      "story": "kk-a1/asannyn-kuni"
-    },
-    {
-     "speaking": "kk-a1/kun-aityp-beru"
     },
     {
      "speed": true
@@ -342,13 +342,13 @@
      "lesson": "kk-a1/tusinbeimin"
     },
     {
+     "speaking": "kk-a1/zhumys-sabaq"
+    },
+    {
      "lesson": "kk-a1/zhuze-alamyn"
     },
     {
      "story": "kk-a1/birinshi-sabaq"
-    },
-    {
-     "speaking": "kk-a1/zhumys-sabaq"
     },
     {
      "speed": true
@@ -374,16 +374,16 @@
      "lesson": "kk-a1/minez"
     },
     {
+     "speaking": "kk-a1/adam-sipattau"
+    },
+    {
      "lesson": "kk-a1/kiim"
     },
     {
      "lesson": "kk-a1/olshem"
     },
     {
-     "story": "kk-a1/ol-kim-edi"
-    },
-    {
-     "speaking": "kk-a1/adam-sipattau"
+     "story": "kk-a1/ainada-kim-bar"
     },
     {
      "speed": true
@@ -409,16 +409,16 @@
      "lesson": "kk-a1/kinoga"
     },
     {
+     "speaking": "kk-a1/bos-uaqyt-shaqyru"
+    },
+    {
      "lesson": "kk-a1/kelgisi"
     },
     {
-     "story": "kk-a1/kino-ma-kures-pe"
+     "story": "kk-a1/qaida-baramyz"
     },
     {
      "lesson": "kk-a1/hobbi"
-    },
-    {
-     "speaking": "kk-a1/bos-uaqyt-shaqyru"
     },
     {
      "speed": true
@@ -444,6 +444,9 @@
      "lesson": "kk-a1/mezgil"
     },
     {
+     "speaking": "kk-a1/aua-raiy-aityp"
+    },
+    {
      "lesson": "kk-a1/ailar"
     },
     {
@@ -451,9 +454,6 @@
     },
     {
      "story": "kk-a1/zhanbyr"
-    },
-    {
-     "speaking": "kk-a1/aua-raiy-aityp"
     },
     {
      "speed": true
@@ -479,6 +479,9 @@
      "lesson": "kk-a1/auyrady"
     },
     {
+     "speaking": "kk-a1/densaulyq-dariger"
+    },
+    {
      "lesson": "kk-a1/keregedi"
     },
     {
@@ -486,9 +489,6 @@
     },
     {
      "lesson": "kk-a1/komek"
-    },
-    {
-     "speaking": "kk-a1/densaulyq-dariger"
     },
     {
      "speed": true
@@ -514,7 +514,7 @@
      "lesson": "kk-a1/qonaqui"
     },
     {
-     "lesson": "kk-a1/eldep"
+     "lesson": "kk-a1/el-men-halyq"
     },
     {
      "lesson": "kk-a1/nauryz"
@@ -614,7 +614,7 @@
   },
   {
    "id": "as-uide",
-   "title": "Ас үйде",
+   "title": "Асүйде",
    "canDo": "Follow and give a simple recipe, and host guests at a Kazakh table",
    "place": "shymkent",
    "needs": [
@@ -767,7 +767,7 @@
   {
    "id": "oqu",
    "title": "Оқу мен емтихан",
-   "canDo": "Talk about studying: subjects, exams, rules, plans",
+   "canDo": "Talk about your studies, exams, rules and plans, with simple reasons",
    "place": "aqtobe",
    "needs": [
     "auyl"
@@ -1375,7 +1375,7 @@
   {
    "id": "aqparat",
    "title": "Жаңалықтар",
-   "canDo": "Understand the main points of simple news and retell them",
+   "canDo": "Understand the main points of simple news and pass them on to someone else",
    "place": "oral",
    "needs": [
     "sayahat"
@@ -1490,7 +1490,7 @@
    "id": "burkit",
    "title": "Бүркітшілер елі",
    "canDo": "Interview someone about their life and write it up",
-   "place": "sagsai",
+   "place": "tsengel",
    "needs": [
     "anyz"
    ],

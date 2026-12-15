@@ -4,7 +4,7 @@ w ояну | to wake up | to wake up
 w жуыну | to wash (oneself) | to wash, have a wash
 w киіну | to get dressed | to get dressed
 w ұйықтау | to sleep | to sleep; say ooy-ook-TAU
-w ас | food, meal | meal, food: таңғы ас breakfast, түскі ас lunch, кешкі ас dinner
+w ас | food, meal | meal, food: таңғы ас breakfast, түскі ас lunch, кешкі ас dinner. You drink it in Kazakh: ас ішемін.
 w таңғы | morning (adj.) | of the morning; -ғы, -гі, -қы, -кі turns a time into an adjective
 w түскі | midday (adj.) | of noon: түскі ас, lunch
 w кешкі | evening (adj.) | of the evening: кешкі ас, dinner
@@ -40,14 +40,14 @@ w серуендеу | to go for a walk | to go for a walk
 s Біз жиі бірге шай ішеміз. | We often drink tea together.
 s Әдетте мен үйде демаламын. | I usually relax at home. | w=Әдетте мен үйде демаласың.; Әдетте мен үйге демаламын.
 s Әдетте жұмысқа жаяу барамын. | I usually go to work on foot.
-s Кейде такси аламын. | Sometimes I take a taxi.
+s Кейде таксимен барамын. | Sometimes I go by taxi. | w=Кейде таксипен барамын.; Кейде таксимен бармын.
 s Кейде біз мейрамханада тамақ жейміз. | Sometimes we eat at a restaurant.
 s Сен жиі серуендейсің бе? | Do you often go for a walk? | w=Сен жиі серуендейсің ба?; Сен жиі серуендеймін бе?
 s Біз саябақта жиі серуендейміз. | We often go for a walk in the park. | w=Біз саябақта жиі серуендеймін.; Біз саябаққа жиі серуендейсіз.
 s Ол әрқашан ерте келеді. | She always comes early.
 s Әжем әрқашан үйде. | My grandmother is always at home.
 s Мен ешқашан ет жемеймін. | I never eat meat. | w=Мен ешқашан ет жеймін.; Мен ешқашан ет жемейсің.
-s Ол ешқашан кеш тұрмайды. | He never gets up late. | w=Ол ешқашан кеш тұрады.; Ол ешқашан кеш тұрмаймын.
+s Ол ешқашан кеш тұрмайды. | He never gets up late. | w=Ол ешқашан кеш тұрады.; Ол ешқашан кеш тұрмаймын. | l=he or she/never/late/doesn’t get up
 s Жексенбіде біз демаламыз. | On Sunday we rest.
 s Сен үйге қашан қайтасың? | When do you go back home? | w=Сен үйде қашан қайтасың?; Сен үйге қашан қайтамын?
 s Жұмыстан кейін үйге қайтамын. | After work I go back home.
@@ -58,8 +58,9 @@ s Мен ешқашан шаршамаймын! | I never get tired! | w=Мен 
 == ne-istep-zhatyrsyn | Не істеп жатырсың? | talk | -
 c present-continuous | Right now: the verb with -ып, -іп or -п, then жатыр with the ending of who: Тамақ жеп жатырмын, I’m eating. With отыр, sitting, and тұр, standing, it works the same way.
 w жату | to lie; (be doing) | to lie; after -ып it means be doing right now: оқып жатырмын, I’m reading
+w олар | they | they; оларға to them, олардың their. The verb after it looks like the one for he or she: олар келеді.
 w жазу | to write | to write
-w тыңдау | to listen | to listen; what you listen to takes -ны, -ні
+w тыңдау | to listen | to listen (to): музыка тыңдаймын; a person or one particular thing takes the object ending: сені тыңдаймын
 w қарау | to look, to watch | to look; also to watch: теледидар қараймын
 w пісіру | to cook | to cook, to bake
 w ойнау | to play | to play
@@ -75,16 +76,17 @@ s Анам тамақ пісіріп жатыр. | My mother is cooking. | w=А�
 s Біз палау пісіріп жатырмыз. | We’re cooking pilaf. | w=Біз палау пісіріп жатырмын.; Біз палау пісіру жатырмыз.
 s Балалар ойнап жатыр. | The children are playing. | w=Балалар ойнаіп жатыр.; Балалар ойнап жатырмыз.
 s Балалар үйдің артында ойнайды. | The children play behind the house.
+s Олар кім? | Who are they? | w=Олар кімсіз?; Оларды кім?
 s Мен музыка тыңдап жатырмын. | I’m listening to music. | w=Мен музыка тыңдып жатырмын.; Мен музыка тыңдап жатырсың.
 s Саған қандай музыка ұнайды? | What kind of music do you like?
 s Атам теледидар қарап отыр. | My grandfather is (sitting and) watching television. | w=Атам теледидар қарап отырмын.; Атам теледидар қараіп отыр.
 s Сен қазақша сөйлейсің бе? | Do you speak Kazakh? | w=Сен қазақша сөйлейсің ба?; Сен қазақша сөйлеймін бе?
-s Олар{ол} қазақша сөйлеп жатыр. | They’re speaking Kazakh. | w=Олар қазақша сөйлеіп жатыр.; Олар қазақша сөйлеп жатырмыз.
+s Олар қазақша сөйлеп жатыр. | They’re speaking Kazakh. | w=Олар қазақша сөйлеіп жатыр.; Олар қазақша сөйлеп жатырмыз.
 s Қазір жұмыс істеп жатырмын. | I’m working now.
-s Мысық төсекте жатыр. | The cat is lying on the bed.
+s Мысық төсекте жатыр. | The cat is lying on the bed. | l=cat/on bed/lies
 s Маған жиі хат жазасың ба? | Will you write to me often? | w=Маған жиі хат жазасың ма?; Мен жиі хат жазасың ба?
 s Анна хат оқып отыр. | Anna is (sitting and) reading a letter. | w=Анна хат оқып отырмын.; Анна хат оқу отыр.
-== ui-sharuasy | Үй жұмысы | home | -
+== ui-sharuasy | Үй шаруасы | home | -
 w жуу | to wash (things) | to wash (things): ыдыс жуамын
 w ыдыс | dishes | dishes, crockery
 w жинау | to tidy; to collect | to tidy up; to collect, to gather: бөлме жинаймын
@@ -107,7 +109,7 @@ s Әпкем кешкі ас дайындап жатыр. | My older sister is p
 s Сенбіде қонақ шақырамыз. | On Saturday we’re inviting guests. | w=Сенбіде қонақ шақырамын біз.; Сенбіде қонақ шақыремыз.
 s Әжем бізді шайға шақырады. | My grandmother invites us to tea. | w=Әжем бізге шайда шақырады.; Әжем бізді шайға шақырамыз.
 s Інім бөлмесін өзі жинайды. | My younger brother tidies his room himself. | w=Інім бөлмесін өзім жинайды.; Інім бөлмесны өзі жинайды.
-s Мен өзім тамақ пісіремін. | I cook for myself. | w=Мен өзі тамақ пісіремін.; Мен өзім тамақ пісіресің.
+s Мен өзім тамақ пісіремін. | I do the cooking myself. | w=Мен өзі тамақ пісіремін.; Мен өзім тамақ пісіресің.
 s Жұмысты қашан бітіресің? | When will you finish the work? | w=Жұмысты қашан бітіремін сен?; Жұмысды қашан бітіресің?
 s Жұмысты бітіремін, содан кейін демаламын. | I’ll finish the work, then I’ll rest. | w=Жұмысты бітіресің, содан кейін демаламын.; Жұмысты бітірамын, содан кейін демаламын.
 s Енді демаламыз! | Now we’ll rest!
@@ -138,6 +140,5 @@ a say when you wake or get up | оянамын; тұрамын
 a say what you do in the morning | таңертең; таңғы ас; жуынамын; киінемін
 a say what you do in the evening | кешке; кешкі ас; жұмыстан кейін
 m Әдетте мен сағат жетіде оянамын. Таңертең жуынамын, шай ішемін. Кешке кітап оқимын, музыка тыңдаймын.
-u жоқ | жоғ-а | Soft answers with -а are heard in many places; whether they mark Bayan-Ulgii is open. | to check
 f Мен кітап оқу жатырмын. | Мен кітап оқып жатырмын. | Before жатыр the verb ends in -ып, -іп or -п, not -у.
 f Мен ешқашан ет жеймін. | Мен ешқашан ет жемеймін. | With ешқашан the verb is negative too.

@@ -51,7 +51,7 @@ class Analyser:
         return found
     def save(self):
         with open(CACHE, "w", encoding="utf8") as f:
-            json.dump({w: self.cache[w] for w in sorted(self.asked)}, f, ensure_ascii=False, indent=0)
+            json.dump({w: self.cache[w] for w in sorted(self.cache)}, f, ensure_ascii=False, indent=0)
 
 if __name__ == "__main__":
     if sys.argv[1:2] == ["setup"]: setup(sys.argv[2], sys.argv[3])

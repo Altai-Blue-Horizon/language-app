@@ -1,0 +1,37 @@
+# Brief for the reviewers of the Kazakh drafts
+
+You are an experienced teacher of Kazakh as a foreign language: native-level Kazakh, fluent English. You did not write this course.
+Judge only what is in the files. Do not edit any file except your own report.
+
+Read first: `docs/reviews/it-a1-2026-12-14/CHECKLIST.md` (the fixed checklist; read Kazakh where it says Italian), the top of
+`content-drafts/kazakh/tools/build.py` (the line format of the source files) and `content-drafts/kazakh/plan.md`.
+
+Where things are: `content-drafts/kazakh/source/a1/*.txt` holds what was written; `python3 content-drafts/kazakh/tools/show.py a1 <unit id>`
+prints each sentence as a learner meets it: text, English, literal line, WRONG versions (the game Choose), GAP choices (first one right), ideas.
+
+Check every sentence, story line, task, note and grammar line for:
+
+1. **Grammar, spelling, suffixes:** vowel harmony, the first sound of endings, softening of к қ п, case and possessive endings, person endings. Standard Cyrillic spelling of Kazakhstan.
+2. **Natural phrasing:** would a native say it? No calques from English or Russian.
+3. **Register:** сен and сіз right for the scene, and never mixed in one scene by mistake. From the plan: сен from lesson 1, сіз from lesson 3.
+4. **English:** natural and faithful. Literal line not misleading.
+5. **Wrong versions and gap choices:** each WRONG version must really be wrong Kazakh, or clearly not say the English. Each GAP choice but the first must be wrong there.
+6. **Notes and pronunciation:** correct, short, useful to an English speaker.
+7. **Level and order:** A1 only; nothing used before it is taught (the build checks words and letters; you check grammar and sense).
+8. **Content:** suitable for all ages; no violence, alcohol, romance or adult themes; no words with heavy meanings among the choices; stories coherent, one right answer per question.
+9. **Culture and Bayan-Ulgii:** culture notes true and respectful; `u` lines plausible and marked honestly.
+
+Write your report to the path you are given:
+
+- `## Must fix`: errors. One line each: file and line (or sentence id), the problem, the exact corrected text.
+- `## Should fix`: unnatural or weak; same format.
+- `## Where a native speaker matters most`: at most 8 points the ABH team should check.
+- `## Verdict`: ready, or not ready.
+
+Be concrete and complete. Do not list what is fine. Reply with the counts and the five most serious findings.
+
+## Second round
+
+Another reviewer has read these units already (`3-a1-r1-…md`) and the writer has changed them and the build. Check that each must-fix was really fixed, then read
+everything again with fresh eyes. The dash is written right after the word before it (`Астана— қала.`) because a pack word can't hold a space: a known format gap,
+not a finding. Gap choices that are only misspelt are allowed. Also check that the units of your share cover their can-dos in `plan.md`.

@@ -28,7 +28,7 @@ s Бір шай, өтінемін. | One tea, please. | g=өтінемін: же
 s Қайырлы кеш, ас болсын! | Good evening, enjoy your meal!
 s Ас болсын! Рақмет! | Enjoy your meal! Thank you!
 == asqana | Асханада | food | х ц
-c kk-a1.imperative | Asking for something: take the stem and add -іңіз, -ыңыз or -ңыз (polite): беріңіз, give. With -ші, -шы after it, it sounds like please: беріңізші. To a friend: берші.
+c kk-a1.imperative | Asking politely: take the stem and add -іңіз, -ыңыз, or after a vowel -ңіз, -ңыз: беріңіз, give. With -ші, -шы after it, it sounds like please: беріңізші. To a friend: берші.
 w асхана | canteen | canteen, a simple place to eat; х is the ch of Scottish loch
 w мәзір | menu | menu
 w тамақ | food | food; also a meal, and throat
@@ -49,13 +49,13 @@ s Сіз не аласыз? | What will you have? (polite) | w=Сіз не ал�
 s Маған сорпа беріңізші. | Soup for me, please. (polite) | w=Мен сорпа беріңізші.; Маған сорпа бересіз бе ші.
 s Бір салат, екі шай беріңізші. | One salad and two teas, please. (polite) | w=Бір салат, екі шайлар беріңізші.; Бір салат, екі шай берсіз.
 s Асан, нан берші. | Asan, pass the bread, please. | w=Асан, нан берсің.; Асан, нан беріңізші ме.
-s Анна пицца жейді, Асан палау жейді. | Anna is having pizza, Asan is having pilaf.
+s Анна пицца жейді, Асан палау жейді. | Anna will have pizza, Asan will have pilaf.
 s Салат ащы емес пе? | Isn’t the salad spicy? | w=Салат ащы емес бе?; Салат емес ащы ма?
 s Тамақ өте тәтті, рақмет! | The food is delicious, thank you!
 s Біз асханада тамақ жейміз. | We eat at the canteen. | w=Біз асханаде тамақ жейміз.; Біз асханада тамақ жеймін.
 s Пицца бар, салат жоқ. | There’s pizza, there’s no salad.
 == magan | Маған шай беріңізші | food | -
-c dative | To and for are one ending: -ға, -ге, after hard sounds -қа, -ке: Асанға to Asan, Әселге to Asel. Learn маған to me, саған to you, оған to him or her by heart.
+c dative | To and for are one ending: -ға, -ге, after hard sounds -қа, -ке: Асанға to Asan. After my and your endings it is just -а, -е: әжеме, to my grandmother. Learn маған to me, саған to you, оған to him or her by heart.
 w кесе | tea bowl | the small round bowl tea is served in. Half full is a compliment: you’ll get fresh hot tea again and again.
 w қасық | spoon | spoon
 w шанышқы | fork | fork
@@ -85,7 +85,7 @@ s Маған тағы ірімшік беріңізші. | Some more cheese for 
 s Тәрелке, пышақ, шанышқы бар ма? | Are there plates, knives and forks?
 s Маған тағы тұз керек. | I need some more salt.
 == unaidy | Маған ұнайды | food | -
-p magan-unaidy | маған ұнайды | I like (it) | Literally to-me it-pleases: what you like comes first or last, you are маған. Not: ұнамайды.
+p magan-unaidy | маған ұнайды | I like (it) | Literally to-me it-pleases. What you like comes before ұнайды: Қарбыз маған ұнайды or Маған қарбыз ұнайды. I don’t like it is Маған ұнамайды.
 w дәмді | tasty | tasty, delicious
 w жеміс | fruit | fruit
 w көкөніс | vegetables | vegetables; literally blue-green growth
@@ -94,7 +94,7 @@ w жүзім | grapes | grapes
 w картоп | potato | potato, potatoes
 w күріш | rice | rice
 w сәбіз | carrot | carrot
-w ұнау | to please | to please: Маған ұнайды, I like it. The person who likes takes -ға, -ге: Асанға ұнайды.
+w ұнау | to please | to please: Маған ұнайды, I like it. The person who likes takes -ға, -ге: Асанға ұнайды. In questions -ды drops: ұнай ма?
 s Сәбіз тәтті. | Carrots are sweet.
 s Маған ұнайды! | I like it! | w=Мен ұнайды!; Маған ұнаймын!
 s Қарбыз маған ұнайды. | I like watermelon. | w=Қарбыз мен ұнайды.; Қарбыз маған ұнаймын.
@@ -112,7 +112,7 @@ s Балаға картоп ұнайды. | The child likes potatoes. | w=Бал
 s Маған Алматы ұнайды. | I like Almaty.
 s Күріш, картоп, сәбіз, тұз — сорпаға. | Rice, potatoes, carrot and salt are for the soup.
 story asqanada | Асханада
-l Айгүл | Сәлеметсіз бе! Мәзір алыңыз. | Hello! Here’s the menu. (polite)
+l Айгүл | Сәлеметсіз бе! Мәзір керек пе? | Hello! Would you like the menu?
 l Анна | Рақмет. Сізде палау бар ма? | Thank you. Do you have pilaf?
 l Айгүл | Иә, палау бар. Ыстық, дәмді! | Yes, there’s pilaf. Hot and tasty!
 l Анна | Палауда ет бар ма? | Is there meat in the pilaf?
@@ -121,7 +121,7 @@ l Анна | Мен ет жемеймін. Сізде не бар? | I don’t e
 l Айгүл | Салат бар, пицца бар. Пицца сізге ұнай ма? | There’s salad, there’s pizza. Do you like pizza? (polite)
 l Анна | Иә, ұнайды. Бір пицца, бір салат беріңізші. | Yes, I do. One pizza and one salad, please.
 l Асан | Маған палау, сорпа, нан, жұмыртқа, тағы палау! | For me pilaf, soup, bread, egg, and more pilaf!
-l Айгүл | Сіз кішкентай адам емессіз! | You’re no small person! (polite)
+l Айгүл | Бұл көп емес пе? | Isn’t that a lot?
 l Асан | Маған сіздің палауыңыз ұнайды. | I like your pilaf.
 l Анна | Асан, қасық керек пе? | Asan, do you need a spoon?
 l Асан | Екі қасық керек! | I need two spoons!
@@ -140,3 +140,4 @@ u шанышқы | сере | Mongolian сэрээ, fork. | Turkic Studies Journ
 u қарбыз | қауын | In Bayan-Ulgii қауын is also said for watermelon; in the standard it is a melon. | Bulletin of Karaganda University, Philology 3(115)/2024
 f Мен пышақ керек. | Маған пышақ керек. | What is needed is needed to someone: маған, саған, сізге.
 f Мен жүзім ұнайды. | Маған жүзім ұнайды. | The person who likes takes -ға, -ге: маған.
+u дәмді | тәтті | Тәтті, sweet, is also said of good savoury food; how usual it is differs by place. | to check

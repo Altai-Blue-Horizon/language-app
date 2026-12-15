@@ -12,7 +12,7 @@
    "unit": "qalaisyn",
    "standard": "шай",
    "ulgii": "чай",
-   "note": "Many speakers in Bayan-Ulgii say ч where the standard has ш, and дж for ж (джақсы).",
+   "note": "Many speakers in Bayan-Ulgii say ч where the standard has ш.",
    "source": "Brill, Status of Kazakh Language in Mongolia"
   },
   {
@@ -51,6 +51,13 @@
    "source": "Bulletin of Karaganda University, Philology 3(115)/2024"
   },
   {
+   "unit": "dastarqan",
+   "standard": "дәмді",
+   "ulgii": "тәтті",
+   "note": "Тәтті, sweet, is also said of good savoury food; how usual it is differs by place.",
+   "source": "to check"
+  },
+  {
    "unit": "bazar",
    "standard": "базар",
    "ulgii": "зақы",
@@ -63,20 +70,6 @@
    "ulgii": "қоршо",
    "note": "Mongolian хоршоо, shop, cooperative.",
    "source": "Turkic Studies Journal (ENU), as above"
-  },
-  {
-   "unit": "bazar",
-   "standard": "теңге",
-   "ulgii": "төгрік",
-   "note": "Not a synonym but the other currency: in Mongolia you pay in төгрөг, төгрік in local Kazakh.",
-   "source": "Turkic Studies Journal (ENU), as above"
-  },
-  {
-   "unit": "uaqyt",
-   "standard": "бүгін",
-   "ulgii": "бүйін",
-   "note": "A spoken variant heard in several regions; whether it is usual in Bayan-Ulgii is open.",
-   "source": "to check"
   },
   {
    "unit": "qalada",
@@ -128,13 +121,6 @@
    "source": "Turkic Studies Journal (ENU), as above"
   },
   {
-   "unit": "kun",
-   "standard": "жоқ",
-   "ulgii": "жоғ-а",
-   "note": "Soft answers with -а are heard in many places; whether they mark Bayan-Ulgii is open.",
-   "source": "to check"
-  },
-  {
    "unit": "zhumys",
    "standard": "бастық",
    "ulgii": "дарғы",
@@ -157,24 +143,10 @@
   },
   {
    "unit": "densaulyq",
-   "standard": "қоңырау шалу",
-   "ulgii": "звандау",
-   "note": "Colloquial, from Russian звонить, heard in Kazakhstan; Bayan-Ulgii usage is open.",
-   "source": "to check"
-  },
-  {
-   "unit": "densaulyq",
    "standard": "алло",
    "ulgii": "бар ма?",
    "note": "Answering the phone in Bayan-Ulgii: a literal borrowing of Mongolian байна уу.",
    "source": "docs/strategy.md (ABH team)"
-  },
-  {
-   "unit": "sapar",
-   "standard": "төлқұжат",
-   "ulgii": "паспорт",
-   "note": "Both words are used in Kazakhstan; which is usual in Bayan-Ulgii is open.",
-   "source": "to check"
   }
  ]
 }
