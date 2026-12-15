@@ -1512,8 +1512,8 @@
    "id": "omirim-10",
    "topic": "people",
    "concepts": [
-    "dative",
     "kk-a2.has-done",
+    "dative",
     "possessive"
    ],
    "text": "Отбасым Шымкентке көшкен.",
@@ -2035,10 +2035,10 @@
    "id": "omirim-20",
    "topic": "school",
    "concepts": [
+    "kk-a2.and-then",
     "accusative",
     "dative",
-    "past",
-    "kk-a2.and-then"
+    "past"
    ],
    "text": "Мектепті бітіріп, Алматыға көштім.",
    "means": "I finished school and moved to Almaty.",
@@ -2093,9 +2093,9 @@
    "id": "omirim-21",
    "topic": "school",
    "concepts": [
+    "kk-a2.and-then",
     "dative",
-    "past",
-    "kk-a2.and-then"
+    "past"
    ],
    "text": "Университетке түсіп, тарих оқыдым.",
    "means": "I got into university and studied history.",
@@ -2151,7 +2151,6 @@
    "id": "omirim-22",
    "topic": "school",
    "concepts": [
-    "kk-a2.lets",
     "locative",
     "present-future"
    ],
@@ -2365,8 +2364,8 @@
    "id": "omirim-26",
    "topic": "school",
    "concepts": [
-    "past",
-    "kk-a2.and-then"
+    "kk-a2.and-then",
+    "past"
    ],
    "text": "Диплом алып, жұмыс таптым.",
    "means": "I got my diploma and found a job.",
@@ -2864,7 +2863,6 @@
    "id": "omirim-35",
    "topic": "school",
    "concepts": [
-    "kk-a2.lets",
     "locative"
    ],
    "text": "Әсел мен Асан осы университетте.",
@@ -2926,9 +2924,9 @@
    "id": "omirim-36",
    "topic": "school",
    "concepts": [
+    "kk-a2.and-then",
     "accusative",
     "past",
-    "kk-a2.and-then",
     "possessive"
    ],
    "text": "Дәптерді ашып, мағынасын жаздым.",
@@ -5543,8 +5541,8 @@
    "id": "omirim-82",
    "topic": "home",
    "concepts": [
-    "kk-a1.place-words",
     "kk-a2.has-done",
+    "kk-a1.place-words",
     "genitive",
     "possessive"
    ],
@@ -6477,9 +6475,9 @@
    "id": "korshiler-3",
    "topic": "people",
    "concepts": [
-    "past",
     "kk-a2.plural-you",
     "kk-a2.helpers",
+    "past",
     "question"
    ],
    "text": "Сіздер қашан көшіп келдіңіздер?",
@@ -6861,8 +6859,8 @@
    "id": "korshiler-10",
    "topic": "people",
    "concepts": [
-    "present-continuous",
     "kk-a2.these-days",
+    "present-continuous",
     "plural",
     "locative"
    ],
@@ -7578,9 +7576,9 @@
    "id": "korshiler-23",
    "topic": "talk",
    "concepts": [
+    "kk-a2.helpers",
     "accusative",
     "past",
-    "kk-a2.helpers",
     "kk-a1.imperative"
    ],
    "text": "Мені кешір, ұмытып кеттім.",
@@ -8069,8 +8067,8 @@
    "id": "korshiler-32",
    "topic": "talk",
    "concepts": [
-    "accusative",
     "kk-a2.if",
+    "accusative",
     "present-future"
    ],
    "chunks": [
@@ -8398,9 +8396,9 @@
    "id": "korshiler-38",
    "topic": "talk",
    "concepts": [
+    "kk-a2.plural-you",
     "dative",
-    "past",
-    "kk-a2.plural-you"
+    "past"
    ],
    "text": "Біз сіздерге әдейі келдік.",
    "means": "We came specially to see you. (polite)",
@@ -8508,8 +8506,8 @@
    "id": "korshiler-40",
    "topic": "feelings",
    "concepts": [
-    "past",
     "kk-a2.has-done",
+    "past",
     "possessive",
     "instrumental"
    ],
@@ -9319,9 +9317,9 @@
    "id": "korshiler-55",
    "topic": "feelings",
    "concepts": [
-    "dative",
     "kk-a2.has-done",
     "kk-a2.is-done",
+    "dative",
     "plural"
    ],
    "text": "Концерт мұғалімдерге арналған.",
@@ -9965,8 +9963,8 @@
    "id": "korshiler-67",
    "topic": "feelings",
    "concepts": [
-    "past",
     "kk-a2.helpers",
+    "past",
     "ablative"
    ],
    "text": "Қуаныштан билеп кетті.",
@@ -10749,8 +10747,8 @@
    "id": "korshiler-82",
    "topic": "free",
    "concepts": [
-    "dative",
-    "kk-a2.lets"
+    "kk-a2.lets",
+    "dative"
    ],
    "text": "Саябаққа барайық!",
    "means": "Let’s go to the park!",
@@ -10895,8 +10893,8 @@
    "id": "korshiler-85",
    "topic": "free",
    "concepts": [
-    "dative",
-    "kk-a2.lets"
+    "kk-a2.lets",
+    "dative"
    ],
    "text": "Мен сізге көмектесейін.",
    "means": "Let me help you. (polite)",
@@ -11418,8 +11416,8 @@
    "id": "korshiler-95",
    "topic": "free",
    "concepts": [
-    "accusative",
-    "kk-a2.lets"
+    "kk-a2.lets",
+    "accusative"
    ],
    "text": "Сабақты бастайық!",
    "means": "Let’s begin the lesson!",
@@ -11769,8 +11767,8 @@
    "id": "korshiler-102",
    "topic": "free",
    "concepts": [
-    "past",
     "kk-a2.and-then",
+    "past",
     "plural"
    ],
    "text": "Көршілер шай ішіп, әңгіме айтты.",
@@ -11933,9 +11931,9 @@
    "id": "korshiler-105",
    "topic": "free",
    "concepts": [
+    "kk-a2.and-then",
     "dative",
     "past",
-    "kk-a2.and-then",
     "possessive"
    ],
    "text": "Біз апама қыдырып бардық.",
@@ -12105,8 +12103,8 @@
    "id": "as-uide-1",
    "topic": "food",
    "concepts": [
-    "kk-a1.must",
     "kk-a2.in-order-to",
+    "kk-a1.must",
     "kk-a1.postpositions"
    ],
    "text": "Бауырсақ пісіру үшін ұн керек.",
@@ -12170,9 +12168,9 @@
    "id": "as-uide-2",
    "topic": "food",
    "concepts": [
+    "kk-a2.in-order-to",
     "dative",
     "past",
-    "kk-a2.in-order-to",
     "kk-a1.postpositions"
    ],
    "text": "Нан сатып алу үшін дүкенге бардым.",
@@ -12244,9 +12242,9 @@
    "id": "as-uide-3",
    "topic": "food",
    "concepts": [
+    "kk-a2.in-order-to",
     "dative",
     "past",
-    "kk-a2.in-order-to",
     "kk-a1.postpositions"
    ],
    "text": "Қазақша үйрену үшін Алматыға келдім.",
@@ -13382,9 +13380,9 @@
    "id": "as-uide-24",
    "topic": "food",
    "concepts": [
+    "kk-a2.and-then",
     "accusative",
     "dative",
-    "kk-a2.and-then",
     "kk-a1.imperative"
    ],
    "text": "Пиязды турап, майға салыңыз.",
@@ -13694,8 +13692,8 @@
    "id": "as-uide-30",
    "topic": "food",
    "concepts": [
-    "accusative",
     "kk-a2.and-then",
+    "accusative",
     "instrumental",
     "present-future"
    ],
@@ -13810,8 +13808,8 @@
    "id": "as-uide-32",
    "topic": "food",
    "concepts": [
-    "dative",
     "kk-a2.helpers",
+    "dative",
     "kk-a1.imperative"
    ],
    "text": "Кесеге шай құйып бер.",
@@ -14034,9 +14032,9 @@
    "id": "as-uide-36",
    "topic": "food",
    "concepts": [
+    "kk-a2.and-then",
     "accusative",
     "dative",
-    "kk-a2.and-then",
     "kk-a1.imperative"
    ],
    "text": "Қауынды кесіп, дастарқанға қой.",
@@ -14156,8 +14154,8 @@
    "id": "as-uide-38",
    "topic": "food",
    "concepts": [
-    "accusative",
     "kk-a2.and-then",
+    "accusative",
     "kk-a1.imperative"
    ],
    "text": "Сәбізді ұзын етіп тура.",
@@ -14327,8 +14325,8 @@
    "id": "as-uide-41",
    "topic": "home",
    "concepts": [
-    "accusative",
     "kk-a2.helpers",
+    "accusative",
     "kk-a1.imperative"
    ],
    "text": "Мына сорпаны ішіп көр.",
@@ -14384,8 +14382,8 @@
    "id": "as-uide-42",
    "topic": "home",
    "concepts": [
-    "accusative",
     "kk-a2.helpers",
+    "accusative",
     "kk-a1.imperative"
    ],
    "text": "Қақпақты ашып берші.",
@@ -14653,8 +14651,8 @@
    "id": "as-uide-47",
    "topic": "home",
    "concepts": [
-    "accusative",
     "kk-a2.helpers",
+    "accusative",
     "kk-a1.imperative"
    ],
    "text": "Пешті қосып берші.",
@@ -15232,8 +15230,8 @@
    "id": "as-uide-58",
    "topic": "home",
    "concepts": [
-    "past",
     "kk-a2.helpers",
+    "past",
     "kk-a1.imperative"
    ],
    "text": "Алма пісті, жеп көріңіз!",
@@ -16618,9 +16616,9 @@
    "id": "as-uide-83",
    "topic": "people",
    "concepts": [
-    "past",
     "kk-a2.and-then",
     "kk-a2.said-that",
+    "past",
     "possessive"
    ],
    "text": "Бәрі «Әумин» деп айтты.",
@@ -16968,9 +16966,9 @@
    "id": "as-uide-90",
    "topic": "people",
    "concepts": [
-    "accusative",
     "kk-a2.if",
     "kk-a2.has-done",
+    "accusative",
     "possessive"
    ],
    "text": "Кесесін төңкерсе, ол тойған.",
@@ -17496,8 +17494,8 @@
    "id": "dukender-3",
    "topic": "things",
    "concepts": [
-    "dative",
-    "kk-a2.compare"
+    "kk-a2.compare",
+    "dative"
    ],
    "text": "Маған үлкенірек өлшем керек.",
    "means": "I need a bigger size.",
@@ -17823,9 +17821,9 @@
    "id": "dukender-9",
    "topic": "things",
    "concepts": [
-    "accusative",
     "kk-a2.helpers",
-    "kk-a2.lets"
+    "kk-a2.lets",
+    "accusative"
    ],
    "text": "Қолғапты киіп көрейін.",
    "means": "Let me try on the gloves.",
@@ -18576,9 +18574,9 @@
    "id": "dukender-23",
    "topic": "things",
    "concepts": [
-    "past",
     "kk-a2.like",
     "kk-a2.helpers",
+    "past",
     "possessive"
    ],
    "text": "Экраны қардай ақ болып қалды.",
@@ -19133,8 +19131,8 @@
    "id": "dukender-33",
    "topic": "things",
    "concepts": [
-    "dative",
     "kk-a2.is-done",
+    "dative",
     "kk-a1.numbers",
     "present-future"
    ],
@@ -20785,8 +20783,8 @@
    "id": "dukender-63",
    "topic": "money",
    "concepts": [
-    "ability",
     "kk-a2.has-done",
+    "ability",
     "locative",
     "bar-zhoq"
    ],
@@ -20910,8 +20908,8 @@
    "id": "dukender-65",
    "topic": "money",
    "concepts": [
-    "past",
     "kk-a2.helpers",
+    "past",
     "locative"
    ],
    "text": "Тәрелке жолда сынып қалды.",
@@ -21378,9 +21376,9 @@
    "id": "dukender-74",
    "topic": "money",
    "concepts": [
+    "kk-a2.helpers",
     "accusative",
     "ability",
-    "kk-a2.helpers",
     "possessive"
    ],
    "text": "Етігімді жөндеп бере аласыз ба?",
@@ -21748,8 +21746,8 @@
    "id": "dukender-81",
    "topic": "money",
    "concepts": [
-    "dative",
-    "kk-a2.has-done"
+    "kk-a2.has-done",
+    "dative"
    ],
    "text": "Дүкен банкке қарсы орналасқан.",
    "means": "The shop is opposite the bank.",
@@ -22024,8 +22022,8 @@
    "id": "dukender-86",
    "topic": "money",
    "concepts": [
-    "accusative",
     "kk-a2.helpers",
+    "accusative",
     "possessive",
     "kk-a1.imperative"
    ],
@@ -23095,9 +23093,9 @@
    "id": "dukender-106",
    "topic": "money",
    "concepts": [
+    "kk-a2.habit",
     "accusative",
-    "past",
-    "kk-a2.habit"
+    "past"
    ],
    "text": "Мен келетін уақытты растадым.",
    "means": "I confirmed the time I’m coming.",
@@ -23376,7 +23374,7 @@
      "to take"
     ],
     [
-     "will be"
+     "is possible"
     ]
    ],
    "english": null,
@@ -23572,8 +23570,8 @@
    "id": "zhol-8",
    "topic": "travel",
    "concepts": [
-    "past",
     "kk-a2.place-adjective",
+    "past",
     "locative"
    ],
    "text": "Солтүстік бағыттағы автобус кетті.",
@@ -25164,9 +25162,9 @@
    "id": "zhol-38",
    "topic": "travel",
    "concepts": [
+    "kk-a2.helpers",
     "dative",
-    "past",
-    "kk-a2.helpers"
+    "past"
    ],
    "text": "Біз қалаға жақындап қалдық.",
    "means": "We’re getting close to the city.",
@@ -25221,10 +25219,10 @@
    "id": "zhol-39",
    "topic": "travel",
    "concepts": [
-    "dative",
-    "past",
     "kk-a2.when",
-    "kk-a2.helpers"
+    "kk-a2.helpers",
+    "dative",
+    "past"
    ],
    "text": "Бекетке жақындағанда, ол ұйықтап кетті.",
    "means": "As we came near the station, she fell asleep.",
@@ -25288,8 +25286,8 @@
    "id": "zhol-40",
    "topic": "travel",
    "concepts": [
-    "dative",
     "kk-a2.when",
+    "dative",
     "kk-a1.imperative"
    ],
    "text": "Үйге жеткенде қоңырау шал.",
@@ -25443,9 +25441,9 @@
    "id": "zhol-43",
    "topic": "travel",
    "concepts": [
+    "kk-a2.when",
     "accusative",
     "past",
-    "kk-a2.when",
     "possessive"
    ],
    "text": "Дауысыңды естігенде қуандым.",
@@ -26083,10 +26081,10 @@
    "id": "zhol-55",
    "topic": "travel",
    "concepts": [
+    "kk-a2.and-then",
     "accusative",
     "dative",
-    "past",
-    "kk-a2.and-then"
+    "past"
    ],
    "text": "Қонақты ұзатып, үйге қайттық.",
    "means": "We saw the guest off and went home.",
@@ -26291,8 +26289,8 @@
    "id": "zhol-59",
    "topic": "travel",
    "concepts": [
-    "past",
-    "kk-a2.and-then"
+    "kk-a2.and-then",
+    "past"
    ],
    "chunks": [
     "bir-birin"
@@ -26454,9 +26452,9 @@
    "id": "zhol-62",
    "topic": "travel",
    "concepts": [
+    "kk-a2.lets",
     "accusative",
-    "dative",
-    "kk-a2.lets"
+    "dative"
    ],
    "text": "Шамаданды көтеруге көмектесейін.",
    "means": "Let me help you lift the suitcase.",
@@ -27195,7 +27193,6 @@
    "topic": "travel",
    "concepts": [
     "dative",
-    "kk-a2.is-done",
     "ablative",
     "kk-a1.imperative"
    ],
@@ -27959,9 +27956,9 @@
    "id": "zhol-89",
    "topic": "travel",
    "concepts": [
+    "kk-a2.is-done",
     "dative",
-    "past",
-    "kk-a2.is-done"
+    "past"
    ],
    "text": "Тауға жоғары көтерілдік.",
    "means": "We climbed up the mountain.",
@@ -28010,8 +28007,8 @@
    "id": "zhol-90",
    "topic": "travel",
    "concepts": [
-    "past",
     "kk-a2.helpers",
+    "past",
     "genitive",
     "possessive"
    ],
@@ -28122,7 +28119,6 @@
    "topic": "travel",
    "concepts": [
     "past",
-    "kk-a2.is-done",
     "possessive",
     "question"
    ],
@@ -28173,10 +28169,10 @@
    "id": "zhol-93",
    "topic": "travel",
    "concepts": [
-    "kk-a2.is-done",
     "possessive",
     "present-future",
-    "negation"
+    "negation",
+    "kk-a1.imperative"
    ],
    "text": "Бәрі табылады, уайымдамаңыз.",
    "means": "Everything will be found, don’t worry. (polite)",
@@ -28224,8 +28220,8 @@
    "id": "zhol-94",
    "topic": "travel",
    "concepts": [
-    "accusative",
     "kk-a2.helpers",
+    "accusative",
     "possessive",
     "kk-a1.imperative"
    ],
@@ -28607,7 +28603,6 @@
    "topic": "travel",
    "concepts": [
     "past",
-    "kk-a2.is-done",
     "genitive",
     "possessive"
    ],
@@ -29367,8 +29362,8 @@
    "id": "auyl-5",
    "topic": "places",
    "concepts": [
-    "accusative",
     "kk-a2.habit",
+    "accusative",
     "possessive",
     "ablative"
    ],
@@ -29863,8 +29858,8 @@
    "id": "auyl-14",
    "topic": "places",
    "concepts": [
-    "accusative",
     "kk-a2.may-it",
+    "accusative",
     "kk-a1.imperative"
    ],
    "text": "Терезені ашшы, ауа кірсін.",
@@ -30481,9 +30476,9 @@
    "id": "auyl-25",
    "topic": "nature",
    "concepts": [
+    "kk-a2.helpers",
     "dative",
-    "past",
-    "kk-a2.helpers"
+    "past"
    ],
    "text": "Ешкі ағашқа шығып кетті!",
    "means": "The goat has climbed a tree!",
@@ -30539,8 +30534,8 @@
    "id": "auyl-26",
    "topic": "nature",
    "concepts": [
-    "accusative",
     "kk-a2.habit",
+    "accusative",
     "present-future"
    ],
    "text": "Қой бағатын адамды қойшы дейді.",
@@ -30770,9 +30765,9 @@
    "topic": "nature",
    "concepts": [
     "dative",
-    "kk-a2.compare",
     "locative",
-    "possessive"
+    "possessive",
+    "present-future"
    ],
    "text": "Жазда отбасымыз жайлауға көшеді.",
    "means": "In summer our family moves to the summer pasture.",
@@ -30829,7 +30824,6 @@
    "id": "auyl-31",
    "topic": "nature",
    "concepts": [
-    "kk-a2.compare",
     "locative"
    ],
    "text": "Жайлауда ауа салқын.",
@@ -31719,9 +31713,9 @@
    "id": "auyl-47",
    "topic": "home",
    "concepts": [
+    "kk-a2.helpers",
     "accusative",
-    "past",
-    "kk-a2.helpers"
+    "past"
    ],
    "text": "Еденді сыпырып қойдым.",
    "means": "I’ve swept the floor.",
@@ -32067,8 +32061,8 @@
    "id": "auyl-54",
    "topic": "home",
    "concepts": [
-    "accusative",
     "kk-a2.helpers",
+    "accusative",
     "possessive",
     "kk-a1.imperative"
    ],
@@ -32272,9 +32266,9 @@
    "id": "auyl-58",
    "topic": "home",
    "concepts": [
+    "kk-a2.and-then",
     "accusative",
-    "past",
-    "kk-a2.and-then"
+    "past"
    ],
    "text": "Нанды бөлісіп жедік.",
    "means": "We shared the bread.",
@@ -32815,8 +32809,8 @@
    "id": "auyl-68",
    "topic": "nature",
    "concepts": [
-    "present-continuous",
     "kk-a2.these-days",
+    "present-continuous",
     "locative",
     "plural"
    ],
@@ -34524,8 +34518,8 @@
    "id": "auyl-100",
    "topic": "places",
    "concepts": [
-    "accusative",
     "kk-a2.lets",
+    "accusative",
     "kk-a1.numbers"
    ],
    "text": "Екі қаланы салыстырайық.",
@@ -35278,8 +35272,8 @@
    "id": "oqu-5",
    "topic": "school",
    "concepts": [
-    "accusative",
     "kk-a2.because",
+    "accusative",
     "present-future"
    ],
    "text": "Тарихты жақсы көремін, өйткені ол қызықты.",
@@ -35350,8 +35344,8 @@
    "id": "oqu-6",
    "topic": "school",
    "concepts": [
-    "past",
     "kk-a2.because",
+    "past",
     "negation"
    ],
    "text": "Мен келмедім, өйткені ауырдым.",
@@ -35408,8 +35402,8 @@
    "id": "oqu-7",
    "topic": "school",
    "concepts": [
-    "past",
     "kk-a2.because",
+    "past",
     "locative"
    ],
    "text": "Ауырдым, сондықтан үйде қалдым.",
@@ -35465,8 +35459,8 @@
    "id": "oqu-8",
    "topic": "school",
    "concepts": [
-    "past",
-    "kk-a2.because"
+    "kk-a2.because",
+    "past"
    ],
    "text": "Жаңбыр жауды, сондықтан біз кешіктік.",
    "means": "It rained, so we were late.",
@@ -36087,9 +36081,9 @@
    "id": "oqu-19",
    "topic": "school",
    "concepts": [
+    "kk-a2.helpers",
     "dative",
     "accusative",
-    "kk-a2.helpers",
     "kk-a1.imperative"
    ],
    "text": "Маған осы сөзді түсіндіріп берші.",
@@ -36154,9 +36148,9 @@
    "id": "oqu-20",
    "topic": "school",
    "concepts": [
+    "kk-a2.helpers",
     "accusative",
-    "past",
-    "kk-a2.helpers"
+    "past"
    ],
    "text": "Өлеңді жаттап алдым.",
    "means": "I’ve learned the poem by heart.",
@@ -37024,8 +37018,8 @@
    "id": "oqu-36",
    "topic": "school",
    "concepts": [
-    "past",
     "kk-a2.helpers",
+    "past",
     "ablative"
    ],
    "text": "Том емтиханнан құлап қалды.",
@@ -38018,9 +38012,9 @@
    "id": "oqu-55",
    "topic": "school",
    "concepts": [
+    "kk-a2.with-without",
     "dative",
-    "kk-a1.must",
-    "kk-a2.with-without"
+    "kk-a1.must"
    ],
    "chunks": [
     "bolmaidy"
@@ -38071,9 +38065,9 @@
    "id": "oqu-56",
    "topic": "school",
    "concepts": [
-    "past",
     "kk-a2.with-without",
-    "kk-a2.helpers"
+    "kk-a2.helpers",
+    "past"
    ],
    "text": "Ол рұқсатсыз кетіп қалды.",
    "means": "He left without permission.",
@@ -38129,9 +38123,9 @@
    "id": "oqu-57",
    "topic": "school",
    "concepts": [
-    "accusative",
     "kk-a2.if",
     "kk-a2.may",
+    "accusative",
     "question"
    ],
    "text": "Терезені ашсам бола ма?",
@@ -38519,8 +38513,8 @@
    "id": "oqu-64",
    "topic": "school",
    "concepts": [
-    "dative",
     "kk-a2.helpers",
+    "dative",
     "kk-a1.imperative"
    ],
    "text": "Маған ертең ескертіп жіберші.",
@@ -39198,9 +39192,9 @@
    "id": "oqu-77",
    "topic": "school",
    "concepts": [
-    "dative",
     "kk-a2.has-done",
     "kk-a2.is-done",
+    "dative",
     "kk-a1.numbers"
    ],
    "text": "Бағдарлама екі жылға арналған.",
@@ -39308,8 +39302,8 @@
    "id": "oqu-79",
    "topic": "school",
    "concepts": [
-    "dative",
-    "kk-a2.intend"
+    "kk-a2.intend",
+    "dative"
    ],
    "text": "Магистратураға түспекшімін.",
    "means": "I’m planning to do a master’s.",
@@ -40066,8 +40060,8 @@
    "id": "oqu-94",
    "topic": "school",
    "concepts": [
-    "accusative",
     "kk-a2.helpers",
+    "accusative",
     "ablative",
     "plural"
    ],
@@ -40125,8 +40119,8 @@
    "id": "oqu-95",
    "topic": "school",
    "concepts": [
-    "past",
     "kk-a2.helpers",
+    "past",
     "genitive",
     "possessive"
    ],
@@ -40227,8 +40221,7 @@
    "id": "oqu-97",
    "topic": "school",
    "concepts": [
-    "kk-a1.must",
-    "kk-a2.is-done"
+    "kk-a1.must"
    ],
    "text": "Алдымен тіркелу керек.",
    "means": "First you have to register.",
@@ -40278,7 +40271,6 @@
    "topic": "school",
    "concepts": [
     "past",
-    "kk-a2.is-done",
     "locative"
    ],
    "text": "Мен кеше сайтта тіркелдім.",
@@ -40393,9 +40385,9 @@
    "id": "oqu-100",
    "topic": "school",
    "concepts": [
+    "kk-a2.and-then",
     "accusative",
     "past",
-    "kk-a2.and-then",
     "kk-a1.numbers"
    ],
    "text": "Романды бір күнде оқып шықтым.",
@@ -40897,8 +40889,8 @@
    "id": "oqu-109",
    "topic": "school",
    "concepts": [
-    "dative",
     "kk-a2.helpers",
+    "dative",
     "kk-a1.imperative"
    ],
    "text": "Қағазға жазып ал.",
@@ -40949,8 +40941,8 @@
    "id": "zhumys-izdeu-1",
    "topic": "work",
    "concepts": [
-    "present-continuous",
     "kk-a2.these-days",
+    "present-continuous",
     "locative"
    ],
    "text": "Мен қазір дүкенде жұмыс істеп жүрмін.",
@@ -41022,8 +41014,8 @@
    "id": "zhumys-izdeu-2",
    "topic": "work",
    "concepts": [
-    "present-continuous",
     "kk-a2.these-days",
+    "present-continuous",
     "possessive",
     "locative"
    ],
@@ -41080,8 +41072,8 @@
    "id": "zhumys-izdeu-3",
    "topic": "work",
    "concepts": [
-    "past",
     "kk-a2.and-then",
+    "past",
     "locative"
    ],
    "text": "Әсел жазда даяшы болып істеді.",
@@ -41602,8 +41594,8 @@
    "id": "zhumys-izdeu-13",
    "topic": "work",
    "concepts": [
-    "dative",
     "kk-a2.is-done",
+    "dative",
     "possessive",
     "kk-a1.numbers"
    ],
@@ -41961,7 +41953,6 @@
    "id": "zhumys-izdeu-19",
    "topic": "work",
    "concepts": [
-    "kk-a2.is-done",
     "genitive",
     "possessive",
     "present-future"
@@ -42327,8 +42318,8 @@
    "id": "zhumys-izdeu-26",
    "topic": "work",
    "concepts": [
-    "past",
     "kk-a2.since",
+    "past",
     "kk-a1.numbers"
    ],
    "text": "Осында келгелі екі жыл болды.",
@@ -42392,10 +42383,10 @@
    "id": "zhumys-izdeu-27",
    "topic": "work",
    "concepts": [
-    "accusative",
-    "present-continuous",
     "kk-a2.since",
-    "kk-a2.these-days"
+    "kk-a2.these-days",
+    "accusative",
+    "present-continuous"
    ],
    "text": "Мектепті бітіргелі жұмыс істеп жүрмін.",
    "means": "I’ve been working since I finished school.",
@@ -42458,8 +42449,8 @@
    "id": "zhumys-izdeu-28",
    "topic": "work",
    "concepts": [
-    "dative",
     "kk-a2.habit",
+    "dative",
     "possessive"
    ],
    "text": "Бұрынғы жұмысым маған ұнайтын.",
@@ -42677,7 +42668,6 @@
    "id": "zhumys-izdeu-32",
    "topic": "work",
    "concepts": [
-    "kk-a2.is-done",
     "question",
     "present-future"
    ],
@@ -42851,8 +42841,8 @@
    "id": "zhumys-izdeu-35",
    "topic": "work",
    "concepts": [
-    "dative",
     "kk-a2.has-done",
+    "dative",
     "instrumental",
     "present-future"
    ],
@@ -43229,8 +43219,8 @@
    "id": "zhumys-izdeu-42",
    "topic": "work",
    "concepts": [
-    "past",
     "kk-a2.with-without",
+    "past",
     "kk-a1.numbers"
    ],
    "text": "Ол үш ай жұмыссыз жүрді.",
@@ -43343,8 +43333,8 @@
    "id": "zhumys-izdeu-44",
    "topic": "work",
    "concepts": [
-    "present-continuous",
-    "kk-a2.these-days"
+    "kk-a2.these-days",
+    "present-continuous"
    ],
    "text": "Біз ынталы адам іздеп жүрміз.",
    "means": "We’re looking for a keen person.",
@@ -43716,8 +43706,8 @@
    "id": "zhumys-izdeu-51",
    "topic": "work",
    "concepts": [
-    "accusative",
     "kk-a2.lets",
+    "accusative",
     "possessive"
    ],
    "text": "Досымды таныстырайын.",
@@ -44042,10 +44032,10 @@
    "id": "zhumys-izdeu-57",
    "topic": "work",
    "concepts": [
-    "past",
     "kk-a2.after-doing",
     "kk-a2.with-without",
-    "kk-a2.helpers"
+    "kk-a2.helpers",
+    "past"
    ],
    "text": "Ауырғаннан кейін ол әлсіз болып қалды.",
    "means": "After being ill she was weak.",
@@ -44880,7 +44870,6 @@
    "id": "zhumys-izdeu-73",
    "topic": "work",
    "concepts": [
-    "kk-a2.is-done",
     "locative",
     "kk-a1.numbers",
     "present-future"
@@ -44989,9 +44978,9 @@
    "id": "zhumys-izdeu-75",
    "topic": "work",
    "concepts": [
-    "past",
     "kk-a2.and-then",
     "kk-a2.said-that",
+    "past",
     "present-future"
    ],
    "text": "Ол «кешігемін» деп жазды.",
@@ -45201,9 +45190,9 @@
    "id": "zhumys-izdeu-79",
    "topic": "work",
    "concepts": [
+    "kk-a2.and-then",
     "accusative",
-    "past",
-    "kk-a2.and-then"
+    "past"
    ],
    "text": "Файлды қосып жолдадым.",
    "means": "I’ve sent it with the file attached.",
@@ -46279,8 +46268,8 @@
    "id": "zhumys-izdeu-99",
    "topic": "people",
    "concepts": [
-    "past",
     "kk-a2.helpers",
+    "past",
     "genitive",
     "possessive"
    ],
@@ -47082,9 +47071,9 @@
    "id": "dariger-2",
    "topic": "body",
    "concepts": [
+    "kk-a2.helpers",
     "dative",
-    "past",
-    "kk-a2.helpers"
+    "past"
    ],
    "text": "Емханаға барып келдім.",
    "means": "I’ve been to the clinic.",
@@ -47136,7 +47125,6 @@
    "concepts": [
     "dative",
     "want",
-    "kk-a2.is-done",
     "present-future"
    ],
    "text": "Дәрігерге жазылғым келеді.",
@@ -47188,8 +47176,7 @@
    "topic": "body",
    "concepts": [
     "dative",
-    "past",
-    "kk-a2.is-done"
+    "past"
    ],
    "text": "Сәрсенбіге жазылдым.",
    "means": "I made an appointment for Wednesday.",
@@ -47232,7 +47219,6 @@
    "topic": "body",
    "concepts": [
     "dative",
-    "kk-a2.is-done",
     "question"
    ],
    "text": "Ертеңге жазылуға бола ма?",
@@ -47264,7 +47250,7 @@
      "to sign up"
     ],
     [
-     "is"
+     "is it possible"
     ],
     [
      "(question)"
@@ -47686,8 +47672,7 @@
    "id": "dariger-14",
    "topic": "body",
    "concepts": [
-    "dative",
-    "kk-a2.is-done"
+    "dative"
    ],
    "text": "Бұл маманға жазылу қиын.",
    "means": "It’s hard to get an appointment with this specialist.",
@@ -49117,8 +49102,8 @@
    "id": "dariger-41",
    "topic": "body",
    "concepts": [
-    "past",
     "kk-a2.helpers",
+    "past",
     "possessive"
    ],
    "text": "Қолым мұздап кетті.",
@@ -49167,10 +49152,10 @@
    "id": "dariger-42",
    "topic": "body",
    "concepts": [
-    "past",
     "kk-a2.may-it",
     "kk-a2.and-then",
-    "kk-a2.said-that"
+    "kk-a2.said-that",
+    "past"
    ],
    "text": "Аяғым мұздамасын деп шұлық кидім.",
    "means": "I put on socks so that my feet wouldn’t get cold.",
@@ -49234,9 +49219,9 @@
    "id": "dariger-43",
    "topic": "body",
    "concepts": [
-    "present-continuous",
     "kk-a2.and-then",
     "kk-a2.these-days",
+    "present-continuous",
     "possessive"
    ],
    "text": "Кеудем ауырып, жөтеліп жүрмін.",
@@ -49293,8 +49278,8 @@
    "id": "dariger-44",
    "topic": "body",
    "concepts": [
-    "accusative",
     "kk-a2.lets",
+    "accusative",
     "possessive"
    ],
    "text": "Кеудеңізді тыңдайын.",
@@ -49611,9 +49596,9 @@
    "id": "dariger-50",
    "topic": "body",
    "concepts": [
-    "dative",
     "kk-a2.has-done",
-    "kk-a2.is-done"
+    "kk-a2.is-done",
+    "dative"
    ],
    "text": "Бұл тамшы көзге арналған.",
    "means": "These drops are for the eyes.",
@@ -50291,8 +50276,7 @@
    "id": "dariger-62",
    "topic": "body",
    "concepts": [
-    "kk-a2.has-done",
-    "kk-a2.is-done"
+    "kk-a2.has-done"
    ],
    "text": "Нұсқаулық қазақша жазылған.",
    "means": "The instructions are written in Kazakh.",
@@ -50835,7 +50819,6 @@
    "topic": "body",
    "concepts": [
     "kk-a2.has-done",
-    "kk-a2.is-done",
     "kk-a2.should"
    ],
    "text": "Көбірек қозғалған жөн.",
@@ -50886,7 +50869,6 @@
    "id": "dariger-73",
    "topic": "body",
    "concepts": [
-    "kk-a2.is-done",
     "present-future"
    ],
    "text": "Күн сайын қозғаламын.",
@@ -51376,9 +51358,9 @@
    "id": "dariger-83",
    "topic": "body",
    "concepts": [
-    "accusative",
     "kk-a2.has-done",
-    "kk-a2.should"
+    "kk-a2.should",
+    "accusative"
    ],
    "text": "Жұмысты азайтқан жөн.",
    "means": "It would be best to work less.",
@@ -51471,8 +51453,8 @@
    "id": "dariger-85",
    "topic": "body",
    "concepts": [
-    "kk-a1.must",
     "kk-a2.if",
+    "kk-a1.must",
     "possessive"
    ],
    "text": "Ауырсаң, күтінуің керек.",
@@ -51670,8 +51652,7 @@
    "topic": "body",
    "concepts": [
     "dative",
-    "past",
-    "kk-a2.is-done"
+    "past"
    ],
    "text": "Жөтел ұзаққа созылды.",
    "means": "The cough lasted a long time.",
@@ -51722,7 +51703,6 @@
    "concepts": [
     "dative",
     "past",
-    "kk-a2.is-done",
     "kk-a1.numbers"
    ],
    "text": "Жиналыс екі сағатқа созылды.",
@@ -52198,8 +52178,8 @@
    "id": "dariger-99",
    "topic": "body",
    "concepts": [
-    "past",
     "kk-a2.helpers",
+    "past",
     "locative"
    ],
    "text": "Мұзда құлап қалдым.",
@@ -52405,9 +52385,9 @@
    "id": "dariger-103",
    "topic": "body",
    "concepts": [
+    "kk-a2.helpers",
     "accusative",
     "past",
-    "kk-a2.helpers",
     "possessive"
    ],
    "text": "Қолын байлап қойдық.",
@@ -53346,9 +53326,9 @@
    "id": "mereke-9",
    "topic": "people",
    "concepts": [
+    "kk-a2.these-days",
     "accusative",
     "present-continuous",
-    "kk-a2.these-days",
     "plural"
    ],
    "text": "Балалар шашуды жинап жүр.",
@@ -53634,9 +53614,9 @@
    "id": "mereke-14",
    "topic": "people",
    "concepts": [
+    "kk-a2.helpers",
     "accusative",
     "past",
-    "kk-a2.helpers",
     "locative"
    ],
    "text": "Сақинаны үйде ұмытып кеттім!",
@@ -53802,7 +53782,6 @@
    "concepts": [
     "dative",
     "past",
-    "kk-a2.is-done",
     "kk-a1.numbers"
    ],
    "text": "Тойға екі жүз адам жиналды.",
@@ -53867,9 +53846,9 @@
    "topic": "people",
    "concepts": [
     "past",
-    "kk-a2.is-done",
     "possessive",
-    "genitive"
+    "genitive",
+    "locative"
    ],
    "text": "Бәріміз апамның үйінде жиналдық.",
    "means": "We all gathered at my apa’s house.",
@@ -54314,8 +54293,8 @@
    "id": "mereke-26",
    "topic": "time",
    "concepts": [
-    "accusative",
     "kk-a2.habit",
+    "accusative",
     "locative"
    ],
    "text": "Бұрын біз көжені қазанда пісіретінбіз.",
@@ -54944,8 +54923,8 @@
    "id": "mereke-38",
    "topic": "time",
    "concepts": [
-    "dative",
     "kk-a2.may-it",
+    "dative",
     "possessive"
    ],
    "text": "Дастарқаныңызға береке берсін!",
@@ -55653,7 +55632,6 @@
    "id": "mereke-52",
    "topic": "feelings",
    "concepts": [
-    "kk-a2.is-done",
     "kk-a2.may-it",
     "possessive"
    ],
@@ -55697,7 +55675,6 @@
    "topic": "feelings",
    "concepts": [
     "past",
-    "kk-a2.is-done",
     "possessive"
    ],
    "text": "Тілегім орындалды.",
@@ -56509,8 +56486,7 @@
    "id": "mereke-68",
    "topic": "free",
    "concepts": [
-    "past",
-    "kk-a2.is-done"
+    "past"
    ],
    "text": "Би басталды!",
    "means": "The dance has begun!",
@@ -56707,7 +56683,6 @@
    "topic": "free",
    "concepts": [
     "past",
-    "kk-a2.is-done",
     "kk-a1.postpositions"
    ],
    "text": "Айтыс кешке дейін созылды.",
@@ -57078,9 +57053,9 @@
    "id": "mereke-79",
    "topic": "free",
    "concepts": [
+    "kk-a2.these-days",
     "accusative",
-    "present-continuous",
-    "kk-a2.these-days"
+    "present-continuous"
    ],
    "text": "Ит мысықты қуып жүр.",
    "means": "The dog is chasing the cat.",
@@ -57136,9 +57111,9 @@
    "id": "mereke-80",
    "topic": "free",
    "concepts": [
+    "kk-a2.and-then",
     "accusative",
-    "past",
-    "kk-a2.and-then"
+    "past"
    ],
    "text": "Қыз жігітті қуып жетті!",
    "means": "The girl caught up with the young man!",
@@ -57195,7 +57170,6 @@
    "topic": "free",
    "concepts": [
     "past",
-    "kk-a2.is-done",
     "plural",
     "locative"
    ],
@@ -58122,8 +58096,8 @@
    "id": "mereke-98",
    "topic": "talk",
    "concepts": [
-    "present-continuous",
     "kk-a2.these-days",
+    "present-continuous",
     "locative",
     "possessive"
    ],
@@ -58181,9 +58155,9 @@
    "id": "mereke-99",
    "topic": "talk",
    "concepts": [
+    "kk-a2.helpers",
     "accusative",
     "dative",
-    "kk-a2.helpers",
     "kk-a1.imperative"
    ],
    "text": "Бізді фотоға түсіріп беріңізші.",
@@ -58454,9 +58428,8 @@
    "id": "internet-2",
    "topic": "talk",
    "concepts": [
-    "past",
-    "kk-a2.is-done",
-    "kk-a2.helpers"
+    "kk-a2.helpers",
+    "past"
    ],
    "text": "Байланыс үзіліп кетті.",
    "means": "The connection got cut off.",
@@ -58507,7 +58480,6 @@
    "topic": "talk",
    "concepts": [
     "present-continuous",
-    "kk-a2.is-done",
     "possessive"
    ],
    "text": "Дауысыңыз үзіліп жатыр.",
@@ -58676,7 +58648,6 @@
    "topic": "talk",
    "concepts": [
     "present-continuous",
-    "kk-a2.is-done",
     "possessive"
    ],
    "text": "Дауысың жақсы естіліп тұр.",
@@ -58734,7 +58705,6 @@
    "topic": "talk",
    "concepts": [
     "present-continuous",
-    "kk-a2.is-done",
     "ablative"
    ],
    "text": "Музыка көршіден естіліп тұр.",
@@ -59410,8 +59380,8 @@
    "id": "internet-20",
    "topic": "talk",
    "concepts": [
-    "past",
     "kk-a2.helpers",
+    "past",
     "possessive"
    ],
    "text": "Телефоным өшіп қалды.",
@@ -60238,8 +60208,8 @@
    "id": "internet-36",
    "topic": "talk",
    "concepts": [
-    "past",
     "kk-a2.with-without",
+    "past",
     "possessive"
    ],
    "text": "Хатым жауапсыз қалды.",
@@ -60460,9 +60430,9 @@
    "id": "internet-40",
    "topic": "talk",
    "concepts": [
-    "past",
     "kk-a2.and-then",
     "kk-a2.said-that",
+    "past",
     "present-future"
    ],
    "text": "Дана «кешігемін» деп айтты.",
@@ -60518,8 +60488,8 @@
    "id": "internet-41",
    "topic": "talk",
    "concepts": [
-    "past",
-    "kk-a2.with-without"
+    "kk-a2.with-without",
+    "past"
    ],
    "text": "Белгісіз нөмір қоңырау шалды.",
    "means": "An unknown number called.",
@@ -60618,9 +60588,9 @@
    "id": "internet-43",
    "topic": "things",
    "concepts": [
+    "kk-a2.helpers",
     "accusative",
-    "past",
-    "kk-a2.helpers"
+    "past"
    ],
    "text": "Құпиясөзді ұмытып қалдым.",
    "means": "I’ve forgotten the password.",
@@ -61135,8 +61105,8 @@
    "id": "internet-53",
    "topic": "things",
    "concepts": [
-    "accusative",
     "kk-a2.with-without",
+    "accusative",
     "negation",
     "kk-a1.imperative"
    ],
@@ -61450,8 +61420,8 @@
    "id": "internet-58",
    "topic": "things",
    "concepts": [
-    "accusative",
     "kk-a2.helpers",
+    "accusative",
     "kk-a1.imperative"
    ],
    "text": "Бұл санды жазып ал.",
@@ -62222,9 +62192,9 @@
    "id": "internet-72",
    "topic": "free",
    "concepts": [
+    "kk-a2.lets",
     "accusative",
-    "dative",
-    "kk-a2.lets"
+    "dative"
    ],
    "text": "Мына көріністі фотоға түсірейін.",
    "means": "Let me take a photo of this view.",
@@ -62616,8 +62586,8 @@
    "id": "internet-79",
    "topic": "free",
    "concepts": [
-    "past",
     "kk-a2.helpers",
+    "past",
     "possessive"
    ],
    "text": "Дыбыс жазбасы жоғалып кетті.",
@@ -62674,9 +62644,9 @@
    "id": "internet-80",
    "topic": "free",
    "concepts": [
+    "kk-a2.and-then",
     "accusative",
     "past",
-    "kk-a2.and-then",
     "possessive"
    ],
    "text": "Жазбаларымды қарап шықтым.",
@@ -62830,7 +62800,6 @@
    "concepts": [
     "dative",
     "past",
-    "kk-a2.is-done",
     "kk-a1.numbers"
    ],
    "text": "Бейнеге жүз лайк жиналды.",
@@ -63031,8 +63000,8 @@
    "id": "internet-87",
    "topic": "things",
    "concepts": [
-    "accusative",
     "kk-a2.and-then",
+    "accusative",
     "kk-a1.imperative"
    ],
    "text": "Бұл хабарламаны жойып таста.",
@@ -63133,9 +63102,9 @@
    "id": "internet-89",
    "topic": "things",
    "concepts": [
+    "kk-a2.helpers",
     "accusative",
-    "past",
-    "kk-a2.helpers"
+    "past"
    ],
    "text": "Файлды көшіріп алдым.",
    "means": "I’ve copied the file.",
@@ -63233,8 +63202,8 @@
    "id": "internet-91",
    "topic": "things",
    "concepts": [
-    "past",
-    "kk-a2.helpers"
+    "kk-a2.helpers",
+    "past"
    ],
    "text": "Телефон кенет өшіп қалды.",
    "means": "The phone suddenly went off.",
@@ -63289,8 +63258,8 @@
    "id": "internet-92",
    "topic": "things",
    "concepts": [
-    "past",
     "kk-a2.helpers",
+    "past",
     "possessive"
    ],
    "text": "Ноутбугім қатып қалды.",
@@ -63340,8 +63309,8 @@
    "id": "internet-93",
    "topic": "things",
    "concepts": [
-    "past",
-    "kk-a2.helpers"
+    "kk-a2.helpers",
+    "past"
    ],
    "text": "Өзен қатып қалды.",
    "means": "The river has frozen over.",
@@ -63598,7 +63567,6 @@
    "id": "internet-98",
    "topic": "things",
    "concepts": [
-    "kk-a2.is-done",
     "kk-a2.helpers",
     "kk-a2.has-done"
    ],
@@ -64060,8 +64028,8 @@
    "id": "internet-107",
    "topic": "things",
    "concepts": [
-    "accusative",
     "kk-a2.helpers",
+    "accusative",
     "possessive",
     "plural"
    ],
@@ -64113,8 +64081,7 @@
    "topic": "travel",
    "concepts": [
     "dative",
-    "past",
-    "kk-a2.is-done"
+    "past"
    ],
    "text": "Сапарға дайындық басталды.",
    "means": "The preparations for the trip have begun.",
@@ -64165,7 +64132,6 @@
    "concepts": [
     "dative",
     "past",
-    "kk-a2.is-done",
     "kk-a1.numbers"
    ],
    "text": "Дайындық екі күнге созылды.",
@@ -64675,8 +64641,8 @@
    "id": "altai-12",
    "topic": "travel",
    "concepts": [
-    "dative",
     "kk-a2.with-without",
+    "dative",
     "negation",
     "kk-a1.imperative"
    ],
@@ -65003,8 +64969,8 @@
    "id": "altai-18",
    "topic": "travel",
    "concepts": [
-    "dative",
-    "kk-a2.probably"
+    "kk-a2.probably",
+    "dative"
    ],
    "text": "Ертең жолға шығармыз.",
    "means": "We’ll probably set out tomorrow.",
@@ -65101,8 +65067,8 @@
    "id": "altai-20",
    "topic": "travel",
    "concepts": [
-    "past",
-    "kk-a2.helpers"
+    "kk-a2.helpers",
+    "past"
    ],
    "text": "Сөмке толып қалды.",
    "means": "The bag is full.",
@@ -65200,10 +65166,10 @@
    "id": "altai-22",
    "topic": "travel",
    "concepts": [
+    "kk-a2.after-doing",
     "dative",
     "past",
-    "kk-a2.after-doing",
-    "kk-a2.is-done"
+    "ablative"
    ],
    "text": "Көпірден өткеннен кейін солға бұрылдық.",
    "means": "After crossing the bridge we turned left.",
@@ -65267,9 +65233,9 @@
    "id": "altai-23",
    "topic": "travel",
    "concepts": [
+    "kk-a2.has-done",
     "dative",
     "past",
-    "kk-a2.has-done",
     "kk-a1.postpositions"
    ],
    "text": "Шай ішкен соң жолға шықтық.",
@@ -65720,8 +65686,8 @@
    "id": "altai-31",
    "topic": "travel",
    "concepts": [
-    "past",
     "kk-a2.helpers",
+    "past",
     "locative"
    ],
    "text": "Біз орманда адасып кеттік.",
@@ -65880,9 +65846,9 @@
    "id": "altai-34",
    "topic": "travel",
    "concepts": [
-    "past",
     "kk-a2.helpers",
     "kk-a2.has-done",
+    "past",
     "kk-a1.postpositions"
    ],
    "text": "Тынығып алған соң, қайта жүрдік.",
@@ -66059,8 +66025,7 @@
    "topic": "travel",
    "concepts": [
     "dative",
-    "past",
-    "kk-a2.is-done"
+    "past"
    ],
    "text": "Тауға ақырындап көтерілдік.",
    "means": "We climbed the mountain slowly.",
@@ -66110,8 +66075,7 @@
    "id": "altai-38",
    "topic": "travel",
    "concepts": [
-    "past",
-    "kk-a2.is-done"
+    "past"
    ],
    "text": "Құс жоғары көтерілді.",
    "means": "The bird rose high.",
@@ -66426,9 +66390,9 @@
    "id": "altai-44",
    "topic": "nature",
    "concepts": [
+    "kk-a2.helpers",
     "dative",
-    "past",
-    "kk-a2.helpers"
+    "past"
    ],
    "text": "Қасқыр қойға жақындап келді.",
    "means": "The wolf came close to the sheep.",
@@ -67137,10 +67101,10 @@
    "id": "altai-57",
    "topic": "nature",
    "concepts": [
-    "kk-a2.is-done",
     "genitive",
     "possessive",
-    "ablative"
+    "ablative",
+    "present-future"
    ],
    "text": "Сарқыраманың дауысы алыстан естіледі.",
    "means": "The waterfall can be heard from far away.",
@@ -67345,9 +67309,8 @@
    "id": "altai-61",
    "topic": "travel",
    "concepts": [
-    "past",
     "kk-a2.when",
-    "kk-a2.is-done",
+    "past",
     "kk-a1.numbers"
    ],
    "text": "Біз ұйықтап жатқанда, бір дыбыс естілді.",
@@ -67418,9 +67381,9 @@
    "id": "altai-62",
    "topic": "travel",
    "concepts": [
-    "past",
     "kk-a2.and-then",
-    "kk-a2.said-that"
+    "kk-a2.said-that",
+    "past"
    ],
    "text": "Том «Аю!» деп айқайлады.",
    "means": "“A bear!” shouted Tom.",
@@ -67528,8 +67491,8 @@
    "id": "altai-64",
    "topic": "travel",
    "concepts": [
-    "past",
-    "kk-a2.helpers"
+    "kk-a2.helpers",
+    "past"
    ],
    "text": "Ат қашып кетті.",
    "means": "The horse ran away.",
@@ -67733,8 +67696,8 @@
    "id": "altai-68",
    "topic": "travel",
    "concepts": [
-    "past",
-    "kk-a2.and-then"
+    "kk-a2.and-then",
+    "past"
    ],
    "text": "От жағып, шай қайнаттық.",
    "means": "We made a fire and boiled tea.",
@@ -68358,8 +68321,8 @@
    "id": "altai-79",
    "topic": "travel",
    "concepts": [
-    "past",
-    "kk-a2.helpers"
+    "kk-a2.helpers",
+    "past"
    ],
    "text": "Ақыры ол күліп жіберді.",
    "means": "In the end she burst out laughing.",
@@ -68465,9 +68428,9 @@
    "id": "altai-81",
    "topic": "travel",
    "concepts": [
-    "past",
     "kk-a2.and-then",
     "kk-a2.said-that",
+    "past",
     "kk-a1.imperative"
    ],
    "text": "«Құтқарыңыздар!» деп айқайлады бір адам.",
@@ -69330,8 +69293,8 @@
    "id": "altai-96",
    "topic": "talk",
    "concepts": [
-    "dative",
-    "kk-a2.habit"
+    "kk-a2.habit",
+    "dative"
    ],
    "text": "Біз күнде таңертең көлге баратынбыз.",
    "means": "We used to go to the lake every morning.",
@@ -69546,8 +69509,8 @@
    "id": "altai-100",
    "topic": "talk",
    "concepts": [
-    "accusative",
     "kk-a2.may-it",
+    "accusative",
     "possessive",
     "negation"
    ],

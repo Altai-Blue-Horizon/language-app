@@ -5,7 +5,7 @@ w уық | roof pole | one of the long bent poles between the wall and the shang
 w босаға | door frame | door frame, the place beside the door
 w ошақ | hearth | hearth, the fireplace in the middle of a yurt
 w сандық | chest | a wooden chest for clothes and valuables
-w құру | to set up | to set up, to build, to found
+w құру | to set up | to set up, to build, to found; for a yurt people also say үй тігу
 w бау | strap, string | strap, string, lace
 w қабырға | wall | wall; also a rib
 w көшпенді | nomad | nomad, from көшу, to move
@@ -14,14 +14,14 @@ s Киіз үйдің қабырғасы — кереге. | The wall of a yurt 
 s Алдымен кереге жайылады, содан кейін есік қойылады. | First the lattice is spread out, then the door is put in.
 s Уықтар шаңырақты ұстап тұрады. | The poles hold up the shangyraq.
 s Үлкен үйде алпыс уық болады. | A big yurt has sixty poles.
-s Босағада тұрма, төрге шық. | Don’t stand by the door, take the place of honour.
+s Босағада тұрма, төрге шық. | Don’t stand by the door, take the place of honour. | l=at door frame/don’t stand/to place of honour/go up
 s Босағаның оң жағында асүй болған. | To the right of the door was the kitchen.
 s Ошақта от жанып тұр. | A fire is burning in the hearth.
 s Бәрі ошақтың айналасына жиналды. | Everyone gathered around the hearth.
 s Әжемнің сандығында не бар? | What’s in my grandmother’s chest?
 s Сандықта көйлектер мен сыйлықтар сақталған. | Dresses and presents were kept in the chest.
 s Киіз үйді бір сағатта құруға болады. | A yurt can be set up in an hour.
-s Олар өзеннің бойына ауыл құрды. | They founded a village along the river.
+s Олар өзеннің бойына ауыл құрды. | They founded a village along the river. | l=they/of river/to its bank/village/founded
 s Киізді баумен байлайды. | The felt is tied with straps.
 s Аяқ киімнің бауы үзіліп кетті. | My shoelace broke.
 s Қабырғада әдемі кілем бар. | There’s a beautiful carpet on the wall.
@@ -34,25 +34,25 @@ s Шам неге жанбайды? | Why isn’t the lamp on?
 w айнала | around | around, the surroundings: үйдің айналасында
 s Айналада тыныштық. | There’s silence all around.
 == kosh-zholy | Көш жолы | travel | -
-c kk-b1.which-i | A whole sentence before the noun: біз қонған жер, the place where we stayed; түйе артқан жүк, the load the camel carries. The doer stands plain, біз, or with -ның.
+c kk-b1.which-i | A whole sentence before the noun: біз қонған жер, the place where we stayed; біз артқан жүк, the load we put on. The doer stands plain, біз, or takes -ның, and then the noun gets its ending too: біздің қонған жеріміз.
 w қыстау | winter place | the place where a family and its animals spend the winter
 w көктеу | spring pasture | spring pasture
 w күздеу | autumn pasture | autumn pasture
 w арту | to load; to grow | to load onto an animal or cart; also to grow, to increase
 w жетектеу | to lead | to lead by the hand or by a rope
 w аттану | to set off | to set off, literally to take one’s horse
-w жылжу | to move slowly | to move slowly, to shift
+w жылжу | to shift | to shift, to move along little by little
 w қорғану | to shelter | to protect oneself, to shelter; with -дан
 w боран | snowstorm | snowstorm
 w түнеу | to spend the night | to spend the night
-s Қыстау таудың астында болды. | The winter place was at the foot of the mountain.
+s Қыстау таудың жанында болды. | The winter place was beside the mountain.
 s Қыста мал қыстауда тұрады. | In winter the animals stay at the winter place.
 s Көктеуде төл туады. | The young are born on the spring pasture.
 s Көктемде көктеуге көшеміз. | In spring we move to the spring pasture.
 s Қыркүйекте біз күздеуде боламыз. | In September we’re on the autumn pasture.
 s Күздеуде ауа салқын. | The air is cool on the autumn pasture.
 s Жүкті түйеге артты. | They loaded the luggage onto the camel.
-s Түйе артқан жүк ауыр екен. | The load the camel carries is heavy.
+s Біз түйеге артқан жүк ауыр екен. | The load we put on the camel is heavy.
 s Апам көшті жетектеп жүрді. | My apa walked leading the caravan.
 s Баланы қолынан жетектеді. | He led the child by the hand.
 s Ертең таңертең жайлауға аттанамыз. | Tomorrow morning we set off for the summer pasture.
@@ -60,11 +60,13 @@ s Олар жолға ерте аттанды. | They set off early.
 s Көш баяу жылжыды. | The caravan moved slowly.
 s Сәл жылжыңызшы, орын керек. | Move up a little, please, we need room. (polite)
 s Біз қонған жер орманға жақын еді. | The place where we stayed was near the forest. | w=Біз қондық жер орманға жақын еді.; Біз қонған жер орманға жақын едік.
+s Атам айтқан сөз есімде. | I remember what my grandfather said.
+s Мен көрген қыстау осы. | This is the winter place I saw.
 s Бораннан қалай қорғанамыз? | How do we shelter from the snowstorm?
-s Мал таудың астында желден қорғанады. | The animals shelter from the wind at the foot of the mountain.
-s Боранда далаға шықпаңыз. | Don’t go out in a snowstorm. (polite)
+s Мал қорада желден қорғанады. | In the barn the animals shelter from the wind.
+s Боранда далаға шықпаңыз. | Don’t go out in a snowstorm. (polite) | l=at snowstorm/outside/don’t go out
 s Кеше қатты боран соқты. | There was a heavy snowstorm yesterday.
-s Біз өзен бойында түнедік. | We spent the night by the river.
+s Біз өзен бойында түнедік. | We spent the night by the river. | l=we/river/at its bank/we spent the night
 s Қонақ бізде түнеп шықты. | The guest spent the night with us.
 == tort-tulik | Төрт түлік мал | nature | -
 w түлік | kind of livestock | төрт түлік, the four kinds: horses, camels, cattle, and sheep with goats
@@ -73,7 +75,7 @@ w айғыр | stallion | stallion
 w тай | yearling horse | a horse of one to two years
 w бота | camel calf | camel calf; боташым, a pet word for a child
 w бұзау | calf | calf
-w лақ | kid | kid, young of a goat
+w лақ | young goat | young goat, kid
 w үйір | herd of horses | a herd of horses led by a stallion
 w отар | flock | a flock of sheep
 w жүйрік | fast | fast, of a horse; a fast horse
@@ -85,13 +87,13 @@ s Бие мен құлын өзен жағасында жүр. | The mare and th
 s Айғыр үйірін қасқырдан сақтайды. | The stallion guards his herd from the wolf.
 s Атамның ақ айғыры бар. | My grandfather has a white stallion.
 s Бала алғаш тайға мінді. | The child rode a young horse for the first time.
-s Бұл тай әлі жас. | This young horse is still small.
+s Бұл тай әлі жас. | This horse is still young. | l=this/yearling horse/still/young
 s Бота анасын іздеп жылады. | The camel calf cried, looking for its mother.
 s Ботаның көзі қандай әдемі! | How beautiful the camel calf’s eyes are!
 s Бұзау қораға қашып кірді. | The calf ran into the barn.
 s Бұзауды анасына жібер. | Let the calf go to its mother.
-s Лақтар күні бойы ойнайды. | The kids play all day long.
-s Ақ лақты маған беріңізші. | Give me the white kid, please. (polite)
+s Лақтар күні бойы ойнайды. | The young goats play all day long. | l=young goats/day/throughout/play
+s Ақ лақты маған беріңізші. | Give me the white young goat, please. (polite)
 s Бір үйірде жиырма жылқы болады. | There are twenty horses in one herd.
 s Үйір өзеннен өтті. | The herd crossed the river.
 s Отарда жүз қой бар. | There are a hundred sheep in the flock.
@@ -130,7 +132,7 @@ s Қонаққа төсек төседік. | We made up a bed for the guest.
 s «Қошқар мүйіз» — ең белгілі өрнек. | “Ram’s horns” is the best-known pattern.
 s Қошқар бізге қарап тұр. | The ram is looking at us.
 s Ешкінің мүйізі үлкен. | The goat’s horns are big.
-s Мен апама шапан тіктірдім. | I had a chapan made by my apa.
+s Мен шапанды апама тіктірдім. | I had my apa sew the chapan. | l=I/chapan/to my apa/I had sewn
 == qoloner | Қолөнер | work | -
 w қолөнер | handicraft | handicraft, from қол, hand, and өнер, art
 w ұста | smith | smith, craftsman: ағаш ұстасы, carpenter
@@ -161,7 +163,7 @@ s Атамның қамшысы қабырғада. | My grandfather’s whip is
 s Бұл қамшы — атамнан қалған{қалу} мұра. | This whip was left to me by my grandfather.
 s Көрме жексенбіге дейін ашық. | The exhibition is open until Sunday.
 s Көрмеде киіз үйлер де бар. | There are yurts at the exhibition too.
-s Әнші халықтың мұрасын жинады. | The singer collected the people’s heritage.
+s Әнші халықтың мұрасын жинады. | The singer collected the people’s heritage. | l=singer/of people/its heritage/collected
 s Білезігің күміс пе? | Is your bracelet silver?
 story ui-qurdyq | Біз үй құрдық
 l Ата | Қане, балалар, бүгін киіз үй құрамыз. Том, керегені ұста! | Well, children, today we’re putting up a yurt. Tom, hold the lattice!
@@ -181,10 +183,10 @@ q How long does it take to put up the yurt? | an hour; a day; three hours
 q Where is Tom when the tea is ready? | still holding the wall; on the roof; by the river
 q What does the grandfather call him? | the firmest wall; the best guest; the tallest pole
 task koshpendi-omir | Describe the life of the nomads to a friend. Say where they lived, say when and why they moved, name some of their animals or crafts, and say what is different today.
-a say where they lived | киіз үй; киіз үйде; далада; жайлауда; қыстауда; жайлау; қыстау
-a say when and why they moved | көктемде; жазда; күзде; қыста; көшкен; көшті; көшетін; жайылым; себебі; өйткені
-a name animals or crafts | жылқы; түйе; қой; мал; мал баққан; ешкі; сиыр; киіз; сырмақ; қолөнер
-a say what is different today | қазір; бүгін; қазіргі
+a say where they lived | киіз үй; киіз үйде; киіз үйлерде; далада; жайлауда; қыстауда; жайлау; қыстау; ауылда; ауылдарда; тауда
+a say when and why they moved | көктемде; жазда; күзде; қыста; жаз; қыс; көшкен; көшті; көшетін; көшіп; көшеді; жайылым; шөп; малға; мал үшін; себебі; өйткені; сондықтан
+a name animals or crafts | жылқы; жылқылар; жылқылары; түйе; түйелер; түйелері; түйелерін; қой; қойлар; қойлары; мал; малы; малдары; мал баққан; ешкі; ешкілер; ешкілері; сиыр; сиырлар; сиырлары; киіз; сырмақ; текемет; кілем; қолөнер; қолөнері; зергер; зергерлер; ұста; ұсталар
+a say what is different today | қазір; бүгін; қазіргі; енді; бүгінгі; қалада; қалаларда; пәтерде; пәтерлерде
 m Көшпенділер киіз үйде тұрған. Олар жазда жайлауға, қыста қыстауға көшетін, өйткені малға жайылым керек болды. Олар жылқы, түйе, қой баққан. Қазір көп адам қалада тұрады, бірақ киіз үй әлі ұмытылған жоқ.
 f Біз қонамыз жер әдемі еді. | Біз қонған жер әдемі еді. | Before a noun the verb stands in -ған or -атын.
-f Апама шапан тіктім. | Апама шапан тіктірдім. | Тіктім: I sewed it for her; тіктірдім: I had her sew it.
+f Шапанды апама тіктім. | Шапанды апама тіктірдім. | If she sewed it because you asked: тіктірдім, I had her sew it. Тіктім says you sewed it yourself.

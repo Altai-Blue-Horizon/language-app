@@ -5,7 +5,7 @@ w жазушы | writer | writer, from жазу
 w атақты | famous | famous, from атақ, fame
 w даналық | wisdom | wisdom
 w нақыл | saying | a wise saying: нақыл сөз
-w қарасөз | prose word | Abai’s short prose pieces are called his қара сөздер, the Book of Words
+w қарасөз | prose piece | prose; Abai’s қарасөздер are his short prose pieces, the Book of Words
 w мағыналы | meaningful | meaningful, from мағына
 w өсиет | words to live by | advice left to those who come after
 w жатқа | by heart | by heart: жатқа білу
@@ -17,7 +17,7 @@ s Бұл шығарманы мектепте оқыдық. | We studied this wor
 s Апам жазушы болғысы келген. | My apa wanted to be a writer.
 s Жазушы ауыл өмірін жақсы біледі. | The writer knows village life well.
 s Бұл өлеңде даналық көп. | There’s a lot of wisdom in this poem.
-s Даналық жаспен келеді ме? | Does wisdom come with age?
+s Даналық жасқа байланысты ма? | Does wisdom depend on age?
 s Атам нақыл сөздерді жақсы көреді. | My grandfather loves wise sayings.
 s Дәптеріме бір нақыл жазып алдым. | I wrote a saying down in my notebook.
 s Бұл қарасөз білім туралы. | This prose word is about knowledge.
@@ -25,11 +25,11 @@ s Әр қарасөзді екі рет оқыған жөн. | It’s best to re
 s Сөзің қысқа, бірақ мағыналы. | Your words are few but meaningful.
 s Мағыналы кітап ұзақ есте қалады. | A meaningful book stays in the mind for a long time.
 s Атамның өсиеті — ана тіліңді ұмытпа. | My grandfather’s advice to us is: don’t forget your mother tongue.
-s Бұл өсиет хатта жазылған еді. | These words had been written in a letter.
+s Бұл өсиет хатта жазылған еді. | These words had been written in a letter. | l=this/words to live by/at letter/written/was
 s Әсел бұл өлеңді жатқа біледі. | Asel knows this poem by heart.
 s Жатқа айтып берші! | Say it by heart!
 s Еңбектенсең, бәрі болады. | If you work hard, everything works out.
-s Олар бүкіл өмір бойы еңбектенді. | They worked hard all their lives.
+s Олар бүкіл өмір бойы еңбектенді. | They worked hard all their lives. | l=they/whole/life/throughout/worked hard
 w бүкіл | whole, all | whole, all: бүкіл ел, the whole country
 s Бүкіл сынып ән айтты. | The whole class sang.
 == dombyra-kui | Домбыра мен күй | free | -
@@ -49,12 +49,12 @@ s Домбыраның бір ішегі үзіліп кетті. | One string o
 s Ішекті жаңасына ауыстырдым. | I replaced the string with a new one.
 s Бұл әуенді бұрын естігенмін. | I’ve heard this melody before.
 s Әуен баяу басталады. | The melody begins slowly.
-s Күйдің ырғағы аттың жүрісіне ұқсайды. | The rhythm of the kui is like a horse’s gait.
-s Ырғақты қолмен соғып көр. | Try to beat the rhythm with your hand.
-s Күйші сөзсіз әңгіме айтады. | A kui player tells a story without words.
+s Күйдің ырғағы аттың жүрісіне ұқсайды. | The rhythm of the kui is like a horse’s gait. | l=of kui/its rhythm/of horse/to its walk/looks like
+s Ырғақты қолмен соғып көр. | Try to beat the rhythm with your hand. | l=rhythm/with hand/beating/see
+s Күйші әңгімені сөзбен емес, күймен айтады. | A kui player tells a story with a kui, not with words.
 s Нағашы атам атақты күйші болған. | My mother’s father was a famous kui player.
 s Орындаушыға гүл берілді. | The performer was given flowers.
-s Ең жас орындаушы он жаста. | The youngest performer is ten.
+s Ең жас орындаушы он жаста. | The youngest performer is ten. | l=most/young/performer/ten/at age
 s Залда тыңдарман көп болды. | There was a large audience in the hall.
 s Тыңдармандар ән сұрады. | The audience asked for a song.
 s Тауға шықсам, шабыт келеді. | When I go up into the mountains, inspiration comes.
@@ -87,16 +87,16 @@ s Бұл режиссёрдің барлық фильмін көрдім. | I’
 s Басты рөлде бейтаныс актёр ойнайды. | An unknown actor plays the main role.
 s Маған кішкентай рөл берді. | They gave me a small role.
 s Балаларға қорқынышты фильм көрсетпе. | Don’t show the children a scary film.
-s Бір жері сәл қорқынышты. | One part is a little scary.
-s Ең күлкілі жері соңында. | The funniest part is at the end.
+s Бір жері сәл қорқынышты. | One part is a little scary. | l=one/its place/a little/scary
+s Ең күлкілі жері соңында. | The funniest part is at the end. | l=most/funny/its place/in the end
 s Күлкілі әңгіме айтып берші. | Tell me a funny story.
 s Фильмді бес сөйлеммен баянда. | Tell the film in five sentences.
 s Ол сапарын қызықты баяндады. | He told about his journey in an interesting way.
-s Бұл сериалдың он бөлімі бар. | This series has ten parts.
+s Бұл сериалдың он бөлімі бар. | This series has ten parts. | l=this/of series/ten/its part/there is
 s Әжем күн сайын сериал көреді. | My grandmother watches a series every day.
-s Әуені өте жағымды. | The melody is very pleasant.
+s Әуені өте жағымды. | Its melody is very pleasant.
 s Жағымды кейіпкер де қателеседі. | Even a good character makes mistakes.
-s Фильмнің соңы бәрін таңдандырды. | The end of the film surprised everyone.
+s Фильмнің соңы бәрін таңдандырды. | The end of the film surprised everyone. | l=of film/its end/all/surprised
 s Мені таңдандыру оңай емес. | It isn’t easy to surprise me.
 == teatrda | Театрда | free | -
 w қойылым | production | production, performance on stage
@@ -114,7 +114,7 @@ s Қойылымнан кейін көп сөйлестік. | After the perform
 s Әртістер сахнаға қайта шықты. | The actors came back on stage.
 s Бұл әртіс мектебімізде оқыған. | This actor went to our school.
 s Перде баяу ашылды. | The curtain opened slowly.
-s Пердені жап, күн көзіме түсіп тұр. | Draw the curtain, the sun is in my eyes.
+s Пердені жап, күн көзіме түсіп тұр. | Draw the curtain, the sun is in my eyes. | l=curtain/close/sun/to my eye/falling/is
 s Костюмдерді анам тіккен. | My mother sewed the costumes.
 s Маған мына костюм жараса ма? | Does this suit look good on me?
 s Бәрі қол шапалақтады. | Everyone clapped.
@@ -122,13 +122,13 @@ s Соңында ұзақ шапалақтадық. | At the end we clapped for 
 s Ол рөлді дайындықсыз ойнады. | He played the role without preparation.
 s Дайындықсыз сахнаға шықпаймын. | I won’t go on stage unprepared.
 s Актриса көп сыйлық алған. | The actress has won many prizes.
-s Жас актриса бәріне ұнады. | Everyone liked the young actress.
+s Жас актриса бәріне ұнады. | Everyone liked the young actress. | l=young/actress/to all/pleased
 s Неге көңілсізсің? | Why are you so sad?
-s Екінші бөлімі сәл көңілсіз. | The second part is a little dull.
+s Екінші бөлімі сәл көңілсіз. | The second part is a little dull. | l=second/its part/a little/dull
 s Мен қатты әсерлендім. | I was very moved.
 s Балалар қойылымнан әсерленіп шықты. | The children came out of the performance deeply impressed.
 s Алдыңғы қатарда екі орын бар. | There are two seats in the front row.
-s Алдыңғы қойылым жақсырақ болды. | The previous performance was better.
+s Алдыңғы қойылым жақсырақ болды. | The previous performance was better. | l=previous/production/better/was
 == kitap-oqu | Оқудың рақаты | free | -
 w әдебиет | literature | literature
 w жанр | genre | genre
@@ -145,9 +145,9 @@ s Әдебиет сабағы маған ұнайтын. | I used to like litera
 s Сүйікті жанрың қандай? | What’s your favourite genre?
 s Бұл жанр жастарға ұнайды. | Young people like this genre.
 s Детективті бір түнде оқып шықтым. | I read the detective story in one night.
-s Детективте кім кінәлі екенін айтпа! | Don’t tell me who did it in the detective story!
+s Детективте кім кінәлі екенін айтпа! | Don’t tell me who did it in the detective story! | l=at detective story/who/at fault/that he is/don’t say
 s Балалар шытырман оқиғаларды жақсы көреді. | Children love adventures.
-s Сапарымыз шытырман болды. | Our trip was full of adventure.
+s Сапарымыз шытырман оқиғалы болды. | Our trip was full of adventure.
 s Үшінші тарауда бәрі өзгереді. | In chapter three everything changes.
 s Тағы бір тарау, сосын ұйықтаймын. | One more chapter, then I’ll sleep.
 s Кітаптың мұқабасы қызыл. | The cover of the book is red.
@@ -179,10 +179,10 @@ q What kind of film was it? | a comedy; a sad film; a detective story
 q Why were the people crying? | They were chopping onions.; The horse had died.; The feast was over.
 q How long did he really look for the horse? | forty minutes; forty days; four hours
 task oner-film | Tell a friend about a film or a book. Say what kind it is and who made or wrote it, tell the story in two or three sentences, and say what you think of it.
-a say what kind it is | фильм; фильмі; кітап; кітабы; роман; комедия; детектив; сериал; фантастика; шығарма; ертегі
-a say who made it, wrote it or is in it | режиссёр; режиссёрі; автор; авторы; жазушы; жазған; түсірген; кейіпкер; кейіпкері; рөлде
-a tell the story | сосын; содан кейін; соңында; бір күні; кейін; ақыры; сюжеті
-a say what you think of it | ұнады; ұнамады; ойымша; меніңше; әсерлі; қызықты; күлкілі; көңілсіз; әсерлендім
+a say what kind it is | фильм; фильмі; фильмді; фильмін; кітап; кітабы; кітапты; кітабын; роман; романы; романды; романын; комедия; комедияны; детектив; детективті; сериал; сериалды; фантастика; шығарма; шығармасы; шығарманы; шығармасын; ертегі; ертегіні; әңгіме; әңгімесі; өлең; өлеңі; өлеңдері; өлеңдерін
+a say who made it, wrote it or is in it | режиссёр; режиссёрі; автор; авторы; жазушы; ақын; жазған; жазды; жазыпты; түсірген; түсірді; түсіріпті; ойнайды; ойнады; ойнаған; актёр; актриса; кейіпкер; кейіпкері; рөлде
+a tell the story | алдымен; сосын; содан кейін; соңында; бір күні; кейін; ақыры; сюжеті; туралы; келіпті; кетіпті; тауыпты; болыпты; іздепті; көріпті; айтыпты
+a say what you think of it | ұнады; ұнамады; ұнайды; ойымша; меніңше; ойлаймын; әсерлі; қызықты; қызық; күлкілі; көңілсіз; мағыналы; жақсы; керемет; қорқынышты; жағымды; рақат; әсерлендім; таңдандырды
 m Кеше бір фильм көрдім. Режиссёрі — жас қыз. Басты кейіпкер — ауыл мұғалімі. Ол қалаға келіп, ескі досын іздейді, соңында оны театрда табады. Менің ойымша, фильм өте әсерлі.
 f Ол қалаға келіпті ғой, мен көрдім. | Ол қалаға келді, мен көрдім. | What you saw yourself takes -ды; -ыпты is for what you heard or found out.
 f Фильм маған қызықты көрдім. | Фильм маған қызықты болды. | The film was interesting to me: болды.

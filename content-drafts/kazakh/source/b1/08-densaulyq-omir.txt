@@ -14,7 +14,7 @@ w әбден | completely | completely, thoroughly
 w жүйке | nerves | nerve, nerves
 s Жұмыста күйзеліс көп. | There’s a lot of stress at work.
 s Күйзеліс ұйқыға әсер етеді. | Stress affects sleep.
-s Атамның қан қысымы жоғары. | My grandfather’s blood pressure is high.
+s Атамның қан қысымы жоғары. | My grandfather’s blood pressure is high. | l=of my grandfather/blood/its pressure/high
 s Қысымыңызды күн сайын тексеріңіз. | Check your blood pressure every day. (polite)
 s Неге алаңдап отырсың? | What are you anxious about?
 s Алаңдама, бәрі шешіледі. | Don’t be anxious, everything will be solved.
@@ -23,19 +23,20 @@ s Бала әнді естіп, тыныштанды. | The child heard the song
 s Терең тыныс алыңыз. | Take a deep breath. (polite)
 s Тауда тыныс алу оңай. | Breathing is easy in the mountains.
 s Ұйқысыздықтан адам тез шаршайды. | Sleeplessness makes you tired quickly.
-s Ұйқысыздықтың себебі — телефон. | The cause of the sleeplessness is the phone.
+s Ұйқысыздықтың себебі{себеп} — телефон. | The cause of the sleeplessness is the phone. | l=of sleeplessness/its cause/telephone
 s Бес сағат ұйқы жеткіліксіз. | Five hours of sleep isn’t enough.
 s Мұндай жауап жеткіліксіз. | An answer like this isn’t enough.
-s Далаға шығып, сергіп келейік. | Let’s go out and freshen up.
-s Жаңбырдан кейін бәріміз сергіп қалдық. | After the rain we all felt fresh again.
+s Далаға шығып, сергіп келейік. | Let’s go out and freshen up. | l=outside/going out/freshening up/let us come
+s Жаңбырдан кейін бәріміз сергіп қалдық.{қалу} | After the rain we all felt fresh again. | l=from rain/after/all of us/freshening up/we stayed
 s Себепсіз ренжіме. | Don’t be upset without reason.
-s Ол себепсіз келмей қалды. | He failed to come without any reason.
+s Ол себепсіз келмей қалды. | He didn’t come, for no reason.
 s Мен әбден шаршадым. | I’m completely worn out.
 s Нан әбден пісті. | The bread is thoroughly baked.
 s Жүйкеңді сақта! | Take care of your nerves!
 s Музыка жүйкеге пайдалы. | Music is good for the nerves.
-s Ұйықтамайынша, күшің қайтпайды. | Until you sleep, your strength won’t come back.
-s Тамақ ішпей жұмысқа кеттім. | I left for work without eating.
+s Ұйықтамайынша, сергімейсің. | Until you sleep, you won’t feel fresh.
+s Сұрамайынша, білмейсің. | Unless you ask, you won’t know.
+s Тамақ ішпей жұмысқа кеттім. | I left for work without eating. | l=food/not eating/to work/I left
 == tamaq-adeti | Тамақтану әдеті | food | -
 w сусын | drink | a drink; something against thirst
 w балғын | fresh | fresh, of vegetables and fruit
@@ -50,7 +51,7 @@ w тұтыну | to consume | to consume, to use
 s Ең жақсы сусын — таза су. | The best drink is clean water.
 s Ыстықта салқын сусын керек. | In the heat you need a cool drink.
 s Базарда балғын көкөніс сатылады. | Fresh vegetables are sold at the market.
-s Нан балғын ба? | Is the bread fresh?
+s Алма балғын ба? | Are the apples fresh?
 s Майлы тамақ маған ауыр. | Fatty food is heavy for me.
 s Қазы өте майлы болады. | Qazy is very fatty.
 s Дастарқанда түрлі тағам болсын. | Let there be various dishes on the table.
@@ -61,7 +62,7 @@ s Жұмыртқа — қоректі тағам. | Eggs are nourishing food.
 s Сапарға қоректі азық алдық. | We took nourishing food for the journey.
 s Азық-түлікті сенбіде аламыз. | We buy the groceries on Saturdays.
 s Азық-түлік дүкені түнде де ашық. | The grocery shop is open at night too.
-s Жаңғақты қалай ашамыз? | How shall we open the nut?
+s Балаларға жаңғақ пайдалы. | Nuts are good for children.
 s Жаңғаққа аллергиясы бар балалар аз емес. | Quite a few children are allergic to nuts.
 s Балаларға балмұздақ алып берейік. | Let’s buy the children ice cream.
 s Балмұздақ еріп кетті! | The ice cream has melted!
@@ -77,9 +78,9 @@ w қимыл | movement | movement
 w жеңілу | to lose | to lose, to be beaten: жеңу is to win
 w жаттықтырушы | coach | coach, trainer
 w шыдамды | patient, tough | patient, with staying power, from шыдау
-w ұту | to win | to win a game or a prize
-s Қыста да далада шынығамыз. | We train outdoors even in winter.
-s Шынықсаң, сирек ауырасың. | If you train, you’re rarely ill.
+w ұту | to win (a game) | to win a game, points or a prize; жеңу is to beat someone
+s Қыста да далада шынығамыз. | We train outdoors even in winter. | l=at winter/also/outside/we train
+s Шынықсаң, сирек ауырасың. | If you train, you’re rarely ill. | l=if you train/rarely/you are ill
 s Жүзу барлық бұлшықетке пайдалы. | Swimming is good for all the muscles.
 s Жүгірген соң, бұлшықетім ауырды. | My muscles hurt after running.
 s Атам жетпісте, бірақ өте ширақ. | My grandfather is seventy but very agile.
@@ -118,7 +119,7 @@ s Маманға жолдама алдым. | I got a referral to a specialist.
 s Жолдамасыз қабылдамайды. | They don’t see you without a referral.
 s Науқасқа жақсы күтім керек. | A patient needs good care.
 s Күтіміңізге рақмет! | Thank you for your care! (polite)
-s Аурухана тәулік бойы ашық. | The hospital is open round the clock.
+s Аурухана тәулік бойы ашық. | The hospital is open round the clock. | l=hospital/day and night/throughout/open
 s Бір тәулік ұйықтамадым. | I didn’t sleep for twenty-four hours.
 s Жылына{жыл} бір рет тексерілемін. | I have a check-up once a year.
 s Толық тексерілген жөн. | It’s best to have a full check-up.
@@ -140,10 +141,10 @@ w қиналу | to find it hard | to have a hard time, from қиын
 w мейлі | all right, never mind | all right then, never mind
 w қарапайым | simple | simple, modest
 w мүмкіндігінше | as far as possible | as far as possible, from мүмкіндік
-s Апам маған ақыл айтты. | My apa gave me some good advice.
-s Үлкендердің ақылын тыңда. | Listen to the advice of your elders.
+s Апам маған ақыл айтты. | My apa gave me some good advice. | l=my apa/to me/good advice/said
+s Үлкендердің ақылын тыңда. | Listen to the advice of your elders. | l=of elders/their advice/listen
 s Салауатты өмір ерте тұрудан басталады. | A healthy life begins with getting up early. | l=healthy/life/early/from getting up/begins
-s Салауатты тамақ қымбат болуы міндетті емес. | Healthy food doesn’t have to be expensive.
+s Салауатты өмір қымбат емес. | A healthy life isn’t expensive.
 s Әдет бір айда қалыптасады. | A habit takes shape in a month.
 s Мінез бала кезде қалыптасады. | Character is formed in childhood.
 s Жалқаулықты жеңу керек. | One has to overcome laziness.
@@ -161,6 +162,7 @@ s Ол өте қарапайым адам. | He’s a very modest person.
 s Мүмкіндігінше жаяу жүріңіз. | Walk as much as possible. (polite)
 s Мүмкіндігінше ерте жатқан дұрыс. | It’s best to go to bed as early as possible.
 s Сәл демалсайшы! | Why don’t you rest a little!
+s Дәрігерге барсаңызшы. | Why don’t you see a doctor? (polite)
 story salauatty-apta | Салауатты апта
 l Том | Достар, бүгіннен бастап салауатты өмір сүремін! Мына ережелерді қараңдар. | Friends, from today I’m going to live healthily! Look at these rules.
 l Әсел | «Сағат бесте тұру, он шақырым жүгіру, қант жемеу, телефонсыз өмір…» Бәрін бірден бе? | “Get up at five, run ten kilometres, eat no sugar, live without a phone…” All at once?
@@ -174,14 +176,14 @@ l Том | Апа, бұл маған ұнайды! Бауырсақпен бе? 
 l Апа | Бір бауырсақпен, Том. Мөлшермен! | With one bauyrsaq, Tom. In moderation!
 g сүру | to live (a life)
 q When does Tom want to get up? | at five; at seven; at ten
-q Why is he still in bed on Monday? | His muscles hurt.; He forgot the rules.; He’s on holiday.
+q Why is he still in bed at ten o’clock? | His muscles hurt.; He forgot the rules.; He’s on holiday.
 q What does Asel advise? | to start with one rule; to run further; to give up
 q What is Apa’s rule? | open the window, breathe deeply, drink tea; eat no sugar; sleep until ten
 task densaulyq-kenes | A friend sleeps badly and is always tired. Show that you understand, give two pieces of advice, say what not to do, and wish him or her well.
-a show that you understand | түсінемін; қиын; алаңдама; уайымдама; шаршап; шаршаған; күйзеліс
-a give advice | керек; жөн; дұрыс; демалсайшы; жатсайшы; көрсейші; жүрсейші; ішсейші; сөйлессейші; кеңесім; пайдалы
-a say what not to do | болмайды; қарама; ішпе; жеме; отырма; жұмыс істеме; пайдаланба; керек емес; тастау
-a wish your friend well | болсын; тілеймін; жақсарады; сау бол; жақсы болады
+a show that you understand | түсінемін; түсініп; түсіндім; қиын; алаңдама; уайымдама; шаршап; шаршаған; шаршапсың; шаршадың; шаршағаныңды; қиналып; күйзеліс; ұйқысыздық
+a give advice | керек; жөн; дұрыс; демалсайшы; жатсайшы; көрсейші; жүрсейші; ішсейші; сөйлессейші; барсайшы; шықсайшы; ұйықтасайшы; жүгірсейші; сергісейші; тексерілсейші; кеңесім; пайдалы; демал; жат; ұйықта; жүр; серуенде; шынық
+a say what not to do | болмайды; қарама; ішпе; жеме; отырма; жатпа; алма; ойнама; қолданба; ұйықтама; шаршама; жұмыс істеме; пайдаланба; керек емес; тастау; қарамаған; ішпеген; жемеген; отырмаған
+a wish your friend well | болсын; тілеймін; жақсарады; жақсар; сау бол; аман бол; жақсы болады; жақсы ұйықта; тыныш ұйықта
 m Сені түсінемін, ұйқысыздық — қиын нәрсе. Кешке далада серуендеген жөн, ерте жатсайшы. Жатар алдында телефонға қарама. Бәрі жақсы болады!
 f Демалсаңшы! | Демалсайшы! | To a friend: -сайшы, -сейші; to сіз: -саңызшы, -сеңізші.
 f Тамақ ішбей кетті. | Тамақ ішпей кетті. | After a hard sound -пай, -пей.

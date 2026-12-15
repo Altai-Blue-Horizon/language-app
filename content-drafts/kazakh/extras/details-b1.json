@@ -70,9 +70,9 @@
   },
   {
    "unit": "koshpendiler",
-   "wrong": "Апама шапан тіктім.",
-   "right": "Апама шапан тіктірдім.",
-   "reason": "Тіктім: I sewed it for her; тіктірдім: I had her sew it."
+   "wrong": "Шапанды апама тіктім.",
+   "right": "Шапанды апама тіктірдім.",
+   "reason": "If she sewed it because you asked: тіктірдім, I had her sew it. Тіктім says you sewed it yourself."
   },
   {
    "unit": "tabigat",

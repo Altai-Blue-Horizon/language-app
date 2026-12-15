@@ -224,7 +224,7 @@ def concepts_of(words, used):
         if l == "емес" or "neg" in g: add("negation")
         if l in ("бар", "жоқ") and not (l == "жоқ" and (w.endswith(",") or i == 0)): add("bar-zhoq")
         if l == "жатыр" or (l in ("жату",) and "aor" in g): add("present-continuous")
-        if l == "алу" and i and "prc_impf" in set(words[i - 1][2]) | {x for _, gg in readings(words[i - 1][0]) for x in gg}: add("ability")
+        if l == "алу" and i and words[i - 1][1] and "prc_impf" in set(words[i - 1][2]) | {x for _, gg in readings(words[i - 1][0]) for x in gg}: add("ability")
         if "prc_vol" in g: add("want")
         if "cop" in g and "aor" in g and g & {"p1", "p2"} and l != "емес": add("copula")
         if "aor" in g and "cop" not in g: add("present-future")
@@ -241,13 +241,13 @@ def concepts_of(words, used):
     if LEVEL != "a1":
         x = []
         for i, (w, l, g) in enumerate(words):
-            g = set(g); nxt = words[i + 1][1] if i + 1 < len(words) else None; G = {y for _, gg in readings(w) for y in gg} if l and "v" in g or "vaux" in g else g
+            g = set(g); nxt = words[i + 1][1] if i + 1 < len(words) else None; G = {y for ll, gg in readings(w) for y in gg if ll == l or not any(x == l for x, _ in readings(w))} if l and "v" in g or "vaux" in g else g
             if "ger_past" in G and "loc" in G: x.append("kk-a2.when")
             elif "ger_past" in G and "abl" in G: x.append("kk-a2.after-doing")
             elif l and "past" in G: x.append("kk-a2.has-done")
             if "gna_until" in G: x.append("kk-a2.until-doing")
             if G & {"gpr_impf", "pih"}: x.append("kk-a2.habit")
-            if "comp" in G or l == "ең": x.append("kk-a2.compare")
+            if "comp" in G and not (l or "").endswith(("еу", "ау")) or l == "ең": x.append("kk-a2.compare")
             if "gna_cond" in G: x.append("kk-a2.if")
             if "fut_plan" in G: x.append("kk-a2.intend")
             if l == "осы" or l is None and w[:1].isupper(): continue
@@ -266,11 +266,11 @@ def concepts_of(words, used):
             if "ger_past" in G and "ins" in G and low[i].endswith(("німен", "нымен")): x.append("kk-b1.although")
             if l == "екен" and "gna_cond" in prev_g: x.append("kk-b1.if-only")
             if re.search(r"[мбп](айынша|ейінше)$", low[i]) or "neg" in G and re.search(r"[мбп][ае]й$", low[i]) and nxt not in ("алу", "жату", "тұру", "жүру", "отыру"): x.append("kk-b1.without-doing")
-            if l and {"ger", "loc"} <= G and low[i].endswith(("уда", "уде")): x.append("kk-b1.in-progress")
+            if l and allgloss.get(l, "").startswith("to ") and {"ger", "loc"} <= G and low[i].endswith(("уда", "уде")): x.append("kk-b1.in-progress")
             if G & {"ger_past", "ger_impf"} and "acc" in G and any(y.startswith("px") for y in G): x.append("kk-b1.inside-question")
             if "advice" in G: x.append("kk-a2.should")
-            if "coop" in G and l not in ("жасау", "жетіспеу") or l in ("сендесу", "сіздесу"): x.append("kk-b1.each-other")
-            if G & {"gpr_past", "gpr_impf"} and i and nxt and i + 1 < len(words) and "n" in {y for _, gg in readings(words[i + 1][0]) for y in gg} and not re.search(r"[.,!?]$", w): x.append("kk-b1.which-i")
+            if "coop" in G and l not in ("жасау", "жетіспеу") and not re.search(r"[мбп][ае]с$", low[i]) or l in ("сендесу", "сіздесу", "жазысу", "түсінісу", "пікірлесу", "сұхбаттасу", "достасу", "жарысу", "айырылысу"): x.append("kk-b1.each-other")
+            if G & {"gpr_past", "gpr_impf"} and i and nxt and nxt not in ("жөн", "дұрыс", "кез", "кейін", "соң") and not low[i].endswith(("да", "де", "та", "те")) and i + 1 < len(words) and "n" in {y for _, gg in readings(words[i + 1][0]) for y in gg} and not re.search(r"[.,!?]$", w): x.append("kk-b1.which-i")
             if l == "сонша": x.append("kk-b1.as-much")
             if l == "ойлау" and prev_l == "деу": x.append("kk-b1.i-think")
             if l in ("біреу", "әлдекім", "ешкім", "ештеңе", "нәрсе"): x.append("kk-b1.someone")
@@ -288,14 +288,14 @@ def concepts_of(words, used):
         x = [y for y in dict.fromkeys(x) if y in PATTERNS]; c[:0] = x
     if not c and not used: add("copula" if not any(set(g) & {"aor", "ifi", "imp"} for _, _, g in words) else P("verb-last"))
     first = ("accusative", "dative", "present-continuous", "want", "ability", "past", P("must"), P("place-words"))
-    return sorted(c, key=lambda x: x not in first)[:4]
+    return sorted(c, key=lambda x: (not x.startswith(f"kk-{LEVEL}.") if LEVEL != "a1" else False, x not in first))[:4]
 P = lambda n: f"kk-a1.{n}"  # a pattern keeps the id of the level that taught it (copied into later packs)
 HELPERS = ("беру", "көру", "қою", "кету", "алу", "қалу", "жіберу", "болу", "келу")
 PATTERNS = json.load(open(f"{HERE}/levels.json", encoding="utf8")).get(LEVEL, {}).get("patterns", {})
 
 # ---------- the literal line
-PP = dict(write="written", make="made", give="given", see="seen", take="taken", know="known", do="done", speak="spoken", eat="eaten", drink="drunk", sing="sung", forget="forgotten", forgive="forgiven", show="shown", choose="chosen", grow="grown", draw="drawn", steal="stolen", drive="driven", **{"break": "broken"})
-PAST = dict(stick="stuck", spread="spread", sum="summed", shut="shut", strike="struck", blow="blew", bear="bore", drive="drove", hug="hugged", stop="stopped", chop="chopped", plan="planned", beg="begged", sew="sewed", forgive="forgave", steal="stole", freeze="froze", shine="shone", light="lit", learn="learned", grow="grew", keep="kept", become="became", hold="held", cut="cut", choose="chose", lose="lost", win="won", bring="brought", catch="caught", cost="cost", fall="fell", **{"break": "broke"}, hurt="hurt", hide="hid", build="built", show="showed", fight="fought", lead="led", let="let", sweep="swept", understand="understood", draw="drew", fly="flew", wake="woke", hang="hung", shake="shook", spend="spent", throw="threw", mean="meant", go="went", come="came", eat="ate", drink="drank", see="saw", buy="bought", read="read", write="wrote", speak="spoke", sleep="slept", give="gave", take="took", sit="sat", stand="stood", do="did", make="made", say="said", know="knew", get="got", swim="swam", sing="sang", leave="left", meet="met", find="found", hear="heard", run="ran", wear="wore", forget="forgot", be="was", teach="taught", feel="felt", send="sent", think="thought", pay="paid", sell="sold", tell="told", ride="rode", begin="began", put="put", live="lived", play="played", study="studied", lie="lay")
+PP = dict(spread="spread", weave="woven", set="set", write="written", make="made", give="given", see="seen", take="taken", know="known", do="done", speak="spoken", eat="eaten", drink="drunk", sing="sung", forget="forgotten", forgive="forgiven", show="shown", choose="chosen", grow="grown", draw="drawn", steal="stolen", drive="driven", **{"break": "broken"})
+PAST = dict(set="set", clap="clapped", weave="wove", shear="sheared", stick="stuck", spread="spread", sum="summed", shut="shut", strike="struck", blow="blew", bear="bore", drive="drove", hug="hugged", stop="stopped", chop="chopped", plan="planned", beg="begged", sew="sewed", forgive="forgave", steal="stole", freeze="froze", shine="shone", light="lit", learn="learned", grow="grew", keep="kept", become="became", hold="held", cut="cut", choose="chose", lose="lost", win="won", bring="brought", catch="caught", cost="cost", fall="fell", **{"break": "broke"}, hurt="hurt", hide="hid", build="built", show="showed", fight="fought", lead="led", let="let", sweep="swept", understand="understood", draw="drew", fly="flew", wake="woke", hang="hung", shake="shook", spend="spent", throw="threw", mean="meant", go="went", come="came", eat="ate", drink="drank", see="saw", buy="bought", read="read", write="wrote", speak="spoke", sleep="slept", give="gave", take="took", sit="sat", stand="stood", do="did", make="made", say="said", know="knew", get="got", swim="swam", sing="sang", leave="left", meet="met", find="found", hear="heard", run="ran", wear="wore", forget="forgot", be="was", teach="taught", feel="felt", send="sent", think="thought", pay="paid", sell="sold", tell="told", ride="rode", begin="began", put="put", live="lived", play="played", study="studied", lie="lay")
 S3 = lambda v: "has" if v == "have" else "is" if v == "be" else v + "es" if re.search(r"(s|sh|ch|x|o)$", v) else v[:-1] + "ies" if re.search(r"[^aeiou]y$", v) else v + "s"
 ING = dict(sum="summing", spread="spreading", swap="swapping", forget="forgetting", cut="cutting", chop="chopping", stop="stopping", plan="planning", hug="hugging", beg="begging", tie="tying", die="dying", win="winning", begin="beginning", sit="sitting", run="running", swim="swimming", put="putting", get="getting", lie="lying", be="being")
 def ing(v): return ING.get(v) or (v[:-1] + "ing" if v.endswith("e") and not v.endswith("ee") else v + "ing")
@@ -306,6 +306,8 @@ ENGLISH = {k: v for k, v in (x.split(":") for x in "көсе:Kose,алдар:Ald
 LIT = {"олар": "they", "ол": "he/she", "мен": "I", "сен": "you", "сіз": "you", "біз": "we"}
 OBJ = {"олар": "them", "ол": "him/her", "мен": "me", "біз": "us"}
 OWN = {"олар": "their", "ол": "his/her", "мен": "my", "сен": "your", "сіз": "your", "біз": "our"}
+subj_ = lambda g: g & {"p1", "p2"}
+GER_DAT = False  # whether -уға stands before the word: болады is then it is possible
 PREV_LOC = False  # whether a place (-да) stands before the word
 def literal(word, lemma, g, first=False, after="", plural=False):
     g0, g = g, set(g)
@@ -329,7 +331,10 @@ def literal(word, lemma, g, first=False, after="", plural=False):
         if lemma == "жер" and g & {"loc", "dat", "abl"}: return next(p for c, p in (("loc", "at "), ("dat", "to "), ("abl", "from ")) if c in g) + next((o for t, o in (("px1sg", "my "), ("px2sg", "your "), ("px3sp", "its ")) if t in g), "") + "place"
         if bare(word) == "неге": return "why"
         if lemma == "бәрі": return next((p for c, p in (("dat", "to "), ("gen", "of "), ("abl", "from ")) if c in g), "") + ("all of us" if bare(word).startswith("бәріміз") else "all")
-        if lemma == "біреу" and "px3sp" in g: return "one of them"
+        if lemma == "біреу": return next((p for c, p in (("dat", "to "), ("gen", "of "), ("abl", "from ")) if c in g), "") + ("somebody" if LEVEL == "b1" else "one of them")
+        if bare(word) == "бойы": return "throughout"
+        if lemma == "болу" and GER_DAT and "aor" in g and not subj_(g): return "isn’t possible" if "neg" in g else "is possible"
+        if lemma == "болу" and GER_DAT and bare(word) == "бола": return "is it possible"
     if not lemma:
         name = next((n for n in ENGLISH if bare(word).startswith(n)), None)
         if name:
@@ -591,7 +596,7 @@ for u in units:
                         n_ = len(re.findall(r"[\w-]+", allchunks[words[k][2][0][6:]]["text"])); lit.append([literal(*words[k + n_ - 1])]); k += n_
                     else:
                         nl = words[k + 1][1] if k + 1 < len(words) else None; pg = words[k - 1][2] if k else []
-                        PREV_LOC = any("loc" in gg for _, _, gg in words[:k])
+                        GER_DAT = k > 0 and {"ger", "dat"} <= set(words[k - 1][2]); PREV_LOC = any("loc" in gg for _, _, gg in words[:k])
                         lit.append([literal(*words[k], first=k == 0, after="past" if k and set(words[k - 1][2]) & {"past", "gpr_past", "ger_past"} else "can" if nl == "алу" else "impf" if set(pg) & {"gna_impf", "prc_impf"} else "", plural=any(ll == "олар" and {"nom"} <= set(gg) or {"pl", "nom", "n"} <= set(gg) and not set(gg) & {"cop"} for _, ll, gg in words[:k]))]); k += 1
             items.append(dict(id=sid, topic=L["theme"], concepts=concepts_of(words, used), **({"chunks": used} if used else {}), text=" ".join(w[0] for w in ws) + punct, means=s["en"], words=ws, punct=punct, literal=lit, english=None, moved=[], wrong=wrong, gap=dict(index=gi, options=options)))
         if LEVEL != "a1":
