@@ -260,5 +260,6 @@ I ragazzi di quell'età sono già autonomi. | ragazzi=kids
 Mi distraggo sempre con il telefono. | distraggo=I get distracted
 L'ascensore si blocca almeno una volta al mese. | si=itself
 Gli adulti hanno meno tempo dei ragazzi. | dei=than the ; ragazzi=teenagers
-Innanzitutto, quanti anni hanno questi ragazzi? | ragazzi=kidsIl guasto ha portato molti disagi | portato=brought
-Tolga la giacca, signora | Tolga=take off
+Innanzitutto, quanti anni hanno questi ragazzi? | ragazzi=kids
+Il guasto ha portato molti disagi | portato=brought
+Tolga la giacca, signora | tolga=take off
