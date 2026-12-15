@@ -13,7 +13,7 @@ concept: da-tempo | Ho la febbre da ieri: the present with da, for something tha
 + appuntamento (l'm) = appointment ; also a date or a meeting with a friend ^ a calendar with one day circled
 Non mi sento bene oggi. = I don't feel well today. ~ mi sento>si sento | mi sento>mi sentiamo ; sento/sentire/andare/partire
 Come ti senti, Yuki? = How do you feel, Yuki? ~ ti senti>si senti | ti senti>te senti ; senti/venire/parlare/mangiare
-Ho la febbre da due giorni. = I've had a temperature for two days. ~ da due>per due ; febbre
+Ho la febbre da due giorni. = I've had a temperature for two days. ~ Ho il febbre da due giorni. | Ho la febbre da due giorno. ; febbre
 Sono a letto da ieri. = I've been in bed since yesterday. ~ da ieri>di ieri ; ieri/mentre/già/mai
 Buongiorno, dottore! Posso entrare? = Good morning, doctor! May I come in? ~ Posso entrare>Posso entro ; entrare
 La dottoressa Conti è molto gentile. = Doctor Conti is very kind. ~ La dottoressa>Il dottoressa ; dottoressa
@@ -25,7 +25,7 @@ Ho mal di gola e non posso cantare. = I have a sore throat and I can't sing. ~ m
 Mi fa male la gola. = My throat hurts. ~ Mi fa>Io fa ; gola
 Da ieri mi fa male la schiena. = My back has hurt since yesterday. ; schiena
 Dormo sulla schiena. = I sleep on my back. ; schiena
-Ha mal di stomaco da ieri sera? = Have you had a stomach ache since last night? ~ da ieri>di ieri ; stomaco/cortile/ponte/zaino
+Ha{|you have} mal di stomaco da ieri sera? = Have you had a stomach ache since last night? ~ da ieri>di ieri ; stomaco/cortile/ponte/zaino
 Mi fa male lo stomaco dopo cena. = My stomach hurts after dinner. ~ lo stomaco>il stomaco ; stomaco
 Sento{|I feel} un dolore alla gamba. = I feel a pain in my leg. ; dolore
 Il dolore è molto forte? = Is the pain very strong? ; dolore
@@ -48,18 +48,18 @@ Lo sciroppo è dolce{|sweet}. = The syrup is sweet. ~ Lo sciroppo>Il sciroppo ; 
 Scusi, dov'è la farmacia? = Excuse me, where's the pharmacy? ; farmacia
 Scriva qui il Suo{|your} nome, per favore. = Write your name here, please. ; nome
 Apra la porta, per favore. = Open the door, please. ; porta
-Ecco la ricetta del dottore. = Here's the doctor's prescription. ~ la ricetta>il ricetta ; ricetta
+Ecco la ricetta del dottore. = Here's the doctor's prescription. ~ la ricetta>il ricetta ; ricetta/lago/nome/sciroppo
 Ho dimenticato la ricetta a casa. = I left the prescription at home. ; ricetta
 Il farmacista mi ha dato una crema. = The pharmacist gave me a cream. ; crema
-Chieda alla farmacista. = Ask the pharmacist. ~ alla farmacista>la farmacista ; farmacista/nebbia/valigia/finestra
+Chieda alla farmacista. = Ask the pharmacist. ~ Chieda con la farmacista. | Chieda a la farmacista. ; farmacista/medico/commesso/cameriere
 Prenda una pastiglia dopo cena. = Take one tablet after dinner. ; pastiglia
 Queste pastiglie sono per la gola. = These tablets are for your throat. ; pastiglie
 Metta un cerotto sulla mano. = Put a plaster on your hand. ; cerotto
 Vorrei una scatola di cerotti. = I'd like a box of plasters. ; cerotti/cerotto/cugino/scuola
 Metta la crema due volte al giorno. = Put the cream on twice a day. ~ due volte>due volta ; crema
-Lei{|you} è{|are} allergico al latte? = Are you allergic to milk? ~ al latte>di latte ; allergico
+Lei{|you} è{|are} allergico al{|to the} latte? = Are you allergic to milk? ~ al latte>di latte ; allergico
 Mia sorella è allergica ai gatti. = My sister is allergic to cats. ; allergica
-Prenda lo sciroppo prima{|before} dei{|the} pasti. = Take the syrup before meals. ; pasti
+Prenda lo sciroppo prima{|before} dei{|the} pasti{|meals}. = Take the syrup before meals. ; pasti
 La colazione è il mio pasto preferito. = Breakfast is my favourite meal. ; pasto
 Dopo un pasto leggero mi sento bene. = After a light meal I feel good. ~ un pasto>una pasto | mi sento>si sento ; pasto
 Prenda le pastiglie tre volte al giorno. = Take the tablets three times a day. ; pastiglie
@@ -77,7 +77,7 @@ Dottore: Vediamo. Dica "trentatré{-|thirty-three}". = Let's see. Say "thirty-th
 Emma: Trentatré{-|thirty-three}! = Thirty-three!
 Dottore: Bene. È solo un raffreddore. È allergica a qualche medicina? = Good. It's just a cold. Are you allergic to any medicine?
 Emma: No, dottore. = No, doctor.
-Dottore: Allora prenda questo sciroppo due volte al giorno, dopo i pasti. = Then take this syrup twice a day, after meals.
+Dottore: Allora prenda questo sciroppo due volte al giorno, dopo i pasti{pasto}. = Then take this syrup twice a day, after meals.
 Emma: E il gelato? Posso mangiare il gelato? = And ice cream? Can I eat ice cream?
 Dottore: Certo! Per la gola è perfetto. Ma non quattro volte al giorno! = Of course! It's perfect for your throat. But not four times a day!
 ? How long has Emma been ill? | since yesterday | *for three days | for a week
@@ -95,7 +95,7 @@ lesson: cosa-mi-consiglia | Cosa mi consiglia? | body
 + braccio (il) = arm ; plural le braccia, feminine! ^ an arm with a bent elbow
 + ginocchio (il) = knee ; say jee-NOK-kyo; plural le ginocchia ^ a knee with a plaster on it
 +p buona-guarigione | buona guarigione! | get well soon! | What you say to someone who is ill. Say gwa-ree-JOH-neh.
-Cosa mi consiglia per la tosse? = What do you recommend for a cough? ; tosse
+Cosa mi consiglia{|you advise} per la tosse? = What do you recommend for a cough? ; tosse
 Ti consiglio questo libro. = I recommend this book to you. ; consiglio
 Mi ha dato un buon consiglio. = He gave me some good advice. ~ un buon consiglio>una buona consiglio ; consiglio
 Grazie per i consigli, dottoressa. = Thank you for the advice, doctor. ~ i consigli>gli consigli ; consigli
@@ -103,8 +103,8 @@ Eviti il latte per due giorni. = Avoid milk for two days. ~ il latte>la latte ; 
 Evito sempre il caffè la sera. = I always avoid coffee in the evening. ; Evito
 Oggi mi sento meglio. = I feel better today. ~ meglio>più bene | mi sento>si sento ; meglio/domani/mentre/qui
 È meglio restare a letto. = It's better to stay in bed. ~ restare>resto ; restare
-Ieri stavo bene, oggi sto peggio. = Yesterday I was fine, today I'm worse. ; peggio/mentre/bello/ieri
-Il raffreddore è peggio della tosse! = A cold is worse than a cough! ~ della tosse>che tosse ; tosse
+Ieri stavo{|I was} bene, oggi sto{|I am} peggio. = Yesterday I was fine, today I'm worse. ; peggio/mentre/bello/ieri
+Il raffreddore è peggio della{|than the} tosse! = A cold is worse than a cough! ~ della tosse>che tosse ; tosse
 Con questa medicina guarisce subito. = With this medicine you'll get better right away. ; medicina
 Sono guarito in una settimana. = I got better in a week. ; guarito
 Non posso muovere la gamba. = I can't move my leg. ; muovere
@@ -127,31 +127,31 @@ lesson: una-vita-sana | Una vita sana | body
 + rilassarsi [rilasso/rilassi/rilassa/rilassato/rilassata] = to relax ; mi rilasso = I relax
 + aria (l'f) = air ; aria fresca = fresh air
 + respirare [respiro/respiri/respira/respirato] = to breathe ; respiri! = breathe! (polite)
-La salute è molto importante. = Health is very important. ; salute
+La salute è molto importante. = Health is very important. ; salute/voto/saluti/consiglio
 Camminare fa bene alla salute. = Walking is good for your health. ~ alla salute>la salute ; salute
 Mia nonna fa una vita sana. = My grandmother leads a healthy life. ~ sana>sano | fa>faccio ; sana
 Un pranzo sano: verdura e pesce. = A healthy lunch: vegetables and fish. ; sano
 Cammino ogni giorno fino al lago. = I walk to the lake every day. ~ giorno>giorni ; giorno
 Ieri ho camminato per tre ore. = Yesterday I walked for three hours. ~ tre ore>tre ora ; camminato
-Quale attività preferisci? = Which activity do you prefer? ~ Quale attività>Quala attività ; attività/numero/zaino/quaderno
+Quale attività preferisci? = Which activity do you prefer? ~ Quale attività>Quala attività ; attività/libri/giorni/ragazzi
 A scuola facciamo molte attività. = We do lots of activities at school. ~ molte>molti ; attività/libri/giorni/ragazzi
-Dormo almeno otto ore. = I sleep at least eight hours. ; almeno/mentre/verso/soprattutto
+Dormo almeno otto ore. = I sleep at least eight hours. ; almeno/quando/verso/mentre
 Beva almeno un litro di acqua. = Drink at least a litre of water. ; litro
 I bambini hanno molta energia! = Children have a lot of energy! ; energia
-Dopo pranzo non ho energia. = After lunch I have no energy. ~ non ho>no ho ; energia/panino/scontrino/zaino
+Dopo pranzo non ho energia. = After lunch I have no energy. ~ non ho>no ho ; energia/stanco/presto/lontano
 Il sabato facciamo ginnastica in palestra. = On Saturdays we work out at the gym. ~ in palestra>in la palestra ; palestra/penna/pagina/taglia
 Faccio ginnastica con la musica. = I do exercises with music. ; musica
 La sera mi rilasso con un libro. = In the evening I relax with a book. ~ mi rilasso>si rilasso ; rilasso/partire/lavoriamo/restare
 Si rilassi, signora! = Relax, madam! ~ rilassi>rilassare ; rilassi
 In montagna l'aria è fresca. = In the mountains the air is cool. ; fresca
 Respiri piano{|slowly}, per favore. = Breathe slowly, please. ~ piano>piana ; Respiri
-Apriamo la finestra: qui non c'è aria. = Let's open the window: there's no air in here. ~ la finestra>il finestra ; aria/letto/forno/zaino
+Apriamo la finestra: qui non c'è aria. = Let's open the window: there's no air in here. ~ la finestra>il finestra ; aria/persone/finestre/bicchieri
 Luca respira male perché{|because} ha il raffreddore. = Luca has trouble breathing because he has a cold. ; respira
 
 task: dal-dottore-per-te | You're at the doctor's in Bologna. Greet the doctor, say how you feel, say what hurts and since when, and ask if you can do something you like.
 - greet the doctor: buongiorno | buonasera
-- say how you feel: non mi sento bene | mi sento male | sto male | non sto bene | ho la febbre | ho il raffreddore
-- say what hurts or what you have: mi fa male | mi fanno male | mal di | ho la tosse | ho la febbre | ho il raffreddore
-- say since when: da ieri | da due giorni | da tre giorni | da quattro giorni | da una settimana | da stamattina | da lunedì | da molti giorni
-- ask if you can do something: posso
+- say how you feel: non mi sento | mi sento | sto male | non sto | stanco | stanca | ho la febbre | ho il raffreddore
+- say what hurts or what you have: male | mal | dolore | tosse | febbre | raffreddore
+- say since when: da ieri | ore | giorni | settimana | settimane | mesi | stamattina | stanotte | ieri sera | lunedì | sabato | domenica
+- ask if you can do something: posso | va bene se
 model: Buongiorno, dottore. Non mi sento bene. Mi fa male la gola e ho la tosse da tre giorni. Posso andare in piscina?

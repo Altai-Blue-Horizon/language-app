@@ -85,7 +85,7 @@ for (const [l, fs, g] of [["mio", "mio mia miei mie", "my"], ["tuo", "tuo tua tu
 const earlierSentences = new Set(earlierPacks.flatMap((p) => p.items.map((i) => i.text.toLocaleLowerCase())));
 const NAMES = new Set(meta.names);
 
-for (const [f, gloss, person] of [["c'era", "there was", 2], ["c'erano", "there were", 5], ["com'era", "how was", 2], ["com'erano", "how were", 5], ["dov'era", "where was", 2], ["dov'erano", "where were", 5], ["cos'era", "what was", 2], ["cos'è", "what is", 2], ["dov'è", "where is", 2], ["quant'è", "how much is", 2]]) addReading({ form: f, lemma: "essere", tense: f.endsWith("è") ? "present" : "imperfect", person: null, gloss, plain: gloss });
+for (const [f, gloss, person] of [["c'era", "there was", 2], ["c'erano", "there were", 5], ["com'era", "how was", 2], ["com'erano", "how were", 5], ["dov'era", "where was", 2], ["dov'erano", "where were", 5], ["cos'era", "what was", 2], ["cos'è", "what is", 2], ["dov'è", "where is", 2], ["com'è", "how is", 2], ["quant'è", "how much is", 2]]) addReading({ form: f, lemma: "essere", tense: f.endsWith("è") ? "present" : "imperfect", person: null, gloss, plain: gloss });
 
 for (const f of ["troppa", "troppi", "troppe"]) addReading({ form: f, lemma: "troppo", tense: "other", gloss: "too many", plain: "too many" });
 addReading({ form: "fra", lemma: "tra", tense: "other", gloss: "in", plain: "in" });
@@ -134,7 +134,7 @@ function parse(source, at, en = "") {
       if (id === "pronto" && !/\?/.test(tokens[i].text)) continue;
       if (c.question && n > 1 && !/\?/.test(tokens[i + n - 1].text) && !(n > 2 && /\?\s*$/.test(text))) continue;
       if (tokens.slice(i, i + n - 1).some((t) => /[.,!?:;]$/.test(t.text) && !/,$/.test(t.text))) continue;
-      for (let k = 0; k < n; k++) Object.assign(tokens[i + k], { chunk: id, head: k === 0, lemma: null, said: id === "fino-a" && b[i + 1] !== "a" ? "as far as the" : c.verb && b[i] !== c.tokens[0] ? c.verb.get(b[i]).gloss : undefined });
+      for (let k = 0; k < n; k++) Object.assign(tokens[i + k], { chunk: id, head: k === 0, lemma: null, said: id === "fino-a" && b[i + 1] !== "a" ? "as far as the" : c.verb && b[i] !== c.tokens[0] ? (b[i] === "sono" && !/i$/.test(b[i - 1] ?? "") ? c.verb.get(b[i]).gloss.replace(/^they (are )?/, (_, x) => `I ${x ? "am " : ""}`) : c.verb.get(b[i]).gloss) : undefined });
       chunks.push(id);
       break;
     }
@@ -431,6 +431,27 @@ for (const file of files) {
       if (!item.wrong.length) problem(at, "no wrong version: write one");
       else if (item.wrong.length < 2) note(at, "only one wrong version");
       if (other) item.otherGender = { text: other[4].includes(">") ? wrongOf(other[4].trim(), p.text, at) : other[4].trim(), gender: other[2], who: other[3] === "s" ? "speaker" : "listener" };
+      // "Sono arrivata" said by a man is "Sono arrivato": the other gender's sentence, where only the speaker or the listener decides it
+      if (!item.otherGender) {
+        const changed = p.tokens.map((t, i) => {
+          const form = bare(t.text);
+          if (!/[oa]$/.test(form) || !["participle", "adjective", "superlative"].includes(t.tense) || ["noun"].includes(p.tokens[i + 1]?.tense) || ["tutto", "molto", "primo", "secondo"].includes(t.lemma)) return null;
+          for (let k = i - 1; k >= Math.max(0, i - 4); k--) {
+            const back = p.tokens[k];
+            if (back.tense === "noun" || back.name || /[.!?:,;]$/.test(back.text) || ["un", "una", "uno", "il", "la"].includes(bare(back.text))) return null;
+            if (/^(sono|ero|sarò)$/.test(bare(back.text)) && back.lemma === "essere") return "speaker";
+            if (/^(sei|eri|sarai)$/.test(bare(back.text)) && back.lemma === "essere") return "listener";
+          }
+          return null;
+        });
+        const at0 = changed.findIndex(Boolean);
+        if (at0 >= 0 && !p.chunks.includes("da-piccolo")) {
+          const female = /a$/.test(bare(p.tokens[at0].text));
+          const other = p.tokens.map((t, i) => (changed[i] ? t.text.replace(female ? /a(?=[.,!?…:;]*$)/u : /o(?=[.,!?…:;]*$)/u, female ? "o" : "a") : t.text)).join(" ");
+          const name = p.tokens.find((t) => t.name);
+          if (changed[at0] === "speaker" || !name) { item.otherGender = { text: other, gender: female ? "m" : "f", who: changed[at0] }; item.wrong = item.wrong.filter((w) => w.toLocaleLowerCase() !== other.toLocaleLowerCase()); if (!item.wrong.length) problem(at, "its only wrong version is the other gender's sentence"); }
+        }
+      }
       if (gap) {
         const opts = gap.split("/").map((s) => s.trim());
         const nth = /^(.+)#(\d)$/.exec(opts[0]);

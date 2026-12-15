@@ -17,7 +17,7 @@ Propongo una cena da{|at} me{|my place}. = I suggest dinner at my place. ; cena
 Marco ha proposto un concerto. = Marco suggested a concert. ~ proposto>proponuto ; proposto
 Sabato ho già un impegno. = I'm already busy on Saturday. ; impegno
 Purtroppo ho molti impegni questa settimana. = Unfortunately I have a lot on this week. ; impegni
-Possiamo rimandare a domenica? = Can we put it off until Sunday? ~ rimandare>rimandiamo ; rimandare
+Possiamo rimandare a{|until} domenica? = Can we put it off until Sunday? ~ rimandare>rimandiamo ; rimandare
 Hanno rimandato la partita. = They've postponed the match. ; rimandato
 Magari vengo più tardi. = Maybe I'll come later. ; Magari/Mentre/Durante/Alcuni
 Una settimana al mare? Magari{|I wish}! = A week by the sea? I wish! ; settimana
@@ -71,7 +71,7 @@ Ahmed: Potresti farmi un favore? Parto per tre giorni. = Could you do me a favou
 Emma: Certo. Devo dare l'acqua alle piante? = Of course. Do I have to water your plants?
 Ahmed: Sì, ma non solo le piante. C'è anche Briciola{-}. = Yes, but not only the plants. There's Briciola too.
 Emma: Briciola{-}? Chi è Briciola{-}? = Briciola? Who's Briciola?
-Ahmed: Il mio coniglio! Dovresti dargli{dare|give him} una carota ogni sera. = My rabbit! You should give him a carrot every evening.
+Ahmed: Il mio coniglio! Potresti dargli{dare|give him} una carota ogni sera? = My rabbit! Could you give him a carrot every evening?
 Emma: Va bene. E poi? = All right. And then?
 Ahmed: Vorrebbe anche ascoltare un po' di musica. = He'd like to listen to a bit of music too.
 Emma: Musica? Davvero? = Music? Really?
@@ -104,7 +104,7 @@ Non mangiare tutte le patatine! = Don't eat all the crisps! ~ Non>No | le patati
 Ci sono trenta invitati{|guests}. = There are thirty guests. ~ invitati>invitato ; invitati/invitato/invito/invita
 Gli invitati arrivano alle sette. = The guests arrive at seven. ~ Gli invitati>I invitati ; invitati
 Ci divertiamo sempre con Marco. = We always have fun with Marco. ~ Ci divertiamo>Si divertiamo ; divertiamo
-Vi siete divertiti alla festa? = Did you have fun at the party? ~ Vi siete>Vi avete ; divertiti
+Vi siete divertiti alla{|at the} festa? = Did you have fun at the party? ~ Vi siete>Vi avete ; divertiti
 Ti presento mia sorella. = This is my sister. ; presento
 Mi ha presentato i suoi amici. = She introduced me to her friends. ~ i suoi>suoi ; presentato
 Sorridi, faccio una foto! = Smile, I'm taking a photo! ; foto/cappello/regalo/zaino
@@ -112,7 +112,7 @@ Perché sorridi? = Why are you smiling? ~ Perché>Per che ; Perché/Chi/Quanti/M
 Mia nipote{|niece} sorride sempre. = My niece is always smiling. ; sorride
 Vado a salutare la nonna. = I'm going to say hello to Grandma. ~ a salutare>a saluto ; salutare
 Sara ha salutato tutti gli invitati. = Sara said goodbye to all the guests. ; salutato
-In estate mangiamo sempre all'aperto. = In summer we always eat outdoors. ; mangiamo
+In estate mangiamo sempre all'aperto. = In summer we always eat outdoors. ~ In estate mangiamo sempre al aperto. | In estate mangiamo sempre all'aperta. ; mangiamo
 La festa all'aperto è in giardino. = The outdoor party is in the garden. ; festa
 
 lesson: ci-conto | Grazie dell'invito! | talk
@@ -133,7 +133,7 @@ Abbiamo annullato la gita. = We've called off the trip. ; annullato
 Mi dispiace, devo annullare la cena. = I'm sorry, I have to cancel dinner. ~ annullare>annullo ; annullare
 Buone vacanze! Grazie, altrettanto! = Have a good holiday! Thanks, the same to you! ~ Buone>Buoni ; altrettanto/durante/mentre/quale
 Buona giornata! Altrettanto, signora! = Have a nice day! The same to you, madam! ~ Buona>Buono ; altrettanto/durante/mentre/quale
-Ognuno porta{|brings} qualcosa da mangiare. = Everyone brings something to eat. ~ porta>portano ; Ognuno/Tutti/Alcuni/Molti
+Ognuno porta{|brings} qualcosa da{|to} mangiare{|eat}. = Everyone brings something to eat. ~ porta>portano ; Ognuno/Tutti/Alcuni/Molti
 Ognuno ha il suo posto{|place}. = Each person has their own place. ~ il suo>suo ; posto
 Vorrei ringraziarti di persona. = I'd like to thank you in person. ; ringraziarti/ringrazio/ringrazi/ringraziato
 Non conosco il capo di persona. = I don't know the boss personally. ; capo
@@ -142,12 +142,12 @@ Mi mandi un messaggio vocale? = Will you send me a voice message? ; mandi
 Sto scherzando, vengo anch'io{io|me too}! = I'm joking, I'm coming too! ~ scherzando>scherzare | vengo>venire ; scherzando/scherza/scherzi/scherzo
 Mio zio scherza sempre. = My uncle is always joking. ; scherza
 Cari saluti da Verona, Emma. = Best wishes from Verona, Emma. ~ Cari saluti>Cari saluto ; da/fra/su/in
-Scrivo "cari saluti" alla{|at the} fine della lettera. = I write "best wishes" at the end of the letter. ; lettera
+Scrivo "cari saluti" [alla fine|at the end]alla-fine della lettera. = I write "best wishes" at the end of the letter. ; lettera
 
-task: un-invito-per-te | Yuki invites you to an outdoor party on Saturday, but you already have something to do. Thank her, say you can't come and why, ask her politely for a favour, and suggest another time.
+task: un-invito-per-te | Yuki invites you to an outdoor party on Saturday, but you already have something to do. Send her a short message: thank her, say you can't come and why, ask her politely for a favour, and suggest another time.
 - thank her: grazie | ti ringrazio
-- say you can't come: non posso | non potrò | purtroppo | mi dispiace
-- give a reason: ho un impegno | devo | lavoro | ho già | sarò | vado
-- ask a favour politely: potresti | potrei | mi fai | vorrei
-- suggest another time: un'altra volta | domenica | la settimana prossima | un altro giorno | rimandare | ti va | possiamo | magari
+- say you can't come: non posso | non potrò | non vengo | non riesco | purtroppo | mi dispiace
+- give a reason: impegno | devo | lavoro | lavorare | ho già | esame | compleanno | parto | vado | perché | viene
+- ask a favour politely: potresti | potrei | mi fai | vorrei | puoi | mi puoi
+- suggest another time: un'altra volta | domenica | la settimana prossima | un altro giorno | rimandare | ti va | possiamo | magari | ci vediamo
 model: Ciao, Yuki! Grazie dell'invito. Purtroppo sabato ho un impegno: devo lavorare. Potresti mandarmi una foto della festa? Ti va un caffè domenica? Cari saluti!

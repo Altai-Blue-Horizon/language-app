@@ -22,7 +22,7 @@ Ho perso un bottone del cappotto. = I've lost a button off my coat. ; bottone
 Le maniche sono troppo lunghe. = The sleeves are too long. ; maniche
 Vorrei una camicia con le maniche corte. = I'd like a short-sleeved shirt. ; maniche
 Cerco una sciarpa di lana. = I'm looking for a woollen scarf. ~ di lana>da lana ; lana/sabbia/acqua/neve
-La lana è calda e leggera. = Wool is warm and light. ; lana
+La lana è calda{|warm} e leggera. = Wool is warm and light. ; lana
 Preferisco le magliette di cotone. = I prefer cotton T-shirts. ; cotone/miele/ghiaccio/sole
 I calzini che porto sono di cotone. = The socks I'm wearing are cotton. ~ che porto>chi porto ; calzini
 Posso avere un rimborso? = Can I have a refund? ~ avere>ho ; rimborso
@@ -43,14 +43,14 @@ concept: ne | Quante mele vuole? Ne prendo tre: ne = of them. In English it's of
 + bastare [basta/bastano] = to be enough ; works like servire: mi basta un'ora
 + qualcosa = something ; qualcosa da mangiare = something to eat; say kwal-KOH-za
 + alcuni [alcuni/alcune] = some, a few ; alcuni giorni, alcune volte
-Quante mele vuole? Ne vorrei quattro. = How many apples would you like? I'd like four. ~ Ne vorrei>Vorrei ne ; mele
+Quante mele vuole{|you want}? Ne vorrei quattro. = How many apples would you like? I'd like four. ~ Ne vorrei>Vorrei ne ; mele
 Ho due fratelli. E tu, quanti ne hai? = I have two brothers. And you, how many do you have? ~ quanti ne hai>quanti hai ne ; fratelli
-Le arance sono buone: ne compro un chilo. = The oranges are good: I'll buy a kilo. ~ ne compro>le compro ; ne/li/lo/la
+Le arance sono buone: ne compro un chilo. = The oranges are good: I'll buy a kilo. ~ Le arance sono buone: compro ne un chilo. | Le arance è buone: ne compro un chilo. ; ne/li/lo/la
 Vorrei un pacchetto di biscotti. = I'd like a packet of biscuits. ; pacchetto
 Nel pacchetto ci sono dieci biscotti. = There are ten biscuits in the packet. ; pacchetto
 Un barattolo di marmellata, per favore. = A jar of jam, please. ; barattolo
 Il barattolo è vuoto, chi ha mangiato il miele? = The jar is empty, who's eaten the honey? ; barattolo
-Vuole un sacchetto? = Would you like a bag? ; sacchetto
+Vuole{|you want} un sacchetto? = Would you like a bag? ; sacchetto
 Metto il pane nel sacchetto. = I'm putting the bread in the bag. ; sacchetto
 Oggi le scarpe sono in offerta. = Shoes are on offer today. ; offerta/penna/scuola/finestra
 Questa offerta finisce domani. = This offer ends tomorrow. ; offerta
@@ -97,17 +97,17 @@ Il mio ordine non è arrivato. = My order hasn't arrived. ~ non è arrivato>non 
 Vorrei cambiare l'ordine. = I'd like to change the order. ~ cambiare>cambio ; cambiare
 La consegna è domani mattina. = The delivery is tomorrow morning. ; consegna
 Ho pagato cinque euro per la consegna. = I paid five euros for the delivery. ; consegna
-La spedizione costa troppo! = The shipping costs too much! ; spedizione
-La spedizione in Irlanda è più cara. = Shipping to Ireland is more expensive. ~ in Irlanda>a Irlanda ; spedizione
+La spedizione costa troppo{|too much}! = The shipping costs too much! ; spedizione
+La spedizione in{|to} Irlanda è più cara. = Shipping to Ireland is more expensive. ~ in Irlanda>a Irlanda ; spedizione
 La consegna è gratuita? = Is delivery free? ; gratuita
-L'ingresso al museo è gratuito. = Entry to the museum is free. ; gratuito
-Metti le scarpe nel carrello. = Put the shoes in the cart. ; carrello
+L'ingresso al{|to the} museo è gratuito. = Entry to the museum is free. ; gratuito
+Metti le scarpe nel carrello. = Put the shoes in the trolley. ; carrello
 Il carrello è pieno! = The trolley is full! ; carrello
 Clicca sul pulsante rosso. = Click on the red button. ; pulsante
 Ho cliccato, ma non è successo niente. = I clicked, but nothing happened. ~ è successo>ha successo ; cliccato
 Ho dimenticato la password. = I've forgotten the password. ; password/numero/codice/indirizzo
 Scrivi qui la tua nuova password. = Write your new password here. ; password/messaggio/nome/cognome
-Per ordinare devi registrarti sul sito. = To order you have to register on the site. ~ devi registrarti>devi registri ; sito
+Per ordinare devi{|you must} registrarti sul sito. = To order you have to register on the site. ~ devi registrarti>devi registri ; sito
 Si{|herself} è registrata ieri. = She signed up yesterday. ~ Si è>Si ha ; registrata
 Il pacco arriva fra una settimana. = The parcel arrives in a week's time. ~ arriva>arrivano ; pacco
 Fra una settimana sono in vacanza. = In a week's time I'm on holiday. ~ Fra una settimana>Dentro una settimana ; vacanza/finestra/lettera/mela
@@ -138,17 +138,17 @@ Il problema è risolto, grazie! = The problem is solved, thank you! ; problema
 Al posto del rimborso vorrei un'altra{altro|another} borsa. = Instead of a refund I'd like another bag. ; rimborso
 Prendo il tè al posto del caffè. = I'll have tea instead of coffee. ; caffè
 Emma è soddisfatta del nuovo telefono. = Emma is pleased with her new phone. ~ soddisfatta>soddisfatto | è>ha ; soddisfatta
-È soddisfatto, signore{|sir}? = Are you satisfied, sir? ; soddisfatto
+È{|you are} soddisfatto, signore{|sir}? = Are you satisfied, sir? ; soddisfatto
 Vorrei parlare con il direttore. = I'd like to speak to the manager. ~ parlare>parlo ; direttore
 La direttrice non c'è oggi. = The manager isn't in today. ; direttrice
-Ho telefonato al negozio. = I phoned the shop. ~ Ho telefonato>Sono telefonato ; telefonato
+Ho telefonato al{|to the} negozio. = I phoned the shop. ~ Ho telefonato>Sono telefonato ; telefonato
 Posso telefonare a mia madre? = Can I phone my mother? ~ telefonare>telefono ; telefonare
-Le{gli|to her} telefono domani, va bene? = I'll phone her tomorrow, all right? ~ Le telefono>La telefono ; telefono
+Le{gli|to her} telefono{|I phone} domani, va bene? = I'll phone her tomorrow, all right? ~ Le telefono>La telefono ; telefono
 
 task: in-negozio-con-un-problema | You bought a jacket yesterday and there's a problem with it. Greet the shop assistant, say what you bought and when, explain the problem, and say what you want.
-- greet politely: buongiorno | buonasera | mi può aiutare | scusi
-- say what you bought: ho comprato
-- say when: ieri | lunedì | martedì | sabato | scorsa | scorso | fa | stamattina
-- explain the problem: c'è un problema | manca un bottone | macchia | difetto | è troppo | è stretta | è rotta | è rotto | manica
-- say what you want: rimborso | cambiare | cambiarla | un'altra giacca | un'altra
+- greet politely: buongiorno | buonasera | salve | mi può aiutare | scusi
+- say what you bought: ho comprato | l'ho comprata | ho preso | l'ho presa
+- say when: ieri | lunedì | martedì | sabato | domenica | scorsa | scorso | fa | stamattina | settimana
+- explain the problem: problema | manca | macchia | difetto | troppo | stretta | rotta | rotto | manica | sporca | piccola | grande
+- say what you want: rimborso | cambiare | cambiarla | un'altra | vorrei | possibile
 model: Buongiorno, mi può aiutare? Ieri ho comprato questa giacca, ma c'è un problema: manca un bottone e una manica è più lunga. Ecco lo scontrino. È possibile avere un rimborso?

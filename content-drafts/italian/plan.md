@@ -6,9 +6,9 @@ The plan itself is `courses/it.json`: A1 exactly as in the app, then A2, then B1
 | --- | --- | --- | --- | --- |
 | A1 | 20 | 100 | 1,012 | in the app |
 | A2 | 14 | 56 | 564 | written in full (`packs/it-a2.json`) |
-| B1 | 14 | 56 | about 600 | planned: units, lessons, grammar and word lists (`source/it-b1/plan.txt`); no sentences yet |
+| B1 | 14 | 56 | 561 | planned: units, lessons, grammar and word lists (`source/it-b1/plan.txt`); no sentences yet |
 
-By the end of A2 a learner has met about 1,575 items, by the end of B1 about 2,175 (why these numbers: `research.md`, Words).
+By the end of A2 a learner has met 1,576 items, by the end of B1 about 2,135. Items aren't the same as words; `research.md` (Words) says what that means.
 
 ## How a unit is built
 
@@ -18,7 +18,7 @@ A2 and B1 have four, because A1 already holds about half of what courses usually
 Each unit needs the one before it. The map could fork, but then a story could use fewer words the learner knows, and Rafael hasn't chosen the forks yet
 (`docs/status.md`). To add a fork later, only `needs` changes.
 
-**The thread:** Emma, from Dublin, comes back to Italy. In A2 she visits Nonna Rosa, loses a bag, falls ill, moves in with Yuki in Torino, finds work at a museum in Trieste. In B1
+**The thread:** Emma, from Dublin, comes back to Italy. In A2 she visits Nonna Rosa, loses a bag, falls ill, moves in with Yuki in Torino, finds work at a museum in Trieste and moves there for it. In B1
 she tells her story, helps others, deals with bigger problems and ends between two cultures in Bellinzona. Lugano and Bellinzona get their first units.
 
 ## A2
@@ -76,16 +76,43 @@ hotel (8), street and town hall (9), interview (10). Unit 12 sets the two ways o
 | 8 | La candidatura (`la-candidatura`) | Milano | Write an application, present yourself at an interview and talk about working conditions | relative cui: in cui, con cui, di cui; formal Lei and Le, conditional of courtesy |
 | 9 | Studiare, perché? (`studiare-perche`) | Torino | Explain plans and choices about studying, with reasons and consequences | chi = the person who; siccome, dato che, quindi, perciò |
 | 10 | Hai sentito? (`hai-sentito`) | Roma | Report news and what other people said, and say how sure it is | reported speech in the present and past; passive with essere and da, to understand |
-| 11 | Un futuro più verde (`un-futuro-piu-verde`) | Trento | Discuss everyday choices for the environment, compare solutions and give reasons | se + present or future; si potrebbe, bisognerebbe |
+| 11 | Un futuro più verde (`un-futuro-piu-verde`) | Trento | Discuss everyday choices for the environment, compare solutions and give reasons | se + future; si potrebbe, bisognerebbe |
 | 12 | Un imprevisto (`un-imprevisto`) | Cagliari | Handle an unexpected problem when travelling and tell it as a story | describing an object in detail; sarebbe meglio, piuttosto che |
 | 13 | Arte e storie (`arte-e-storie`) | Firenze | Talk about a book, a painting or a film in some detail and say what it made you feel | describing a picture: in primo piano, sullo sfondo; il cui, la cui (to read); di cui si parla |
 | 14 | Tra due culture (`tra-due-culture`) | Bellinzona | Compare customs, help people understand each other and say goodbye | da noi si usa, di solito si; explaining and rephrasing: cioè, in altre parole |
 
-Every lesson of B1 has its title, its grammar point and its list of 10 or 11 new items in `source/it-b1/plan.txt`. The *congiuntivo* comes in unit 3 and stays with the common verbs;
+Every lesson of B1 has its title, its grammar point and its list of 10 new items (one lesson has 11) in `source/it-b1/plan.txt`. The *congiuntivo* comes in unit 3 and stays with the common verbs;
 the second conditional appears only as fixed phrases (*se fossi in te*); the passive is there to be understood, not produced.
+
+**Where the B1 can-dos get their place**
+
+| B1 can-do | Unit |
+| --- | --- |
+| Tell a connected story, past experiences, feelings | 1, 12 |
+| Keep up a conversation, react to feelings, sort out a misunderstanding | 2, 3 (also sympathy for bad news: *condoglianze*) |
+| Hopes, plans, opinions with reasons | 3, 9, 11 |
+| Describe symptoms, give and follow advice | 4 |
+| Neighbours, favours, rules, agreeing on something | 5 |
+| Explain how something is made or done | 6 |
+| Technical trouble, complaint, phone message to pass on (task) | 7 |
+| Formal letter, application, interview | 8 |
+| Text on familiar matters, its argument; notes from a short talk | 9, 10 |
+| News, radio and television; interview someone with prepared questions (task) | 10 |
+| Compare solutions; a short prepared presentation with questions after it (task) | 11 |
+| Less usual situations when travelling | 12 |
+| Book, film, picture: content and effect | 13 |
+| Rephrase, pass on, give each side the word; personal letter (task) | 14 |
+
+Official matters at a bank or an office in a less usual situation have no unit of their own yet: unit 7 is the place to add them when it is written.
 
 **Tu and Lei in B1:** formal letters and calls in units 7 and 8, *Lei* in unit 4 at the specialist's, and in unit 14 the choice itself is the topic (*dare del tu, dare del Lei*).
 
 ## Changing the plan
 
+The B1 units name lessons that aren't written: they stay out of `library/courses/it.json` until `packs/it-b1.json` exists, because the app refuses a stop without content.
+
 Move a unit: change `place`. Reorder: change `needs`. Before B1 is written, edit `source/it-b1/plan.txt` and run `tools/plan-b1.mjs`.
+
+## What A2 leaves for later
+
+Not covered by a task of its own: a short practised presentation, a diary entry, passing on the point of a text to someone else. They fit best as optional units.

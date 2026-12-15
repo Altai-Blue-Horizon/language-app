@@ -37,6 +37,7 @@ under "Limits".
 | Tell (p. 62–64) | oneself, where one lives | a story as a simple list of points; past activities, plans, likes with a reason | a connected story with feelings; hopes and plans; reasons for an opinion |
 | Write (p. 66–68, 82–84) | a postcard, a form | short notes, thank-you and apology messages; sentences linked with and, but, because | connected texts, personal letters, a simple formal request, complaint or application |
 | Help others understand (p. 92, 112–118) | pass on a simple notice | pass on the main point of a short text or exchange | pass on the main points; ask each side for its view; invite others to speak |
+| Present and write freely (p. 64–68) | introduce someone from prepared words | a short practised presentation; diary entries, simple biographies | a prepared presentation and simple questions after it; stories and descriptions with feelings |
 | Politeness (p. 137) | the simplest polite forms | everyday greetings, invitations, apologies | common functions in a neutral register; main politeness rules |
 | Connecting (p. 141) | and, then | the most common connectors, a simple story | a linear sequence of points; a contrasting point |
 
@@ -53,35 +54,40 @@ The volume splits A2 and B1 into a lower and a stronger half; the digests did no
 | *imperfetto*; *imperfetto* and *passato prossimo* together | A2 in all four (Firenze systematises the contrast at B1) | A2 |
 | direct and indirect object pronouns, stressed pronouns | A2 in all four | A2 |
 | agreement of the participle with *lo, la, li, le* | A2 in Firenze | A2, as whole examples |
-| imperative *tu* and *Lei*, with pronouns | A2 in Genova and Firenze; B1 in CILS | A2 |
+| imperative *tu* and *Lei*, with pronouns | informal *tu* A1 in Genova, with pronouns A2; A2 in Firenze; B1 in CILS | A2 |
 | *futuro semplice* | A2 in Genova and Firenze; absent from Enti and from CILS up to B1 | A2 |
-| polite conditional (*vorrei, potrei, dovresti*) | A2 in Genova (modal verbs); fixed forms in Enti | A2 for modals; full conditional B1 |
-| comparatives, *-issimo* | A2 in Genova and Firenze; B1 in CILS | A2; relative and irregular ones complete at B1 |
+| polite conditional (*vorrei, potrei, dovresti*) | A2 in Genova (modal verbs); present conditional B1 in CILS; only fixed forms (*vorrei*) in Enti A2 and B1 | A2 for modals; full conditional B1 |
+| comparatives, *-issimo* | A2 in Genova and Firenze; B1 in CILS; absent from Enti A2 | A2; relative and irregular ones complete at B1 |
 | *ci* (place), *ne* (quantity), partitive | A2 in Genova or Firenze | A2 |
 | *che* (relative), *che* clauses with the indicative, *se* with the indicative | A2 in CILS and Enti (*che* as subject and object) | A2 |
 | impersonal *si* | A2 in Firenze; to understand at A2 in CILS | A2 |
-| *stare* + gerund | A1 in Genova; B1 in Enti | A2 |
+| *stare* + gerund | A1 in Genova; B1 in Enti; not in Firenze's list | A2 |
 | *ci vuole, bisogna* | A2 in Genova (*ci vuole*) | A2 |
-| *trapassato prossimo* | B1 in Firenze; B2 in CILS | B1 |
+| *trapassato prossimo* | B1 in Firenze; B2 in Genova and CILS; not listed by Enti at B1 | B1, our choice: a connected story needs it |
 | *congiuntivo presente* after opinion and wish | B1 in Genova and Firenze; B2 in CILS; absent from Enti B1 | B1, the commonest verbs and openers |
-| *congiuntivo imperfetto*, second conditional | B1 in Genova only; B2 in CILS | only as fixed phrases (*se fossi in te*) |
+| *congiuntivo imperfetto* | B1 in Genova; B2 in CILS | only in fixed phrases (*se fossi in te*) |
+| second conditional (*se potessi, verrei*) | B2 in Genova, which has only *se* + indicative at B1 | left out |
+| *condizionale passato* | B1 in Genova; B2 in CILS | left out, so reported speech stays without a future in the past |
+| gerund for "while, by" | not at A2 or B1 in the lists read | B1, common verbs only |
 | combined pronouns (*me lo, glielo*) | B1 in Genova and Firenze | B1 |
 | relative *cui, chi* | B1 in Genova and Firenze | B1 |
-| reported speech | B1 in Genova and Enti | B1, simple cases |
+| reported speech | B1 in Genova and Enti (*ha detto che* with the indicative) | B1, simple cases |
 | *cominciare a, finire di, stare per, riuscire a* | B1 in Genova and Firenze | B1 |
 | diminutives and the like | B1 in Genova and Firenze | B1, as words |
 | passive | to recognise only, at B2 in CILS | B1 to understand only (*è stato costruito*) |
-| *futuro anteriore, passato remoto* | B1 in Firenze (first); B2 in CILS (both) | left out |
+| *futuro anteriore, passato remoto* | *futuro anteriore* B1 in Firenze and Genova, B2 in CILS; *passato remoto* B2 in CILS | left out |
 
 **What this means.** The certifying bodies ask for less grammar than university courses do. The plan follows the courses for teaching order and
-the certifying bodies for what must be firm: everything Enti and CILS require at a level is inside it; the extra structures are met late in the level.
+the certifying bodies for what must be firm. What Enti and CILS name at A2 sits here: *imperfetto* (units 1, 2), object pronouns (A1, unit 5), stressed pronouns (A1, unit 13), *si* (9), *che* and *se* (7, 11), *prima di* (14), quantifiers (2, 7, 14), causes and times (1, 2, 11), simple hypotheses (11).
 
 ## Words
 
 - NVdB: about 2,000 fundamental words cover about 86% of running text; about 3,000 high-use words add about 6%; about 2,500 high-availability
   words are known to everyone though rarely written. So: fundamental words first, high-availability words for concrete topics (body, kitchen, tools).
-- CILS B1 expects understanding within this basic vocabulary and own use of its fundamental and high-availability parts.
-- How many words go with a level (test of the 5,000 commonest words; understanding only):
+- CILS B1 expects learners to understand texts made of this basic vocabulary plus up to 5% of common words, and to use its fundamental and
+  high-availability parts themselves.
+- How many words go with a level (test of the 5,000 commonest dictionary forms; understanding only; the Greek figures
+  are averages of small groups):
 
 | Level | English | French | Greek |
 | --- | --- | --- | --- |
@@ -91,8 +97,11 @@ the certifying bodies for what must be firm: everything Enti and CILS require at
 
 - No source gives such a figure for Italian. RLD reports about 2,078 words for the *Profilo* at B2, so the official Italian lists are much shorter
   than the test figures. French, the closest relative, is the fairest comparison.
-- **Our targets** (a judgement, not a sourced figure): A1 has 1,012 items; about 1,550 by the end of A2 and about 2,150 to 2,200 by the end of B1. That is near the French
-  figure at A2, somewhat under it at B1, and above the *Profilo* at B1. Items are not quite words: they include phrases, and irregular forms count again.
+- **Our numbers.** A1 has 1,012 items and A2 adds 564, 1,576 in all; B1 as planned adds about 560, about 2,135 in all. Items aren't words: irregular forms count
+  again, and phrases and patterns count too. Counted as different words, A1 and A2 together teach about 1,270, plus about 210 phrases. That is
+  under the French figure for A2 (1,650) and far under the English one.
+- **What follows from that:** the can-dos of A2 are covered, the size of vocabulary is at the lean end. Optional units with extra words (the plan allows them as dead ends)
+  are the natural place for more. This is a decision for Rafael, see `progress.md`.
 
 ## Word choice
 

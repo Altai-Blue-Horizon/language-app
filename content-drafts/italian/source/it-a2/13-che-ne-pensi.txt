@@ -12,7 +12,7 @@ lesson: un-film-bellissimo | Un film bellissimo | free
 +p sottotitoli | con i sottotitoli | with subtitles | un film in italiano con i sottotitoli in inglese.
 + spettacolo (lo) = show, performance ; stress on the second part: spet-TA-ko-lo
 Il mio attore preferito è italiano. = My favourite actor is Italian. ~ Il mio>Mio ; attore
-Elena è un'attrice bravissima. = Elena is a very good actress. ~ un'attrice>un attrice | è>sono ; bravissima
+Elena è un'attrice bravissima{|very good}. = Elena is a very good actress. ~ un'attrice>un attrice | è>sono ; bravissima
 La regista è giovane e brava. = The director is young and good. ; regista/pomeriggio/zaino/tavolo
 Chi è il regista di questo film? = Who's the director of this film? ; film
 Il mio personaggio preferito è il cane! = My favourite character is the dog! ; personaggio
@@ -48,9 +48,9 @@ So che hai ragione. = I know you're right. ~ che hai>di hai ; So/Posso/Vuole/Pu�
 Luca dice che il film è noioso. = Luca says the film is boring. ; film
 Su questo punto{|point} sono d'accordo. = I agree on this point. ~ sono d'accordo>ho d'accordo ; punto
 Sono d'accordo con te. = I agree with you. ~ con te>con ti ; te/tu/io/ti
-Non siamo sempre d'accordo, ma siamo amici. = We don't always agree, but we're friends. ~ siamo amici>siamo amico ; siamo/essere/stati/sei
+Non siamo sempre d'accordo, ma siamo amici. = We don't always agree, but we're friends. ~ siamo amici>siamo amico ; siamo/abbiamo/stati/avere
 Verrà anche Sara? Penso di sì. = Is Sara coming too? I think so. ~ Penso di sì>Penso che sì ; Verrà/Venire/Venuto/Vengono
-Penso di sì, ma chiedo a Giulia. = I think so, but I'll ask Giulia. ; chiedo
+Penso di sì, ma chiedo{|I ask} a Giulia. = I think so, but I'll ask Giulia. ; chiedo
 Qual è la tua opinione? = What's your opinion? ~ Qual è>Quale sono ; opinione
 Ognuno ha la sua opinione. = Everyone has their own opinion. ~ la sua>sua ; opinione
 Non esagerare, sono{|they are} solo due piatti! = Don't exaggerate, it's only two plates! ~ Non>No | piatti>piatto ; piatti
@@ -58,7 +58,7 @@ Mio nonno esagera sempre. = My grandfather always exaggerates. ; esagera
 Discutiamo spesso di calcio. = We often discuss football. ~ di calcio>a calcio ; Discutiamo
 Abbiamo discusso tutta la sera. = We talked it over all evening. ~ discusso>discututo ; discusso
 Questa notizia è falsa! = This news is false! ; falsa
-È vero o falso? = Is it true or false? ~ vero>vera ; falso/chiaro/verde/lungo
+È vero o falso? = Is it true or false? ~ vero>vera ; falso/falsi/severe/falsa
 Ho un dubbio: è a destra o a sinistra? = I'm not sure: is it on the right or on the left? ; dubbio
 È il migliore{|best}, senza dubbio. = It's the best, without a doubt. ~ il migliore>il più migliore ; dubbio/chiaro/capisco/falsa
 Adesso è tutto chiaro. = Now everything is clear. ; chiaro
@@ -104,9 +104,9 @@ L'articolo parla di Roma. = The article is about Rome. ~ di Roma>del Roma ; parl
 I miei nonni guardano sempre il telegiornale. = My grandparents always watch the news. ; telegiornale
 Il telegiornale comincia alle otto. = The news starts at eight. ; telegiornale
 L'intervista con il regista è divertente. = The interview with the director is funny. ; divertente
-Hai letto la sua intervista? = Have you read her interview? ~ la sua>sua ; intervista
+Hai letto la sua{|her} intervista? = Have you read her interview? ~ la sua>sua ; intervista
 Ho visto un'intervista con un'attrice famosa. = I saw an interview with a famous actress. ; visto
-C'è troppa pubblicità! = There's too much advertising! ~ troppa>troppo ; pubblicità/sport/rumore/traffico
+C'è troppa{|too much} pubblicità! = There's too much advertising! ~ troppa>troppo ; pubblicità/sport/rumore/traffico
 Questa pubblicità mi fa ridere. = This advert makes me laugh. ; pubblicità/film/titolo/spettacolo
 Su quale canale c'è la partita? = Which channel is the match on? ; partita
 Cambia canale, per favore! = Change channel, please! ~ per favore>per favori ; canale/mattina/insieme/vecchio
@@ -130,7 +130,7 @@ lesson: sempre-online | Sempre online | things
 + applicazione (l'f) = app ; everyone says l'app; say ap-plee-ka-TSYOH-neh ^ a phone with small square icons
 Ho scaricato un nuovo gioco. = I've downloaded a new game. ; scaricato
 Scarica il modulo dal sito. = Download the form from the website. ~ dal sito>da il sito ; modulo
-Condivido le foto con la mia famiglia. = I share the photos with my family. ~ con la mia>con mia ; foto
+Condivido le foto{|photos} con la mia famiglia. = I share the photos with my family. ~ con la mia>con mia ; foto
 Emma ha condiviso un articolo. = Emma shared an article. ~ condiviso>condividuto ; condiviso
 Ho letto tutti i commenti. = I've read all the comments. ; commenti
 Grazie per il tuo commento. = Thank you for your comment. ; commento
@@ -145,14 +145,14 @@ Ho trovato la ricetta{|recipe} in rete. = I found the recipe online. ; ricetta
 Ascolto la musica con le cuffie. = I listen to music with headphones. ; cuffie
 Dove sono le mie cuffie? = Where are my headphones? ~ le mie>mie ; cuffie
 Devo caricare il telefono. = I have to charge my phone. ~ caricare>carico ; caricare
-Ho caricato{|uploaded} le foto della festa. = I've uploaded the party photos. ; caricato
+Ho caricato{|uploaded} le foto{|photos} della festa. = I've uploaded the party photos. ; caricato
 Questa applicazione è molto utile. = This app is very useful. ; applicazione
 Uso un'applicazione per imparare l'italiano. = I use an app to learn Italian. ~ un'applicazione>un applicazione ; imparare
 
 task: cosa-ne-pensi-del-film | A friend asks about a film or a series you've seen. Say its title or what it's about, say what you think of it and why, talk about an actor or character, and ask your friend's opinion.
-- say what it is: il film | la serie | una commedia | si chiama | il titolo | parla di | la storia
-- give your opinion: secondo me | mi è piaciuto | mi è piaciuta | penso | mi sembra | per me
-- say why: perché | la trama | il finale | emozionante | noioso | noiosa | divertente | troppo
-- talk about an actor or a character: attore | attrice | attori | personaggio | personaggi | recita
-- ask your friend's opinion: e tu | e secondo te | che ne pensi | che ne dici | cosa ne pensi | ti è piaciuto | ti è piaciuta | sei d'accordo | qual è la tua opinione
-model: Ieri ho visto una commedia italiana. Secondo me è bellissima, perché la trama è divertente e il finale è una sorpresa. L'attrice recita molto bene. E tu, che film hai visto? Qual è la tua opinione?
+- say what it is: film | serie | commedia | titolo | parla di | storia | si chiama
+- give your opinion: secondo me | mi è piaciuto | mi è piaciuta | penso | mi sembra | per me | bellissimo | bellissima
+- say why: perché | trama | finale | emozionante | noioso | noiosa | divertente | troppo
+- talk about an actor or a character: attore | attrice | l'attore | l'attrice | un'attrice | attori | gli attori | personaggio | personaggi | protagonista | recita | recitano
+- ask your friend's opinion: e tu | secondo te | che ne pensi | cosa ne pensi | che ne dici | ti è piaciuto | ti è piaciuta | sei d'accordo | ti piace | l'hai visto | l'hai vista | opinione
+model: Ieri ho visto una commedia italiana. Secondo me è bellissima, perché la trama è divertente e il finale è una sorpresa. L'attrice recita molto bene. E tu, l'hai vista? Qual è la tua opinione?

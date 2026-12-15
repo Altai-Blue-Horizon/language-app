@@ -60,7 +60,7 @@
     "mar-60",
     "mar-64",
     "cer-40",
-    "fuo-15"
+    "fuo-17"
    ],
    "choices": [
     [
@@ -236,12 +236,12 @@
    "lesson": "giocavo-in-cortile",
    "gap": [
     "pic-14",
-    "fuo-24"
+    "fuo-26"
    ],
    "whole": [
     "pic-13",
     "pic-14",
-    "fuo-24",
+    "fuo-26",
     "fuo-56",
     "fuo-57"
    ],
@@ -1474,7 +1474,7 @@
    "whole": [
     "suc-27",
     "pro-27",
-    "fuo-14"
+    "fuo-16"
    ],
    "choices": [
     [
@@ -1500,7 +1500,7 @@
    "whole": [
     "suc-28",
     "suc-29",
-    "fuo-35"
+    "fuo-37"
    ],
    "choices": [
     [
@@ -1625,9 +1625,7 @@
    ],
    "whole": [
     "suc-39",
-    "suc-40",
-    "cer-34",
-    "cer-68"
+    "suc-40"
    ],
    "choices": [
     [
@@ -1863,7 +1861,7 @@
    "whole": [
     "suc-57",
     "suc-58",
-    "fuo-64"
+    "fuo-65"
    ],
    "choices": [
     [
@@ -2116,7 +2114,7 @@
     "dot-2",
     "dot-39",
     "dot-47",
-    "fuo-18"
+    "fuo-20"
    ],
    "choices": [
     [
@@ -2496,7 +2494,7 @@
    "whole": [
     "dot-28",
     "dot-34",
-    "fuo-35"
+    "fuo-37"
    ],
    "choices": [
     [
@@ -2671,8 +2669,8 @@
    "whole": [
     "dot-47",
     "dot-48",
-    "fuo-18",
-    "fuo-81"
+    "fuo-20",
+    "fuo-82"
    ],
    "choices": [
     [
@@ -2873,7 +2871,7 @@
    "whole": [
     "dot-63",
     "dot-64",
-    "fuo-21"
+    "fuo-23"
    ],
    "choices": [
     [
@@ -3484,12 +3482,12 @@
    "gap": [
     "cuc-33",
     "cuc-34",
-    "fuo-68"
+    "fuo-69"
    ],
    "whole": [
     "cuc-33",
     "cuc-34",
-    "fuo-68"
+    "fuo-69"
    ],
    "choices": [
     [
@@ -3566,7 +3564,7 @@
     "cuc-39",
     "cuc-40",
     "pro-7",
-    "fuo-76"
+    "fuo-77"
    ],
    "choices": [
     [
@@ -3966,7 +3964,7 @@
     "cuc-70",
     "cuc-71",
     "cuc-72",
-    "fuo-32"
+    "fuo-34"
    ],
    "choices": [
     [
@@ -4018,7 +4016,7 @@
    "whole": [
     "cuc-74",
     "cuc-75",
-    "fuo-13"
+    "fuo-15"
    ],
    "choices": [
     [
@@ -6502,7 +6500,7 @@
     "pro-28",
     "pro-29",
     "pro-37",
-    "fuo-31"
+    "fuo-33"
    ],
    "choices": [
     [
@@ -8170,7 +8168,7 @@
     "gir-6",
     "gir-15",
     "gir-17",
-    "fuo-25"
+    "fuo-27"
    ],
    "choices": [
     [
@@ -8371,7 +8369,7 @@
     "gir-21",
     "gir-22",
     "cer-60",
-    "fuo-25"
+    "fuo-27"
    ],
    "choices": [
     [
@@ -8399,7 +8397,7 @@
     "gir-24",
     "gir-76",
     "cer-34",
-    "fuo-75"
+    "fuo-76"
    ],
    "choices": [
     [
@@ -8705,7 +8703,7 @@
    "whole": [
     "gir-50",
     "gir-51",
-    "fuo-1"
+    "fuo-3"
    ],
    "choices": [
     [
@@ -9355,13 +9353,13 @@
    "lesson": "so-usare-il-computer",
    "gap": [
     "cer-22",
-    "fuo-30"
+    "fuo-32"
    ],
    "whole": [
     "cer-21",
     "cer-22",
     "pen-83",
-    "fuo-30"
+    "fuo-32"
    ],
    "choices": [
     [
@@ -10050,7 +10048,7 @@
     ],
     [
      "liceo",
-     "secondary school"
+     "upper secondary school"
     ]
    ]
   },
@@ -10099,7 +10097,7 @@
     ],
     [
      "liceo",
-     "secondary school"
+     "upper secondary school"
     ]
    ]
   },
@@ -10266,8 +10264,8 @@
    "whole": [
     "fut-17",
     "fut-18",
-    "fuo-7",
-    "fuo-79"
+    "fuo-9",
+    "fuo-80"
    ],
    "choices": [
     [
@@ -13023,7 +13021,7 @@
    ],
    "picture": "a phone with small square icons"
   },
-  "sul-sentiero/w:sentiero": {
+  "sul-sentiero/w:volpe": {
    "lesson": "sul-sentiero",
    "gap": [
     "fuo-1",
@@ -13039,12 +13037,39 @@
      "water bottle"
     ],
     [
+     "sentiero",
+     "path"
+    ],
+    [
+     "riposo",
+     "rest"
+    ]
+   ],
+   "picture": "a red fox"
+  },
+  "sul-sentiero/w:sentiero": {
+   "lesson": "sul-sentiero",
+   "gap": [
+    "fuo-3",
+    "fuo-4"
+   ],
+   "whole": [
+    "fuo-2",
+    "fuo-3",
+    "fuo-4"
+   ],
+   "choices": [
+    [
+     "borraccia",
+     "water bottle"
+    ],
+    [
      "discesa",
      "way down"
     ],
     [
-     "valle",
-     "valley"
+     "volpe",
+     "fox"
     ]
    ],
    "picture": "a path through a wood"
@@ -13052,12 +13077,12 @@
   "sul-sentiero/w:salita": {
    "lesson": "sul-sentiero",
    "gap": [
-    "fuo-3"
+    "fuo-5"
    ],
    "whole": [
-    "fuo-3",
-    "fuo-4",
-    "fuo-5"
+    "fuo-5",
+    "fuo-6",
+    "fuo-7"
    ],
    "choices": [
     [
@@ -13065,12 +13090,12 @@
      "way down"
     ],
     [
-     "riposo",
-     "rest"
+     "volpe",
+     "fox"
     ],
     [
-     "sentiero",
-     "path"
+     "riposo",
+     "rest"
     ]
    ],
    "picture": "a steep path going up"
@@ -13078,12 +13103,12 @@
   "sul-sentiero/w:discesa": {
    "lesson": "sul-sentiero",
    "gap": [
-    "fuo-5",
-    "fuo-6"
+    "fuo-7",
+    "fuo-8"
    ],
    "whole": [
-    "fuo-5",
-    "fuo-6"
+    "fuo-7",
+    "fuo-8"
    ],
    "choices": [
     [
@@ -13103,12 +13128,12 @@
   "sul-sentiero/w:valle": {
    "lesson": "sul-sentiero",
    "gap": [
-    "fuo-7",
-    "fuo-8"
+    "fuo-9",
+    "fuo-10"
    ],
    "whole": [
-    "fuo-7",
-    "fuo-8"
+    "fuo-9",
+    "fuo-10"
    ],
    "choices": [
     [
@@ -13129,15 +13154,18 @@
   "sul-sentiero/w:rifugio": {
    "lesson": "sul-sentiero",
    "gap": [
-    "fuo-9",
-    "fuo-10"
+    "fuo-11",
+    "fuo-12"
    ],
    "whole": [
-    "fuo-9",
-    "fuo-10",
-    "fuo-43"
+    "fuo-11",
+    "fuo-12"
    ],
    "choices": [
+    [
+     "volpe",
+     "fox"
+    ],
     [
      "borraccia",
      "water bottle"
@@ -13145,10 +13173,6 @@
     [
      "valle",
      "valley"
-    ],
-    [
-     "scarpone",
-     "hiking boot"
     ]
    ],
    "picture": "a wooden hut in the mountains"
@@ -13156,12 +13180,12 @@
   "sul-sentiero/w:scarpone": {
    "lesson": "sul-sentiero",
    "gap": [
-    "fuo-11",
-    "fuo-12"
+    "fuo-13",
+    "fuo-14"
    ],
    "whole": [
-    "fuo-11",
-    "fuo-12"
+    "fuo-13",
+    "fuo-14"
    ],
    "choices": [
     [
@@ -13169,12 +13193,12 @@
      "hike"
     ],
     [
-     "discesa",
-     "way down"
+     "volpe",
+     "fox"
     ],
     [
-     "salita",
-     "climb"
+     "discesa",
+     "way down"
     ]
    ],
    "picture": "a pair of hiking boots"
@@ -13182,12 +13206,12 @@
   "sul-sentiero/w:borraccia": {
    "lesson": "sul-sentiero",
    "gap": [
-    "fuo-13",
-    "fuo-14"
+    "fuo-15",
+    "fuo-16"
    ],
    "whole": [
-    "fuo-13",
-    "fuo-14"
+    "fuo-15",
+    "fuo-16"
    ],
    "choices": [
     [
@@ -13208,12 +13232,12 @@
   "sul-sentiero/w:faticoso": {
    "lesson": "sul-sentiero",
    "gap": [
-    "fuo-15",
-    "fuo-16"
+    "fuo-17",
+    "fuo-18"
    ],
    "whole": [
-    "fuo-15",
-    "fuo-16"
+    "fuo-17",
+    "fuo-18"
    ],
    "choices": [
     [
@@ -13233,12 +13257,12 @@
   "sul-sentiero/w:riposo": {
    "lesson": "sul-sentiero",
    "gap": [
-    "fuo-17",
-    "fuo-18"
+    "fuo-19",
+    "fuo-20"
    ],
    "whole": [
-    "fuo-17",
-    "fuo-18"
+    "fuo-19",
+    "fuo-20"
    ],
    "choices": [
     [
@@ -13258,12 +13282,12 @@
   "sul-sentiero/w:escursione": {
    "lesson": "sul-sentiero",
    "gap": [
-    "fuo-19"
+    "fuo-21"
    ],
    "whole": [
-    "fuo-15",
-    "fuo-19",
-    "fuo-20"
+    "fuo-17",
+    "fuo-21",
+    "fuo-22"
    ],
    "choices": [
     [
@@ -13283,12 +13307,12 @@
   "rispettiamo-l-ambiente/w:ambiente": {
    "lesson": "rispettiamo-l-ambiente",
    "gap": [
-    "fuo-21"
+    "fuo-23"
    ],
    "whole": [
-    "fuo-21",
-    "fuo-22",
-    "fuo-23"
+    "fuo-23",
+    "fuo-24",
+    "fuo-25"
    ],
    "choices": [
     [
@@ -13308,11 +13332,11 @@
   "rispettiamo-l-ambiente/w:rispettare": {
    "lesson": "rispettiamo-l-ambiente",
    "gap": [
-    "fuo-25"
+    "fuo-27"
    ],
    "whole": [
-    "fuo-24",
-    "fuo-25"
+    "fuo-26",
+    "fuo-27"
    ],
    "choices": [
     [
@@ -13332,12 +13356,12 @@
   "rispettiamo-l-ambiente/w:rifiuto": {
    "lesson": "rispettiamo-l-ambiente",
    "gap": [
-    "fuo-26",
-    "fuo-27"
+    "fuo-28",
+    "fuo-29"
    ],
    "whole": [
-    "fuo-26",
-    "fuo-27"
+    "fuo-28",
+    "fuo-29"
    ],
    "choices": [
     [
@@ -13357,12 +13381,12 @@
   "rispettiamo-l-ambiente/w:riciclare": {
    "lesson": "rispettiamo-l-ambiente",
    "gap": [
-    "fuo-28",
-    "fuo-29"
+    "fuo-30",
+    "fuo-31"
    ],
    "whole": [
-    "fuo-28",
-    "fuo-29"
+    "fuo-30",
+    "fuo-31"
    ],
    "choices": [
     [
@@ -13383,11 +13407,11 @@
   "rispettiamo-l-ambiente/w:plastica": {
    "lesson": "rispettiamo-l-ambiente",
    "gap": [
-    "fuo-31"
+    "fuo-33"
    ],
    "whole": [
-    "fuo-30",
-    "fuo-31"
+    "fuo-32",
+    "fuo-33"
    ],
    "choices": [
     [
@@ -13408,12 +13432,12 @@
   "rispettiamo-l-ambiente/w:vetro": {
    "lesson": "rispettiamo-l-ambiente",
    "gap": [
-    "fuo-32"
+    "fuo-34"
    ],
    "whole": [
-    "fuo-28",
-    "fuo-32",
-    "fuo-33"
+    "fuo-30",
+    "fuo-34",
+    "fuo-35"
    ],
    "choices": [
     [
@@ -13434,12 +13458,12 @@
   "rispettiamo-l-ambiente/w:proteggere": {
    "lesson": "rispettiamo-l-ambiente",
    "gap": [
-    "fuo-34",
-    "fuo-35"
+    "fuo-36",
+    "fuo-37"
    ],
    "whole": [
-    "fuo-34",
-    "fuo-35"
+    "fuo-36",
+    "fuo-37"
    ],
    "choices": [
     [
@@ -13459,12 +13483,12 @@
   "rispettiamo-l-ambiente/w:sprecare": {
    "lesson": "rispettiamo-l-ambiente",
    "gap": [
-    "fuo-36",
-    "fuo-37"
+    "fuo-38",
+    "fuo-39"
    ],
    "whole": [
-    "fuo-36",
-    "fuo-37"
+    "fuo-38",
+    "fuo-39"
    ],
    "choices": [
     [
@@ -13484,11 +13508,11 @@
   "rispettiamo-l-ambiente/w:inquinamento": {
    "lesson": "rispettiamo-l-ambiente",
    "gap": [
-    "fuo-38"
+    "fuo-40"
    ],
    "whole": [
-    "fuo-38",
-    "fuo-39"
+    "fuo-40",
+    "fuo-41"
    ],
    "choices": [
     [
@@ -13508,12 +13532,12 @@
   "rispettiamo-l-ambiente/c:raccolta-differenziata": {
    "lesson": "rispettiamo-l-ambiente",
    "phraseGap": [
-    "fuo-40",
-    "fuo-41"
+    "fuo-42",
+    "fuo-43"
    ],
    "whole": [
-    "fuo-40",
-    "fuo-41"
+    "fuo-42",
+    "fuo-43"
    ],
    "choices": [
     [
@@ -13531,32 +13555,6 @@
    ],
    "picture": "three bins in different colours"
   },
-  "animali-del-bosco/w:volpe": {
-   "lesson": "animali-del-bosco",
-   "gap": [
-    "fuo-42",
-    "fuo-43"
-   ],
-   "whole": [
-    "fuo-42",
-    "fuo-43"
-   ],
-   "choices": [
-    [
-     "foglia",
-     "leaf"
-    ],
-    [
-     "nido",
-     "nest"
-    ],
-    [
-     "aquila",
-     "eagle"
-    ]
-   ],
-   "picture": "a red fox"
-  },
   "animali-del-bosco/w:farfalla": {
    "lesson": "animali-del-bosco",
    "gap": [
@@ -13569,16 +13567,16 @@
    ],
    "choices": [
     [
-     "volpe",
-     "fox"
-    ],
-    [
      "foglia",
      "leaf"
     ],
     [
      "aquila",
      "eagle"
+    ],
+    [
+     "nido",
+     "nest"
     ]
    ],
    "picture": "a blue butterfly"
@@ -13598,31 +13596,30 @@
      "nest"
     ],
     [
-     "volpe",
-     "fox"
-    ],
-    [
      "foglia",
      "leaf"
+    ],
+    [
+     "farfalla",
+     "butterfly"
     ]
    ],
    "picture": "a bee on a flower"
   },
   "animali-del-bosco/w:aquila": {
    "lesson": "animali-del-bosco",
-   "gap": [],
+   "gap": [
+    "fuo-61"
+   ],
    "whole": [
     "fuo-48",
     "fuo-49",
     "fuo-50",
     "fuo-59",
-    "fuo-61"
+    "fuo-61",
+    "fuo-62"
    ],
    "choices": [
-    [
-     "volpe",
-     "fox"
-    ],
     [
      "nido",
      "nest"
@@ -13630,6 +13627,10 @@
     [
      "erba",
      "grass"
+    ],
+    [
+     "ape",
+     "bee"
     ]
    ],
    "picture": "an eagle flying over mountains"
@@ -13650,12 +13651,12 @@
      "bee"
     ],
     [
-     "volpe",
-     "fox"
-    ],
-    [
      "nido",
      "nest"
+    ],
+    [
+     "farfalla",
+     "butterfly"
     ]
    ],
    "picture": "a red autumn leaf"
@@ -13676,12 +13677,12 @@
      "butterfly"
     ],
     [
-     "volpe",
-     "fox"
-    ],
-    [
      "ape",
      "bee"
+    ],
+    [
+     "nido",
+     "nest"
     ]
    ],
    "picture": "green grass"
@@ -13716,12 +13717,12 @@
    "gap": [
     "fuo-58",
     "fuo-59",
-    "fuo-72"
+    "fuo-73"
    ],
    "whole": [
     "fuo-58",
     "fuo-59",
-    "fuo-72"
+    "fuo-73"
    ],
    "choices": [
     [
@@ -13767,11 +13768,11 @@
    "lesson": "animali-del-bosco",
    "gap": [
     "fuo-50",
-    "fuo-62"
+    "fuo-63"
    ],
    "whole": [
     "fuo-50",
-    "fuo-62"
+    "fuo-63"
    ],
    "choices": [
     [
@@ -13792,12 +13793,12 @@
   "un-anno-speciale/w:speciale": {
    "lesson": "un-anno-speciale",
    "gap": [
-    "fuo-63",
-    "fuo-64"
+    "fuo-64",
+    "fuo-65"
    ],
    "whole": [
-    "fuo-63",
-    "fuo-64"
+    "fuo-64",
+    "fuo-65"
    ],
    "choices": [
     [
@@ -13817,12 +13818,12 @@
   "un-anno-speciale/w:ormai": {
    "lesson": "un-anno-speciale",
    "gap": [
-    "fuo-65",
-    "fuo-66"
+    "fuo-66",
+    "fuo-67"
    ],
    "whole": [
-    "fuo-65",
-    "fuo-66"
+    "fuo-66",
+    "fuo-67"
    ],
    "choices": [
     [
@@ -13843,8 +13844,8 @@
    "lesson": "un-anno-speciale",
    "gap": [],
    "whole": [
-    "fuo-67",
-    "fuo-68"
+    "fuo-68",
+    "fuo-69"
    ],
    "choices": [
     [
@@ -13864,11 +13865,11 @@
   "un-anno-speciale/w:finora": {
    "lesson": "un-anno-speciale",
    "gap": [
-    "fuo-69"
+    "fuo-70"
    ],
    "whole": [
-    "fuo-69",
-    "fuo-70"
+    "fuo-70",
+    "fuo-71"
    ],
    "choices": [
     [
@@ -13888,11 +13889,11 @@
   "un-anno-speciale/w:amicizia": {
    "lesson": "un-anno-speciale",
    "gap": [
-    "fuo-71"
+    "fuo-72"
    ],
    "whole": [
-    "fuo-71",
-    "fuo-72"
+    "fuo-72",
+    "fuo-73"
    ],
    "choices": [
     [
@@ -13912,11 +13913,11 @@
   "un-anno-speciale/w:nostalgia": {
    "lesson": "un-anno-speciale",
    "gap": [
-    "fuo-73"
+    "fuo-74"
    ],
    "whole": [
-    "fuo-73",
-    "fuo-74"
+    "fuo-74",
+    "fuo-75"
    ],
    "choices": [
     [
@@ -13936,11 +13937,11 @@
   "un-anno-speciale/w:coraggio": {
    "lesson": "un-anno-speciale",
    "gap": [
-    "fuo-75"
+    "fuo-76"
    ],
    "whole": [
-    "fuo-75",
-    "fuo-76"
+    "fuo-76",
+    "fuo-77"
    ],
    "choices": [
     [
@@ -13960,13 +13961,13 @@
   "un-anno-speciale/c:sentirsi-a-casa": {
    "lesson": "un-anno-speciale",
    "phraseGap": [
-    "fuo-77",
-    "fuo-78"
+    "fuo-78",
+    "fuo-79"
    ],
    "whole": [
-    "fuo-77",
     "fuo-78",
-    "fuo-82"
+    "fuo-79",
+    "fuo-83"
    ],
    "choices": [
     [
@@ -13986,12 +13987,12 @@
   "un-anno-speciale/c:vale-la-pena": {
    "lesson": "un-anno-speciale",
    "phraseGap": [
-    "fuo-79",
-    "fuo-80"
+    "fuo-80",
+    "fuo-81"
    ],
    "whole": [
-    "fuo-79",
-    "fuo-80"
+    "fuo-80",
+    "fuo-81"
    ],
    "choices": [
     [
@@ -14011,12 +14012,12 @@
   "un-anno-speciale/c:grazie-a": {
    "lesson": "un-anno-speciale",
    "phraseGap": [
-    "fuo-81",
-    "fuo-82"
+    "fuo-82",
+    "fuo-83"
    ],
    "whole": [
-    "fuo-81",
-    "fuo-82"
+    "fuo-82",
+    "fuo-83"
    ],
    "choices": [
     [

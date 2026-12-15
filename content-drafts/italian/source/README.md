@@ -5,7 +5,7 @@ here and build again: `packs/`, `extras/` and the A2 units of `courses/it.json` 
 
 ```
 node content-drafts/italian/tools/build.mjs it-a2     builds; FULL=1 also lists items with one sentence; exit 1 on a problem
-node content-drafts/italian/tools/check.mjs           the app's own checks (checkPack, lessonProblems, checkCourse); PLANT=order|size|pack must fail
+node content-drafts/italian/tools/check.mjs           the app's own checks (checkPack, lessonProblems, checkCourse), and each model answer; PLANT=order|size|pack|model must fail
 node content-drafts/italian/tools/measure.mjs <pack>  the ladder's needs, unit by unit
 python3 -I content-drafts/italian/tools/review-text.py <pack> <from unit> <to unit> <course>   plain text for a reviewer
 node content-drafts/italian/tools/plan-b1.mjs         puts the planned B1 units into the course plan (until B1 is written)

@@ -19,7 +19,7 @@ Il cartello è in inglese. = The sign is in English. ; cartello
 Hai visto quel cartello giallo? = Did you see that yellow sign? ; cartello
 Attraversi il ponte e giri a destra. = Cross the bridge and turn right. ~ il ponte>la ponte ; ponte
 Di solito attraversiamo la strada al semaforo. = We usually cross the road at the traffic lights. ; attraversiamo
-All'incrocio giri a sinistra. = At the crossroads turn left. ~ a sinistra>a sinistro ; giri
+All'incrocio{|at the crossroads} giri a sinistra. = At the crossroads turn left. ~ All'incrocio giri a sinistro. | Allo incrocio giri a sinistra. ; giri
 Questo incrocio è pericoloso. = This crossroads is dangerous. ; incrocio
 Il semaforo è rosso, aspetta! = The light is red, wait! ; rosso
 Qui si attraversa al semaforo. = You cross at the traffic lights here. ~ si attraversa>si attraversi | al semaforo>alla semaforo ; semaforo #si-impersonale
@@ -52,13 +52,13 @@ Per questa torta ci vogliono tre uova. = You need three eggs for this cake. ~ ci
 Ho l'abbonamento del tram. = I have a tram pass. ; tram
 Vorrei un abbonamento per una settimana. = I'd like a one-week pass. ; abbonamento
 Il mio abbonamento costa meno. = My season ticket costs less. ; abbonamento
-Questo biglietto non è più valido. = This ticket isn't valid any more. ; valido
+Questo biglietto non è più{|any more} valido. = This ticket isn't valid any more. ; valido
 La mia carta d'identità è valida. = My identity card is valid. ; valida
 Ha timbrato il biglietto? = Have you stamped your ticket? ~ timbrato>timbrare | il biglietto>la biglietto ; timbrato
 Emma ha preso una multa sul tram. = Emma got a fine on the tram. ; multa
 La multa è di sessanta euro! = The fine is sixty euros! ; multa
 Il controllore chiede i biglietti. = The inspector asks for tickets. ; controllore
-Ecco il controllore, dov'è il tuo biglietto? = Here's the inspector, where's your ticket? ; controllore
+Ecco il controllore, dov'è il tuo biglietto? = Here's the inspector, where's your ticket? ~ Ecco il controllore, dov'è tuo biglietto? | Ecco il controllore, dov'è la tuo biglietto? ; controllore
 Un biglietto ridotto per studenti, per favore. = A reduced ticket for students, please. ; ridotto
 Con la carta il prezzo è ridotto. = With the card the price is reduced. ; ridotto
 Il distributore non prende le monete. = The machine doesn't take coins. ; distributore
@@ -68,8 +68,8 @@ story: persi-a-venezia | Persi a Venezia
 gloss: perso/persi = lost
 Ahmed: Emma, siamo già passati{passare|passed} da questo ponte. = Emma, we've already been over this bridge.
 Emma: No, questo è un altro ponte. Quello aveva un gatto! = No, this is a different bridge. That one had a cat!
-Ahmed: Il gatto è lì. Ci guarda. = The cat's over there. It's looking at us.
-Emma: Va bene, siamo persi. Scusi, signora, come si arriva al museo? = All right, we're lost. Excuse me, madam, how do you get to the museum?
+Ahmed: Il gatto è lì. Mi guarda. = The cat's over there. It's looking at me.
+Emma: Va bene, ci siamo persi. Scusi, signora, come si arriva al museo? = All right, we're lost. Excuse me, madam, how do you get to the museum?
 Signora: A piedi ci vogliono venti minuti. Attraversi il ponte e segua i cartelli gialli. = On foot it takes twenty minutes. Cross the bridge and follow the yellow signs.
 Ahmed: E in vaporetto? = And by water bus?
 Signora: Ci vuole meno tempo, ma bisogna timbrare il biglietto! = It takes less time, but you have to stamp your ticket!
@@ -105,8 +105,8 @@ In metropolitana non c'è campo. = There's no signal on the underground. ~ non c
 Sono proprio davanti alla chiesa. = I'm right in front of the church. ; chiesa
 Il museo è proprio qui. = The museum is right here. ; proprio/mentre/mai/fra
 La fermata è laggiù, vicino al ponte. = The stop is over there, near the bridge. ; laggiù/mentre/spesso/ieri
-Vedi quella torre laggiù? = Can you see that tower over there? ; torre
-Chiediamo indicazioni al poliziotto. = Let's ask the police officer for directions. ; indicazioni/cucchiai/pasti/bottoni
+Vedi quella{|that} torre laggiù? = Can you see that tower over there? ; torre
+Chiediamo indicazioni al poliziotto. = Let's ask the police officer for directions. ; indicazioni/cartello/bottone/cucchiaio
 Le tue indicazioni erano giuste. = Your directions were right. ; indicazioni
 Il vaporetto si{|itself} avvicina. = The water bus is coming closer. ; avvicina
 Non ti avvicinare a quel cane! = Don't go near that dog! ~ ti avvicinare>si avvicinare | quel>quella ; cane
@@ -147,8 +147,8 @@ Aspettiamo il nostro turno. = We're waiting for our turn. ; turno
 La firma non è necessaria. = The signature isn't necessary. ; necessaria
 
 task: come-arrivo-da-te | A friend is coming to see you for the first time and calls from the station. Say how to get to your place, how long it takes, and where you are right now.
-- give directions: a destra | a sinistra | sempre dritto | attraversa | gira | segui | prendi | scendi | vai
+- give directions: a destra | a sinistra | dritto | attraversa | gira | segui | prendi | scendi | vai
 - say how long it takes: ci vuole | ci vogliono | minuti
-- name a place on the way: ponte | semaforo | incrocio | piazza | chiesa | fermata | bar
-- say what you're doing or where you are: sto | ti aspetto | sono a casa | sono davanti | sono al | sono in
+- name a place on the way: ponte | semaforo | incrocio | all'incrocio | piazza | chiesa | fermata | stazione | scuola | museo | farmacia | strada
+- say what you're doing or where you are: sto | ti aspetto | sono a casa | sono davanti | sono al | sono alla | sono in | sono qui
 model: Ciao! Prendi l'autobus numero cinque e scendi davanti alla chiesa. Poi attraversa il ponte e gira a destra al semaforo. Ci vogliono venti minuti. Io sto cucinando la cena. Ti aspetto!

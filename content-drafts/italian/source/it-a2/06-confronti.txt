@@ -2,7 +2,7 @@ unit: confronti | Casa nuova | torino | regali | con | Compare two places or thi
 
 lesson: piu-grande-di | Più grande di... | home
 concept: comparativo | Torino è più grande di Trento: più … di, meno … di. di joins the article: del treno.
-+ migliore [migliore/migliori] = better, best ; what something is like: un posto migliore. How something goes: meglio
++ migliore [migliore/migliori] = better, best ; what something is like: un posto migliore; il migliore = the best. How something goes: meglio
 + comodo [comodo/comoda] = comfortable, convenient ; stress on the first part: KOH-mo-do
 + scomodo [scomodo/scomoda] = uncomfortable, inconvenient ; s- turns it round
 + silenzioso [silenzioso/silenziosa] = quiet, silent ; say see-len-TSYOH-so
@@ -16,12 +16,12 @@ La mia camera è meno luminosa della cucina. = My room is less bright than the k
 Qui il caffè è migliore. = The coffee is better here. ~ è migliore>è più migliore ; migliore/migliori/buoni/tanti
 Conosco un posto{|place} migliore. = I know a better place. ; posto
 Questa sedia è molto comoda. = This chair is very comfortable. ; comoda
-L'autobus è più comodo della macchina. = The bus is more convenient than the car. ~ della macchina>che la macchina ; comodo
+L'autobus è più comodo{|convenient} della macchina. = The bus is more convenient than the car. ~ della macchina>che la macchina ; comodo
 Il vecchio divano era scomodo. = The old sofa was uncomfortable. ; scomodo
 Queste scarpe sono belle, ma scomode. = These shoes are nice, but uncomfortable. ; scomode
 La mia strada è silenziosa di notte. = My street is quiet at night. ; silenziosa
 Cerchiamo un appartamento silenzioso. = We're looking for a quiet flat. ; silenzioso
-È una zona tranquilla, vicino al fiume. = It's a quiet area, near the river. ; zona
+È una zona tranquilla, vicino al{|to the} fiume. = It's a quiet area, near the river. ; zona
 In questa zona ci sono molti bar. = There are lots of cafés in this area. ; zona
 Yuki abita in periferia. = Yuki lives on the outskirts. ~ in periferia>a periferia ; periferia/supermercato/ponte/museo
 La periferia è più economica del centro. = The outskirts are cheaper than the centre. ~ del centro>che il centro ; periferia
@@ -37,21 +37,21 @@ lesson: due-appartamenti | Due appartamenti | home
 + differenza (la) = difference ; say deef-feh-REN-tsa
 + ingresso (l'm) = entrance, hall ^ a hall with coats on hooks
 + corridoio (il) = corridor ; say kor-ree-DOH-yo ^ a long corridor with doors
-+ scala [scala/scale] (la) = stairs ; fare le scale = to take the stairs; one ladder is una scala ^ a staircase
++ scala [scala/scale] (la) = stairs ; fare le scale = to take the stairs; una scala is also a ladder ^ a staircase
 + tetto (il) = roof ^ a red tiled roof with a cat on it
 + mobile (il) = piece of furniture ; i mobili = the furniture; stress on the first part: MOH-bee-leh
 + arredato [arredato/arredata] = furnished
 + riscaldamento (il) = heating ; say ree-skal-da-MEN-to ^ a warm radiator
 + bolletta (la) = bill (for gas, electricity) ; in a restaurant it's il conto ^ an electricity bill with a light bulb on it
 I due appartamenti sono molto simili. = The two flats are very similar. ; simili
-Il mio zaino è simile al tuo. = My backpack is similar to yours. ~ al tuo>del tuo ; simile
+Il mio zaino è simile al{|to the} tuo{|yours}. = My backpack is similar to yours. ~ al tuo>del tuo ; simile
 Qual è la differenza? = What's the difference? ; differenza
 C'è una grande differenza di prezzo. = There's a big difference in price. ; differenza
 Il nostro ingresso è piccolo, ma carino. = Our hall is small, but pretty. ; ingresso
 Le chiavi sono nell'ingresso. = The keys are in the hall. ; chiavi
 Il corridoio è lungo e buio. = The corridor is long and dark. ; corridoio
 Il bagno è prima del corridoio. = The bathroom is before the corridor. ~ del corridoio>il corridoio | è>sono ; corridoio
-Non c'è l'ascensore, facciamo le scale. = There's no lift, we take the stairs. ~ le scale>i scale ; scale
+Non c'è l'ascensore, facciamo le scale. = There's no lift, let's take the stairs. ~ le scale>i scale ; scale
 Le scale sono molto vecchie. = The stairs are very old. ; scale
 C'è un gatto sul tetto! = There's a cat on the roof! ; tetto
 Il tetto della casa è rosso. = The roof of the house is red. ; tetto
@@ -101,12 +101,12 @@ Quel ponte vecchio è pericoloso. = That old bridge is dangerous. ; pericoloso
 Vivere in centro ha molti vantaggi. = Living in the centre has many advantages. ~ molti>molte ; vantaggi
 Il vantaggio è il prezzo. = The advantage is the price. ; vantaggio
 Lo svantaggio è il rumore. = The disadvantage is the noise. ~ Lo svantaggio>Il svantaggio ; svantaggio
-Ogni casa ha uno svantaggio. = Every house has a disadvantage. ~ uno svantaggio>un svantaggio ; svantaggio
+Ogni casa ha uno{|a} svantaggio. = Every house has a disadvantage. ~ uno svantaggio>un svantaggio ; svantaggio
 Puoi raggiungere il centro in dieci minuti. = You can reach the centre in ten minutes. ; centro
 Abbiamo raggiunto il lago a piedi. = We reached the lake on foot. ~ raggiunto>raggiungiuto ; raggiunto
 Rispetto a Milano, qui è più tranquillo. = Compared with Milan, it's quieter here. ; tranquillo
 È piccola rispetto alla vecchia casa. = It's small compared with the old house. ; casa
-Vado al lavoro in bicicletta sulla pista ciclabile. = I cycle to work on the cycle path. ~ al lavoro>a il lavoro | in bicicletta>in la bicicletta ; lavoro
+Vado al{|to the} lavoro{|work} in bicicletta sulla pista ciclabile. = I cycle to work on the cycle path. ~ al lavoro>a il lavoro | in bicicletta>in la bicicletta ; lavoro
 C'è una pista ciclabile lungo{lungo|along} il fiume. = There's a cycle path along the river. ; fiume
 Il parcheggio è dietro la chiesa. = The car park is behind the church. ; parcheggio
 Non trovo mai parcheggio{|parking space} in centro. = I never find a parking space in the centre. ; parcheggio/strada/macchina/piazza
@@ -141,14 +141,14 @@ Abbiamo diviso la pizza in quattro. = We divided the pizza into four. ~ diviso>d
 Dividiamo le spese della casa. = We share the household expenses. ; spese
 Ho molte spese questo mese. = I have a lot of expenses this month. ; spese
 Emma ha convinto Yuki. = Emma convinced Yuki. ~ convinto>convinciuto ; convinto
-Non mi convince questa zona. = I'm not sure about this area. ; zona
-Mi abituo piano{|slowly} piano{|slowly} al rumore. = I'm slowly getting used to the noise. ~ Mi abituo>Si abituo | al rumore>il rumore ; abituo
+Non mi convince{|it convinces} questa zona. = I'm not sure about this area. ; zona
+Mi abituo piano{|slowly} piano{|slowly} al{|to the} rumore. = I'm slowly getting used to the noise. ~ Mi abituo>Si abituo | al rumore>il rumore ; abituo
 Ti sei abituata alla nuova casa? = Have you got used to the new house? ~ Ti sei>Ti hai ; abituata
 
 task: quale-casa | You've seen two flats with a friend, one in the centre and one on the outskirts. Compare them, name an advantage and a disadvantage, and say which one you choose.
-- compare them: più | meno | migliore | meglio | simile
-- say where they are: in centro | in periferia
-- name an advantage or a disadvantage: vantaggio | svantaggio | comodo | scomodo | comoda | scomoda | conveniente | problema
-- say why: rumoroso | rumorosa | silenzioso | silenziosa | economico | economica | costoso | costosa | tranquillo | tranquilla | luminoso | luminosa
-- say which one you choose: scelgo | scegliamo | prendo | abbiamo deciso | preferisco | ho deciso | per me
+- compare them: più | meno | migliore | meglio | simile | simili
+- say where they are: centro | periferia
+- name an advantage or a disadvantage: vantaggio | svantaggio | comodo | comoda | scomodo | scomoda | conveniente | vicino | lontano | giardino | costa meno | costa molto
+- say why: rumoroso | rumorosa | silenzioso | silenziosa | tranquillo | tranquilla | luminoso | luminosa | grande | costoso | costosa | costa
+- say which one you choose: scelgo | scegliamo | prendo | preferisco | preferiamo | ho deciso | abbiamo deciso | mi piace di più | per me
 model: L'appartamento in centro è più comodo, ma è meno luminoso e costa molto. L'appartamento in periferia è più grande e più silenzioso. Lo svantaggio è il viaggio in autobus. Ho deciso: scelgo la periferia!

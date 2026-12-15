@@ -24,11 +24,11 @@ Leggo un romanzo sotto l'ombrellone. = I read a novel under the beach umbrella. 
 L'asciugamano è pieno di sabbia. = The towel is full of sand. ; pieno
 Hai un asciugamano pulito? = Do you have a clean towel? ; asciugamano
 Metti la crema solare! = Put your sun cream on! ~ la crema solare>il crema solare ; Metti/Mangi/Vado/Beve
-Non trovo la crema solare. = I can't find the sun cream. ; trovo/trovare/trova/trovi
+Non trovo la crema solare. = I can't find the sun cream. ; trovo/dormo/arrivo/trovato
 Luca si{|himself} è scottato la schiena. = Luca got his back sunburnt. ~ si è>si ha ; scottato
 Mi scotto sempre al sole. = I always get burnt in the sun. ~ Mi scotto>Si scotto ; scotto
 Oggi non c'è una nuvola in cielo. = There isn't a cloud in the sky today. ; nuvola
-Quella nuvola sembra un coniglio! = That cloud looks like a rabbit! ; nuvola
+Quella{|that} nuvola sembra un coniglio! = That cloud looks like a rabbit! ; nuvola
 Guardiamo il tramonto dalla spiaggia. = We watch the sunset from the beach. ~ dalla spiaggia>dal spiaggia | dalla>da la ; tramonto
 Che bel tramonto! Ci torniamo domani? = What a beautiful sunset! Shall we come back here tomorrow? ~ Ci torniamo>Torniamo ci | bel tramonto>bello tramonto ; tramonto #ci
 
@@ -60,11 +60,11 @@ Siamo atterrati alle otto. = We landed at eight. ~ atterrati>atterrato | Siamo>A
 L'aereo è appena atterrato. = The plane has just landed. ; atterrato
 Ecco la mia carta d'imbarco. = Here's my boarding pass. ~ la mia>il mio ; mia
 Ho la carta d'imbarco sul telefono. = I've got my boarding pass on my phone. ; telefono
-L'uscita è la numero dodici. = It's gate number twelve. ~ la numero>la numera ; numero
-È questa la nostra uscita? = Is this our gate? ~ la nostra>nostra ; uscita
+L'uscita{|the gate} è la numero dodici. = It's gate number twelve. ~ la numero>la numera ; numero
+È questa la nostra uscita{|gate}? = Is this our gate? ~ la nostra>nostra ; uscita
 Non trovo l'uscita! = I can't find the exit! ; trovo
 Abbiamo perso la coincidenza! = We've missed the connection! ; coincidenza
-La coincidenza è al binario tre. = The connection is at platform three. ; coincidenza
+La coincidenza è al binario tre. = The connection is at platform three. ; coincidenza/ufficio/inverno/fratello
 
 story: in-aeroporto | All'aeroporto
 Paolo: Emma, a che ora parte il nostro volo? = Emma, what time does our flight leave?
@@ -91,25 +91,25 @@ lesson: una-camera-con-vista | Una camera con vista | travel
 + matrimoniale [matrimoniale/matrimoniali] = double (room, bed) ; for a couple; say ma-tree-mo-NYA-leh
 +p mezza-pensione | mezza pensione | half board | Breakfast and one meal. Say MED-dza pen-SYOH-neh.
 +p aria-condizionata | aria condizionata | air conditioning | Say A-rya kon-dee-tsyo-NA-ta.
-+ lenzuolo [lenzuolo/lenzuola] (il) = sheet ; one is il lenzuolo, two are le lenzuola; say len-TSWO-la ^ a bed with white sheets
++ lenzuolo [lenzuolo/lenzuola] (il) = sheet ; one is il lenzuolo, two are le lenzuola; say len-TSWO-lo, len-TSWO-la ^ a bed with white sheets
 + rubinetto (il) = tap ^ a dripping tap
 + zanzara (la) = mosquito ; say dzan-DZA-ra ^ a mosquito
 +p piano-terra | piano terra | ground floor | al piano terra = on the ground floor.
 + lamentarsi [lamento/lamenti/lamenta/lamentato/lamentata] = to complain ; mi lamento = I complain
 Avete una camera disponibile? = Do you have a room available? ; disponibile
-Non ci sono posti disponibili. = There are no places available. ~ Non ci sono>Non c'è ; posti/posto/treno/albergo
+Non ci sono posti{|places} disponibili. = There are no places available. ~ Non ci sono>Non c'è ; posti/posto/treno/albergo
 Vorrei confermare la prenotazione. = I'd like to confirm the booking. ~ confermare>confermo ; prenotazione
 Ha confermato per due persone? = Did you confirm for two people? ~ confermato>confermare | persone>persona ; confermato
 Una camera matrimoniale con bagno, per favore. = A double room with a bathroom, please. ; camera
 Il letto matrimoniale è molto comodo. = The double bed is very comfortable. ; matrimoniale
 Preferiamo la mezza pensione. = We prefer half board. ~ la mezza>il mezza ; Preferiamo/Viene/Sei/Esce
-Con la mezza pensione la cena è compresa. = With half board dinner is included. ; cena
+Con la mezza pensione la cena è compresa. = With half board dinner is included. ; cena/finestrino/pranzo/albergo
 C'è l'aria condizionata in camera? = Is there air conditioning in the room? ~ C'è>Ci sono ; camera/lettera/frase/ora
 L'aria condizionata non funziona. = The air conditioning isn't working. ; funziona
-Le lenzuola non sono pulite. = The sheets aren't clean. ~ Le lenzuola>I lenzuoli ; lenzuola/letto/letti/cuscini
-Può cambiare le lenzuola? = Can you change the sheets? ~ le lenzuola>i lenzuola ; cambiare
+Le lenzuola{|sheets} non sono pulite. = The sheets aren't clean. ~ Le lenzuola>I lenzuoli ; lenzuola/letto/letti/cuscini
+Può cambiare le lenzuola{|sheets}? = Can you change the sheets? ~ le lenzuola>i lenzuola ; cambiare
 Il rubinetto del bagno è rotto. = The bathroom tap is broken. ~ rotto>rotta | Il rubinetto>La rubinetto ; rubinetto
-Chiudi bene il rubinetto! = Turn the tap off properly! ; rubinetto
+Chiudi{|close} bene il rubinetto! = Turn the tap off properly! ; rubinetto
 C'era una zanzara in camera. = There was a mosquito in the room. ; zanzara
 Questa zanzara non mi piace! = I don't like this mosquito! ; zanzara
 La colazione è al piano terra. = Breakfast is on the ground floor. ; colazione
@@ -139,7 +139,7 @@ Cerco una musica più rilassante. = I'm looking for more relaxing music. ; music
 La visita al museo è stata interessante. = The visit to the museum was interesting. ~ è stata>ha stata ; visita
 Abbiamo prenotato una visita guidata{guidare|guided}. = We've booked a guided tour. ; visita
 È una tradizione molto antica. = It's a very old tradition. ; tradizione
-Ogni città ha le sue tradizioni. = Every city has its own traditions. ; tradizioni
+Ogni città ha le sue{|its} tradizioni. = Every city has its own traditions. ; tradizioni
 Qual è il piatto tipico di Cagliari? = What's the speciality of Cagliari? ~ Qual è>Quale sono ; è
 Abbiamo mangiato molti [piatti tipici|local specialities]piatto-tipico. = We ate lots of local specialities. ; mangiato
 Io e Yuki chiacchieriamo sempre. = Yuki and I are always chatting. ~ Io e Yuki chiacchieriamo>Io e Yuki chiacchierano ; chiacchieriamo/aiutare/cantare/parli
@@ -150,9 +150,9 @@ Il paesaggio è molto verde in primavera. = The landscape is very green in sprin
 Mi è piaciuto il paesaggio della Sardegna. = I liked the Sardinian landscape. ~ Mi è>Mi ha | il paesaggio>la paesaggio ; paesaggio
 
 task: racconta-la-vacanza | Tell a friend about a holiday by the sea. Say where you went and for how long, what the hotel was like, one problem you had, and what you liked best.
-- say where you went: sono andato | sono andata | siamo andati | siamo andate | sono stato | sono stata | siamo stati | siamo state
-- say for how long: giorni | settimana | settimane | un mese
-- say what the hotel or room was like: l'albergo era | la camera era | l'hotel era | dormivamo | c'era
-- tell one problem: in ritardo | rotto | non funzionava | mi sono scottato | mi sono scottata | zanzare | zanzara | ha piovuto | rotta | cancellato | rumore | non c'era
-- say what you liked best: mi è piaciuto | mi è piaciuta | mi sono piaciuti | mi sono piaciute | mi piaceva | bellissimo | bellissima | indimenticabile | il più bello
+- say where you went: sono andato | sono andata | siamo andati | siamo andate | sono stato | sono stata | siamo stati | siamo state | ho passato | abbiamo passato
+- say for how long: giorni | settimana | settimane | un mese | mesi | weekend | fine settimana
+- say what the hotel or room was like: albergo era | l'albergo era | hotel era | l'hotel era | camera era | stanza era | c'era | c'erano | aveva | dormivamo
+- tell one problem: ritardo | problema | ho perso | ho dimenticato | rotto | rotta | non funzionava | scottato | scottata | zanzare | pioveva | rumore
+- say what you liked best: mi è piaciuto | mi è piaciuta | mi sono piaciuti | mi sono piaciute | mi piaceva | bellissimo | bellissima | indimenticabile | la cosa più bella | preferito
 model: In agosto siamo andati in Sardegna per una settimana. La camera era piccola, ma c'era un panorama stupendo. L'aria condizionata non funzionava e il volo era in ritardo. Mi è piaciuto molto il mare: è stata una vacanza indimenticabile!

@@ -14,24 +14,24 @@ concept: indiretti | Gli scrivo = I write to him. Le scrivo = I write to her. Th
 +p che-ne-dici | che ne dici? | what do you think? | To suggest something: Che ne dici di un libro? = How about a book?
 Domani vedo Sara e le{gli|to her} do il regalo. = Tomorrow I'll see Sara and give her the present. ~ le do>la do ; regalo
 Scrivo a Luca e gli mando una foto. = I'm writing to Luca and sending him a photo. ~ gli mando>lo mando ; foto/treno/dolore/pomeriggio
-Non gli piace il caffè. = He doesn't like coffee. ~ gli piace>lui piace ; gli/lo/il/la
-A Sara piacciono i fiori. = Sara likes flowers. ~ piacciono>piace ; piacciono/vuole/mangiare/parlare
+Non gli piace{|it pleases} il caffè. = He doesn't like coffee. ~ gli piace>lui piace ; gli/lo/il/la
+A{|to} Sara piacciono i fiori. = Sara likes flowers. ~ piacciono>piace ; piacciono/vuole/mangiare/parlare
 Cosa le{gli|to her} regaliamo per il compleanno? = What shall we give her for her birthday? ~ le regaliamo>la regaliamo ; compleanno
 Mio zio mi ha regalato una bicicletta. = My uncle gave me a bike. ; regalato
-Questi orecchini sono troppo cari. = These earrings are too expensive. ; orecchini
+Questi orecchini sono troppo cari{|expensive}. = These earrings are too expensive. ; orecchini
 Sara porta gli orecchini rossi. = Sara is wearing the red earrings. ~ gli orecchini>i orecchini ; orecchini
 Che bella collana! È nuova? = What a lovely necklace! Is it new? ; collana
 La collana azzurra è di mia nonna. = The blue necklace is my grandmother's. ; collana
 Questo profumo è molto forte. = This perfume is very strong. ; profumo
-Che buon profumo! Cosa cucini? = What a lovely smell! What are you cooking? ~ Che buon>Che buona ; profumo
+Che buon profumo{|smell}! Cosa cucini? = What a lovely smell! What are you cooking? ~ Che buon>Che buona ; profumo
 Sabato c'è la festa di laurea di Sara. = On Saturday it's Sara's graduation party. ; laurea/neve/taglia/febbre
 Dopo la laurea Sara torna a Milano. = After her degree Sara is going back to Milan. ; laurea
 Cerco un regalo originale. = I'm looking for an original present. ~ originale>originala ; originale
 Le tue idee sono sempre originali. = Your ideas are always original. ~ Le tue>Tue ; originali
-Uno zaino è un regalo utile. = A backpack is a useful present. ~ Uno zaino>Un zaino ; utile
+Uno{|a} zaino è un regalo utile. = A backpack is a useful present. ~ Uno zaino>Un zaino ; utile
 Queste informazioni{|pieces of information} sono molto utili. = This information is very useful. ; utili
 Che ne dici di una pianta? = How about a plant? ~ di una>a una ; pianta
-Andiamo al mercato, che ne dici? = Let's go to the market, what do you think? ; mercato
+Andiamo al{|to the} mercato, che ne dici? = Let's go to the market, what do you think? ; mercato
 
 lesson: che-bel-pensiero | Che bel pensiero! | feelings
 + ringraziare [ringrazio/ringrazi/ringrazia/ringraziato] = to thank ; Ti ringrazio = Thank you, a bit warmer than grazie
@@ -49,21 +49,21 @@ Ti ringrazio per il regalo. = Thank you for the present. ~ Ti ringrazio>Ringrazi
 Ha ringraziato tutti gli amici. = She thanked all her friends. ~ tutti gli>tutti i ; ringraziato
 Congratulazioni! Hai trovato un lavoro! = Congratulations! You've found a job! ; lavoro
 Congratulazioni per la laurea, Sara! = Congratulations on your degree, Sara! ; laurea
-Grazie di tutto, signora Conti! = Thanks for everything, Mrs Conti! ~ signora Conti>la signora Conti ; signora/signore/dottore/professore
+Grazie di tutto, signora{|Mrs} Conti! = Thanks for everything, Mrs Conti! ~ Grazie di tutto, signore Conti! | Grazie di tuto, signora Conti! ; signora/signore/dottore/professore
 È stata una festa bellissima, grazie di tutto. = It was a wonderful party, thanks for everything. ~ È stata>Ha stata ; festa
 Un regalo per me? Non dovevi! = A present for me? You shouldn't have! ; regalo
-Non dovevi! È una collana bellissima. = You shouldn't have! It's a beautiful necklace. ; collana
-Grazie per i fiori, che bel pensiero! = Thank you for the flowers, how thoughtful! ~ bel pensiero>bello pensiero ; pensiero
+Non dovevi! È una collana bellissima. = You shouldn't have! It's a beautiful necklace. ; collana/cappello/tavolo/quaderno
+Grazie per i fiori, che{|what} bel pensiero! = Thank you for the flowers, how thoughtful! ~ bel pensiero>bello pensiero ; pensiero
 Il mio primo pensiero è per mia madre. = My first thought is for my mother. ; pensiero
 Sara era molto emozionata. = Sara was very excited. ~ molto>molta | emozionata>emozionato ; emozionata
 Sono emozionato per l'esame di domani. = I'm nervous and excited about tomorrow's exam. ~ Sono>Ho ; emozionato
-Adesso scarta i regali! = Now unwrap your presents! ~ i regali>le regali ; regali
-Ho scartato il regalo di Marco. = I unwrapped Marco's present. ; scartato
-Ti auguro un buon viaggio! = I wish you a good trip! ~ Ti auguro>Tu auguro ; auguro
-Vi auguriamo buone vacanze. = We wish you a good holiday. ~ Vi auguriamo>Voi auguriamo ; Vi/Lei/Vostro/Voi
+Adesso scarta{|unwrap} i regali! = Now unwrap your presents! ~ i regali>le regali ; regali
+Ho scartato{|unwrapped} il regalo di Marco. = I unwrapped Marco's present. ; scartato
+Ti auguro un [buon viaggio|good trip]buon-viaggio! = I wish you a good trip! ~ Ti auguro>Tu auguro ; auguro
+Vi auguriamo [buone vacanze|good holiday]buone-vacanze. = We wish you a good holiday. ~ Vi auguriamo>Voi auguriamo ; Vi/Lei/Vostro/Voi
 Vi regaliamo due biglietti per il concerto. = We're giving you two tickets for the concert. ~ Vi regaliamo>Voi regaliamo ; concerto
-È una bella occasione per stare insieme. = It's a nice chance to be together. ; occasione
-Non perdere questa occasione! = Don't miss this opportunity! ~ Non>No | questa>questo ; occasione
+È una bella occasione per stare{|to be} insieme. = It's a nice chance to be together. ; occasione
+Non perdere{|to miss} questa occasione! = Don't miss this opportunity! ~ Non>No | questa>questo ; occasione
 Un applauso per Sara! = A round of applause for Sara! ; applauso
 Dopo il concerto c'è stato un lungo applauso. = After the concert there was a long round of applause. ; applauso
 
@@ -103,8 +103,8 @@ Non fa niente, abbiamo tempo. = It doesn't matter, we have time. ~ Non fa niente
 Hai perso il mio libro? Non fa niente. = You've lost my book? It doesn't matter. ; libro
 È colpa mia, ho sbagliato strada. = It's my fault, I took the wrong road. ; sbagliato
 Il bicchiere è rotto, è colpa mia. = The glass is broken, it's my fault. ; bicchiere
-Voglio chiedere scusa a Yuki. = I want to apologise to Yuki. ~ a Yuki>di Yuki ; Voglio/Mangio/Esco/Dormi
-Emma ha chiesto scusa a tutti. = Emma apologised to everyone. ~ ha chiesto>è chiesto ; tutti/quando/allora/sempre
+Voglio chiedere scusa a{|to} Yuki. = I want to apologise to Yuki. ~ a Yuki>di Yuki ; Voglio/Mangio/Esco/Dormi
+Emma ha chiesto scusa a{|to} tutti. = Emma apologised to everyone. ~ ha chiesto>è chiesto ; tutti/quando/allora/sempre
 Mi presti la tua penna? = Can you lend me your pen? ; penna
 Ho prestato la macchina a mio fratello. = I lent my car to my brother. ; prestato
 Domani ti restituisco i soldi. = I'll give you the money back tomorrow. ; soldi
@@ -113,7 +113,7 @@ Mia sorella mi ha promesso un gelato. = My sister promised me an ice cream. ~ ha
 Prometti di fare attenzione? = Do you promise to be careful? ~ di fare>a fare ; Prometti
 Io e mio fratello litighiamo spesso. = My brother and I often argue. ; litighiamo
 Ieri ho litigato con Marco. = Yesterday I argued with Marco. ; litigato
-Non litigate, per favore! = Don't argue, please! ; litigate/litigato/scuola/amico
+Non litigate, per favore! = Don't argue, please! ; litigate/litigato/venuto/mangiato
 Ho sporcato{|dirtied} la tua maglietta, scusami! = I got your T-shirt dirty, I'm sorry! ; sporcato
 Non sporcare{|dirty} il divano! = Don't get the sofa dirty! ~ Non>No | il divano>la divano ; divano
 Abbiamo fatto pace con un gelato. = We made up over an ice cream. ~ Abbiamo fatto>Siamo fatto ; gelato
@@ -133,7 +133,7 @@ lesson: secondo-te-le-piace | Le piace, secondo te? | things
 +p secondo-te | secondo te | in your opinion | secondo me = in my opinion; secondo te, secondo lui, secondo Sara.
 Mi serve una borsa più grande. = I need a bigger bag. ~ Mi serve>Io serve ; serve/servono/devo/ho
 Ti servono altre sedie? = Do you need more chairs? ~ Ti servono>Ti serve ; sedie
-Secondo te, le{gli|to her} piace? = Do you think she likes it? ~ le piace>le piacciono ; piace
+Secondo te, le{gli|to her} piace{|it pleases}? = Do you think she likes it? ~ Secondo te, la piace? | Secondo tu, le piace? ; piace
 Qual è la tazza più bella, secondo te? = Which is the nicest mug, do you think? ~ Qual è>Quale sono ; tazza
 La torta sembra molto buona. = The cake looks very good. ; sembra
 Mi sembra un'idea bellissima! = That seems like a great idea to me! ~ Mi sembra>Mi sembro ; bellissima
@@ -153,9 +153,10 @@ Queste tazze costano otto euro. = These mugs cost eight euros. ; tazze
 È un maglione di buona qualità. = It's a good quality jumper. ~ di buona>da buona ; qualità/cappello/vento/mercato
 La qualità è importante, non solo il prezzo. = Quality is important, not just the price. ~ è importante>ha importante ; prezzo
 
-task: un-regalo-per-un-amico | You and a friend are choosing a birthday present for Yuki. Say what she likes, suggest a present, say why it's a good one, and ask what your friend thinks.
-- say what she likes: le piace | le piacciono | le interessa | le interessano | ama
-- suggest a present: che ne dici di | le regaliamo | possiamo | le compriamo | compriamo
-- say why it's good: è utile | è originale | è pratico | è pratica | è bello | è bella | mi sembra | le serve | di buona qualità | le piace molto
-- ask what your friend thinks: che ne dici | che ne pensi | cosa ne pensi | secondo te | ti piace | ti sembra | va bene
-model: A Yuki piace molto il tè. Le{gli|to her} regaliamo una tazza giapponese? È un regalo utile e originale. Che ne dici?
+task: un-regalo-per-un-amico | You and a friend are choosing a birthday present for Yuki. Say what she likes, suggest a present, say why it's a good one, ask what your friend thinks, and thank your friend for the help.
+- say what she likes: le piace | le piacciono | le interessa | le interessano | a yuki piace | a yuki piacciono
+- suggest a present: che ne dici di | le regaliamo | regaliamo | possiamo | le compriamo | compriamo | un'idea
+- say why it's good: utile | originale | pratico | pratica | bello | bella | interessante | perfetto | mi sembra | le serve | qualità | costa
+- thank your friend: grazie | ti ringrazio
+- ask what your friend thinks: che ne dici | che ne pensi | cosa ne pensi | cosa ne dici | secondo te | ti piace | ti sembra | va bene | sei d'accordo
+model: A Yuki piace molto il tè. Le{gli|to her} regaliamo una tazza giapponese? È un regalo utile e originale. Che ne dici? E grazie per l'aiuto!

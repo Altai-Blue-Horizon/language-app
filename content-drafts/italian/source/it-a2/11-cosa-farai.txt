@@ -36,7 +36,7 @@ La funicolare è vecchia, ma funziona bene. = The funicular is old, but it works
 
 lesson: andro-faro-vedro | Andrò, farò, vedrò | free
 + andare [andrò/andrai/andrà] = to go ; andrò = I'll go: andare loses its second a
-+ fare [farò/farai/farà] = to do, to make ; farò = I'll do
++ fare [farò/farai/farà] = to do, to make ; farò = I'll do, I'll make
 + avere [avrò/avrai/avrà] = to have ; avrò = I'll have: avere loses its second e
 + vedere [vedrò/vedrai/vedrà] = to see ; vedrò = I'll see. Vedremo! = We'll see!
 + venire [verrò/verrai/verrà] = to come ; verrò = I'll come, with a double r
@@ -63,10 +63,10 @@ Prima o poi comprerò una barca. = Sooner or later I'll buy a boat. ; barca
 Prima o poi Yuki tornerà a Tokyo. = Sooner or later Yuki will go back to Tokyo. ~ a Tokyo>in Tokyo ; tornerà
 Verrò sicuramente alla tua festa. = I'll definitely come to your party. ; sicuramente/ieri/molti/quale
 Il tuo regalo è sicuramente il più bello. = Your present is definitely the nicest. ; regalo
-Probabilmente domani pioverà. = It'll probably rain tomorrow. ; Probabilmente/Durante/Mentre/Alcuni
+Probabilmente domani pioverà. = It'll probably rain tomorrow. ; Probabilmente/Alcuni/Quale/Durante
 Arriveremo probabilmente alle otto. = We'll probably arrive at eight. ~ alle otto>alla otto ; probabilmente/durante/quali/verso
 Realizzerai il tuo sogno! = You'll make your dream come true! ~ il tuo>tuo ; sogno
-Ho realizzato il mio progetto. = I've made my plan come true. ; realizzato
+Ho realizzato il mio progetto. = I've carried out my plan. ; realizzato
 
 story: in-cima | In cima
 Emma: Matteo, quando arriviamo? Sono stanca! = Matteo, when do we get there? I'm tired!
@@ -88,7 +88,7 @@ Matteo: Il bar è qui. Ma è chiuso! = The café is here. But it's closed!
 ? What about the café? | it's full | there isn't one | *it's closed
 
 lesson: che-tempo-fara | Che tempo farà? | nature
-+ previsione [previsione/previsioni] (la) = forecast ; le previsioni del tempo = the weather forecast; say preh-vee-ZYOH-nee
++ previsione [previsione/previsioni] (la) = forecast ; le previsioni del tempo = the weather forecast; say preh-vee-ZYOH-neh
 + nuvoloso [nuvoloso/nuvolosa] = cloudy ; from nuvola
 + temperatura (la) = temperature ; say tem-peh-ra-TOO-ra ^ a thermometer
 + temporale (il) = thunderstorm ; say tem-po-RA-leh ^ a dark cloud with lightning
@@ -105,7 +105,7 @@ Il cielo è nuvoloso stamattina. = The sky is cloudy this morning. ; nuvoloso
 La temperatura scenderà{|will go down} a zero gradi. = The temperature will drop to zero degrees. ; temperatura
 Che temperatura c'è fuori? = What's the temperature outside? ~ c'è>ci sono ; temperatura/scarpe/giorni/amici
 Stasera ci sarà un temporale. = There'll be a thunderstorm tonight. ; temporale
-Il mio cane ha paura dei temporali. = My dog is scared of thunderstorms. ; temporali
+Il mio cane ha paura dei{|of the} temporali. = My dog is scared of thunderstorms. ; temporali
 I prezzi aumentano ogni anno. = Prices go up every year. ; aumentano
 La temperatura è aumentata molto. = The temperature has gone up a lot. ; aumentata
 Quando smetterà{|it will stop} di piovere? = When will it stop raining? ~ di piovere>a piovere ; piovere
@@ -132,7 +132,7 @@ lesson: te-lo-prometto | Prometto! | feelings
 + possibilità (la) = possibility, chance ; the same in the plural
 +p giro-del-mondo | giro del mondo | trip around the world | fare il giro del mondo. ^ a globe with a dotted line around it
 Come sarà il futuro? = What will the future be like? ~ il futuro>la futuro ; futuro
-In futuro vorrei vivere al mare. = In the future I'd like to live by the sea. ~ vivere>vivo ; futuro/zia/nave/ora
+In futuro vorrei vivere al mare. = In the future I'd like to live by the sea. ~ vivere>vivo ; futuro/ora/forchetta/zia
 Il mio obiettivo è parlare bene l'italiano. = My goal is to speak Italian well. ; obiettivo
 Abbiamo un obiettivo importante. = We have an important goal. ; obiettivo
 Risparmio un po' di soldi ogni mese. = I save a bit of money every month. ~ ogni mese>ogni mesi ; Risparmio/Risparmiare/Risparmiato/Vivere
@@ -152,9 +152,10 @@ C'è una possibilità di trovare posto? = Is there a chance of finding a seat? ~
 Un giorno farò il giro del mondo. = One day I'll travel around the world. ; giorno
 Il suo sogno è il giro del mondo. = His dream is a trip around the world. ~ Il suo>Suo ; sogno
 
-task: i-tuoi-progetti | Tell a friend about your plans for next year. Say where you'll go or live, what you'll do, what you'll probably not do, and make one promise.
-- say where you'll go or live: andrò | abiterò | viaggerò | partirò | tornerò | vivrò | resterò | sarò | visiterò
-- say what you'll do: farò | visiterò | vedrò | viaggerò | studierò | lavorerò | imparerò | comprerò | comincerò | cercherò
-- say what's less sure: probabilmente | forse | se
-- make a promise: prometto | promessa | ti scriverò | ti chiamerò | verrò
-model: L'anno prossimo andrò a Lugano per un mese. Studierò l'italiano e visiterò molti posti. Probabilmente non avrò molto tempo libero. Ma prometto una cosa: ti scriverò una cartolina da ogni città!
+task: i-tuoi-progetti | Tell a friend about your plans for next year. Say where you'll go or live, what you'll do, what you'll probably not do, what the weather will be like where you're going, and make one promise.
+- say where you'll go or live: andrò | andremo | abiterò | abiteremo | viaggerò | partirò | tornerò | vivrò | resterò | sarò | visiterò
+- say what you'll do: farò | faremo | visiterò | visiteremo | vedrò | studierò | lavorerò | imparerò | comincerò | cercherò | mangerò | leggerò
+- say what's less sure: probabilmente | forse | se | magari
+- say what the weather will be like: farà | pioverà | nevicherà | ci sarà | sarà caldo | sarà freddo | sole
+- make a promise: prometto | promessa | ti scriverò | ti chiamerò | ti telefonerò | ti manderò | ti porterò
+model: L'anno prossimo andrò a Lugano per un mese. Studierò l'italiano e visiterò molti posti. Probabilmente non avrò molto tempo libero. In inverno farà freddo. Ma prometto una cosa: ti scriverò una cartolina da ogni città!

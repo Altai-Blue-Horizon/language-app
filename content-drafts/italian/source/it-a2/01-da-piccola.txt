@@ -14,9 +14,9 @@ concept: imperfetto | abitavo, giocavo, leggevo: what I used to do. Drop -re, ad
 + ridere [rido/ridi/ride/rideva] = to laugh ; stress on the first part: REE-deh-reh
 [Da piccola|as a little girl]da-piccolo abitavo a Palermo. = As a little girl I lived in Palermo. ~ abitavo>abita | a Palermo>in Palermo ; abitavo
 Da piccolo ero molto timido. = As a little boy I was very shy. ~ ero>avevo | timido>timidi ; ero
-Mia nonna abitava in campagna. = My grandmother lived in the country. ~ in campagna>in la campagna | abitava>abitavo ; campagna/scuola/ufficio/treno
+Mia nonna abitava in campagna. = My grandmother lived in the country. ~ in campagna>in la campagna | abitava>abitavo ; campagna/bicchiere/sabato/sole
 Giocavamo sempre in cortile. = We always played in the courtyard. ~ in cortile>in il cortile | Giocavamo>Noi giocavo ; cortile/frigorifero/armadio/forno
-Nel cortile c'era un albero. = There was a tree in the courtyard. ~ c'era>c'erano ; cortile
+Nel cortile c'era un albero. = There was a tree in the courtyard. ~ Nel cortile c'erano un albero. | Nel cortile c'era una albero. ; cortile
 Tutti i giorni giocavo con i miei cugini. = I played with my cousins every day. ~ con i miei>con miei ; cugini
 Dov'è la palla rossa? = Where's the red ball? ~ rossa>rosso | Dov'è>Dove ; palla/cane/treno/telefono
 Giocavo a palla con mio fratello. = I used to play ball with my brother. ~ mio fratello>il mio fratello ; palla/doccia/neve/lampada
@@ -25,13 +25,13 @@ Avevo pochi giocattoli, ma ero felice. = I had few toys, but I was happy. ~ poch
 Dov'erano i tuoi giocattoli? = Where were your toys? ~ Dov'erano>Dov'era | i tuoi>tuoi ; giocattoli
 Mio nonno aveva una fattoria. = My grandfather had a farm. ~ aveva>avevo | una fattoria>un fattoria ; fattoria
 Nella fattoria c'erano molti animali. = There were lots of animals on the farm. ~ c'erano>c'era | Nella>Nel ; fattoria
-Da bambina avevi un animale? = Did you have a pet as a child? ~ un animale>un'animale | avevi>hai avevi ; animale
+Da{|as} bambina avevi un animale? = Did you have a pet as a child? ~ un animale>un'animale | avevi>hai avevi ; animale
 Ridevamo sempre tutti insieme. = We always laughed together. ~ insieme>insiemi ; Ridevamo
 Tu ridi sempre quando giochi! = You always laugh when you play! ~ ridi>ride | giochi>gioci ; ridi
 Eri una bambina tranquilla? = Were you a quiet child? ~ una bambina>un bambina ; Eri
 
 lesson: a-scuola-ero-bravo | A scuola ero bravo | school
-+ maestro [maestro/maestra] (il) = primary school teacher ; only at primary school; later it's professore, professoressa ^ a teacher at a blackboard with small children
++ maestro [maestro/maestra] (il) = primary school teacher ; at nursery and primary school; later it's professore, professoressa ^ a teacher at a blackboard with small children
 + essere [eravamo/eravate/erano] = to be ; eravamo = we were, eravate = you (all) were, erano = they were
 + materia (la) = school subject ; stress on the second part: ma-TEH-rya
 + matematica (la) = maths ; say ma-teh-MA-tee-ka ^ sums on a blackboard
@@ -47,7 +47,7 @@ Qual era la tua materia preferita? = What was your favourite subject? ~ preferit
 La mia materia preferita era la storia{|history}. = My favourite subject was history. ~ preferita>preferito | era>erano ; materia
 Ero bravo in matematica. = I was good at maths. ~ in matematica>di matematica | Ero>Avevo ; matematica/zucchero/neve/minuto
 La matematica era molto difficile. = Maths was very difficult. ; matematica
-Avevo sempre un bel voto in italiano. = I always had a good mark in Italian. ~ un bel>un bello | Avevo>Ero ; voto
+Prendevo{|I used to get} sempre un bel voto in italiano. = I always got a good mark in Italian. ~ un bel>un bello | un bel>una bel ; voto
 Che voto hai preso? = What mark did you get? ~ hai preso>hai prenduto ; preso
 Il maestro era severo, ma simpatico. = The teacher was strict, but nice. ~ severo>severa | era>eravamo ; severo
 Eravate sempre insieme a scuola? = Were you always together at school? ~ a scuola>a la scuola ; Eravate
@@ -69,7 +69,7 @@ Nonna Rosa: Sono io! Avevo sette anni e abitavo in campagna. = It's me! I was se
 Emma: E questo signore con i capelli bianchi? = And this man with the white hair?
 Nonna Rosa: Era il mio maestro. Era severo, ma molto bravo. = He was my teacher. He was strict, but very good.
 Emma: Eri brava a scuola? = Were you good at school?
-Nonna Rosa: In italiano sì. In matematica avevo sempre quattro! = In Italian, yes. In maths I always got a four!
+Nonna Rosa: In italiano sì. In matematica prendevo sempre quattro! = In Italian, yes. In maths I always got four out of ten!
 Emma: Quattro! E cosa facevi dopo la scuola? = A four! And what did you do after school?
 Nonna Rosa: Aiutavo mio padre nella fattoria. Avevamo dieci galline e una capra. = I helped my father on the farm. We had ten hens and a goat.
 Emma: E non giocavi mai? = And you never played?
@@ -101,7 +101,7 @@ La mia famiglia era povera, ma felice. = My family was poor, but happy. ~ povera
 Era{|he was} un uomo povero e gentile. = He was a poor, kind man. ; povero
 Adesso lui è molto ricco. = Now he's very rich. ~ ricco>ricca | è>ha ; ricco
 Non eravamo ricchi. = We weren't rich. ~ Non>No | ricchi>ricco ; ricchi
-Il paese è diventato più grande. = The town has become bigger. ~ è diventato>ha diventato | più grande>più grando ; diventato
+Il paese{|town} è diventato più grande. = The town has become bigger. ~ è diventato>ha diventato | più grande>più grando ; diventato
 In estate il quartiere diventa molto tranquillo. = In summer the neighbourhood becomes very quiet. ~ diventa>divento | tranquillo>tranquilla ; diventa
 La stazione nuova è molto moderna. = The new station is very modern. ~ moderna>moderno | nuova>nuovo ; moderna
 Il museo è in un palazzo antico. = The museum is in an old building. ~ antico>antica | un palazzo>uno palazzo ; palazzo
@@ -131,7 +131,7 @@ In estate andavamo dai{|to the (home of)} nonni. = In summer we used to go to ou
 I miei nonni vivevano in campagna. = My grandparents lived in the country. ~ I miei>Miei | vivevano>viveva ; nonni
 Alle cinque facevamo merenda. = At five we used to have a snack. ~ Alle>Alla | facevamo>favamo ; merenda/neve/valigia/compito
 Per merenda mangiavo pane e marmellata. = For my snack I used to eat bread and jam. ~ mangiavo>mangievo | Per merenda>Per il merenda ; merenda/materia/firma/data
-Da bambina sognavo di cantare. = As a child I dreamed of singing. ~ di cantare>a cantare | sognavo>sogniavo ; sognavo
+Da{|as} bambina sognavo di cantare. = As a child I dreamed of singing. ~ di cantare>a cantare | sognavo>sogniavo ; sognavo
 Mio fratello sogna una macchina rossa. = My brother dreams of a red car. ; sogna
 Ho fatto un bel sogno. = I had a nice dream. ~ Ho fatto>Ho avuto fatto | un bel>un bello ; sogno
 Il mio sogno è una casa al mare. = My dream is a house by the sea. ~ Il mio>Mio | una casa>un casa ; sogno
@@ -142,10 +142,10 @@ Leggere a letto è una mia abitudine. = Reading in bed is a habit of mine. ~ a l
 Mi manca soprattutto mia sorella. = I miss my sister most of all. ~ mia sorella>la mia sorella | Mi manca>Mi mancano ; soprattutto/neanche/verso/dopodomani
 Leggevo molto, soprattutto i fumetti. = I read a lot, especially comics. ~ i fumetti>gli fumetti | Leggevo>Leggievo ; soprattutto/durante/verso/ieri
 
-task: com-ero-da-piccolo | A friend asks what you were like as a child. Say where you lived, what you were like, what you often did, and one thing or person you miss, and one thing that is different now.
+task: com-ero-da-piccolo | A friend asks what you were like as a child. Say where you lived, what you were like, what you often did, one thing or person you miss, and one thing that is different now.
 - say where you lived: abitavo | vivevo | abitavamo | vivevamo
-- say what you were like: ero
-- say what you often did: giocavo | giocavamo | andavo | andavamo | leggevo | guardavo | guardavamo | facevo | facevamo | mangiavo | mangiavamo | aiutavo
+- say what you were like: ero | eravamo | avevo | mi piaceva
+- say what you often did: tutti i giorni | ogni giorno | sempre | spesso | in estate | giocavo | andavo | andavamo | leggevo | facevo | guardavo | mangiavo
 - say what or who you miss: mi manca | mi mancano
-- say what is different now: adesso | oggi | non c'è più | è diventato | è diventata | non abito più
+- say what is different now: adesso | ora | oggi | più | è diventato | è diventata
 model: Da piccolo abitavo in un paese vicino al mare. Ero timido, ma simpatico. Tutti i giorni giocavo a palla in cortile con mio fratello. Adesso abito in città e mi manca molto il mare.

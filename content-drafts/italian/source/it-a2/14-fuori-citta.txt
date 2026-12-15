@@ -1,6 +1,7 @@
 unit: fuori-citta | Fuori città | trento | che-ne-pensi | fuo | Plan a day in nature, talk about looking after it, and sum up an experience
 
 lesson: sul-sentiero | Sul sentiero | nature
++ volpe (la) = fox ; say VOL-peh ^ a red fox
 + sentiero (il) = path, trail ; say sen-TYEH-ro ^ a path through a wood
 + salita (la) = climb, uphill ; in salita = uphill; from salire ^ a steep path going up
 + discesa (la) = way down, downhill ; say dee-SHEH-za; from scendere
@@ -11,9 +12,11 @@ lesson: sul-sentiero | Sul sentiero | nature
 + faticoso [faticoso/faticosa] = tiring
 + riposo (il) = rest ; un giorno di riposo
 + escursione (l'f) = hike, excursion ; say es-koor-SYOH-neh
+La volpe vive nel bosco. = The fox lives in the wood. ; volpe
+C'è una volpe sul sentiero! = There's a fox on the path! ; volpe
 Il sentiero è proprio dietro la chiesa. = The path is right behind the church. ; sentiero
-Seguite il sentiero fino al lago. = Follow the path as far as the lake. ; sentiero
-La salita è lunga! = The climb is long! ; salita
+Seguite{|follow} il sentiero fino al lago. = Follow the path as far as the lake. ; sentiero
+La salita è lunga! = The climb is long! ; salita/sentiero/formaggio/rimborso
 Dopo la salita facciamo una pausa. = After the climb we'll have a break. ; pausa
 La discesa è più facile della salita. = Going down is easier than going up. ~ della salita>che la salita ; discesa
 In discesa andiamo più veloci. = We go faster downhill. ; discesa/zaino/orso/fiore
@@ -27,7 +30,7 @@ Riempi la borraccia prima{|before} di partire. = Fill your bottle before leaving
 La borraccia è già vuota. = The bottle is already empty. ; borraccia
 L'escursione era bella, ma faticosa. = The hike was lovely, but tiring. ; faticosa
 È un lavoro molto faticoso. = It's very tiring work. ; faticoso
-Oggi è un giorno di riposo. = Today is a day of rest. ; riposo/salita/lezione/ora
+Oggi è un giorno di riposo. = Today is a day of rest. ; riposo/riposa/riposato/stanca
 Dopo il riposo mi sento meglio. = After a rest I feel better. ~ mi sento>si sento ; riposo
 È la nostra prima escursione. = It's our first hike. ~ prima>primo ; escursione
 Domenica facciamo un'escursione. = On Sunday we're going on a hike. ; facciamo
@@ -35,7 +38,7 @@ Domenica facciamo un'escursione. = On Sunday we're going on a hike. ; facciamo
 lesson: rispettiamo-l-ambiente | Rispettiamo l'ambiente | nature
 + ambiente (l'm) = environment ; say am-BYEN-teh
 + rispettare [rispetto/rispetti/rispetta/rispettato] = to respect
-+ rifiuto [rifiuto/rifiuti] (il) = waste, rubbish ; say ree-FYOO-tee
++ rifiuto [rifiuto/rifiuti] (il) = waste, rubbish ; say ree-FYOO-to
 + riciclare [riciclo/ricicli/ricicla/riciclato] = to recycle ; say ree-chee-KLA-reh ^ three arrows in a triangle
 + plastica (la) = plastic ; stress on the first part: PLA-stee-ka ^ empty plastic bottles
 + vetro (il) = glass (the material) ; a glass to drink from is un bicchiere ^ empty glass jars
@@ -48,7 +51,7 @@ L'ambiente è di tutti. = The environment belongs to everyone. ; tutti/durante/s
 Cosa possiamo fare per l'ambiente? = What can we do for the environment? ~ possiamo fare>possiamo facciamo ; fare
 Rispettiamo gli animali del bosco. = We respect the animals of the woods. ~ gli animali>i animali ; animali
 Bisogna rispettare i cartelli. = You have to respect the signs. ~ rispettare>rispetta ; rispettare
-Non lasciate i rifiuti nel bosco! = Don't leave rubbish in the wood! ; rifiuti
+Non lasciate{|leave} i rifiuti nel bosco! = Don't leave rubbish in the wood! ; rifiuti
 Portiamo{|we take} a{|to} casa tutti i nostri rifiuti. = We take all our rubbish home. ~ i nostri>nostri ; rifiuti
 Ricicliamo la carta{|paper} e il vetro. = We recycle paper and glass. ; Ricicliamo/Riciclare/Aiutare/Pagare
 Questa bottiglia si può riciclare. = This bottle can be recycled. ~ riciclare>ricicla ; riciclare
@@ -66,10 +69,10 @@ A casa facciamo la raccolta differenziata. = At home we sort our rubbish. ; facc
 La raccolta differenziata è facile! = Sorting rubbish is easy! ; facile
 
 story: la-volpe-e-il-panino | La volpe e il panino
-gloss: volpe = fox
+gloss: silenzio = silence, quiet
 Sara: Finalmente il rifugio! Che salita faticosa! = The hut at last! What a tiring climb!
-Luca: Sediamoci{-|let's sit} qui. Ho fame. = Let's sit here. I'm hungry.
-Emma: Che silenzio{silenzioso|quiet}! Si sentono solo gli uccelli. = It's so quiet! You can only hear the birds.
+Luca: Fermiamoci{fermarsi|let's stop} qui. Ho fame. = Let's stop here. I'm hungry.
+Emma: Che silenzio! Si sente{sentire|hears} solo il vento. = It's so quiet! You can only hear the wind.
 Sara: Guardate laggiù, vicino all'albero! = Look over there, near the tree!
 Emma: È un cane? = Is it a dog?
 Luca: No, è una volpe! Non fate rumore. = No, it's a fox! Don't make any noise.
@@ -85,7 +88,6 @@ Luca: Va bene, ma chi rispetta il mio pranzo? = All right, but who respects my l
 ? What happens to the sandwich? | Luca drops it | *the fox eats it | Sara eats it
 
 lesson: animali-del-bosco | Nel bosco | nature
-+ volpe (la) = fox ; say VOL-peh ^ a red fox
 + farfalla (la) = butterfly ; also the pasta shaped like one: le farfalle ^ a blue butterfly
 + ape (l'f) = bee ; plural le api ^ a bee on a flower
 + aquila (l'f) = eagle ; stress on the first part: A-kwee-la ^ an eagle flying over mountains
@@ -95,8 +97,6 @@ lesson: animali-del-bosco | Nel bosco | nature
 + raro [raro/rara] = rare
 + volare [volo/voli/vola/volato] = to fly ; from volo
 + nido (il) = nest ^ a nest with three eggs
-La volpe vive nel bosco. = The fox lives in the wood. ; volpe
-Ho visto una volpe vicino al rifugio. = I saw a fox near the hut. ; volpe
 C'è una farfalla sul tuo cappello! = There's a butterfly on your hat! ; farfalla
 Le farfalle sono bellissime. = Butterflies are beautiful. ; farfalle
 Un'ape vola sui fiori. = A bee is flying over the flowers. ~ Un'ape>Un ape ; vola
@@ -110,10 +110,11 @@ C'è molta erba in giardino. = There's a lot of grass in the garden. ~ molta>mol
 L'erba è ancora umida. = The grass is still wet. ; umida
 Le mucche mangiano l'erba. = The cows are eating grass. ; mangiano
 Il lupo è un animale selvatico. = The wolf is a wild animal. ; selvatico
-Non toccate gli animali selvatici. = Don't touch wild animals. ~ gli animali>i animali ; selvatici
+Non toccate{|touch} gli animali selvatici. = Don't touch wild animals. ~ gli animali>i animali ; selvatici
 È un fiore molto raro. = It's a very rare flower. ; raro
 Le aquile sono rare in questa zona. = Eagles are rare in this area. ; rare
 Gli uccelli volano verso{|towards} sud. = The birds are flying south. ~ Gli uccelli>I uccelli ; volano
+Abbiamo visto la nostra prima aquila! = We've seen our first eagle! ~ la nostra>nostra ; aquila
 C'è un'aquila nel cielo, la vedi? = There's an eagle in the sky, can you see it? ~ un'aquila>un aquila ; cielo
 C'è un nido sull'albero. = There's a nest in the tree. ; nido
 
@@ -134,15 +135,15 @@ Ormai parlo bene l'italiano. = By now I speak Italian well. ; Ormai/Chi/Quale/Fr
 È tardi, ormai i negozi sono chiusi. = It's late, the shops are closed by now. ; ormai/quanti/mentre/durante
 Insomma, è stata una bella giornata. = In short, it's been a lovely day. ~ è stata>ha stata ; giornata
 Ti piace? Insomma{|well}, è un po' salata. = Do you like it? Well, it's a bit salty. ; salata
-Finora ho visitato sedici città. = So far I've visited sixteen cities. ; Finora/Fra/Mentre/Quale
+Finora ho visitato sedici città{|cities}. = So far I've visited sixteen cities. ; Finora/Fra/Mentre/Quale
 Finora il tempo{|weather} è stato bello. = The weather has been nice so far. ; tempo
 La nostra amicizia è importante. = Our friendship is important. ~ La nostra>Nostra ; amicizia
 Un'amicizia così è rara. = A friendship like this is rare. ; rara
-Ho nostalgia di casa. = I'm homesick. ~ Ho>Sono ; nostalgia/coraggio/numeri/piatti
+Ho nostalgia di casa. = I'm homesick. ~ Ho>Sono ; nostalgia/lontano/stanca/triste
 Emma ha un po' di nostalgia del mare. = Emma misses the sea a little. ; mare
 Ci vuole coraggio per cambiare vita. = It takes courage to change your life. ~ cambiare>cambia ; coraggio/volpi/anni/soldi
 Coraggio, manca poco! = Come on, not far to go! ; poco/ieri/fra/quale
-Mi sento a casa in Italia. = I feel at home in Italy. ~ in Italia>a Italia ; Mi/Ti/Si/Io
+Mi sento a casa in Italia. = I feel at home in Italy. ~ in Italia>a Italia ; Mi/Si/Me/Te
 [Ti senti a casa|do you feel at home]sentirsi-a-casa qui? = Do you feel at home here? ~ Ti senti>Si senti ; qui/fra/quale/ogni
 Vale la pena di salire{|to go up} fino in cima. = It's worth going up to the top. ~ di salire>a salire ; salire
 È lontano, ma vale la pena! = It's far, but it's worth it! ~ vale la pena>vale il pena ; lontano/mentre/fra/durante
@@ -150,8 +151,8 @@ Grazie a Giulia parlo meglio. = Thanks to Giulia I speak better. ; parlo/parlare
 Grazie ai miei amici mi sento a casa. = Thanks to my friends I feel at home. ~ ai miei>a miei ; amici
 
 task: un-giorno-in-montagna | Invite a friend on a trip to the mountains. Say where you'll go and when, what to bring, what the weather will be like, and why it's worth it.
-- say where and when: andiamo | andremo | partiamo | partiremo | faremo | facciamo | sabato | domenica | ti va | vieni
+- say where and when: andiamo | andremo | vuoi venire | vieni | ti va | partiamo | partiremo | facciamo | faremo | sabato | domenica | domani
 - say what to bring: porta | portare | prendi | bisogna | scarponi | borraccia | zaino | giacca
-- talk about the weather: ci sarà | sarà | farà | pioverà | il tempo | sole | nuvoloso | le previsioni
+- talk about the weather: ci sarà | sarà | farà | pioverà | tempo | sole | nuvoloso | previsioni
 - say why it's worth it: vale la pena | panorama | bellissimo | bellissima | ti piacerà | si vede
 model: Ciao, Sara! Sabato facciamo un'escursione vicino a Trento? Prendi gli scarponi e la borraccia. Le previsioni dicono che ci sarà il sole. La salita è faticosa, ma vale la pena: dalla cima si vede tutta la valle!

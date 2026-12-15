@@ -14,13 +14,13 @@ lesson: il-colloquio | Il colloquio | work
 Ho due anni di esperienza. = I have two years' experience. ; esperienza/farina/merenda/neve
 È stata un'esperienza importante. = It was an important experience. ~ È stata>Ha stata ; importante
 Domani ho un colloquio di lavoro. = Tomorrow I have a job interview. ~ di lavoro>da lavoro ; colloquio
-Com'è{|how is} andato il colloquio? = How did the interview go? ; colloquio
+Com'è{|how is} andato il colloquio? !com-e = How did the interview go? ; colloquio
 Mandi il curriculum a questo indirizzo. = Send your CV to this address. ~ questo>questa ; curriculum
 Nel mio curriculum ci sono tre lavori{|jobs}. = There are three jobs on my CV. ; curriculum
 Lavoro{|I work} in una piccola azienda. = I work in a small company. ; azienda
 L'azienda ha cento impiegati. = The company has a hundred employees. ; cento/primo/mezzo/mai
 Il museo assume due guide. = The museum is hiring two guides. ; assume
-Mi hanno assunto! = They've hired me! ~ assunto>assumuto ; assunto
+Mi hanno assunto! = They've hired me! ~ Mi hanno assumuto! | Me hanno assunto! ; assunto
 Lo stipendio non è alto{|high}. = The salary isn't high. ~ Lo stipendio>Il stipendio ; stipendio
 Con il primo stipendio ho comprato una bicicletta. = With my first salary I bought a bike. ; stipendio
 Lavori a tempo pieno? = Do you work full-time? ~ a tempo pieno>in tempo pieno ; Lavori/Lavorare/Lavorato/Cantare
@@ -46,7 +46,7 @@ lesson: so-usare-il-computer | So usare il computer | work
 So usare bene il computer. = I can use a computer well. ~ So usare>Posso uso ; computer
 Posso usare il tuo telefono? = Can I use your phone? ~ usare>uso ; usare
 Sei capace di nuotare? = Are you able to swim? ~ di nuotare>a nuotare ; capace
-Non sono capaci di decidere! = They can't make a decision! ~ decidere>decidono ; capaci
+Non sono capaci di decidere! = They can't make a decision! ~ decidere>decidono ; capaci/lunghi/gialli/vuoti
 Il treno non è mai puntuale. = The train is never on time. ; puntuale
 Sono una persona puntuale. = I'm a punctual person. ; persona
 Un insegnante deve essere paziente. = A teacher has to be patient. ~ essere>è ; paziente
@@ -56,31 +56,31 @@ Mi serve un numero preciso. = I need an exact number. ; preciso
 Che livello di italiano hai? = What level is your Italian? ; livello/città/stagione/nuvola
 Il mio livello di francese è basso{|low}. = My level of French is low. ; livello
 Ho la patente, ma non ho la macchina. = I have a driving licence, but I don't have a car. ; patente
-Per{|for} questo{|this} lavoro ci vuole la patente. = You need a driving licence for this job. ; patente
+Per{|for} questo{|this} lavoro ci vuole la patente. !per-questo = You need a driving licence for this job. ; patente
 Emma è di lingua madre inglese. = Emma is a native speaker of English. ~ di lingua>da lingua ; inglese
 Qual è la tua lingua madre? = What's your first language? ~ Qual è>Quale sono ; tua
 Yuki traduce libri dal giapponese. = Yuki translates books from Japanese. ; traduce
 Ho tradotto una lettera in italiano. = I translated a letter into Italian. ~ tradotto>traduciuto ; tradotto
-Sei molto organizzata{organizzato}, brava! = You're very organised, well done! ~ Sei>Hai ; organizzata
+Sei molto organizzata{organizzato}, brava! = You're very organised, well done! @ml Sei molto organizzato, bravo! ~ Sei>Hai ; organizzata
 Il corso era organizzato{organizzato|organised} bene. = The course was well organised. ; organizzato
 
 story: il-colloquio-di-emma | Il colloquio di Emma
 Direttrice: Buongiorno, signora Walsh. Prego, entri. = Good morning, Ms Walsh. Please, come in.
-Emma: Buongiorno, e grazie per l'appuntamento. = Good morning, and thank you for the appointment.
+Emma: Buongiorno, e grazie per il colloquio. = Good morning, and thank you for the interview.
 Direttrice: Ho letto il Suo curriculum. Lei è irlandese? = I've read your CV. You're Irish?
 Emma: Sì, sono di lingua madre inglese e parlo bene il francese. = Yes, I'm a native speaker of English and I speak French well.
 Direttrice: Ha esperienza con i turisti? = Do you have experience with tourists?
 Emma: Sì, a Dublino lavoravo in una biblioteca e facevo visite guidate{guidare|guided} per i bambini. = Yes, in Dublin I worked in a library and gave guided tours for children.
-Direttrice: Molto bene. I bambini vogliono una persona paziente! = Very good. Children want a patient person!
+Direttrice: Molto bene. Con i bambini ci vuole una persona paziente! = Very good. With children you need a patient person!
 Emma: Sono paziente e anche puntuale. = I'm patient, and punctual too.
 Direttrice: Vedo. Oggi era qui alle otto, e il museo apre alle nove! = I can see that. You were here at eight today, and the museum opens at nine!
 Emma: Non volevo sbagliare strada... = I didn't want to get lost...
 Direttrice: Cerchiamo una guida part-time. Quando può cominciare? = We're looking for a part-time guide. When can you start?
 Emma: Anche domani! = Tomorrow, even!
-Direttrice: Benissimo. Ma venga alle dieci, non alle otto! = Great. But come at ten, not at eight!
+Direttrice: Benissimo. Ma può venire alle dieci, non alle otto! = Great. But you can come at ten, not at eight!
 ? What job does Emma want? | librarian | *museum guide | French teacher
 ? What did she do in Dublin? | *she worked in a library | she worked in a museum | she was a driver
-? What does the manager find funny? | Emma speaks French | Emma has no experience | *Emma came an hour early
+? What does the manager find funny? | Emma speaks French | Emma has no experience | *Emma was there an hour before the museum opened
 
 lesson: il-primo-giorno-di-lavoro | Il primo giorno di lavoro | work
 + riunione (la) = meeting ; say ree-oo-NYOH-neh ^ people around a table
@@ -101,9 +101,9 @@ La stampante è vicino alla finestra. = The printer is near the window. ; stampa
 La stampante nuova non funziona. = The new printer isn't working. ; stampante
 Puoi stampare questi documenti? = Can you print these documents? ~ stampare>stampi ; stampare
 Ho stampato dieci fotocopie. = I've printed ten photocopies. ; stampato
-Scusi, adesso sono impegnata. = I'm sorry, I'm busy now. ~ sono>ho ; impegnata
+Scusi, adesso sono impegnata. = I'm sorry, I'm busy now. ~ sono>ho ; impegnata/capisco/parlano/scrive
 Il direttore è sempre impegnato. = The manager is always busy. ; impegnato
-Il telefono è occupato. = The line is engaged. ; occupato
+Il telefono è occupato{|engaged}. = The line is engaged. ; occupato
 Scusi, è occupata questa sedia? = Excuse me, is this chair taken? ; occupata
 La guida accoglie i turisti. = The guide welcomes the tourists. ; accoglie
 I colleghi mi hanno accolto bene. = My colleagues made me feel welcome. ~ accolto>accogliuto ; accolto
@@ -117,22 +117,22 @@ Bisogna chiedere il permesso al capo. = You have to ask the boss for permission.
 lesson: che-studi-hai-fatto | Che studi hai fatto? | school
 + laurearsi [laureo/laurei/laurea/laureato/laureata] = to graduate (from university) ; mi sono laureata in storia
 + iscriversi [iscrivo/iscrivi/iscrive/iscritto/iscritta] = to enrol, to sign up ; iscriversi a un corso; say ee-SKREE-ver-see
-+ liceo (il) = secondary school (for 14 to 19) ; say lee-CHEH-o
++ liceo (il) = upper secondary school ; for ages 14 to 19, before university; not every school is a liceo; say lee-CHEH-o
 + diploma (il) = school-leaving certificate ; il, although it ends in -a ^ a rolled paper with a ribbon
 + economia (l'f) = economics, economy ; say eh-ko-no-MEE-a
-+ scienza [scienza/scienze] (la) = science ; say SHEN-tseh
++ scienza [scienza/scienze] (la) = science ; say SHEN-tsa
 +p borsa-di-studio | borsa di studio | scholarship | Literally a purse for studying.
 + tirocinio (il) = internship ; say tee-ro-CHEE-nyo
 +p cambiare-idea | cambiare idea | to change your mind | Ho cambiato idea = I've changed my mind.
 + facoltà (la) = faculty ; the same in the plural
 Mi sono laureata in storia{|history}. = I graduated in history. ~ Mi sono>Mi ho ; laureata
-Luca si laurea a giugno. = Luca graduates in June. ; laurea
-Vorrei iscrivermi a un corso di cucina. = I'd like to enrol on a cookery course. ~ iscrivermi>iscrivo ; corso
+Luca si laurea a{|in} giugno. = Luca graduates in June. ; laurea
+Vorrei iscrivermi a un corso di cucina{|cooking}. = I'd like to enrol on a cookery course. ~ iscrivermi>iscrivo ; corso
 Ti sei iscritto all'università? = Have you enrolled at university? ~ Ti sei>Ti hai ; iscritto
 Al liceo studiavo il tedesco. = At secondary school I studied German. ; liceo
 Mia cugina fa il liceo a Trieste. = My cousin goes to secondary school in Trieste. ; liceo
 Ho preso il diploma nel 2020. = I finished school in 2020. ; diploma
-Per{|for} questo{|this} lavoro basta il diploma. = For this job a school certificate is enough. ; diploma
+Per{|for} questo{|this} lavoro basta il diploma. !per-questo = For this job a school certificate is enough. ; diploma
 Matteo studia economia. = Matteo studies economics. ; economia/sabbia/pioggia/gola
 L'economia non mi interessa molto. = I'm not very interested in economics. ~ mi interessa>mi interesso ; interessa
 Le scienze erano la mia materia preferita. = Science was my favourite subject. ; scienze
@@ -141,14 +141,14 @@ Quale facoltà hai scelto? = Which faculty did you choose? ~ hai scelto>sei scel
 Ho studiato con una borsa di studio. = I studied on a scholarship. ; studiato
 La borsa di studio è per un anno. = The scholarship is for one year. ; anno
 Faccio un tirocinio in un ospedale. = I'm doing an internship in a hospital. ; tirocinio
-Dopo il tirocinio mi hanno assunto. = After the internship they hired me. ; tirocinio
-Volevo fare il medico, ma ho cambiato idea. = I wanted to be a doctor, but I changed my mind. ; medico
+Dopo il tirocinio mi hanno assunto. = After the internship they hired me. ~ Dopo il tirocinio me hanno assunto. | Dopo la tirocinio mi hanno assunto. ; tirocinio
+Volevo fare il medico, ma ho [cambiato idea|changed my mind]cambiare-idea. = I wanted to be a doctor, but I changed my mind. ; medico
 Non cambiare idea adesso! = Don't change your mind now! ~ Non>No ; adesso/cento/quale/fra
 
-task: parla-di-te-al-colloquio | You're at a job interview for a part-time job in a hotel. Introduce yourself, say what you studied, name your experience and two things you can do or are good at, and ask one question.
+task: parla-di-te-al-colloquio | You're at a job interview for a part-time job in a hotel. Introduce yourself, say what you studied, name your experience and something you can do or are good at, and ask one question.
 - introduce yourself: mi chiamo | sono
-- say what you studied: ho studiato | mi sono laureato | mi sono laureata | ho il diploma | studio
+- say what you studied: ho studiato | mi sono laureato | mi sono laureata | diploma | laurea | studio | liceo | scuola
 - name your experience: ho lavorato | lavoravo | esperienza | ho fatto | lavoro
-- say what you can do or what you're like: so | parlo | puntuale | paziente | preciso | precisa | organizzato | organizzata | patente
+- say what you can do or what you're like: so | parlo | puntuale | paziente | preciso | precisa | organizzato | organizzata | bravo | brava | patente
 - ask a question: quando | quanto | a che ora | posso | bisogna | com'è | qual è | c'è | devo
 model: Buongiorno, mi chiamo Anna Conti. Ho studiato economia e ho lavorato due anni in un ristorante. Parlo bene l'inglese e so usare il computer. Sono puntuale e paziente. Quando posso cominciare?

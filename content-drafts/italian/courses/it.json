@@ -1324,7 +1324,7 @@
   },
   {
    "id": "spero-che",
-   "title": "Spero che vada bene",
+   "title": "Spero che sia vero",
    "canDo": "Say what you hope, think and doubt, and react to other people's news",
    "place": "pisa",
    "needs": [
@@ -1545,7 +1545,7 @@
      "lesson": "it-b1/chi-studia-impara"
     },
     {
-     "lesson": "it-b1/poiche-dato-che"
+     "lesson": "it-b1/dato-che"
     },
     {
      "story": "it-b1/studiare-perche-storia"
