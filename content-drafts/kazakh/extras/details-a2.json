@@ -61,6 +61,24 @@
    "wrong": "Шамаданым жоғалтты.",
    "right": "Шамаданым жоғалды.",
    "reason": "Жоғалу is to get lost, жоғалту to lose something."
+  },
+  {
+   "unit": "auyl",
+   "wrong": "Мен ауылда тұратын.",
+   "right": "Мен ауылда тұратынмын.",
+   "reason": "With мен the ending -мын stays after -атын."
+  },
+  {
+   "unit": "oqu",
+   "wrong": "Мен келмедім, өйткені ауырғаннан.",
+   "right": "Мен келмедім, өйткені ауырдым.",
+   "reason": "After өйткені comes a whole sentence of its own."
+  },
+  {
+   "unit": "oqu",
+   "wrong": "Мен оқымақшы.",
+   "right": "Мен оқымақшымын.",
+   "reason": "The ending -мын stays after -мақшы."
   }
  ]
 }

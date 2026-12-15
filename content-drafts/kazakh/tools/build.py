@@ -37,7 +37,7 @@ def infinitive(st):
     if last in "қкп": return st[:-1] + {"қ": "ғ", "к": "г", "п": "б"}[last] + "у"  # шық- шығу, тап- табу
     return st + "у"
 VERB = re.compile(r"<(v|vaux|vbser)>")
-UNKNOWN = {"шамадан": "қазан"}
+UNKNOWN = {"шамадан": "қазан", "кептеліс": "жеміс", "каталог": "аналог"}
 def readings(tok):
     """[(headword, tags)] for a word as written."""
     for new, like in UNKNOWN.items():  # a word the analyser lacks is read as one it knows that takes the same endings
@@ -127,6 +127,7 @@ def parse(text, at, known=None, extra=(), usable=None):
     # whole phrases first, then a phrase whose last word carries an ending (аяқ киім-ді, ашық хат-ты)
     for seq, cid, whole in [(*c, True) for c in CHUNK] + [(*c, False) for c in CHUNK if c[1] in INFLECT]:
         if usable is not None and cid not in usable: continue
+        if LEVEL != "a1" and cid == "al": continue  # ал is the verb, or while
         for i in range(len(low) - len(seq) + 1):
             if (low[i:i + len(seq)] == seq if whole else low[i:i + len(seq) - 1] == seq[:-1] and low[i + len(seq) - 1].startswith(seq[-1])) and not any(j in part or j in fmap for j in range(i, i + len(seq))):
                 for j in range(i, i + len(seq)): part[j] = cid
@@ -135,6 +136,7 @@ def parse(text, at, known=None, extra=(), usable=None):
     for i, t in enumerate(toks):
         if i in part: words.append((t, None, ["chunk:" + part[i]])); continue
         rs = readings(t); tags = []
+        if LEVEL != "a1" and low[i] == "ал" and i not in fmap: fmap[i] = "алу" if re.search(r"[.,!?]$", t) or i == len(toks) - 1 else "ал"
         if i not in fmap and (EDGE.sub("", t) in NAMES or EDGE.sub("", t).startswith("Астана")) and not (i == 0 and t == "Астана,"): fmap[i] = ""
         if i in fmap:
             lemma = fmap[i] or None
@@ -155,7 +157,7 @@ def parse(text, at, known=None, extra=(), usable=None):
                     return (len(os.path.commonprefix([st, low[i]])), "v" not in cands[l])
                 # a finite verb at the end of a clause; a particle before its look-alike verb
                 verbs = [l for l in hit if set(cands[l]) & {"aor", "ifi", "imp", "opt", "past"} and set(cands[l]) & {"v", "vaux"}] if re.search(r"[.,!?…»]$", t) or i == len(toks) - 1 else []
-                lemma = "ол" if "ол" in hit else "да" if "да" in hit else max(verbs or hit, key=keeps); picked.append(f"{at} {t} → {lemma} (not {', '.join(x for x in hit if x != lemma)})")
+                lemma = "қалу" if {"қалу", "қалау"} <= set(hit) and words and "gna_perf" in words[-1][2] else "ол" if "ол" in hit else "да" if "да" in hit else max(verbs or hit, key=keeps); picked.append(f"{at} {t} → {lemma} (not {', '.join(x for x in hit if x != lemma)})")
             elif len(hit) > 1: lemma = hit[0]; errors.append(f"{at} \"{t}\" could be {hit}: name one with {{}}")
             elif EDGE.sub("", t)[:1].isupper() or EDGE.sub("", t).isdigit():
                 lemma = None
@@ -177,7 +179,7 @@ def parse(text, at, known=None, extra=(), usable=None):
         if LEVEL != "a1":
             if prev and toks[i - 1].lower() in ("келе", "бара", "апара", "әкеле") and low[i].startswith("жатыр"): tags = {"мын": ["p1", "sg"], "мыз": ["p1", "pl"], "сың": ["p2", "sg"], "сыз": ["p2", "sg"]}.get(low[i][5:], []) + ["progressive"]
             # мен, бен, пен between two things is and, not I
-            if low[i] in ("бен", "пен") or low[i] == "мен" and i and nxt and not re.search(r"[,.!?—]$", toks[i - 1]) and any({"nom"} <= set(gg) and set(gg) & {"n", "np", "ger"} for _, gg in readings(toks[i - 1])) and not any({"p1", "sg"} <= set(gg) for j, x in enumerate(toks) if j != i for _, gg in readings(x)): lemma, tags = "пен", ["cnjcoo"]
+            if low[i] in ("бен", "пен") or low[i] == "мен" and i and nxt and toks[i - 1][0].isupper() and toks[i + 1][0].isupper() and not toks[i - 1].endswith(",") or low[i] == "мен" and i and nxt and nxt not in ("үшін", "туралы", "сияқты", "де", "да") and not re.search(r"[,.!?—]$", toks[i - 1]) and any({"nom"} <= set(gg) and set(gg) & {"n", "np", "ger"} for _, gg in readings(toks[i - 1])) and not any({"p1", "sg"} <= set(gg) for j, x in enumerate(toks) if j != i for _, gg in readings(x)): lemma, tags = "пен", ["cnjcoo"]
         if lemma in NUM and low[i].endswith(("нші", "ншы")): tags = ["num", "ord"]
         for case in ("acc", "gen", "dat", "loc", "abl", "ins"):
             if lemma and not set(tags) & {"acc", "gen", "dat", "loc", "abl", "ins", "v", "vaux", "cop"}: tags = next((g for g in options_ if case in g and "n" in g), tags)
@@ -306,6 +308,10 @@ def literal(word, lemma, g, first=False, after="", plural=False):
         if bare(word) in ("бен", "пен") or lemma == "пен": return "and"
         if bare(word) == "солға": return "to the left"
         if lemma == "жоқ" and after == "past": return "not"
+        if lemma == "ал": return "and, while"
+        if bare(word) in ("тұр", "жатыр", "отыр", "жүр") and not word.endswith("!"): return {"тұр": "stand", "жатыр": "lie", "отыр": "sit", "жүр": "go about"}[bare(word)] if plural else {"тұр": "stands", "жатыр": "lies", "отыр": "sits", "жүр": "goes about"}[bare(word)]
+        if bare(word) == "тұр": return "get up"
+        if {"cop", "p2"} <= g and bare(word).endswith(("сыз", "сіз")) and not word.endswith(("?", ".", "!")) and re.sub(r"(сыз|сіз)$", "", bare(word)) == lemma: return "without " + b
         if lemma == "тұру" and per is None and not g & {"ger", "imp"}: b = "to stand"
         if bare(word).endswith(("дікі", "тікі", "нікі")): return {"кім": "whose"}.get(lemma, b + "’s")
     if b.startswith("to ") and ("v" in g or "vaux" in g):
@@ -326,22 +332,22 @@ def literal(word, lemma, g, first=False, after="", plural=False):
         if "imp" in g: return ("don’t " if neg else "") + v + tail
         if "opt" in g and "p1" in g: return f"let {'us' if subj == 'we' else 'me'} {'not ' if neg else ''}{v}{tail}"
         if "prc_vol" in g: return f"{'my' if 'p1' in g or 'px1sg' in g else 'your' if 'p2' in g or 'px2sg' in g else 'his/her'} wish to {v}{tail}"
-        if "gna_cond" in g or "prc_cond" in g: return f"if {subj or 'he/she'} {v}{tail}"
+        if "gna_cond" in g or "prc_cond" in g: return f"if {subj} {v}{tail}" if subj else f"if {S3(v)}{tail}"
         if g & {"prc_impf", "gna_impf"}: return f"{v if after == 'can' else S3(v)}{tail}"
         if g & {"gna_perf", "prc_perf"}: return f"{ing(v)}{tail}"
-        if "gna_until" in g: return f"until {v}{tail}-ing"
+        if "gna_until" in g: return f"until {ing(v)}{tail}"
         if "fut_plan" in g: return f"{subj or 'he/she'} intend{'' if subj else 's'} to {v}{tail}"
-        if "ger_past" in g and "loc" in g: return f"when {v}{tail}-ing"
+        if "ger_past" in g and "loc" in g: return f"when {ing(v)}{tail}"
         if "ger_past" in g and "abl" in g: return f"from having {past(v)}{tail}"
         if "opt" in g: return f"let {'them' if 'pl' in g else 'him/her'} {v}{tail}"
         if "past" in g: x = f"hasn’t {v}{tail}" if neg else f"{past(v)}{tail}"; return f"{subj} {x}" if subj else x
-        if g & {"pih", "gpr_impf"}: return f"{'not ' if neg else ''}{v}{tail}-ing"
+        if g & {"pih", "gpr_impf"}: return f"{'not ' if neg else ''}{ing(v)}{tail}" if not subj and not word.endswith((".", "?", "!", ",")) else f"{subj + ' ' if subj else ''}used {'not ' if neg else ''}to {v}{tail}"
         if "gpr_past" in g or "ger_past" in g: b = f"{past(v)}{tail}"
         if "ger" in g: b = f"to {v}{tail}"
     if "comp" in g: b = ("rather " + b) if re.search(r"[лдт][ае]у$", bare(word)) else dict(good="better", bad="worse", many="more", little="less").get(b) or (b + "er" if b in ("cheap", "warm", "small", "fast", "slow", "cold", "long", "short", "new", "old", "strong", "quiet", "near", "clean", "high", "low", "light") else dict(big="bigger", hot="hotter", easy="easier", heavy="heavier", tasty="tastier", late="later", early="earlier").get(b) or "more " + b)
     if "sim" in g and lemma != bare(word): return "like " + b
     own = next((o for t, o in (("px1sg", "my"), ("px2sg", "your"), ("px1pl", "our"), ("px2pl", "your"), ("px3sp", "its")) if t in g), None)
-    if "pl" in g and not g & {"cop", "prn"} and not b.endswith("s"): b = {"child": "children", "person": "people", "man": "men", "woman": "women", "leaf": "leaves", "wolf": "wolves"}.get(b, b[:-1] + "ies" if re.search(r"[^aeiou]y$", b) else b + "es" if re.search(r"(sh|ch|x)$", b) else b + "s")
+    if "pl" in g and not g & {"cop", "prn"} and not b.endswith("s") and not b.startswith("the ") and not b.endswith(" people"): b = {"child": "children", "person": "people", "man": "men", "woman": "women", "leaf": "leaves", "wolf": "wolves", "fisherman": "fishermen", "tooth": "teeth", "foot": "feet"}.get(b, b[:-1] + "ies" if re.search(r"[^aeiou]y$", b) else b + "es" if re.search(r"(sh|ch|x)$", b) else b + "s")
     if own: b = f"{own} {b}"
     for t, pre in (("loc", "at "), ("dat", "to "), ("abl", "from "), ("ins", "with "), ("gen", "of "), ("acc", "")):
         if t in g: b = b if t == "dat" and b.startswith("to ") else pre + b; break

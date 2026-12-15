@@ -1,0 +1,195 @@
+# unit auyl | Ауылда
+== auyl-omiri | Ауыл өмірі | places | -
+c kk-a2.habit | Used to: -атын, -етін, after a vowel -йтын, plus who: Мен ауылда тұратынмын, I used to live in the village.
+w бақша | garden | garden
+w құдық | well | well, for water
+w шөп | grass, hay | grass; hay
+w қора | barn | barn, shed for animals
+w отын | firewood | firewood
+w ауа | air | air
+w тұрғын | resident | resident: ауыл тұрғындары
+w үнемі | always | always, all the time
+w шаруа | farmer; farm work | a farmer; also household and farm work
+s Мен бұрын ауылда тұратынмын. | I used to live in a village. | w=Мен бұрын ауылда тұратынсың.; Мен бұрын ауылда тұретінмін.
+s Біз күн сайын бақшада жұмыс істейтінбіз. | We used to work in the garden every day.
+s Бақшада алма мен қияр өседі. | Apples and cucumbers grow in the garden.
+s Бақшаны кім күтеді? | Who looks after the garden?
+s Әжем суды құдықтан алатын. | My grandmother used to get water from the well. | w=Әжем суды құдықтан алатынмын.; Әжем суды құдықтан алетін.
+s Құдықтың суы суық әрі таза. | The water of the well is cold and clean.
+s Жылқылар шөп жейді. | The horses eat grass.
+s Біз жазда шөп жинаймыз. | In summer we bring in the hay.
+s Сиырлар қорада тұр. | The cows are in the barn.
+s Қора үйдің артында. | The barn is behind the house.
+s Атам отын дайындап жатыр. | My grandfather is getting the firewood ready.
+s Қысқа отын жеткілікті ме? | Is there enough firewood for the winter?
+s Ауылдың ауасы таза. | The air in the village is clean.
+s Терезені ашшы, ауа кірсін. | Open the window, let some air in.
+s Ауылда екі мың тұрғын бар. | The village has two thousand residents.
+s Бұл қаланың тұрғындары қонақжай. | The people of this town are hospitable.
+s Ол үнемі күліп жүреді. | She’s always laughing.
+s Мұнда үнемі жел соғады. | The wind always blows here.
+s Ауылда шаруа көп. | There’s a lot of work in a village. | l=at village/farm work/many
+s Шаруалар ерте тұрады. | Farmers get up early.
+s Құдықтан су тартып берші. | Draw some water from the well for me.
+== mal | Мал бағу | nature | -
+c kk-a2.habit | Before a noun -атын says who or which: сүт беретін сиыр, a cow that gives milk; мал бағатын адам, a person who herds animals.
+w мал | livestock | livestock: horses, cattle, sheep, goats and camels
+w ешкі | goat | goat
+w бағу | to herd | to herd, to look after animals
+w қойшы | shepherd | shepherd, from қой, sheep
+w жайлау | summer pasture | summer pasture up in the hills, where families move with their animals
+w құлын | foal | foal
+w қозы | lamb | lamb
+w сауу | to milk | to milk
+w төл | young animals | the young born in spring
+w санау | to count | to count
+s Мал — шаруаның күші. | Livestock is a farmer’s strength.
+s Таңертең малды далаға шығарамыз. | In the morning we take the animals out to the steppe.
+s Біздің бес ешкіміз бар. | We have five goats.
+s Ешкі ағашқа шығып кетті! | The goat has climbed a tree!
+s Қой бағатын адамды қойшы дейді. | A person who herds sheep is called a shepherd.
+s Інім жазда қозы бағады. | In summer my younger brother looks after the lambs.
+s Қойшының иті ақылды. | The shepherd’s dog is clever.
+s Қойшы түнде де ұйықтамайды. | The shepherd doesn’t sleep at night either.
+s Жазда отбасымыз жайлауға көшеді. | In summer our family moves to the summer pasture. | w=Жазда отбасымыз жайлауда көшеді.; Жазда отбасымыз жайлауға көшемін.
+s Жайлауда ауа салқын. | The air is cool on the summer pasture.
+s Кеше құлын туды. | A foal was born yesterday.
+s Құлын анасының жанында жүр. | The foal is walking beside its mother.
+s Қозы кішкентай, бірақ тез жүгіреді. | The lamb is small, but it runs fast.
+s Апам сиыр сауып жатыр. | My apa is milking the cow.
+s Сиырды күніне екі рет сауады. | A cow is milked twice a day.
+s Көктемде төл көп болады. | In spring there are many young animals.
+s Төлді жылы қорада ұстаймыз. | We keep the young ones in a warm barn.
+s Кешке малды санаймыз. | In the evening we count the animals.
+s Жүзге дейін сана! | Count to a hundred!
+s Сүт беретін сиыр қайда? | Where’s the cow that gives milk? | w=Сүт береді сиыр қайда?; Сүт беретін сиырды қайда?
+w салқын | cool | cool, fresh
+s Салқын су ішкің келе ме? | Would you like some cool water?
+== ui-sharuasy | Үй шаруасы | home | -
+w шелек | bucket | bucket
+w тасу | to carry | to carry, load after load
+w сыпыру | to sweep | to sweep
+w тазалау | to clean | to clean, from таза, clean
+w кір | washing, dirt | dirt; dirty clothes, the washing: кір жуу
+w кептіру | to dry | to dry something
+w суару | to water | to water plants or animals
+w бөлісу | to share | to share, to divide between you
+w кезекпен | in turns | in turns, from кезек, turn
+w міндет | duty | duty, what one has to do
+w еріну | to be lazy | not to feel like doing something; with -ға
+s Шелекпен су тасимыз. | We carry water in a bucket.
+s Шелек бос па? | Is the bucket empty?
+s Бұрын балалар отын таситын. | Children used to carry firewood.
+s Едені сыпырып қойдым. | I’ve swept the floor.
+s Ауланы кім сыпырады? | Who sweeps the yard?
+s Сенбіде үй тазалаймыз. | On Saturdays we clean the house.
+s Балықты пышақпен тазалайды. | You clean fish with a knife.
+s Бүгін кір жуамын. | I’m doing the washing today.
+s Көйлегің кір екен. | Your shirt is dirty.
+s Кірді күнге кептіреміз. | We dry the washing in the sun.
+s Шашыңды кептіріп ал. | Dry your hair.
+s Гүлдерді суаруды ұмытпа. | Don’t forget to water the flowers.
+s Бақшаны кешке суарамыз. | We water the garden in the evening.
+s Үй жұмысын бөлісеміз. | We share the housework.
+s Нанды бөлісіп жедік. | We shared the bread.
+s Еденді жуып жатырмын. | I’m washing the floor.
+s Ыдысты кезекпен жуамыз. | We take turns washing the dishes.
+s Кезекпен сөйлеңіздер. | Speak one at a time. (polite)
+s Бұл — менің міндетім. | This is my duty.
+s Әр адамның өз міндеті бар. | Everyone has their own duty.
+s Ерінбе, тұр! | Don’t be lazy, get up!
+s Інім ыдыс жууға ерінеді. | My younger brother is too lazy to wash the dishes.
+w еден | floor | floor of a room
+== ozen-kol | Өзен, көл, теңіз | nature | -
+c kk-a2.with-without | -лы, -лі, -ды, -ді, -ты, -ті: having it: тұзды су, salt water. -сыз, -сіз: without it: сусыз жер, land without water.
+w теңіз | sea | sea
+w жаға | shore | shore, bank; also a collar
+w терең | deep | deep
+w мөлдір | clear | clear, of water or glass
+w құм | sand | sand
+w қайық | boat | boat
+w балықшы | fisherman | fisherman, from балық, fish
+w тұзды | salty | salty, from тұз, salt
+w құрғақ | dry | dry
+w қайта | again | again, back once more
+w толқын | wave | wave
+s Арал — тұзды көл, бірақ оны теңіз дейді. | The Aral is a salt lake, but it’s called a sea.
+s Теңіз суы тұзды болады. | Sea water is salty.
+s Жағада балалар ойнап жүр. | Children are playing on the shore.
+s Өзеннің екі жағасында ауыл бар. | There are villages on both banks of the river.
+s Бұл жер терең, абайла! | It’s deep here, be careful!
+s Көл терең бе? | Is the lake deep?
+s Көлдің суы мөлдір. | The water of the lake is clear.
+s Таудан мөлдір су келеді. | Clear water comes from the mountains.
+s Түйелер құмда жүреді. | Camels walk on sand.
+s Аяқ киімімде құм бар. | There’s sand in my shoes.
+s Қайықпен жүздік. | We went by boat.
+s Құмда ескі қайықтар жатыр. | Old boats are lying in the sand.
+s Балықшылар таңертең теңізге шығады. | The fishermen go out to sea in the morning.
+s Атам балықшы болған. | My grandfather was a fisherman.
+s Сусыз өмір жоқ. | There’s no life without water. | w=Су емес өмір жоқ.; Сусіз өмір жоқ.
+s Мұнда жаз ыстық әрі құрғақ. | Summer here is hot and dry.
+s Сүлгі құрғақ па? | Is the towel dry?
+s Теңіз қайта келді. | The sea has come back.
+s Қайта айтып беріңізші. | Say it again, please. (polite)
+s Бүгін толқын үлкен. | The waves are big today.
+s Толқыннан қорықпаймын. | I’m not afraid of the waves.
+== qala-men-auyl | Қала ма, ауыл ма? | places | -
+c kk-a2.compare | Two lives side by side: Қалада жұмыс көбірек, ал ауылда ауа тазарақ. There’s more work in the city, while the air is cleaner in the village.
+w шулы | noisy | noisy, from шу, noise
+w кептеліс | traffic jam | traffic jam
+w мүмкіндік | opportunity | possibility, opportunity, from мүмкін
+w көптеген | many | many, a great many
+w артықшылық | advantage | advantage
+w кемшілік | disadvantage | shortcoming, disadvantage
+w салыстыру | to compare | to compare; with -мен
+w өзгеру | to change | to change, to become different
+w қалған | the rest | the remaining, the rest
+w ше | and what about | asks back: Ал сен ше? And you?
+w жастар | young people | young people, from жас
+s Қала шулы, ауыл тыныш. | The city is noisy, the village is quiet.
+s Бұл көше тым шулы. | This street is too noisy.
+s Таңертең жолда кептеліс болады. | In the morning there are traffic jams.
+s Кептелісте бір сағат тұрдық. | We stood in a traffic jam for an hour.
+s Қалада мүмкіндік көбірек. | There are more opportunities in the city.
+s Кешке кептеліс жоқ. | In the evening there’s no traffic jam.
+s Маған мүмкіндік беріңізші. | Give me a chance, please. (polite)
+s Көптеген адам қалаға көшеді. | Many people move to the city.
+s Көптеген елде болдым. | I’ve been to many countries.
+s Ауылдың да артықшылығы бар. | The village has its advantages too.
+s Ең үлкен артықшылығы — таза ауа. | Its greatest advantage is clean air.
+s Кемшілігі неде? | What’s the disadvantage?
+s Әр жердің кемшілігі болады. | Every place has its disadvantages.
+s Екі қаланы салыстырайық. | Let’s compare the two cities.
+s Мені ағаммен салыстырма! | Don’t compare me with my brother!
+s Ауылымыз көп өзгерді. | Our village has changed a lot.
+s Сен өзгермепсің! | You haven’t changed!
+s Қалған ақшаны сақтадым. | I kept the rest of the money.
+s Қалғандары кейін келеді. | The rest will come later.
+s Жастар жұмыс іздеп кетеді. | The young people leave to look for work.
+s Мен ауылда тұрамын, ал сен ше? | I live in a village, and you?
+s Ауыл ше, ол да өзгерді ме? | What about the village, has it changed too?
+s Жастарға интернет керек. | Young people need the internet.
+story eshki | Ақылды ешкі
+l Том | Ата, бүгін мен мал бағамын! | Grandfather, today I’ll herd the animals!
+l Ата | Жақсы. Он бес ешкі бар. Кешке санап ал. | Good. There are fifteen goats. Count them in the evening.
+l Том | Оңай ғой! | That’s easy!
+l Том | Ата, он төрт ешкі ғана бар… Біреуі жоғалды! | Grandfather, there are only fourteen goats… One’s got lost!
+l Ата | Қорада қарадың ба? | Did you look in the barn?
+l Том | Қарадым. Құдықтың жанында да, бақшада да жоқ. | I did. It’s not by the well, and not in the garden.
+l Ата | Ал үйдің үстінде ше? | And on top of the house?
+l Том | Не? Ой, анау тұр! Ол қалай шықты? | What? Oh, there it is! How did it get up there?
+l Ата | Ол үнемі солай. Біз оны «бастық» дейміз. | It’s always like that. We call it “the boss”.
+l Том | Енді ол қалай түседі? | And how will it get down now?
+l Ата | Өзі түседі. Шелекке шөп сал. Бастықтың да асы керек! | It’ll come down by itself. Put some hay in the bucket. Even a boss needs his dinner!
+q How many goats were there in the morning? | fifteen; fourteen; five
+q Where was the goat? | on top of the house; in the barn; by the well
+q What do they call it? | the boss; the shepherd; the foal
+q How does it come down? | by itself, for some hay; Tom carries it; It jumps into the well.
+task auyl-qala | A Kazakh friend asks where life is better, in a city or in a village. Say where you lived before, name one good thing and one bad thing about it, and say where you’d like to live.
+a say where you lived before | тұратынмын; тұрдым; тұрғанмын; өстім; өскенмін
+a name a good thing | артықшылығы; жақсы; таза; тыныш; әдемі; қызықты; көбірек; мүмкіндік
+a name a bad thing | кемшілігі; бірақ; шулы; кептеліс; қымбат; алыс; қиын
+a say where you want to live | тұрғым келеді; қалада; ауылда
+m Бұрын мен ауылда тұратынмын. Артықшылығы — таза ауа, ал кемшілігі — жұмыс аз. Қазір қалада тұрғым келеді.
+f Мен ауылда тұратын. | Мен ауылда тұратынмын. | With мен the ending -мын stays after -атын.

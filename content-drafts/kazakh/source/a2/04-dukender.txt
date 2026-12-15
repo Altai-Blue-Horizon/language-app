@@ -73,6 +73,7 @@ w пікір | opinion | opinion
 w айырмашылық | difference | difference
 w бірдей | the same | the same, equal
 w қайсы | which one | which one; mostly қайсысы, which of them
+w ал | and, while | while, and on the other hand: Бұл арзан, ал анау қымбат. After a verb ал is take
 w екеу | the two | two of them together; екеуі, both of them
 w әлде | or | or, in a question: Шай ма, әлде су ма?
 p meninshe | меніңше | in my opinion | in my opinion; сеніңше in yours, сіздіңше, politely
@@ -87,6 +88,8 @@ s Мұндай киім жазға ыңғайлы. | Clothes like this are comfo
 s Екеуінің айырмашылығы неде? | What’s the difference between the two?
 s Айырмашылық үлкен емес. | The difference isn’t big.
 s Қайсысы арзан? | Which one is cheap?
+s Бұл арзан, ал анау қымбат. | This one is cheap, while that one is expensive.
+s Мен қызылын алдым, ал сен? | I took the red one, and you?
 s Екеуі де үйде. | They’re both at home.
 s Екеуін де аламын. | I’ll take them both.
 s Екеуі бірдей тұрады. | Both cost the same. | l=both of them/the same/cost

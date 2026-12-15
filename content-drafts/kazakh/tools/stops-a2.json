@@ -28,5 +28,17 @@
 "tasks": [
 "zhol-vokzal"
 ]
+},
+"auyl": {
+"story": "eshki",
+"tasks": [
+"auyl-qala"
+]
+},
+"oqu": {
+"story": "tarih-emtihany",
+"tasks": [
+"oqu-zhospar"
+]
 }
 }

@@ -1,0 +1,195 @@
+# unit oqu | Оқу мен емтихан
+== pander | Сүйікті пән | school | -
+c kk-a2.because | Өйткені, because, opens the reason: Маған тарих ұнайды, өйткені ол қызықты. Сондықтан, so, opens the result.
+w пән | subject | school subject
+w математика | mathematics | mathematics
+w өйткені | because | because
+w сондықтан | so, therefore | so, therefore
+w ғылым | science | science
+w есеп | sum; account | a sum, a problem in maths; account, bill
+w оқулық | textbook | textbook
+w тапсырма | task, exercise | task, exercise: үй тапсырмасы, homework
+w түсіндіру | to explain | to explain, from түсіну, to understand
+w жаттау | to learn by heart | to learn by heart
+s Сүйікті пәнің қандай? | What’s your favourite subject?
+s Мектепте он пән бар. | There are ten subjects at school.
+s Маған математика қиын. | Maths is hard for me.
+s Математикадан бес алдым. | I got a five in maths.
+s Тарихты жақсы көремін, өйткені ол қызықты. | I like history because it’s interesting. | w=Тарихты жақсы көремін, бірақта ол қызықты.; Тарихқа жақсы көремін, өйткені ол қызықты.
+s Мен келмедім, өйткені ауырдым. | I didn’t come because I was ill.
+s Ауырдым, сондықтан үйде қалдым. | I was ill, so I stayed at home.
+s Жаңбыр жауды, сондықтан біз кешіктік. | It rained, so we were late.
+s Ғылымға қызығасың ба? | Are you interested in science?
+s Домбыра тарту — үлкен өнер. | Playing the dombyra is a great art.
+s Ғылым мен өнер бірге жүреді. | Science and art go together.
+s Бұл есеп тым қиын. | This sum is too hard.
+s Есепті екі минутта шығардым. | I solved the problem in two minutes.
+s Оқулығыңды аш. | Open your textbook.
+s Бұл оқулықта сурет көп. | There are a lot of pictures in this textbook.
+s Үй тапсырмасын жасадың ба? | Have you done your homework?
+s Тапсырма оңай болды. | The exercise was easy.
+s Мұғалім тағы бір рет түсіндірді. | The teacher explained it once more.
+s Маған осы сөзді түсіндіріп берші. | Explain this word to me, please.
+s Өлеңді жаттап алдым. | I’ve learned the poem by heart.
+s Күніне он сөз жаттаймын. | I learn ten words by heart every day.
+w өнер | art, skill | art; skill
+== emtihan | Емтихан | school | -
+c kk-a2.if | If: -са, -се, then who: барсам, if I go; барсаң, if you go; барса, if he or she goes; барсақ, if we go.
+w емтихан | exam | exam: емтихан тапсыру, to take an exam
+w тапсыру | to hand in; to take (an exam) | to hand over, to hand in; to take an exam
+w сәтті | successful | successful; good luck comes from the same word: сәттілік
+w қорытынды | result, conclusion | result, conclusion
+w үздік | excellent | excellent, the best
+w уайым | worry | worry
+w қобалжу | to be nervous | to be nervous, to be uneasy
+w құлау | to fall; to fail | to fall; to fail an exam: емтиханнан құлау
+w ұпай | point | point, score
+s Ертең емтиханым бар. | I have an exam tomorrow.
+s Емтиханды қашан тапсырасың? | When are you taking the exam?
+s Мен бес емтихан тапсырдым. | I took five exams.
+s Дәптеріңізді тапсырыңыз. | Hand in your exercise book. (polite)
+s Көп оқысаң, бәрі сәтті болады. | If you study a lot, everything will go well. | w=Көп оқысаңыз сен, бәрі сәтті болады.; Көп оқысам, бәрі сәтті болдым.
+s Бұл жыл мен үшін сәтті болды. | This year was a good one for me.
+s Қорытындысы жұмада белгілі болады. | The result will be known on Friday.
+s Қорытынды жаман емес. | The result isn’t bad.
+s Әсел — үздік оқушы. | Asel is an excellent pupil.
+s Мектепті үздік бітірдім. | I finished school with top marks.
+s Уайым керек емес. | There’s no need to worry.
+s Менің бір ғана уайымым бар. | I have only one worry.
+s Емтихан алдында қатты қобалжимын. | I’m very nervous before an exam.
+s Қобалжыма, сен дайынсың! | Don’t be nervous, you’re ready!
+s Том емтиханнан құлап қалды. | Tom failed the exam.
+s Абайла, құлап қаласың! | Careful, you’ll fall!
+s Жүз ұпайдан тоқсан алдым. | I got ninety points out of a hundred.
+s Маған бір ұпай жетпеді. | I was one point short.
+s Уақытым болса, көмектесемін. | If I have time, I’ll help. | w=Уақытым болсам, көмектесемін.; Уақытым болса, көмектесесің.
+w белгілі | known | known, well known
+s Ол — белгілі ғалым. | He’s a well-known scientist.
+w ғалым | scientist, scholar | scientist, scholar
+s Ғалым болғым келеді. | I want to become a scientist.
+== mektep-erezhesi | Мектеп ережесі | school | -
+c kk-a2.may | May I: -сам бола ма? Шықсам бола ма? May I go out? You may: -саң болады. Not allowed: -уға болмайды.
+w ереже | rule | rule
+w тиіс | must | must, have to; stands after -у with who: мен баруым тиіс, or after -уға: баруға тиіспін
+w міндетті | obligatory | obligatory; міндетті түрде, without fail
+w форма | uniform; form | school uniform; form
+w үзіліс | break | break between lessons
+w тәртіп | order, discipline | order, discipline
+w рұқсатсыз | without permission | without permission, from рұқсат and -сыз
+w сырт | outside | outside: сыртта, outdoors; сыртқа шығу, to go out
+w өту | to pass | to pass, to go through; of a lesson, to take place
+w ескерту | to warn, to remind | to warn, to remind
+s Мектептің ережесі қандай? | What are the school’s rules?
+s Бұл — маңызды ереже. | This is an important rule.
+s Сабаққа уақытында келуге тиіспіз. | We must come to lessons on time.
+s Оқушы ережені білуі тиіс. | A pupil must know the rule.
+s Форма міндетті емес. | The uniform isn’t obligatory.
+s Тарих пәні міндетті ме? | Is history compulsory?
+s Бізде форма көк түсті.{түс} | Our uniform is blue.
+s Мына форманы толтырыңыз. | Fill in this form. (polite)
+s Үзілісте тамақ ішеміз. | We eat during the break.
+s Үзіліс он минут. | The break is ten minutes.
+s Сыныпта тәртіп бар. | There’s order in the classroom.
+s Тәртіп сақтаңыздар! | Keep order, please! (polite)
+s Рұқсатсыз шығуға болмайды. | You can’t go out without permission.
+s Ол рұқсатсыз кетіп қалды. | He left without permission.
+s Терезені ашсам бола ма? | May I open the window? | w=Терезені ашсаң бола ма?; Терезені ашу бола ма?
+s Осында отырсаңыз болады. | You may sit here. (polite)
+s Сыртта ойнасаңдар болады. | You may play outside.
+s Сыртқа шықпа, суық. | Don’t go outside, it’s cold.
+s Сабақ қай бөлмеде өтеді? | Which room is the lesson in?
+s Біз көпірден өттік. | We crossed the bridge.
+s Мұғалім бізге екі рет ескертті. | The teacher warned us twice.
+s Маған ертең ескертіп жіберші. | Remind me tomorrow, please.
+w осында | here | here, in this place
+s Осында кел. | Come here.
+== zhosparym | Жоспарым бар | school | -
+c kk-a2.intend | I’m planning to: -мақшы, -мекші, -пақшы, -пекші, then who: Мен шетелде оқымақшымын, I’m planning to study abroad.
+w мақсат | aim, goal | aim, goal
+w шешім | decision | decision: шешім қабылдау, to make a decision
+w қабылдау | to accept, to receive | to accept, to receive
+w грант | grant | grant, a state scholarship
+w бағдарлама | programme | programme
+w магистратура | master’s course | master’s course
+w әрекет | action, effort | action, effort
+w үміт | hope | hope
+w орындау | to carry out | to carry out, to fulfil; to perform a song
+s Мен Астанада оқымақшымын. | I’m planning to study in Astana. | w=Мен Астанада оқымақшысың.; Мен Астанада оқымекшімін.
+s Жазда не істемекшісің? | What are you planning to do in the summer?
+s Басты мақсатым — қазақша сөйлеу. | My main aim is to speak Kazakh.
+s Мақсатың бар ма? | Do you have a goal?
+s Бұл — қиын шешім. | It’s a hard decision.
+s Біз бірге шешім қабылдадық. | We made a decision together.
+s Мені университетке қабылдады! | The university has accepted me!
+s Әсел грант алды. | Asel won a scholarship.
+s Грантсыз оқу қымбат. | Studying without a grant is expensive.
+s Шетелде оқығың келе ме? | Do you want to study abroad?
+s Шетелге шығу арман болды. | Going abroad was a dream.
+s Бағдарлама екі жылға арналған. | The programme lasts two years.
+s Бағдарламада не бар? | What’s in the programme?
+s Магистратураға түспекшімін. | I’m planning to do a master’s.
+s Магистратура ағылшынша ма? | Is the master’s in English?
+s Әрекет етсең, бәрі болады. | If you make an effort, everything works out.
+s Әрекетсіз арман — тек арман. | A dream without action is only a dream.
+s Үмітім бар. | I have hope.
+s Үмітіңді жоғалтпа. | Don’t lose hope.
+s Уәдемді орындадым. | I kept my promise.
+s Жоспарды орындау керек. | The plan has to be carried out.
+w басты | main | main, chief, from бас, head
+s Басты сұрақ — ақша. | The main question is money.
+== kitaphanada | Кітапханада | school | -
+w оқырман | reader | reader
+w каталог | catalogue | catalogue
+w сөре | shelf | shelf
+w мерзім | term, deadline | fixed time, deadline
+w тіркелу | to register | to register, to sign up
+w роман | novel | novel
+w ертегі | fairy tale | fairy tale
+w аударма | translation | translation
+w парақ | page, sheet | sheet of paper, page
+w автор | author | author
+s Оқырман билетіңіз бар ма? | Do you have a library card? (polite)
+s Бұл кітаптың оқырмандары көп. | This book has many readers.
+s Каталогты қарап көріңіз. | Have a look at the catalogue. (polite)
+s Бұл каталог ескі. | This catalogue is old.
+s Каталог сайтта бар. | The catalogue is on the website.
+s Кітап жоғарғы сөреде тұр. | The book is on the upper shelf.
+s Сөреден ертегілерді алып берші. | Get me the fairy tales from the shelf, please.
+s Кітаптың мерзімі өтіп кетті. | The book is overdue.
+s Мерзімі қанша? | What’s the loan period?
+s Алдымен тіркелу керек. | First you have to register.
+s Мен кеше сайтта тіркелдім. | I registered on the website yesterday.
+s Бұл роман қазақша жазылған. | This novel is written in Kazakh.
+s Романды бір күнде оқып шықтым. | I read the novel in one day.
+s Әжем ертегі айтатын. | My grandmother used to tell fairy tales.
+s Аудармасы бар ма? | Is there a translation?
+s Аударма жақсы шықты. | The translation came out well.
+s Бұл романда үш жүз парақ бар. | There are three hundred pages in this novel.
+s Бір парақ қағаз беріңізші. | Give me a sheet of paper, please. (polite)
+s Автор қай елден? | Which country is the author from?
+s Авторының есімін ұмыттым. | I’ve forgotten the author’s name.
+w қағаз | paper | paper
+s Қағазға жазып ал. | Write it down on paper.
+story tarih-emtihany | Тарих емтиханы
+l Том | Асан, ертең тарихтан емтихан бар! Мен қатты қобалжып жүрмін. | Asan, there’s a history exam tomorrow! I’m really nervous.
+l Асан | Уайымдама. Қайталасақ, бәрі сәтті болады. | Don’t worry. If we revise, it’ll all go well.
+l Том | Мен бүкіл оқулықты жаттап алмақшымын! | I’m planning to learn the whole textbook by heart!
+l Асан | Бір түнде ме? Үш жүз парақ бар ғой! | In one night? There are three hundred pages!
+l Том | Сондықтан кофе ішіп, таңертеңге дейін оқимын. | So I’ll drink coffee and read until morning.
+l Асан | (ертеңіне) Том, емтихан қалай өтті? | (the next day) Tom, how did the exam go?
+l Том | Білмеймін. Мен оны тапсырған жоқпын. | I don’t know. I didn’t take it.
+l Асан | Неге? | Why not?
+l Том | Ұйықтап қалдым, өйткені түнде ұйықтамадым. Бірақ түсімде тоқсан ұпай алдым! | I overslept, because I didn’t sleep at night. But in my dream I got ninety points!
+g бүкіл | whole
+g кофе | coffee
+q What exam was it? | history; maths; Kazakh
+q What was Tom’s plan? | to learn the whole textbook by heart; to sleep early; to ask the teacher
+q Why didn’t he take the exam? | He overslept.; He was ill.; He forgot the room.
+q Where did he get ninety points? | in his dream; in the exam; at home with Asan
+task oqu-zhospar | Talk to a friend about your studies or something you’re learning. Say what you study, say why, and say what you plan to do next.
+a say what you study | оқимын; үйренемін; үйреніп жүрмін; оқып жүрмін; пәнім; тапсырамын
+a say why | өйткені; сондықтан; үшін
+a say what you plan | мақшымын/мекшімін/оқымақшымын/бармақшымын; жоспарым; мақсатым; келеді; тапсырмақшымын; түспекшімін; істемекшімін; үйренбекшімін
+m Мен қазақ тілін үйреніп жүрмін, өйткені отбасымен қазақша сөйлескім келеді. Келесі жылы Алматыға бармақшымын.
+f Мен келмедім, өйткені ауырғаннан. | Мен келмедім, өйткені ауырдым. | After өйткені comes a whole sentence of its own.
+f Мен оқымақшы. | Мен оқымақшымын. | The ending -мын stays after -мақшы.
