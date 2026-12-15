@@ -15,7 +15,7 @@ const read = (path) => JSON.parse(readFileSync(path, "utf8"));
 const packId = process.argv[2];
 const LEVELS = ["it-a1", "it-a2", "it-b1"];
 const meta = read(join(draft, "source", packId, "pack.json"));
-const earlierPacks = (packId === "it-a1" ? ["it-a1"] : LEVELS.slice(0, LEVELS.indexOf(packId))).map((id) => (id === "it-a1" ? read(join(root, "packs/it-a1.json")) : read(join(draft, "packs", `${id}.json`))));
+const earlierPacks = (packId === "it-a1" ? ["it-a1"] : LEVELS.slice(0, LEVELS.indexOf(packId))).map((id) => (id === "it-a1" && (packId === "it-a1" || !existsSync(join(draft, "packs/it-a1.json"))) ? read(join(root, "packs/it-a1.json")) : read(join(draft, "packs", `${id}.json`))));
 
 const problems = [];
 const notes = [];
@@ -109,7 +109,7 @@ const REFLEXIVE = { mi: "myself", ti: "yourself", si: "himself/herself", ci: "ou
 
 // Closer word-for-word lines ("I have begun to run", not "to to run"): rules made for B1
 const SUBJ = ["I ", "you ", "he/she ", "we ", "you ", "they "];
-const BETTER = packId === "it-b1" || packId === "it-a1" || Boolean(process.env.BETTER);
+const BETTER = true;
 // word-for-word lines put right by hand: "the sentence's opening words | word=gloss ; word=gloss"
 const mendedPath = join(draft, "source", packId, "literal.md");
 const MENDED = new Map((existsSync(mendedPath) ? readFileSync(mendedPath, "utf8") : "").split("\n").filter((l) => l.includes(" | ")).map((l) => { const [start, list] = l.split(" | "); return [start.trim(), { list: list.split(" ; ").map((x) => x.split("=").map((y) => y.trim())) }]; }));
@@ -121,19 +121,23 @@ function closer(tokens, b, en, readings) {
     if (t.name || t.gloss === undefined) return;
     const before = tokens[i - 1], w = b[i];
     // another sense of the word, where the English sentence says that one
-    if (t.lemma && !t.chunk && !t.own && glossOf.has(t.lemma) && en && !["essere", "avere", "fare", "lo", "il", "mai", "molto", "anche", "niente", "nessuno", "troppo", "poco", "suo", "a", "di", "in", "che"].includes(t.lemma) && !CLITICS[w]) {
+    if (t.lemma && !t.chunk && !t.own && glossOf.has(t.lemma) && en && !["essere", "avere", "fare", "lo", "il", "mai", "molto", "anche", "niente", "nessuno", "troppo", "poco", "suo", "a", "di", "in", "che", "come", "questo", "quello", "dovere", "potere", "volere", "piacere", "uno", "si"].includes(t.lemma) && !CLITICS[w]) {
       const stem = (x) => x.toLowerCase().replace(/^to /, "").split(" ")[0].replace(/(ied|ies|y)$/, "i").replace(/(e?s|e?d|ing|e)$/, "");
       const saidIn = en.toLowerCase().split(/[^a-z'’]+/).filter(Boolean).map(stem);
       const now = t.gloss.split(" ").map(stem);
       if (!now.some((x) => x.length > 2 && saidIn.includes(x))) {
         const g = glossOf.get(t.lemma).replace(/\([^)]*\)/g, "");
-        const other = g.split(/[;,]| or /).map((x) => x.trim()).filter(Boolean).find((x) => saidIn.includes(stem(x)) && stem(x).length > 2 && x.replace(/^to /, "").split(" ").length < 4 && !/one|some/.test(x));
+        const other = g.split(/[;,]| or /).map((x) => x.trim()).filter(Boolean).find((x) => saidIn.includes(stem(x)) && stem(x).length > 2 && x.replace(/^to /, "").split(" ").length < 4 && !/one|some|^(to )?have$/.test(x));
         if (other) {
           const base = other.replace(/^to /, "");
           if (t.person !== undefined || ["infinitive", "participle", "gerund"].includes(t.tense)) {
             const r = verbForms(t.lemma, `to ${base}`).find((x) => x.form === w && x.tense === t.tense && x.person === t.person);
             if (r) t.gloss = t.gloss.startsWith(SUBJ[t.person] ?? "#") ? r.gloss : r.plain;
-          } else t.gloss = t.number === "p" ? pluralEn(base) : base;
+          } else {
+            const said = t.number === "p" ? pluralEn(base) : base;
+            const led = /^(l'|un'|dell'|all'|nell'|sull'|dall'|quest'|quell'|d'|mezz')/.test(w) && /^((?:of|to|in|on|from|at|by)? ?(?:the|a|an|this|that|of|half an?)) /.exec(t.gloss);
+            t.gloss = led ? `${led[1]} ${said}` : said;
+          }
         }
       }
     }
@@ -182,6 +186,7 @@ function closer(tokens, b, en, readings) {
     if (w === "la" && t.lemma === "lo" && /^La/.test(t.text) && /\byou\b/i.test(en)) t.gloss = "you";
     if (w === "le" && (t.lemma === "lo" || t.lemma === "gli") && /^Le/.test(t.text) && /\byou\b/i.test(en)) t.gloss = "to you";
     if (w === "ci" && !t.chunk && t.gloss !== "each other" && !tokens[i + 1]?.lemma?.endsWith("rsi") && t.gloss !== "ourselves" && /\bus\b|\bour\b/i.test(en) && !/\bthere\b/.test(en)) t.gloss = "us";
+    if (["mi", "ti"].includes(w) && !t.chunk && t.gloss === REFLEXIVE[w] && tokens[i + 1]?.tense && !tokens[i + 1].lemma?.endsWith("rsi") && tokens[i + 1].lemma !== "essere") t.gloss = CLITICS[w];
     if (w === "venti") t.gloss = "twenty";
     if (t.gloss === "piece of news" || t.gloss === "pieces of news") t.gloss = "news";
     if (t.number === "sp" && t.tense === "noun" && !t.joined) { const many = pluralEn(t.gloss); if (many !== t.gloss && new RegExp(`\\b${many}\\b`, "i").test(en)) t.gloss = many; }
