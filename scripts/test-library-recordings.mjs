@@ -2,13 +2,11 @@
 // library's files served from memory: the recordings of the sentences a new version still says word for word stay
 // with it until its own are published (a version is published before its recordings, so the catalog lists it without
 // them for a while), and stay when its own can't be fetched; its own replace them when they come; recordings taken off
-// a version on purpose go. Built from a slice of packs/path-nl.json and a recordings manifest made here for it (10 Dec
-// 2026: Lexicommons' run read path-nl's real manifest from its library, which our repository doesn't have; this one has the
-// same shape: one voice, emma, reading every sentence of the slice, each word timed in order).
+// a version on purpose go. Built from a slice of our Italian course, packs/it-a1.json (15 Dec 2026; before, Lexicommons' Dutch path),
+// and a recordings manifest made here for it, in the library's shape: one voice, a stand-in, reading every sentence of the slice,
+// each word timed in order.
 //   node scripts/test-library-recordings.mjs   (exit 0 = pass)
 
-// Dutch's grammar as the library has it, first: packs/path-nl.json uses its later patterns (scripts/fixtures/library-grammar.mjs).
-import "./fixtures/library-grammar.mjs";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -19,7 +17,7 @@ import { checkPack, packUrl, packVersion } from "../public/js/study/pack-format.
 import { audioUrl, audioVersion, fitAudio } from "../public/js/study/pack-audio.js";
 
 const APP = join(dirname(fileURLToPath(import.meta.url)), "..");
-const full = JSON.parse(readFileSync(join(APP, "packs/path-nl.json"), "utf8"));
+const full = JSON.parse(readFileSync(join(APP, "packs/it-a1.json"), "utf8"));
 
 // The first two lessons' sentences, as a pack of their own (no lessons): every one of them recorded.
 const slice = (pack) => {
@@ -28,11 +26,15 @@ const slice = (pack) => {
   return { ...rest, items: pack.items.filter((item) => ids.has(item.id)) };
 };
 const V1 = slice(full);
-// The next version says one recorded sentence differently ("Ja, graag." → "Ja, graag hoor."), and nothing else.
+// The next version says one recorded sentence differently ("Buongiorno, Giulia!" → "Buongiorno, Giulia mia!"), and nothing else.
 const V2 = structuredClone(V1);
-const changed = V2.items.find((item) => item.id === "l002-n1");
-changed.words = [...changed.words, ["hoor"]];
+const changed = V2.items.find((item) => item.id === "ciao-2");
+changed.words = [...changed.words, ["mia"]];
+changed.literal = [...changed.literal, ["my"]];
+changed.english = [...changed.english, 2];
 delete changed.text;
+delete changed.gap;
+delete changed.wrong;
 const checked1 = checkPack(V1).pack;
 const checked2 = checkPack(V2).pack;
 if (!checked1 || !checked2) throw new Error(`the slice doesn't pass: ${JSON.stringify((checked1 ? checkPack(V2) : checkPack(V1)).errors.slice(0, 2))}`);
@@ -46,7 +48,7 @@ const MANIFEST = {
   voices: {
     emma: {
       name: "Emma",
-      locale: "nl-NL",
+      locale: "it-IT",
       license: "CC BY-SA 4.0",
       credit: "A stand-in voice for this test",
       items: Object.fromEntries(
@@ -63,19 +65,19 @@ const MANIFEST = {
 const v1 = await packVersion(checked1);
 const v2 = await packVersion(checked2);
 const A1 = fitAudio(MANIFEST, checked1, { forLibrary: true });
-// The second version's own recordings: the first's, with "Ja, graag hoor." recorded anew (the same clip, a third word timed).
+// The second version's own recordings: the first's, with "Buongiorno, Giulia mia!" recorded anew (the same clip, a third word timed).
 const A2 = structuredClone(fitAudio(MANIFEST, checked2, { forLibrary: true }));
 for (const [slug, voice] of Object.entries(A2.voices)) {
-  const was = A1.voices[slug].items["l002-n1"];
-  voice.items["l002-n1"] = { ...was, words: [...was.words, [was.seconds - 0.1, was.seconds]] };
+  const was = A1.voices[slug].items["ciao-2"];
+  voice.items["ciao-2"] = { ...was, words: [...was.words, [was.seconds - 0.1, was.seconds]] };
 }
-const url1 = audioUrl("path-nl", v1, await audioVersion(A1));
-const url2 = audioUrl("path-nl", v2, await audioVersion(A2));
+const url1 = audioUrl("it-a1", v1, await audioVersion(A1));
+const url2 = audioUrl("it-a1", v2, await audioVersion(A2));
 
 // The library, as the catalog says now.
 const files = new Map([
-  [packUrl("path-nl", v1), V1],
-  [packUrl("path-nl", v2), V2],
+  [packUrl("it-a1", v1), V1],
+  [packUrl("it-a1", v2), V2],
   [url1, A1],
   [url2, A2],
 ]);
@@ -83,13 +85,13 @@ let entry = null;
 const failing = new Set();
 globalThis.fetch = async (url) => {
   const path = String(url);
-  const body = path === "/library/catalogue.json" ? { format: "lexicommons-catalogue", v: 1, books: [], lists: {}, packs: { nl: entry ? [entry] : [] } } : files.get(path);
+  const body = path === "/library/catalogue.json" ? { format: "lexicommons-catalogue", v: 1, books: [], lists: {}, packs: { it: entry ? [entry] : [] } } : files.get(path);
   if (!body || failing.has(path)) return new Response("Not found", { status: failing.has(path) ? 500 : 404 });
   return new Response(JSON.stringify(body), { status: 200, headers: { "Content-Type": "application/json" } });
 };
-const list = (version, audio) => ({ id: "path-nl", version, url: packUrl("path-nl", version), name: full.name, about: full.about, sentences: (version === v1 ? V1 : V2).items.length, ...(audio ? { audio } : {}) });
+const list = (version, audio) => ({ id: "it-a1", version, url: packUrl("it-a1", version), name: full.name, about: full.about, sentences: (version === v1 ? V1 : V2).items.length, ...(audio ? { audio } : {}) });
 const recorded = () => {
-  const audio = packAudio("path-nl");
+  const audio = packAudio("it-a1");
   return audio ? Object.fromEntries(Object.entries(audio.voices).map(([slug, voice]) => [slug, Object.keys(voice.items).sort()])) : null;
 };
 
@@ -114,7 +116,7 @@ const sync = async () => {
   return result;
 };
 
-setLearning("nl");
+setLearning("it");
 const ids1 = A1.voices.emma ? Object.keys(A1.voices.emma.items).sort() : [];
 
 await test("the first version arrives with its recordings", async () => {
@@ -131,10 +133,10 @@ await test("a new version listed before its recordings keeps those of every sent
   const now = recorded();
   ok(now, "no recordings at all: every line goes to the device's voice");
   for (const [slug, ids] of Object.entries(now)) {
-    ok(!ids.includes("l002-n1"), `${slug} still has the changed sentence's clip, whose timings are for other words`);
+    ok(!ids.includes("ciao-2"), `${slug} still has the changed sentence's clip, whose timings are for other words`);
     ok(ids.length === ids1.length - 1, `${slug}: ${ids.length} of ${ids1.length - 1}`);
   }
-  return `${now.emma.length} kept, l002-n1 left to the device`;
+  return `${now.emma.length} kept, ciao-2 left to the device`;
 });
 
 await test("its own recordings, when they can't be fetched, leave the kept ones as they are", async () => {
@@ -150,7 +152,7 @@ await test("its own recordings replace the kept ones when they come, the changed
   entry = list(v2, url2);
   await sync();
   const now = recorded();
-  ok(now && now.emma.includes("l002-n1") && now.emma.length === ids1.length, `recorded: ${JSON.stringify(now && now.emma.length)}`);
+  ok(now && now.emma.includes("ciao-2") && now.emma.length === ids1.length, `recorded: ${JSON.stringify(now && now.emma.length)}`);
 });
 
 await test("recordings taken off the version they were published for go", async () => {
