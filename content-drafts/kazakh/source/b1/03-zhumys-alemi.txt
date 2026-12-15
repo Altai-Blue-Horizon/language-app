@@ -1,0 +1,189 @@
+# unit zhumys-alemi | Жұмыс әлемі
+== tuiindeme | Түйіндеме және хат | work | -
+w түйіндеме | CV | CV, résumé
+w үміткер | candidate | candidate, from үміт, hope
+w талап | requirement | requirement, demand
+w мәлімет | information, data | information, data
+w білім | knowledge, education | knowledge; education: жоғары білім, higher education
+w лауазым | post, position | post, position; more formal than қызмет
+w ұсыныс | offer, suggestion | offer, suggestion, from ұсыну
+w сәйкес | suitable, according to | matching, suitable; according to; with -ға
+w байланысу | to get in touch | to get in touch; to be connected
+p qurmetpen | құрметпен | yours sincerely | closes a formal letter, before the name
+p bos-oryn | бос орын | vacancy | a free place; a job that is open
+s Түйіндемеңізді поштаға жіберіңіз. | Send your CV by mail. (polite)
+s Түйіндемеде тәжірибеңізді жазыңыз. | Write about your experience in the CV. (polite)
+s Бұл жұмысқа он үміткер бар. | There are ten candidates for this job.
+s Үміткер екі тіл білуі керек. | The candidate has to know two languages.
+s Талаптар қандай? | What are the requirements?
+s Бұл талап маған қиын емес. | This requirement isn’t hard for me.
+s Қосымша мәлімет керек болса, хабарласыңыз. | If you need more information, get in touch. (polite)
+s Мәліметтерді тағы бір рет тексердім. | I checked the data once more.
+s Менің жоғары білімім бар. | I have a university degree.
+s Бұл білім маған жұмыста керек болады. | I’ll need this knowledge at work.
+s Сізге қай лауазым қызықты? | Which post interests you? (polite)
+s Бұл лауазым жақында босайды. | This post will soon be free.
+s Сіздің ұсынысыңыз бізге ұнады. | We liked your offer. (polite)
+s Менің бір ұсынысым бар. | I have a suggestion.
+s Тәжірибем сіздің талаптарыңызға сәйкес. | My experience matches your requirements. (polite)
+s Жоспарға сәйкес жұмыс мамырда басталады. | According to the plan the work starts in May.
+s Сіздермен қалай байланысуға болады? | How can I get in touch with you? (polite)
+s Менімен осы нөмір арқылы байланысыңыз. | Get in touch with me on this number. (polite)
+s Құрметпен, Анна Браун. | Yours sincerely, Anna Brown.
+s Хатты «құрметпен» деп бітіремін. | I end the letter with “yours sincerely”.
+s Сіздерде бос орын бар ма? | Do you have a vacancy? (polite)
+s Бос орын туралы хабарландыруды оқыдым. | I read the announcement of the vacancy.
+== zhumysqa-suhbat | Жұмысқа сұхбат | work | -
+c kk-a2.because | Good answers give a reason: Неге дәл біз? Why us? Өйткені бұл жұмыс менің мамандығыма сәйкес.
+w дайындалу | to prepare oneself | to get ready; with -ға: сұхбатқа дайындалу
+w қызықтыру | to interest | to interest someone, from қызығу
+w шынайы | sincere | sincere, genuine
+w мақұлдау | to approve | to approve
+w жалдау | to hire, to rent | to hire; to rent
+w міндеттеме | commitment | commitment, obligation
+w еңбекақы | pay | pay, from еңбек, work, and ақы, payment
+w қабілет | ability | ability, talent
+w қабілетті | able | able, talented
+w алдағы | coming | coming, the one ahead
+s Мен сұхбатқа екі күн дайындалдым. | I prepared for the interview for two days.
+s Емтиханға қалай дайындаласың? | How do you prepare for an exam?
+s Сізді бұл жұмыста не қызықтырады? | What interests you about this job? (polite)
+s Бұл тақырып бәрін қызықтырды. | This topic interested everyone.
+s Шынайы жауап берген жөн. | It’s best to give a sincere answer.
+s Ол — шынайы дос. | He’s a genuine friend.
+s Директор жобаны мақұлдады. | The director approved the project.
+s Менің шешімімді бәрі мақұлдаған жоқ. | Not everyone approved of my decision.
+s Бұл компания жастарды жалдайды. | This company hires young people.
+s Біз қалада пәтер жалдаймыз. | We rent a flat in the city.
+s Сізде басқа міндеттеме бар ма? | Do you have any other commitments? (polite)
+s Бұл — үлкен міндеттеме. | It’s a big commitment.
+s Еңбекақы айына екі рет беріледі. | The pay is given twice a month.
+s Еңбекақы туралы соңында сұраған жөн. | It’s best to ask about pay at the end.
+s Оның тілге қабілеті бар. | She has an ability for languages.
+s Әр адамның өз қабілеті бар. | Everyone has their own talent.
+s Қабілетті оқушылар грант алады. | Talented pupils get a scholarship.
+s Сіз қабілетті үміткерсіз. | You’re an able candidate. (polite)
+s Алдағы аптада хабарласамыз. | We’ll be in touch in the coming week.
+s Алдағы жоспарыңыз қандай? | What are your plans for the future? (polite)
+== zhauapkershilik | Жауапкершілік | work | -
+c kk-b1.should-have | Looking back: -у керек еді, should have: Клиентке ертерек жазу керек еді, we should have written to the client earlier.
+w жауапкершілік | responsibility | responsibility
+w клиент | client | client, customer
+w тиянақты | thorough | thorough, careful in work
+w қадағалау | to supervise | to supervise, to keep an eye on
+w жоспарлау | to plan | to plan
+w келіссөз | negotiation | negotiation, from келісу and сөз
+w дербес | independent | independent, on one’s own
+w кезінде | during | during: жиналыс кезінде
+w сала | field, branch | field, branch of work
+s Бұл жұмыстың жауапкершілігі үлкен. | This job carries great responsibility.
+s Мен жауапкершіліктен қорықпаймын. | I’m not afraid of responsibility.
+s Клиентке ертерек жазу керек еді. | We should have written to the client earlier. | w=Клиентке ертерек жазу керек болады.; Клиентті ертерек жазу керек еді.
+s Бүгін үш клиент хабарласты. | Three clients got in touch today.
+s Сен маған айтуың керек еді! | You should have told me!
+s Дана өте тиянақты жұмыс істейді. | Dana works very thoroughly.
+s Тиянақты дайындық көп уақыт алады. | Thorough preparation takes a lot of time.
+s Жұмысты кім қадағалайды? | Who supervises the work?
+s Мен екі жобаны қадағалап жүрмін. | I’m supervising two projects at the moment.
+s Аптаны жексенбіде жоспарлаймын. | I plan the week on Sunday.
+s Уақытты дұрыс жоспарлау маңызды. | It’s important to plan your time well.
+s Келіссөз екі күнге созылды. | The negotiations lasted two days.
+s Келіссөзге аудармашы қатысты. | An interpreter took part in the negotiations.
+s Ол дербес жұмыс істей алады. | He can work independently.
+s Балалар дербес болғысы келеді. | Children want to be independent.
+s Жиналыс кезінде телефоныңызды өшіріңіз. | Switch off your phone during the meeting. (polite)
+s Демалыс кезінде хат оқымаймын. | I don’t read mail during my holidays.
+s Сіз қай салада жұмыс істейсіз? | Which field do you work in? (polite)
+s Бұл сала тез өсіп жатыр. | This field is growing fast.
+== zhinalysta | Жиналыста | work | -
+w хаттама | minutes | minutes of a meeting
+w қорыту | to sum up | to sum up; to digest
+w шешілу | to be solved | to be solved, to be decided
+w кейіннен | later on | later on, afterwards
+w қатысты | concerning | concerning; with -ға: бұл мәселеге қатысты
+w қысқаша | briefly | briefly, in short
+w тармақ | point, item | point, item of a list
+w бекіту | to confirm, to fix | to approve formally, to fix
+w әрқайсысы | each of them | each of them; әрқайсымыз, each of us
+p kun-tartibi | күн тәртібі | agenda | literally the order of the day
+p dauys-beru | дауыс беру | to vote | literally to give one’s voice
+s Бүгінгі күн тәртібінде үш тармақ бар. | There are three items on today’s agenda.
+s Күн тәртібі бәріне жіберілді. | The agenda was sent to everyone.
+s Жиналыстың күн тәртібі қандай? | What’s the agenda of the meeting?
+s Хаттаманы кім жазады? | Who’s writing the minutes?
+s Хаттамада бәрі анық жазылған. | Everything is written clearly in the minutes.
+s Айтылғанды қорытайық. | Let’s sum up what’s been said.
+s Сөзімді қорытып айтсам, жоба дайын. | To sum up, the project is ready.
+s Бұл мәселе кеше шешілді. | This problem was solved yesterday.
+s Бәрі бір күнде шешілмейді. | Not everything is solved in a day.
+s Кейіннен тағы сөйлесеміз. | We’ll talk again later.
+s Ол кейіннен бастық болды. | Later on he became the boss.
+s Бұл сұрақ маған да қатысты. | This question concerns me too.
+s Жобаға қатысты екі ұсыныс бар. | There are two suggestions concerning the project.
+s Қысқаша түсіндіріп беріңізші. | Explain it briefly, please. (polite)
+s Жоспарды қысқаша айтып өтемін. | I’ll go briefly through the plan.
+s Екінші тармаққа көшейік. | Let’s move on to the second item.
+s Жиналыс жоспарды бекітті. | The meeting approved the plan.
+s Мерзімін бекітіп алайық. | Let’s fix the date.
+s Әрқайсымыз өз пікірімізді айттық. | Each of us gave an opinion.
+s Әрқайсысы бес минут сөйледі. | Each of them spoke for five minutes.
+s Енді дауыс беру керек. | Now we have to vote.
+s Дауыс беру қашан басталады? | When does the voting start?
+w бүгінгі | today’s | today’s, of today
+s Бүгінгі жиналыс қысқа болды. | Today’s meeting was short.
+== kelisimshart | Келісімшарт | work | -
+w келісімшарт | contract | contract
+w салық | tax | tax
+w үстемақы | bonus | bonus, extra pay
+w сынақ | trial, test | trial, test: сынақ мерзімі, trial period
+w құқық | right | right; also law as a subject
+w төлем | payment | payment
+w айлық | monthly pay | monthly; monthly pay
+w ұзарту | to extend | to extend, to make longer
+w бұзу | to break, to spoil | to break (a rule, a contract), to spoil
+p qol-qoiu | қол қою | to sign | literally to put one’s hand
+s Келісімшартты екі рет оқып шықтым. | I read the contract through twice.
+s Келісімшарт бір жылға жасалады. | The contract is made for one year.
+s Осы жерге қол қою керек. | You have to sign here.
+s Алдымен оқу, сосын қол қою керек. | First read, then sign.
+s Оқымай, қол қоюға болмайды. | You mustn’t sign without reading.
+s Салықты кім төлейді? | Who pays the tax?
+s Салық бәріне бірдей емес. | The tax isn’t the same for everyone.
+s Жыл соңында үстемақы берілді. | A bonus was paid at the end of the year.
+s Үстемақы туралы уәде болған еді. | There had been a promise about a bonus.
+s Сынақ мерзімі үш ай. | The trial period is three months.
+s Сынақтан сәтті өттім. | I passed the trial.
+s Сіздің демалуға құқығыңыз бар. | You have a right to rest. (polite)
+s Құқығыңды біл! | Know your rights!
+s Төлем картаға түседі. | The payment goes onto your card.
+s Төлем неге кідірді? | Why was the payment late?
+s Айлығы аз болғандықтан, кетіп қалды. | She left because the pay was low.
+s Айлық он бесінде беріледі. | The monthly pay is given on the fifteenth.
+s Келісімді тағы бір жылға ұзарттық. | We extended the agreement for another year.
+s Мерзімін ұзартуға бола ма? | Can the deadline be extended?
+s Ережені бұзба. | Don’t break the rule.
+s Ол уәдесін бұзды. | He broke his promise.
+story tuiindeme-mysyq | Мысық жазған түйіндеме
+l Дана | Том, түйіндемеңді жібердің бе? | Tom, have you sent your CV?
+l Том | Иә, кеше түнде. Үш сағат жаздым, қатты шаршадым! | Yes, last night. I wrote for three hours, I was so tired!
+l Дана | Көрсетші… Том, мынау не? «Тәжірибем: ррррррр»? | Show me… Tom, what’s this? “My experience: rrrrrrr”?
+l Том | Ой! Мысық пернетақтада ұйықтап жатқан еді! | Oh! The cat had been sleeping on the keyboard!
+l Дана | Алдымен тексеру керек еді! | You should have checked it first!
+l Том | Енді не істеймін? Олар мені ешқашан алмайды. | What do I do now? They’ll never take me.
+l Дана | Күте тұр, жауап келіпті. Оқиын ба? | Wait, there’s an answer. Shall I read it?
+l Том | Оқы… | Read it…
+l Дана | «Құрметті Том! Түйіндемеңіз бізді күлдірді. Мысығыңызбен бірге сұхбатқа келіңіз. Біздің дүкен мысық тамағын сатады». | “Dear Tom! Your CV made us laugh. Come to an interview together with your cat. Our shop sells cat food.”
+l Том | Керемет! Бірақ енді мысыққа да келісімшарт керек пе? | Wonderful! But does the cat need a contract now too?
+g керемет | wonderful
+q What was wrong with the CV? | The cat had typed on it.; Tom had forgotten his name.; It was too long.
+q What should Tom have done? | checked it before sending; written it in English; asked Apa
+q What does the company do? | It sells cat food.; It sells laptops.; It teaches Kazakh.
+q Who is invited to the interview? | Tom and the cat; Tom and Dana; only the cat
+task zhumys-hat | Write a short letter for a job you’d like. Say which post you’re writing about, say what education and experience you have, say why you want this job, and close the letter politely.
+a say which post it is about | бос орын; лауазым; лауазымға; лауазымына; хабарландыру; хабарландыруды; орынға
+a say what education and experience you have | тәжірибем; білімім; бітірдім; істедім; болдым; жүрмін
+a say why you want the job | өйткені; себебі; сәйкес; қызықтырады; келеді
+a close the letter politely | құрметпен; рақмет
+m Құрметті директор! Мен мұғалім лауазымына үміткермін. Жоғары білімім бар, бес жыл мектепте жұмыс істедім. Бұл жұмысты қалаймын, себебі ол менің мамандығыма сәйкес. Жауабыңызды күтемін. Құрметпен, Анна Браун.
+f Ертерек келу керек болды еді. | Ертерек келу керек еді. | Should have is керек еді, nothing between.
+f Мен бұл жұмысқа қызықтырамын. | Бұл жұмыс мені қызықтырады. | Қызықтыру: the thing interests you; қызығу: you are interested in it.

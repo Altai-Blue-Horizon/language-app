@@ -37,8 +37,8 @@ def infinitive(st):
     if last in "қкп": return st[:-1] + {"қ": "ғ", "к": "г", "п": "б"}[last] + "у"  # шық- шығу, тап- табу
     return st + "у"
 VERB = re.compile(r"<(v|vaux|vbser)>")
-UNKNOWN = {"фонарь": "өзен", "бейнеқоңырау": "қоңырау", "қолданба": "бала", "тойхана": "бала", "шамадан": "қазан", "құрылысшы": "балықшы", "жақпа": "бала", "таблетка": "бала", "кептеліс": "жеміс", "каталог": "аналог"}
-UNKNOWN_VERBS = {"сақтан": "қуан", "күтін": "киін"}
+UNKNOWN = {"тұсаукесер": "дәптер", "тұсау": "тау", "жеңге": "кесе", "шілдехана": "бала", "қонақасы": "қозы", "қонақкәде": "кесе", "үлкендік": "көлік", "сүйінші": "әнші", "слайд": "сайт", "қымбатшылық": "артықшылық", "фонарь": "өзен", "бейнеқоңырау": "қоңырау", "қолданба": "бала", "тойхана": "бала", "шамадан": "қазан", "құрылысшы": "балықшы", "жақпа": "бала", "таблетка": "бала", "кептеліс": "жеміс", "каталог": "аналог"}
+UNKNOWN_VERBS = {"сендес": "кездес", "сіздес": "кездес", "сақтан": "қуан", "күтін": "киін"}
 def readings(tok):
     """[(headword, tags)] for a word as written."""
     for new, like in UNKNOWN.items():  # a word the analyser lacks is read as one it knows that takes the same endings
@@ -49,7 +49,7 @@ def readings(tok):
     for a in an(tok):
         first, *rest = a.split("+")
         lemma = first.split("<")[0]; tags = re.findall(r"<([^>]+)>", a)
-        if lemma == "е" and "cop" in tags: lemma = "емес" if "neg" in tags else lemma
+        if lemma == "е" and "cop" in tags: lemma = "емес" if "neg" in tags else "еді" if "ifi" in tags else "екен" if "ger_past" in tags or "evid" in tags else lemma
         elif VERB.search(first): lemma = infinitive(lemma)
         out.append((lemma.lower(), tags))
     return out
@@ -141,6 +141,7 @@ def parse(text, at, known=None, extra=(), usable=None):
         if i in part: words.append((t, None, ["chunk:" + part[i]])); continue
         rs = readings(t); tags = []
         if LEVEL != "a1" and t[:1].isupper() and i not in fmap and any(re.fullmatch(n + CASE_END, low[i]) for n in ENGLISH): fmap[i] = ""  # Асан, Асанның: a name, whatever else it looks like
+        if re.fullmatch(r"(\w)\1{3,}", low[i]): words.append((t, None, [])); continue  # a cat on the keyboard
         if LEVEL != "a1" and t in ("Ой,", "Ой!", "Ой…"): words.append((t, None, [])); continue  # oh!, not the word for thought
         if LEVEL != "a1" and low[i] == "ал" and i not in fmap: fmap[i] = "алу" if re.search(r"[.,!?]$", t) or i == len(toks) - 1 else "ал"
         if i not in fmap and (EDGE.sub("", t) in NAMES or EDGE.sub("", t).startswith("Астана")) and not (i == 0 and t == "Астана,"): fmap[i] = ""
@@ -165,7 +166,7 @@ def parse(text, at, known=None, extra=(), usable=None):
                 verbs = [l for l in hit if set(cands[l]) & {"aor", "ifi", "imp", "opt", "past"} and set(cands[l]) & {"v", "vaux"}] if re.search(r"[.,!?…»]$", t) or i == len(toks) - 1 or low[i + 1:i + 2] and low[i + 1] in ("ма", "ме", "ба", "бе", "па", "пе") else []
                 places = [l for l in hit if any(ll == l and {"loc", "n"} <= set(gg) for ll, gg in rs)]
                 after_ = [l for l in hit if l.endswith(("у", "ю")) and low[i].endswith(("ннан", "ннен")) and low[i + 1:i + 2] and low[i + 1] in ("кейін", "соң", "бұрын")]
-                lemma = next(x for x in hit if x in NUM) if low[i].endswith(("нші", "ншы")) and any(x in NUM for x in hit) or i and low[i - 1] in ("сағат",) and any(x in NUM for x in hit) else "қалу" if {"қалу", "қалау"} <= set(hit) and words and "gna_perf" in words[-1][2] else "ол" if "ол" in hit else "да" if "да" in hit else max(after_ or places or verbs or hit, key=keeps); picked.append(f"{at} {t} → {lemma} (not {', '.join(x for x in hit if x != lemma)})")
+                lemma = next(x for x in hit if x in NUM) if low[i].endswith(("нші", "ншы")) and any(x in NUM for x in hit) or i and low[i - 1] in ("сағат",) and any(x in NUM for x in hit) else "қалу" if {"қалу", "қалау"} <= set(hit) and words and "gna_perf" in words[-1][2] else "ол" if "ол" in hit else "да" if "да" in hit else max(after_ or places or [l for l in hit if re.search(r"[лдт][ае]р$", low[i]) and any(ll == l and {"pl", "n"} <= set(gg) for ll, gg in rs)] or verbs or hit, key=keeps); picked.append(f"{at} {t} → {lemma} (not {', '.join(x for x in hit if x != lemma)})")
             elif len(hit) > 1: lemma = hit[0]; errors.append(f"{at} \"{t}\" could be {hit}: name one with {{}}")
             elif EDGE.sub("", t)[:1].isupper() or EDGE.sub("", t).isdigit():
                 lemma = None
@@ -244,6 +245,21 @@ def concepts_of(words, used):
             if l == "жөн" and i and "ger_past" in {y for _, gg in readings(words[i - 1][0]) for y in gg}: x.append("kk-a2.should")
             if l == "болу" and i and "gna_cond" in {y for _, gg in readings(words[i - 1][0]) for y in gg}: x.append("kk-a2.may")
             if l == "шығар" or "fut" in g: x.append("kk-a2.probably")
+            prev_l = words[i - 1][1] if i else None; prev_g = {y for _, gg in readings(words[i - 1][0]) for y in gg} if i else set()
+            if l == "еді": x.append("kk-b1.would" if "fut" in prev_g else "kk-b1.should-have" if prev_l == "керек" else "kk-b1.had-done")
+            if "evid" in G and l != "екен": x.append("kk-b1.they-say")
+            if {"ger_perf", "abl"} <= G: x.append("kk-b1.because-of")
+            if "ger_past" in G and "ins" in G and low[i].endswith(("німен", "нымен")): x.append("kk-b1.although")
+            if l == "екен" and "gna_cond" in prev_g: x.append("kk-b1.if-only")
+            if re.search(r"[мбп](айынша|ейінше)$", low[i]) or "neg" in G and re.search(r"[мбп][ае]й$", low[i]) and nxt not in ("алу", "жату", "тұру", "жүру", "отыру"): x.append("kk-b1.without-doing")
+            if l and {"ger", "loc"} <= G and low[i].endswith(("уда", "уде")): x.append("kk-b1.in-progress")
+            if G & {"ger_past", "ger_impf"} and "acc" in G and any(y.startswith("px") for y in G): x.append("kk-b1.inside-question")
+            if "coop" in G or l in ("сендесу", "сіздесу"): x.append("kk-b1.each-other")
+            if G & {"gpr_past", "gpr_impf"} and i and nxt and i + 1 < len(words) and "n" in {y for _, gg in readings(words[i + 1][0]) for y in gg} and not re.search(r"[.,!?]$", w): x.append("kk-b1.which-i")
+            if l == "сонша": x.append("kk-b1.as-much")
+            if l == "ойлау" and prev_l == "деу": x.append("kk-b1.i-think")
+            if l in ("біреу", "әлдекім", "ешкім", "ештеңе", "нәрсе"): x.append("kk-b1.someone")
+            if "fut_plan" in G and low[i].endswith(("мақ", "мек", "бақ", "бек", "пақ", "пек")): x.append("kk-b1.about-to")
             if "pass" in G: x.append("kk-a2.is-done")
             if "opt" in G and "p1" in G: x.append("kk-a2.lets")
             elif "opt" in G: x.append("kk-a2.may-it")
@@ -311,6 +327,7 @@ def literal(word, lemma, g, first=False, after="", plural=False):
         rs = readings(word)
         if case and rs: return f"{case} {rs[0][0].capitalize()}"
         return EDGE.sub("", word)
+    if lemma == "еді": return {"p1": "I was", "p2": "you were"}.get(next((p for p in ("p1", "p2") if p in g), ""), "was")
     if lemma in LIT: return LIT[lemma] if len(g & {"loc", "dat", "abl", "ins", "gen", "acc"}) == 0 else next(p for c, p in (("loc", "at "), ("dat", "to "), ("abl", "from "), ("ins", "with "), ("gen", ""), ("acc", "")) if c in g) + {"gen": OWN, "x": OBJ}["gen" if "gen" in g else "x"].get(lemma, LIT[lemma])
     b = short(allgloss.get(lemma, "")) or EDGE.sub("", word)
     per = next(((p, "pl" if "pl" in g0[g0.index(p):] else "sg") for p in ("p1", "p2") if p in g), None)

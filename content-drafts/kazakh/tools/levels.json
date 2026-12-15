@@ -310,5 +310,367 @@
     ]
    }
   }
+ },
+ "b1": {
+  "name": "Kazakh B1",
+  "about": "Blue Horizon's own Kazakh course, B1: 15 units that build on A2, from a family's history to plans for the future. Standard Kazakh; Bayan-Ulgii forms as notes.",
+  "topics": {
+   "talk": "Everyday talk",
+   "people": "People and family",
+   "food": "Food and drink",
+   "money": "Money and numbers",
+   "time": "Time and days",
+   "places": "Places",
+   "travel": "Travel",
+   "home": "Home",
+   "work": "Work",
+   "school": "School and languages",
+   "body": "Body and health",
+   "things": "Things and clothes",
+   "free": "Free time",
+   "nature": "Weather and nature",
+   "feelings": "Feelings"
+  },
+  "patterns": {
+   "kk-a1.verb-last": {
+    "name": "The verb comes last",
+    "about": "A Kazakh sentence ends with its verb: who, when, where, what, then the verb. Мен үйде шай ішемін: I at home tea drink. A question keeps the same order.",
+    "after": []
+   },
+   "kk-a1.imperative": {
+    "name": "Telling someone to do something",
+    "about": "The bare verb tells a friend to do it (кел: come), -ыңыз, -іңіз or -ңыз tells someone you call сіз (келіңіз: please come), and -ма, -ме before it says don’t (барма, бармаңыз).",
+    "after": [
+     "vowel-harmony"
+    ]
+   },
+   "kk-a1.postpositions": {
+    "name": "Little words that come after",
+    "about": "English puts for, until and after before the noun; Kazakh puts үшін, дейін and кейін after it: сіз үшін (for you), кешке дейін (until evening), сабақтан кейін (after the lesson).",
+    "after": [
+     "dative",
+     "ablative"
+    ]
+   },
+   "kk-a1.numbers": {
+    "name": "Numbers, and one thing after them",
+    "about": "After a number the noun stays as it is, with no plural ending: екі алма (two apples), он кітап (ten books). Numbers are built left to right: жиырма бес (twenty-five).",
+    "after": []
+   },
+   "kk-a1.place-words": {
+    "name": "On, under, beside: place words",
+    "about": "Where English has on, under and beside, Kazakh has a noun with an owner: үстелдің үстінде, at the table’s top. The owner takes -ның, -дың, -тың and the place word -ында, -інде.",
+    "after": [
+     "genitive",
+     "possessive",
+     "locative"
+    ]
+   },
+   "kk-a1.must": {
+    "name": "Need to, must not: керек, болмайды",
+    "about": "The verb in -у plus керек says need to or must, and the person takes -ға, -ге: Маған демалу керек (to-me rest necessary). -уға, -уге болмайды says it isn’t allowed: Ішуге болмайды (to-drink it won’t do).",
+    "after": [
+     "dative"
+    ]
+   },
+   "kk-a2.has-done": {
+    "name": "What has happened: -ған",
+    "about": "-ған, -ген, -қан, -кен tells what happened without pointing to one moment: a fact, a life story, something you learned. Мен Таразда туғанмын (I was born in Taraz). -ды is for what you saw happen: Кеше келді (He came yesterday).",
+    "after": [
+     "past"
+    ]
+   },
+   "kk-a2.and-then": {
+    "name": "Did this and then that: -ып",
+    "about": "Two actions in a row: the first takes -ып, -іп or -п and no person, only the last verb is complete: Кітапты алып, үйге қайттым (I took the book and went home).",
+    "after": [
+     "past"
+    ]
+   },
+   "kk-a2.lets": {
+    "name": "Let’s: -йық",
+    "about": "-айық, -ейік or -йық says let’s: барайық (let’s go), бармайық (let’s not go). -айын, -ейін says let me: мен көмектесейін (let me help).",
+    "after": [
+     "kk-a1.imperative"
+    ]
+   },
+   "kk-a2.may-it": {
+    "name": "Let him, may it: -сын",
+    "about": "-сын, -сін asks for a third person or makes a wish: Асан келсін (let Asan come), Жолыңыз болсын! (may your way be good).",
+    "after": [
+     "kk-a1.imperative"
+    ]
+   },
+   "kk-a2.in-order-to": {
+    "name": "In order to: -у үшін",
+    "about": "The verb in -у with үшін says what for: Қазақша үйрену үшін Алматыға келдім (I came to Almaty to learn Kazakh).",
+    "after": [
+     "kk-a1.postpositions"
+    ]
+   },
+   "kk-a2.compare": {
+    "name": "More, than: -рақ and -дан",
+    "about": "Than is -дан, -ден on the thing compared with: Алматы Тараздан үлкен (Almaty is bigger than Taraz). -рақ, -рек makes it a little more: үлкенірек (somewhat bigger). Ең says the most.",
+    "after": [
+     "ablative"
+    ]
+   },
+   "kk-a2.when": {
+    "name": "When: -ғанда",
+    "about": "-ғанда, -генде, -қанда, -кенде says when or whenever: Мен келгенде, ол ұйықтап жатты (when I came, he was asleep).",
+    "after": [
+     "kk-a2.has-done"
+    ]
+   },
+   "kk-a2.after-doing": {
+    "name": "After doing: -ғаннан кейін",
+    "about": "-ғаннан, -геннен with кейін says after: Сабақ аяқталғаннан кейін (after the lesson ended).",
+    "after": [
+     "kk-a2.has-done",
+     "kk-a1.postpositions"
+    ]
+   },
+   "kk-a2.until-doing": {
+    "name": "Until, before: -ғанша",
+    "about": "-ғанша, -генше says until or before: Мен келгенше, күт (wait until I come).",
+    "after": [
+     "kk-a2.has-done"
+    ]
+   },
+   "kk-a2.habit": {
+    "name": "Used to, and the one who: -атын",
+    "about": "-атын, -етін, -йтын says used to: Біз ауылда тұратынбыз (we used to live in the village). Before a noun it says who or which: сүт сататын дүкен (a shop that sells milk).",
+    "after": [
+     "present-future"
+    ]
+   },
+   "kk-a2.intend": {
+    "name": "Intend to: -мақшы",
+    "about": "-мақшы, -мекші plus the person says I’m planning to: Мен оқымақшымын (I intend to study).",
+    "after": [
+     "copula"
+    ]
+   },
+   "kk-a2.if": {
+    "name": "If: -са",
+    "about": "-са, -се plus the person says if: Уақытың болса, кел (come if you have time), барсам (if I go).",
+    "after": [
+     "past"
+    ]
+   },
+   "kk-a2.these-days": {
+    "name": "These days: -ып жүр",
+    "about": "-ып with жүр says what someone has been doing for some time: Ол қазір Алматыда оқып жүр (she’s studying in Almaty at the moment). Compare жатыр, right now.",
+    "after": [
+     "present-continuous"
+    ]
+   },
+   "kk-a2.said-that": {
+    "name": "He said that: деп",
+    "about": "What was said stays as it was said, then деп and a verb of speaking: Ол «келемін» деп айтты (she said she was coming).",
+    "after": [
+     "past"
+    ]
+   },
+   "kk-a2.helpers": {
+    "name": "Small helper verbs: -ып бер, -ып көр",
+    "about": "After -ып some verbs lose their own meaning: -ып бер does it for someone (жазып берші: write it for me), -ып көр tries it (жеп көр: try it), -ып ал does it for oneself, -ып қой does it and leaves it done.",
+    "after": [
+     "kk-a2.and-then"
+    ]
+   },
+   "kk-a2.have-done": {
+    "name": "Make happen: -дыр, -т",
+    "about": "-дыр, -дір, -ғыз or -т makes someone or something do it: күлу to laugh, күлдіру to make laugh; оқу to study, оқыту to teach.",
+    "after": [
+     "present-future"
+    ]
+   },
+   "kk-a2.place-adjective": {
+    "name": "The one in, on, at: -дағы",
+    "about": "-дағы, -дегі turns a place into an adjective: қаладағы өмір (life in the city), үстелдегі кітап (the book on the table).",
+    "after": [
+     "locative"
+    ]
+   },
+   "kk-a2.is-done": {
+    "name": "Is done, was made: -ыл, -ын",
+    "about": "-ыл, -іл, -л or -ын, -ін, -н on the verb leaves out who did it: жазу to write, жазылу to be written; жасалған made. Menus, signs and recipes are full of it.",
+    "after": [
+     "kk-a2.has-done"
+    ]
+   },
+   "kk-a2.like": {
+    "name": "Like, as … as: -дай",
+    "about": "-дай, -дей, -тай, -тей says like or as: таудай үлкен (as big as a mountain), қардай ақ (white as snow).",
+    "after": [
+     "kk-a2.compare"
+    ]
+   },
+   "kk-a2.plural-you": {
+    "name": "You, all of you: сендер, сіздер",
+    "about": "Сендер is several friends, сіздер several people you call сіз. The verb takes -сыңдар, -сіңдер or -сыздар, -сіздер: Сендер қайда барасыңдар? (Where are you all going?)",
+    "after": [
+     "copula",
+     "present-future"
+    ]
+   },
+   "kk-a2.with-without": {
+    "name": "With and without: -лы, -сыз",
+    "about": "-лы, -лі, -ды, -ді, -ты, -ті say having it: тұзды (salty), ақылды (clever, having sense). -сыз, -сіз says without: тұзсыз (without salt), жұмыссыз (out of work).",
+    "after": [
+     "possessive"
+    ]
+   },
+   "kk-a2.because": {
+    "name": "Because, so: өйткені, сондықтан",
+    "about": "Өйткені opens the reason, сондықтан the result: Келмедім, өйткені ауырдым (I didn’t come because I was ill). Ауырдым, сондықтан келмедім (I was ill, so I didn’t come).",
+    "after": [
+     "past"
+    ]
+   },
+   "kk-a2.since": {
+    "name": "Since: -ғалы",
+    "about": "-ғалы, -гелі, -қалы, -келі says since something began: Алматыға келгелі (since I came to Almaty).",
+    "after": [
+     "kk-a2.has-done"
+    ]
+   },
+   "kk-a2.should": {
+    "name": "Had better: -ған жөн",
+    "about": "The verb in -ған, -ген with жөн gives advice: Демалған жөн (it would be best to rest). With дұрыс it means the same.",
+    "after": [
+     "kk-a2.has-done"
+    ]
+   },
+   "kk-a2.may": {
+    "name": "May I, you may: -са бола ма",
+    "about": "-са, -се with болады says it is allowed: Кірсем бола ма? (May I come in?) Отырсаңыз болады (You may sit down).",
+    "after": [
+     "kk-a2.if"
+    ]
+   },
+   "kk-a2.probably": {
+    "name": "Probably: -ар, шығар",
+    "about": "-ар, -ер, -р says will probably, and шығар after the word says I suppose: Ертең барармын (I’ll probably go tomorrow). Ол үйде шығар (He’s at home, I suppose).",
+    "after": [
+     "present-future"
+    ]
+   },
+   "kk-b1.had-done": {
+    "name": "Had done: -ған еді",
+    "about": "-ған еді or -ып еді puts one past before another: Мен келгенде, ол кетіп қалған еді (when I came, he had already left).",
+    "after": [
+     "kk-a2.has-done"
+    ]
+   },
+   "kk-b1.because-of": {
+    "name": "Because of doing: -ғандықтан",
+    "about": "-ғандықтан, -гендіктен puts the reason first in one word: Жаңбыр жауғандықтан, үйде қалдық (because it rained, we stayed at home).",
+    "after": [
+     "kk-a2.because"
+    ]
+   },
+   "kk-b1.although": {
+    "name": "Although: -ғанымен",
+    "about": "-ғанымен, -генімен says although: Шаршағанымен, ол жұмысын бітірді (although she was tired, she finished her work).",
+    "after": [
+     "kk-a2.because"
+    ]
+   },
+   "kk-b1.i-think": {
+    "name": "I think that: деп ойлаймын",
+    "about": "What you think stays a whole sentence, then деп ойлаймын: Бұл дұрыс деп ойлаймын (I think this is right).",
+    "after": [
+     "kk-a2.said-that"
+    ]
+   },
+   "kk-b1.should-have": {
+    "name": "Should have: -у керек еді",
+    "about": "Керек еді looks back at what was needed: Ертерек келу керек еді (you should have come earlier).",
+    "after": [
+     "kk-a1.must"
+    ]
+   },
+   "kk-b1.would": {
+    "name": "If … would: -са, -ар еді",
+    "about": "-са in the first half, -ар еді, -ер еді in the second, for what is not so: Уақытым болса, барар едім (if I had time, I would go).",
+    "after": [
+     "kk-a2.if",
+     "kk-a2.probably"
+    ]
+   },
+   "kk-b1.without-doing": {
+    "name": "Without doing, unless: -май, -майынша",
+    "about": "-май, -мей says without doing: Қоштаспай кетті (he left without saying goodbye). -майынша, -мейінше says unless or until: Сұрамайынша, білмейсің (unless you ask, you won’t know).",
+    "after": [
+     "negation"
+    ]
+   },
+   "kk-b1.in-progress": {
+    "name": "Is going on: -уда, -уде",
+    "about": "News and reports say -уда, -уде for what is going on: Баға өсуде (prices are rising).",
+    "after": [
+     "present-continuous"
+    ]
+   },
+   "kk-b1.each-other": {
+    "name": "Each other: -с",
+    "about": "-с, -ыс, -іс on the verb says they do it to each other or together: көру to see, көрісу to greet each other; жазу, жазысу to write to each other.",
+    "after": [
+     "kk-a2.lets"
+    ]
+   },
+   "kk-b1.which-i": {
+    "name": "The one I saw: мен көрген адам",
+    "about": "A whole sentence can stand before a noun with its verb in -ған or -атын: мен көрген адам (the person I saw), апам пісіретін нан (the bread my apa makes).",
+    "after": [
+     "kk-a2.habit",
+     "kk-a2.has-done"
+    ]
+   },
+   "kk-b1.they-say": {
+    "name": "They say, it turned out: -ыпты",
+    "about": "-ыпты, -іпті, -пты tells what you heard or found out afterwards, and it is the voice of tales: Ерте заманда бір хан болыпты (once upon a time there was a khan).",
+    "after": [
+     "past"
+    ]
+   },
+   "kk-b1.inside-question": {
+    "name": "I know where: -ғанын, -атынын",
+    "about": "A question inside a sentence ends in -ғанын, -атынын or екенін: Оның қайда тұратынын білемін (I know where he lives).",
+    "after": [
+     "kk-b1.which-i"
+    ]
+   },
+   "kk-b1.as-much": {
+    "name": "As much as: қанша … сонша",
+    "about": "Қанша with -са and сонша balance two halves: Қанша оқысаң, сонша білесің (the more you read, the more you know).",
+    "after": [
+     "kk-a2.if"
+    ]
+   },
+   "kk-b1.someone": {
+    "name": "Someone, something: біреу, бір нәрсе",
+    "about": "Біреу is someone, бір нәрсе something, әлдеқашан long ago. With ешкім and ештеңе the verb is negative: Ештеңе болған жоқ (nothing happened).",
+    "after": [
+     "negation"
+    ]
+   },
+   "kk-b1.if-only": {
+    "name": "If only: -са екен",
+    "about": "-са екен says if only: Ертең күн жылы болса екен! (if only it would be warm tomorrow!)",
+    "after": [
+     "kk-a2.if"
+    ]
+   },
+   "kk-b1.about-to": {
+    "name": "Is going to: -мақ",
+    "about": "-мақ, -мек says what is firmly planned, above all in news and writing: Мектеп ашылмақ (a school is to open).",
+    "after": [
+     "kk-a2.intend"
+    ]
+   }
+  }
  }
 }

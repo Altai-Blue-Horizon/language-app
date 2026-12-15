@@ -1,0 +1,206 @@
+# unit tarih | Отбасы тарихы
+== zheti-ata | Жеті ата | people | -
+w ата-баба | ancestors | ancestors, forefathers
+w немере | grandchild | grandchild
+w шөбере | great-grandchild | great-grandchild
+w ру | clan | clan; many Kazakhs know which clan they come from
+w шежіре | family tree | the line of forefathers, told or written down
+w нағашы | mother’s relatives | relatives on the mother’s side: нағашы ата, mother’s father
+w жиен | sister’s child | child of a sister or a daughter
+w туысқан | relative | relative, kin
+w әулет | family line | a whole family line, dynasty
+w салт | custom | custom: салт-дәстүр, customs and traditions
+w үйрету | to teach | to teach, from үйрену, to learn
+s Қазақ жеті атасын білуі тиіс деп айтады. | They say a Kazakh should know his seven forefathers.
+s Ата-бабамыз осы далада мал баққан. | Our ancestors herded animals on this steppe.
+s Ата-бабаларымның есімдерін атам үйретті. | My grandfather taught me the names of my ancestors.
+s Әжем маған ән үйретті. | My grandmother taught me a song.
+s Апамның жеті немересі бар. | My apa has seven grandchildren.
+s Ең кішкентай немересі балабақшаға барады. | Her youngest grandchild goes to kindergarten.
+s Атам шөбересін көріп, қатты қуанды. | My grandfather was very happy to see his great-grandchild.
+s Шөберелері үнемі атасының жанында ойнайды. | The great-grandchildren always play beside their grandfather.
+s Сіз қай рудансыз? | Which clan are you from? (polite)
+s Бұрын бір рудың адамдары бірге көшетін. | People of one clan used to move together.
+s Біздің шежіре үлкен қағазға жазылған. | Our family tree is written on a large sheet of paper.
+s Біз биыл шежіре жасадық. | This year we made a family tree.
+s Шежірені жақсы білетін адам аз қалды. | There are few people left who know the family tree well.
+s Нағашы атам балықшы болған. | My mother’s father was a fisherman.
+s Жазда нағашыларыма барып қайттым. | In the summer I went to see my mother’s relatives.
+s Жиенім биыл мектепке барады. | My sister’s child is starting school this year.
+s Нағашысы жиеніне құлын сыйлады. | The uncle gave his sister’s son a foal.
+s Тойға барлық туысқандар жиналды. | All the relatives gathered for the feast.
+s Туысқандарымыздың көбі ауылда тұрады. | Most of our relatives live in the village.
+s Бұл әулеттен көп мұғалім шыққан. | Many teachers have come from this family.
+s Әулетіміздің тарихын жазып жүрмін. | I’m writing the history of our family.
+s Әр халықтың өз салты бар. | Every people has its own customs.
+s Бұл салт әлі күнге дейін сақталған. | This custom has been kept to this day.
+w биыл | this year | this year
+== konystanu | Жаңа қоныс | places | -
+c kk-a2.because | Себебі is another because, more at home in writing: Олар көшті, себебі жайылым аз болды, they moved, because there was little pasture.
+w қоныс | settlement, home place | the place where one settles
+w қоныстану | to settle | to settle in a place
+w жайылым | pasture | pasture
+w себебі | because | because; literally its reason
+w көш | moving caravan | the train of camels and horses when a family moves
+w негізгі | main, basic | main, basic
+w өлке | region | region, land
+w кең-байтақ | vast | vast, wide: кең-байтақ дала
+w тұрақтау | to stay for good | to stay, to settle for good
+w ұлт | nation, ethnic group | nation, ethnic group
+w кезең | period | period, stage
+s Әулетіміз осы өзеннің бойына қоныстанған. | Our family settled along this river.
+s Алтайға көптеген қазақ отбасы қоныстанды. | Many Kazakh families settled in the Altai.
+s Жаңа қоныс оларға ұнады. | They liked the new place.
+s Қыстағы қоныс таудың астында болатын. | The winter place used to be at the foot of the mountain.
+s Мұнда жақсы жайылым бар. | There’s good pasture here.
+s Олар жайылым іздеп, Алтайға көшті. | Looking for pasture, they moved to the Altai.
+s Олар көшті, себебі жайылым аз болды. | They moved because there was little pasture.
+s Мен қазақша үйрендім, себебі әжем басқа тіл білмейтін. | I learned Kazakh because my grandmother knew no other language.
+s Көш таңертең жолға шықты. | The caravan set out in the morning.
+s Көштің алдында бір келін жүретін. | A young bride used to ride at the head of the caravan.
+s Көшудің негізгі себебі — жер. | The main reason for moving was land.
+s Негізгі сұрақ — қашан көшеміз? | The main question is: when do we move?
+s Бұл өлкенің табиғаты тамаша. | Nature in this region is wonderful.
+s Ол туған{туған} өлкесін жиі еске алады. | He often thinks of the region where he was born.
+s Қазақстан — кең-байтақ ел. | Kazakhstan is a vast country.
+s Кең-байтақ далада жол көп. | There are many roads on the vast steppe.
+s Олар ақыры осы ауылда тұрақтады. | In the end they settled for good in this village.
+s Біз бір жерде тұрақтамай, көп көштік. | We didn’t stay in one place but moved a lot.
+s Бұл қалада әр ұлттың адамдары тұрады. | People of every nation live in this city.
+s Моңғолияда қазақ ұлты да бар. | There are ethnic Kazakhs in Mongolia too.
+s Бұл — тарихтағы қиын кезең. | It’s a hard period in history.
+s Өмірімнің жаңа кезеңі басталды. | A new period of my life has begun.
+== eski-foto | Ескі фотолар | people | -
+c kk-b1.had-done | One past before another: -ған еді, or -ып еді. Ол кезде атам үйленбеген еді, at that time my grandfather hadn’t married yet.
+w еді | was | was; after -ған it makes had done
+w альбом | album | album
+w қария | old man, elder | a respected old man
+w сарғаю | to turn yellow | to turn yellow
+w анық | clear | clear, plain to see
+w бейтаныс | unknown, stranger | unknown: бейтаныс адам, a stranger
+w қас | side | the place beside someone: менің қасымда, beside me
+w шамасы | probably | probably, it seems
+w ұқсау | to look like | to look like; with -ға: әкесіне ұқсайды
+s Бұл фото түсірілгенде, атам жиырма жаста еді. | When this photo was taken, my grandfather was twenty.
+s Ол кезде атам әлі үйленбеген еді. | At that time my grandfather hadn’t married yet.
+s Біз келгенде, олар кетіп қалған еді. | When we came, they had already left. | w=Біз келгенде, олар кетіп қалады.; Біз келгенде, олар кетіп қалған едік.
+s Әжем ескі альбомын ашты. | My grandmother opened her old album.
+s Альбомда жүзден көп фото бар. | There are more than a hundred photos in the album.
+s Фотодағы қария — менің нағашы атам. | The old man in the photo is my mother’s father.
+s Бір нәрсе айтайын. | Let me tell you something.
+s Қариялар көп нәрсені біледі. | Old people know a lot of things.
+s Кейбір фотолар сарғайып кеткен. | Some of the photos have turned yellow.
+s Күзде жапырақтар сарғаяды. | In autumn the leaves turn yellow.
+s Кейбір адамдарды танымаймын. | I don’t recognise some of the people.
+s Мына фото анық емес. | This photo isn’t clear.
+s Анық айтыңызшы, қай жылы{жыл} болды? | Say it clearly, please: which year was it? (polite)
+s Бейтаныс адамдар да бар. | There are strangers in it too.
+s Бұл жер маған бейтаныс. | I don’t know this place.
+s Атамның қасында інісі тұр. | My grandfather’s younger brother is standing beside him.
+s Менің қасымда кім тұр? | Who’s standing beside me?
+s Қасыма отыр, фотоларды бірге қарайық. | Sit beside me, let’s look at the photos together.
+s Шамасы, бұл фото тойда түсірілген. | This photo was probably taken at a feast.
+s Шамасы, ол мені танымады. | It seems he didn’t recognise me.
+s Сен әжеңе қатты ұқсайсың. | You look very much like your grandmother.
+s Інім әкеме ұқсамайды. | My younger brother doesn’t look like my father.
+w кейбір | some | some, certain ones
+w нәрсе | thing | thing; бір нәрсе, something
+== estelikter | Естеліктер | feelings | -
+c kk-b1.because-of | The reason in one word: -ғандықтан, -гендіктен, -қандықтан: Алыста тұрғандықтан, сирек келеді, because he lives far away, he rarely comes.
+w сирек | rarely | rarely, seldom
+w елестету | to imagine | to imagine, to picture
+w иіс | smell | smell
+w сезім | feeling | feeling
+w сағыныш | longing | longing, from сағыну, to miss
+w өкіну | to regret | to regret; with -ға
+w қуанышты | joyful, glad | joyful, glad, from қуаныш
+w бұрынғыдай | as before | as before, like in the past
+w аяулы | dear | dear, beloved
+w ертегідей | like a fairy tale | like a fairy tale, from ертегі
+s Әжем алыста тұрғандықтан, біз сирек кездесеміз. | Because my grandmother lives far away, we rarely meet. | w=Әжем алыста тұрғандықтан, біз сирек кездесесіз.; Әжем алыста тұрғандықтан, біз сирек кездесемыз.
+s Жаңбыр жауғандықтан, үйде қалдық. | Because it rained, we stayed at home.
+s Ол хатты сирек жазады. | He rarely writes letters.
+s Бұл сөз қазір сирек айтылады. | This word is rarely used now.
+s Бала кезімді елестетіп көремін. | I try to imagine my childhood.
+s Теңізді елестете аласың ба? | Can you picture the sea?
+s Жаңа нанның иісі балалық шағымды еске түсіреді. | The smell of fresh bread reminds me of my childhood.
+s Мұнда гүлдің иісі бар. | It smells of flowers here.
+s Бұл сезімді сөзбен айту қиын. | It’s hard to put this feeling into words.
+s Туған{туған} жерге келгенде, жақсы сезім болды. | It was a good feeling to come to the place I was born.
+s Сағыныш — ауыр сезім. | Longing is a heavy feeling.
+s Хаттарында сағыныш көп. | There’s a lot of longing in her letters.
+s Әжемнен көбірек сұрамағаныма өкінемін. | I regret that I didn’t ask my grandmother more.
+s Өткенге өкінбе. | Don’t regret the past.
+s Бұл — біз үшін қуанышты күн. | It’s a joyful day for us.
+s Сізді көргеніме қуаныштымын. | I’m glad to see you. (polite)
+s Ауылда бәрі бұрынғыдай. | In the village everything is as before.
+s Біз бұрынғыдай жиі кездеспейміз. | We don’t meet as often as before.
+s Аяулы әжем маған көп әңгіме айтатын. | My dear grandmother used to tell me many stories.
+s Аяулы анаммен күн сайын сөйлесемін. | I talk to my dear mother every day.
+s Сол жаз ертегідей болды. | That summer was like a fairy tale.
+s Ертегідей әдемі жер екен! | What a beautiful place, like in a fairy tale!
+== alystagy-qazaqtar | Алыстағы қазақтар | people | -
+w отан | homeland | homeland
+w қандас | fellow Kazakh | of the same blood; today the word for ethnic Kazakhs who come to live in Kazakhstan from abroad
+w оралу | to return | to return, to come back
+w мәдениет | culture | culture
+w қауым | community | community
+w жалғасу | to continue | to go on, to continue
+w айырылу | to lose | to lose, to part with; with -дан: жұмысынан айырылды
+w өзге | other | other, different
+w бейімделу | to adapt | to adapt; with -ға
+w әлем | world | world
+w ортақ | common, shared | common, shared
+s Отан отбасынан басталады. | The homeland begins with the family.
+s Ол Отанына қайтқысы келеді. | He wants to go back to his homeland.
+s Әлемнің көптеген елінде қазақтар тұрады. | Kazakhs live in many countries of the world.
+s Менің досым — Моңғолиядан келген қандас. | My friend is a Kazakh who came from Mongolia.
+s Қандастарға тіл курстары ашылды. | Language courses were opened for the returning Kazakhs.
+s Отбасымыз елге екі мыңыншы жылы{жыл} оралды. | Our family returned in 2000.
+s Құстар көктемде оралады. | The birds come back in spring.
+s Біз ана тілімізді сақтап қалдық. | We’ve kept our mother tongue.
+s Мәдениетті тілсіз түсіну қиын. | It’s hard to understand a culture without its language.
+s Қазақ мәдениетіне қызығамын. | I’m interested in Kazakh culture.
+s Лондонда шағын қазақ қауымы бар. | There’s a small Kazakh community in London.
+s Қауым Наурызды бірге тойлайды. | The community celebrates Nauryz together.
+s Бұл дәстүр шетелде де жалғасып келеді. | This tradition goes on abroad too.
+s Сабақ түстен кейін жалғасады. | The lesson continues in the afternoon.
+s Тілінен айырылған адам тамырынан айырылады. | A person who loses his language loses his roots.
+s Жұмысынан айырылып, қалаға кетті. | He lost his job and left for the city.
+s Өзге елде жаңа өмір бастау оңай емес. | It isn’t easy to begin a new life in another country.
+s Өзге тілдерді де үйреніп жүрмін. | I’m learning other languages too.
+s Балалар жаңа мектепке тез бейімделді. | The children adapted quickly to the new school.
+s Суық ауа райына бейімделу керек. | You have to adapt to cold weather.
+s Әлем кішкентай екен! | What a small world!
+s Біздің ортақ тарихымыз бар. | We have a shared history.
+s Бұл — екеуіміздің ортақ досымыз. | He’s a friend of both of us.
+w тамыр | root | root; also a blood vessel
+s Ағаштың тамыры терең. | The roots of the tree are deep.
+story fotodagy-kim | Фотодағы кім?
+l Анна | Апа, мына қалпақ киген жігіт кім? | Apa, who’s this young man in the hat?
+l Апа | Бұл — менің ағам Сәкен. Ол кезде он сегізде еді. | That’s my older brother Saken. He was eighteen then.
+l Анна | Ал қасындағы түйе? | And the camel beside him?
+l Апа | Ол түйе — біздің отбасымыздың батыры! | That camel is the hero of our family!
+l Анна | Қалайша? | How so?
+l Апа | Біз көшкенде, боран соғып, жолдан адасып қалған едік. Ешкім жолды білмеді. | When we were moving, there was a snowstorm and we had lost our way. Nobody knew the road.
+l Анна | Сосын не болды? | And then what happened?
+l Апа | Ағам түйені бос жіберді. Түйе үйге өзі барды, біз артынан жүрдік. | My brother let the camel go. It went home by itself, and we followed it.
+l Анна | Керемет! Содан кейін оған не бердіңіздер? | Wonderful! And what did you give it after that?
+l Апа | Менің жаңа қалпағымды. Оның өзі алды. Жеп қойды! | My new hat. It took it by itself. It ate it up!
+l Анна | Қазір түсіндім… Томның қалпағын жеген түйе де осы әулеттен шығар! | Now I understand… The camel that ate Tom’s hat must be from the same family!
+g батыр | hero
+g қалайша | how so
+g боран | snowstorm
+g керемет | wonderful
+q Who is the young man in the photo? | Apa’s brother; Apa’s husband; a stranger
+q What had happened on the way? | They had lost their way in a snowstorm.; They had lost the camel.; They had run out of food.
+q How did they find home? | They followed the camel.; A guide helped them.; They waited until morning.
+q What did the camel do afterwards? | It ate Apa’s hat.; It ran away.; It fell asleep.
+task tarih-otbasy | Tell the history of your family. Say where your grandparents or ancestors came from, say whether they moved and why, describe a memory or a photo, and say what your family has kept to this day.
+a say where they came from | атам; әжем; ата-бабам; ата-бабаларым; туған; туғандар; өскен; әулетіміз
+a say whether they moved and why | көшкен; көшті; көшпеген; қоныстанған; қоныстанды; себебі; өйткені; сондықтан
+a describe a memory or a photo | есімде; фото; фотода; еді; альбом; альбомда; естелік
+a say what has been kept | сақтаймыз; сақтадық; сақталған; сақтап; дәстүр; дәстүріміз; салт
+m Атам мен әжем Семейде туған.{туу} Олар Алматыға көшкен, себебі атам сол жерде жұмыс тапқан еді. Бізде бір ескі фото бар: атам жиырма жаста. Біз наурыз көже пісіру дәстүрін әлі сақтаймыз.
+f Мен келгенде, ол кетті еді. | Мен келгенде, ол кетіп қалған еді. | Had done is -ған еді or -ып еді, never -ды еді.
+f Жаңбыр жауды себебі үйде қалдық. | Жаңбыр жауғандықтан, үйде қалдық. | Себебі opens the reason, not the result; -ғандықтан puts the reason first.

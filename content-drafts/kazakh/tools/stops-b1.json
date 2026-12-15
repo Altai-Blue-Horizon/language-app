@@ -1,0 +1,32 @@
+{
+"tarih": {
+"story": "fotodagy-kim",
+"tasks": [
+"tarih-otbasy"
+]
+},
+"pikir": {
+"story": "chattagy-dau",
+"tasks": [
+"pikir-qala-auyl"
+]
+},
+"zhumys-alemi": {
+"story": "tuiindeme-mysyq",
+"tasks": [
+"zhumys-hat"
+]
+},
+"bilim": {
+"story": "tomnyn-onertabysy",
+"tasks": [
+"bilim-tusindir"
+]
+},
+"salt-dastur": {
+"story": "suiinshige-ne",
+"tasks": [
+"salt-tusindir"
+]
+}
+}

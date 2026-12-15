@@ -1,0 +1,66 @@
+{
+ "about": "Word types, and typical mistakes with a short reason (strategy, Feedback that explains): no pack field yet.",
+ "types": {},
+ "mistakes": [
+  {
+   "unit": "tarih",
+   "wrong": "Мен келгенде, ол кетті еді.",
+   "right": "Мен келгенде, ол кетіп қалған еді.",
+   "reason": "Had done is -ған еді or -ып еді, never -ды еді."
+  },
+  {
+   "unit": "tarih",
+   "wrong": "Жаңбыр жауды себебі үйде қалдық.",
+   "right": "Жаңбыр жауғандықтан, үйде қалдық.",
+   "reason": "Себебі opens the reason, not the result; -ғандықтан puts the reason first."
+  },
+  {
+   "unit": "pikir",
+   "wrong": "Мен бұл дұрыс ойлаймын.",
+   "right": "Мен бұл дұрыс деп ойлаймын.",
+   "reason": "Between the opinion and ойлау stands деп."
+  },
+  {
+   "unit": "pikir",
+   "wrong": "Қымбат болғанымен, бірақ сапалы.",
+   "right": "Қымбат болғанымен, сапалы.",
+   "reason": "-ғанымен already says although; бірақ is too much."
+  },
+  {
+   "unit": "zhumys-alemi",
+   "wrong": "Ертерек келу керек болды еді.",
+   "right": "Ертерек келу керек еді.",
+   "reason": "Should have is керек еді, nothing between."
+  },
+  {
+   "unit": "zhumys-alemi",
+   "wrong": "Мен бұл жұмысқа қызықтырамын.",
+   "right": "Бұл жұмыс мені қызықтырады.",
+   "reason": "Қызықтыру: the thing interests you; қызығу: you are interested in it."
+  },
+  {
+   "unit": "bilim",
+   "wrong": "Бұл үй темірден жасады.",
+   "right": "Бұл үй темірден жасалған.",
+   "reason": "When nobody is named, the verb takes -ыл, -ал: жасалған."
+  },
+  {
+   "unit": "bilim",
+   "wrong": "Кітап оқуды арқылы үйрендім.",
+   "right": "Кітап оқу арқылы үйрендім.",
+   "reason": "Арқылы stands after the plain -у form."
+  },
+  {
+   "unit": "salt-dastur",
+   "wrong": "Біз сендесеміз бір-бірін.",
+   "right": "Біз сендесеміз.",
+   "reason": "The -с already says each other."
+  },
+  {
+   "unit": "salt-dastur",
+   "wrong": "Шайды бас тарттым.",
+   "right": "Шайдан бас тарттым.",
+   "reason": "Бас тарту wants -дан, -ден."
+  }
+ ]
+}

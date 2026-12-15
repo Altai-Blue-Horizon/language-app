@@ -1,0 +1,190 @@
+# unit salt-dastur | Салт-дәстүр
+== tusaukeser | Тұсаукесер | people | -
+w тұсаукесер | tusaukeser | the custom of cutting a cord around a child’s feet at the first steps; today also the launch of a book or film
+w тұсау | hobble | a cord around a horse’s front feet, or a child’s at the tusaukeser
+w жіп | thread, cord | thread, cord
+w қадам | step | step
+w сүріну | to stumble | to stumble
+w байланысты | connected with | connected with; because of; with -ға: осыған байланысты
+w таңдалған | chosen | chosen, selected, from таңдау
+w жүріс | walk, gait | walk, way of walking
+w ала | striped, two-coloured | striped, of two colours: ала жіп, black-and-white cord
+w шақырту | invitation | a written invitation
+w атқару | to carry out | to carry out, to perform a duty or a rite
+s Бүгін жиенімнің тұсаукесері. | Today is my sister’s child’s tusaukeser.
+s Тұсаукесерге көршілер де шақырылды. | The neighbours were invited to the tusaukeser too.
+s Баланың аяғын ала жіппен байлайды. | They tie the child’s feet with a striped cord.
+s Тұсауды жылдам әрі батыл әйел кеседі. | The cord is cut by a quick and brave woman.
+s Жіпті кім кеседі? | Who cuts the cord?
+s Бұл жіп тым жұқа. | This thread is too thin.
+s Бала алғашқы қадамын жасады. | The child took its first steps.
+s Әр қадамын фотоға түсірдік. | We photographed every step.
+s Сүрініп кетпе! | Don’t stumble!
+s Бала сүрінбесін деп тілейміз. | We wish that the child may not stumble.
+s Бұл салт баланың болашағына байланысты. | This custom is connected with the child’s future.
+s Ауа райына байланысты той үйде болды. | Because of the weather the feast was held indoors.
+s Таңдалған адам баланы қолынан ұстайды. | The chosen person holds the child by the hand.
+s Бұл — әжем таңдаған күн. | It’s the day my grandmother chose.
+s Оның жүрісі жылдам. | She has a quick walk.
+s Атамның жүрісінен таныдым. | I recognised my grandfather by his walk.
+s Ала мысық есік алдында отыр. | The striped cat is sitting at the door.
+s Бізге тойға шақырту келді. | We got an invitation to the feast.
+s Шақыртуда мекенжай жазылмаған. | There’s no address on the invitation.
+s Бұл міндетті апам атқарады. | My apa carries out this duty.
+s Салтты дұрыс атқару маңызды. | It’s important to carry out the custom properly.
+w жылдам | quick, fast | quick, fast
+s Таңдалған түс маған ұнайды. | I like the chosen colour.
+== suiinshi | Сүйінші! | people | -
+c kk-b1.would | Politely and unreal: -ар едім, would: Келер едім, бірақ уақытым жоқ, I would come, but I have no time.
+w сүйінші | suyinshi | called out by the one who brings good news; the listener answers with a present
+w шілдехана | shildekhana | the feast held for a newborn baby, with songs through the evening
+w көрімдік | korimdik | a present for seeing a baby or a bride for the first time
+w жеткізуші | one who brings | the one who brings or delivers
+w егіз | twins | twins; a twin
+w жеңге | older brother’s wife | wife of an older brother
+w сәби | infant | infant, baby
+w шомылдыру | to bathe | to bathe someone
+w ақжолтай | bringer of luck | one whose coming brings luck
+s Сүйінші! Жеңгем ұл туды! | Suyinshi! My brother’s wife has had a boy!
+s Сүйіншіге не аласың? | What would you like for the good news?
+s Сүйінші хабарды бірінші апам естіді. | My apa was the first to hear the good news.
+s Шілдеханаға көршілер жиналды. | The neighbours gathered for the shildekhana.
+s Шілдеханада таңға дейін ән айтылды. | At the shildekhana they sang until dawn.
+s Нәрестені көріп, көрімдік бердік. | We saw the baby and gave a korimdik.
+s Көрімдікке не берген жөн? | What’s the right thing to give as a korimdik?
+s Қуанышты хабарды жеткізуші інім болды. | It was my younger brother who brought the glad news.
+s Хат жеткізуші ертең келеді. | The man who brings the letters comes tomorrow.
+s Көршіміздің егіз қыздары бар. | Our neighbour has twin girls.
+s Егіздер қатты ұқсас. | The twins look very much alike.
+s Жеңгем маған ас пісіруді үйретті. | My brother’s wife taught me to cook.
+s Жеңгеңе сәлем айт! | Say hello to your brother’s wife!
+s Сәбиді қырық күннен кейін шомылдырады. | The baby is bathed after forty days.
+s Сәби күлгенде, бәріміз күлеміз. | When the baby laughs, we all laugh.
+s Мысықты шомылдыру оңай емес. | Bathing a cat isn’t easy.
+s Сен ақжолтай екенсің! | You bring luck!
+s Ақжолтай қонақ келді. | A guest who brings luck has come.
+s Келер едім, бірақ уақытым жоқ. | I would come, but I have no time. | w=Келемін едім, бірақ уақытым жоқ.; Келер едің, бірақ уақытым жоқ.
+s Мүмкіндігім болса, сәбиге бесік сыйлар едім. | If I could, I would give the baby a cradle.
+== qonaqasy | Қонақасы | food | -
+w қонақасы | qonaqasy | the meal given to a guest; a guest has a right to it
+w сыбаға | sybagha | the share of meat kept for a relative or an honoured guest
+w табақ | platter | a wide platter shared by several people
+w қонақкәде | qonaqkade | the song or story a guest gives in return for the meal
+w ренжіту | to offend | to hurt someone’s feelings, from ренжу
+w бөлу | to divide | to divide, to share out
+w қазы | qazy | horse-meat sausage, the best on the table
+w кәде | custom gift | a small gift or act that custom asks for
+w мол | plentiful | plentiful, abundant
+p bas-tartu | бас тарту | to refuse | literally to pull one’s head back; with -дан
+s Үйге келген адамға қонақасы беріледі. | Whoever comes to the house is given a meal.
+s Қонақасыдан бас тартпаңыз. | Don’t refuse the guest’s meal. (polite)
+s Бас тарту дөрекі болады. | It would be rude to refuse.
+s Қонаққа бас тарту қиын. | It’s hard for a guest to refuse.
+s Апам сіздің сыбағаңызды сақтап қойды. | My apa has kept your share for you. (polite)
+s Құдаларға сыбаға апардық. | We took the in-laws their share of meat.
+s Бір табақтан бес адам жейді. | Five people eat from one platter.
+s Табақты екі қолмен ұсынады. | The platter is offered with both hands.
+s Қонақкәде айтыңыз! | Give us a song, dear guest! (polite)
+s Менің қонақкәдем — бір қысқа ән. | My guest’s gift is a short song.
+s Мен апамды ренжіткім келмеді. | I didn’t want to hurt my apa’s feelings.
+s Сізді ренжітсем, кешіріңіз. | Forgive me if I’ve offended you. (polite)
+s Үй иесі етті өзі бөледі. | The host shares out the meat himself.
+s Нанды төртке бөл. | Divide the bread into four.
+s Қазы жылқы етінен жасалады. | Qazy is made of horse meat.
+s Құрметті қонаққа қазы ұсынылады. | Qazy is offered to the honoured guest.
+s Кәдесін бермесең, есікті ашпаймыз! | If you don’t give the custom gift, we won’t open the door!
+s Той кәдесіз болмайды. | There’s no feast without its gifts.
+s Дастарқан мол болды. | The table was plentiful.
+s Биыл жидек мол. | There are plenty of berries this year.
+w апару | to take to | to take something or someone somewhere, from алып бару
+s Баланы мектепке апарамын. | I take the child to school.
+== at-atau | Қалай атаймыз? | people | -
+c kk-b1.each-other | Do it to each other: -с: сендесу, to say сен to each other; сіздесу, to say сіз: Кел, сендесейік! Let’s say сен to each other!
+w атау | to call, to name | to call, to name; a name of a place or thing
+w тәте | older sister; uncle | a warm word for an older person: in some regions an older sister or aunt, in others an uncle; listen to how the family uses it
+w көке | dad, uncle | a warm word for father or an older brother or uncle
+w лақап | nickname | nickname: лақап ат
+w еркелету | to pet, to pamper | to use pet names, to pamper
+w сендесу | to say сен | to say сен to each other
+w сіздесу | to say сіз | to say сіз to each other
+w балақай | little one | little one, a pet word for a child
+w үлкендік | seniority | being older, seniority
+w қысқарту | to shorten | to shorten, from қысқа
+s Бұл тауды қазақтар қалай атайды? | What do the Kazakhs call this mountain?
+s Баланы атасының есімімен атады. | The child was named after his grandfather.
+s Тәте, маған көмектесіңізші! | Excuse me, could you help me? (to an older person, polite)
+s Тәтем мені мектепке апарды. | My aunt took me to school.
+s Көкем түнгі ауысымнан келді. | Dad has come from the night shift.
+s Көке, ертегі айтып беріңізші! | Dad, tell me a story! (polite)
+s Оның лақап аты — Бүркіт. | His nickname is Eagle.
+s Мектепте менің лақабым болған емес. | I never had a nickname at school.
+s Апам мені «балақай» деп еркелетеді. | My apa calls me “little one”.
+s Баланы тым еркелетпе. | Don’t pamper the child too much.
+s Кел, сендесейік! | Let’s say сен to each other! | w=Кел, сендесейін!; Кел, сендесіңіз!
+s Біз бір аптадан кейін сендестік. | We changed to сен after a week.
+s Олар әлі сіздеседі. | They still say сіз to each other.
+s Ата-анаммен сіздесемін. | I say сіз to my parents.
+s Балақай, жылама! | Don’t cry, little one!
+s Бұл балақай кімнің ұлы? | Whose son is this little one?
+s Үлкендікке қарай орын беріледі. | Seats are given by seniority.
+s Үлкендік — үлкен жауапкершілік. | Being the eldest is a great responsibility.
+s Есіміңізді қысқартуға бола ма? | May I shorten your name? (polite)
+s Сөзімді қысқартайын. | Let me be brief.
+w ата-ана | parents | parents
+s Ата-анаң қайда тұрады? | Where do your parents live?
+== manin-tusindiru | Мәнін түсіндіру | talk | -
+w мән | meaning, sense | meaning, sense: мәні терең
+w рәсім | ceremony | ceremony, rite
+w тыйым | taboo | something one must not do: тыйым сөз, words parents use to teach children what isn’t done
+w бейнелеу | to depict | to depict, to stand for, from бейне
+w таралу | to spread | to spread: кең таралған, widespread
+w ұстану | to follow | to hold to, to follow a custom or rule
+w ерекшелік | special feature | special feature, from ерекше
+w қазіргі | present-day | present-day, modern
+w ұғым | concept | concept, idea
+w аймақтық | regional | regional
+s Бұл салттың мәні неде? | What’s the meaning of this custom?
+s Сөздің мәнін түсіндіріп беріңізші. | Explain the sense of the word, please. (polite)
+s Рәсімді ауылдың қариясы бастайды. | An elder of the village begins the ceremony.
+s Үйлену рәсімі екі күнге созылды. | The wedding ceremony lasted two days.
+s Табалдырықты басу — тыйым. | Stepping on the threshold is something one must not do.
+s Тыйымдар баланы тәртіпке үйретеді. | Taboos teach a child order.
+s Ақ түс нені бейнелейді? | What does white stand for?
+s Бұл сурет көшті бейнелейді. | This picture shows a moving caravan.
+s Бұл дәстүр кең таралған. | This tradition is widespread.
+s Хабар тез таралды. | The news spread quickly.
+s Біз әлі де осы салтты ұстанамыз. | We still follow this custom.
+s Жастар бұл ережені ұстанбайды. | Young people don’t follow this rule.
+s Әр аймақтың өз ерекшелігі бар. | Every region has its own special features.
+s Киіз үйдің ерекшелігі — оны тез құрастыруға болады. | What’s special about a yurt is that it can be put up quickly.
+s Қазіргі тойлар бұрынғыдай емес. | Present-day feasts aren’t like the old ones.
+s Қазіргі жастар не ойлайды? | What do young people today think?
+s «Жеті ата» — маңызды ұғым. | “Seven forefathers” is an important concept.
+s Бұл ұғымды аудару қиын. | This concept is hard to translate.
+s Аймақтық айырмашылықтар аз емес. | There are quite a few regional differences.
+s Бұл — аймақтық сөз. | It’s a regional word.
+story suiinshige-ne | Сүйіншіге не?
+l Том | Апа, сүйінші! Сүйінші! | Apa, suyinshi! Suyinshi!
+l Апа | Ой, не болды? Кім туды? | Oh, what’s happened? Who’s been born?
+l Том | Алдымен сүйінші! Салт солай ғой? | First the gift! That’s the custom, isn’t it?
+l Апа | Дұрыс айтасың. Мә, мына жаңа қолғапты ал. | You’re right. Here, take these new gloves.
+l Том | Рақмет! Қуанышты хабар: көршінің мысығы бес бала тапты! | Thank you! The glad news: the neighbour’s cat has had five kittens!
+l Апа | Мысығы ма?! Мен жеңгең туды деп ойладым! | The cat?! I thought your brother’s wife had had her baby!
+l Том | Апа, шілдехана болмай ма? | Apa, won’t there be a shildekhana?
+l Апа | Мысыққа ма? Жарайды, сүт әкел. Ал көрімдігі — бір балық. | For a cat? All right, bring some milk. And the korimdik is a fish.
+l Том | Қолғапты қайтарамын ба? | Shall I give the gloves back?
+l Апа | Жоқ, сақтап қой. Келесі аптада ең кішкентайының тұсаукесері болады! | No, keep them. Next week there’ll be a tusaukeser for the smallest one!
+g солай | so, like that
+g мә | here, take it
+q What news does Tom bring? | The neighbour’s cat has had kittens.; A baby has been born.; Guests are coming.
+q What did Apa give him? | new gloves; a fish; some milk
+q What had Apa thought? | that a baby had been born; that Tom was ill; that the cat was lost
+q What will there be next week? | a tusaukeser for a kitten; a wedding; an exam
+task salt-tusindir | Explain a custom to a guest who doesn’t know it: a Kazakh one or one from your own country. Name it, say who does it and when, say what happens, and say what it means.
+a name the custom | салт; салты; дәстүр; дәстүрі; рәсім; деп аталады; тұсаукесер; наурыз; сүйінші; шілдехана
+a say when it is done | кезде; кезінде; күні; туғанда; жылы; көктемде; қыста; кейін
+a say what happens | береді; беріледі; жиналады; кеседі; айтады; пісіреді; байлайды; ұсынады; сыйлайды
+a say what it means | мәні; білдіреді; бейнелейді; тілейміз; тілейді; үшін
+m Қазақта тұсаукесер деген салт бар. Бала жүре бастаған кезде туысқандар жиналады. Баланың аяғын ала жіппен байлайды, оны жылдам адам кеседі. Мәні — баланың жолы ашық болсын деп тілейміз.
+f Біз сендесеміз бір-бірін. | Біз сендесеміз. | The -с already says each other.
+f Шайды бас тарттым. | Шайдан бас тарттым. | Бас тарту wants -дан, -ден.

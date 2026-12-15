@@ -7399,7 +7399,7 @@
    "id": "korshiler-20",
    "topic": "people",
    "concepts": [
-    "copula"
+    "kk-a1.verb-last"
    ],
    "text": "Ол да дәрігер екен.",
    "means": "It turns out he’s a doctor too.",
@@ -11779,7 +11779,7 @@
    "id": "korshiler-102",
    "topic": "free",
    "concepts": [
-    "copula"
+    "kk-a1.verb-last"
    ],
    "text": "Қызықты әңгіме екен!",
    "means": "What an interesting story!",
@@ -15182,7 +15182,7 @@
    "id": "as-uide-60",
    "topic": "food",
    "concepts": [
-    "copula"
+    "kk-a1.verb-last"
    ],
    "text": "Бұл үй өте қонақжай екен!",
    "means": "What a hospitable home this is!",
@@ -15236,8 +15236,8 @@
     "index": 3,
     "options": [
      "қонақжай",
-     "қонақжайды",
-     "қонақжайдың"
+     "қонақжайдың",
+     "қонақжайға"
     ]
    }
   },
@@ -19282,7 +19282,7 @@
    "id": "dukender-39",
    "topic": "things",
    "concepts": [
-    "copula"
+    "kk-a1.verb-last"
    ],
    "text": "Бұл нан жұқа екен.",
    "means": "This bread is thin.",
@@ -25561,7 +25561,7 @@
    "id": "zhol-48",
    "topic": "travel",
    "concepts": [
-    "copula"
+    "kk-a1.verb-last"
    ],
    "text": "Кезек ұзын екен.",
    "means": "What a long queue!",
@@ -27787,8 +27787,8 @@
     "index": 1,
     "options": [
      "төмен",
-     "төменді",
-     "төменнің"
+     "төменнің",
+     "төменге"
     ]
    }
   },
@@ -28391,8 +28391,8 @@
     "index": 2,
     "options": [
      "ұқсас",
-     "ұқсасты",
-     "ұқсастың"
+     "ұқсастың",
+     "ұқсасқа"
     ]
    }
   },
@@ -31789,8 +31789,8 @@
     "index": 1,
     "options": [
      "кір",
-     "кірді",
-     "кірдің"
+     "кірдің",
+     "кірге"
     ]
    }
   },
@@ -46599,7 +46599,7 @@
    "id": "zhumys-izdeu-111",
    "topic": "people",
    "concepts": [
-    "copula"
+    "kk-a1.verb-last"
    ],
    "text": "Бұл біртүрлі сұрақ екен.",
    "means": "What a strange question!",
@@ -51989,7 +51989,7 @@
    "id": "dariger-101",
    "topic": "body",
    "concepts": [
-    "copula"
+    "kk-a1.verb-last"
    ],
    "text": "Баспалдақ тайғақ екен.",
    "means": "The stairs are slippery.",
@@ -52029,8 +52029,8 @@
     "index": 1,
     "options": [
      "тайғақ",
-     "тайғақты",
-     "тайғақтың"
+     "тайғақтың",
+     "тайғаққа"
     ]
    }
   },
@@ -55582,8 +55582,8 @@
     "index": 2,
     "options": [
      "ақжарқын",
-     "ақжарқынды",
-     "ақжарқынның"
+     "ақжарқынның",
+     "ақжарқынға"
     ]
    }
   },
@@ -66683,7 +66683,7 @@
    "id": "altai-58",
    "topic": "nature",
    "concepts": [
-    "copula"
+    "kk-a1.verb-last"
    ],
    "text": "Сарқырама биік екен!",
    "means": "How high the waterfall is!",
@@ -67870,7 +67870,7 @@
    "id": "altai-80",
    "topic": "travel",
    "concepts": [
-    "copula"
+    "kk-a1.verb-last"
    ],
    "text": "Әсел өте батыл екен.",
    "means": "How brave Asel is!",
