@@ -75,7 +75,6 @@ Un dettaglio non mi convince. = One detail doesn't convince me. ~ non mi convinc
 
 story: il-gatto-di-roma | Una tigre a Roma
 gloss: tigre = tiger
-gloss: colosseo = the Colosseum
 Giulia: Avete sentito? Hanno visto una tigre vicino al Colosseo! = Have you heard? They've seen a tiger near the Colosseum!
 Emma: Una tigre? A Roma? Chi l'ha detto? = A tiger? In Rome? Who said so?
 Giulia: Il mio vicino. Dice che lo ha letto in rete. = My neighbour. He says he read it online.

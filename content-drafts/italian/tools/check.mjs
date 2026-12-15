@@ -11,7 +11,7 @@ import { checkCourse, lessonProblems } from "../../../public/js/study/course-pla
 const draft = join(dirname(fileURLToPath(import.meta.url)), "..");
 const root = join(draft, "../..");
 const read = (path) => JSON.parse(readFileSync(path, "utf8"));
-const raw = { "it-a1": read(join(root, "packs/it-a1.json")) };
+const raw = { "it-a1": read(existsSync(join(draft, "packs/it-a1.json")) && !process.env.LIVE_A1 ? join(draft, "packs/it-a1.json") : join(root, "packs/it-a1.json")) };
 for (const id of ["it-a2", "it-b1"]) if (existsSync(join(draft, `packs/${id}.json`))) raw[id] = read(join(draft, `packs/${id}.json`));
 const plan = read(join(draft, "courses/it.json"));
 const plant = process.env.PLANT;

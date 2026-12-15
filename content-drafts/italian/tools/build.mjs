@@ -15,7 +15,7 @@ const read = (path) => JSON.parse(readFileSync(path, "utf8"));
 const packId = process.argv[2];
 const LEVELS = ["it-a1", "it-a2", "it-b1"];
 const meta = read(join(draft, "source", packId, "pack.json"));
-const earlierPacks = LEVELS.slice(0, LEVELS.indexOf(packId)).map((id) => (id === "it-a1" ? read(join(root, "packs/it-a1.json")) : read(join(draft, "packs", `${id}.json`))));
+const earlierPacks = (packId === "it-a1" ? ["it-a1"] : LEVELS.slice(0, LEVELS.indexOf(packId))).map((id) => (id === "it-a1" ? read(join(root, "packs/it-a1.json")) : read(join(draft, "packs", `${id}.json`))));
 
 const problems = [];
 const notes = [];
@@ -109,7 +109,7 @@ const REFLEXIVE = { mi: "myself", ti: "yourself", si: "himself/herself", ci: "ou
 
 // Closer word-for-word lines ("I have begun to run", not "to to run"): rules made for B1
 const SUBJ = ["I ", "you ", "he/she ", "we ", "you ", "they "];
-const BETTER = packId === "it-b1" || Boolean(process.env.BETTER);
+const BETTER = packId === "it-b1" || packId === "it-a1" || Boolean(process.env.BETTER);
 // word-for-word lines put right by hand: "the sentence's opening words | word=gloss ; word=gloss"
 const mendedPath = join(draft, "source", packId, "literal.md");
 const MENDED = new Map((existsSync(mendedPath) ? readFileSync(mendedPath, "utf8") : "").split("\n").filter((l) => l.includes(" | ")).map((l) => { const [start, list] = l.split(" | "); return [start.trim(), { list: list.split(" ; ").map((x) => x.split("=").map((y) => y.trim())) }]; }));
@@ -663,6 +663,13 @@ for (const file of files) {
     for (const o of unseen) if (!readings.has(o.toLocaleLowerCase())) problem(item.at, `gap choice "${o}" isn't a form of any word taught`);
     delete item.gapCheck;
   }
+}
+
+// A1 is in the app already: its source here holds only what is added, and a1.mjs puts it into a draft copy of the pack
+if (packId === "it-a1") {
+  const { improve } = await import("./a1.mjs");
+  improve({ live: earlierPacks[0], added: pack.items, stories: pack.stories, parse, maker, readings, genderOf, kindOf, HEAVY, hash, misspelt, shuffled, cap, bare, problems, notes, draft, extrasOf: { learned, learnedPhrases, shortGloss, glossOf } });
+  process.exit(problems.length ? 1 : 0);
 }
 
 // ---- Extras: what the ladder needs, item by item ---------------------------------------------------------------------------------------
