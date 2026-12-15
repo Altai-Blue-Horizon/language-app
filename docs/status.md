@@ -1,6 +1,6 @@
 # Status
 
-Updated: 14 Dec 2026 (afternoon)
+Updated: 14 Dec 2026 (evening)
 
 ## Where we are
 
@@ -9,6 +9,10 @@ Phase 0 (Foundation), step 3 done (6 Dec 2026): every item of the approved list 
 ## The plan (14 Dec 2026)
 
 The detailed plan is the Claude Doc "Blue Horizon app – the plan (14 Dec 2026)" (https://claude.ai/artifact/RnV8QWYzVYDuiRG8X9cRqA): phase 1's remaining steps (1 small fixes, 2 learning rules to decide, 3 screen inventory, 4 one mockup round then build, 5 finish the list, 6 close phase 1 with the first live deploy and Raffitaffi moved), then phase 2 Italian, 3 Motivation, 4 Kazakh, 5 Groups and children, 6 Depth.
+
+## 14 Dec 2026, evening: plan step 2, the learning rules — designed
+
+An audit of how the app teaches today is the Claude Doc "How the app teaches today" (https://claude.ai/artifact/UiCDfEiYmjxY79D9go9RRY): almost all selection and scheduling is still Lexicommons' code (three planners: lesson loop, Practice's weighted random draw, the quick session); the tiers steer nothing; tiles and Translate count as recall; in a 40-day simulation 40% of graded rows repeated a memory already answered that day and 1 in 10 due memories waited more than a week. Rafael decided, one question at a time (all in `docs/strategy.md`, Practice and timing): four memories (reading, listening, speaking, writing); each memory counts only the exercises that really test it, no "hard" credit for help; the exercise ladder by the memory's tier (whole sentences from Platinum when every word is at least Gold); what fills a session (mistakes, due lowest recall first, new things, then room left) with lessons also reviewing due memories from earlier units, up to a third; four meetings for a new word, one new item per four questions; "known" by tiers. Not built yet. Next: a simulated learner whose answers depend on a memory (the audit's problem 8), so every rule can be tested before it's built; then build in steps on staging: the credit, the planner alone with a report, lessons, Practice. Open: patterns' pooled "hard" grade (decide with grammar).
 
 ## 14 Dec 2026, afternoon: Rafael's test, and the plan to finish phase 1
 
