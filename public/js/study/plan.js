@@ -36,7 +36,7 @@ import { lessonForms, pathBuild, pathLessons, pathThing, pathWarm, taughtForm, w
 import { spelledAlike } from "../lang/index.js";
 import { pictureOfWord } from "./pictures.js";
 import { introStep, isQuestion, nextThings, poolOf, seeStep, shownThing, speakWordStep, translateStep, typeWordStep, wordStep } from "./lesson.js";
-import { NEW_MEETINGS, byUrgency, earlierUnitsShare, exerciseLadder, interleave, introducedFirst, readsWord, wholeSentenceFits } from "./ladder.js";
+import { NEW_MEETINGS, byUrgency, earlierUnitsShare, exerciseLadder, interleave, introducedFirst, readsWord, reviewsEveryWord, wholeSentenceFits } from "./ladder.js";
 import { ideaLine, ideaName } from "./idea-parts.js";
 import { conceptLabel, focusNow } from "./concept-focus.js";
 import { lastLessonFinished, lessonsFinished, practicedToday, practicesDone, practicesSinceLesson } from "./done.js";
@@ -1886,7 +1886,9 @@ function rulesPlan(ctx, settings, { lesson = null, lessons = null, count = quest
   const infos = [...[...own].map((id) => ctx.byId.get(id)), ...ctx.infos.filter((info) => !own.has(info.item.id))];
   const holding = new Map();
   for (const info of infos) for (const unit of [...unitsOf(info.item), ...sentenceUnits(info.item)]) holding.set(unit, [...(holding.get(unit) ?? []), info]);
-  const sentenceFor = (unit, { gap = false, whole = null } = {}) => {
+  // Due memories ("unit|memory"), filled below once what's due is known: a sentence holding more of them in the memory asked comes first.
+  const dueKeys = new Set();
+  const sentenceFor = (unit, { gap = false, whole = null, memory = null } = {}) => {
     const fits = (info) => {
       const item = info.item;
       if (usedItems.has(item.id) || isNotFirst(item) || resting(info, ctx.now)) return false;
@@ -1894,8 +1896,9 @@ function rulesPlan(ctx, settings, { lesson = null, lessons = null, count = quest
       if (!unitsOf(item).every((one) => one === unit || reads(one))) return false;
       return !whole || wholeSentenceFits(unitsOf(item).map((one) => tierIn(one, whole)));
     };
-    // The one asked least lately, so a word comes back in other sentences.
-    return (holding.get(unit) ?? []).filter(fits).sort((a, b) => (a.lastAt ?? 0) - (b.lastAt ?? 0))[0]?.item ?? null;
+    // The one that reviews most of what's due in that memory, then the one asked least lately, so a word comes back in other sentences.
+    const dueIn = (info) => (memory ? unitsOf(info.item).filter((one) => dueKeys.has(`${one}|${memory}`)).length : 0);
+    return (holding.get(unit) ?? []).filter(fits).sort((a, b) => dueIn(b) - dueIn(a) || (a.lastAt ?? 0) - (b.lastAt ?? 0))[0]?.item ?? null;
   };
   const sentences = () => infos.map((info) => info.item);
   const canAsk = (exercise, item = null) => (exercise[0] === "intro" || usable(exercise, allowed, settings)) && (!item || canPlay(exercise, item, settings));
@@ -1921,7 +1924,7 @@ function rulesPlan(ctx, settings, { lesson = null, lessons = null, count = quest
       return item && meaningChoices(word, item, { known: (lemma) => reads(`w:${lemma}`) }) ? onItem(item, { kind, target: word }) : null;
     }
     if (kind === "translate") {
-      const item = sentenceFor(unit);
+      const item = sentenceFor(unit, { memory });
       return item && canAsk(exercise, item) ? (usedItems.add(item.id), { ...translateStep(item, sentences(), pool, isNew && word ? { news: [word] } : {}), skill: "read" }) : null;
     }
     if (kind === "type-gap" || kind === "hear-gap") {
@@ -1933,9 +1936,9 @@ function rulesPlan(ctx, settings, { lesson = null, lessons = null, count = quest
       return onItem(gapped, { kind, target: word });
     }
     if (kind === "arrange") return onItem(sentenceFor(unit), { kind, mode });
-    if (kind === "listen") return onItem(sentenceFor(unit, { whole: mode === "type" ? "hear" : null }), { kind, mode });
-    if (kind === "type") return onItem(sentenceFor(unit, { whole: "write" }), { kind });
-    if (kind === "say") return onItem(sentenceFor(unit, { whole: "say" }), { kind, mode });
+    if (kind === "listen") return onItem(sentenceFor(unit, { whole: mode === "type" ? "hear" : null, memory }), { kind, mode });
+    if (kind === "type") return onItem(sentenceFor(unit, { whole: "write", memory }), { kind });
+    if (kind === "say") return onItem(sentenceFor(unit, { whole: "say", memory }), { kind, mode });
     return null;
   }
   // A memory's question: the first exercise of its ladder that can be asked. An idea (a pattern) is asked on sentences only.
@@ -2004,7 +2007,10 @@ function rulesPlan(ctx, settings, { lesson = null, lessons = null, count = quest
     if (st.isNew) continue;
     for (const memory of train) {
       const one = st.strengths[memory];
-      if (one?.due && !answeredToday(unit, memory)) due.push({ unit, memory, recall: one.recall, own: !lesson || inUnit.has(unit) });
+      if (one?.due && !answeredToday(unit, memory)) {
+        due.push({ unit, memory, recall: one.recall, own: !lesson || inUnit.has(unit) });
+        dueKeys.add(`${unit}|${memory}`);
+      }
     }
   }
   const reviews = [];
@@ -2012,11 +2018,18 @@ function rulesPlan(ctx, settings, { lesson = null, lessons = null, count = quest
   const after = [];
   const room = () => count - newQuestions - reviews.length - after.length;
   let earlier = 0;
+  // A due memory a sentence asked already reviews (its word in a sentence that counts every word: ladder.js reviewsEveryWord) needs no
+  // question of its own (Rafael, 15 Dec 2026).
+  const covered = new Set();
+  const cover = (step, memory) => {
+    if (step.item && reviewsEveryWord(step)) for (const unit of unitsOf(step.item)) covered.add(`${unit}|${memory}`);
+  };
   const take = (wanted, why) => {
-    if (room() <= 0 || asked.has(wanted.unit)) return;
+    if (room() <= 0 || asked.has(wanted.unit) || covered.has(`${wanted.unit}|${wanted.memory}`)) return;
     if (lesson && !wanted.own && earlier >= earlierUnitsShare(count)) return;
     const step = question(wanted.unit, wanted.memory);
     if (!step) return;
+    cover(step, wanted.memory);
     asked.add(wanted.unit);
     if (lesson && !wanted.own) earlier++;
     reviews.push({ ...step, meaning: step.meaning ?? (why === "due" ? "review" : null), why });
@@ -2026,10 +2039,11 @@ function rulesPlan(ctx, settings, { lesson = null, lessons = null, count = quest
   const askedMemory = new Set(reviews.map((step) => `${step.about}|${step.skill}`));
   for (const wanted of byUrgency(due)) {
     if (room() <= 0) break;
-    if (!asked.has(wanted.unit) || askedMemory.has(`${wanted.unit}|${wanted.memory}`)) continue;
+    if (!asked.has(wanted.unit) || askedMemory.has(`${wanted.unit}|${wanted.memory}`) || covered.has(`${wanted.unit}|${wanted.memory}`)) continue;
     if (lesson && !wanted.own && earlier >= earlierUnitsShare(count)) continue;
     const step = question(wanted.unit, wanted.memory);
     if (!step) continue;
+    cover(step, wanted.memory);
     askedMemory.add(`${wanted.unit}|${wanted.memory}`);
     if (lesson && !wanted.own) earlier++;
     reviews.push({ ...step, meaning: step.meaning ?? "review", why: "due" });

@@ -141,3 +141,10 @@ export function introducedFirst(steps, usesOf) {
   }
   return [...out, ...waiting];
 }
+
+/**
+ * Exercises whose answer counts for every word of the sentence in the memory asked (session.js records an outcome per word): one of them,
+ * asked for one word, is the review of the other due words in it too (Rafael, 15 Dec 2026). A gap or a choice counts for its word only.
+ */
+export const REVIEWS_EVERY_WORD = new Set(["translate", "listen:meaning", "listen:order", "listen:type", "type", "say:english"]);
+export const reviewsEveryWord = (step) => REVIEWS_EVERY_WORD.has(step.mode ? `${step.kind}:${step.mode}` : step.kind);
