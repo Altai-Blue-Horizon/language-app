@@ -1,0 +1,155 @@
+unit: in-cucina | Metti il sale! | genova | dal-dottore | cuc | Follow and give simple instructions: a recipe, a machine, help in the kitchen
+
+lesson: taglia-e-mescola | Taglia e mescola | food
+concept: imperativo-tu | Taglia! Metti! Senti!: telling a friend what to do. -are verbs end in -a, the others in -i.
++ tagliare [taglio/tagli/taglia/tagliato] = to cut ; gli as in figlio: ta-LYA-reh ^ a knife cutting a tomato
++ mescolare [mescolo/mescoli/mescola/mescolato] = to stir, to mix ; stress on the first part: MEH-sko-la ^ a spoon stirring in a pot
++ aggiungere [aggiungo/aggiungi/aggiunge/aggiunto] = to add ; say aj-JOON-jeh-reh
++ ingrediente (l'm) = ingredient
++ pentola (la) = pot ; stress on the first part: PEN-to-la ^ a tall pot with steam
++ padella (la) = frying pan ^ a frying pan with an egg
++ coltello (il) = knife ^ a kitchen knife
++ forchetta (la) = fork ; ch sounds like k: for-KET-ta ^ a fork
++ cucchiaio (il) = spoon ; say kook-KYA-yo; plural i cucchiai ^ a soup spoon
+Taglia le patate, per favore. = Cut the potatoes, please. ~ le patate>i patate ; patate
+Ho tagliato la cipolla. = I've cut the onion. ; tagliato
+Mescola bene la farina e il latte. = Mix the flour and milk well. ~ bene>buono ; farina
+Marco mescola la zuppa. = Marco is stirring the soup. ; mescola
+Aggiungi un po' di sale. = Add a bit of salt. ~ di sale>del il sale ; sale/forno/tavolo/piatto
+Ho aggiunto il basilico. = I've added the basil. ~ aggiunto>aggiungiuto ; aggiunto
+Quali sono gli ingredienti? = What are the ingredients? ~ gli ingredienti>i ingredienti ; ingredienti
+Il basilico è un ingrediente importante. = Basil is an important ingredient. ; ingrediente
+Metti l'acqua nella pentola. = Put the water in the pot. ; pentola
+La pentola è molto calda! = The pot is very hot! ; pentola
+Cucina le uova nella padella. = Cook the eggs in the frying pan. ~ le uova>gli uovi ; padella
+Questa padella è sporca. = This frying pan is dirty. ; padella
+Prendi il coltello grande. = Take the big knife. ; coltello
+Dov'è un coltello pulito? = Where is there a clean knife? ; coltello
+Emma mangia la pizza con la forchetta. = Emma eats pizza with a fork. ; forchetta
+Metti le forchette a sinistra. = Put the forks on the left. ; forchette
+Aggiungi un cucchiaio di olio. = Add a spoonful of oil. ; cucchiaio
+I cucchiai sono vicino ai piatti. = The spoons are near the plates. ; cucchiai
+
+lesson: la-ricetta-del-pesto | È pronto! | food
++ pronto [pronto/pronta] = ready ; È pronto! = Food's ready!; on the phone Pronto? = Hello?
++ assaggiare [assaggio/assaggi/assaggia/assaggiato] = to taste, to try (food) ; Assaggia! = Try some! (say as-saj-JA-reh)
++ bollire [bollo/bolli/bolle/bollito] = to boil ; L'acqua bolle. = The water's boiling. ^ a pot with big bubbles
++ fuoco (il) = fire; heat (of a stove) ; a fuoco basso = on a low heat; say FWO-ko
++ cotto [cotto/cotta] = cooked ; ben cotto = well done
++ crudo [crudo/cruda] = raw
++ salato [salato/salata] = salty, savoury
++ noce (la) = walnut ; say NOH-cheh; plural le noci ^ two walnuts, one open
++ sapore (il) = taste, flavour ; say sa-POH-reh
++ mancare [manca/mancano] = to be missing ; Manca il sale. = The salt is missing.
+La cena è pronta, venite! = Dinner's ready, come! ; pronta
+Il pranzo è pronto? = Is lunch ready? ~ è pronto>ha pronto ; pranzo
+Assaggia questo formaggio! = Try this cheese! ; formaggio
+Hai assaggiato la mia torta? = Have you tried my cake? ; assaggiato
+L'acqua bolle, metti la pasta. = The water's boiling, put the pasta in. ; bolle/mangia/apre/beve
+Il riso bolle da dieci minuti. = The rice has been boiling for ten minutes. ~ da dieci>per dieci ; bolle
+Cucina la carne a fuoco basso. = Cook the meat on a low heat. ; fuoco/verso/divano/cortile
+La pentola è sul fuoco. = The pot is on the stove. ; fuoco
+Le zucchine sono già cotte. = The courgettes are already cooked. ; cotte
+La pasta non è cotta. = The pasta isn't cooked. ~ è cotta>ha cotta ; cotta
+In Giappone mangiano il pesce crudo. = In Japan they eat raw fish. ; crudo
+Le carote sono buone anche crude. = Carrots are good raw too. ; crude
+Questa zuppa è troppo salata! = This soup is too salty! ~ troppo>troppa ; salata
+Preferisci una torta dolce o salata? = Do you prefer a sweet or a savoury tart? ; salata
+Metti le noci nell'insalata. = Put the walnuts in the salad. ; noci
+Sono allergica alle noci. = I'm allergic to walnuts. ~ alle noci>le noci ; noci
+Che buon sapore! = What a nice taste! ~ buon>buona ; sapore
+Non mi piace il sapore del pesce. = I don't like the taste of fish. ; sapore
+Nella zuppa manca il sale. = The soup needs salt. ~ manca>mancano ; manca/mangia/apre/beve
+Mancano due forchette. = Two forks are missing. ~ Mancano>Manca ; forchette
+
+story: il-pesto-di-luca | Il pesto di Luca
+gloss: pesto = pesto, Genoa's green basil sauce
+Luca: Emma, oggi facciamo il pesto! Prendi il basilico. = Emma, today we're making pesto! Get the basil.
+Emma: Ecco! E poi? = Here! And then?
+Luca: Metti nel piatto l'aglio, le noci e il formaggio. = Put the garlic, the walnuts and the cheese on the plate.
+Emma: Le noci? Davvero? = Walnuts? Really?
+Luca: Sì, è la ricetta di mia nonna. Adesso taglia l'aglio. = Yes, it's my grandmother's recipe. Now cut the garlic.
+Emma: Fatto! Aggiungo il sale? = Done! Shall I add the salt?
+Luca: Sì, ma poco! E mescola bene con l'olio. = Yes, but only a little! And mix it well with the oil.
+Emma: Luca... l'acqua della pasta bolle da cinque minuti! = Luca... the pasta water has been boiling for five minutes!
+Luca: Oh no! Metti subito la pasta! = Oh no! Put the pasta in right away!
+Emma: Ecco. Posso assaggiare il pesto? = There. Can I taste the pesto?
+Luca: Certo. Com'è? = Of course. How is it?
+Emma: Mmm... buonissimo! Ma dov'è il gatto? = Mmm... delicious! But where's the cat?
+Luca: Sul tavolo! E mangia il nostro formaggio! = On the table! And he's eating our cheese!
+? Whose recipe is it? | Emma's mother's | *Luca's grandmother's | a restaurant's
+? What does Luca forget? | *the boiling water | the salt | the garlic
+? What is the cat doing? | sleeping | drinking the water | *eating the cheese
+
+lesson: non-toccare | Non toccare! | home
++ toccare [tocco/tocchi/tocca/toccato] = to touch ; Non toccare! = Don't touch!
++ bruciare [brucio/bruci/brucia/bruciato] = to burn ; Brucia! = It's burning hot!; say broo-CHA-reh ^ smoke coming out of an oven
++ accendere [accendo/accendi/accende/acceso] = to turn on, to light ; say at-CHEN-deh-reh ^ a hand on a light switch, light on
++ spegnere [spengo/spegni/spegne/spento] = to turn off ; say SPEH-nyeh-reh; io spengo ^ a hand on a light switch, light off
++p fare-attenzione | fare attenzione | to be careful | Fai attenzione! = Be careful! Say at-ten-TSYOH-neh.
++ lavandino (il) = sink ^ a kitchen sink with a tap
++ asciugare [asciugo/asciughi/asciuga/asciugato] = to dry ; sciu sounds like shoo: a-shoo-GA-reh
++ tovaglia (la) = tablecloth ; gli as in figlio ^ a table with a checked cloth
++ tovagliolo (il) = napkin ; say to-va-LYOH-lo ^ a folded napkin
++ apparecchiare [apparecchio/apparecchi/apparecchia/apparecchiato] = to set the table ; apparecchiare la tavola, or just apparecchiare
+Non toccare il forno, è caldo! = Don't touch the oven, it's hot! ~ Non toccare>Non tocca ; forno
+Non ho toccato niente. = I didn't touch anything. ; toccato
+La torta brucia nel forno! = The cake is burning in the oven! ; brucia
+Ho bruciato il pane. = I've burnt the bread. ; bruciato
+Accendi la luce, è buio. = Turn on the light, it's dark. ; luce
+Hai acceso il forno? = Have you turned on the oven? ~ acceso>accenduto ; acceso
+Spegni la televisione, per favore. = Turn off the television, please. ~ Spegni>Spengi ; televisione
+Marco spegne il telefono in classe. = Marco turns off his phone in class. ; spegne
+Non spegnere la luce! = Don't turn off the light! ~ Non spegnere>Non spegni ; luce
+Fai attenzione, la pentola è calda! = Be careful, the pot is hot! ; calda
+Faccio attenzione quando taglio il pane. = I'm careful when I cut the bread. ; pane
+Il lavandino è pieno di piatti. = The sink is full of dishes. ; lavandino
+Metti i bicchieri nel lavandino. = Put the glasses in the sink. ; lavandino
+Io lavo e tu asciughi! = I'll wash and you dry! ; asciughi
+Asciuga i piatti, per favore. = Dry the dishes, please. ; piatti
+Questa tovaglia è nuova. = This tablecloth is new. ; tovaglia
+Metti la tovaglia sul tavolo. = Put the tablecloth on the table. ; tovaglia
+Ogni persona ha un tovagliolo. = Each person has a napkin. ~ Ogni persona>Ogni persone ; tovagliolo
+Vorrei un tovagliolo, per favore. = I'd like a napkin, please. ; tovagliolo
+Di solito apparecchia mio padre. = My father usually sets the table. ~ mio padre>il mio padre ; apparecchia
+Abbiamo apparecchiato per sei. = We've set the table for six. ; apparecchiato
+
+lesson: premi-qui | Premi qui | things
++ premere [premo/premi/preme/premuto] = to press ; stress on the first part: PREH-meh-reh ^ a finger pressing a button
++ pulsante (il) = button (on a machine) ; a button on a shirt is un bottone ^ a round green button on a machine
++ istruzione [istruzioni] (le) = instruction ; le istruzioni = the instructions; say ee-stroo-TSYOH-nee ^ a folded leaflet with numbered drawings
++ funzionare [funziona/funzionano] = to work (a machine) ; Non funziona! = It doesn't work!; for people, lavorare
++ buttare [butto/butti/butta/buttato] = to throw away ; buttare via ^ a hand dropping paper in a bin
++ spazzatura (la) = rubbish ; buttare la spazzatura = to take out the rubbish ^ a full bin bag
++ riempire [riempio/riempi/riempie/riempito] = to fill ; say ryem-PEE-reh
++ scaldare [scaldo/scaldi/scalda/scaldato] = to heat, to warm up
++ ghiaccio (il) = ice ; say GYAT-cho ^ three ice cubes in a glass
++ frigo (il) = fridge ; short for frigorifero, what everyone says ^ an open fridge
+Premi qui, per favore. = Press here, please. ~ Premi>Preme tu ; qui/ieri/spesso/quando
+Premi il pulsante verde. = Press the green button. ; pulsante
+Ho premuto il pulsante, ma non succede niente. = I pressed the button, but nothing happens. ~ Ho premuto>Ho premito ; premuto
+Non toccare quel pulsante! = Don't touch that button! ~ Non toccare>Non tocca ; pulsante
+Prima leggi le istruzioni. = First read the instructions. ~ le istruzioni>i istruzioni ; istruzioni
+Le istruzioni sono in inglese. = The instructions are in English. ; istruzioni
+La lavatrice non funziona! = The washing machine isn't working! ; funziona
+Come funziona? Premi qui e aspetta. = How does it work? Press here and wait. ~ Come>Che ; qui/ieri/spesso/nuovo
+Non buttare la scatola! = Don't throw away the box! ~ Non buttare>Non butta ; scatola
+Ho buttato le scarpe vecchie. = I've thrown away my old shoes. ; buttato
+Chi butta la spazzatura stasera? = Who's taking out the rubbish tonight? ; spazzatura
+La spazzatura è sotto il lavandino. = The rubbish is under the sink. ; spazzatura
+Riempi la bottiglia di acqua. = Fill the bottle with water. ~ di acqua>con acqua di ; bottiglia
+Ho riempito due bicchieri. = I've filled two glasses. ~ bicchieri>bicchiere ; riempito
+Scalda il latte, ma non troppo. = Warm up the milk, but not too much. ; latte
+Luca scalda la zuppa per tutti. = Luca is warming up the soup for everyone. ; scalda
+Vorrei un'acqua senza ghiaccio. = I'd like a water without ice. ~ un'acqua>un acqua ; ghiaccio/mele/uova/pane
+Il ghiaccio è nel frigo. = The ice is in the fridge. ; ghiaccio
+Il pesce? Mettilo{mettere|put it} in frigo! = The fish? Put it in the fridge! ~ Mettilo>Lo metti tu ; frigo/città/vacanza/letto
+Non c'è niente nel frigo. = There's nothing in the fridge. ; frigo
+Le mele? Tagliale e mettile nella torta. = The apples? Cut them and put them in the cake. ~ Tagliale>Le tagliare ; mele
+
+task: aiuta-un-amico-in-cucina | A friend wants to make pasta with tomatoes and has never cooked. Give three or more instructions in order, and warn your friend about something hot.
+- say what to do first: prima | metti | prendi | riempi | scalda | taglia
+- give a second step: poi | aggiungi | mescola | metti
+- say when to taste or that it's ready: assaggia | è pronto | è pronta | è cotta
+- give a warning: non toccare | fai attenzione | attenzione | è calda | è caldo | brucia
+model: Prima riempi la pentola di acqua e accendi il fuoco. Quando l'acqua bolle, metti la pasta. Poi taglia i pomodori e aggiungi un po' di sale. Fai attenzione, la padella è calda! Assaggia: la pasta è pronta?

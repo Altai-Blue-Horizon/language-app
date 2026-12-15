@@ -1,0 +1,139 @@
+unit: da-piccola | Da piccola | palermo | messaggi | pic | Say what life was like when you were a child and what has changed since
+
+lesson: giocavo-in-cortile | Giocavo in cortile | people
+concept: imperfetto | abitavo, giocavo, leggevo: what I used to do. Drop -re, add -vo, -vi, -va.
++p da-piccolo | da piccolo | as a little boy | Literally from little: a woman says da piccola. Also da bambino, da bambina.
++ essere [ero/eri/era] = to be ; ero = I was, eri = you were, era = he, she or it was (say EH-ro)
++ campagna (la) = countryside ; in campagna = in the country (say kam-PAN-ya) ^ green fields with a small farmhouse
++ cortile (il) = courtyard ; in cortile = in the yard (say kor-TEE-leh) ^ a courtyard between houses with washing lines
++ palla (la) = ball ; giocare a palla = to play ball; hold the double l ^ a red ball
++p tutti-i-giorni | tutti i giorni | every day | Literally all the days. Also ogni giorno.
++ giocattolo (il) = toy ; stress on the second part: jo-KAT-to-lo ^ a wooden toy car
++ fattoria (la) = farm ; not a factory! (say fat-to-REE-a) ^ a farm with hens and a red barn
++ animale (l') = animal ; gli animali ^ a goat, a hen and a horse together
++ ridere [rido/ridi/ride/rideva] = to laugh ; stress on the first part: REE-deh-reh
+[Da piccola|as a little girl]da-piccolo abitavo a Palermo. = As a little girl I lived in Palermo. ~ abitavo>abita | a Palermo>in Palermo ; abitavo
+Da piccolo ero molto timido. = As a little boy I was very shy. ~ ero>era | timido>timidi ; ero
+Mia nonna abitava in campagna. = My grandmother lived in the country. ~ in campagna>in la campagna | abitava>abitavo ; campagna/scuola/ufficio/treno
+Giocavamo sempre in cortile. = We always played in the courtyard. ~ in cortile>in il cortile | Giocavamo>Noi giocavo ; cortile/frigorifero/armadio/forno
+Dov'è la palla rossa? = Where's the red ball? ~ rossa>rosso | Dov'è>Dove ; palla/frase/pagina/ora
+Giocavo a palla con mio fratello. = I used to play ball with my brother. ~ a palla>con palla a | mio fratello>il mio fratello ; palla/doccia/neve/lampada
+Tutti i giorni andavamo al mare. = We went to the sea every day. ~ Tutti i giorni>Tutti giorni | al mare>a il mare ; andavamo
+Avevo pochi giocattoli, ma ero felice. = I had few toys, but I was happy. ~ pochi>poco | giocattoli>giocattolo ; giocattoli
+Dov'erano i tuoi giocattoli? = Where were your toys? ~ Dov'erano>Dov'era | i tuoi>tuoi ; giocattoli
+Mio nonno aveva una fattoria. = My grandfather had a farm. ~ aveva>avevo | una fattoria>un fattoria ; fattoria
+Nella fattoria c'erano molti animali. = There were lots of animals on the farm. ~ c'erano>c'era | Nella>Nel ; fattoria
+Da bambina avevi un animale? = Did you have an animal as a child? ~ un animale>un'animale | avevi>hai avevi ; animale
+Ridevamo sempre tutti insieme. = We always laughed together. ~ Ridevamo>Ridevano noi | Ridevamo>Riderevamo ; Ridevamo
+Tu ridi sempre quando giochi! = You always laugh when you play! ~ ridi>ride | giochi>gioci ; ridi
+Eri una bambina tranquilla? = Were you a quiet child? ~ Eri>Ero tu | una bambina>un bambina ; Eri
+
+lesson: a-scuola-ero-bravo | A scuola ero bravo | school
++ maestro [maestro/maestra] (il) = primary school teacher ; only at primary school; later it's professore, professoressa ^ a teacher at a blackboard with small children
++ essere [eravamo/eravate/erano] = to be ; eravamo = we were, eravate = you (all) were, erano = they were
++ materia (la) = school subject ; stress on the second part: ma-TEH-rya
++ matematica (la) = maths ; say ma-teh-MA-tee-ka ^ sums on a blackboard
++ voto (il) = mark, grade ; in Italy from 1 to 10: dieci is the best ^ a test paper with a 9 on it
++ severo [severo/severa] = strict ; stress on the second part: seh-VEH-ro
++ fare [facevo/facevi/faceva] = to do, to make ; facevo = I used to do; it keeps the old c: fa-CHEH-vo
++ ricreazione (la) = break (at school) ; say ree-kreh-a-TSYOH-neh ^ children playing in a school yard
++ annoiarsi [annoio/annoi/annoia/annoiavo] = to get bored ; mi annoio = I'm bored
++p andare-daccordo | andare d'accordo | to get on well | With con: vado d'accordo con Sara.
+La mia maestra si chiamava{chiamare|called} Anna. = My teacher was called Anna. ~ La mia>Mia | si chiamava>chiamava ; maestra
+Eravamo venti bambini in classe. = There were twenty of us children in the class. ~ Eravamo>Erano noi | Eravamo>Siamo eravamo ; Eravamo
+Qual era la tua materia preferita? = What was your favourite subject? ~ Qual era>Quale era | la tua>il tuo ; materia
+La mia materia preferita era la storia. = My favourite subject was history. ~ preferita>preferito | era>erano ; materia
+Ero bravo in matematica. = I was good at maths. ~ in matematica>di matematica | Ero>Avevo ; matematica/ricreazione/campagna/cucina
+Avevo sempre un bel voto in italiano. = I always had a good mark in Italian. ~ un bel>un bello | Avevo>Ero ; voto
+Il maestro era severo, ma simpatico. = The teacher was strict, but nice. ~ severo>severa | era>eravamo ; severo
+Eravate sempre insieme a scuola? = Were you always together at school? ~ Eravate>Eravamo voi | a scuola>a la scuola ; Eravate
+Le mie maestre non erano severe. = My teachers weren't strict. ~ erano>era | Le mie>Mie ; severe
+Facevi sempre i compiti? = Did you always do your homework? ~ Facevi>Favi | i compiti>gli compiti ; Facevi
+Durante la ricreazione giocavamo a calcio. = During break we played football. ~ Durante la>Durante di la | a calcio>il calcio a ; ricreazione
+Alla ricreazione mangiavo un panino. = At break I used to eat a sandwich. ~ Alla>Al | un panino>uno panino ; ricreazione
+A lezione mi annoiavo un po'. = I used to get a bit bored in class. ~ mi annoiavo>annoiavo me | mi annoiavo>si annoiavo ; annoiavo
+[Vado d'accordo|I get on well]andare-daccordo con tutti i miei compagni. = I get on well with all my classmates. ~ con>a | tutti i miei>tutti miei ; compagni
+Io e mia sorella [andavamo d'accordo|got on well]andare-daccordo. = My sister and I got on well. ~ andavamo>andavano | mia sorella>la mia sorella ; sorella
+
+story: la-foto-di-nonna-rosa | La foto di Nonna Rosa
+gloss: vincere/vinceva = to win
+Nonna Rosa: Emma, guarda questa foto! = Emma, look at this photo!
+Emma: Che bella! Chi è questa bambina? = How lovely! Who's this little girl?
+Nonna Rosa: Sono io! Avevo sette anni e abitavo in campagna. = It's me! I was seven and I lived in the country.
+Emma: E questo signore con i capelli bianchi? = And this man with the white hair?
+Nonna Rosa: Era il mio maestro. Era severo, ma molto bravo. = He was my teacher. He was strict, but very good.
+Emma: Eri brava a scuola? = Were you good at school?
+Nonna Rosa: In italiano sì. In matematica avevo sempre quattro! = In Italian, yes. In maths I always got a four!
+Emma: Quattro! E cosa facevi dopo la scuola? = A four! And what did you do after school?
+Nonna Rosa: Aiutavo mio padre nella fattoria. Avevamo dieci galline e una capra. = I helped my father on the farm. We had ten hens and a goat.
+Emma: E non giocavi mai? = And you never played?
+Nonna Rosa: Certo! Giocavamo a palla in cortile, anche con la capra. = Of course! We played ball in the yard, with the goat too.
+Emma: Con la capra? E lei era brava? = With the goat? And was she any good?
+Nonna Rosa: Bravissima! La capra vinceva sempre! = Very good! The goat always won!
+
+? Who is the girl in the photo? | Emma's mother | *Nonna Rosa as a child | Nonna Rosa's sister
+? What was Nonna Rosa not good at? | *maths | Italian | history
+? Who always won the ball game? | the teacher | Nonna Rosa | *the goat
+
+lesson: una-volta | Una volta | places
++p una-volta | una volta | once, in the past | Also once, one time: Vado in palestra una volta alla settimana.
++ quartiere (il) = neighbourhood ; say kwar-TYEH-reh ^ a street of houses with small shops
++ traffico (il) = traffic ; stress on the first part: TRAF-fee-ko ^ a street full of cars
++ povero [povero/povera] = poor ; stress on the first part: POH-veh-ro
++ ricco [ricco/ricca] = rich ; plural ricchi, ricche
++ diventare [divento/diventi/diventa/diventato/diventata] = to become ; with essere in the past: è diventato grande
++ moderno [moderno/moderna] = modern
++ palazzo (il) = building, block of flats ; also palace; say pa-LAT-tso ^ a tall block of flats
++ costruire [costruisco/costruisci/costruisce/costruito] = to build ; like finire: costruisco
++p non-c-e-piu | non c'è più | it's not there any more | non … più = no longer: Non abito più qui.
+Una volta qui c'era un cinema. = There used to be a cinema here. ~ c'era>c'erano | un cinema>una cinema ; cinema
+Una volta non c'era molto traffico. = In the past there wasn't much traffic. ~ molto>molti | c'era>ci era stato il ; traffico/storia/strada/macchina
+Il mio quartiere era molto tranquillo. = My neighbourhood was very quiet. ~ era>ero | tranquillo>tranquilla ; quartiere
+Conosco tutti nel mio quartiere. = I know everyone in my neighbourhood. ~ nel mio>in mio | Conosco>Conoscio ; quartiere
+C'è sempre traffico in centro. = There's always traffic in the centre. ~ C'è>Ci sono | in centro>in il centro ; traffico/grande/spesso/lontano
+La mia famiglia era povera, ma felice. = My family was poor, but happy. ~ povera>povero | La mia>Mia ; povera
+Adesso lui è molto ricco. = Now he's very rich. ~ ricco>ricca | è>ha ; ricco
+Non eravamo ricchi. = We weren't rich. ~ ricchi>ricci | ricchi>ricco ; ricchi
+Il paese è diventato più grande. = The town has become bigger. ~ è diventato>ha diventato | più grande>più grando ; diventato
+Diventa tardi, torniamo a casa! = It's getting late, let's go home! ~ Diventa>Diventi | a casa>a la casa ; Diventa
+La stazione nuova è molto moderna. = The new station is very modern. ~ moderna>moderno | nuova>nuovo ; moderna
+Il museo è in un palazzo antico. = The museum is in an old building. ~ antico>antica | un palazzo>uno palazzo ; palazzo
+Costruiscono un palazzo moderno vicino alla scuola. = They're building a modern block near the school. ~ Costruiscono>Costruono | alla>al ; Costruiscono
+Hanno costruito un ponte nuovo. = They've built a new bridge. ~ costruito>costruiti | Hanno>Sono ; costruito
+Il bar di mio zio non c'è più. = My uncle's café isn't there any more. ~ non c'è>no c'è | mio zio>il mio zio ; zio
+
+lesson: che-ricordi | Che ricordi! | feelings
++ ricordo (il) = memory ; a memory, or a souvenir; ricordo is also I remember
++ raccontare [racconto/racconti/racconta/raccontava] = to tell (a story) ; raccontare una storia
++ nonno [nonni] (i) = grandfather ; i nonni = grandparents, nonno and nonna together
++p mi-manca | mi manca | I miss | Literally it is missing to me: Mi manca il mare = I miss the sea. With more than one thing: mi mancano.
++ merenda (la) = afternoon snack ; what children eat around five o'clock ^ bread with jam and a glass of milk
++ sogno (il) = dream ; gn as in lasagne: SOHN-yo ^ a child asleep under a cloud of stars
++ sognare [sogno/sogni/sogna/sognavo] = to dream ; sognare di with the infinitive: to dream of doing something
++p cartoni-animati | cartoni animati | cartoons | Always plural like this; one is un cartone animato. ^ a television with a cartoon cat
++ abitudine (l') = habit ; feminine: una buona abitudine (say a-bee-TOO-dee-neh)
++ soprattutto = above all, especially ; hold the double t twice: so-prat-TOOT-to
+Ho un bel ricordo di quell'estate. = I have a lovely memory of that summer. ~ un bel>un bello | di quell'estate>di quella estate là ; ricordo
+Quella gita è un ricordo bellissimo. = That trip is a wonderful memory. ~ bellissimo>bellissima | un ricordo>una ricordo ; ricordo
+Mio nonno raccontava sempre molte storie. = My grandfather always told lots of stories. ~ raccontava>raccontavo | molte>molti ; raccontava
+Mi racconti una storia? = Will you tell me a story? ~ Mi racconti>Io racconti | una storia>un storia ; racconti
+Mi manca molto il mare. = I miss the sea a lot. ~ Mi manca>Io manco | il mare>la mare ; mare
+Mi manca la mia vecchia casa. = I miss my old house. ~ la mia>mia | vecchia>vecchio ; casa
+In estate andavamo dai nonni. = In summer we used to go to our grandparents'. ~ dai nonni>ai nonni da | andavamo>andiamo sempre stato ; nonni
+I miei nonni vivevano in campagna. = My grandparents lived in the country. ~ I miei>Miei | vivevano>viveva ; nonni
+Alle cinque facevamo merenda. = At five we used to have a snack. ~ Alle>Alla | facevamo>facevano noi ; merenda/neve/ricreazione/compito
+Per merenda mangiavo pane e marmellata. = For my snack I used to eat bread and jam. ~ mangiavo>mangievo | Per merenda>Per il merenda ; merenda/materia/firma/data
+Da bambina sognavo di cantare. = As a child I dreamed of singing. ~ di cantare>a cantare | sognavo>sogniavo ; sognavo
+Ho fatto un bel sogno. = I had a nice dream. ~ Ho fatto>Ho avuto fatto | un bel>un bello ; sogno
+Il mio sogno è una casa al mare. = My dream is a house by the sea. ~ Il mio>Mio | al mare>a mare ; sogno
+Guardavo i cartoni animati dopo la scuola. = I used to watch cartoons after school. ~ i cartoni>gli cartoni | Guardavo>Guardevo ; Guardavo
+È una buona abitudine. = It's a good habit. ~ una buona>un buono | È una>È un' ; abitudine
+Mi manca soprattutto mia sorella. = I miss my sister most of all. ~ mia sorella>la mia sorella | Mi manca>Mi mancano ; soprattutto/neanche/verso/dopodomani
+Leggevo molto, soprattutto i fumetti. = I read a lot, especially comics. ~ i fumetti>gli fumetti | Leggevo>Leggievo ; soprattutto/durante/verso/ieri
+
+task: com-ero-da-piccolo | A friend asks what you were like as a child. Say where you lived, what you were like, what you often did, and one thing or person you miss.
+- say where you lived: abitavo | vivevo | abitavamo | vivevamo
+- say what you were like: ero
+- say what you often did: giocavo | giocavamo | andavo | andavamo | leggevo | guardavo | facevo | mangiavo
+- say what or who you miss: mi manca | mi mancano
+model: Da piccolo abitavo in un paese vicino al mare. Ero timido, ma simpatico. Tutti i giorni giocavo a palla in cortile con mio fratello. Mi manca molto il mare.

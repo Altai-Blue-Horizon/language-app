@@ -1,0 +1,38 @@
+// The app's own checks on the drafts, without touching library/ours.json: node content-drafts/italian/tools/check.mjs
+// checkPack on every draft pack, lessonProblems on every lesson, checkCourse on the draft course plan (A1 from packs/, the rest from here).
+// PLANT=order|size|pack runs it on a planted mistake, which must fail. Exit 0 = no problem.
+import { existsSync, readFileSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+import { checkPack } from "../../../public/js/study/pack-format.js";
+import { checkCourse, lessonProblems } from "../../../public/js/study/course-plan.js";
+
+const draft = join(dirname(fileURLToPath(import.meta.url)), "..");
+const root = join(draft, "../..");
+const read = (path) => JSON.parse(readFileSync(path, "utf8"));
+const raw = { "it-a1": read(join(root, "packs/it-a1.json")) };
+for (const id of ["it-a2", "it-b1"]) if (existsSync(join(draft, `packs/${id}.json`))) raw[id] = read(join(draft, `packs/${id}.json`));
+const plan = read(join(draft, "courses/it.json"));
+const plant = process.env.PLANT;
+const last = raw[Object.keys(raw).at(-1)];
+if (plant === "pack") last.items[0].gap.options = last.items[0].gap.options.map((o) => `${o}x`);
+if (plant === "size") last.lessons[0].words = [];
+if (plant === "order") plan.units.at(-1).path.unshift(...plan.units.at(-1).path.splice(-3, 1));
+let bad = 0;
+const say = (where, list) => { for (const e of list) { bad++; console.log(`${where}: ${typeof e === "string" ? e : `${e.at} ${e.message}`}`); } };
+const packs = {};
+const installed = [];
+for (const [id, pack] of Object.entries(raw)) {
+  const { pack: kept, errors, warnings } = checkPack(pack, { installed });
+  say(id, errors);
+  for (const w of warnings) console.log(`${id}: warning: ${w.at} ${w.message}`);
+  packs[id] = kept ?? pack;
+  if (kept) installed.push({ ...kept, builtIn: true });
+  for (const lesson of packs[id].lessons) say(`${id}/${lesson.id}`, lessonProblems(lesson, packs[id]));
+}
+const places = read(join(root, `library/places/${plan.map}.json`)).places;
+const live = read(join(root, "library/courses/it.json"));
+const { errors } = checkCourse(plan, { places, packs, everUsed: [...live.units.map((u) => u.id), ...(live.removed ?? [])] });
+say("course", errors);
+console.log(bad ? `${bad} problems` : `no problems: ${plan.units.length} units, ${Object.entries(packs).map(([id, p]) => `${id} ${p.lessons.length} lessons ${p.items.length} sentences`).join(", ")}`);
+process.exit(bad ? 1 : 0);

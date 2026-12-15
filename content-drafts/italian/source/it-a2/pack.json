@@ -1,0 +1,222 @@
+{
+ "name": "Italian A2",
+ "about": "Blue Horizon's own Italian course, A2: 14 units on the Learn map. Emma comes back to Italy: childhood memories in Palermo, a lost bag in Napoli, a new flat, a job in Trieste and plans for the future.",
+ "longest": 12,
+ "names": [
+  "Emma",
+  "Giulia",
+  "Marco",
+  "Sara",
+  "Luca",
+  "Rosa",
+  "Paolo",
+  "Ahmed",
+  "Yuki",
+  "Matteo",
+  "Elena",
+  "Chiara",
+  "Antonio",
+  "Davide",
+  "Pippo",
+  "Carmen",
+  "Pietro",
+  "Anna",
+  "Walsh",
+  "Italia",
+  "Irlanda",
+  "Dublino",
+  "Roma",
+  "Milano",
+  "Torino",
+  "Genova",
+  "Venezia",
+  "Verona",
+  "Trieste",
+  "Bologna",
+  "Firenze",
+  "Pisa",
+  "Siena",
+  "Perugia",
+  "Napoli",
+  "Bari",
+  "Palermo",
+  "Catania",
+  "Cagliari",
+  "Trento",
+  "Ancona",
+  "Lecce",
+  "Lugano",
+  "Bellinzona",
+  "Sicilia",
+  "Sardegna",
+  "Svizzera",
+  "Europa",
+  "Londra",
+  "Tokyo",
+  "Garda",
+  "Rialto",
+  "Vesuvio",
+  "Conti",
+  "Ferri",
+  "Arena"
+ ],
+ "open": [
+  "present",
+  "infinitive",
+  "participle",
+  "noun",
+  "adjective",
+  "superlative",
+  "other"
+ ],
+ "gates": {
+  "imperfect": "da-piccola",
+  "gerund": "in-giro",
+  "polite": "dal-dottore",
+  "command": "in-cucina",
+  "future": "cosa-farai",
+  "conditional": "ti-va",
+  "subjunctive": "never"
+ },
+ "notAChoice": [
+  "polizia",
+  "malato",
+  "aiuto",
+  "ferita",
+  "incidente",
+  "ladro",
+  "rubare",
+  "morire",
+  "perdere",
+  "irlanda",
+  "inghilterra",
+  "germania",
+  "spagna",
+  "francia",
+  "egitto",
+  "giappone",
+  "cina",
+  "natale",
+  "pasqua",
+  "capodanno",
+  "cap",
+  "acca",
+  "cappa",
+  "ics",
+  "ipsilon",
+  "gennaio",
+  "febbraio",
+  "marzo",
+  "aprile",
+  "maggio",
+  "giugno",
+  "luglio",
+  "agosto",
+  "settembre",
+  "ottobre",
+  "novembre",
+  "dicembre"
+ ],
+ "patterns": {
+  "it-a2.imperfetto": {
+   "name": "The imperfect: how things used to be",
+   "about": "For how things were and what people used to do: abitavo, abitavi, abitava, abitavamo, abitavate, abitavano. Take the infinitive, drop -re, add -vo, -vi, -va, -vamo, -vate, -vano. Only essere is different: ero, eri, era, eravamo, eravate, erano.",
+   "after": [
+    "present"
+   ]
+  },
+  "it-a2.contrasto": {
+   "name": "Imperfect and past together",
+   "about": "The imperfect paints the scene (what was going on), the passato prossimo says what happened: Dormivo quando è arrivato Luca. With mentre, the imperfect.",
+   "after": [
+    "it-a2.imperfetto",
+    "perfect"
+   ]
+  },
+  "it-a2.imperativo-lei": {
+   "name": "Polite instructions (Lei)",
+   "about": "To someone you say Lei to: -are verbs end in -i (scusi, aspetti), -ere and -ire verbs in -a (prenda, senta). With non, nothing else changes: non prenda.",
+   "after": [
+    "present"
+   ]
+  },
+  "it-a2.imperativo-tu": {
+   "name": "Instructions to a friend (tu)",
+   "about": "-are verbs end in -a (taglia!), the others are like the present (metti!, senti!). With non, use the infinitive: non toccare! A pronoun goes on the end: mettilo!",
+   "after": [
+    "present"
+   ]
+  },
+  "it-a2.indiretti": {
+   "name": "To me, to him, to her",
+   "about": "mi, ti, gli (to him), le (to her), ci, vi, gli (to them): gli scrivo = I write to him. They stand before the verb, where English puts them after it.",
+   "after": [
+    "object-pronoun"
+   ]
+  },
+  "it-a2.comparativo": {
+   "name": "More, less, as … as",
+   "about": "più … di, meno … di, come: Torino è più grande di Trento. di joins the article: del treno, della casa. Better is migliore (what something is like) or meglio (how something goes).",
+   "after": [
+    "gender"
+   ]
+  },
+  "it-a2.ci": {
+   "name": "ci: there",
+   "about": "ci stands for a place already named: Vai a Cagliari? Sì, ci vado domani. It goes before the verb.",
+   "after": [
+    "c-e"
+   ]
+  },
+  "it-a2.ne": {
+   "name": "ne: of it, of them",
+   "about": "With a number or a quantity, ne stands for what you're counting: Quante mele vuole? Ne prendo tre. English usually leaves it out.",
+   "after": [
+    "object-pronoun"
+   ]
+  },
+  "it-a2.si-impersonale": {
+   "name": "si: people, you, one",
+   "about": "si with the verb in the third person says what people do in general: Qui si mangia bene. With a plural thing the verb is plural: Qui si comprano i biglietti.",
+   "after": [
+    "reflexive"
+   ]
+  },
+  "it-a2.da-tempo": {
+   "name": "da: for how long",
+   "about": "For something that still goes on, Italian uses the present with da: Abito qui da due anni = I have lived here for two years.",
+   "after": [
+    "present"
+   ]
+  },
+  "it-a2.futuro": {
+   "name": "The future",
+   "about": "-ò, -ai, -à, -emo, -ete, -anno: parlerò, leggerò, partirò. An -are verb changes its a to e: parlare, parlerò. For tomorrow the present is fine too; the future suits plans, promises and guesses.",
+   "after": [
+    "present"
+   ]
+  },
+  "it-a2.condizionale": {
+   "name": "Polite wishes and advice",
+   "about": "vorrei, potrei, dovrei make a wish, a request or advice softer: Potresti aiutarmi? Dovresti riposare. The infinitive follows.",
+   "after": [
+    "modal",
+    "it-a2.futuro"
+   ]
+  },
+  "it-a2.che": {
+   "name": "che: who, which, that",
+   "about": "che joins two sentences, for people and for things, as subject or object: il film che ho visto. English often leaves it out, Italian never does.",
+   "after": [
+    "present"
+   ]
+  },
+  "it-a2.penso-che": {
+   "name": "Saying what you think",
+   "about": "Secondo me and per me are followed by a normal sentence. penso di with the infinitive when it's about yourself: Penso di partire. dico che, so che, vedo che join a normal sentence too.",
+   "after": [
+    "it-a2.che"
+   ]
+  }
+ }
+}

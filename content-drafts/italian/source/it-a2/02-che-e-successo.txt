@@ -1,0 +1,152 @@
+unit: che-e-successo | Che è successo? | napoli | da-piccola | suc | Tell what happened: what was going on, what you did and how it ended
+
+lesson: mentre-dormivo | Mentre dormivo | talk
+concept: contrasto | Dormivo quando è arrivato Luca: dormivo paints the scene, è arrivato is what happened.
++ mentre = while ; with the imperfect: mentre mangiavo = while I was eating
++p all-improvviso | all'improvviso | suddenly | Say al-leem-prov-VEE-zo. It often opens the surprising part of a story.
++ succedere [succede/successo] = to happen ; Cosa succede? = What's happening? è successo = it happened
++ rumore (il) = noise ; say roo-MOH-reh ^ a hand behind an ear, with sound waves
++ cadere [cado/cadi/cade/caduto/caduta] = to fall ; with essere: sono caduto, sono caduta
++ rompere [rompo/rompi/rompe/rotto] = to break ; irregular in the past: ho rotto un piatto ^ a plate in three pieces
++ addormentarsi [addormento/addormenti/addormenta/addormentato/addormentata] = to fall asleep ; mi sono addormentato
++ telefonata (la) = phone call ; fare una telefonata = to make a call
++ bussare [busso/bussi/bussa/bussato] = to knock ; bussare alla porta ^ a hand knocking on a door
++ qualcuno = someone ; say kwal-KOO-no
+Mentre dormivo, è arrivato Luca. = While I was asleep, Luca arrived. ~ Mentre dormivo>Mentre ho dormivo ; Mentre/Durante/Verso/Finalmente
+Sara leggeva mentre io cucinavo. = Sara was reading while I was cooking. ; mentre/durante/verso/invece
+Dormivo, e all'improvviso ho sentito un rumore. = I was asleep, and suddenly I heard a noise. ~ all'improvviso>al improvviso ; rumore
+Cos'è questo rumore? !che-cosa = What's that noise? ; rumore
+Cosa è successo ieri sera? = What happened last night? ~ è successo>ha successo ; successo
+Non è successo niente. = Nothing happened. ~ è successo>ha successo ; successo
+All'improvviso è caduto un piatto. = Suddenly a plate fell. ~ è caduto>ha caduto ; caduto
+Emma è caduta dalla bicicletta. = Emma fell off her bike. ~ è caduta>è caduto ; caduta
+Chi ha rotto il bicchiere? = Who broke the glass? ~ ha rotto>ha romputo ; rotto
+Il nostro gatto rompe sempre tutto! = Our cat is always breaking everything! ; rompe
+Mi sono addormentato sul divano. = I fell asleep on the sofa. ~ Mi sono>Mi ho ; addormentato
+Di solito Yuki si addormenta presto. = Yuki usually falls asleep early. ; addormenta
+Ho fatto una telefonata a mia madre. = I made a call to my mother. ; telefonata
+Mentre mangiavo, ho ricevuto una telefonata. = While I was eating, I got a phone call. ; telefonata
+Qualcuno bussa alla porta! = Someone's knocking at the door! ; bussa
+Ho bussato due volte. = I knocked twice. ~ due volte>due volta ; bussato
+C'è qualcuno in giardino? = Is there someone in the garden? ~ C'è>Ci sono ; qualcuno/tutti/molti/niente
+
+lesson: la-borsa-sul-tram | La borsa sul tram | things
++ appena = just, as soon as ; Sono appena arrivato = I've just arrived
++ scendere [sceso/scesa] = to go down, to get off ; irregular in the past: sono sceso, sono scesa
++ sedile (il) = seat (in a vehicle) ; in a car, a bus, a train; at home it's la sedia ^ a seat on a tram
++ tasca (la) = pocket ; plural tasche ^ a coat pocket with keys in it
++ pieno [pieno/piena] = full ; pieno di = full of
++ vuoto [vuoto/vuota] = empty ; say VWO-to
++ pelle (la) = leather, skin ; una borsa di pelle = a leather bag
++ descrivere [descrivo/descrivi/descrive/descritto] = to describe ; like scrivere: ho descritto
++ rotondo [rotondo/rotonda] = round
++ subito = right away, at once ; stress on the first part: SOO-bee-to
+Sono appena arrivata a Napoli. = I've just arrived in Naples. ; appena/ieri/domani/mentre
+Emma è scesa in piazza. = Emma got off in the square. ~ è scesa>ha scesa ; scesa
+A che fermata sei sceso? = What stop did you get off at? ~ sei sceso>hai sceso ; sceso
+La borsa era sul sedile. = The bag was on the seat. ; sedile
+Questo sedile è libero? = Is this seat free? ; sedile
+Ho le chiavi in tasca. = My keys are in my pocket. ~ in tasca>in la tasca ; tasca/ora/pioggia/frase
+Cosa c'è nella tua tasca? = What's in your pocket? ; tasca
+L'autobus era pieno di gente. = The bus was full of people. ~ pieno di>pieno con ; pieno
+La valigia è piena di libri. = The suitcase is full of books. ~ piena di>piena con ; piena
+Il frigorifero è vuoto! = The fridge is empty! ; vuoto
+La borsa era nera, di pelle. = The bag was black, made of leather. ~ di pelle>da pelle ; pelle/acqua/latte/sabbia
+Mi piacciono le scarpe di pelle. = I like leather shoes. ~ piacciono>piace ; pelle/farina/miele/neve
+Può descrivere la borsa? = Can you describe the bag? ~ descrivere>descrive ; descrivere
+Ho descritto tutto alla signora. = I described everything to the lady. ~ descritto>descrivuto ; descritto
+È una scatola piccola e rotonda. = It's a small round box. ; rotonda
+Il tavolo è rotondo. = The table is round. ; rotondo
+Il film è appena cominciato. = The film has just started. ~ è appena>ha appena ; cominciato
+Torno subito! = I'll be right back! ~ Torno>Tornare ; subito/ieri/spesso/mai
+Ho chiamato subito mio padre. = I called my father straight away. ; subito/domani/mentre/anche
+
+story: la-borsa-di-emma | La borsa di Emma
+Emma: Buongiorno! Ieri ho lasciato la mia borsa sul tram. = Good morning! I left my bag on the tram yesterday.
+Impiegato: Buongiorno. Mi può dire cosa è successo? = Good morning. Can you tell me what happened?
+Emma: Ero sul tram numero quattro. Era molto pieno. = I was on the number four tram. It was very full.
+Emma: Mentre cercavo il telefono, qualcuno ha chiamato: "Emma!" = While I was looking for my phone, someone called, "Emma!"
+Impiegato: E poi? = And then?
+Emma: Era il mio amico Antonio. Sono scesa subito, ma senza la borsa! = It was my friend Antonio. I got off straight away, but without my bag!
+Impiegato: Può descrivere la borsa? = Can you describe the bag?
+Emma: È rossa, di pelle, non molto grande. = It's red, leather, not very big.
+Impiegato: E cosa c'era nella borsa? = And what was in the bag?
+Emma: Un libro, una sciarpa e... un cornetto. = A book, a scarf and... a croissant.
+Impiegato: Un attimo. È questa? = One moment. Is it this one?
+Emma: Sì, è lei! Grazie mille! = Yes, that's it! Thank you so much!
+Impiegato: Di niente. Ma non c'è il cornetto... = You're welcome. But the croissant isn't there...
+Emma: Non c'è problema. La borsa è vuota, ma io sono felice! = That's all right. The bag is empty, but I'm happy!
+? Why did Emma get off the tram so fast? | it was her stop | *a friend called her | the tram was broken
+? What colour is the bag? | black | brown | *red
+? What is missing from the bag? | *the croissant | the phone | the keys
+
+lesson: prima-poi-infine | Prima, poi, infine | travel
++ infine = finally, in the end ; for the last step: prima … poi … infine
++p per-questo | per questo | that's why, so | Literally for this: Pioveva, per questo sono rimasto a casa.
++ avventura (l'f) = adventure ; say av-ven-TOO-ra
++ incontrare [incontro/incontri/incontra/incontrato] = to meet ; by chance or by plan: Ho incontrato Sara
++ strano [strano/strana] = strange
++ nebbia (la) = fog ; c'è la nebbia = it's foggy ^ a street lamp and a bridge in thick fog
++ buio [buio/buia] = dark ; say BOO-yo; al buio = in the dark
++ guidare [guido/guidi/guida/guidato] = to drive ; also to guide ^ hands on a steering wheel
++ fermarsi [fermo/fermi/ferma/fermato/fermata] = to stop ; mi fermo = I stop
++ sbagliare [sbaglio/sbagli/sbaglia/sbagliato] = to get wrong ; sbagliare strada = to take the wrong road; gli as in figlio
+Prima abbiamo mangiato, infine abbiamo cantato. = First we ate, and in the end we sang. ; infine/mai/verso/durante
+Prima il treno, poi l'autobus e infine la nave. = First the train, then the bus and finally the ship. ~ la nave>il nave ; infine/verso/mentre/mai
+Avevo sonno, per questo sono tornato a casa. = I was sleepy, so I went home. ~ sono tornato>ho tornato ; tornato
+Pioveva, per questo non siamo usciti. = It was raining, so we didn't go out. ~ siamo usciti>abbiamo usciti ; usciti
+Che bella avventura! = What a great adventure! ~ bella>bello ; avventura
+Il viaggio è stato un'avventura. = The trip was an adventure. ~ è stato>ha stato ; viaggio
+Ho incontrato Matteo in centro. = I met Matteo in the centre. ; incontrato
+A che ora incontri i tuoi amici? = What time are you meeting your friends? ~ i tuoi>tuoi ; incontri
+Ho sentito un rumore strano. = I heard a strange noise. ; strano
+Che strana giornata! = What a strange day! ~ strana>strano ; strana
+C'era la nebbia e non vedevo niente. = It was foggy and I couldn't see anything. ~ non vedevo>vedevo ; nebbia
+A Milano in inverno c'è spesso la nebbia. = In Milan it's often foggy in winter. ; nebbia
+Era già buio quando siamo arrivati. = It was already dark when we arrived. ~ siamo arrivati>abbiamo arrivati ; buio
+La stanza era buia e fredda. = The room was dark and cold. ; buia
+Mio padre guida molto bene. = My father drives very well. ; guida
+Mentre guidavo, ascoltavo la musica. = While I was driving, I was listening to music. ; guidavo
+L'autobus si ferma davanti alla scuola. = The bus stops in front of the school. ; ferma
+Ci siamo fermati in un paese piccolo. = We stopped in a small town. ~ Ci siamo>Ci abbiamo ; fermati
+Scusa, ho sbagliato numero. = Sorry, I've got the wrong number. ; sbagliato
+Di notte ho sbagliato strada. = At night I took the wrong road. ; sbagliato
+
+lesson: non-ci-credo | Non ci credo! | feelings
++ davvero = really ; Davvero? = Really?
++p non-ci-credo | non ci credo! | I don't believe it! | ci = in it: what a surprised listener says, usually smiling.
++p meno-male | meno male! | thank goodness! | When something ends well. Say MEH-no MA-leh.
++p che-paura | che paura! | how scary! | che with a noun: che paura!, che freddo!, che fame!
++ credere [credo/credi/crede/creduto] = to believe ; credere a qualcuno = to believe someone
++ sorpreso [sorpreso/sorpresa] = surprised ; la sorpresa is the surprise itself
++ fortunato [fortunato/fortunata] = lucky
++ scherzo (lo) = joke, prank ; sch sounds like sk: SKER-tso
++ abbracciare [abbraccio/abbracci/abbraccia/abbracciato] = to hug ; say ab-brat-CHA-reh ^ two friends hugging
++ incredibile [incredibile/incredibili] = incredible ; stress on the third part: een-kreh-DEE-bee-leh
+Davvero? Hai incontrato il mio professore? = Really? You met my teacher? ; professore
+Sei davvero gentile. = You're really kind. ~ Sei>Hai ; davvero/mai/durante/sopra
+Hai comprato una barca? Non ci credo! = You've bought a boat? I don't believe it! ~ una barca>un barca ; barca
+Non ci credo! Sei qui a Roma? = I don't believe it! You're here in Rome? ~ a Roma>in Roma ; qui/lei/quale/uno
+Ho trovato le chiavi, meno male! = I've found the keys, thank goodness! ~ Ho trovato>Sono trovato ; chiavi
+Meno male, il treno è in orario! = Thank goodness, the train is on time! ; treno
+Che paura! C'era un orso nel bosco. = How scary! There was a bear in the wood. ; orso
+Che paura! Era tutto buio. = How scary! It was completely dark. ~ Era>Aveva ; buio
+Da piccolo credevo a tutte le storie. = As a little boy I believed all the stories. ; storie
+Credi a Luca? = Do you believe Luca? ~ a Luca>di Luca ; Credi
+Eravamo tutti molto sorpresi{sorpreso}. = We were all very surprised. ~ molto>molti ; sorpresi
+Sara era sorpresa{sorpreso} e contenta. = Sara was surprised and happy. ; sorpresa
+Che bello, sei fortunata! = How lovely, you're lucky! ~ sei>hai ; fortunata
+Siamo stati fortunati con il tempo. = We were lucky with the weather. ~ Siamo stati>Abbiamo stati ; fortunati
+Era solo uno scherzo! = It was only a joke! ~ uno scherzo>un scherzo ; scherzo
+Mi piacciono gli scherzi, ma non sempre. = I like jokes, but not always. ~ gli scherzi>i scherzi ; scherzi
+Mia nonna mi abbraccia sempre. = My grandmother always hugs me. ; abbraccia
+Ho abbracciato tutti i miei amici. = I hugged all my friends. ~ i miei>miei ; abbracciato
+È una storia incredibile. = It's an incredible story. ; incredibile
+Ho visto cose{cosa|things} incredibili. = I saw incredible things. ~ cose>cosa ; incredibili
+
+task: racconta-cosa-e-successo | Tell a friend about a day when something went wrong. Say what you were doing, what happened suddenly, what you did then, and how it ended.
+- say what you were doing: mentre | ero | stavo | guidavo | dormivo | camminavo | andavo | tornavo
+- say what happened: all'improvviso | è successo | ho perso | è caduto | sono caduto | sono caduta | ho sentito | ho rotto | ho sbagliato
+- say what you did next: poi | subito | ho chiamato | ho cercato | ho chiesto | sono tornato | sono tornata
+- say how it ended: infine | meno male | alla fine | ho trovato | per fortuna
+model: Ero sull'autobus e leggevo un libro. All'improvviso ho visto la mia fermata e sono sceso subito. Ma la borsa era sul sedile! Poi ho chiamato mio fratello. Infine ho trovato la borsa, meno male!

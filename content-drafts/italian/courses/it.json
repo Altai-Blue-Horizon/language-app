@@ -1,0 +1,1047 @@
+{
+ "format": "abh-course",
+ "version": 2,
+ "language": "it",
+ "map": "italy",
+ "units": [
+  {
+   "id": "ciao",
+   "title": "Ciao!",
+   "canDo": "Greet people, introduce yourself, say where you're from and ask how they are",
+   "place": "roma",
+   "needs": [],
+   "path": [
+    {
+     "lesson": "it-a1/ciao"
+    },
+    {
+     "lesson": "it-a1/mi-chiamo"
+    },
+    {
+     "story": "it-a1/in-piazza"
+    },
+    {
+     "lesson": "it-a1/di-dove-sei"
+    },
+    {
+     "lesson": "it-a1/molto-bene"
+    },
+    {
+     "speaking": "it-a1/presentati"
+    },
+    {
+     "lesson": "it-a1/sono-irlandese"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "lavoro",
+   "title": "Che lavoro fai?",
+   "canDo": "Say what you do and ask others about their work",
+   "place": "milano",
+   "needs": [
+    "ciao"
+   ],
+   "path": [
+    {
+     "lesson": "it-a1/che-lavoro-fai"
+    },
+    {
+     "lesson": "it-a1/lavoro-a-milano"
+    },
+    {
+     "story": "it-a1/al-bar-di-marco"
+    },
+    {
+     "lesson": "it-a1/studio-italiano"
+    },
+    {
+     "lesson": "it-a1/siamo-colleghi"
+    },
+    {
+     "speaking": "it-a1/al-lavoro"
+    },
+    {
+     "lesson": "it-a1/un-lavoro-interessante"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "al-bar",
+   "title": "Al bar",
+   "canDo": "Order at a café, count to 20 and ask the price",
+   "place": "napoli",
+   "needs": [
+    "lavoro"
+   ],
+   "path": [
+    {
+     "lesson": "it-a1/un-caffe"
+    },
+    {
+     "lesson": "it-a1/uno-due-tre"
+    },
+    {
+     "story": "it-a1/al-bar-vesuvio"
+    },
+    {
+     "lesson": "it-a1/quanto-costa"
+    },
+    {
+     "lesson": "it-a1/un-cornetto"
+    },
+    {
+     "speaking": "it-a1/al-bancone"
+    },
+    {
+     "lesson": "it-a1/alla-cassa"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "al-ristorante",
+   "title": "Al ristorante",
+   "canDo": "Order a meal and say what you like",
+   "place": "bologna",
+   "needs": [
+    "al-bar"
+   ],
+   "path": [
+    {
+     "lesson": "it-a1/un-tavolo"
+    },
+    {
+     "lesson": "it-a1/mi-piace"
+    },
+    {
+     "story": "it-a1/in-trattoria"
+    },
+    {
+     "lesson": "it-a1/due-pizze"
+    },
+    {
+     "lesson": "it-a1/il-conto"
+    },
+    {
+     "speaking": "it-a1/al-tavolo"
+    },
+    {
+     "lesson": "it-a1/preferisco"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "che-ore-sono",
+   "title": "Che ore sono?",
+   "canDo": "Tell the time, name the days and ask when places open",
+   "place": "torino",
+   "needs": [
+    "al-ristorante"
+   ],
+   "path": [
+    {
+     "lesson": "it-a1/che-ore-sono"
+    },
+    {
+     "lesson": "it-a1/a-che-ora"
+    },
+    {
+     "story": "it-a1/che-ore-sono-storia"
+    },
+    {
+     "lesson": "it-a1/lunedi"
+    },
+    {
+     "lesson": "it-a1/mattina-e-sera"
+    },
+    {
+     "speaking": "it-a1/che-ore-sono-quando"
+    },
+    {
+     "lesson": "it-a1/da-trenta-a-cento"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "famiglia",
+   "title": "La mia famiglia",
+   "canDo": "Talk about your family and say how old people are",
+   "place": "genova",
+   "needs": [
+    "che-ore-sono"
+   ],
+   "path": [
+    {
+     "lesson": "it-a1/la-mia-famiglia"
+    },
+    {
+     "lesson": "it-a1/quanti-anni-hai"
+    },
+    {
+     "story": "it-a1/famiglia-storia"
+    },
+    {
+     "lesson": "it-a1/tua-sorella"
+    },
+    {
+     "lesson": "it-a1/ho-un-cane"
+    },
+    {
+     "speaking": "it-a1/famiglia-racconta"
+    },
+    {
+     "lesson": "it-a1/una-foto"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "persone",
+   "title": "Com'è?",
+   "canDo": "Describe people: how they look and what they are like",
+   "place": "trieste",
+   "needs": [
+    "famiglia"
+   ],
+   "path": [
+    {
+     "lesson": "it-a1/com-e"
+    },
+    {
+     "lesson": "it-a1/capelli-e-occhi"
+    },
+    {
+     "story": "it-a1/persone-storia"
+    },
+    {
+     "lesson": "it-a1/com-e-sara"
+    },
+    {
+     "lesson": "it-a1/sono-stanca"
+    },
+    {
+     "speaking": "it-a1/persone-amico"
+    },
+    {
+     "lesson": "it-a1/tutti-e-due"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "vestiti",
+   "title": "Che bella giacca!",
+   "canDo": "Buy clothes: colours, sizes and prices",
+   "place": "firenze",
+   "needs": [
+    "persone"
+   ],
+   "path": [
+    {
+     "lesson": "it-a1/che-bella-giacca"
+    },
+    {
+     "lesson": "it-a1/rosso-o-blu"
+    },
+    {
+     "story": "it-a1/vestiti-storia"
+    },
+    {
+     "lesson": "it-a1/questa-o-quella"
+    },
+    {
+     "lesson": "it-a1/che-taglia"
+    },
+    {
+     "speaking": "it-a1/vestiti-negozio"
+    },
+    {
+     "lesson": "it-a1/lo-prendo"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "in-citta",
+   "title": "In città",
+   "canDo": "Find places, ask the way and use public transport",
+   "place": "venezia",
+   "needs": [
+    "vestiti"
+   ],
+   "path": [
+    {
+     "lesson": "it-a1/c-e-un-bar"
+    },
+    {
+     "lesson": "it-a1/dov-e-la-stazione"
+    },
+    {
+     "story": "it-a1/in-citta-storia"
+    },
+    {
+     "lesson": "it-a1/in-autobus"
+    },
+    {
+     "lesson": "it-a1/il-biglietto"
+    },
+    {
+     "speaking": "it-a1/in-citta-vaporetto"
+    },
+    {
+     "lesson": "it-a1/vicino-alla-piazza"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "casa",
+   "title": "Casa mia",
+   "canDo": "Describe your home and say where things are",
+   "place": "palermo",
+   "needs": [
+    "in-citta"
+   ],
+   "path": [
+    {
+     "lesson": "it-a1/casa-mia"
+    },
+    {
+     "lesson": "it-a1/sul-divano"
+    },
+    {
+     "story": "it-a1/casa-storia"
+    },
+    {
+     "lesson": "it-a1/in-cucina"
+    },
+    {
+     "lesson": "it-a1/in-affitto"
+    },
+    {
+     "speaking": "it-a1/casa-affitto"
+    },
+    {
+     "lesson": "it-a1/la-mia-camera"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "giornata",
+   "title": "La mia giornata",
+   "canDo": "Describe your day from morning to night",
+   "place": "bari",
+   "needs": [
+    "casa"
+   ],
+   "path": [
+    {
+     "lesson": "it-a1/mi-alzo"
+    },
+    {
+     "lesson": "it-a1/vado-al-lavoro"
+    },
+    {
+     "story": "it-a1/giornata-storia"
+    },
+    {
+     "lesson": "it-a1/sempre-mai"
+    },
+    {
+     "lesson": "it-a1/la-sera"
+    },
+    {
+     "speaking": "it-a1/giornata-sera"
+    },
+    {
+     "lesson": "it-a1/la-mia-settimana"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "tempo-libero",
+   "title": "Tempo libero",
+   "canDo": "Talk about free time, invite someone and accept or decline",
+   "place": "verona",
+   "needs": [
+    "giornata"
+   ],
+   "path": [
+    {
+     "lesson": "it-a1/lo-sport"
+    },
+    {
+     "lesson": "it-a1/la-musica"
+    },
+    {
+     "story": "it-a1/tempo-libero-storia"
+    },
+    {
+     "lesson": "it-a1/tv-e-internet"
+    },
+    {
+     "lesson": "it-a1/leggo"
+    },
+    {
+     "speaking": "it-a1/tempo-libero-hobby"
+    },
+    {
+     "lesson": "it-a1/vuoi-venire"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "tempo",
+   "title": "Che tempo fa?",
+   "canDo": "Talk about the weather, seasons, months, plants and animals",
+   "place": "trento",
+   "needs": [
+    "tempo-libero"
+   ],
+   "path": [
+    {
+     "lesson": "it-a1/che-tempo-fa"
+    },
+    {
+     "lesson": "it-a1/le-stagioni"
+    },
+    {
+     "story": "it-a1/tempo-storia"
+    },
+    {
+     "lesson": "it-a1/i-mesi"
+    },
+    {
+     "lesson": "it-a1/in-montagna"
+    },
+    {
+     "speaking": "it-a1/tempo-passeggiata"
+    },
+    {
+     "lesson": "it-a1/gli-animali"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "viaggio",
+   "title": "In viaggio",
+   "canDo": "Buy a train ticket, book a room and ask for travel information",
+   "place": "pisa",
+   "needs": [
+    "tempo"
+   ],
+   "path": [
+    {
+     "lesson": "it-a1/alla-stazione"
+    },
+    {
+     "lesson": "it-a1/in-albergo"
+    },
+    {
+     "story": "it-a1/viaggio-storia"
+    },
+    {
+     "lesson": "it-a1/il-bagaglio"
+    },
+    {
+     "lesson": "it-a1/mi-sa-dire"
+    },
+    {
+     "speaking": "it-a1/viaggio-biglietto"
+    },
+    {
+     "lesson": "it-a1/una-gita"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "scuola",
+   "title": "A scuola d'italiano",
+   "canDo": "Join a language course and follow the teacher's instructions",
+   "place": "perugia",
+   "needs": [
+    "viaggio"
+   ],
+   "path": [
+    {
+     "lesson": "it-a1/in-classe"
+    },
+    {
+     "lesson": "it-a1/ascoltate"
+    },
+    {
+     "story": "it-a1/scuola-storia"
+    },
+    {
+     "lesson": "it-a1/come-si-dice"
+    },
+    {
+     "lesson": "it-a1/paesi"
+    },
+    {
+     "speaking": "it-a1/scuola-prima-lezione"
+    },
+    {
+     "lesson": "it-a1/nazionalita"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "servizi",
+   "title": "In posta e in banca",
+   "canDo": "Use the post office, the bank and the phone, and ask for help",
+   "place": "ancona",
+   "needs": [
+    "scuola"
+   ],
+   "path": [
+    {
+     "lesson": "it-a1/in-posta"
+    },
+    {
+     "lesson": "it-a1/in-banca"
+    },
+    {
+     "story": "it-a1/servizi-storia"
+    },
+    {
+     "lesson": "it-a1/al-telefono"
+    },
+    {
+     "lesson": "it-a1/aiuto"
+    },
+    {
+     "speaking": "it-a1/servizi-borsa"
+    },
+    {
+     "lesson": "it-a1/dal-medico"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "la-spesa",
+   "title": "Fare la spesa",
+   "canDo": "Shop for food at the market and in shops, with quantities",
+   "place": "catania",
+   "needs": [
+    "servizi"
+   ],
+   "path": [
+    {
+     "lesson": "it-a1/al-mercato"
+    },
+    {
+     "lesson": "it-a1/frutta-e-verdura"
+    },
+    {
+     "story": "it-a1/la-spesa-storia"
+    },
+    {
+     "lesson": "it-a1/un-chilo"
+    },
+    {
+     "lesson": "it-a1/i-negozi"
+    },
+    {
+     "speaking": "it-a1/la-spesa-al-mercato"
+    },
+    {
+     "lesson": "it-a1/al-supermercato"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "dati",
+   "title": "I miei dati",
+   "canDo": "Spell your name, give your address, phone and birthday, fill in a form",
+   "place": "siena",
+   "needs": [
+    "la-spesa"
+   ],
+   "path": [
+    {
+     "lesson": "it-a1/come-si-scrive"
+    },
+    {
+     "lesson": "it-a1/il-mio-indirizzo"
+    },
+    {
+     "story": "it-a1/dati-storia"
+    },
+    {
+     "lesson": "it-a1/che-giorno-e"
+    },
+    {
+     "lesson": "it-a1/il-modulo"
+    },
+    {
+     "speaking": "it-a1/dati-il-modulo"
+    },
+    {
+     "lesson": "it-a1/numeri-grandi"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "weekend",
+   "title": "Il fine settimana",
+   "canDo": "Say what you did at the weekend or on holiday",
+   "place": "cagliari",
+   "needs": [
+    "dati"
+   ],
+   "path": [
+    {
+     "lesson": "it-a1/ieri"
+    },
+    {
+     "lesson": "it-a1/ho-visto"
+    },
+    {
+     "story": "it-a1/weekend-storia"
+    },
+    {
+     "lesson": "it-a1/sono-andata"
+    },
+    {
+     "lesson": "it-a1/in-vacanza"
+    },
+    {
+     "speaking": "it-a1/weekend-vacanza"
+    },
+    {
+     "lesson": "it-a1/com-e-andata"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "messaggi",
+   "title": "Un messaggio",
+   "canDo": "Write a short message or postcard about plans and news",
+   "place": "lecce",
+   "needs": [
+    "weekend"
+   ],
+   "path": [
+    {
+     "lesson": "it-a1/una-cartolina"
+    },
+    {
+     "lesson": "it-a1/i-miei-progetti"
+    },
+    {
+     "story": "it-a1/messaggi-storia"
+    },
+    {
+     "lesson": "it-a1/pero"
+    },
+    {
+     "lesson": "it-a1/un-messaggio"
+    },
+    {
+     "speaking": "it-a1/messaggi-vocale"
+    },
+    {
+     "lesson": "it-a1/una-bella-notizia"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "da-piccola",
+   "title": "Da piccola",
+   "canDo": "Say what life was like when you were a child and what has changed since",
+   "place": "palermo",
+   "needs": [
+    "messaggi"
+   ],
+   "path": [
+    {
+     "lesson": "it-a2/giocavo-in-cortile"
+    },
+    {
+     "lesson": "it-a2/a-scuola-ero-bravo"
+    },
+    {
+     "story": "it-a2/la-foto-di-nonna-rosa"
+    },
+    {
+     "lesson": "it-a2/una-volta"
+    },
+    {
+     "lesson": "it-a2/che-ricordi"
+    },
+    {
+     "speaking": "it-a2/com-ero-da-piccolo"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "che-e-successo",
+   "title": "Che è successo?",
+   "canDo": "Tell what happened: what was going on, what you did and how it ended",
+   "place": "napoli",
+   "needs": [
+    "da-piccola"
+   ],
+   "path": [
+    {
+     "lesson": "it-a2/mentre-dormivo"
+    },
+    {
+     "lesson": "it-a2/la-borsa-sul-tram"
+    },
+    {
+     "story": "it-a2/la-borsa-di-emma"
+    },
+    {
+     "lesson": "it-a2/prima-poi-infine"
+    },
+    {
+     "lesson": "it-a2/non-ci-credo"
+    },
+    {
+     "speaking": "it-a2/racconta-cosa-e-successo"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "dal-dottore",
+   "title": "Dal dottore",
+   "canDo": "Say what's wrong at the doctor's or the pharmacy and follow the advice",
+   "place": "bologna",
+   "needs": [
+    "che-e-successo"
+   ],
+   "path": [
+    {
+     "lesson": "it-a2/non-mi-sento-bene"
+    },
+    {
+     "lesson": "it-a2/prenda-questo"
+    },
+    {
+     "story": "it-a2/dal-dottor-ferri"
+    },
+    {
+     "lesson": "it-a2/cosa-mi-consiglia"
+    },
+    {
+     "lesson": "it-a2/una-vita-sana"
+    },
+    {
+     "speaking": "it-a2/dal-dottore-per-te"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "in-cucina",
+   "title": "Metti il sale!",
+   "canDo": "Follow and give simple instructions: a recipe, a machine, help in the kitchen",
+   "place": "genova",
+   "needs": [
+    "dal-dottore"
+   ],
+   "path": [
+    {
+     "lesson": "it-a2/taglia-e-mescola"
+    },
+    {
+     "lesson": "it-a2/la-ricetta-del-pesto"
+    },
+    {
+     "story": "it-a2/il-pesto-di-luca"
+    },
+    {
+     "lesson": "it-a2/non-toccare"
+    },
+    {
+     "lesson": "it-a2/premi-qui"
+    },
+    {
+     "speaking": "it-a2/aiuta-un-amico-in-cucina"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "regali",
+   "title": "Un regalo per Sara",
+   "canDo": "Choose a present for someone, say thank you and say sorry",
+   "place": "firenze",
+   "needs": [
+    "in-cucina"
+   ],
+   "path": [
+    {
+     "lesson": "it-a2/cosa-le-regaliamo"
+    },
+    {
+     "lesson": "it-a2/che-bel-pensiero"
+    },
+    {
+     "story": "it-a2/la-festa-di-laurea"
+    },
+    {
+     "lesson": "it-a2/scusami"
+    },
+    {
+     "lesson": "it-a2/secondo-te-le-piace"
+    },
+    {
+     "speaking": "it-a2/un-regalo-per-un-amico"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "confronti",
+   "title": "Casa nuova",
+   "canDo": "Compare two places or things and say which one you prefer and why",
+   "place": "torino",
+   "needs": [
+    "regali"
+   ],
+   "path": [
+    {
+     "lesson": "it-a2/piu-grande-di"
+    },
+    {
+     "lesson": "it-a2/due-appartamenti"
+    },
+    {
+     "story": "it-a2/due-camere-a-torino"
+    },
+    {
+     "lesson": "it-a2/vantaggi-e-svantaggi"
+    },
+    {
+     "lesson": "it-a2/scegliamo-questa"
+    },
+    {
+     "speaking": "it-a2/quale-casa"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "un-problema",
+   "title": "C'è un problema",
+   "canDo": "Sort out a problem with something you bought, in a shop or online",
+   "place": "milano",
+   "needs": [
+    "confronti"
+   ],
+   "path": [
+    {
+     "lesson": "it-a2/la-giacca-che-ho-comprato"
+    },
+    {
+     "lesson": "it-a2/quanti-ne-vuole"
+    },
+    {
+     "story": "it-a2/il-maglione-di-marco"
+    },
+    {
+     "lesson": "it-a2/ordino-online"
+    },
+    {
+     "lesson": "it-a2/mi-puo-aiutare"
+    },
+    {
+     "speaking": "it-a2/in-negozio-con-un-problema"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "al-mare",
+   "title": "Una vacanza al mare",
+   "canDo": "Book a holiday, deal with problems at the airport and the hotel, and tell how it was",
+   "place": "cagliari",
+   "needs": [
+    "un-problema"
+   ],
+   "path": [
+    {
+     "lesson": "it-a2/ci-vado-ogni-anno"
+    },
+    {
+     "lesson": "it-a2/il-volo-e-in-ritardo"
+    },
+    {
+     "story": "it-a2/in-aeroporto"
+    },
+    {
+     "lesson": "it-a2/una-camera-con-vista"
+    },
+    {
+     "lesson": "it-a2/una-vacanza-indimenticabile"
+    },
+    {
+     "speaking": "it-a2/racconta-la-vacanza"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  }
+ ],
+ "removed": []
+}
