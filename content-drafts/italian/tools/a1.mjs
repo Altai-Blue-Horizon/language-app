@@ -12,13 +12,14 @@ export function improve(ctx) {
   for (const list of [problems, notes]) { const rest = list.filter((x) => !/gap/.test(x) && !/only one wrong/.test(x)); list.length = 0; list.push(...rest); }
   const read = (f) => (existsSync(join(draft, "source/it-a1", f)) ? readFileSync(join(draft, "source/it-a1", f), "utf8").split("\n") : []);
   // changes.md: "kind: what | value"
-  const changes = { gap: new Map(), fix: new Map(), accept: [], concept: new Map(), note: new Map(), group: [] };
+  const changes = { gap: new Map(), fix: new Map(), accept: [], swap: [], concept: new Map(), note: new Map(), prompt: new Map(), model: new Map(), part: new Map(), group: [] };
   for (const line of read("changes.md")) {
-    const m = /^(gap|fix|accept|concept|note): ([^|]+) \| (.+)$/.exec(line.trim());
+    const m = /^(gap|fix|accept|concept|note|prompt|model|part|swap): ([^|]+) \| (.+)$/.exec(line.trim());
     const g = /^group(?: for ([^:]+))?: (.+)$/.exec(line.trim());
     if (g) changes.group.push({ for: g[1] ? new Set(g[1].split(" ")) : null, words: g[2].split(" ") });
     if (!m) continue;
-    if (m[1] === "accept") changes.accept.push([m[2].trim(), m[3].trim()]);
+    if (m[1] === "swap") changes.swap.push([m[2].trim(), m[3].trim()]);
+    else if (m[1] === "accept") changes.accept.push([m[2].trim(), m[3].trim()]);
     else changes[m[1]].set(m[2].trim(), m[3].trim());
   }
   // ---- sentences added: into the lesson where the last of their words is taught ----
@@ -53,9 +54,44 @@ export function improve(ctx) {
       const [key, ...rest] = part.split("="); const value = rest.join("=").trim();
       if (key.trim() === "wrong") item.wrong = value.split("~").map((x) => x.trim());
       else if (key.trim() === "means") item.means = value;
+      else if (key.trim() === "words") { // the Italian itself: word{lemma} for each word, the bare word for a name
+        item.words = value.split(" ").map((x) => { const m = /^([^{]+)\{([^}]+)\}(.*)$/.exec(x); return m ? [m[1] + m[3], m[2]] : [x]; });
+        const last = item.words.at(-1);
+        item.punct = last[0].match(/[.!?]+$/)?.[0] ?? item.punct; last[0] = last[0].replace(/[.!?]+$/, "");
+        item.text = item.words.map((x) => x[0]).join(" ") + item.punct;
+        item.literal = item.words.map((x) => [x[0]]); item.english = null; item.moved = [];
+        if (item.gap && item.gap.index >= item.words.length) delete item.gap;
+      }
+      else if (key.trim() === "literal") { // one piece a word or phrase, with | between
+        const pieces = value.split("|").map((x) => x.trim());
+        if (pieces.length !== item.literal.length) problems.push(`changes: ${id} has ${item.literal.length} pieces word for word (${item.literal.map((x) => x[0]).join(" | ")}), not ${pieces.length}`);
+        else item.literal = item.literal.map((x, i) => [pieces[i], ...x.slice(1)]);
+      }
       else problems.push(`changes: fix ${key}`);
     }
   }
+  for (const [id, value] of changes.swap) {
+    const item = pack.items.find((i) => i.id === id), [from, to] = value.split(" > ").map((x) => x.trim());
+    const k = item?.literal.findIndex((x) => x[0].replace(/[.,!?]+$/, "") === from.replace(/[.,!?]+$/, "")) ?? -1;
+    if (k < 0) problems.push(`changes: ${id} has no "${from}" word for word (${item?.literal.map((x) => x[0]).join(" | ")})`); else item.literal[k] = [to, ...item.literal[k].slice(1)];
+  }
+  // ---- "Dove lavora tu?": no learner writes the subject there; the mistake they make is "Dove tu lavora?" ----
+  const PRONOUN = new Set(["io", "tu", "lui", "lei", "noi", "voi", "loro"]);
+  for (const item of pack.items) item.wrong = item.wrong?.map((wrong) => {
+    const right = item.text.split(" "), words = wrong.split(" ");
+    const k = words.findIndex((w) => PRONOUN.has(bare(w)));
+    if (k < 1 || words.length !== right.length + 1 || right.some((w) => PRONOUN.has(bare(w)))) return wrong;
+    const end = words[k].match(/[^\p{L}']+$/u)?.[0] ?? "", pronoun = words[k].replace(/[^\p{L}]+$/u, "").replace(/^(?!Lei)./u, (c) => c.toLocaleLowerCase());
+    const rest = words.filter((_, i) => i !== k);
+    if (end && k > 0 && !/[^\p{L}']$/u.test(rest[k - 1])) rest[k - 1] += end;
+    const off = rest.map((w, i) => i).filter((i) => rest[i] !== right[i]);
+    if (off.length !== 1) return wrong;
+    let i = off[0];
+    while (i > 0 && /^(mi|ti|si|ci|vi|non|lo|la|li|le|ne)$/i.test(rest[i - 1])) i--;
+    if (i === 0) rest[0] = rest[0].charAt(0).toLocaleLowerCase() + rest[0].slice(1);
+    rest.splice(i, 0, i === 0 ? cap(pronoun) : pronoun);
+    return rest.join(" ");
+  });
   // ---- what stands where ----
   const at = new Map(); pack.lessons.forEach((l, i) => l.items.forEach((id) => at.set(id, i)));
   const unitAt = pack.lessons.map((l) => pack.units.findIndex((u) => u.id === l.unit));
@@ -113,7 +149,7 @@ export function improve(ctx) {
     if (n === undefined && added.includes(item)) index = item.words.map((w, i) => i).filter((i) => item.words[i][1] && four(item, i)).concat(item.words.every((w, i) => !w[1] || !four(item, i)) ? item.words.map((w, i) => i).filter((i) => item.words[i][1] && choicesFor(item, i).length >= 2) : []).sort((a, b) => hash(`${item.id}${a}`) - hash(`${item.id}${b}`))[0];
     if (index === undefined) continue;
     if (item.gap && item.gap.index !== index) moved++;
-    if (!item.words[index][1]) continue; // a gap in a phrase: as it was
+    if (!item.words[index][1] && !changes.gap.has(`${item.id} ${bare(item.words[index][0])}`)) continue; // a gap in a phrase: as it was
     const list = choicesFor(item, index);
     const word = item.words[index][0], end = word.match(/[^\p{L}\p{M}\p{N}']+$/u)?.[0] ?? "", up = /^\p{Lu}/u.test(word) && index === 0;
     if (!list.length) { problems.push(`${item.id}: no wrong choices for "${word}"`); continue; }
@@ -123,6 +159,9 @@ export function improve(ctx) {
   // ---- accept lists, concepts, notes ----
   for (const [where, add] of changes.accept) { const [task, n] = where.split(" "); const part = pack.tasks.find((t) => t.id === task)?.parts[Number(n) - 1]; if (!part) problems.push(`changes: accept ${where}`); else part.accept = [...new Set([...(add.startsWith("= ") ? [] : part.accept), ...add.replace(/^= /, "").split(" / ").map((x) => x.trim())])]; }
   for (const [id, value] of changes.concept) { const l = pack.lessons[lessonAt.get(id)]; const [pattern, line] = value.split(" :: "); if (!l) problems.push(`changes: no lesson ${id}`); else l.concept = { pattern: pattern.trim(), line: line.trim() }; }
+  for (const [task, text] of changes.prompt) { const t = pack.tasks.find((x) => x.id === task); if (!t) problems.push(`changes: no task ${task}`); else t.prompt = text; }
+  for (const [task, text] of changes.model) { const t = pack.tasks.find((x) => x.id === task); const q = problems.length; const p = parse(text, `changes: model ${task}`); if (!t) problems.push(`changes: no task ${task}`); else if (problems.length === q) t.model = { text: p.text, words: p.words, ...(p.chunks.length ? { chunks: p.chunks } : {}) }; }
+  for (const [where, text] of changes.part) { const [task, n] = where.split(" "); const t = pack.tasks.find((x) => x.id === task); const [says, ways] = text.split(" :: "); if (!t) problems.push(`changes: no task ${task}`); else t.parts.splice(Number(n) - 1, 0, { says: says.trim(), accept: ways.split(" / ").map((x) => x.trim()) }); }
   for (const [where, text] of changes.note) { const [lesson, lemma] = where.split(" "); const w = pack.lessons[lessonAt.get(lesson)]?.words.find((x) => x.lemma === lemma); if (!w) problems.push(`changes: no word ${where}`); else w.means = text; }
   writeFileSync(join(draft, "packs/it-a1.json"), `${JSON.stringify(pack)}\n`);
   // ---- what is left ----

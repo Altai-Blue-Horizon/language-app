@@ -1029,6 +1029,9 @@
      "lesson": "it-a2/una-camera-con-vista"
     },
     {
+     "speaking": "it-a2/prenota-una-camera"
+    },
+    {
      "lesson": "it-a2/una-vacanza-indimenticabile"
     },
     {
@@ -1064,10 +1067,13 @@
      "lesson": "it-a2/sto-arrivando"
     },
     {
+     "speaking": "it-a2/come-arrivo-da-te"
+    },
+    {
      "lesson": "it-a2/in-comune"
     },
     {
-     "speaking": "it-a2/come-arrivo-da-te"
+     "speaking": "it-a2/allo-sportello"
     },
     {
      "speed": true
@@ -1201,13 +1207,16 @@
      "story": "it-a2/dopo-il-cinema"
     },
     {
+     "speaking": "it-a2/cosa-ne-pensi-del-film"
+    },
+    {
      "lesson": "it-a2/le-notizie-di-oggi"
     },
     {
      "lesson": "it-a2/sempre-online"
     },
     {
-     "speaking": "it-a2/cosa-ne-pensi-del-film"
+     "speaking": "it-a2/la-mia-vita-online"
     },
     {
      "speed": true

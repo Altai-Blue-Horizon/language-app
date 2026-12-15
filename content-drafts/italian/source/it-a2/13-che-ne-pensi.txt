@@ -84,6 +84,14 @@ Marco: Solo un po'... Ma il film era bellissimo, senza dubbio! = Only a bit... B
 ? What do Emma and Giulia disagree about? | *the ending | the actors | the music
 ? Why doesn't Marco know about the dog? | there was no dog | he was eating | *he fell asleep
 
+task: cosa-ne-pensi-del-film | A friend asks about a film or a series you've seen. Say its title or what it's about, say what you think of it and why, talk about an actor or character, and ask your friend's opinion.
+- say what it is: film | serie | commedia | titolo | parla di | storia | si chiama
+- give your opinion: secondo me | mi è piaciuto | mi è piaciuta | penso | mi sembra | per me | bellissimo | bellissima
+- say why: perché | trama | finale | emozionante | noioso | noiosa | divertente | troppo
+- talk about an actor or a character: attore | attrice | l'attore | l'attrice | un'attrice | attori | gli attori | personaggio | personaggi | protagonista | recita | recitano
+- ask your friend's opinion: e tu | secondo te | che ne pensi | cosa ne pensi | che ne dici | ti è piaciuto | ti è piaciuta | sei d'accordo | ti piace | l'hai visto | l'hai vista | opinione
+model: Ieri ho visto una commedia italiana. Secondo me è bellissima, perché la trama è divertente e il finale è una sorpresa. L'attrice recita molto bene. E tu, l'hai vista? Qual è la tua opinione?
+
 lesson: le-notizie-di-oggi | Le notizie di oggi | talk
 + giornalista (il) = journalist ; il or la giornalista ^ a person with a microphone and a notebook
 + titolo (il) = title, headline ; stress on the first part: TEE-to-lo
@@ -149,10 +157,10 @@ Ho caricato{|uploaded} le foto{|photos} della festa. = I've uploaded the party p
 Questa applicazione è molto utile. = This app is very useful. ; applicazione
 Uso un'applicazione per imparare l'italiano. = I use an app to learn Italian. ~ un'applicazione>un applicazione ; imparare
 
-task: cosa-ne-pensi-del-film | A friend asks about a film or a series you've seen. Say its title or what it's about, say what you think of it and why, talk about an actor or character, and ask your friend's opinion.
-- say what it is: film | serie | commedia | titolo | parla di | storia | si chiama
-- give your opinion: secondo me | mi è piaciuto | mi è piaciuta | penso | mi sembra | per me | bellissimo | bellissima
-- say why: perché | trama | finale | emozionante | noioso | noiosa | divertente | troppo
-- talk about an actor or a character: attore | attrice | l'attore | l'attrice | un'attrice | attori | gli attori | personaggio | personaggi | protagonista | recita | recitano
-- ask your friend's opinion: e tu | secondo te | che ne pensi | cosa ne pensi | che ne dici | ti è piaciuto | ti è piaciuta | sei d'accordo | ti piace | l'hai visto | l'hai vista | opinione
-model: Ieri ho visto una commedia italiana. Secondo me è bellissima, perché la trama è divertente e il finale è una sorpresa. L'attrice recita molto bene. E tu, l'hai vista? Qual è la tua opinione?
+task: la-mia-vita-online | A friend asks how you use the internet. Say what you do online and how often, how you follow the news, what you like about life online, and what you don't like.
+- say what you do online: guardo | leggo | ascolto | scarico | condivido | gioco | uso | scrivo | pubblico | mi collego | cerco | parlo con
+- say how often: ogni giorno | tutti i giorni | ogni sera | la sera | la mattina | spesso | sempre | a volte | ogni tanto | una volta | due volte | ogni mattina
+- say how you follow the news: notizie | notizia | telegiornale | giornale | giornali | articoli | articolo | titoli | sito | radio | canale
+- say what you like: mi piace | mi piacciono | mi interessa | mi interessano | preferisco | è utile | è comodo | posso | mi diverto | è bello
+- say what you don't like: non mi piace | non mi piacciono | pubblicità | noiosa | noioso | troppo | troppa | troppi | troppe | false | falsa | però
+model: Mi collego ogni giorno con il telefono: ascolto la musica e leggo gli articoli di un giornale. La sera guardo il telegiornale con mio padre. Mi piace scrivere ai miei amici, ma non mi piace la pubblicità. Secondo me guardiamo troppo lo schermo!

@@ -324,7 +324,7 @@
     "pic-28",
     "pic-45",
     "suc-67",
-    "gir-55",
+    "gir-59",
     "cer-71"
    ],
    "choices": [
@@ -2142,7 +2142,7 @@
     "dot-19",
     "dot-26",
     "dot-44",
-    "gir-47"
+    "gir-51"
    ],
    "choices": [
     [
@@ -2332,7 +2332,7 @@
    "whole": [
     "dot-19",
     "dot-20",
-    "gir-79"
+    "gir-83"
    ],
    "choices": [
     [
@@ -4909,8 +4909,8 @@
    "whole": [
     "reg-63",
     "reg-64",
-    "gir-64",
-    "gir-67",
+    "gir-68",
+    "gir-71",
     "cer-30"
    ],
    "choices": [
@@ -6754,7 +6754,7 @@
    "whole": [
     "pro-48",
     "pro-49",
-    "gir-65",
+    "gir-69",
     "pen-59"
    ],
    "choices": [
@@ -8168,6 +8168,7 @@
     "gir-6",
     "gir-15",
     "gir-17",
+    "gir-24",
     "fuo-27"
    ],
    "choices": [
@@ -8223,16 +8224,16 @@
    ],
    "choices": [
     [
+     "entrata",
+     "entrance"
+    ],
+    [
      "semaforo",
      "traffic lights"
     ],
     [
      "marciapiede",
      "pavement"
-    ],
-    [
-     "cartello",
-     "sign"
     ]
    ]
   },
@@ -8252,12 +8253,12 @@
      "crossroads"
     ],
     [
-     "cartello",
-     "sign"
+     "entrata",
+     "entrance"
     ],
     [
-     "marciapiede",
-     "pavement"
+     "cartello",
+     "sign"
     ]
    ],
    "picture": "traffic lights showing green"
@@ -8360,14 +8361,66 @@
     ]
    ]
   },
-  "ci-vuole-pazienza/w:bisogna": {
-   "lesson": "ci-vuole-pazienza",
+  "qui-si-cammina/w:entrata": {
+   "lesson": "qui-si-cammina",
    "gap": [
+    "gir-21",
     "gir-22"
    ],
    "whole": [
     "gir-21",
-    "gir-22",
+    "gir-22"
+   ],
+   "choices": [
+    [
+     "cartello",
+     "sign"
+    ],
+    [
+     "marciapiede",
+     "pavement"
+    ],
+    [
+     "incrocio",
+     "crossroads"
+    ]
+   ],
+   "picture": "an open door with an arrow going in"
+  },
+  "qui-si-cammina/c:spingere-tirare": {
+   "lesson": "qui-si-cammina",
+   "phraseGap": [
+    "gir-23",
+    "gir-24"
+   ],
+   "whole": [
+    "gir-23",
+    "gir-24"
+   ],
+   "choices": [
+    [
+     "fare la fila",
+     "to queue"
+    ],
+    [
+     "in pensione",
+     "retired"
+    ],
+    [
+     "penso di sì",
+     "I think so"
+    ]
+   ],
+   "picture": "a glass door with a handle"
+  },
+  "ci-vuole-pazienza/w:bisogna": {
+   "lesson": "ci-vuole-pazienza",
+   "gap": [
+    "gir-26"
+   ],
+   "whole": [
+    "gir-25",
+    "gir-26",
     "cer-60",
     "fuo-27"
    ],
@@ -8389,13 +8442,13 @@
   "ci-vuole-pazienza/c:ci-vuole": {
    "lesson": "ci-vuole-pazienza",
    "phraseGap": [
-    "gir-23",
-    "gir-24"
+    "gir-27",
+    "gir-28"
    ],
    "whole": [
-    "gir-23",
-    "gir-24",
-    "gir-76",
+    "gir-27",
+    "gir-28",
+    "gir-80",
     "cer-34",
     "fuo-76"
    ],
@@ -8417,12 +8470,12 @@
   "ci-vuole-pazienza/c:ci-vogliono": {
    "lesson": "ci-vuole-pazienza",
    "phraseGap": [
-    "gir-25",
-    "gir-26"
+    "gir-29",
+    "gir-30"
    ],
    "whole": [
-    "gir-25",
-    "gir-26"
+    "gir-29",
+    "gir-30"
    ],
    "choices": [
     [
@@ -8442,14 +8495,14 @@
   "ci-vuole-pazienza/w:abbonamento": {
    "lesson": "ci-vuole-pazienza",
    "gap": [
-    "gir-28",
-    "gir-29"
+    "gir-32",
+    "gir-33"
    ],
    "whole": [
-    "gir-27",
-    "gir-28",
-    "gir-29",
-    "gir-75",
+    "gir-31",
+    "gir-32",
+    "gir-33",
+    "gir-79",
     "fut-71"
    ],
    "choices": [
@@ -8471,13 +8524,13 @@
   "ci-vuole-pazienza/w:valido": {
    "lesson": "ci-vuole-pazienza",
    "gap": [
-    "gir-30",
-    "gir-31"
+    "gir-34",
+    "gir-35"
    ],
    "whole": [
-    "gir-24",
-    "gir-30",
-    "gir-31"
+    "gir-28",
+    "gir-34",
+    "gir-35"
    ],
    "choices": [
     [
@@ -8497,12 +8550,12 @@
   "ci-vuole-pazienza/w:timbrare": {
    "lesson": "ci-vuole-pazienza",
    "gap": [
-    "gir-21",
-    "gir-32"
+    "gir-25",
+    "gir-36"
    ],
    "whole": [
-    "gir-21",
-    "gir-32"
+    "gir-25",
+    "gir-36"
    ],
    "choices": [
     [
@@ -8523,12 +8576,12 @@
   "ci-vuole-pazienza/w:multa": {
    "lesson": "ci-vuole-pazienza",
    "gap": [
-    "gir-33",
-    "gir-34"
+    "gir-37",
+    "gir-38"
    ],
    "whole": [
-    "gir-33",
-    "gir-34"
+    "gir-37",
+    "gir-38"
    ],
    "choices": [
     [
@@ -8548,12 +8601,12 @@
   "ci-vuole-pazienza/w:controllore": {
    "lesson": "ci-vuole-pazienza",
    "gap": [
-    "gir-35",
-    "gir-36"
+    "gir-39",
+    "gir-40"
    ],
    "whole": [
-    "gir-35",
-    "gir-36"
+    "gir-39",
+    "gir-40"
    ],
    "choices": [
     [
@@ -8574,12 +8627,12 @@
   "ci-vuole-pazienza/w:ridotto": {
    "lesson": "ci-vuole-pazienza",
    "gap": [
-    "gir-37",
-    "gir-38"
+    "gir-41",
+    "gir-42"
    ],
    "whole": [
-    "gir-37",
-    "gir-38"
+    "gir-41",
+    "gir-42"
    ],
    "choices": [
     [
@@ -8599,12 +8652,12 @@
   "ci-vuole-pazienza/w:distributore": {
    "lesson": "ci-vuole-pazienza",
    "gap": [
-    "gir-39",
-    "gir-40"
+    "gir-43",
+    "gir-44"
    ],
    "whole": [
-    "gir-39",
-    "gir-40"
+    "gir-43",
+    "gir-44"
    ],
    "choices": [
     [
@@ -8625,11 +8678,11 @@
   "sto-arrivando/w:perdersi": {
    "lesson": "sto-arrivando",
    "gap": [
-    "gir-44"
+    "gir-48"
    ],
    "whole": [
-    "gir-44",
-    "gir-45"
+    "gir-48",
+    "gir-49"
    ],
    "choices": [
     [
@@ -8649,11 +8702,11 @@
   "sto-arrivando/w:richiamare": {
    "lesson": "sto-arrivando",
    "gap": [
-    "gir-47"
+    "gir-51"
    ],
    "whole": [
-    "gir-46",
-    "gir-47"
+    "gir-50",
+    "gir-51"
    ],
    "choices": [
     [
@@ -8673,12 +8726,12 @@
   "sto-arrivando/c:non-c-e-campo": {
    "lesson": "sto-arrivando",
    "phraseGap": [
-    "gir-48",
-    "gir-49"
+    "gir-52",
+    "gir-53"
    ],
    "whole": [
-    "gir-48",
-    "gir-49"
+    "gir-52",
+    "gir-53"
    ],
    "choices": [
     [
@@ -8698,11 +8751,11 @@
   "sto-arrivando/w:proprio": {
    "lesson": "sto-arrivando",
    "gap": [
-    "gir-51"
+    "gir-55"
    ],
    "whole": [
-    "gir-50",
-    "gir-51",
+    "gir-54",
+    "gir-55",
     "fuo-3"
    ],
    "choices": [
@@ -8723,11 +8776,11 @@
   "sto-arrivando/w:laggiù": {
    "lesson": "sto-arrivando",
    "gap": [
-    "gir-52"
+    "gir-56"
    ],
    "whole": [
-    "gir-52",
-    "gir-53"
+    "gir-56",
+    "gir-57"
    ],
    "choices": [
     [
@@ -8747,12 +8800,12 @@
   "sto-arrivando/w:indicazione": {
    "lesson": "sto-arrivando",
    "gap": [
-    "gir-54",
-    "gir-55"
+    "gir-58",
+    "gir-59"
    ],
    "whole": [
-    "gir-54",
-    "gir-55"
+    "gir-58",
+    "gir-59"
    ],
    "choices": [
     [
@@ -8772,11 +8825,11 @@
   "sto-arrivando/w:avvicinarsi": {
    "lesson": "sto-arrivando",
    "gap": [
-    "gir-56"
+    "gir-60"
    ],
    "whole": [
-    "gir-56",
-    "gir-57"
+    "gir-60",
+    "gir-61"
    ],
    "choices": [
     [
@@ -8796,12 +8849,12 @@
   "sto-arrivando/c:un-momento": {
    "lesson": "sto-arrivando",
    "phraseGap": [
-    "gir-58",
-    "gir-59"
+    "gir-62",
+    "gir-63"
    ],
    "whole": [
-    "gir-58",
-    "gir-59"
+    "gir-62",
+    "gir-63"
    ],
    "choices": [
     [
@@ -8821,12 +8874,12 @@
   "sto-arrivando/w:posizione": {
    "lesson": "sto-arrivando",
    "gap": [
-    "gir-60",
-    "gir-61"
+    "gir-64",
+    "gir-65"
    ],
    "whole": [
-    "gir-60",
-    "gir-61"
+    "gir-64",
+    "gir-65"
    ],
    "choices": [
     [
@@ -8847,11 +8900,11 @@
   "in-comune/w:comune": {
    "lesson": "in-comune",
    "gap": [
-    "gir-62"
+    "gir-66"
    ],
    "whole": [
-    "gir-62",
-    "gir-63"
+    "gir-66",
+    "gir-67"
    ],
    "choices": [
     [
@@ -8872,12 +8925,12 @@
   "in-comune/w:certificato": {
    "lesson": "in-comune",
    "gap": [
-    "gir-64",
-    "gir-65"
+    "gir-68",
+    "gir-69"
    ],
    "whole": [
-    "gir-64",
-    "gir-65"
+    "gir-68",
+    "gir-69"
    ],
    "choices": [
     [
@@ -8897,12 +8950,12 @@
   "in-comune/w:fotocopia": {
    "lesson": "in-comune",
    "gap": [
-    "gir-66",
-    "gir-67"
+    "gir-70",
+    "gir-71"
    ],
    "whole": [
-    "gir-66",
-    "gir-67",
+    "gir-70",
+    "gir-71",
     "cer-48"
    ],
    "choices": [
@@ -8923,12 +8976,12 @@
   "in-comune/w:ritirare": {
    "lesson": "in-comune",
    "gap": [
-    "gir-68",
-    "gir-69"
+    "gir-72",
+    "gir-73"
    ],
    "whole": [
-    "gir-68",
-    "gir-69"
+    "gir-72",
+    "gir-73"
    ],
    "choices": [
     [
@@ -8948,11 +9001,11 @@
   "in-comune/w:consegnare": {
    "lesson": "in-comune",
    "gap": [
-    "gir-71"
+    "gir-75"
    ],
    "whole": [
-    "gir-70",
-    "gir-71"
+    "gir-74",
+    "gir-75"
    ],
    "choices": [
     [
@@ -8972,12 +9025,12 @@
   "in-comune/w:scadere": {
    "lesson": "in-comune",
    "gap": [
-    "gir-72",
-    "gir-73"
+    "gir-76",
+    "gir-77"
    ],
    "whole": [
-    "gir-72",
-    "gir-73"
+    "gir-76",
+    "gir-77"
    ],
    "choices": [
     [
@@ -8997,12 +9050,12 @@
   "in-comune/w:rinnovare": {
    "lesson": "in-comune",
    "gap": [
-    "gir-74",
-    "gir-75"
+    "gir-78",
+    "gir-79"
    ],
    "whole": [
-    "gir-74",
-    "gir-75"
+    "gir-78",
+    "gir-79"
    ],
    "choices": [
     [
@@ -9022,13 +9075,13 @@
   "in-comune/w:tessera": {
    "lesson": "in-comune",
    "gap": [
-    "gir-76"
+    "gir-80"
    ],
    "whole": [
-    "gir-68",
-    "gir-73",
-    "gir-74",
-    "gir-76",
+    "gir-72",
+    "gir-77",
+    "gir-78",
+    "gir-80",
     "fut-36"
    ],
    "choices": [
@@ -9050,12 +9103,12 @@
   "in-comune/w:turno": {
    "lesson": "in-comune",
    "gap": [
-    "gir-77",
-    "gir-78"
+    "gir-81",
+    "gir-82"
    ],
    "whole": [
-    "gir-77",
-    "gir-78"
+    "gir-81",
+    "gir-82"
    ],
    "choices": [
     [
@@ -9075,12 +9128,12 @@
   "in-comune/w:necessario": {
    "lesson": "in-comune",
    "gap": [
-    "gir-79",
-    "gir-80"
+    "gir-83",
+    "gir-84"
    ],
    "whole": [
-    "gir-79",
-    "gir-80"
+    "gir-83",
+    "gir-84"
    ],
    "choices": [
     [
@@ -9639,16 +9692,16 @@
    ],
    "choices": [
     [
+     "spingere, tirare",
+     "push, pull"
+    ],
+    [
      "quanto costa?",
      "how much is it?"
     ],
     [
      "mi chiamo",
      "my name is"
-    ],
-    [
-     "crema solare",
-     "sun cream"
     ]
    ]
   },
@@ -13842,7 +13895,9 @@
   },
   "un-anno-speciale/w:insomma": {
    "lesson": "un-anno-speciale",
-   "gap": [],
+   "gap": [
+    "fuo-68"
+   ],
    "whole": [
     "fuo-68",
     "fuo-69"

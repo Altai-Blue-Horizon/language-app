@@ -5,7 +5,7 @@ lesson: a1-new | New | talk
 // ciao
 Piacere, io sono Emma. = Nice to meet you, I'm Emma. ~ io sono>io sei ; sono
 Sì, grazie mille! = Yes, thanks a lot! ~ grazie mille>grazie mila ; Sì
-Sì, sì, di niente! = Yes, yes, don't mention it! ~ di niente>da niente ; Sì
+No, no, di niente! = No, no, don't mention it! ~ di niente>da niente ; No
 Ciao! Di dove sei, Marco? = Hi! Where are you from, Marco? ~ Di dove>Da dove ; Marco
 Sto male, e tu? = I'm not well, and you? ~ Sto male>Sono male ; male
 Prego, Emma, anche tu! = Go ahead, Emma, you too! ~ anche tu>anche te ; anche
@@ -45,7 +45,7 @@ Giovedì andiamo al cinema. = On Thursday we're going to the cinema. ~ al cinema
 Nel pomeriggio studio in biblioteca. = In the afternoon I study at the library. ~ Nel pomeriggio>Nella pomeriggio ; pomeriggio
 Prima studio, poi esco. = First I study, then I go out. ~ esco>usco ; Prima
 A febbraio ci sono ventotto giorni. = There are twenty-eight days in February. ~ ci sono>c'è ; ventotto
-Mia nonna ha settanta anni. = My grandmother is seventy. ; settanta
+Il conto? Settanta euro, signora. = The bill? Seventy euros, madam. ~ Settanta euro>Settante euro ; Settanta
 Mamma, dov'è la mia borsa? = Mum, where's my bag? ~ la mia>mia ; Mamma
 Un anno ha dodici mesi. = A year has twelve months. ~ ha>hanno ; anno
 Mio nipote gioca a calcio. = My nephew plays football. ~ gioca>gioco ; nipote
@@ -56,7 +56,7 @@ Mio marito cucina molto bene. = My husband cooks very well. ~ Mio marito>Il mio 
 Sua moglie è tedesca. = His wife is German. ~ tedesca>tedesco ; moglie
 I miei figli vanno a scuola a piedi. = My children walk to school. ~ I miei>Miei ; figli
 Mia sorella maggiore è medico. = My older sister is a doctor. ~ Mia sorella>La mia sorella ; maggiore
-Il mio fratello minore ha sei anni. = My younger brother is six. ~ ha sei>è sei ; minore
+Mio fratello minore ha sei anni. = My younger brother is six. ~ ha sei>è sei | minore>minori ; minore
 Quella donna è la madre di Yuki. = That woman is Yuki's mother. ~ Quella donna>Quello donna ; donna
 A Natale vengono tutti i miei parenti. = At Christmas all my relatives come. ~ tutti i miei>tutti miei ; parenti
 Tanti auguri, mamma! = Best wishes, Mum! ~ Tanti auguri>Tanto auguri ; mamma
@@ -205,7 +205,7 @@ La pasticceria è chiusa{chiuso}. = The cake shop is closed. ~ chiusa>chiuso ; p
 Lavoro in una libreria del centro. = I work in a bookshop in the centre. ~ una libreria>un libreria ; libreria
 Pane, burro e marmellata, per favore! = Bread, butter and jam, please! ~ Pane, burro>Pana, burro ; marmellata
 Vuoi un biscotto con il tè? = Would you like a biscuit with your tea? ~ un biscotto>una biscotto ; biscotto
-Nella torta metto poca farina. = I put a little flour in the cake. ~ poca farina>poco farina ; farina
+Nella torta metto poca farina. = I don't put much flour in the cake. ~ poca farina>poco farina ; farina
 Prendi il sale e il pepe! = Get the salt and pepper! ~ il pepe>la pepe ; pepe
 Ho dimenticato la lista a casa! = I've left the list at home! ~ Ho dimenticato>Ho dimentico ; lista
 Due etti di prosciutto, e basta così. = Two hundred grams of ham, and that's all. ~ Due etti>Due etto ; prosciutto
@@ -284,3 +284,4 @@ Emma: Emma! Buonanotte, Marco! = Emma! Good night, Marco!
 ? What does Giulia want to know first? | *Emma's name | how Emma is | where Emma is from
 ? What does Marco keep getting wrong? | the time of day | *who is who | the ice creams
 ? What does Emma say last? | nice to meet you | thank you | *good night
+Costa novanta euro? No, grazie! = It costs ninety euros? No, thanks! ~ novanta euro>novanta euri ; novanta

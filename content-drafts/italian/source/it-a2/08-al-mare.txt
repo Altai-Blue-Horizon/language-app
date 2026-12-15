@@ -117,6 +117,14 @@ La nostra camera era al piano terra. = Our room was on the ground floor. ; camer
 I clienti si{|themselves} lamentano del rumore. = The guests are complaining about the noise. ~ del rumore>il rumore ; lamentano
 Non mi lamento, la camera è bella. = I'm not complaining, the room is nice. ; lamento
 
+task: prenota-una-camera | You call a hotel in Cagliari to book a room. Greet politely, say what kind of room you want and for how long, ask about two things (breakfast, air conditioning, the price...), and confirm the booking.
+- greet politely: buongiorno | buonasera | salve
+- say what room you want: una camera | camera matrimoniale | camera per | una stanza
+- say for how long: notte | notti | giorni | una settimana | due settimane | fino a | fino al | da lunedì | da venerdì | weekend
+- ask about something: c'è | quanto costa | quanto viene | è inclusa | è incluso | a che ora | avete | posso | si può | che piano
+- confirm the booking: confermo | confermare | vorrei prenotare | la prendo | va bene | d'accordo | prenotazione
+model: Buongiorno! Vorrei una camera matrimoniale per tre notti, da venerdì. La colazione è inclusa? E c'è l'aria condizionata? Benissimo, allora confermo la prenotazione. Grazie, arrivederci!
+
 lesson: una-vacanza-indimenticabile | Indimenticabile! | travel
 + panorama (il) = view, panorama ; il, although it ends in -a, like il problema ^ hills and the sea seen from above
 + indimenticabile [indimenticabile/indimenticabili] = unforgettable ; in- (not) + dimenticare + -abile (able): een-dee-men-tee-KA-bee-leh

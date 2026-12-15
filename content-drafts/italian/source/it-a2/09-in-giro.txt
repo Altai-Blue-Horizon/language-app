@@ -11,6 +11,8 @@ concept: si-impersonale | A Venezia si cammina molto: si + verb = people do, you
 + seguire [seguo/segui/segue/seguito] = to follow ; say seh-GWEE-reh
 + indicare [indico/indichi/indica/indicato] = to point to, to show ; stress on the first part: EEN-dee-ka
 + superare [supero/superi/supera/superato] = to go past ; also to pass (an exam): ho superato l'esame
++ entrata (l'f) = entrance, way in ; from entrare; on signs, the opposite of uscita ^ an open door with an arrow going in
++p spingere-tirare | spingere, tirare | push, pull | On doors. Say SPEEN-jeh-reh, tee-RA-reh. ^ a glass door with a handle
 A Venezia si cammina molto. = You walk a lot in Venice. ~ si cammina>si cammino ; cammina/cammino/camminare/camminavo
 Qui si mangia bene e si spende poco. = You eat well here and spend little. ~ si mangia>si mangi ; mangia/mangio/mangiare/mangi
 È vietato entrare in macchina. = Cars are not allowed in. ~ entrare>entra ; vietato
@@ -31,6 +33,10 @@ Il cartello indica il museo. = The sign points to the museum. ; indica
 Mi può indicare la fermata? = Can you show me where the stop is? ~ indicare>indica ; indicare
 Superi la chiesa, poi sempre dritto. = Go past the church, then straight on. ; chiesa
 Abbiamo superato la piazza? = Have we gone past the square? ; superato
+L'entrata{entrata} del museo è a sinistra. = The museum entrance is on the left. ~ L'entrata>La entrata | a sinistra>a sinistro ; L'entrata/L'uscita/L'arrivo/L'abbonamento
+Dov'è l'entrata{entrata} della metropolitana? = Where's the entrance to the underground? ~ Dov'è>Dove sono ; l'entrata/l'uscita/l'autobus/l'albergo
+Sulle porte leggi sempre: [spingere, tirare|push, pull]spingere-tirare. = On doors you always read: push, pull. ~ Sulle>Sui ; porte/ponti/piatti/pesci
+Guarda il cartello: [spingere, tirare|push, pull]spingere-tirare! = Look at the sign: push, pull! ~ il cartello>la cartello ; Guarda
 
 lesson: ci-vuole-pazienza | Bisogna timbrare! | travel
 + bisogna = you have to, one must ; never changes, with an infinitive: bisogna aspettare
@@ -115,6 +121,13 @@ Un momento, per favore, cerco il documento. = One moment, please, I'm looking fo
 Mi mandi la tua posizione? = Will you send me your location? ; posizione
 Ecco la mia posizione sulla mappa. = Here's my location on the map. ; posizione
 
+task: come-arrivo-da-te | A friend is coming to see you for the first time and calls from the station. Say how to get to your place, how long it takes, and where you are right now.
+- give directions: a destra | a sinistra | dritto | attraversa | gira | segui | prendi | scendi | vai
+- say how long it takes: ci vuole | ci vogliono | minuti
+- name a place on the way: ponte | semaforo | incrocio | all'incrocio | piazza | chiesa | fermata | stazione | scuola | museo | farmacia | strada
+- say what you're doing or where you are: sto | ti aspetto | sono a casa | sono davanti | sono al | sono alla | sono in | sono qui
+model: Ciao! Prendi l'autobus numero cinque e scendi davanti alla chiesa. Poi attraversa il ponte e gira a destra al semaforo. Ci vogliono venti minuti. Io sto cucinando la cena. Ti aspetto!
+
 lesson: in-comune | In comune | places
 + comune (il) = town hall, local council ; also the town itself ^ a town hall with a clock and a flag
 + certificato (il) = certificate ; say cher-tee-fee-KA-to
@@ -146,9 +159,11 @@ Aspettiamo il nostro turno. = We're waiting for our turn. ; turno
 È necessario un appuntamento? = Is an appointment necessary? ; necessario
 La firma non è necessaria. = The signature isn't necessary. ; necessaria
 
-task: come-arrivo-da-te | A friend is coming to see you for the first time and calls from the station. Say how to get to your place, how long it takes, and where you are right now.
-- give directions: a destra | a sinistra | dritto | attraversa | gira | segui | prendi | scendi | vai
-- say how long it takes: ci vuole | ci vogliono | minuti
-- name a place on the way: ponte | semaforo | incrocio | all'incrocio | piazza | chiesa | fermata | stazione | scuola | museo | farmacia | strada
-- say what you're doing or where you are: sto | ti aspetto | sono a casa | sono davanti | sono al | sono alla | sono in | sono qui
-model: Ciao! Prendi l'autobus numero cinque e scendi davanti alla chiesa. Poi attraversa il ponte e gira a destra al semaforo. Ci vogliono venti minuti. Io sto cucinando la cena. Ti aspetto!
+task: allo-sportello | You're at a counter in the town hall of Venice. Greet the clerk, say what you need and why, ask what documents you need, ask when you can collect it, and thank the clerk.
+- greet politely: buongiorno | buonasera | salve | scusi
+- say what you need: mi serve | ho bisogno | vorrei | devo rinnovare | devo ritirare | devo fare | certificato | la tessera
+- say why: perché | per il | per la | per un | per una | per i | per lavorare | scade | è scaduta | è scaduto | ho perso
+- ask what documents you need: quali documenti | che documenti | cosa serve | che cosa serve | cosa devo | ci vuole | è necessario | è necessaria | basta | servono | bisogna | un documento
+- ask when you can collect it: quando | a che ora | che giorno | quanto tempo | quanti giorni | è pronto | è pronta | ritirarlo | ritirarla
+- say thank you: grazie | la ringrazio
+model: Buongiorno! Vorrei rinnovare la tessera della biblioteca, perché è scaduta ieri. Quali documenti ci vogliono? È necessaria una fotocopia del passaporto? E quando posso ritirare la tessera nuova? Grazie mille, arrivederci!

@@ -133,7 +133,7 @@ lesson: un-anno-speciale | Un anno speciale | feelings
 Ho amici davvero speciali. = I have really special friends. ~ speciali>speciale ; speciali
 Ormai parlo bene l'italiano. = By now I speak Italian well. ; Ormai/Chi/Quale/Fra
 È tardi, ormai i negozi sono chiusi. = It's late, the shops are closed by now. ; ormai/quanti/mentre/durante
-Insomma, è stata una bella giornata. = In short, it's been a lovely day. ~ è stata>ha stata ; giornata
+Insomma, è stata una bella giornata. = In short, it's been a lovely day. ~ è stata>ha stata ; Insomma/Mentre/Durante/Laggiù
 Ti piace? Insomma{|well}, è un po' salata. = Do you like it? Well, it's a bit salty. ; salata
 Finora ho visitato sedici città{|cities}. = So far I've visited sixteen cities. ; Finora/Fra/Mentre/Quale
 Finora il tempo{|weather} è stato bello. = The weather has been nice so far. ; tempo
