@@ -116,7 +116,7 @@ s Елшілікке қоңырау шалыңыз. | Call the embassy. (polite)
 s Құжаттың көшірмесін сақтаңыз. | Keep a copy of the document. (polite)
 s Маған екі көшірме керек. | I need two copies.
 s Шығынды кім өтейді? | Who covers the cost?
-s Сақтандыру шығынның жартысын өтеді. | The insurance covered half the loss.
+s Сақтандыру шығынның жартысын өтеді.{өтеу} | The insurance covered half the loss.
 s Шығын көп болған жоқ. | The loss wasn’t great.
 s Мен ұмытшақпын, бәрін жазып жүремін. | I’m forgetful, I write everything down.
 s Ұмытшақ Том кілтін тағы жоғалтты. | Forgetful Tom lost his key again.

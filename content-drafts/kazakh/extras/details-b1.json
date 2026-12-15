@@ -121,6 +121,30 @@
    "wrong": "Бөлме таза болу керек еді.",
    "right": "Бөлме таза болуы керек еді.",
    "reason": "When the room is the one that should, the verb takes -ы, -і: болуы керек."
+  },
+  {
+   "unit": "aqparat",
+   "wrong": "Мен ол қайда екен білемін.",
+   "right": "Мен оның қайда екенін білемін.",
+   "reason": "Inside a sentence the question ends in екенін, -ғанын, and its subject takes -ның."
+  },
+  {
+   "unit": "aqparat",
+   "wrong": "Жаңа мектеп ашылмақ болды еді.",
+   "right": "Жаңа мектеп ашылмақ.",
+   "reason": "-мақ alone says is to: no other verb is needed."
+  },
+  {
+   "unit": "qogam",
+   "wrong": "Көп оқысаң, сонша білесің.",
+   "right": "Қанша оқысаң, сонша білесің.",
+   "reason": "Сонша needs its partner қанша in the first half."
+  },
+  {
+   "unit": "qogam",
+   "wrong": "Ереже бағынамыз.",
+   "right": "Ережеге бағынамыз.",
+   "reason": "Бағыну wants -ға, -ге."
   }
  ]
 }

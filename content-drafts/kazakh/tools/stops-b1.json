@@ -58,5 +58,17 @@
 "tasks": [
 "sayahat-shagym"
 ]
+},
+"aqparat": {
+"story": "sensatsiia",
+"tasks": [
+"aqparat-jetkizu"
+]
+},
+"qogam": {
+"story": "bos-alan",
+"tasks": [
+"qogam-usynys"
+]
 }
 }

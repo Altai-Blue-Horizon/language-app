@@ -37,8 +37,8 @@ def infinitive(st):
     if last in "қкп": return st[:-1] + {"қ": "ғ", "к": "г", "п": "б"}[last] + "у"  # шық- шығу, тап- табу
     return st + "у"
 VERB = re.compile(r"<(v|vaux|vbser)>")
-UNKNOWN = {"қонақжайлық": "артықшылық", "қонақжайлығ": "артықшылығ", "уәж": "әзіл", "табло": "кино", "тыңдарман": "орман", "режиссёр": "дәптер", "костюм": "фильм", "кітапқұмар": "базар", "қолшам": "шам", "текемет": "билет", "күздеу": "көктеу", "тұсаукесер": "дәптер", "тұсау": "тау", "жеңге": "кесе", "шілдехана": "бала", "қонақасы": "қозы", "қонақкәде": "кесе", "үлкендік": "көлік", "сүйінші": "әнші", "слайд": "сайт", "қымбатшылық": "артықшылық", "фонарь": "өзен", "бейнеқоңырау": "қоңырау", "қолданба": "бала", "тойхана": "бала", "шамадан": "қазан", "құрылысшы": "балықшы", "жақпа": "бала", "таблетка": "бала", "кептеліс": "жеміс", "каталог": "аналог"}
-UNKNOWN_VERBS = {"бронда": "байла", "кешеуілде": "сөйле", "сендес": "кездес", "сіздес": "кездес", "сақтан": "қуан", "күтін": "киін"}
+UNKNOWN = {"қабаттас": "таныс", "дереккөз": "сөз", "іс-шара": "бала", "қонақжайлық": "артықшылық", "қонақжайлығ": "артықшылығ", "уәж": "әзіл", "табло": "кино", "тыңдарман": "орман", "режиссёр": "дәптер", "костюм": "фильм", "кітапқұмар": "базар", "қолшам": "шам", "текемет": "билет", "күздеу": "көктеу", "тұсаукесер": "дәптер", "тұсау": "тау", "жеңге": "кесе", "шілдехана": "бала", "қонақасы": "қозы", "қонақкәде": "кесе", "үлкендік": "көлік", "сүйінші": "әнші", "слайд": "сайт", "қымбатшылық": "артықшылық", "фонарь": "өзен", "бейнеқоңырау": "қоңырау", "қолданба": "бала", "тойхана": "бала", "шамадан": "қазан", "құрылысшы": "балықшы", "жақпа": "бала", "таблетка": "бала", "кептеліс": "жеміс", "каталог": "аналог"}
+UNKNOWN_VERBS = {"сұхбаттас": "таныс", "қорытындыла": "байла", "бронда": "байла", "кешеуілде": "сөйле", "сендес": "кездес", "сіздес": "кездес", "сақтан": "қуан", "күтін": "киін"}
 def readings(tok):
     """[(headword, tags)] for a word as written."""
     for new, like in UNKNOWN.items():  # a word the analyser lacks is read as one it knows that takes the same endings
@@ -53,8 +53,11 @@ def readings(tok):
         lemma = first.split("<")[0]; tags = re.findall(r"<([^>]+)>", a)
         if lemma == "е" and "cop" in tags: lemma = "емес" if "neg" in tags else "еді" if "ifi" in tags else "екен" if "ger_past" in tags or "evid" in tags else lemma
         elif VERB.search(first): lemma = infinitive(lemma)
+        if lemma == "жетісу" and "neg" in tags: lemma = "жетіспеу"
         if lemma == "тіктіру": lemma, tags = "тігу", tags + ["caus"]
         out.append((lemma.lower(), tags))
+    if not out and LEVEL != "a1" and (m := re.fullmatch(r"(.{4,}?)(мын|мін|бын|бін|пын|пін|мыз|міз|быз|біз|пыз|піз)", bare(tok))):  # мүшесі-мін: I am, on an owned word
+        out = [(l, [*g, "cop", "aor", "p1", "pl" if m[2].endswith("з") else "sg"]) for l, g in readings(m[1])]
     return out
 
 # ---------- reading the source
@@ -154,6 +157,11 @@ def parse(text, at, known=None, extra=(), usable=None):
         else:
             cands = {}
             for l, g in rs: cands.setdefault(l, g)
+            if LEVEL != "a1":  # a passive taught as a word of its own: жариялану
+                for l, g in rs:
+                    if "pass" in g:
+                        for suf in ("ну", "лу", "ылу", "ілу", "ыну", "іну"):
+                            if l[:-1] + suf in allgloss and low[i].startswith(l[:-1] + suf[:-1]): cands.setdefault(l[:-1] + suf, g)
             if low[i] in allgloss and low[i] not in cands: cands[low[i]] = ["equ"]
             pool = known if known is not None else allgloss
             hit = [l for l in cands if l in pool or l in extra] or [l for l in cands if l in allgloss]
@@ -169,7 +177,7 @@ def parse(text, at, known=None, extra=(), usable=None):
                 verbs = [l for l in hit if set(cands[l]) & {"aor", "ifi", "imp", "opt", "past"} and set(cands[l]) & {"v", "vaux"}] if re.search(r"[.,!?…»]$", t) or i == len(toks) - 1 or low[i + 1:i + 2] and low[i + 1] in ("ма", "ме", "ба", "бе", "па", "пе") else []
                 places = [l for l in hit if any(ll == l and {"loc", "n"} <= set(gg) for ll, gg in rs)]
                 after_ = [l for l in hit if l.endswith(("у", "ю")) and low[i].endswith(("ннан", "ннен")) and low[i + 1:i + 2] and low[i + 1] in ("кейін", "соң", "бұрын")]
-                lemma = next(x for x in hit if x in NUM) if low[i].endswith(("нші", "ншы")) and any(x in NUM for x in hit) or i and low[i - 1] in ("сағат",) and any(x in NUM for x in hit) else "қалу" if {"қалу", "қалау"} <= set(hit) else "ол" if "ол" in hit else "да" if "да" in hit else max(after_ or (places if not (verbs and re.search(r"[.!]$", t)) else []) or [l for l in hit if re.search(r"[лдт][ае]р$", low[i]) and any(ll == l and {"pl", "n"} <= set(gg) for ll, gg in rs)] or verbs or hit, key=keeps); picked.append(f"{at} {t} → {lemma} (not {', '.join(x for x in hit if x != lemma)})")
+                lemma = next(x for x in hit if x in NUM) if low[i].endswith(("нші", "ншы")) and any(x in NUM for x in hit) or i and low[i - 1] in ("сағат",) and any(x in NUM for x in hit) else "қалу" if {"қалу", "қалау"} <= set(hit) else "өту" if {"өту", "өтеу"} <= set(hit) else "ол" if "ол" in hit else "да" if "да" in hit else max(after_ or (places if not (verbs and re.search(r"[.!]$", t)) else []) or [l for l in hit if re.search(r"[лдт][ае]р$", low[i]) and any(ll == l and {"pl", "n"} <= set(gg) for ll, gg in rs)] or verbs or hit, key=keeps); picked.append(f"{at} {t} → {lemma} (not {', '.join(x for x in hit if x != lemma)})")
             elif len(hit) > 1: lemma = hit[0]; errors.append(f"{at} \"{t}\" could be {hit}: name one with {{}}")
             elif EDGE.sub("", t)[:1].isupper() or EDGE.sub("", t).isdigit():
                 lemma = None

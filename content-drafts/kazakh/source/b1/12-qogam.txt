@@ -1,0 +1,177 @@
+# unit qogam | Қоғам
+== qyzmetter | Қала қызметтері | places | -
+w әкімдік | city hall | city or district administration
+w мекеме | office, institution | office, institution
+w қоғамдық | public | public, from қоғам: қоғамдық көлік, public transport
+w жүргінші | pedestrian | pedestrian, from жүру
+w төлқұжат | passport | passport; also called паспорт
+w рәсімдеу | to process papers | to arrange papers officially, from рәсім
+w онлайн | online | online
+w қызметші | clerk | clerk, office worker
+w ұйым | organisation | organisation
+w теміржол | railway | railway, from темір and жол
+s Әкімдік орталық алаңда орналасқан. | City hall is on the central square.
+s Әкімдікке хат жаздық. | We wrote a letter to city hall.
+s Бұл мекеме дүйсенбіде жұмыс істемейді. | This office doesn’t work on Mondays.
+s Мекеменің сайтында бәрі жазылған. | Everything is written on the office’s website.
+s Мен жұмысқа қоғамдық көлікпен барамын. | I go to work by public transport.
+s Саябақ — қоғамдық орын. | A park is a public place.
+s Көшеде жүргіншілерге жол беріңіз. | Give way to pedestrians in the street. (polite)
+s Бұл көше тек жүргіншілерге арналған. | This street is for pedestrians only.
+s Төлқұжатымның мерзімі бітті. | My passport has expired.
+s Төлқұжатыңызды көрсетіңізші. | Show your passport, please. (polite)
+s Құжатты онлайн рәсімдеуге болады. | You can arrange the document online.
+s Визаны рәсімдеу бір ай алады. | Arranging the visa takes a month.
+s Кезекке онлайн жазылдым. | I signed up for the queue online.
+s Қызметші бәрін сыпайы түсіндірді. | The clerk explained everything politely.
+s Әр терезеде бір қызметші отыр. | There’s a clerk sitting at each window.
+s Бұл ұйым балаларға көмектеседі. | This organisation helps children.
+s Менің досым шағын ұйым құрды. | My friend founded a small organisation.
+s Теміржол біздің ауылдан өтеді. | The railway goes through our village.
+s Теміржол вокзалы қай жақта? | Which way is the railway station?
+== eriktiler | Еріктілер | people | -
+w қайырымдылық | charity | charity, from қайырымды, kind
+w қарт | old person | old person; қарттар, the elderly
+w баспана | shelter, housing | a roof over one’s head, shelter
+w үлес | share, contribution | share: үлес қосу, to contribute
+w қамқорлық | care | care, looking after others
+w мұқтаж | in need | in need; with -ға: көмекке мұқтаж
+w ақысыз | unpaid, free | without pay, free of charge
+w жәрмеңке | fair | fair, market day
+w игі | good, noble | good, noble: игі іс, a good deed
+w іс | deed, matter | deed, matter, business
+s Жексенбіде қайырымдылық концерті болады. | There’s a charity concert on Sunday.
+s Қайырымдылық үйден басталады. | Charity begins at home.
+s Мен қарттарға азық-түлік апарамын. | I take groceries to old people.
+s Бұл қартқа орын беріңіз. | Give this old man your seat. (polite)
+s Иттерге арналған баспана ашылды. | A shelter for dogs has been opened.
+s Баспанасыз мысықты үйге алдым. | I took a homeless cat home.
+s Ол үлесін ақшамен берді. | He gave his share in money.
+s Жобаға үлес қосқыңыз келе ме? | Would you like to contribute to the project? (polite)
+s Менің үлесім шағын ғана. | My share is only small.
+s Анамның қамқорлығы мені қуантады. | My mother’s care makes me glad.
+s Жануарларға қамқорлық керек. | Animals need care.
+s Көмекке мұқтаж адамдар бар. | There are people in need of help.
+s Ол ешқашан «мұқтажбын» деп айтпайды. | She never says that she’s in need.
+s Еріктілер ақысыз жұмыс істейді. | Volunteers work without pay.
+s Бұл дәрістер ақысыз. | These lectures are free.
+s Мектепте жәрмеңке өтті. | A fair was held at the school.
+s Жәрмеңкеде бауырсақ саттық. | We sold bauyrsaq at the fair.
+s Игі тілегіңізге рақмет! | Thank you for your good wishes! (polite)
+s Бұл — игі іс. | It’s a good deed.
+s Игі істер ұмытылмайды. | Good deeds aren’t forgotten.
+== qala-tilderi | Қаланың тілдері | talk | -
+c kk-b1.as-much | Balance two halves: қанша -са, сонша: Қанша тіл білсең, сонша досың болады, the more languages you know, the more friends you have.
+w сонша | so much | so much, as much
+w көптілді | multilingual | multilingual
+w мемлекеттік | state | of the state: мемлекеттік тіл, state language
+w ресми | official | official
+w екпін | stress, accent | stress of a word; accent of a speaker
+w түсінісу | to understand each other | to understand each other
+w диалект | dialect | dialect
+w сөздік | dictionary | dictionary, from сөз
+w екітілді | bilingual | bilingual
+w мақал | proverb | proverb
+s Қанша тіл білсең, сонша досың болады. | The more languages you know, the more friends you have. | w=Қанша тіл білсең, сонша досым болады.; Қанша тіл білесің, сонша досың болса.
+s Қанша оқысаң, сонша білесің. | The more you read, the more you know.
+s Алматы — көптілді қала. | Almaty is a multilingual city.
+s Көптілді болу — байлық. | Being multilingual is a kind of wealth.
+s Мемлекеттік тіл — қазақ тілі. | The state language is Kazakh.
+s Мемлекеттік мекемелерде екі тіл қолданылады. | Two languages are used in state offices.
+s Бұл — ресми құжат. | It’s an official document.
+s Ресми хат сыпайы жазылады. | An official letter is written politely.
+s Қазақ сөзінде екпін соңына түседі. | In a Kazakh word the stress falls on the end.
+s Сіздің екпініңіз жақсы. | You have a good accent. (polite)
+s Біз қолмен көрсетіп түсіністік. | We understood each other by pointing.
+s Түсінісу үшін уақыт керек. | It takes time to understand each other.
+s Әжем диалектпен сөйлейді. | My grandmother speaks a dialect.
+s Бұл сөз біздің диалектте жоқ. | This word doesn’t exist in our dialect.
+s Сөздікті үнемі қасымда ұстаймын. | I always keep a dictionary beside me.
+s Сөздіктен қарап көрейік. | Let’s look it up in the dictionary.
+s Біздің балалар екітілді. | Our children are bilingual.
+s Екітілді мектепте оқыдым. | I went to a bilingual school.
+s Бұл мақалды қалай аударамыз? | How do we translate this proverb?
+s «Тіл — көпір» деген мақал бар ма? | Is there a proverb “Language is a bridge”?
+== ortaq-erezhe | Ортақ ережелер | home | -
+w айыппұл | fine | fine, money paid for breaking a rule
+w тұрақ | car park | car park, a place to stop
+w шектеу | to limit | to limit; a limit
+w белгіленген | set, fixed | set, fixed, marked
+w ескертпе | note, reminder | a written note or reminder
+w қабаттас | neighbour in the block | somebody who lives on the same floor or in the same block
+w кедергі | obstacle | obstacle, hindrance: кедергі жасау, to be in the way
+w мүше | member | member; part of the body
+w бағыну | to obey | to obey; with -ға: ережеге бағыну
+w өзара | mutual | mutual, between ourselves
+s Мұнда тұрақ тегін емес. | Parking isn’t free here.
+s Көлікті тұраққа қойыңыз.{қою} | Put the car in the car park. (polite)
+s Ереже бұзылса, айыппұл төленеді. | If the rule is broken, a fine is paid.
+s Айыппұл үш мың теңге екен. | The fine turned out to be three thousand tenge.
+s Түнде шуды шектеу керек. | Noise should be limited at night.
+s Экран уақытын шектеп жүрмін. | I’m limiting my screen time.
+s Белгіленген уақытта келіңіз. | Come at the set time. (polite)
+s Қоқыс белгіленген жерге тасталады. | Rubbish is thrown in the place set for it.
+s Лифтте жаңа ескертпе бар. | There’s a new note in the lift.
+s Есікке ескертпе жазып қойдым. | I put a written note on the door.
+s Қабаттас көршіміз өте сыпайы. | Our neighbour on the same floor is very polite.
+s Қабаттас балалар бірге ойнайды. | The children on our floor play together.
+s Қабаттастар жиналысқа келді. | The people of our block came to the meeting.
+s Велосипедің жолға кедергі. | Your bicycle is in the way.
+s Кедергі жасасам, кешіріңіз. | Excuse me if I’m in the way. (polite)
+s Үйдің әр мүшесі дауыс береді. | Every member of the household votes.
+s Мен кітапхананың мүшесімін. | I’m a member of the library.
+s Бәрі ортақ ережеге бағынады. | Everyone obeys the shared rules.
+s Мысық ешкімге бағынбайды. | A cat obeys nobody.
+s Біз мәселені өзара шештік. | We solved the problem between ourselves.
+s Өзара құрмет болса, дау аз. | Where there’s mutual respect there are few arguments.
+== ozgeris-ideialary | Өзгеріс керек | places | -
+w бастама | initiative | initiative, from бастау
+w өзгеріс | change | change, from өзгеру
+w дамыту | to develop | to develop something
+w қаржы | finance, funds | funds, finance
+w жетіспеу | to be lacking | to be lacking, not to be enough
+w жақсарту | to improve | to improve something, from жақсы
+w қалалық | of the city | of the city, municipal
+w алаңқай | small open space | a small open space, a clearing: ойын алаңқайы, playground
+w белсенді | active | active
+s Бұл бастаманы көршілер қолдады. | The neighbours supported this initiative.
+s Жаңа бастама үшін батылдық керек. | A new initiative takes courage.
+s Қалаға өзгеріс керек. | The city needs change.
+s Өзгеріс бір күнде келмейді. | Change doesn’t come in one day.
+s Біз ауылда қолөнерді дамытып жатырмыз. | We’re developing handicrafts in the village.
+s Мектеп балалардың қабілетін дамытады. | School develops children’s abilities.
+s Жобаға қаржы қайдан аламыз? | Where do we get the funds for the project?
+s Қаржы аз, бірақ идея көп. | There are few funds but many ideas.
+s Ауданда ағаш жетіспейді. | The district lacks trees.
+s Маған уақыт жетіспейді. | I don’t have enough time.
+s Саябақты қалай жақсартамыз? | How do we improve the park?
+s Жарықты жақсартсақ, көше қауіпсіз болады. | If we improve the lighting, the street will be safe.
+s Қалалық кітапхана бәріне ашық. | The city library is open to everyone.
+s Қалалық жиналыс сәрсенбіде. | The city meeting is on Wednesday.
+s Балаларға ойын алаңқайы қажет. | The children need a playground.
+s Алаңқайда үш орындық тұр. | There are three benches in the open space.
+s Аудан тұрғындары өте белсенді. | The people of the district are very active.
+s Ол сабақта белсенді емес. | He isn’t active in class.
+story bos-alan | Екі орындық
+l Дана | Аулада отыратын жер жоқ. Әкімдікке хат жазайық! | There’s nowhere to sit in the yard. Let’s write to city hall!
+l Асан | Жақсы бастама! Қанша адам қол қойса, сонша жақсы. | A good initiative! The more people sign, the better.
+l Том | Мен қырық адамнан қол жинадым. Біреуі — мысықтың ізі. | I collected forty signatures. One of them is a cat’s paw print.
+l Дана | Том! Бұл — ресми хат! | Tom! This is an official letter!
+l Том | Бірақ ол да осы ауланың тұрғыны! | But he lives in this yard too!
+l Асан | Әкімдіктен жауап келді: «Құрметті тұрғындар! Екі орындық қоямыз. Мысыққа да рақмет». | An answer has come from city hall: “Dear residents! We’ll put in two benches. Thanks to the cat too.”
+l Дана | Керемет! Біз өзгеріс жасадық! | Wonderful! We’ve made a change!
+l Асан | Қараңдар, орындықтар келді. Ал бірінші кім отыр? | Look, the benches have come. And who’s sitting there first?
+l Том | Мысық! Ол бұл жобаның ең белсенді мүшесі ғой. | The cat! He is the most active member of this project, after all.
+g керемет | wonderful
+q What is missing in the yard? | somewhere to sit; a tree; a car park
+q How many signatures did Tom collect? | forty; four; fourteen
+q What did city hall promise? | two benches; a playground; a fine
+q Who sits on the bench first? | the cat; Dana; the clerk
+task qogam-usynys | Write to your city or village with an idea. Say who you are, say what is missing or wrong, say what you suggest, and say how people can help.
+a say who you are | тұрғыны; тұрғынымын; тұрғындары; атым; есімім; тұрамын
+a say what is missing or wrong | жетіспейді; жоқ; мәселе; мәселесі; лас; аз; нашар; қауіпті; шулы
+a say what you suggest | ұсынамын; ұсынамыз; ұсынысым; ұсынысымыз; керек; қажет; жасайық; салайық; егейік
+a say how people can help | көмектесеміз; көмектесе; үлес; еріктілер; тұрғындар; бірге; қолдайды; жинаймыз; қатысамыз
+m Құрметті әкімдік! Мен осы ауданның тұрғынымын. Біздің көшеде ағаш жетіспейді. Мектептің жанына елу ағаш егуді ұсынамын. Тұрғындар бірге егіп, суарады.
+f Көп оқысаң, сонша білесің. | Қанша оқысаң, сонша білесің. | Сонша needs its partner қанша in the first half.
+f Ереже бағынамыз. | Ережеге бағынамыз. | Бағыну wants -ға, -ге.
