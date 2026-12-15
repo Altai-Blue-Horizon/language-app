@@ -73,6 +73,30 @@
    "wrong": "Апама шапан тіктім.",
    "right": "Апама шапан тіктірдім.",
    "reason": "Тіктім: I sewed it for her; тіктірдім: I had her sew it."
+  },
+  {
+   "unit": "tabigat",
+   "wrong": "Суды көп қолданма керек.",
+   "right": "Суды көп қолданбау керек.",
+   "reason": "Should not is the verb in -мау, -меу, -бау with керек."
+  },
+  {
+   "unit": "tabigat",
+   "wrong": "Ақшам болса, барамын еді.",
+   "right": "Ақшам болса, барар едім.",
+   "reason": "Would is -ар еді, and the person goes on еді."
+  },
+  {
+   "unit": "densaulyq-omir",
+   "wrong": "Демалсаңшы!",
+   "right": "Демалсайшы!",
+   "reason": "To a friend: -сайшы, -сейші; to сіз: -саңызшы, -сеңізші."
+  },
+  {
+   "unit": "densaulyq-omir",
+   "wrong": "Тамақ ішбей кетті.",
+   "right": "Тамақ ішпей кетті.",
+   "reason": "After a hard sound -пай, -пей."
   }
  ]
 }

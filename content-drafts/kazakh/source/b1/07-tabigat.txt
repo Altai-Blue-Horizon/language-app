@@ -1,0 +1,193 @@
+# unit tabigat | Табиғат және біз
+== aral | Арал теңізі | nature | -
+c kk-b1.in-progress | What is going on, in news and reports: -уда, -уде: Теңіз қайтуда, the sea is coming back; қала өсуде, the city is growing.
+w тартылу | to recede | of water, to go down, to draw back
+w кебу | to dry up | to dry up, to dry
+w шөл | desert | desert; thirst: шөлдеу, to be thirsty
+w кеме | ship | ship
+w шаруашылық | farming, economy | farming, an economy: балық шаруашылығы, fishing
+w бөгет | dam | dam; also an obstacle
+w апат | disaster | disaster, accident
+w көбею | to increase | to become more, from көп
+w жағалау | coast | coast, shoreline, from жаға
+s Арал теңізі бұрын өте үлкен болған. | The Aral Sea used to be very big.
+s Теңіздің суы жылдан жылға тартылды. | Year by year the water of the sea went down.
+s Су тартылғандықтан, балықшылар кетті. | Because the water went down, the fishermen left.
+s Кір әлі кепкен жоқ. | The washing hasn’t dried yet.
+s Жазда кішкентай өзендер кебеді. | In summer small rivers dry up.
+s Теңіздің орны шөлге айналды. | The place of the sea turned into a desert.
+s Шөлде күндіз ыстық, түнде суық. | In the desert it’s hot by day and cold at night.
+s Құмда ескі кемелер жатыр. | Old ships are lying in the sand.
+s Кеме жағалауға жақындады. | The ship came near the coast.
+s Ауылдың шаруашылығы балыққа байланысты еді. | The economy of the village depended on fish.
+s Әкемнің шағын шаруашылығы бар. | My father has a small farm.
+s Екі мың бесінші жылы{жыл} бөгет салынды. | In 2005 a dam was built.
+s Бөгеттен кейін су көбейді. | After the dam the water increased.
+s Бұл — адам жасаған апат. | It’s a disaster made by people.
+s Апаттан қалай сақтануға болады? | How can a disaster be avoided?
+s Қазір теңіз қайта толуда. | The sea is filling again now. | l=now/sea/again/is filling
+s Балық та қайтуда. | The fish are coming back too. | l=fish/too/is coming back
+s Жыл сайын балық көбейіп жатыр. | Every year there are more fish.
+s Жағалауда балалар ойнап жүр. | Children are playing on the coast.
+s Күндіз жұмыс істеп, түнде оқыдым. | I worked by day and studied at night.
+s Жағалау бойымен ұзақ жүрдік. | We walked a long way along the coast.
+w күндіз | by day | by day, in the daytime
+== su-men-topyraq | Су мен топырақ | nature | -
+w қолдану | to use | to use, to apply; қолданба, app, comes from it
+w үнемдеу | to save | to save, not to waste
+w топырақ | soil | soil, earth
+w құнарлы | fertile | fertile, rich
+w егін | crop, grain | crop, grain in the field
+w бұлақ | spring | a spring of water
+w ылғал | moisture | moisture, damp
+w байлық | wealth | wealth, riches, from бай, rich
+w егу | to plant | to plant, to sow
+w ысырап | waste | waste of something good: су ысырап болды
+w құбыр | pipe | pipe
+s Суды үнемдеп қолданыңыз. | Use water sparingly. (polite)
+s Бұл сөзді қалай қолдануға болады? | How can this word be used?
+s Тіс жуғанда суды жауып,{жабу} үнемдейміз. | When we brush our teeth we turn the water off and save it.
+s Уақытыңды үнемде! | Save your time!
+s Мұндағы топырақ қара әрі құнарлы. | The soil here is black and fertile.
+s Топырақсыз гүл өспейді. | Flowers don’t grow without soil.
+s Құнарлы жерде бәрі өседі. | Everything grows on fertile land.
+s Биыл егін жақсы шықты. | The crop was good this year.
+s Егінге жаңбыр қажет. | The crops need rain.
+s Бұлақтан су іштік. | We drank water from the spring.
+s Бұлақтың суы таза әрі салқын. | The water of the spring is clean and cool.
+s Топырақта ылғал аз. | There’s little moisture in the soil.
+s Бұл гүл ылғалды жақсы көреді. | This flower likes moisture.
+s Су — елдің байлығы. | Water is the wealth of a country.
+s Байлық ақшада ғана емес. | Wealth isn’t only money.
+s Мектептің жанына ағаш ектік. | We planted trees beside the school.
+s Картопты мамырда егеді. | Potatoes are planted in May.
+s Нанды ысырап етпе. | Don’t waste bread.
+s Қанша су ысырап болды! | How much water was wasted!
+s Құбыр сынғандықтан, су жоқ. | There’s no water because the pipe is broken.
+s Ескі құбырларды ауыстыру керек. | The old pipes have to be replaced.
+== qaldyq | Қалдықтар | things | -
+c kk-a1.must | What should be done: -у керек, what shouldn’t: -мау керек: Орманға қоқыс тастамау керек, one shouldn’t leave rubbish in the forest.
+w қалдық | waste | waste, what is left over, from қалу
+w сұрыптау | to sort | to sort
+w бөлек | separately | separate, apart
+w бөтелке | bottle | bottle
+w пакет | bag | a thin bag, a packet
+w лас | dirty | dirty; the opposite of таза
+w ластау | to pollute | to pollute, to make dirty
+w зиянды | harmful | harmful
+w үйінді | heap | heap, tip
+w ерікті | volunteer | volunteer, from ерік, will
+s Қалдықты сұрыптау қиын емес. | Sorting waste isn’t hard.
+s Тамақ қалдығын итке береміз. | We give the food scraps to the dog.
+s Қағазды, шыныны және пластикті сұрыптаңыз. | Sort the paper, glass and plastic. (polite)
+s Шыныны бөлек салыңыз. | Put the glass in separately. (polite)
+s Олар бөлек тұрады. | They live separately.
+s Бөтелкені қайта толтыруға болады. | The bottle can be refilled.
+s Бос бөтелкелер қайда? | Where are the empty bottles?
+s Маған пакет керек емес, сөмкем бар. | I don’t need a bag, I’ve got my own.
+s Пакеттер жүз жыл жатады. | Bags lie about for a hundred years.
+s Өзеннің суы лас болды. | The river water was dirty.
+s Лас қолмен тамақ жеуге болмайды. | You mustn’t eat with dirty hands.
+s Зауыт ауаны ластайды. | The factory pollutes the air.
+s Табиғатты ластамайық! | Let’s not pollute nature!
+s Қоқыс жануарларға зиян келтіреді. | Rubbish harms animals.
+s Бұдан ешкімге зиян жоқ. | There’s no harm in this for anyone.
+s Бұл бояу балаларға зиянды. | This paint is harmful to children.
+s Пластик табиғатқа зиянды. | Plastic is harmful to nature.
+s Орманға қоқыс тастамау керек. | One shouldn’t leave rubbish in the forest.
+s Қоқыс үйіндісі ауылдың шетінде еді. | The rubbish tip was at the edge of the village.
+s Үйінді орнына саябақ жасалды. | A park was made in place of the tip.
+s Еріктілер жағаны тазалады. | Volunteers cleaned the shore.
+s Мен де ерікті болғым келеді. | I want to be a volunteer too.
+== an-qorgau | Аңдарды қорғау | nature | -
+c kk-b1.would | What isn’t so but could be: -са … -ар еді: Қорық болмаса, киік қалмас еді, if there were no reserve, there would be no saiga left.
+w қорғау | to protect | to protect; with -дан: суықтан қорғау
+w қорық | nature reserve | nature reserve, from қорғау
+w барыс | snow leopard | snow leopard, a symbol of Kazakhstan
+w киік | saiga | saiga, the steppe antelope
+w түр | kind, species | kind, sort, species
+w жойылу | to die out | to disappear, to die out
+w азаю | to decrease | to become less, from аз
+w заң | law | law
+w аңшы | hunter | hunter, from аң
+p tyiym-salu | тыйым салу | to forbid | with -ға: аң аулауға тыйым салынды
+s Қорықта аң аулауға болмайды. | Hunting isn’t allowed in the reserve.
+s Бұл қорық жүз жыл бұрын ашылған. | This reserve was opened a hundred years ago.
+s Біз табиғатты қорғауымыз керек. | We have to protect nature.
+s Ит отарды қасқырдан қорғайды. | The dog protects the flock from the wolf.
+s Барыс биік тауда тұрады. | The snow leopard lives high in the mountains.
+s Барысты көру — сирек бақыт. | Seeing a snow leopard is a rare joy.
+s Киіктер далада топ болып жүреді. | Saigas go about the steppe in herds.
+s Киіктің мұрны біртүрлі әрі әдемі. | The saiga’s nose is strange and beautiful.
+s Мұнда құстың екі жүз түрі бар. | There are two hundred kinds of birds here.
+s Шайдың қай түрін қалайсыз? | Which kind of tea would you like? (polite)
+s Кейбір түрлер жойылып кетті. | Some species have died out.
+s Тілдер де жойылуы мүмкін. | Languages can die out too.
+s Киіктің саны бұрын қатты азайған. | The number of saigas once fell sharply.
+s Орман азайса, құстар кетеді. | If the forest shrinks, the birds leave.
+s Жаңа заң аңдарды қорғайды. | The new law protects wild animals.
+s Заң бәріне бірдей. | The law is the same for everyone.
+s Бұрын атам аңшы болған. | My grandfather used to be a hunter.
+s Аңшы қасқырдың ізін көрді. | The hunter saw the tracks of a wolf.
+s Аң аулауға тыйым салу керек пе? | Should hunting be forbidden?
+s Тыйым салу оңай, түсіндіру қиын. | Forbidding is easy, explaining is hard.
+s Қорық болмаса, киік қалмас еді. | If there were no reserve, there would be no saiga left. | w=Қорық болмаса, киік қалмайды еді.; Қорық болмаса, киік қалмас едік.
+== klimat | Климат | nature | -
+w климат | climate | climate
+w жылыну | to get warmer | to get warmer, from жылы, warm
+w құрғақшылық | drought | drought, from құрғақ, dry
+w тасқын | flood | flood: су тасқыны
+w болжам | forecast | forecast
+w еру | to melt | to melt
+w энергия | energy | energy
+w шара | measure | measure, step taken against something: шара қолдану
+w жаһандық | global | global, from жаһан, the world
+w төмендеу | to fall, to go down | to go down, to become lower, from төмен
+w арқасында | thanks to | thanks to; after -ның: сенің арқаңда, thanks to you
+s Климат өзгеріп жатыр. | The climate is changing.
+s Бұл жердің климаты құрғақ. | The climate here is dry.
+s Қыс жылынып барады. | Winters are getting warmer.
+s Күн жылынса, жайлауға көшеміз. | When it gets warmer we’ll move to the summer pasture.
+s Құрғақшылықтан егін аз болды. | Because of the drought the crop was small.
+s Өткен жылы{жыл} құрғақшылық болды. | Last year there was a drought.
+s Көктемде су тасқыны болуы мүмкін. | There may be floods in spring.
+s Тасқын көпірді алып кетті. | The flood carried the bridge away.
+s Ауа райы болжамын тыңдадың ба? | Did you listen to the weather forecast?
+s Болжам бойынша, ертең қар жауады. | According to the forecast it’ll snow tomorrow.
+s Мұздықтар тез еруде. | The glaciers are melting fast.
+s Қар бір күнде еріп кетті. | The snow melted in a day.
+s Күн энергиясы қымбат емес. | Solar energy isn’t expensive.
+s Бұл шам аз энергия алады. | This lamp uses little energy.
+s Қандай шара қолданамыз? | What measures shall we take?
+s Шара ерте қолданылса, апат болмас еді. | If steps had been taken early, there would have been no disaster.
+s Бұл — жаһандық мәселе. | It’s a global problem.
+s Жаһандық жылыну бәрімізге қатысты. | Global warming concerns all of us.
+s Баға төмендеді ме? | Has the price come down?
+s Судың деңгейі төмендеді. | The water level has fallen.
+s Бөгеттің арқасында су көбейді. | Thanks to the dam there’s more water.
+s Достарымның арқасында үйрендім. | I learned it thanks to my friends.
+story aral-kemesi | Кеменің үстіндегі түйе
+l Анна | Ата, мына кеме неге құмда тұр? | Grandfather, why is this ship standing in the sand?
+l Ата | Бала кезімде мұнда теңіз болатын. Мен осы кемеде балық аулағанмын. | When I was a child, there was sea here. I used to fish on this ship.
+l Анна | Содан кейін су тартылды ма? | And then the water went down?
+l Ата | Иә. Кеме қалды, су кетті. Балықшылар түйе баға бастады. | Yes. The ship stayed, the water left. The fishermen began to keep camels.
+l Том | Ата, кеменің үстінде біреу отыр! | Grandfather, there’s somebody sitting on top of the ship!
+l Ата | Ол — менің түйем. Желді жақсы көреді. | That’s my camel. He likes the wind.
+l Анна | Теңіз қайта келе ме? | Will the sea come back?
+l Ата | Солтүстігінде бөгет салынды, су көбейіп жатыр. Балық та қайтты. | In the north a dam was built, and the water is rising. The fish are back too.
+l Том | Онда түйе не істейді? | What will the camel do then?
+l Ата | Түйе ме? Ол капитан болады! | The camel? He’ll be captain!
+g капитан | captain
+g онда | then
+q What did the old man do as a child? | He fished on the ship.; He herded camels.; He built the dam.
+q Who is sitting on the ship? | a camel; a fisherman; a wolf
+q Why is the water rising in the north? | A dam was built.; It rains more.; The glaciers are melting.
+q What will the camel be, the old man says? | captain of the ship; a fisherman; a guide
+task tabigat-oi | A school asks for your view on nature. Name a problem, say why it happened, say what should be done, and say what you do yourself.
+a name a problem | мәселе; мәселесі; қоқыс; пластик; лас; ластанды; тартылды; құрғақшылық; жылыну; азайды; жойылып; климат; қалдық
+a say why it happened | өйткені; себебі; сондықтан; адамдар
+a say what should be done | керек; қажет; тиіс; жөн; тиіспіз
+a say what you do yourself | мен; өзім
+m Қаламыздың мәселесі — қоқыс. Өзен лас, өйткені адамдар пластик тастайды. Қалдықты сұрыптау керек, орманға қоқыс тастамау керек. Мен дүкенге өз сөмкеммен барамын.
+f Суды көп қолданма керек. | Суды көп қолданбау керек. | Should not is the verb in -мау, -меу, -бау with керек.
+f Ақшам болса, барамын еді. | Ақшам болса, барар едім. | Would is -ар еді, and the person goes on еді.

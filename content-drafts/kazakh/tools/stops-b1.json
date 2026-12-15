@@ -34,5 +34,17 @@
 "tasks": [
 "koshpendi-omir"
 ]
+},
+"tabigat": {
+"story": "aral-kemesi",
+"tasks": [
+"tabigat-oi"
+]
+},
+"densaulyq-omir": {
+"story": "salauatty-apta",
+"tasks": [
+"densaulyq-kenes"
+]
 }
 }
