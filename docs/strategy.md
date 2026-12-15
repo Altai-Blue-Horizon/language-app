@@ -62,7 +62,7 @@ Published as soon as it's done right: the Vocabulary hub, a map holding only its
 - **What counts:** a right answer from memory is good, a wrong one again; no in-between grade. Help (letter or word tiles, a hint, the answer shown) teaches but proves no tier. A choice needs at least 4 options. A typing slip (an accent, one letter) is "almost": a second try, and right then counts; a slip that makes another real word is wrong.
 - **Progress:** a big number for the words you can recall (tier 5+), a smaller one for all words learned (tier 1+), the due count; each word and set shows its tier. A word's page shows its picture, sound, forms, tier, next review and history.
 - **Skipping known words:** "I know this" on a word's card, checked by typing it once; "Test me on this set" for many at once (each word typed once). Passed words start at tier 5.
-- **Pictures:** OpenMoji (CC BY-SA 4.0, credited in NOTICE and in the app); AI-made pictures in ABH's design later. A word without a picture is asked in words.
+- **Pictures:** ARASAAC's pictograms only, for now (Rafael, 15 Dec 2026; earlier OpenMoji). Licence CC BY-NC-SA 4.0: credited in NOTICE and in the app (author Sergio Palao, origin ARASAAC, owner the Government of Aragon); they may not be used commercially, unlike our CC BY-SA content. Each word's picture is shown to Rafael for approval before it goes into the app. AI-made pictures in ABH's design later. A word without a picture is asked in words.
 - **Sound:** the phone's own voice at launch; recordings later (needed for Kazakh).
 - **Speaking:** an option, off by default; when on, any session can skip it ("can't speak now"). A recognizer that doesn't understand gets one more try; not understood again, it counts as "couldn't check" and moves nothing; understood but different is a miss.
 - **Existing learner data:** a clean start in the hub; old answers stay stored and backed up.
@@ -141,7 +141,7 @@ Each phase ends with a usable, tested app; nothing from a later phase is started
 | Phase | Goal | Contains | Done when |
 | --- | --- | --- | --- |
 | 0. Foundation | Base runs | Lexicommons stripped down, rulebook, backend jobs added to the abh-learn plugin | The stripped app runs at its own address on the ABH hosting; a test account logs in, learns and syncs between two devices |
-| 1. Core (MVP) | Learning works | The Vocabulary hub and the map with its word sets, Statistics, the profile (The first launch); Italian A1 as word sets with OpenMoji pictures | Rafael has learned with it on his phone on staging and approved it; the first live deploy, his account moved (a clean start in the hub) |
+| 1. Core (MVP) | Learning works | The Vocabulary hub and the map with its word sets, Statistics, the profile (The first launch); Italian A1 as word sets with ARASAAC pictures | Rafael has learned with it on his phone on staging and approved it; the first live deploy, his account moved (a clean start in the hub) |
 | 2. Italian | First real course (test language); the Mixed hub | the rest of the A1 curriculum (units with their full paths) and optional units, the Knowledge mode with the first knowledge stops, editor and import, building forms, transform, find the mistake | A tester finishes A1 |
 | 3. Motivation | Retention | Streak flames, quests, achievements, Me page, notifications, avatar, coins, concept budget | Testers return more often (measured) |
 | 4. Kazakh | Main language | Script course and switch, ending builder, letter row, audio, Ulgii variants, Kazakh A1 checked by the ABH team | First Kazakh learners from ABH |

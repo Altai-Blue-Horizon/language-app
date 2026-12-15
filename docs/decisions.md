@@ -445,3 +445,7 @@ The Lexicommons code is copied once and from then on maintained here; its later 
 ## 3 Dec 2026 – ABH hosting with a WordPress plugin as backend
 
 The app runs on the ABH hosting (iTools) at `/app/`; the backend is the WordPress plugin `abh-learn`, extended with the jobs the app needs. Reason: the Lexicommons app does all learning on the phone and needs only about 15 server jobs for the core (accounts, sync files, progress clears, error reports); the plugin from the earlier beta already covers about two thirds of them, keeps everything in one place, and reuses the GitHub → FTPS deploy. Limits: fine for hundreds to a few thousand active learners; because the backend only stores accounts and files, it can move to a bigger server later without changing the app. Rejected: Cloudflare (Lexicommons' own platform), as it would add a separate service and a DNS move for little gain once sign-in is replaced anyway.
+
+## 15 Dec 2026: Word pictures come from ARASAAC only (Rafael)
+
+OpenMoji covered about 260 of Italian A1's 798 words, many only roughly. ARASAAC (over 13,500 pictograms, made for communication and language support, with verbs, adjectives and small words) covers far more. Its licence, CC BY-NC-SA 4.0, forbids commercial use of the pictures, unlike our CC BY-SA content; Rafael accepted that. Pictures are credited in NOTICE and in the app. No other picture source is mixed in for now, so the app keeps one look.
