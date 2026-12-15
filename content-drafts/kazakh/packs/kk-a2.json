@@ -24924,7 +24924,6 @@
    "topic": "travel",
    "concepts": [
     "kk-a2.when",
-    "locative",
     "kk-a1.imperative"
    ],
    "text": "Пойыз тоқтағанда, түсіңіз.",
@@ -25291,7 +25290,6 @@
    "concepts": [
     "dative",
     "kk-a2.when",
-    "locative",
     "kk-a1.imperative"
    ],
    "text": "Үйге жеткенде қоңырау шал.",
@@ -37723,7 +37721,6 @@
    "id": "oqu-49",
    "topic": "school",
    "concepts": [
-    "accusative",
     "locative"
    ],
    "text": "Бізде форма көк түсті.",
@@ -67351,7 +67348,7 @@
     "past",
     "kk-a2.when",
     "kk-a2.is-done",
-    "locative"
+    "kk-a1.numbers"
    ],
    "text": "Біз ұйықтап жатқанда, бір дыбыс естілді.",
    "means": "While we were sleeping, we heard a sound.",
@@ -69334,8 +69331,7 @@
    "topic": "talk",
    "concepts": [
     "dative",
-    "kk-a2.habit",
-    "locative"
+    "kk-a2.habit"
    ],
    "text": "Біз күнде таңертең көлге баратынбыз.",
    "means": "We used to go to the lake every morning.",

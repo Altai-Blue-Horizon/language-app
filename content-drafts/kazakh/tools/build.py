@@ -206,6 +206,7 @@ def parse(text, at, known=None, extra=(), usable=None):
         if lemma in NUM and low[i].endswith(("нші", "ншы")): tags = ["num", "ord"]
         for case in ("acc", "gen", "dat", "loc", "abl", "ins"):
             if lemma and not set(tags) & {"acc", "gen", "dat", "loc", "abl", "ins", "v", "vaux", "cop"}: tags = next((g for g in options_ if case in g and "n" in g), tags)
+        if LEVEL != "a1" and i == len(toks) - 1 and "acc" in tags and want("post"): tags = want("post")  # көк түсті, blue-coloured: nothing follows that could take an object
         if lemma is None and not set(tags) & {"cop"} and "сіз" in low and low[i].endswith(("сіз", "сыз")) and low[i] != "сіз": tags = ["cop", "p2", "frm", "sg"]
         if i in fmap and fmap[i] and not rs: unnamed.setdefault(low[i], at + " (forced " + fmap[i] + ")")
         words.append((t, lemma, tags))
@@ -230,7 +231,7 @@ def concepts_of(words, used):
         if "ifi" in g: add("past")
         if any(x.startswith("px") for x in g) and "ord" not in g: add("possessive")
         for t, n in (("loc", "locative"), ("dat", "dative"), ("abl", "ablative"), ("acc", "accusative"), ("gen", "genitive"), ("ins", "instrumental"), ("pl", "plural")):
-            if t in g and not (t == "pl" and (l == "жату" or LEVEL != "a1" and not re.search(r"[лдт][ае]р", low[i]))) and not (LEVEL != "a1" and low[i] == "неге") and not (t == "pl" and g & {"aor", "ifi", "imp", "opt", "prs", "prn", "ord"}): add(n)
+            if t in g and not (t == "pl" and (l == "жату" or LEVEL != "a1" and not re.search(r"[лдт][ае]р", low[i]))) and not (LEVEL != "a1" and (low[i] == "неге" or t == "loc" and (low[i] == "күнде" or "ger_past" in g))) and not (t == "pl" and g & {"aor", "ifi", "imp", "opt", "prs", "prn", "ord"}): add(n)
         if ("imp" in g and not (LEVEL != "a1" and low[i] in ("отыр", "тұр", "жатыр", "жүр") and not w.endswith("!"))) or ("opt" in g and "p1" not in g and not (LEVEL != "a1" and "p3" in g)): add(P("imperative"))
         if l in ("кім", "не", "қайда", "қайдан", "қашан", "қанша", "неше", "қандай", "қай", "неге", "қалай"): add("question")
         if l in ("үшін", "дейін", "кейін", "туралы", "соң", "сияқты"): add(P("postpositions"))

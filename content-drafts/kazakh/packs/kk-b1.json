@@ -6081,8 +6081,7 @@
    "concepts": [
     "dative",
     "past",
-    "kk-a2.when",
-    "locative"
+    "kk-a2.when"
    ],
    "text": "Туған жерге келгенде, жақсы сезім болды.",
    "means": "It was a good feeling to come to the place I was born.",
@@ -18483,7 +18482,7 @@
     "kk-a2.is-done",
     "possessive",
     "kk-a1.numbers",
-    "locative"
+    "negation"
    ],
    "text": "Бәрі бір күнде шешілмейді.",
    "means": "Not everything is solved in a day.",
@@ -28487,7 +28486,6 @@
    "topic": "people",
    "concepts": [
     "kk-a2.when",
-    "locative",
     "possessive",
     "present-future"
    ],
@@ -36210,8 +36208,7 @@
    "concepts": [
     "past",
     "kk-a2.is-done",
-    "kk-a1.numbers",
-    "locative"
+    "kk-a1.numbers"
    ],
    "text": "Бір күнде қырық қой қырқылды.",
    "means": "Forty sheep were shorn in one day.",
@@ -43996,8 +43993,7 @@
    "concepts": [
     "past",
     "kk-a2.helpers",
-    "kk-a1.numbers",
-    "locative"
+    "kk-a1.numbers"
    ],
    "text": "Қар бір күнде еріп кетті.",
    "means": "The snow melted in a day.",
@@ -52515,8 +52511,7 @@
    "concepts": [
     "dative",
     "past",
-    "kk-a2.when",
-    "locative"
+    "kk-a2.when"
    ],
    "text": "Сахнаға шыққанда, қобалжыдым.",
    "means": "When I went on stage I was nervous.",
@@ -72696,7 +72691,6 @@
    "topic": "places",
    "concepts": [
     "kk-a1.numbers",
-    "locative",
     "negation",
     "present-future"
    ],
@@ -75573,8 +75567,7 @@
    "concepts": [
     "past",
     "kk-a2.helpers",
-    "kk-a1.numbers",
-    "locative"
+    "kk-a1.numbers"
    ],
    "text": "Біз бір күнде достасып кеттік.",
    "means": "We became friends in a day.",
@@ -76410,7 +76403,6 @@
    "id": "anyz-50",
    "topic": "talk",
    "concepts": [
-    "locative",
     "present-future"
    ],
    "text": "Дос қиын күнде тірек болады.",
@@ -79734,7 +79726,6 @@
    "concepts": [
     "accusative",
     "kk-a2.when",
-    "locative",
     "present-future"
    ],
    "text": "Томағаны шешкенде, ол бірден ұшады.",
