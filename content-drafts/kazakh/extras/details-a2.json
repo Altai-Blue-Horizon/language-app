@@ -79,6 +79,30 @@
    "wrong": "Мен оқымақшы.",
    "right": "Мен оқымақшымын.",
    "reason": "The ending -мын stays after -мақшы."
+  },
+  {
+   "unit": "zhumys-izdeu",
+   "wrong": "Мен спортты айналысамын.",
+   "right": "Мен спортпен айналысамын.",
+   "reason": "Айналысу takes -мен, -бен, -пен."
+  },
+  {
+   "unit": "zhumys-izdeu",
+   "wrong": "Ол келемін айтты.",
+   "right": "Ол «келемін» деп айтты.",
+   "reason": "Between the words said and айту stands деп."
+  },
+  {
+   "unit": "dariger",
+   "wrong": "Менің бас ауырады.",
+   "right": "Менің басым ауырады.",
+   "reason": "The body part takes my: басым, тізем, қолым."
+  },
+  {
+   "unit": "dariger",
+   "wrong": "Демалу жөн.",
+   "right": "Демалған жөн.",
+   "reason": "With жөн the verb stands in -ған, -ген."
   }
  ]
 }

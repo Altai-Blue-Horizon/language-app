@@ -150,7 +150,7 @@ w парақ | page, sheet | sheet of paper, page
 w автор | author | author
 s Оқырман билетіңіз бар ма? | Do you have a library card? (polite)
 s Бұл кітаптың оқырмандары көп. | This book has many readers.
-s Каталогты қарап көріңіз. | Have a look at the catalogue. (polite)
+s Каталогты қарап көріңіз. | Have a look at the catalogue. (polite) | l=catalogue/looking/see
 s Бұл каталог ескі. | This catalogue is old.
 s Каталог сайтта бар. | The catalogue is on the website.
 s Кітап жоғарғы сөреде тұр. | The book is on the upper shelf.

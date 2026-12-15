@@ -37,11 +37,14 @@ def infinitive(st):
     if last in "қкп": return st[:-1] + {"қ": "ғ", "к": "г", "п": "б"}[last] + "у"  # шық- шығу, тап- табу
     return st + "у"
 VERB = re.compile(r"<(v|vaux|vbser)>")
-UNKNOWN = {"шамадан": "қазан", "кептеліс": "жеміс", "каталог": "аналог"}
+UNKNOWN = {"шамадан": "қазан", "құрылысшы": "балықшы", "жақпа": "бала", "таблетка": "бала", "кептеліс": "жеміс", "каталог": "аналог"}
+UNKNOWN_VERBS = {"сақтан": "қуан", "күтін": "киін"}
 def readings(tok):
     """[(headword, tags)] for a word as written."""
     for new, like in UNKNOWN.items():  # a word the analyser lacks is read as one it knows that takes the same endings
         if bare(tok).startswith(new): return [(new if l == like else l, g) for l, g in readings(bare(tok).replace(new, like, 1))]
+    for new, like in UNKNOWN_VERBS.items():
+        if bare(tok).startswith(new): return [(new + "у" if l == like + "у" else l, g) for l, g in readings(bare(tok).replace(new, like, 1))]
     out = []
     for a in an(tok):
         first, *rest = a.split("+")
@@ -157,7 +160,7 @@ def parse(text, at, known=None, extra=(), usable=None):
                     return (len(os.path.commonprefix([st, low[i]])), "v" not in cands[l])
                 # a finite verb at the end of a clause; a particle before its look-alike verb
                 verbs = [l for l in hit if set(cands[l]) & {"aor", "ifi", "imp", "opt", "past"} and set(cands[l]) & {"v", "vaux"}] if re.search(r"[.,!?…»]$", t) or i == len(toks) - 1 else []
-                lemma = "қалу" if {"қалу", "қалау"} <= set(hit) and words and "gna_perf" in words[-1][2] else "ол" if "ол" in hit else "да" if "да" in hit else max(verbs or hit, key=keeps); picked.append(f"{at} {t} → {lemma} (not {', '.join(x for x in hit if x != lemma)})")
+                lemma = next(x for x in hit if x in NUM) if low[i].endswith(("нші", "ншы")) and any(x in NUM for x in hit) or i and low[i - 1] in ("сағат",) and any(x in NUM for x in hit) else "қалу" if {"қалу", "қалау"} <= set(hit) and words and "gna_perf" in words[-1][2] else "ол" if "ол" in hit else "да" if "да" in hit else max(verbs or hit, key=keeps); picked.append(f"{at} {t} → {lemma} (not {', '.join(x for x in hit if x != lemma)})")
             elif len(hit) > 1: lemma = hit[0]; errors.append(f"{at} \"{t}\" could be {hit}: name one with {{}}")
             elif EDGE.sub("", t)[:1].isupper() or EDGE.sub("", t).isdigit():
                 lemma = None
@@ -308,10 +311,10 @@ def literal(word, lemma, g, first=False, after="", plural=False):
         if bare(word) in ("бен", "пен") or lemma == "пен": return "and"
         if bare(word) == "солға": return "to the left"
         if lemma == "жоқ" and after == "past": return "not"
-        if lemma == "ал": return "and, while"
+        if lemma == "ал": return "while"
         if bare(word) in ("тұр", "жатыр", "отыр", "жүр") and not word.endswith("!"): return {"тұр": "stand", "жатыр": "lie", "отыр": "sit", "жүр": "go about"}[bare(word)] if plural else {"тұр": "stands", "жатыр": "lies", "отыр": "sits", "жүр": "goes about"}[bare(word)]
         if bare(word) == "тұр": return "get up"
-        if {"cop", "p2"} <= g and bare(word).endswith(("сыз", "сіз")) and not word.endswith(("?", ".", "!")) and re.sub(r"(сыз|сіз)$", "", bare(word)) == lemma: return "without " + b
+        if ({"cop", "p2"} <= g or "post" in g) and bare(word).endswith(("сыз", "сіз")) and not word.endswith(("?", ".", "!")) and re.sub(r"(сыз|сіз)$", "", bare(word)) == lemma: return "without " + b
         if lemma == "тұру" and per is None and not g & {"ger", "imp"}: b = "to stand"
         if bare(word).endswith(("дікі", "тікі", "нікі")): return {"кім": "whose"}.get(lemma, b + "’s")
     if b.startswith("to ") and ("v" in g or "vaux" in g):

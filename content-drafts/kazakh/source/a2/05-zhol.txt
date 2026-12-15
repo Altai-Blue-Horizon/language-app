@@ -156,7 +156,7 @@ s Құжаттар жоғалған жоқ. | The documents aren’t lost.
 s Кілтің табылды ма? | Have your keys been found?
 s Бәрі табылады, уайымдамаңыз. | Everything will be found, don’t worry. (polite)
 s Шамаданыңызды сипаттап беріңізші. | Describe your suitcase, please. (polite)
-s Ол адамды сипаттай аласыз ба? | Can you describe that person? (polite)
+s Ол адамды сипаттай аласыз ба? | Can you describe that person? (polite) | l=that/person/describe/you can/(question)
 s Көлемі орташа, түсі көк. | It’s of medium size and blue.
 s Көлемі қандай? | What size is it?
 s Бұл сөмке сенің сөмкеңе ұқсас. | This bag is like yours.
