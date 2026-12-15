@@ -1,0 +1,199 @@
+# unit zhol | Жолда
+== bilet-keste | Билет пен кесте | travel | -
+c kk-a1.postpositions | Арқылы, through or by way of, stands after the plain word: Астана арқылы. Қарай, towards, wants -ға, -ге: вокзалға қарай.
+w кесте | timetable | timetable, table of hours
+w касса | ticket office | ticket office, cash desk
+w вагон | carriage | carriage of a train
+w бағыт | direction | direction
+w арқылы | through, via | through, via; by means of: интернет арқылы
+w қарай | towards | towards; with -ға, -ге
+w жолаушы | passenger | passenger, from жол, road
+w кідіру | to be delayed | to be held up, to be late on the way
+w төменгі | lower | lower, from төмен, down
+w жоғарғы | upper | upper, from жоғары, up
+w келесі | next | next: келесі аялдама, the next stop
+s Кестені қайдан көремін? | Where can I see the timetable?
+s Кесте бойынша пойыз жетіде келеді. | By the timetable the train comes at seven.
+s Касса ашық па? | Is the ticket office open?
+s Билетті кассадан да, интернеттен де алуға болады. | You can buy a ticket at the ticket office or online.
+s Біздің вагон — бесінші. | Ours is carriage five.
+s Вагонда су бар ма? | Is there water in the carriage?
+s Бұл пойыз қай бағытқа барады? | Which direction does this train go?
+s Солтүстік бағыттағы автобус кетті. | The bus going north has left.
+s Біз Қызылорда арқылы барамыз. | We’re going via Qyzylorda. | w=Біз Қызылордадан арқылы барамыз.; Біз арқылы Қызылорда барамыз.
+s Билетті телефон арқылы алдым. | I bought the ticket on my phone.
+s Вокзалға қарай жүріңіз. | Walk towards the station. (polite) | w=Вокзалда қарай жүріңіз.; Вокзалға қарай жүріңыз.
+s Пойыз оңтүстікке қарай кетті. | The train left towards the south.
+s Жолаушылар вагонға отырды. | The passengers got into the carriage.
+s Жолаушы билетін көрсетті. | The passenger showed his ticket.
+s Пойыз жиырма минутқа кідіріп жатыр. | The train is running twenty minutes late.
+s Ұшақ неге кідірді? | Why was the plane delayed?
+s Маған төменгі орын керек. | I need a lower berth.
+s Төменгі қабатта касса бар. | There’s a ticket office on the lower floor.
+s Жоғарғы орын арзанырақ. | The upper berth is cheaper.
+s Жоғарғы орында ұйықтадым. | I slept in the upper berth.
+s Келесі пойыз қашан? | When’s the next train?
+s Келесі аялдамада түсемін. | I’m getting off at the next stop.
+== habarlandyru | Назар аударыңыз! | travel | -
+c kk-a2.when | When: -ғанда, -генде, -қанда, -кенде: Пойыз тоқтағанда түсіңіз, get off when the train stops. With who: мен келгенде, when I came.
+w хабарландыру | announcement | announcement, notice
+w назар | attention | attention
+w платформа | platform | platform
+w бекет | station | a small station, a stop on the line
+w тоқтау | to stop | to stop, to come to a halt
+w белбеу | belt | belt
+w тағу | to fasten, to put on | to fasten; to wear glasses, a ring, a badge
+w жақындау | to approach | to come near, from жақын, near
+w дауыс | voice | voice; also a vote
+p nazar-audarynyz | назар аударыңыз | attention, please | how announcements begin, literally turn your attention
+s Назар аударыңыз, пойыз келе жатыр! | Attention, please, the train is coming!
+s Құрметті жолаушылар, назар аударыңыз! | Dear passengers, attention, please!
+s Хабарландыруды естідің бе? | Did you hear the announcement?
+s Хабарландыру екі тілде айтылады. | The announcement is made in two languages.
+s Жолға назар аудар. | Pay attention to the road. | l=to road/attention/turn
+s Назарыңызға рақмет! | Thank you for your attention! (polite)
+s Пойыз екінші платформаға келеді. | The train is arriving at platform two.
+s Платформада адам көп. | There are a lot of people on the platform.
+s Бұл бекетте пойыз екі минут тұрады. | The train stands at this station for two minutes.
+s Келесі бекет — Түркістан. | The next station is Turkistan.
+s Пойыз тоқтағанда түсіңіз. | Get off when the train stops. (polite) | w=Пойыз тоқтаған түсіңіз.; Пойыз тоқтағанда түсіңыз.
+s Автобус мұнда тоқтамайды. | The bus doesn’t stop here.
+s Белбеуіңізді тағыңыз. | Fasten your belt. (polite)
+s Белбеуім қайда? | Where’s my belt?
+s Балаға қалпағын тақ. | Put the child’s hat on for him.
+s Біз қалаға жақындап қалдық. | We’re getting close to the city.
+s Бекетке жақындағанда, ол ұйықтап кетті. | As we came near the station, she fell asleep.
+s Үйге жеткенде, қоңырау шал. | Call me when you get home. | w=Үйге жеткен, қоңырау шал.; Үйге жеткенда, қоңырау шал.
+s Біз таңертең жеттік. | We arrived in the morning.
+s Дауысы әдемі екен. | What a beautiful voice she has!
+s Дауысыңды естігенде, қуандым. | I was glad when I heard your voice.
+w есту | to hear | to hear
+== vokzalda | Вокзалда | travel | -
+c kk-a2.until-doing | Until, before: -ғанша, -генше, -қанша, -кенше: Пойыз келгенше, шай ішейік, let’s have tea until the train comes.
+w зал | hall | hall: күту залы, waiting room
+w кезек | queue, turn | queue; turn: менің кезегім, my turn
+w анықтама | information | information, enquiries
+w шамадан | suitcase | suitcase
+w ұзату | to see off | to see someone off; also to send a bride off from her parents’ home
+w үлгеру | to be in time | to manage to do something in time; with -ға: пойызға үлгердік
+w құшақтау | to hug | to hug
+w рейс | flight, run | a flight, or a run of a bus
+w көтеру | to lift | to lift, to carry
+w терминал | terminal | terminal
+s Пойыз келгенше, шай ішейік. | Let’s have tea until the train comes. | w=Пойыз келгенде дейін, шай ішейік.; Пойыз келгенша, шай ішейік.
+s Мен қайтқанша, осы жерде күт. | Wait here until I come back.
+s Күту залы екінші қабатта. | The waiting room is on the second floor.
+s Залда орын жоқ. | There are no seats in the hall.
+s Кезек ұзын екен. | What a long queue!
+s Енді менің кезегім. | Now it’s my turn.
+s Анықтама қайда? | Where’s the information desk?
+s Анықтамадан сұрап көрейік. | Let’s ask at the information desk.
+s Шамаданым тым ауыр. | My suitcase is too heavy.
+s Мына шамадан кімдікі? | Whose suitcase is this?
+s Достарым мені вокзалға дейін ұзатты. | My friends saw me off at the station.
+s Қонақты ұзатып, үйге қайттық. | We saw the guest off and went home.
+s Пойызға үлгердің бе? | Did you catch the train? | w=Пойызды үлгердің бе?; Пойызға үлгердім бе?
+s Асықпа, үлгереміз! | Don’t hurry, we’ll make it!
+s Апам мені құшақтады. | My apa hugged me.
+s Олар бір-бірін құшақтап жылады. | They hugged each other and cried.
+s Біздің рейс кідірді. | Our flight was delayed.
+s Келесі рейс ертең ғана. | The next flight is only tomorrow.
+s Шамаданды көтеруге көмектесейін. | Let me help you lift the suitcase.
+s Бұл қорапты жалғыз көтерме. | Don’t lift this box alone.
+s Тек бір күн ғана бар. | There’s only one day.
+s Терминал қай жақта? | Which way is the terminal?
+s Жаңа терминалда дүкен көп. | There are a lot of shops in the new terminal.
+w ғана | only | only; stands after its word: ертең ғана, only tomorrow
+== kolikpen | Көлікпен | travel | -
+w жүргізу | to drive | to drive; to lead, to run something
+w шақырым | kilometre | kilometre; the distance a call carries, from шақыру
+w жылдамдық | speed | speed
+w белгі | sign | sign, mark: жол белгісі, road sign
+w бұрылыс | turning | turning, bend
+w түзу | straight | straight
+w бензин | petrol | petrol
+w дөңгелек | wheel; round | wheel; round
+w тоқтату | to stop (something) | to stop something or someone
+w сақ | careful | careful, watchful: сақ бол!
+w төмен | down, low | down, low
+w жоғары | up, high | up, high
+s Көлік жүргізе аласың ба? | Can you drive?
+s Мен түнде көлік жүргізбеймін. | I don’t drive at night.
+s Аралға дейін екі жүз шақырым. | It’s two hundred kilometres to Aral.
+s Біз бүгін жүз шақырым жүрдік. | We did a hundred kilometres today.
+s Жылдамдығың тым жоғары! | You’re going too fast!
+s Мұнда жылдамдық — елу шақырым. | The speed here is fifty kilometres.
+s Мына белгінің мағынасы қандай? | What does this sign mean?
+s Жол белгісіне қара.{қарау} | Look at the road sign.
+s Екінші бұрылыстан солға бұрылыңыз. | Turn left at the second turning. (polite)
+s Алда үлкен бұрылыс бар. | There’s a big bend ahead.
+s Көпірге дейін түзу жүріңіз. | Go straight on as far as the bridge. (polite)
+s Жол ұзақ, бірақ түзу. | The road is long, but straight.
+s Бензин қалмады! | There’s no petrol left!
+s Бензин қайда сатылады? | Where do they sell petrol?
+s Дөңгелекті ауыстыру керек. | The wheel has to be changed.
+s Көліктің төрт дөңгелегі бар. | A car has four wheels.
+s Көлікті осы жерде тоқтатыңыз. | Stop the car here, please. (polite)
+s Жаңбыр бізді тоқтатпайды. | Rain won’t stop us.
+s Сақ бол, жолда қар көп! | Be careful, there’s a lot of snow on the road!
+s Сақ жүргізуші асықпайды. | A careful driver doesn’t hurry.
+s Өзенге қарай төмен түсеміз. | We’re going down towards the river.
+s Бағасы төмен екен. | The price is low.
+s Тауға жоғары көтерілдік. | We climbed up the mountain.
+== zhogalgan-zhuk | Жоғалған жүк | travel | -
+w жоғалу | to get lost | to get lost, to go missing; жоғалту is to lose something
+w табылу | to be found | to be found
+w сипаттау | to describe | to describe
+w ұқсас | similar | similar, alike; with -ға: маған ұқсас
+w ие | owner | owner: кітаптың иесі
+w жапсырма | label | label, sticker
+w тұтқа | handle | handle
+w хабарласу | to get in touch | to get in touch; with -мен: сізбен хабарласамыз
+w көлем | size, volume | size, volume
+w қызметкер | employee | employee, member of staff, from қызмет, service
+s Менің шамаданым жоғалып кетті. | My suitcase has got lost. | w=Менің шамаданым жоғалтып кетті.; Менің шамаданым жоғалып кеттім.
+s Құжаттар жоғалған жоқ. | The documents aren’t lost.
+s Кілтің табылды ма? | Have your keys been found?
+s Бәрі табылады, уайымдамаңыз. | Everything will be found, don’t worry. (polite)
+s Шамаданыңызды сипаттап беріңізші. | Describe your suitcase, please. (polite)
+s Ол адамды сипаттай аласыз ба? | Can you describe that person? (polite)
+s Көлемі орташа, түсі көк. | It’s of medium size and blue.
+s Көлемі қандай? | What size is it?
+s Бұл сөмке сенің сөмкеңе ұқсас. | This bag is like yours.
+s Екі шамадан ұқсас екен. | The two suitcases are alike.
+s Иесі кім? | Who’s the owner?
+s Сөмкенің иесі табылды. | The owner of the bag has been found.
+s Жапсырмада есімім жазылған. | My name is written on the label.
+s Жапсырмасы бар ма? | Does it have a label?
+s Тұтқасы сынған. | Its handle is broken.
+s Тұтқасынан ұстаңыз. | Hold it by the handle. (polite)
+s Біз сізбен ертең хабарласамыз. | We’ll get in touch with you tomorrow. | w=Біз сізді ертең хабарласамыз.; Біз сізбен ертең хабарласасыз.
+s Анаңмен хабарластың ба? | Have you been in touch with your mother?
+s Қызметкер маған көмектесті. | The member of staff helped me.
+s Бұл дүкенде он қызметкер бар. | This shop has ten employees.
+w орташа | average, medium | average, medium
+s Менің бойым орташа. | I’m of medium height.
+story kimnin-shamadany | Кімнің шамаданы?
+l Қызметкер | Сәлеметсіз бе! Не жоғалды? | Hello! What have you lost?
+l Анна | Шамаданым. Көлемі орташа, түсі көк. | My suitcase. It’s medium-sized and blue.
+l Қызметкер | Ішінде не болды? | What was in it?
+l Анна | Киім, кітаптар және апама арналған сыйлық — шәйнек. | Clothes, books and a present for my apa: a teapot.
+l Қызметкер | Мына шамадан ба? Ашып көрейік. | This suitcase? Let’s open it.
+l Анна | Жоқ… Мұнда тек құрт! Он кило құрт! | No… There’s only qurt in here! Ten kilos of qurt!
+l Қызметкер | Қызық. Бір ата да шамаданын іздеп жүр. | That’s funny. An old man is looking for his suitcase too.
+l Ата | Қызым! Менің құртым қайда? Мұнда кітап пен шәйнек! | My girl! Where’s my qurt? There are books and a teapot in here!
+l Анна | Ата, шамадандарымыз ұқсас екен! Шәйнек сынған жоқ па? | Grandfather, our suitcases look alike! Is the teapot broken?
+l Ата | Сынған жоқ. Мен одан шай ішіп отырмын. Ал, құрт же! | It’s not broken. I’m drinking tea from it. Here, have some qurt!
+g қызық | funny, interesting
+q What was in the suitcase they opened? | qurt; books; clothes
+q What present had Anna bought? | a teapot; a bowl; a book
+q Why were the suitcases mixed up? | They looked alike.; They had no handles.; Anna was late.
+q What is the old man doing? | drinking tea from the teapot; reading her books; eating her qurt
+task zhol-vokzal | You’re at a railway station in Kazakhstan. Ask when the next train to Aral leaves, ask for a ticket, ask which platform it leaves from, and thank the clerk.
+a ask about the next train | келесі пойыз; қашан; нешеде
+a ask for a ticket | билет; билетті
+a ask which platform | платформа; платформадан; платформаға; платформада
+a thank the clerk | рақмет; рахмет
+m Сәлеметсіз бе! Аралға келесі пойыз қашан? Маған бір билет беріңізші, төменгі орын. Қай платформадан кетеді? Рақмет!
+f Астанадан арқылы бардық. | Астана арқылы бардық. | Арқылы stands after the plain word, with no ending.
+f Шамаданым жоғалтты. | Шамаданым жоғалды. | Жоғалу is to get lost, жоғалту to lose something.

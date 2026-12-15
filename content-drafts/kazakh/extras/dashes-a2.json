@@ -2,6 +2,7 @@
  "about": "Sentences that Kazakh writes with a dash between two nouns (Астана — қала). A pack's word can't hold a space, so the pack writes the dash right after the word before it (Астана— қала.); these are the sentences as Kazakh writes them (progress.md, Format gaps).",
  "sentences": [
   "Бұл — менің туған жерім.",
+  "Бұл — балалық емес пе?",
   "Балалық — әдемі шақ.",
   "Атам — зейнеткер.",
   "Отбасы — ең маңызды.",
@@ -29,6 +30,10 @@
   "Бұл — ескі ырым.",
   "Бұл — ең жаңа үлгі.",
   "Бұл — үлкен мәселе емес.",
-  "Қазір киемін. Мынау — жақсы… Ал мынау… тар!"
+  "Қазір киемін. Мынау — жақсы… Ал мынау… тар!",
+  "Біздің вагон — бесінші.",
+  "Келесі бекет — Түркістан.",
+  "Мұнда жылдамдық — елу шақырым.",
+  "Киім, кітаптар және апама арналған сыйлық — шәйнек."
  ]
 }

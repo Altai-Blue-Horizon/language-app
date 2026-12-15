@@ -22,5 +22,11 @@
 "tasks": [
 "dukender-qaitaru"
 ]
+},
+"zhol": {
+"story": "kimnin-shamadany",
+"tasks": [
+"zhol-vokzal"
+]
 }
 }

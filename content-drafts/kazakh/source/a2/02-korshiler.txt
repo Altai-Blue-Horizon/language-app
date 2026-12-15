@@ -28,7 +28,7 @@ s Баспалдақпен жүру пайдалы. | Taking the stairs is good 
 s Мысық баспалдақта отыр. | The cat is sitting on the stairs.
 s Біз екінші кіреберісте тұрамыз. | We live at the second entrance.
 s Кіреберістің кілті кімде? | Who has the key to the entrance?
-s Екі үй қатар тұр. | The two houses stand side by side.
+s Екі үй қатар тұр. | The two houses stand side by side. | l=two/house/side by side/stand
 s Біз мектепте қатар отырдық. | We sat side by side at school.
 w екен | it turns out | added when you notice or have just learned something: Әдемі екен! How beautiful!
 s Ол да дәрігер екен. | It turns out he’s a doctor too.
@@ -39,9 +39,9 @@ w кешіру | to forgive | to forgive; кешіріңіз, excuse me, comes f
 w кешірім | pardon | pardon: кешірім сұраймын, I apologise
 w ренжу | to be hurt | to be hurt or upset with someone: ренжіме, don’t be upset
 w кінә | fault | fault: менің кінәм, it’s my fault
+w үшін | for | for, for the sake of; stands after its word: біз үшін, for us
 w шу | noise | noise
 w мазалау | to disturb | to disturb, to bother
-w қайтару | to give back | to give back, to return something
 w уайымдау | to worry | to worry
 p oqasy-zhoq | оқасы жоқ | it’s nothing | answer to thanks or to an apology: never mind, you’re welcome
 s Көмегіңізге көп алғыс айтамын. | Thank you very much for your help. (polite)
@@ -57,8 +57,6 @@ s Кінә бізде, кешіріңіз. | The fault is ours, I’m sorry.
 s Түнде шу көп болды. | There was a lot of noise at night.
 s Сізді мазаласам, кешіріңіз. | Forgive me if I’m disturbing you. (polite)
 s Атаңды мазалама, ол ұйықтап жатыр. | Don’t disturb your grandfather, he’s sleeping.
-s Кітабыңды ертең қайтарамын. | I’ll give your book back tomorrow. | w=Кітабыңды ертең қайтамын.; Кітапыңды ертең қайтарамын.
-s Көршілеріміз кілтті қайтарды. | Our neighbours returned the key.
 s Уайымдама, бәрі жақсы болады. | Don’t worry, everything will be fine.
 s Анам біз үшін уайымдайды. | My mother worries about us.
 s Рақмет! — Оқасы жоқ. | Thank you! — You’re welcome.
@@ -112,7 +110,7 @@ w сену | to believe | to believe, to trust; with -ға: саған сене�
 w ғой | you know, after all | shows the other person knows it too: Айттым ғой! I told you!
 s Көңіл күйің қалай? | How’s your mood?
 s Бүгін көңіл күйім жақсы. | I’m in a good mood today.
-s Домбырамен күй тартады. | He plays a kui on the dombyra.
+s Ол домбырамен күй тартады. | He plays a kui on the dombyra. | l=he/with dombyra/kui/plays
 s Маған ашуланба! | Don’t be angry with me! | w=Мені ашуланба!; Маған ашуланма!
 s Әкем кеше қатты ашуланды. | My father got very angry yesterday.
 s Бұл — біз үшін үлкен қуаныш. | It’s a great joy for us.
@@ -141,10 +139,12 @@ w асығу | to hurry | to hurry; асықпа, take your time
 w кешігу | to be late | to be late: кешіктім, I’m late
 w рұқсат | permission | permission: рұқсат па? may I?
 w бастау | to begin | to begin something; басталу is to begin by itself: Сабақ басталды
+w қорқу | to be afraid | to be afraid; what you fear takes -дан, -ден: иттен қорқамын
+w сөйлесу | to talk together | to talk with someone, from сөйлеу, to speak; with -мен: досыммен сөйлестім
 w сәл | a little | a little, a bit: сәл күте тұр, wait a moment
 w әңгіме | talk, story | talk, conversation; a story
 w қыдыру | to stroll, to visit | to go for a walk or a visit, for pleasure
-s Паркке барайық! | Let’s go to the park! | w=Паркке барамыз!; Паркте барайық!
+s Саябаққа барайық! | Let’s go to the park! | w=Саябаққа барайын біз!; Саябақта барайық!
 s Бүгін үйде қалайық.{қалу} | Let’s stay at home today.
 s Асықпайық, уақыт бар. | Let’s not hurry, there’s time.
 s Мен сізге көмектесейін. | Let me help you. (polite) | w=Мен сізді көмектесейін.; Мен сізге көмектесейік.
@@ -159,6 +159,10 @@ s Кіруге рұқсат па? | May I come in?
 s Анам рұқсат берді. | My mother gave her permission.
 s Сабақты бастайық! | Let’s begin the lesson!
 s Сен баста, мен көмектесемін. | You start, I’ll help.
+s Досыммен ұзақ сөйлестім. | I had a long talk with my friend.
+s Мен иттен қорқамын. | I’m afraid of dogs. | w=Мен итке қорқамын.; Мен иттен қорқамың.
+s Кейін сөйлесеміз бе? | Shall we talk later?
+s Қорықпа, ол жақсы ит. | Don’t be afraid, he’s a good dog.
 s Сәл күтіңіз. | Wait a moment, please. (polite)
 s Көршілер шай ішіп, ұзақ әңгіме айтты. | The neighbours drank tea and talked for a long time.
 s Қызықты әңгіме екен! | What an interesting story!

@@ -549,25 +549,25 @@
    ],
    "path": [
     {
-     "lesson": "kk-a2/omirim-1"
+     "lesson": "kk-a2/tugan-zherim"
     },
     {
-     "lesson": "kk-a2/omirim-2"
+     "lesson": "kk-a2/oqu-zhyldary"
     },
     {
-     "story": "kk-a2/omirim-story"
+     "lesson": "kk-a2/zhyldar"
     },
     {
-     "lesson": "kk-a2/omirim-3"
+     "lesson": "kk-a2/zhumys-zholy"
     },
     {
-     "lesson": "kk-a2/omirim-4"
+     "lesson": "kk-a2/zhana-mekenge"
     },
     {
-     "speaking": "kk-a2/omirim-task"
+     "story": "kk-a2/apanyn-omiri"
     },
     {
-     "lesson": "kk-a2/omirim-5"
+     "speaking": "kk-a2/omirim-aityp"
     },
     {
      "speed": true
@@ -587,25 +587,25 @@
    ],
    "path": [
     {
-     "lesson": "kk-a2/korshiler-1"
+     "lesson": "kk-a2/zhana-korshiler"
     },
     {
-     "lesson": "kk-a2/korshiler-2"
+     "lesson": "kk-a2/rahmet-keshirim"
     },
     {
-     "story": "kk-a2/korshiler-story"
+     "lesson": "kk-a2/quttyqtaimyz"
     },
     {
-     "lesson": "kk-a2/korshiler-3"
+     "speaking": "kk-a2/korshiler-tanysu"
     },
     {
-     "lesson": "kk-a2/korshiler-4"
+     "lesson": "kk-a2/koniil-kui"
     },
     {
-     "speaking": "kk-a2/korshiler-task"
+     "lesson": "kk-a2/shaiga-keliniz"
     },
     {
-     "lesson": "kk-a2/korshiler-5"
+     "story": "kk-a2/shu"
     },
     {
      "speed": true
@@ -625,25 +625,25 @@
    ],
    "path": [
     {
-     "lesson": "kk-a2/as-uide-1"
+     "lesson": "kk-a2/ne-kerek"
     },
     {
-     "lesson": "kk-a2/as-uide-2"
+     "lesson": "kk-a2/palau-pisiremiz"
     },
     {
-     "story": "kk-a2/as-uide-story"
+     "speaking": "kk-a2/asui-rezept"
     },
     {
-     "lesson": "kk-a2/as-uide-3"
+     "lesson": "kk-a2/asui-zattary"
     },
     {
-     "lesson": "kk-a2/as-uide-4"
+     "lesson": "kk-a2/qonaq-kutu"
     },
     {
-     "speaking": "kk-a2/as-uide-task"
+     "story": "kk-a2/tomnyn-palauy"
     },
     {
-     "lesson": "kk-a2/as-uide-5"
+     "lesson": "kk-a2/bata"
     },
     {
      "speed": true
@@ -663,25 +663,25 @@
    ],
    "path": [
     {
-     "lesson": "kk-a2/dukender-1"
+     "lesson": "kk-a2/kiim-olshem"
     },
     {
-     "lesson": "kk-a2/dukender-2"
+     "lesson": "kk-a2/tehnika"
     },
     {
-     "story": "kk-a2/dukender-story"
+     "lesson": "kk-a2/salystyru"
     },
     {
-     "lesson": "kk-a2/dukender-3"
+     "story": "kk-a2/eki-etik"
     },
     {
-     "lesson": "kk-a2/dukender-4"
+     "lesson": "kk-a2/qaitaru"
     },
     {
-     "speaking": "kk-a2/dukender-task"
+     "speaking": "kk-a2/dukender-qaitaru"
     },
     {
-     "lesson": "kk-a2/dukender-5"
+     "lesson": "kk-a2/onlain"
     },
     {
      "speed": true

@@ -5,8 +5,6 @@ w ұн | flour | flour
 w пияз | onion | onion
 w тым | too | too, more than is good: тым ащы, too hot
 w қосу | to add; to switch on | to add; to switch on: шамды қос, switch on the light
-w тым | too | too, more than is good: тым ащы, too hot
-w қосу | to add; to switch on | to add; to switch on: шамды қос, switch on the light
 w бұрыш | pepper | pepper, the spice and the vegetable
 w қамыр | dough | dough
 w қаймақ | cream | sour cream, thick cream
@@ -17,6 +15,8 @@ w әкелу | to bring | to bring, from алып келу
 s Бауырсақ пісіру үшін ұн керек. | To make bauyrsaq you need flour. | w=Бауырсақ пісіру үшін ұнды керек.; Бауырсақ пісіру үшін ун керек.
 s Нан сатып алу үшін дүкенге бардым. | I went to the shop to buy bread.
 s Қазақша үйрену үшін Алматыға келдім. | I came to Almaty to learn Kazakh. | w=Қазақша үйрену үшін Алматыда келдім.; Қазақша үйрену үшін Алматыға келдің.
+s Шайға сүт қос. | Add milk to the tea.
+s Шамды қосыңыз. | Switch on the light. (polite)
 s Үйде екі кило ұн бар. | There are two kilos of flour at home.
 s Палауға сәбіз бен пияз керек. | Pilaf needs carrots and onions.
 s Пияздан мен жиі жылаймын. | Onions often make me cry.
@@ -45,7 +45,7 @@ w илеу | to knead | to knead
 w кесу | to cut | to cut
 w сосын | then | then, after that; short for содан соң
 s Алдымен қол жуамыз. | First of all we wash our hands.
-s Алдымен етті тура. | First chop the meat. | w=Алдымен етты тура.; Алдымен еттің тура.
+s Алдымен етті тура.{турау} | First chop the meat. | w=Алдымен етты тура.; Алдымен еттің тура.
 s Пиязды турап, майға салыңыз. | Chop the onion and put it in the oil. (polite) | w=Пиязды туріп, майға салыңыз.; Пиязды турап, майда салыңыз.
 s Етті пиязбен қуырамыз. | We fry the meat with the onion.
 s Картоп қуырып берейін бе? | Shall I fry you some potatoes?
@@ -53,7 +53,7 @@ s Сүтті қайнату керек. | The milk has to be boiled.
 s Он минут қайнатыңыз. | Boil it for ten minutes. (polite)
 s Күрішті араластырма! | Don’t stir the rice!
 s Ұнды тұзбен араластырып, су қосамыз. | We mix the flour with salt and add water.
-s Қазанға су құйыңыз. | Pour water into the pot. (polite)
+s Қазанға су құйыңыз. | Pour water into the pot. (polite) | l=into the pot/water/pour
 s Кесеге шай құйып бер. | Pour the tea into the cup for me.
 s Апам қамыр илеп жатыр. | My apa is kneading dough.
 s Қамырды жақсы илеу керек. | The dough has to be kneaded well.
@@ -104,7 +104,7 @@ w жасау | to make | to make
 w бешбармақ | beshbarmaq | boiled meat on wide pasta, with onion; “five fingers”, as it was eaten by hand
 w құрт | dried curd | small hard salty balls of dried curd
 w тою | to be full | to have eaten enough: тойдым, I’m full
-w сыйлау | to respect; to give | to respect; to give as a present
+w сыйлау | to give (as a present); to respect | to give as a present; to respect
 w әдет | habit, custom | habit, custom: әдетте, usually
 s Қазақтар — қонақжай халық. | The Kazakhs are a hospitable people.
 s Бұл үй өте қонақжай екен! | What a hospitable home this is!
@@ -119,9 +119,9 @@ s Бешбармақ қамыр мен еттен жасалады. | Beshbarmaq
 s Қонаққа бешбармақ пісірдік. | We cooked beshbarmaq for the guests.
 s Рақмет, тойдым! | Thank you, I’m full!
 s Балалар тойды{тою} ма? | Have the children had enough to eat?
-s Үлкендерді сыйлау — жақсы әдет. | Respecting your elders is a good custom.
+s Үлкендерді сыйлау — жақсы әдет. | Respecting your elders is a good custom. | l=elders/to respect/good/custom
 s Апам маған шапан сыйлады. | My apa gave me a chapan.
-s Менің әдетім — ерте тұру. | Getting up early is a habit of mine.
+s Менің әдетім — ерте тұру. | Getting up early is a habit of mine. | l=my/my habit/early/to get up
 w рецепт | recipe | recipe
 s Жаңа рецепт бойынша пісірдім. | I cooked it by a new recipe.
 w бойынша | according to | according to, by; stands after the word: жоспар бойынша, according to plan
@@ -166,7 +166,7 @@ l Әсел | Жақсы! Мен көмектесейін бе? | Great! Shall I 
 l Том | Жоқ, өзім. Алдымен етті қуырамын, сосын пияз бен сәбіз қосамын. | No, I’ll do it myself. First I fry the meat, then I add onion and carrots.
 l Әсел | Қақпақты жабуды ұмытпа! | Don’t forget to put the lid on!
 l Том | Дайын! Дәмін көріңіздер! | It’s ready! Have a taste!
-l Апа | Мм… Қызықты дәм. Том, сен бұған не қостың? | Mm… An interesting taste. Tom, what did you put in it?
+l Апа | Қызықты дәм. Том, сен бұған не қостың? | Mm… An interesting taste. Tom, what did you put in it?
 l Том | Бір қасық тұз… ақ қорапта тұрған. | A spoon of salt… it was in the white box.
 l Апа | Балам, ақ қорапта қант бар! | My child, there’s sugar in the white box!
 l Әсел | Тәтті палау! Біз мұны ешқашан жеген емеспіз. | Sweet pilaf! We’ve never eaten that before.

@@ -266,6 +266,48 @@
      "copula",
      "present-future"
     ]
+   },
+   "kk-a2.with-without": {
+    "name": "With and without: -лы, -сыз",
+    "about": "-лы, -лі, -ды, -ді, -ты, -ті say having it: тұзды (salty), ақылды (clever, having sense). -сыз, -сіз says without: тұзсыз (without salt), жұмыссыз (out of work).",
+    "after": [
+     "possessive"
+    ]
+   },
+   "kk-a2.because": {
+    "name": "Because, so: өйткені, сондықтан",
+    "about": "Өйткені opens the reason, сондықтан the result: Келмедім, өйткені ауырдым (I didn’t come because I was ill). Ауырдым, сондықтан келмедім (I was ill, so I didn’t come).",
+    "after": [
+     "past"
+    ]
+   },
+   "kk-a2.since": {
+    "name": "Since: -ғалы",
+    "about": "-ғалы, -гелі, -қалы, -келі says since something began: Алматыға келгелі (since I came to Almaty).",
+    "after": [
+     "kk-a2.has-done"
+    ]
+   },
+   "kk-a2.should": {
+    "name": "Had better: -ған жөн",
+    "about": "The verb in -ған, -ген with жөн gives advice: Демалған жөн (it would be best to rest). With дұрыс it means the same.",
+    "after": [
+     "kk-a2.has-done"
+    ]
+   },
+   "kk-a2.may": {
+    "name": "May I, you may: -са бола ма",
+    "about": "-са, -се with болады says it is allowed: Кірсем бола ма? (May I come in?) Отырсаңыз болады (You may sit down).",
+    "after": [
+     "kk-a2.if"
+    ]
+   },
+   "kk-a2.probably": {
+    "name": "Probably: -ар, шығар",
+    "about": "-ар, -ер, -р says will probably, and шығар after the word says I suppose: Ертең барармын (I’ll probably go tomorrow). Ол үйде шығар (He’s at home, I suppose).",
+    "after": [
+     "present-future"
+    ]
    }
   }
  }

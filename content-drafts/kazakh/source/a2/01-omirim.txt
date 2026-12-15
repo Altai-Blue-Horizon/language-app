@@ -16,6 +16,7 @@ s Бұл — менің туған{туған} жерім. | This is the place w
 s Туған{туған} жер әрқашан жақын. | The place where you were born is always close.
 s Мен ауылда өскенмін.{өсу} | I grew up in a village. | w=Мен ауылда өскенсің.; Мен ауылда өсгенмін.
 s Балалық шағымда көп ойнадым. | In my childhood I played a lot. | w=Балалық шағымда көп ойнадым мен бе.; Балалық шақымда көп ойнадым.
+s Бұл — балалық емес пе? | Isn’t this childish?
 s Балалық — әдемі шақ. | Childhood is a beautiful time.
 s Біз бес жыл бұрын көштік. | We moved five years ago. | w=Біз бес жыл бұрын көштім.; Біз бес жыл бұрын көшеміз.
 s Отбасым Шымкентке көшкен. | My family moved to Shymkent. | w=Отбасым Шымкентке көшкенмін.; Отбасым Шымкентке көшген.
@@ -32,7 +33,8 @@ s Бұл жерде көп адам тұрады. | A lot of people live in this
 c kk-a2.and-then | First did this, then that: the first verb takes -ып, -іп, after a vowel -п, and no person. Мектепті бітіріп, қалаға көштім, I finished school and moved to the city.
 w осы | this | this one here, this very: осы қала, this city
 w университет | university | university
-w түсу | to enter; to get off | to go down; to get off a bus; to get into a school: университетке түсу
+w түсу | to get off, to go down; to enter | to go down; to get off a bus; to get into a school: университетке түсу
+w пен | and | and, between two things: мен after most words, бен after -з, -ж, пен after hard sounds: нан мен шай, сәбіз бен пияз, ет пен сүт
 w диплом | diploma | diploma
 w сыныптас | classmate | classmate, from сынып, class, and -тас, one who shares it
 w алғаш | for the first time | for the first time, first
@@ -53,7 +55,8 @@ s Бір-бірін екі жыл күтті. | They waited for each other for t
 s Мен Қазақстанға алғаш келдім. | I’ve come to Kazakhstan for the first time. | w=Мен Қазақстанға алғаш келдің.; Мен Қазақстанда алғаш келдім.
 s Біз алғаш жатақханада кездестік. | We first met in the student hostel.
 s Жатақхана университетке жақын. | The hostel is close to the university.
-s Маған тарих ұнайды. | I like history.
+s Маған тарих пен тілдер ұнайды. | I like history and languages.
+s Әсел мен Асан осы университетте. | Asel and Asan are at this university.
 s Дәптерді ашып, мағынасын жаздым. | I opened the notebook and wrote the meaning.
 p bir-birin | бір-бірін | one another | each other, literally one its-one: Олар бір-бірін жақсы біледі.
 == zhyldar | Жылдар | time | -
@@ -96,7 +99,6 @@ w аудару | to translate | to translate; to turn over: қазақшаға �
 w ауысу | to change | to change, to switch: жұмыс ауыстыру is to change jobs, ауысу to move over to something
 w еңбек | labour, work | work, effort: еңбек ету, to work hard
 w табыс | success; income | success; also income
-w қызмет | service, position | service; a post: қызметі қандай? what is his post?
 w компания | company | company, firm
 s Әкем он жыл зауытта жұмыс істеген. | My father worked at a factory for ten years. | w=Әкем он жыл зауытта жұмыс істегенмін.; Әкем он жыл зауытте жұмыс істеген.
 s Зауыт қаланың шетінде. | The factory is on the edge of the city.
@@ -108,8 +110,6 @@ s Ол басқа жұмысқа ауысты. | He moved to another job. | w=О
 s Мен екінші курсқа ауыстым. | I moved up to the second year.
 s Еңбек — табыстың анасы. | Work is the mother of success.
 s Табыс оңай келмейді. | Success doesn’t come easily.
-s Оның{ол} қызметі қандай? | What’s his position?
-s Мен бұл қызметте жаңамын. | I’m new in this position.
 s Бұл компанияда жүз адам жұмыс істейді. | A hundred people work at this company.
 s Компанияның кеңсесі орталықта. | The company’s office is in the centre.
 s Еңбек ету маңызды. | Working hard is important.
@@ -131,8 +131,6 @@ w орналасу | to be located; to settle in | to be located; to settle in: 
 w шағын | small | small, of size: шағын пәтер, a small flat
 w ауыстыру | to change | to change or exchange something: пәтер ауыстыру, to change flats
 w қою | to put | to put, to place
-w маңай | surroundings | the area around: үйдің маңайы, the area around the house
-w кейінірек | a little later | a little later, from кейін
 w қиындық | difficulty | difficulty, from қиын, difficult
 s Біз жаңа мекенге көштік. | We moved to a new home. | w=Біз жаңа мекенге көштім.; Біз жаңа мекенде көштік.
 s Қорапта не бар? | What’s in the box?
@@ -146,25 +144,17 @@ s Мен жаңа бөлмеде орналастым. | I settled into the new 
 s Бізде шағын, бірақ жарық пәтер бар. | We have a small but bright flat.
 s Жаңа мекенің ұнай ма? | Do you like your new home?
 s Қызды мектепке кім шығарады? | Who takes the girl out to school?
-s Досыммен ұзақ сөйлестім. | I had a long talk with my friend.
 s Пәтер арзан әрі ыңғайлы. | The flat is cheap and comfortable.
 s Шағын бөлмеде тек бір төсек бар. | In the small room there’s only one bed.
 s Ол пәтерін жиі ауыстырады. | He often changes flats. | w=Ол пәтерін жиі ауыстырамын.; Ол пәтерін жиі ауыстыреді.
 s Осы ақшаны ауыстыра аламын ба? | Can I change this money?
-s Маңайда дүкен бар ма? | Is there a shop around here?
-s Үйдің маңайы тыныш. | The area around the house is quiet.
-s Кейінірек келемін. | I’ll come a little later. | w=Кейінірек келемің.; Кейінірек келемен.
-s Кейінірек сөйлесеміз бе? | Shall we talk a little later?
 s Алғашқы жылы қиындық көп болды. | In the first year there were many difficulties.
-s Қиындықтан қорықпаймын! | I’m not afraid of difficulties!
+s Қиындықтан кейін табыс келеді. | After difficulty comes success.
 s Қаладағы өмір тез. | Life in the city is fast. | w=Қаладағы өмірмін тез.; Қаладегі өмір тез.
 s Бөлмедегі шкаф ескі. | The wardrobe in the room is old. | w=Бөлмедағы шкаф ескі.; Бөлмедегі шкафты ескі.
 w шығару | to take out | to take out, to take up; to publish
 w жарық | light, bright | light; bright
-w қорқу | to be afraid | to be afraid; what you fear takes -дан, -ден: иттен қорқамын
-w сөйлесу | to talk together | to talk with someone, from сөйлеу, to speak; with -мен: досыммен сөйлестім
 s Бөлме жарық әрі кең. | The room is bright and spacious.
-s Мен иттен қорқамын. | I’m afraid of dogs. | w=Мен итке қорқамын.; Мен иттен қорқамың.
 w әрі | and also | and at the same time: арзан әрі дәмді, cheap and tasty
 story apanyn-omiri | Апаның өмірі
 l Анна | Апа, сіз қайда туғансыз?{туу} | Apa, where were you born?

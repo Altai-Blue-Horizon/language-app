@@ -10,8 +10,8 @@ w жүн | wool | wool
 w сапа | quality | quality: сапасы жақсы, good quality; сапалы, of good quality
 w жеңілдік | discount | discount, from жеңіл, light
 w таңдау | to choose | to choose
-s Бұл етік анадан арзан. | These boots are cheaper than those. | w=Бұл етік анада арзан.; Бұл етік анаден арзан.
-s Қысқа етік керек. | I need boots for the winter.
+s Бұл етік анадан{анау} арзан. | These boots are cheaper than those. | l=this/boots/than that/cheap | w=Бұл етік анада арзан.; Бұл етік анаден арзан.
+s Қысқа{қыс} етік керек. | I need boots for the winter.
 s Маған үлкенірек өлшем керек. | I need a bigger size. | w=Маған үлкенрақ өлшем керек.; Мені үлкенірек өлшем керек.
 s Ең арзан қолғап қанша тұрады? | How much are the cheapest gloves?
 s Далада суық, қолғабыңды ки! | It’s cold out, put on your gloves!
@@ -38,11 +38,9 @@ w ноутбук | laptop | laptop
 w қуат | power | power, energy; the charge of a phone
 w зарядтау | to charge | to charge a phone
 w құлаққап | headphones | headphones, from құлақ, ear, and қап, cover
-w жад | memory | memory: телефонның жады
 w салмақ | weight | weight
 w кепілдік | guarantee | guarantee, warranty
 w өшіру | to switch off | to switch off; to rub out
-w жұқа | thin | thin, of cloth, paper or bread
 w жұқа | thin | thin, of cloth, paper or bread
 w үлгі | model | model, example, pattern
 s Бұл ноутбук кітаптай жұқа. | This laptop is as thin as a book. | w=Бұл ноутбук кітапдай жұқа.; Бұл ноутбук кітаптей жұқа.
@@ -55,8 +53,6 @@ s Телефонды зарядтау керек. | I need to charge my phone.
 s Мұнда зарядтауға бола ма? | Can I charge it here?
 s Құлаққаппен музыка тыңдаймын. | I listen to music with headphones.
 s Құлаққабым қайда қалды? | Where did I leave my headphones?
-s Жады қанша? | How much memory does it have?
-s Фотолар жадта сақталады. | The photos are kept in the memory.
 s Салмағы бір килодан аз. | It weighs less than a kilo.
 s Салмақ маған маңызды емес. | The weight doesn’t matter to me.
 s Кепілдік екі жылға беріледі. | There’s a two-year guarantee.
@@ -77,7 +73,7 @@ w пікір | opinion | opinion
 w айырмашылық | difference | difference
 w бірдей | the same | the same, equal
 w қайсы | which one | which one; mostly қайсысы, which of them
-w екеуі | both | the two of them, both
+w екеу | the two | two of them together; екеуі, both of them
 w әлде | or | or, in a question: Шай ма, әлде су ма?
 p meninshe | меніңше | in my opinion | in my opinion; сеніңше in yours, сіздіңше, politely
 s Меніңше, қарасы жақсырақ. | In my opinion the black one is better. | w=Меніңше, қарасы жақсыдан.; Меніңше, қарасы жақсырек.
@@ -90,8 +86,10 @@ s Мен мұндай үлкен базар көрген емеспін. | I’v
 s Мұндай киім жазға ыңғайлы. | Clothes like this are comfortable for summer.
 s Екеуінің айырмашылығы неде? | What’s the difference between the two?
 s Айырмашылық үлкен емес. | The difference isn’t big.
+s Қайсысы арзан? | Which one is cheap?
+s Екеуі де үйде. | They’re both at home.
 s Екеуін де аламын. | I’ll take them both.
-s Екеуі бірдей тұрады. | Both cost the same.
+s Екеуі бірдей тұрады. | Both cost the same. | l=both of them/the same/cost
 s Өлшемі бірдей, түсі басқа. | The size is the same, the colour is different.
 s Қайсысы сізге ұнайды? | Which one do you like? (polite)
 s Қызылы ма, әлде көгі ме? | The red one or the blue one?
@@ -100,6 +98,7 @@ s Сенімен келісемін, мынау ыңғайлырақ. | I agree 
 w дәл | exactly | exactly, precisely
 s Дәл осы үлгі маған ұнайды. | It’s exactly this model that I like.
 == qaitaru | Ауыстырып беріңізші | money | -
+w қайтару | to give back | to give back, to return something
 w ақау | defect | defect, fault in a thing
 w сыну | to break | to break, of a hard thing: сынып қалды, it broke
 w түбіртек | receipt | receipt; in shops also чек
@@ -112,11 +111,13 @@ w кінәлі | at fault | at fault, from кінә
 w сайын | every | stands after the word: күн сайын, every day; жыл сайын, every year
 s Кеше алған телефонда ақау бар. | The phone I bought yesterday has a defect.
 s Ақауы жоқ па, қараңызшы. | Please check that it has no defects. (polite)
-s Тәрелке жолда сынып қалды. | The plate broke on the way.
+s Тәрелке жолда сынып{сыну} қалды. | The plate broke on the way.
 s Телефонның экраны сынды. | The phone’s screen broke.
 s Абайла, шыны сынады! | Careful, the glass will break!
 s Түбіртегіңіз сақталды ма? | Have you kept your receipt? (polite)
 s Түбіртексіз ақша қайтармаймыз. | We don’t give money back without a receipt.
+s Кітабыңды ертең қайтарамын. | I’ll give your book back tomorrow. | w=Кітабыңды ертең қайтамын.; Кітапыңды ертең қайтарамын.
+s Көршілеріміз кілтті қайтарды. | Our neighbours returned the key.
 s Менің шағымым бар. | I have a complaint.
 s Шағымды қайда жазамын? | Where do I write a complaint?
 s Етігімді жөндеп бере аласыз ба? | Can you repair my boots? (polite)

@@ -20,29 +20,32 @@ A1 = dict(  # unit: (place, can-do)
     "densaulyq": ("oskemen", "Say what hurts, ask for help and understand simple advice"),
     "sapar": ("olgii", "Say what you did on a trip, fill in a form, and write a short postcard")})
 PLANNED = json.load(open(f"{HERE}/planned.json", encoding="utf8"))
-pack = json.load(open(f"{ROOT}/packs/kk-a1.json", encoding="utf8"))
+J = lambda f: json.load(open(f, encoding="utf8")) if os.path.exists(f) else None
+packs = {l: J(f"{ROOT}/packs/kk-{l}.json") for l in ("a1", "a2", "b1")}; packs = {l: p for l, p in packs.items() if p}
 units, prev, known = [], None, set()
-story = {s["id"]: s for s in pack["stories"]}; task = {t["id"]: t for t in pack["tasks"]}
-of = json.load(open(f"{HERE}/stops-a1.json", encoding="utf8"))  # unit → its story and task (written by build.py)
 uses = lambda lines: {x for l in lines for x in [w[1] for w in l["words"] if len(w) > 1] + ["c:" + c for c in l.get("chunks", [])]}
-for u in pack["units"]:
-    path, st = [], story[of[u["id"]]["story"]]
-    # the story and the unit's speaking tasks (nearly always one)
-    stops = [("story", st["id"], uses(st["lines"]) - set(st["glossed"]))] + [("speaking", t, uses([task[t]["model"]])) for t in of[u["id"]]["tasks"]]; left = list(stops)
-    ls = [l for l in pack["lessons"] if l["unit"] == u["id"]]
+def written(level, uid):
+    """A written unit's path: its lessons, with the story and the speaking tasks (nearly always one) where their words are known."""
+    pack = packs[level]; of = J(f"{HERE}/stops-{level}.json")[uid]  # unit → its story and tasks (written by build.py)
+    story = {s["id"]: s for s in pack["stories"]}; task = {t["id"]: t for t in pack["tasks"]}; path, st = [], story[of["story"]]
+    known.update("c:" + c for c in pack["chunks"] if c not in {p for l in pack["lessons"] for p in l["phrases"]})  # phrases of earlier levels
+    stops = [("story", st["id"], uses(st["lines"]) - set(st["glossed"]))] + [("speaking", t, uses([task[t]["model"]])) for t in of["tasks"]]; left = list(stops)
+    ls = [l for l in pack["lessons"] if l["unit"] == uid]
     for n, l in enumerate(ls, 1):
-        path.append({"lesson": f"kk-a1/{l['id']}"}); known |= {w["lemma"] for w in l["words"]} | {"c:" + p for p in l["phrases"]}
+        path.append({"lesson": f"kk-{level}/{l['id']}"}); known.update({w["lemma"] for w in l["words"]} | {"c:" + p for p in l["phrases"]})
         if n >= 2:
             ready = [x for x in left if x[2] <= known]
             # one of them between lessons where its words allow (the strands mixed), the others later; all at the end otherwise
-            for x in ready if n == len(ls) else ready[:1]: path.append({x[0]: f"kk-a1/{x[1]}"}); left.remove(x)
-    assert not left, (u["id"], [(x[1], x[2] - known) for x in left])
-    units.append(dict(id=u["id"], title=u["title"], canDo=A1[u["id"]][1], place=A1[u["id"]][0], needs=[prev] if prev else [], path=path + [{"speed": True}, {"test": True}])); prev = u["id"]
+            for x in ready if n == len(ls) else ready[:1]: path.append({x[0]: f"kk-{level}/{x[1]}"}); left.remove(x)
+    assert not left, (uid, [(x[1], x[2] - known) for x in left])
+    return path + [{"speed": True}, {"test": True}]
+for u in packs["a1"]["units"]:
+    units.append(dict(id=u["id"], title=u["title"], canDo=A1[u["id"]][1], place=A1[u["id"]][0], needs=[prev] if prev else [], path=written("a1", u["id"]))); prev = u["id"]
 for p in PLANNED:
-    L = f"kk-{p['level']}"; i = p["id"]
+    L = f"kk-{p['level']}"; i = p["id"]; done = p["level"] in packs and any(u["id"] == i for u in packs[p["level"]]["units"])
     units.append(dict(id=i, title=p["title"], canDo=p["canDo"], place=p["place"], needs=p.get("needs") or [prev],
         **({"optional": True} if p.get("optional") else {}),
-        path=[{"lesson": f"{L}/{i}-1"}, {"lesson": f"{L}/{i}-2"}, {"story": f"{L}/{i}-story"}, {"lesson": f"{L}/{i}-3"}, {"lesson": f"{L}/{i}-4"}, {"speaking": f"{L}/{i}-task"}, {"lesson": f"{L}/{i}-5"}, {"speed": True}, {"test": True}]))
+        path=written(p["level"], i) if done else [{"lesson": f"{L}/{i}-1"}, {"lesson": f"{L}/{i}-2"}, {"story": f"{L}/{i}-story"}, {"lesson": f"{L}/{i}-3"}, {"lesson": f"{L}/{i}-4"}, {"speaking": f"{L}/{i}-task"}, {"lesson": f"{L}/{i}-5"}, {"speed": True}, {"test": True}]))
     if not p.get("optional"): prev = i
 json.dump({"format": "abh-course", "version": 2, "language": "kk", "map": "kazakh", "units": units, "removed": []}, open(f"{ROOT}/courses/kk.json", "w", encoding="utf8"), ensure_ascii=False, indent=1)
 print(len(units), "units")

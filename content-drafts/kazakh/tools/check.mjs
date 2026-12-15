@@ -34,7 +34,8 @@ for (const level of ["a1", "a2", "b1"]) {
 }
 const written = new Set(Object.keys(packs));
 const packOf = (unit) => unit.path.map((s) => s.lesson ?? s.story ?? s.speaking).find(Boolean).split("/")[0];
-const done = { ...plan, units: plan.units.filter((u) => written.has(packOf(u))) };
+const firstLesson = (unit) => unit.path.find((s) => s.lesson).lesson.split("/")[1];
+const done = { ...plan, units: plan.units.filter((u) => written.has(packOf(u)) && packs[packOf(u)].lessons.some((l) => l.id === firstLesson(u))) };
 if (done.units.length) say(`courses/kk.json: checkCourse on the ${done.units.length} written units`, checkCourse(done, { places: places ?? {}, packs }).errors);
 // The planned units with stand-in content: one made-up word per new item, so only the plan itself can fail.
 const stand = {};

@@ -49,6 +49,18 @@
    "wrong": "Мынау ең жақсырақ.",
    "right": "Мынау ең жақсы.",
    "reason": "Ең stands with the plain word, without -рақ."
+  },
+  {
+   "unit": "zhol",
+   "wrong": "Астанадан арқылы бардық.",
+   "right": "Астана арқылы бардық.",
+   "reason": "Арқылы stands after the plain word, with no ending."
+  },
+  {
+   "unit": "zhol",
+   "wrong": "Шамаданым жоғалтты.",
+   "right": "Шамаданым жоғалды.",
+   "reason": "Жоғалу is to get lost, жоғалту to lose something."
   }
  ]
 }
