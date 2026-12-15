@@ -2,6 +2,15 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 14 Dec 2026 – A new form counts as met once a question has shown it
+
+Found by the simulated learner (scripts/simulate-learner.mjs): from day 45 the lesson "Siamo colleghi" never ended. A lesson's new form of
+a known word (siamo, siete after sono: lesson.js formOnly things) is brought until ctx.formMet says it's met, but no ctx ever had formMet
+(Lexicommons asked for it and never wrote it). In Lexicommons a session brought all of a lesson's new things, so the form only came back
+each session; since our session-size rule (13 Dec) a session may bring one, and the never-met form took that one slot every time. Now
+plan.js formMet: met once a row of its word, from a question (not an introduction card), names a sentence holding one of its forms.
+Tested by scripts/test-lesson-forms.mjs (a so-so learner given one new thing a session finishes the lesson), proven to fail on the old code.
+
 ## 14 Dec 2026 – The spacing model stays as it is (no cramming limit, no 12-hour rule)
 
 Measured: FSRS (Lexicommons' scheduler, short-term mode) adds no strength for right answers on the same learner day; 1 to 40 right answers in

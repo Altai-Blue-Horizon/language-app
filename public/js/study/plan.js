@@ -30,7 +30,7 @@
 // most), so today asks only today's share. The session is its usual size and still takes what you're most likely to
 // have lost first; the share is what Today and Study count as due, and what decides whether new sentences fit in.
 
-import { CHUNKS, ITEMS, PATTERNS, TOPICS, WORDS, WORD_PACKS, conceptsOf, contentLanguage, describe, onContentChange, sentenceUnits, writtenName } from "./content.js";
+import { CHUNKS, ITEMS, PATTERNS, TOPICS, WORDS, WORD_PACKS, conceptsOf, contentLanguage, describe, itemById, onContentChange, sentenceUnits, writtenName } from "./content.js";
 import { PAST_FIRST, fillChoices, firstSentenceOf, isHeavy, isNotFirst, lemmasOf, matchEnglish, meaningChoices, oneEnglishEach, pairsWithItself, sentenceForWord, sentenceWords, shortMeaning, targetOf, thingEnglish, warmSentences, warmWords, wordsInOrder, wordsWarm } from "./new-words.js";
 import { lessonForms, pathBuild, pathLessons, pathThing, pathWarm, taughtForm, warmPath } from "./path.js";
 import { spelledAlike } from "../lang/index.js";
@@ -710,7 +710,7 @@ function withPlanState({ st, infos, due, now, byId, focus }) {
   // Nothing studied in this language: no sentence has been had, so none is resting (resting reads a sentence's own history).
   let noHistory = null;
   const unstudied = () => (noHistory ??= studiedUnits(contentLanguage()).length === 0);
-  return { st, infos, due, now, byId, focus, meeting, known, knownRanked, unstudied, newIn, newInAtMost, pastFirst, placed, canHear: (item) => hears(item), patternName: (id) => PATTERNS[id]?.name };
+  return { st, infos, due, now, byId, focus, meeting, known, knownRanked, unstudied, newIn, newInAtMost, pastFirst, placed, canHear: (item) => hears(item), patternName: (id) => PATTERNS[id]?.name, formMet: (thing) => formMet(thing, now) };
 }
 
 // Patterns and phrases in the order the deck first teaches them (until patterns name what they build on, the deck's
@@ -1678,6 +1678,16 @@ export function lessonsSkippedBy(id, now = Date.now()) {
 
 // The forms you've met: what the lessons you've done teach, and the lesson you're on. What can stand as a choice.
 const formsDoneOf = new WeakMap();
+// A new form of a known word (a lesson's formOnly thing: siamo after sono) is met once a question has shown it: a row of its word, before
+// `now`, from a sentence holding one of its forms. A lesson's session brings it until then, and only then (lesson.js todo; 14 Dec 2026:
+// the check was asked for but never written, so a form stayed new for ever and, with one new thing a session, held its lesson up).
+const bareWord = (text) => String(text ?? "").replace(/^[^\p{L}\p{M}\p{N}]+|[^\p{L}\p{M}\p{N}]+$/gu, "").toLocaleLowerCase();
+export function formMet(thing, now = Date.now()) {
+  const forms = new Set((thing.forms ?? []).map(bareWord));
+  if (!thing.lemma || !forms.size) return false;
+  return unitEvidence(`w:${thing.lemma}`, contentLanguage()).some((row) => row.at <= now && row.item && row.activity !== "intro" && (itemById.get(row.item)?.words ?? []).some(([text]) => forms.has(bareWord(text))));
+}
+
 function formsSeen(ctx, lesson = null) {
   if (!formsDoneOf.has(ctx)) {
     const finished = doneMarks();

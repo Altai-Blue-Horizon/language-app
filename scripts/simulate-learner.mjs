@@ -84,7 +84,7 @@ function rowsOf(step, at, result) {
   const a = activityOf(step);
   const { test, skill } = TESTS[a] ?? { test: "pick", skill: "read" };
   const mark = (right) => (right ? "right" : "wrong");
-  const row = (concept, outcome) => ({ concept, at, outcome, test, skill, activity: a });
+  const row = (concept, outcome) => ({ concept, at, outcome, test, skill, activity: a, ...(step.item ? { item: step.item.id } : {}) });
   const overall = mark(result.right);
   if (step.kind === "match") return Object.entries(result.outcomes).map(([u, r]) => row(u, mark(r)));
   if (!step.item) return step.unit ? [row(step.unit, overall)] : [];
@@ -172,18 +172,7 @@ if (process.env.TRACE) {
   const { pathLessons } = await import("../public/js/study/path.js");
   for (const lesson of pathLessons().filter((l) => lessonsSeen.has(l.id))) {
     const fresh = lesson.things.filter((t) => !t.formOnly && unitState(t.unit, { now: at }).isNew).map((t) => t.unit);
-    if (fresh.length) {
-      console.error(`still new in ${lesson.id}: ${fresh.join(", ")}`);
-      const { itemById } = await import("../public/js/study/content.js");
-      const { nextThings } = await import("../public/js/study/lesson.js");
-      console.error("  order: " + nextThings(lesson, itemById).slice(0, 8).map((t) => `${t.unit}${t.formOnly ? "(form)" : ""}${unitState(t.unit, { now: at }).isNew ? "*" : ""}`).join(" "));
-      for (const id of (lesson.items ?? []).slice(0, 4)) {
-        const item = itemById.get(id) ?? itemById.get(`${lesson.id.split("/")[0]}/${id}`);
-        if (!item) { console.error(`  item ${id}: not found`); continue; }
-        const units = [...wordsOf(item).map((w) => `w:${w}`), ...(item.chunks ?? []).map((c) => `c:${c}`)];
-        console.error(`  ${item.words.map(([t]) => t).join(" ")}: new ${units.filter((u) => unitState(u, { now: at }).isNew).join(", ")}`);
-      }
-    }
+    if (fresh.length) console.error(`still new in ${lesson.id}: ${fresh.join(", ")}`);
   }
 }
 report.asked = asked;
