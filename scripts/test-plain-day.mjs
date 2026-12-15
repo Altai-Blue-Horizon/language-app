@@ -72,6 +72,8 @@ function doLesson(at) {
     if (step.kind === "intro") return record([{ concept: step.unit, at: when, outcome: "met", test: "self", skill: "read", activity: "intro" }]);
     if (step.kind === "see" || step.kind === "word") return record([{ concept: step.unit, at: when, outcome: "right", test: "pick", skill: "read", activity: step.kind }]);
     if (step.kind === "match") return record(step.words.map((word) => ({ concept: `w:${word}`, at: when, outcome: "right", test: "pick", skill: "read", activity: "match" })));
+    // A word asked by itself, typed or said (a lesson by the learning rules): its own memory.
+    if (["type-word", "say-word", "repeat-word"].includes(step.kind)) return record([{ concept: step.unit, at: when, outcome: "right", test: "recall", skill: step.kind === "repeat-word" ? "sound" : step.kind === "type-word" ? "write" : "say", activity: step.kind }]);
     const { item } = step;
     return record([...sentenceUnits(item).map((concept) => ({ concept, at: when, outcome: "right", test: "pick", skill: "read", activity: step.kind, item: item.id })), ...lemmasOf(item).map((word) => ({ concept: `w:${word}`, at: when, outcome: "right", test: "pick", skill: "read", activity: step.kind, item: item.id }))]);
   });

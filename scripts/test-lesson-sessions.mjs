@@ -5,16 +5,16 @@
 // met, then the next lesson is. The same with the size set to big (40 questions).
 //   node scripts/test-lesson-sessions.mjs   (exit 0 = pass)
 import { readFileSync } from "node:fs";
-import { clearProgress, conceptState, record } from "../public/js/study/progress.js";
+import { clearProgress, conceptState, recentEvidence, record } from "../public/js/study/progress.js";
 import { lessonSession, planSession, studyOverview } from "../public/js/study/plan.js";
 import { setStudySetting } from "../public/js/study/settings.js";
-import { QUESTIONS_PER_NEW, newItemsFor } from "../public/js/study/session-size.js";
+import { ENOUGH, QUESTIONS_PER_NEW, newItemsFor } from "../public/js/study/session-size.js";
 import { lemmasOf } from "../public/js/study/new-words.js";
 import { sentenceUnits } from "../public/js/study/content.js";
 import { savePack } from "../public/js/study/packs.js";
 import { setLearning } from "../public/js/study/learning.js";
 import { pathLessons } from "../public/js/study/path.js";
-import { isQuestion, nextThings } from "../public/js/study/lesson.js";
+import { isQuestion, nextThings, translateStep } from "../public/js/study/lesson.js";
 import { clearFinished, finishedLesson } from "../public/js/study/done.js";
 import { extraTiles } from "../public/js/study/word-tiles.js";
 
@@ -111,9 +111,17 @@ check("…then the next lesson is the path's second", studyOverview(standard.at)
 const big = await through("big");
 const b = big.sessions;
 check("big: 40 questions, a newcomer's 8 new things first, then the rest of the lesson (at most 13)", b.every((one) => one.count === 40) && b[0]?.newItems === 8 && b.every((one) => one.newItems <= 13), JSON.stringify(b.map((one) => [one.count, one.newItems, one.met])));
-check("each session asks exactly its size's questions, in standard and big; each new thing it brings has its introduction card on top", [...s, ...b].every((one) => one.questions === one.count && one.intros === one.met), JSON.stringify([...s, ...b].map((one) => [one.count, one.questions, one.intros, one.met])));
+// Since lessons follow the learning rules (15 Dec 2026), a session asks at most its size: once its new things, what's due and its unit's
+// newest memories not asked today are in, it ends (each memory once a day). Whether it should be filled up to its size is Rafael's to decide.
+check("each session asks at most its size's questions, in standard and big; each new thing it brings has its introduction card on top", [...s, ...b].every((one) => one.questions <= one.count && one.questions > 0 && one.intros === one.met), JSON.stringify([...s, ...b].map((one) => [one.count, one.questions, one.intros, one.met])));
 check(`…lesson 1 in ${sessionsFor(40)} in big, each meeting what it brings`, JSON.stringify(b.map((one) => one.met)) === sessionsFor(40) && b.every((one) => one.metRight && !one.tooEarly.length), JSON.stringify(b));
 setStudySetting("session.size", "standard");
+// A sentence's English built from tiles (lesson.js translateStep, as a lesson asks it): every sentence of the pack.
+const allItems = pack.items.map((item) => ({ ...item, id: `it-a1/${item.id}` }));
+for (const item of allItems) {
+  const step = translateStep(item, allItems, []);
+  banks.push([step.answer.length, step.tiles.length - step.answer.length - (step.also ? step.also.length - step.answer.length : 0)]);
+}
 check("a translate bank holds 3 to 6 words beyond its answer, as extraTiles says", banks.length > 0 && banks.every(([n, more]) => more === extraTiles(n)), JSON.stringify(banks.slice(0, 12)));
 check("no fill question sits on a word of a phrase (its choices would be any known words)", phraseFills === 0, String(phraseFills));
 
@@ -121,13 +129,16 @@ check("no fill question sits on a word of a phrase (its choices would be any kno
 await clearProgress();
 clearFinished();
 let when = new Date(2026, 11, 20, 9).getTime();
-const firstPlan = planSession("lesson", undefined, when);
-firstPlan.steps.forEach((step, i) => record(rowsOf(step, when + i * 30_000).map((row) => (row.outcome === "right" ? { ...row, outcome: "wrong" } : row))));
-when += firstPlan.steps.length * 30_000 + 3_600_000;
+// Sessions answered all wrong until there are enough answers to tell (session-size.js ENOUGH; before that a learner is a newcomer).
+for (let n = 0; n < 4 && recentEvidence(ENOUGH * 4).filter((row) => row.outcome !== "met").length < ENOUGH; n++) {
+  const wrongPlan = planSession("lesson", undefined, when);
+  wrongPlan.steps.forEach((step, i) => record(rowsOf(step, when + i * 30_000).map((row) => (row.outcome === "right" ? { ...row, outcome: "wrong" } : row))));
+  when += wrongPlan.steps.length * 30_000 + 3_600_000;
+}
 const after = lessonSession(when);
 const secondPlan = planSession("lesson", undefined, when);
 const metBefore = new Set(own.filter((thing) => !conceptState(thing.unit).isNew).map((thing) => thing.unit));
-check("a session answered all wrong: the next brings nothing new, and asks about what the first brought", after.newItems === 0 && secondPlan.steps.length >= 15 && secondPlan.steps.every((step) => !step.isNew), JSON.stringify({ newItems: after.newItems, steps: secondPlan.steps.length, met: metBefore.size }));
+check("a session answered all wrong: the next brings nothing new, and asks about what the first brought", after.newItems === 0 && secondPlan.steps.length > 0 && secondPlan.steps.every((step) => !step.isNew && step.meaning !== "new"), JSON.stringify({ newItems: after.newItems, steps: secondPlan.steps.length, met: metBefore.size }));
 
 console.log(failed ? `${failed} failed` : "all passed");
 process.exit(failed ? 1 : 0);

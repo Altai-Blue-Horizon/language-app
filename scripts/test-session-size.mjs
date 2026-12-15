@@ -1,5 +1,6 @@
 // Session size and a Learn session's new items (public/js/study/session-size.js; strategy "Session size", "Lessons and sessions"): the three
-// sizes; a newcomer starts in the middle; never more than one new item for every three questions; more when answers are right, fewer as they
+// sizes; a newcomer starts in the middle; never more than one new item for every four questions (Rafael, 14 Dec 2026: a new thing's four
+// meetings); more when answers are right, fewer as they
 // go wrong, none on a bad day; what's due slows a learner who answers well but never stops them; and over simulated weeks, a strong learner
 // moves faster than a struggling one, and a learner back after time away catches up before speeding up again.
 //   node scripts/test-session-size.mjs   (exit 0 = pass)   PLANT=most|newcomer|bad|due runs it on a planted mistake (each must fail).
@@ -40,12 +41,12 @@ const at = (q, share, due = 0) => newItemsFor(q, { right: Math.round(share * 60)
 check("three sizes: standard 15, medium 25, big 40 questions; standard is the default", JSON.stringify(Object.values(SIZES).map((s) => s.questions)) === "[15,25,40]" && DEFAULT_SIZE === "standard" && questionsOf("huge") === 15);
 check("about 4, 6 and 9 minutes", JSON.stringify([15, 25, 40].map(minutesFor)) === "[4,6,9]", JSON.stringify([15, 25, 40].map(minutesFor)));
 check("a newcomer starts in the middle: 3, 5 and 8 new items", JSON.stringify([15, 25, 40].map((q) => newItemsFor(q, { answers: 3, right: 3 }))) === "[3,5,8]", JSON.stringify([15, 25, 40].map((q) => newItemsFor(q, { answers: 3, right: 3 }))));
-check("never more than one for every three questions: at most 5, 8 and 13, even all right", JSON.stringify([15, 25, 40].map((q) => at(q, 1))) === "[5,8,13]", JSON.stringify([15, 25, 40].map((q) => at(q, 1))));
+check("never more than one for every four questions: at most 3, 6 and 10, even all right", JSON.stringify([15, 25, 40].map((q) => at(q, 1))) === "[3,6,10]", JSON.stringify([15, 25, 40].map((q) => at(q, 1))));
 const byShare = [1, 0.85, 0.75, 0.65, 0.5].map((share) => at(40, share));
-check("more when answers are right, fewer as they go wrong (40 questions: 100%, 85%, 75%, 65%, 50% right)", JSON.stringify(byShare) === "[13,10,7,3,0]", JSON.stringify(byShare));
+check("more when answers are right, fewer as they go wrong (40 questions: 100%, 85%, 75%, 65%, 50% right)", JSON.stringify(byShare) === "[10,8,5,3,0]", JSON.stringify(byShare));
 check("a bad day brings nothing new: the session is review", at(15, 0.4) === 0 && at(40, 0.55) === 0 && at(40, 0.55, 200) === 0);
 const byDue = [0, 7, 15, 22, 30, 300].map((due) => at(15, 1, due));
-check("what's due slows a learner who answers well (15 questions, 0 to 300 due), never stops them", JSON.stringify(byDue) === "[5,5,3,2,1,1]", JSON.stringify(byDue));
+check("what's due slows a learner who answers well (15 questions, 0 to 300 due), never stops them", JSON.stringify(byDue) === "[3,3,2,1,1,1]", JSON.stringify(byDue));
 
 // Simulated weeks, the rule alone: a learner of a given skill, one session a day; what's due grows with what's been learned and shrinks with
 // practice (each review answered keeps an item away for a while), and the share right is the learner's own.

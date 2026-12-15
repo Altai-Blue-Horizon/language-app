@@ -35,8 +35,8 @@ import { PAST_FIRST, fillChoices, firstSentenceOf, isHeavy, isNotFirst, lemmasOf
 import { lessonForms, pathBuild, pathLessons, pathThing, pathWarm, taughtForm, warmPath } from "./path.js";
 import { spelledAlike } from "../lang/index.js";
 import { pictureOfWord } from "./pictures.js";
-import { introStep, isQuestion, lessonSteps, nextThings, poolOf, seeStep, shownThing, speakWordStep, translateStep, typeWordStep, wordStep } from "./lesson.js";
-import { NEW_MEETINGS, byUrgency, earlierUnitsShare, exerciseLadder, interleave, readsWord, wholeSentenceFits } from "./ladder.js";
+import { introStep, isQuestion, nextThings, poolOf, seeStep, shownThing, speakWordStep, translateStep, typeWordStep, wordStep } from "./lesson.js";
+import { NEW_MEETINGS, byUrgency, earlierUnitsShare, exerciseLadder, interleave, introducedFirst, readsWord, wholeSentenceFits } from "./ladder.js";
 import { ideaLine, ideaName } from "./idea-parts.js";
 import { conceptLabel, focusNow } from "./concept-focus.js";
 import { lastLessonFinished, lessonsFinished, practicedToday, practicesDone, practicesSinceLesson } from "./done.js";
@@ -1950,8 +1950,9 @@ function rulesPlan(ctx, settings, { lesson = null, lessons = null, count = quest
     return null;
   }
 
-  // 1. A lesson's new things, each with its meetings (ladder.js NEW_MEETINGS).
+  // 1. A lesson's new things, each with its meetings (ladder.js NEW_MEETINGS); metIn: the memories each one's meetings ask.
   const news = [];
+  const metIn = new Map();
   if (lesson && newItems > 0) {
     const todo = nextThings(lesson, ctx.byId).filter((thing) => (thing.formOnly ? !ctx.formMet(thing) : ctx.st(thing.unit).isNew)).slice(0, newItems);
     for (const thing of todo) {
@@ -1968,9 +1969,13 @@ function rulesPlan(ctx, settings, { lesson = null, lessons = null, count = quest
       const entry = entryOf(thing.unit, thing);
       meeting.add(thing.unit);
       const meetings = [];
+      metIn.set(thing.unit, new Set());
       for (const { exercise, after } of NEW_MEETINGS) {
         const step = exercise[0] === "intro" ? introStep(entry) : exercise[0] === "type-gap" ? (build(thing.unit, "write", exercise, { isNew: true }) ?? build(thing.unit, "write", ["type-word"])) : build(thing.unit, exercise[0] === "see" ? "read" : "write", exercise, { isNew: true });
-        if (step) meetings.push({ step: { ...step, meaning: "new", about: thing.unit }, after });
+        if (step) {
+          meetings.push({ step: { ...step, meaning: "new", about: thing.unit }, after });
+          if (isQuestion(step)) metIn.get(thing.unit).add(step.skill ?? "read");
+        }
       }
       if (meetings.length > 1) news.push(meetings);
       else meeting.delete(thing.unit);
@@ -2003,7 +2008,8 @@ function rulesPlan(ctx, settings, { lesson = null, lessons = null, count = quest
   }
   const reviews = [];
   const asked = new Set();
-  const room = () => count - newQuestions - reviews.length;
+  const after = [];
+  const room = () => count - newQuestions - reviews.length - after.length;
   let earlier = 0;
   const take = (wanted, why) => {
     if (room() <= 0 || asked.has(wanted.unit)) return;
@@ -2016,8 +2022,20 @@ function rulesPlan(ctx, settings, { lesson = null, lessons = null, count = quest
   };
   for (const wanted of byUrgency(due)) take(wanted, "due");
 
-  // 3. Room left. A lesson: its unit's newest things, a memory not yet started first (writing or saying it begins here), then the weakest.
-  // Practice: memories a right answer would lift a tier today (progress.js climbsIfRight); nothing else, as an early review adds little.
+  // 3. Room left. A lesson: its unit's newest things, a memory not yet started first (writing or saying it begins here), then the weakest;
+  // the newest of all are the things met in this session, and a memory their meetings didn't ask (hearing, saying) starts here too, after
+  // its meetings. Practice: memories a right answer would lift a tier today (progress.js climbsIfRight); nothing else, as an early review
+  // adds little.
+  if (lesson) {
+    for (const [unit, used] of metIn) {
+      for (const memory of train) {
+        if (room() <= 0) break;
+        if (used.has(memory) || strength(unit, memory)) continue;
+        const step = question(unit, memory);
+        if (step) after.push({ ...step, why: "room" });
+      }
+    }
+  }
   if (room() > 0) {
     const candidates = [];
     for (const unit of lesson ? [...inUnit] : new Set(studiedUnits(contentLanguage()))) {
@@ -2036,7 +2054,8 @@ function rulesPlan(ctx, settings, { lesson = null, lessons = null, count = quest
   }
 
   // 4. In order: the reviews spread, each new thing's meetings among them; a lesson's idea after the first sentence that shows it.
-  const steps = interleave(reviews, news.map((meetings) => meetings));
+  const usesOf = (step) => (step.item ? [...unitsOf(step.item), ...sentenceUnits(step.item)] : [step.unit ?? step.about].filter(Boolean));
+  const steps = introducedFirst([...interleave(reviews, news.map((meetings) => meetings)), ...after], usesOf);
   if (pattern && ctx.st(`p:${pattern}`).isNew) {
     const at = steps.findIndex((step) => step.item?.concepts?.includes(pattern));
     if (at >= 0) steps.splice(at + 1, 0, { kind: "meet", item: steps[at].item, concept: { pattern, line: ideaLine(contentLanguage(), pattern, (word) => ctx.known(word)) ?? lesson.concept.line, name: ideaName(contentLanguage(), pattern, (word) => ctx.known(word)) ?? PATTERNS[pattern]?.name ?? lesson.title }, meaning: "new" });
@@ -2048,18 +2067,22 @@ function rulesPlan(ctx, settings, { lesson = null, lessons = null, count = quest
  * A lesson's or Practice's session by the learning rules (rulesPlan), in planSession's shape. mode: "lesson" (arg: a lesson's id, else the
  * next) or "practice".
  */
+// A lesson's session by the learning rules: the learner's size (session-size.js), its new things with their meetings, due memories from earlier
+// units up to a third, then its unit's newest things. A unit's full lesson brings nothing new.
+function lessonByRules(ctx, settings, arg) {
+  const lessons = pathLessons();
+  const lesson = arg ? lessons.find((one) => one.id === arg) : nextLesson(ctx, lessons);
+  if (!lesson) return { title: "Lessons", steps: [], empty: `You've done every ${learningName()} lesson here.`, pose: "lounge", next: { label: "See what's next", href: MORE_LESSONS } };
+  const sized = sessionOfLesson(ctx, settings);
+  const { steps } = rulesPlan(ctx, settings, { lesson, lessons, count: sized.count, newItems: lesson.full ? 0 : sized.newItems });
+  let pool = null;
+  return { title: lesson.title, steps, lessonPool: () => (pool ??= poolOf(lesson, lessons, ctx)), lesson: { id: lesson.id, title: lesson.title, n: lesson.n ?? null, full: Boolean(lesson.full), worked: Boolean(lesson.worked), units: lesson.things.map((thing) => thing.unit), own: lesson.things.filter((thing) => !thing.formOnly).map((thing) => thing.unit), idea: lesson.teaches?.idea ?? null }, retries: true };
+}
+
 export function planByRules(mode, arg, now = Date.now()) {
   const settings = getStudySettings();
   const ctx = context(now, mode === "practice" ? focusNow() : null);
-  if (mode === "lesson") {
-    const lessons = pathLessons();
-    const lesson = arg ? lessons.find((one) => one.id === arg) : nextLesson(ctx, lessons);
-    if (!lesson) return { title: "Lessons", steps: [], empty: `You've done every ${learningName()} lesson here.`, pose: "lounge", next: { label: "See what's next", href: MORE_LESSONS } };
-    const sized = sessionOfLesson(ctx, settings);
-    const { steps } = rulesPlan(ctx, settings, { lesson, lessons, count: sized.count, newItems: lesson.full ? 0 : sized.newItems });
-    let pool = null;
-    return { title: lesson.title, steps, lessonPool: () => (pool ??= poolOf(lesson, lessons, ctx)), lesson: { id: lesson.id, title: lesson.title, n: lesson.n ?? null, full: Boolean(lesson.full), worked: Boolean(lesson.worked), units: lesson.things.map((thing) => thing.unit), own: lesson.things.filter((thing) => !thing.formOnly).map((thing) => thing.unit), idea: lesson.teaches?.idea ?? null }, retries: true };
-  }
+  if (mode === "lesson") return lessonByRules(ctx, settings, arg);
   const { steps } = rulesPlan(ctx, settings, {});
   if (!steps.length) return { title: "Practice", steps: [], empty: "There's nothing to practice yet. Your first lesson gives you something to work with.", pose: "lounge" };
   return { title: "Practice", steps, practice: true, retries: true };
@@ -2107,18 +2130,8 @@ function plannedSession(mode, arg, now) {
     if (!steps.length) return { title: "Practice", steps: [], empty: "There's nothing to practice yet. Your first lesson gives you something to work with.", pose: "lounge" };
     return { title: "Practice", steps, practice: true, retries: true };
   }
-  if (mode === "lesson") {
-    const lessons = pathLessons();
-    const lesson = arg ? lessons.find((one) => one.id === arg) : nextLesson(ctx, lessons);
-    if (!lesson) return { title: "Lessons", steps: [], empty: `You've done every ${learningName()} lesson here.`, pose: "lounge", next: { label: "See what's next", href: MORE_LESSONS } };
-    const allowed = allWays.filter((way) => settings.quick.include[way]);
-    // A lesson's session is the learner's size, and brings as many new things as the learner is ready for (study/session-size.js); a unit's
-    // full lesson and a lesson of one idea keep their own length.
-    const sized = lesson.full || lesson.kind === "idea" ? {} : sessionOfLesson(ctx, settings);
-    const steps = lessonSteps(lesson, lessons, ctx, { allowed, ...sized, fill: (item, options) => fillChoices(item, { known: ctx.known, seen: formsSeen(ctx, lesson), ...options }) });
-    let pool = null;
-    return { title: lesson.title, steps, lessonPool: () => (pool ??= poolOf(lesson, lessons, ctx)), lesson: { id: lesson.id, title: lesson.title, n: lesson.n ?? null, full: Boolean(lesson.full), worked: Boolean(lesson.worked), units: lesson.things.map((thing) => thing.unit), own: lesson.things.filter((thing) => !thing.formOnly).map((thing) => thing.unit), idea: lesson.teaches?.idea ?? null }, retries: true };
-  }
+  // A lesson by the learning rules (Rafael, 14 Dec 2026; Lexicommons' lesson loop, lesson.js lessonSteps, no longer plans one).
+  if (mode === "lesson") return lessonByRules(ctx, settings, arg);
   if (mode === "frequent") {
     // The most common words you haven't studied yet.
     const title = "The next common words";

@@ -1260,7 +1260,7 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
       const extra = extraTiles(answer.length);
       const strayTexts = s.stray ? (plan.retries && !inEnglish ? strayYouKnow(item, extra) : strayFor(item, inEnglish, extra)) : [];
       const strays = inEnglish ? strayTexts : strayTexts.map(shownStray);
-      const moved = inEnglish ? item.literal.filter(([, m]) => m).map(([text]) => text) : item.moved;
+      const moved = inEnglish ? item.literal.flatMap(([, m], i) => (m ? [answer[i]] : [])) : item.moved;
       game = ui.arrange(shuffled([...answer, ...strays], item.id), answer, { onCheck: answered, ...tileSounds(!inEnglish), moved, lang: inEnglish ? learningFrom() : contentLanguage(), checkButton: false });
       // Your order growing a row as tiles go in: the step fits again (only ever tighter).
       game.lxOnChange = () => fit();
@@ -1389,7 +1389,8 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
       } else if (mode === "meaning") {
         label = PROMPTS.listenMeaning;
         const options = shuffled([item.means, ...wrongHeard], `${item.id}:meaning`);
-        game = ui.choiceList(options, options.indexOf(item.means), { onAnswer: answered, lang: "en" });
+        // Shown as every answer choice is: no edge marks, no capital that only opens a sentence (word-tiles.js choiceText).
+        game = ui.choiceList(options.map((option) => shownChoice(option, "means")), options.indexOf(item.means), { onAnswer: answered, lang: "en" });
         answerOf = ({ picked }) => options[picked];
         // Its words heard and understood when it's right, as Translate counts them for reading (14 Dec 2026: hearing counts what tests it).
         record = (correct) => ({ activity: "listen-meaning", options: options.length, patterns: correct ? "right" : "wrong", words: correct ? Object.fromEntries(lemmasOf(item).map((word) => [word, "right"])) : {} });

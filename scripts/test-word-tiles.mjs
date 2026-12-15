@@ -40,6 +40,8 @@ check("across the course, only names keep a capital on the first tile", !notName
 
 const piacere = byText("Piacere mio, sono Marco.");
 check("word-for-word English: the first word small (pleasure), I and names kept", tc.literalFirstLower(piacere, phrase, pack.items)[0] === "pleasure" && tc.literalFirstLower(byText("Marco è di Milano."), phrase, pack.items)[0] === "Marco", JSON.stringify(tc.literalFirstLower(piacere, phrase, pack.items)));
+const edged = pack.items.flatMap((item) => tc.literalFirstLower(item, phrase, pack.items)).filter((tile) => /^[.,;:!]|[.,;:!]$/u.test(tile));
+check("word-for-word English tiles carry no edge comma or full stop, on the whole course", !edged.length && pack.items.some((item) => (item.literal ?? []).some(([text]) => /[.,;:!]$/u.test(text))), edged.slice(0, 6).join(" | "));
 check("a built sentence is shown with its capital", tc.withCapital("piacere mio, sono Marco.") === "Piacere mio, sono Marco." && tc.withCapital("¿qué tal?") === "¿Qué tal?");
 
 check("extra words: 3 for short answers, half again plus one, at most 6", tc.extraTiles(1) === 3 && tc.extraTiles(4) === 3 && tc.extraTiles(6) === 4 && tc.extraTiles(9) === 6 && tc.extraTiles(20) === 6);

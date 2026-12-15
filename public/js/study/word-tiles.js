@@ -46,7 +46,8 @@ export function firstLower(item, phraseText, items) {
 }
 
 export function literalFirstLower(item, phraseText, items) {
-  const texts = (item.literal ?? []).map(([text]) => String(text));
+  // A tile never carries an edge comma or full stop (Rafael, 14 Dec 2026), the English ones as the others.
+  const texts = (item.literal ?? []).map(([text]) => String(text).replace(edgeMarks, "") || String(text));
   if (!texts.length) return texts;
   const name = bare(texts[0]) === bare(item.words?.[0]?.[0]) && !firstIsWord(item, phraseText, items);
   if (!name && !/^I(?:'m|'d|'ll|'ve)?$/.test(texts[0])) texts[0] = lower(texts[0]);

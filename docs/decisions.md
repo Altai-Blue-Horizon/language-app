@@ -2,6 +2,17 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 15 Dec 2026 – Learning rules, step 3: lessons follow the learning rules
+
+planSession("lesson") is plan.js lessonByRules (rulesPlan); Lexicommons' lesson loop (lesson.js lessonSteps) no longer plans a lesson. Its
+code stays where it is until Rafael approves parking it (4 Dec 2026 rule). One new thing for every four questions (session-size.js:
+3, 6 or 10 at most). Room left in a lesson starts the memories a new thing's meetings didn't ask (hearing, saying), after its meetings, as
+the strategy's "the lesson's newest items" and "a memory not yet started first" say. A session ends when the rules have nothing more to
+ask: each memory once a day, so a lesson's first session (3 new things) asks about 12–15 questions, and a learner's fourth session the same
+day fewer. This conflicts with "exactly the size" (13 Dec) and is Rafael's to decide (docs/status.md, Open); tests check "at most its size"
+until then. Found on the way: What did you hear?'s English choices and the word-for-word English tiles kept an edge comma ("hi,");
+both now go through the same cleaning as every other choice and tile.
+
 ## 15 Dec 2026 – Learning rules, step 2: the new planner, built beside the old
 
 public/js/study/ladder.js holds the strategy's session rules as plain functions (exercise ladder by a memory's tier, help first, whole

@@ -117,3 +117,27 @@ export function interleave(reviews, news) {
   }
   return out;
 }
+
+/**
+ * Nothing is asked before it's been introduced (strategy, Items first): a step that uses a thing whose introduction card comes later in the
+ * session waits until right after that card. steps: in order; usesOf(step): the units it shows (a word's own step, or a sentence's words).
+ */
+export function introducedFirst(steps, usesOf) {
+  const coming = new Set(steps.filter((step) => step.kind === "intro").map((step) => step.unit));
+  const out = [];
+  let waiting = [];
+  const waits = (step) => usesOf(step).some((unit) => coming.has(unit));
+  for (const step of steps) {
+    if (step.kind !== "intro") {
+      if (waits(step)) waiting.push(step);
+      else out.push(step);
+      continue;
+    }
+    out.push(step);
+    coming.delete(step.unit);
+    const ready = waiting.filter((one) => !waits(one));
+    waiting = waiting.filter(waits);
+    out.push(...ready);
+  }
+  return [...out, ...waiting];
+}

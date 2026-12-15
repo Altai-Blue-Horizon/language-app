@@ -8,7 +8,7 @@
 //     answers, right   the learner's recent graded answers (the last RECENT) and how many of them were right (any grade but "again")
 //     due              how many earlier items are due now
 //   The rule:
-//     at most one new item for every QUESTIONS_PER_NEW questions (5, 8 or 13), so each gets its three meetings
+//     at most one new item for every QUESTIONS_PER_NEW questions (3, 6 or 10), so each gets its four meetings (Rafael, 14 Dec 2026)
 //     a newcomer (fewer than ENOUGH answers) starts in the middle: one for every NEWCOMER_EVERY questions (3, 5 or 8)
 //     by the share right: STEPS gives the share of the most (all at 90% right, three quarters at 80%, half at 70%, a quarter at 60%,
 //       none below: a bad day is review)
@@ -26,7 +26,7 @@ export const SECONDS_A_QUESTION = 14;
 /** About how many minutes so many questions take (at least 1). */
 export const minutesFor = (questions) => Math.max(1, Math.round((questions * SECONDS_A_QUESTION) / 60));
 export const DEFAULT_SIZE = "standard";
-export const QUESTIONS_PER_NEW = 3;
+export const QUESTIONS_PER_NEW = 4;
 export const NEWCOMER_EVERY = 5;
 /** The recent answers the share right is read from, and how many make a learner more than a newcomer. */
 export const RECENT = 60;
