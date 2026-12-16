@@ -1100,7 +1100,7 @@ function about(page, ctx) {
       : []),
   ];
   const first = ui.group(null, rows());
-  page.replaceChildren(ui.pageTitle("About", "Free and open source."), first, ui.group(null, [sourceRow(), basedOnRow()]), ui.group(null, [installAboutRow()]));
+  page.replaceChildren(ui.pageTitle("About", "Free and open source."), first, ui.group(null, [sourceRow(), basedOnRow(), picturesRow()]), ui.group(null, [installAboutRow()]));
   // Ready while the page is open: the row comes in its place.
   const dispose = onNewVersionReady(() => first.isConnected && first.replaceWith(ui.group(null, rows())));
   return { title: "About", dispose };
@@ -1123,6 +1123,15 @@ function sourceRow() {
 const BASED_ON_URL = "https://github.com/Imaginative-Prompting/lexicommons";
 function basedOnRow() {
   const item = ui.listRow({ title: t("settings.about.basedOn"), sub: t("settings.about.basedOnSub"), href: BASED_ON_URL });
+  const link = item.querySelector("a");
+  if (link) Object.assign(link, { target: "_blank", rel: "noopener" });
+  return item;
+}
+
+/** The credit ARASAAC asks for wherever its pictures are used (study/pictograms.js; NOTICE). */
+const ARASAAC_URL = "https://arasaac.org";
+function picturesRow() {
+  const item = ui.listRow({ title: t("settings.about.pictures"), sub: t("settings.about.picturesSub"), href: ARASAAC_URL });
   const link = item.querySelector("a");
   if (link) Object.assign(link, { target: "_blank", rel: "noopener" });
   return item;

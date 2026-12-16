@@ -34,7 +34,7 @@ import { CHUNKS, ITEMS, PATTERNS, TOPICS, WORDS, WORD_PACKS, conceptsOf, content
 import { PAST_FIRST, fillChoices, firstSentenceOf, isHeavy, isNotFirst, lemmasOf, matchEnglish, meaningChoices, oneEnglishEach, pairsWithItself, sentenceForWord, sentenceWords, shortMeaning, targetOf, thingEnglish, warmSentences, warmWords, wordsInOrder, wordsWarm } from "./new-words.js";
 import { lessonForms, pathBuild, pathLessons, pathThing, pathWarm, taughtForm, warmPath } from "./path.js";
 import { spelledAlike } from "../lang/index.js";
-import { pictureOfWord } from "./pictures.js";
+import { picturesOf } from "./pictures.js";
 import { introStep, isQuestion, lessonSteps, nextThings, poolOf, seeStep, shownThing, speakWordStep, translateStep, typeWordStep, wordStep } from "./lesson.js";
 import { NEW_MEETINGS, byUrgency, earlierUnitsShare, exerciseLadder, interleave, readsWord, wholeSentenceFits } from "./ladder.js";
 import { ideaLine, ideaName } from "./idea-parts.js";
@@ -1438,7 +1438,7 @@ function* poolSteps(ctx) {
     const key = unit.slice(2);
     if (unit.startsWith("w:") && (!WORDS[key] || isHeavy(key))) continue;
     if (unit.startsWith("c:") && !CHUNKS[key]) continue;
-    const thing = pathThing(unit) ?? (unit.startsWith("w:") ? { unit, lemma: key, text: key, means: shortMeaning(key), forms: [key], ...(pictureOfWord(key) ? { picture: pictureOfWord(key) } : {}) } : { unit, phrase: key, text: CHUNKS[key].text, means: CHUNKS[key].en, forms: [] });
+    const thing = pathThing(unit) ?? (unit.startsWith("w:") ? { unit, lemma: key, text: key, means: shortMeaning(key), forms: [key], ...picturesOf(unit) } : { unit, phrase: key, text: CHUNKS[key].text, means: CHUNKS[key].en, forms: [] });
     pool.push({ key, thing, own: false, ...shownThing(thing) });
   }
   // (Worked out whole meanwhile: that one. The path laid out again meanwhile: this one's things are old, kept for nobody.)

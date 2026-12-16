@@ -23,7 +23,7 @@ import { glossOfForm, lemmaOfForm, meaningOfWord, sentencesWith } from "./new-wo
 import { pictureFits, sentenceSenses } from "./learn-senses.js";
 import { writtenOf } from "./written.js";
 import { pathThing } from "./path.js";
-import { loadPictures, pictureNode, pictureOfWord } from "./pictures.js";
+import { loadPictures, pictureNode, picturesOf } from "./pictures.js";
 import { frequencyCredit, rankOf } from "./frequency.js";
 import { conceptView, ruleText } from "./after-answer.js";
 import { articled } from "./lesson.js";
@@ -320,7 +320,8 @@ function wordBody(lemma, { shown, item, nav, practice, lessonIdea }) {
   // (HAVE, BE or "no" as the lesson's English: the sentence's own English against the lesson's own sentences', learn-senses.js usesIn.)
   const lessonLines = () => thing.lessonPicture.map((id) => ITEMS.find((one) => one.id === id)).filter((one) => one && sentenceRead(one).lemmas.includes(lemma)).map((one) => ({ means: one.means ?? "", literal: (one.literal ?? []).map(([text]) => text).join(" ") }));
   const fits = !thing?.lessonPicture || at < 0 || thing.lessonPicture.includes(item.id) || pictureFits(own.glosses, own.literal, at, thing.means, { means: item.means ?? "", lesson: lessonLines() });
-  const picture = thing?.picture ? (fits ? thing.picture : null) : pictureOfWord(lemma);
+  const { picture: plain, cardPicture = plain } = thing ?? picturesOf(`w:${lemma}`);
+  const picture = fits ? cardPicture ?? null : null;
   const items = sentencesWith(lemma);
   const forms = formsOf(lemma, items, shown).filter((one) => one.form !== lower(lemma) || one.line);
   // Forms with a line of their own as rows; the rest named together after them, as the packs write them.

@@ -9,6 +9,7 @@ import { isOurLanguage } from "../lang/index.js";
 import { LESSONS, contentLanguage } from "./content.js";
 import { keepClips } from "./keep-clips.js";
 import { setPictures } from "./lesson.js";
+import { PICTOGRAM_ID, PICTOGRAM_LANGUAGES, pictogramListUrl, pictogramUrl, pictogramsOf, readPictograms } from "./pictograms.js";
 
 /** Where the drawings are kept on this device. */
 export const PICTURES = "lx-pictures-v1";
@@ -74,11 +75,32 @@ async function fetchDrawing(entry) {
   return checkArt(text).length ? null : text;
 }
 
-const drawings = new Map(); // id -> Promise<SVGElement | null>, the parsed drawing
+/** A pictogram, from the device or the network, as an image of what's kept (an address of its own would need the network). */
+async function fetchPictogram(url) {
+  const cache = await openCache();
+  let kept = await cache?.match(url);
+  if (!kept) {
+    kept = await fetch(url);
+    if (!kept.ok) return null;
+    await cache?.put(url, kept.clone()).catch(() => {});
+  }
+  const img = document.createElement("img");
+  img.alt = "";
+  img.className = "lx-pictogram";
+  img.src = URL.createObjectURL(new Blob([await kept.arrayBuffer()], { type: "image/png" }));
+  await img.decode();
+  return img;
+}
+
+const drawings = new Map(); // id -> Promise<SVGElement | HTMLImageElement | null>, the parsed drawing
 function drawingOf(id) {
   if (!drawings.has(id)) {
     const loading = (async () => {
       try {
+        if (PICTOGRAM_ID.test(id)) {
+          const url = pictogramUrl(pictograms, id);
+          return url ? await fetchPictogram(url) : null;
+        }
         const entry = entryOf(await pictureList(), id);
         const text = entry && (await fetchDrawing(entry));
         if (!text) return null;
@@ -146,12 +168,22 @@ export async function pictureAlt(id) {
 // Kept on the device like the manifest, so it's there offline; never in the shell.
 /** lang/index.js LANGUAGE_CODE, repeated so this file needn't load every language (test-art holds them the same). */
 export const WORDS_LANGUAGE = /^[a-z]{2,3}(?:-[A-Z][a-z]{3})?$/;
+const pictogramLists = new Map(); // language -> Promise<its list | null>
+let pictograms = null; // ARASAAC's, for the language being learned, once they're in (pictograms.js)
+async function fetchPictograms(language) {
+  if (!PICTOGRAM_LANGUAGES.includes(language)) return null;
+  try {
+    return readPictograms(await fetchList(pictogramListUrl(language)), language);
+  } catch {
+    pictogramLists.delete(language); // Nothing yet: try again next time.
+    return null;
+  }
+}
 const wordsUrl = (language) => `${BASE}words.${language}.json`;
 const wordMaps = new Map(); // language -> Promise<{ lemma: concept } | null>
 const wordMapsIn = new Map(); // language -> { lemma: concept }, once it's in
 let wordsLanguage = null; // the language last asked for: the one being learned
-async function fetchWords(language) {
-  const url = wordsUrl(language);
+async function fetchList(url) {
   const cache = await openCache();
   let data = null;
   try {
@@ -165,7 +197,16 @@ async function fetchWords(language) {
     data = await response.json();
   } catch {
     data = await (await cache?.match(url))?.json().catch(() => null);
-    if (!data) wordMaps.delete(language); // Nothing yet: try again next time.
+    if (!data) throw new Error("no list yet");
+  }
+  return data;
+}
+async function fetchWords(language) {
+  let data = null;
+  try {
+    data = await fetchList(wordsUrl(language));
+  } catch {
+    wordMaps.delete(language); // Nothing yet: try again next time.
   }
   const words = data && data.language === language && data.words && typeof data.words === "object" ? data.words : null;
   if (!words) return null;
@@ -181,9 +222,11 @@ export function loadWordPictures(language) {
   if (typeof language !== "string" || !WORDS_LANGUAGE.test(language) || !isOurLanguage(language)) return Promise.resolve(false);
   wordsLanguage = language;
   if (!wordMaps.has(language)) wordMaps.set(language, fetchWords(language));
-  return wordMaps.get(language).then((map) => {
+  if (!pictogramLists.has(language)) pictogramLists.set(language, fetchPictograms(language));
+  return Promise.all([wordMaps.get(language), pictogramLists.get(language)]).then(([map, list]) => {
     if (map) wordMapsIn.set(language, map);
-    return Boolean(map);
+    if (wordsLanguage === language) pictograms = list;
+    return Boolean(map || list);
   });
 }
 /** A language's words and the drawing each is ({ lemma: concept }), or null when it has none or they can't be had now. Never rejects; changes nothing pictureOfWord answers. */
@@ -196,6 +239,18 @@ export function pictureWords(language) {
 export function pictureOfWord(lemma) {
   const map = wordMapsIn.get(wordsLanguage);
   return map && typeof lemma === "string" && Object.hasOwn(map, lemma) ? map[lemma] : null;
+}
+
+/**
+ * A word's or phrase's pictures (its unit: w:<lemma>, c:<phrase>), as a lesson's thing holds them: { picture } may be the question, { cardPicture }
+ * goes on its card and beside its English only, {} has none. ARASAAC's pictogram where the language's list names the unit (none, where it says
+ * so); else the lesson's own drawing (`own`), else the word's from its language's words. Synchronous.
+ */
+export function picturesOf(unit, own = null) {
+  const listed = pictogramsOf(pictograms, unit);
+  if (listed) return listed;
+  const concept = own ?? (unit.startsWith("w:") ? pictureOfWord(unit.slice(2)) : null);
+  return concept ? { picture: concept } : {};
 }
 
 let keeping = null;
@@ -225,7 +280,9 @@ async function keepNow(language, signal) {
   await loadWordPictures(language);
   const named = new Set(Object.values(wordMapsIn.get(language) ?? {}));
   // What's kept and still used: the list, every language's words that have come, and the drawings the list names.
-  const current = new Set([MANIFEST, ...[...wordMapsIn.keys()].map(wordsUrl), ...entries.map(([, entry]) => urlOf(entry))]);
+  const lists = (await Promise.all([...pictogramLists.values()])).filter(Boolean);
+  const pictogramUrls = (one) => [...one.files.keys()].map((id) => pictogramUrl(one, `ara-${id}`));
+  const current = new Set([MANIFEST, ...[...wordMapsIn.keys()].map(wordsUrl), ...entries.map(([, entry]) => urlOf(entry)), ...lists.flatMap((one) => [pictogramListUrl(one.language), ...pictogramUrls(one)])]);
   for (const request of await cache.keys()) {
     const { pathname, search } = new URL(request.url);
     if (!current.has(pathname + search)) await cache.delete(request);
@@ -235,7 +292,7 @@ async function keepNow(language, signal) {
   // another). Read from the lessons studying draws on, the device's own packs, so nothing has to name it again.
   if (contentLanguage() === language) for (const lesson of LESSONS) for (const word of lesson.words ?? []) if (typeof word.picture === "string") named.add(word.picture);
   // The language's drawings are the ones its words and its lessons name. A drawing marked keep (an empty state, above all the offline one) is no word, and must be there anyway.
-  const urls = entries.filter(([id, entry]) => entry.keep === true || named.has(id)).map(([, entry]) => urlOf(entry));
+  const urls = [...lists.filter((one) => one.language === language).flatMap(pictogramUrls), ...entries.filter(([id, entry]) => entry.keep === true || named.has(id)).map(([, entry]) => urlOf(entry))];
   // A whole language can have hundreds of drawings: leave room for the page, and stop when it changes.
   let fetched = 0;
   const fetcher = async (url, options) => {
@@ -264,5 +321,5 @@ async function keepNow(language, signal) {
 // ---------- what a lesson's plan asks ----------
 // The plan decides synchronously whether a question has its drawings: yes once the list is in and names it; until then, words.
 const inBrowser = typeof fetch === "function" && typeof location !== "undefined";
-setPictures((concept) => Boolean(entryOf(listed, concept)));
+setPictures((concept) => Boolean(PICTOGRAM_ID.test(concept) ? pictogramUrl(pictograms, concept) : entryOf(listed, concept)));
 if (inBrowser) pictureList();

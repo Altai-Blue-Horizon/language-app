@@ -42,3 +42,15 @@ Twenty Twenty-Five theme ships.
 Map outlines (library/maps/*.json) are drawn from Natural Earth
 (https://www.naturalearthdata.com), Admin 0 countries 1:50m, which is in the
 public domain. Credit: "Made with Natural Earth."
+
+Word pictures: ARASAAC (public/pictograms/) -- not under this project's licences
+The pictographic symbols used are the property of the Government of Aragon and
+have been created by Sergio Palao for ARASAAC (https://arasaac.org), that
+distributes them under Creative Commons License BY-NC-SA
+(https://creativecommons.org/licenses/by-nc-sa/4.0/).
+- They may not be used commercially. Anyone who reuses this app commercially
+  must leave the folder public/pictograms/ out.
+- Changed: the files were reduced to 64 colours to make them smaller; nothing
+  in the drawings was changed.
+- The lists in that folder say which picture goes with which word; the course
+  itself (packs/) is separate and stays under CC BY-SA 4.0.

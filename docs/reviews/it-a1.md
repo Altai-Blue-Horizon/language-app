@@ -72,3 +72,20 @@ accept lists missing *stai bene*, *come va*, *vengo da*, *il mio nome è*; a rea
 it. The story ends *Ciao, Marco!*: *a presto* is taught only in lesson 3, after the story.
 
 **Second pass:** all fine; nothing wrong left or introduced. it-a1 is taken off `awaitingReview`.
+
+## 15 Dec 2026, review of four new lessons in *Ciao!* and *Che lavoro fai?*
+
+**Reviewer:** a separate Claude agent, the same fixed checklist (`it-a1-2026-12-14/CHECKLIST.md`).
+
+**Checked:** *Buona giornata!* (ciao-u1-33 … 54), *Avanti!* (ciao-u1-55 … 75), *Altri mestieri* (lavoro-85 … 102), *Cerco lavoro*
+(lavoro-103 … 122): every sentence, English, wrong version, gap and note.
+
+**Found (must fix, 3):** a gap with two right answers (*Arrivederci, a dopo / a domani*), one with a possible second answer (*Con Luca cerca
+lavoro*), a wrong version that could pass (*lavora a un cantiere*). **Should fix (11):** wrong versions that differ by an accent only, unnatural
+or odd sentences (*A domani? Va benissimo!*, *L'orario di lavoro è difficile*), the English of *va benissimo*, the note on *faccio il*,
+domestic workers who all had foreign names.
+
+**Changed:** all 14. In two places the reviewer's sentence used words taught later (*com'è*, *va bene*), so another was written: *Sì, l'orario
+di lavoro è molto bello!* and *Sì, Paolo, non c'è problema!*
+
+**Left:** nothing from the checklist.

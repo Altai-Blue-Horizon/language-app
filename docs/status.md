@@ -1,6 +1,6 @@
 # Status
 
-Updated: 15 Dec 2026 (afternoon)
+Updated: 15 Dec 2026 (night)
 
 ## Where we are
 
@@ -20,7 +20,9 @@ Rafael and Claude redesigned the app (strategy, "The concept" and "The first lau
 2. **Word memory** (done 15 Dec: `public/js/vocab/memory.js`, `scripts/test-vocab-memory.mjs`). One memory per word from the evidence (FSRS for when it's due), the ten proven tiers, what counts (good or again, help proves nothing, choices of 4, typing slips). Tested with simulated learners against the sweet spot.
 3. **Word sets.** Italian A1's lessons become sets in the course's order; ARASAAC pictures for the words that have one (NOTICE, credits); the automatic content checks.
    - 15 Dec 2026, evening: an OpenMoji review page was made (https://claude.ai/artifact/FANrjfPgPDbvPWPHmHXQMU, 259 words, 53 doubtful), then Rafael chose ARASAAC only (strategy, Pictures). Lexicommons' own drawings (`public/pictures/`) match about 315 Italian A1 words but are not used for now.
-   - Blocked: this workspace can't reach `api.arasaac.org` and `static.arasaac.org`. Rafael allowed them on claude.ai; it needs a new session. **Next session:** check both hosts answer; search each Italian A1 word (and phrase where it makes sense) through ARASAAC's English search (`/v1/pictograms/en/search/<word>`); build a review page by set (picture, word, meaning, doubtful ones marked, one picture per word, no two words sharing one); show it to Rafael before anything goes into the app. Then the sets, the content checks and NOTICE.
+   - 15 Dec 2026, night: ARASAAC's pictures were searched for all of Italian A1 and checked by Claude (Rafael: "audit this step yourself"), and the A1 list completed against two public A1 lists: "Italian A1: the complete list" (https://claude.ai/artifact/TTK82d7PpuJ5xZT8R5zvPx): 1,131 words and 316 phrases in 22 units and 151 sets, 1,248 with a picture; its `list.json` holds every entry with its picture. Two units are new (*paesi*, *salute*), 53 sets are new.
+   - **First two units built** (Rafael: yes): *Ciao!* and *Che lavoro fai?* with four new lessons (*Buona giornata!*, *Avanti!*, *Altri mestieri*, *Cerco lavoro*: 41 new things, 81 sentences; reviewed, `docs/reviews/it-a1.md`) and ARASAAC pictures for 103 of their 142 words and phrases (`public/pictograms/`, `study/pictograms.js`). The course has 104 lessons now. The other 18 units keep Lexicommons' drawings until their turn.
+   - **Next, after Rafael has looked at the two units on app-test:** the other units in the same way (lessons from `list.json`, review, pictures; add each unit to `DONE` in `scripts/test-pictograms.mjs`). To settle on the way: about 25 of the new A1 words are also taught in the A2 draft (branch `content/italian-a1-b1`) and leave it.
 4. **Learning a set.** Batches, the ladder (recognise → find it → recall), planted words, "I know this".
 5. **Reviews and Test me.** Due words most urgent first, questions at the word's tier, misses repaired in the session.
 6. **The hub's screens.** The hub, a set's page, a word's page, the session and review screens, as in the mockups.

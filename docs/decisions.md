@@ -449,3 +449,9 @@ The app runs on the ABH hosting (iTools) at `/app/`; the backend is the WordPres
 ## 15 Dec 2026: Word pictures come from ARASAAC only (Rafael)
 
 OpenMoji covered about 260 of Italian A1's 798 words, many only roughly. ARASAAC (over 13,500 pictograms, made for communication and language support, with verbs, adjectives and small words) covers far more. Its licence, CC BY-NC-SA 4.0, forbids commercial use of the pictures, unlike our CC BY-SA content; Rafael accepted that. Pictures are credited in NOTICE and in the app. No other picture source is mixed in for now, so the app keeps one look.
+
+## 15 Dec 2026: How ARASAAC's pictures are built in
+
+- **A folder of their own** (`public/pictograms/`), with one list per language (`it.json`), not in the packs: the packs are CC BY-SA, the pictures CC BY-NC-SA, and the two must stay separable.
+- **The list says for each word or phrase:** a picture that may be the question; a picture for the card only (`card`), when it also fits another word (*medico* and *dottore*) or is a symbol nobody could guess; or `null`, looked at and none fits. `null` also keeps Lexicommons' drawing away, so a finished unit has one look. A word the list doesn't name isn't done yet and keeps its old drawing.
+- **The files** are ARASAAC's 300-pixel PNGs reduced to 64 colours (about 6 KB each), always on white, because their outlines are black. They are kept on the phone with the word pictures, all of a language's at once (about 0.6 MB for two units; about 6 MB when all of A1 is in, to be looked at again then).

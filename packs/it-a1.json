@@ -821,7 +821,21 @@
   "mondo": "world",
   "ricordare": "to remember",
   "importante": "important",
-  "ospite": "guest"
+  "ospite": "guest",
+  "dottore": "doctor (title)",
+  "dottoressa": "doctor (a woman)",
+  "dentista": "dentist",
+  "operaio": "factory worker",
+  "casalinga": "housewife",
+  "badante": "carer",
+  "baby-sitter": "babysitter",
+  "colf": "domestic worker",
+  "capo": "boss",
+  "disoccupato": "unemployed",
+  "fabbrica": "factory",
+  "cantiere": "building site",
+  "turno": "shift",
+  "contributo": "social security contributions"
  },
  "chunks": {
   "ciao": {
@@ -1558,6 +1572,141 @@
    "text": "venire a trovare",
    "en": "to come and visit (someone)",
    "about": "Vieni a trovarmi? = will you come and see me? Vengo a trovarti a luglio = I'll come and see you in July."
+  },
+  "come-va": {
+   "text": "come va?",
+   "en": "How's it going?",
+   "about": "A friendly way to ask how someone is, to anyone: it has no tu or Lei in it. Answer bene, grazie. Say \"KO-meh vah\"."
+  },
+  "buon-pomeriggio": {
+   "text": "buon pomeriggio",
+   "en": "Good afternoon",
+   "about": "Polite, in the afternoon. People often just say buongiorno until late afternoon. Say \"bwon po-meh-REED-jo\"."
+  },
+  "buona-giornata": {
+   "text": "buona giornata",
+   "en": "Have a nice day",
+   "about": "Said when you leave, not when you arrive (that's buongiorno). Say \"BWO-na jor-NAH-ta\"."
+  },
+  "buona-serata": {
+   "text": "buona serata",
+   "en": "Have a nice evening",
+   "about": "Said when you leave in the evening (buonasera is the greeting). Say \"BWO-na seh-RAH-ta\"."
+  },
+  "a-dopo": {
+   "text": "a dopo",
+   "en": "See you later",
+   "about": "When you'll meet again the same day. Say \"ah DOH-po\"."
+  },
+  "a-piu-tardi": {
+   "text": "a più tardi",
+   "en": "See you later (today)",
+   "about": "Like a dopo: you'll meet again later today. Say \"ah pyoo TAR-dee\"."
+  },
+  "molto-piacere": {
+   "text": "molto piacere",
+   "en": "Very pleased to meet you",
+   "about": "A little warmer than piacere alone. Say \"MOHL-to pya-CHEH-reh\"."
+  },
+  "grazie-a-te": {
+   "text": "grazie a te",
+   "en": "Thank YOU",
+   "about": "The answer when the other person thanks you first and you want to thank them back. Say \"GRAHT-tsyeh ah teh\"."
+  },
+  "mi-scusi": {
+   "text": "mi scusi",
+   "en": "Excuse me; I'm sorry (polite)",
+   "about": "To a stranger: to get their attention or to apologise. To a friend, scusa. Say \"mee SKOO-zee\"."
+  },
+  "anch-io": {
+   "text": "anch'io",
+   "en": "Me too",
+   "about": "After a sentence without non. Also before a verb: anch'io abito qui = I live here too. Say \"ahn-KEE-o\"."
+  },
+  "neanch-io": {
+   "text": "neanch'io",
+   "en": "Me neither",
+   "about": "After a sentence with non. Before a verb it needs no non: neanch'io abito qui. Say \"neh-ahn-KEE-o\"."
+  },
+  "avanti": {
+   "text": "avanti",
+   "en": "Come in",
+   "about": "Said when someone knocks or waits at the door. Say \"ah-VAHN-tee\"."
+  },
+  "permesso": {
+   "text": "permesso",
+   "en": "May I? Excuse me",
+   "about": "Said when you step into someone's home, or to get past people. Say \"per-MEHS-so\"."
+  },
+  "si-accomodi": {
+   "text": "si accomodi",
+   "en": "Please come in, take a seat (polite)",
+   "about": "To someone you say Lei to; to a friend, accomodati. Say \"see ahk-KOH-mo-dee\"."
+  },
+  "benvenuto": {
+   "text": "benvenuto",
+   "en": "Welcome",
+   "about": "Benvenuto to a man, benvenuta to a woman, benvenuti to several people. Say \"ben-veh-NOO-to\"."
+  },
+  "ti-presento": {
+   "text": "ti presento",
+   "en": "This is… (introducing someone)",
+   "about": "Word for word: I present to you. Say the name after it: ti presento Sara. Say \"tee preh-ZEN-to\"."
+  },
+  "vengo-da": {
+   "text": "vengo da",
+   "en": "I come from",
+   "about": "With a town: vengo da Milano. It means the same as sono di Milano. Say \"VEN-go dah\"."
+  },
+  "non-importa": {
+   "text": "non importa",
+   "en": "It doesn't matter",
+   "about": "A kind answer to an apology. Say \"non eem-POR-ta\"."
+  },
+  "non-c-e-problema": {
+   "text": "non c'è problema",
+   "en": "No problem",
+   "about": "Says that something is fine with you. Say \"non cheh pro-BLEH-ma\"."
+  },
+  "non-fa-niente": {
+   "text": "non fa niente",
+   "en": "Never mind",
+   "about": "A kind answer to mi scusi; like non importa. Say \"non fah NYEN-teh\"."
+  },
+  "tutto-a-posto": {
+   "text": "tutto a posto",
+   "en": "Everything's fine",
+   "about": "Everyday answer to come va? Also a question: tutto a posto? Say \"TOOT-to ah POHS-to\"."
+  },
+  "va-benissimo": {
+   "text": "va benissimo",
+   "en": "That's perfectly fine; great",
+   "about": "Stronger than va bene: you fully agree. Say \"vah beh-NEES-see-mo\"."
+  },
+  "che-lavoro-fai": {
+   "text": "che lavoro fai?",
+   "en": "What's your job?",
+   "about": "To someone you say tu to; with Lei, che lavoro fa? Say \"keh la-VOH-ro fye\"."
+  },
+  "faccio-il": {
+   "text": "faccio il",
+   "en": "I work as a",
+   "about": "A man says faccio il: faccio il cuoco. A woman says faccio la: faccio la cuoca. Say \"FAHT-cho eel\"."
+  },
+  "cercare-lavoro": {
+   "text": "cercare lavoro",
+   "en": "to look for work",
+   "about": "Cerco lavoro = I'm looking for work. No word for \"for\": cercare already has it. Say \"cher-KAH-reh la-VOH-ro\"."
+  },
+  "orario-di-lavoro": {
+   "text": "orario di lavoro",
+   "en": "working hours",
+   "about": "One thing in Italian, so è: l'orario di lavoro è… Say \"o-RAH-ryo dee la-VOH-ro\"."
+  },
+  "busta-paga": {
+   "text": "busta paga",
+   "en": "payslip",
+   "about": "The paper that shows what you earn: la busta paga. Say \"BOOS-ta PAH-ga\"."
   }
  },
  "patterns": {},
@@ -6156,6 +6305,2339 @@
      "a",
      "di",
      "in"
+    ]
+   }
+  },
+  {
+   "id": "ciao-u1-33",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "ciao",
+    "come-va"
+   ],
+   "text": "Ciao, Marco, come va?",
+   "means": "Hi, Marco, how's it going?",
+   "words": [
+    [
+     "Ciao,"
+    ],
+    [
+     "Marco,"
+    ],
+    [
+     "come"
+    ],
+    [
+     "va"
+    ]
+   ],
+   "punct": "?",
+   "literal": [
+    [
+     "Hi,"
+    ],
+    [
+     "Marco,"
+    ],
+    [
+     "how's it going"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2
+   ],
+   "moved": [],
+   "wrong": [
+    "Ciao, Marco, come è va?",
+    "Ciao, Marco, coma va?"
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "come",
+     "di",
+     "in"
+    ]
+   }
+  },
+  {
+   "id": "ciao-u1-34",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "come-va",
+    "grazie"
+   ],
+   "text": "Come va? Molto bene, grazie!",
+   "means": "How's it going? Very well, thanks!",
+   "words": [
+    [
+     "Come"
+    ],
+    [
+     "va?"
+    ],
+    [
+     "Molto",
+     "molto"
+    ],
+    [
+     "bene,",
+     "bene"
+    ],
+    [
+     "grazie"
+    ]
+   ],
+   "punct": "!",
+   "literal": [
+    [
+     "How's it going?"
+    ],
+    [
+     "Very"
+    ],
+    [
+     "well,"
+    ],
+    [
+     "thanks"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "moved": [],
+   "wrong": [
+    "Come va? Bene molto, grazie!",
+    "Come va? Molta bene, grazie!"
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "Molto",
+     "Di",
+     "In"
+    ]
+   }
+  },
+  {
+   "id": "ciao-u1-35",
+   "topic": "talk",
+   "concepts": [
+    "no-subject"
+   ],
+   "chunks": [
+    "buon-pomeriggio"
+   ],
+   "text": "Buon pomeriggio, sono Emma.",
+   "means": "Good afternoon, I'm Emma.",
+   "words": [
+    [
+     "Buon"
+    ],
+    [
+     "pomeriggio,"
+    ],
+    [
+     "sono",
+     "essere"
+    ],
+    [
+     "Emma"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "Good afternoon,"
+    ],
+    [
+     "I am"
+    ],
+    [
+     "Emma"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2
+   ],
+   "moved": [],
+   "wrong": [
+    "Buona pomeriggio, sono Emma.",
+    "Buono pomeriggio, sono Emma."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "sono",
+     "io",
+     "tu"
+    ]
+   }
+  },
+  {
+   "id": "ciao-u1-36",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "buon-pomeriggio",
+    "come-stai"
+   ],
+   "text": "Buon pomeriggio, Marco, come stai?",
+   "means": "Good afternoon, Marco, how are you?",
+   "words": [
+    [
+     "Buon"
+    ],
+    [
+     "pomeriggio,"
+    ],
+    [
+     "Marco,"
+    ],
+    [
+     "come"
+    ],
+    [
+     "stai"
+    ]
+   ],
+   "punct": "?",
+   "literal": [
+    [
+     "Good afternoon,"
+    ],
+    [
+     "Marco,"
+    ],
+    [
+     "how are you"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2
+   ],
+   "moved": [],
+   "wrong": [
+    "Buona pomeriggio, Marco, come stai?",
+    "Buon pomeriggio, Marco, come stei?"
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Buon",
+     "Buona",
+     "Molto"
+    ]
+   }
+  },
+  {
+   "id": "ciao-u1-37",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "arrivederci",
+    "buona-giornata"
+   ],
+   "text": "Arrivederci, buona giornata!",
+   "means": "Goodbye, have a nice day!",
+   "words": [
+    [
+     "Arrivederci,"
+    ],
+    [
+     "buona"
+    ],
+    [
+     "giornata"
+    ]
+   ],
+   "punct": "!",
+   "literal": [
+    [
+     "Goodbye,"
+    ],
+    [
+     "have a nice day"
+    ]
+   ],
+   "english": [
+    0,
+    1
+   ],
+   "moved": [],
+   "wrong": [
+    "Arrivederci, buon giornata!",
+    "Arrividerci, buona giornata!"
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "buona",
+     "buon",
+     "molto"
+    ]
+   }
+  },
+  {
+   "id": "ciao-u1-38",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "buona-giornata"
+   ],
+   "text": "Buona giornata, Giulia!",
+   "means": "Have a nice day, Giulia!",
+   "words": [
+    [
+     "Buona"
+    ],
+    [
+     "giornata,"
+    ],
+    [
+     "Giulia"
+    ]
+   ],
+   "punct": "!",
+   "literal": [
+    [
+     "Have a nice day,"
+    ],
+    [
+     "Giulia"
+    ]
+   ],
+   "english": [
+    0,
+    1
+   ],
+   "moved": [],
+   "wrong": [
+    "Buon giornata, Giulia!",
+    "Buona giornato, Giulia!"
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "giornata,",
+     "pomeriggio,",
+     "piacere,"
+    ]
+   }
+  },
+  {
+   "id": "ciao-u1-39",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "buona-serata"
+   ],
+   "text": "Buona serata, Marco!",
+   "means": "Have a nice evening, Marco!",
+   "words": [
+    [
+     "Buona"
+    ],
+    [
+     "serata,"
+    ],
+    [
+     "Marco"
+    ]
+   ],
+   "punct": "!",
+   "literal": [
+    [
+     "Have a nice evening,"
+    ],
+    [
+     "Marco"
+    ]
+   ],
+   "english": [
+    0,
+    1
+   ],
+   "moved": [],
+   "wrong": [
+    "Buon serata, Marco!",
+    "Buona serato, Marco!"
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Buona",
+     "Buon",
+     "Molto"
+    ]
+   }
+  },
+  {
+   "id": "ciao-u1-40",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "grazie",
+    "buona-serata"
+   ],
+   "text": "Grazie, buona serata!",
+   "means": "Thanks, have a nice evening!",
+   "words": [
+    [
+     "Grazie,"
+    ],
+    [
+     "buona"
+    ],
+    [
+     "serata"
+    ]
+   ],
+   "punct": "!",
+   "literal": [
+    [
+     "Thanks,"
+    ],
+    [
+     "have a nice evening"
+    ]
+   ],
+   "english": [
+    0,
+    1
+   ],
+   "moved": [],
+   "wrong": [
+    "Grazie, buon serata!",
+    "Grazzie, buona serata!"
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "serata",
+     "pomeriggio",
+     "piacere"
+    ]
+   }
+  },
+  {
+   "id": "ciao-u1-41",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "ciao",
+    "a-dopo"
+   ],
+   "text": "Ciao, a dopo!",
+   "means": "Bye, see you later!",
+   "words": [
+    [
+     "Ciao,"
+    ],
+    [
+     "a"
+    ],
+    [
+     "dopo"
+    ]
+   ],
+   "punct": "!",
+   "literal": [
+    [
+     "Bye,"
+    ],
+    [
+     "see you later"
+    ]
+   ],
+   "english": [
+    0,
+    1
+   ],
+   "moved": [],
+   "wrong": [
+    "Ciao, in dopo!",
+    "Ciao, di dopo!"
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "a",
+     "di",
+     "in"
+    ]
+   }
+  },
+  {
+   "id": "ciao-u1-42",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "arrivederci",
+    "a-dopo"
+   ],
+   "text": "Arrivederci, a dopo!",
+   "means": "Goodbye, see you later!",
+   "words": [
+    [
+     "Arrivederci,"
+    ],
+    [
+     "a"
+    ],
+    [
+     "dopo"
+    ]
+   ],
+   "punct": "!",
+   "literal": [
+    [
+     "Goodbye,"
+    ],
+    [
+     "see you later"
+    ]
+   ],
+   "english": [
+    0,
+    1
+   ],
+   "moved": [],
+   "wrong": [
+    "Arrividerci, a dopo!",
+    "Arrivederci, da dopo!"
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "dopo",
+     "bene",
+     "presta"
+    ]
+   }
+  },
+  {
+   "id": "ciao-u1-43",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "a-piu-tardi"
+   ],
+   "text": "A più tardi, Sara!",
+   "means": "See you later, Sara!",
+   "words": [
+    [
+     "A"
+    ],
+    [
+     "più"
+    ],
+    [
+     "tardi,"
+    ],
+    [
+     "Sara"
+    ]
+   ],
+   "punct": "!",
+   "literal": [
+    [
+     "See you later,"
+    ],
+    [
+     "Sara"
+    ]
+   ],
+   "english": [
+    0,
+    1
+   ],
+   "moved": [],
+   "wrong": [
+    "A più tarde, Sara!",
+    "In più tardi, Sara!"
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "A",
+     "Di",
+     "In"
+    ]
+   }
+  },
+  {
+   "id": "ciao-u1-44",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "ciao",
+    "a-piu-tardi"
+   ],
+   "text": "Ciao, Luca, a più tardi!",
+   "means": "Bye, Luca, see you later!",
+   "words": [
+    [
+     "Ciao,"
+    ],
+    [
+     "Luca,"
+    ],
+    [
+     "a"
+    ],
+    [
+     "più"
+    ],
+    [
+     "tardi"
+    ]
+   ],
+   "punct": "!",
+   "literal": [
+    [
+     "Bye,"
+    ],
+    [
+     "Luca,"
+    ],
+    [
+     "see you later"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2
+   ],
+   "moved": [],
+   "wrong": [
+    "Ciao, Luca, a più tarda!",
+    "Ciao, Luca, di più tardi!"
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "a",
+     "di",
+     "in"
+    ]
+   }
+  },
+  {
+   "id": "ciao-u1-45",
+   "topic": "talk",
+   "concepts": [
+    "no-subject"
+   ],
+   "chunks": [
+    "molto-piacere"
+   ],
+   "text": "Molto piacere, sono Paolo.",
+   "means": "Very pleased to meet you, I'm Paolo.",
+   "words": [
+    [
+     "Molto"
+    ],
+    [
+     "piacere,"
+    ],
+    [
+     "sono",
+     "essere"
+    ],
+    [
+     "Paolo"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "Very pleased to meet you,"
+    ],
+    [
+     "I am"
+    ],
+    [
+     "Paolo"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2
+   ],
+   "moved": [],
+   "wrong": [
+    "Molta piacere, sono Paolo.",
+    "Molto piacera, sono Paolo."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Molto",
+     "Di",
+     "In"
+    ]
+   }
+  },
+  {
+   "id": "ciao-u1-46",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "mi-chiamo",
+    "molto-piacere"
+   ],
+   "text": "Mi chiamo Anna, molto piacere!",
+   "means": "My name is Anna, very pleased to meet you!",
+   "words": [
+    [
+     "Mi"
+    ],
+    [
+     "chiamo"
+    ],
+    [
+     "Anna,"
+    ],
+    [
+     "molto"
+    ],
+    [
+     "piacere"
+    ]
+   ],
+   "punct": "!",
+   "literal": [
+    [
+     "My name is"
+    ],
+    [
+     "Anna,"
+    ],
+    [
+     "very pleased to meet you"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2
+   ],
+   "moved": [],
+   "wrong": [
+    "Mi chiamo Anna, molta piacere!",
+    "Mi chiamo è Anna, molto piacere!"
+   ],
+   "gap": {
+    "index": 3,
+    "options": [
+     "molto",
+     "bene",
+     "di"
+    ]
+   }
+  },
+  {
+   "id": "ciao-u1-47",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "grazie-mille",
+    "grazie-a-te"
+   ],
+   "text": "Grazie mille! Grazie a te, Emma!",
+   "means": "Thanks a lot! Thank YOU, Emma!",
+   "words": [
+    [
+     "Grazie"
+    ],
+    [
+     "mille!"
+    ],
+    [
+     "Grazie"
+    ],
+    [
+     "a"
+    ],
+    [
+     "te,"
+    ],
+    [
+     "Emma"
+    ]
+   ],
+   "punct": "!",
+   "literal": [
+    [
+     "Thanks a lot!"
+    ],
+    [
+     "Thank you,"
+    ],
+    [
+     "Emma"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2
+   ],
+   "moved": [],
+   "wrong": [
+    "Grazie mille! Grazie a tu, Emma!",
+    "Grazie milla! Grazie a te, Emma!"
+   ],
+   "gap": {
+    "index": 3,
+    "options": [
+     "a",
+     "in",
+     "e"
+    ]
+   }
+  },
+  {
+   "id": "ciao-u1-48",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "grazie-a-te",
+    "a-presto"
+   ],
+   "text": "Grazie a te, a presto!",
+   "means": "Thank YOU, see you soon!",
+   "words": [
+    [
+     "Grazie"
+    ],
+    [
+     "a"
+    ],
+    [
+     "te,"
+    ],
+    [
+     "a"
+    ],
+    [
+     "presto"
+    ]
+   ],
+   "punct": "!",
+   "literal": [
+    [
+     "Thank you,"
+    ],
+    [
+     "see you soon"
+    ]
+   ],
+   "english": [
+    0,
+    1
+   ],
+   "moved": [],
+   "wrong": [
+    "Grazie a tu, a presto!",
+    "Grazie a te, a presta!"
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "te,",
+     "tu,",
+     "io,"
+    ]
+   }
+  },
+  {
+   "id": "ciao-u1-49",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "buongiorno",
+    "mi-scusi"
+   ],
+   "text": "Buongiorno, mi scusi!",
+   "means": "Good morning, excuse me! (polite)",
+   "words": [
+    [
+     "Buongiorno,"
+    ],
+    [
+     "mi"
+    ],
+    [
+     "scusi"
+    ]
+   ],
+   "punct": "!",
+   "literal": [
+    [
+     "Good morning,"
+    ],
+    [
+     "excuse me"
+    ]
+   ],
+   "english": [
+    0,
+    1
+   ],
+   "moved": [],
+   "wrong": [
+    "Buongiorno, me scusi!",
+    "Buongiorna, mi scusi!"
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "mi",
+     "io",
+     "tu"
+    ]
+   }
+  },
+  {
+   "id": "ciao-u1-50",
+   "topic": "talk",
+   "concepts": [
+    "no-subject"
+   ],
+   "chunks": [
+    "mi-scusi"
+   ],
+   "text": "Mi scusi, sono irlandese.",
+   "means": "Excuse me, I'm Irish. (polite)",
+   "words": [
+    [
+     "Mi"
+    ],
+    [
+     "scusi,"
+    ],
+    [
+     "sono",
+     "essere"
+    ],
+    [
+     "irlandese",
+     "irlandese"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "Excuse me,"
+    ],
+    [
+     "I am"
+    ],
+    [
+     "Irish"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2
+   ],
+   "moved": [],
+   "wrong": [
+    "Mi scusi, sono irlandesa.",
+    "Mi scusi, io è irlandese."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "sono",
+     "sei",
+     "è"
+    ]
+   }
+  },
+  {
+   "id": "ciao-u1-51",
+   "topic": "talk",
+   "concepts": [
+    "present"
+   ],
+   "chunks": [
+    "anch-io"
+   ],
+   "text": "Anch'io sono di Roma.",
+   "means": "I'm from Rome too.",
+   "words": [
+    [
+     "Anch'io"
+    ],
+    [
+     "sono",
+     "essere"
+    ],
+    [
+     "di",
+     "di"
+    ],
+    [
+     "Roma"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "I too"
+    ],
+    [
+     "am"
+    ],
+    [
+     "from"
+    ],
+    [
+     "Rome"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "moved": [],
+   "wrong": [
+    "Anch'io è di Roma.",
+    "Anch'io sono da Roma."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "sono",
+     "sei",
+     "è"
+    ]
+   }
+  },
+  {
+   "id": "ciao-u1-52",
+   "topic": "talk",
+   "concepts": [
+    "gender"
+   ],
+   "chunks": [
+    "anch-io"
+   ],
+   "text": "Sono italiana. Anch'io!",
+   "means": "I'm Italian. Me too!",
+   "words": [
+    [
+     "Sono",
+     "essere"
+    ],
+    [
+     "italiana.",
+     "italiano"
+    ],
+    [
+     "Anch'io"
+    ]
+   ],
+   "punct": "!",
+   "literal": [
+    [
+     "I am"
+    ],
+    [
+     "Italian."
+    ],
+    [
+     "Me too"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2
+   ],
+   "moved": [],
+   "wrong": [
+    "Sono italiana. Anche me!",
+    "Io italiana. Anch'io!"
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "Anch'io",
+     "Neanch'io",
+     "Di"
+    ]
+   }
+  },
+  {
+   "id": "ciao-u1-53",
+   "topic": "talk",
+   "concepts": [
+    "negation"
+   ],
+   "chunks": [
+    "neanch-io"
+   ],
+   "text": "Non sono di Milano. Neanch'io!",
+   "means": "I'm not from Milan. Me neither!",
+   "words": [
+    [
+     "Non",
+     "non"
+    ],
+    [
+     "sono",
+     "essere"
+    ],
+    [
+     "di",
+     "di"
+    ],
+    [
+     "Milano."
+    ],
+    [
+     "Neanch'io"
+    ]
+   ],
+   "punct": "!",
+   "literal": [
+    [
+     "Not"
+    ],
+    [
+     "I am"
+    ],
+    [
+     "from"
+    ],
+    [
+     "Milan."
+    ],
+    [
+     "Me neither"
+    ]
+   ],
+   "english": [
+    1,
+    0,
+    2,
+    3,
+    4
+   ],
+   "moved": [
+    "Non"
+   ],
+   "wrong": [
+    "Non sono di Milano. Neanche me!",
+    "Non sono da Milano. Neanch'io!"
+   ],
+   "gap": {
+    "index": 4,
+    "options": [
+     "Neanch'io",
+     "Anch'io",
+     "Di"
+    ]
+   }
+  },
+  {
+   "id": "ciao-u1-54",
+   "topic": "talk",
+   "concepts": [
+    "present"
+   ],
+   "chunks": [
+    "neanch-io"
+   ],
+   "text": "Neanch'io abito qui.",
+   "means": "I don't live here either.",
+   "words": [
+    [
+     "Neanch'io"
+    ],
+    [
+     "abito",
+     "abitare"
+    ],
+    [
+     "qui",
+     "qui"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "Neither I"
+    ],
+    [
+     "live"
+    ],
+    [
+     "here"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2
+   ],
+   "moved": [],
+   "wrong": [
+    "Neanch'io abita qui.",
+    "Neanch'io non abito qui."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "abito",
+     "abita",
+     "abiti"
+    ]
+   }
+  },
+  {
+   "id": "ciao-u1-55",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "avanti"
+   ],
+   "text": "Avanti, Emma!",
+   "means": "Come in, Emma!",
+   "words": [
+    [
+     "Avanti,"
+    ],
+    [
+     "Emma"
+    ]
+   ],
+   "punct": "!",
+   "literal": [
+    [
+     "Come in,"
+    ],
+    [
+     "Emma"
+    ]
+   ],
+   "english": [
+    0,
+    1
+   ],
+   "moved": [],
+   "wrong": [
+    "Avante, Emma!",
+    "Avanto, Emma!"
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Avanti,",
+     "Di,",
+     "In,"
+    ]
+   }
+  },
+  {
+   "id": "ciao-u1-56",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "permesso",
+    "avanti"
+   ],
+   "text": "Permesso? Avanti, avanti!",
+   "means": "May I come in? Come in, come in!",
+   "words": [
+    [
+     "Permesso?"
+    ],
+    [
+     "Avanti,"
+    ],
+    [
+     "avanti"
+    ]
+   ],
+   "punct": "!",
+   "literal": [
+    [
+     "May I?"
+    ],
+    [
+     "Come in, come in"
+    ]
+   ],
+   "english": [
+    0,
+    1
+   ],
+   "moved": [],
+   "wrong": [
+    "Permessa? Avanti, avanti!",
+    "Permesso? Avante, avante!"
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Permesso?",
+     "Benissimo?",
+     "Male?"
+    ]
+   }
+  },
+  {
+   "id": "ciao-u1-57",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "avanti",
+    "prego"
+   ],
+   "text": "Sì, avanti, prego!",
+   "means": "Yes, come in, please!",
+   "words": [
+    [
+     "Sì,",
+     "sì"
+    ],
+    [
+     "avanti,"
+    ],
+    [
+     "prego"
+    ]
+   ],
+   "punct": "!",
+   "literal": [
+    [
+     "Yes,"
+    ],
+    [
+     "come in,"
+    ],
+    [
+     "please"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2
+   ],
+   "moved": [],
+   "wrong": [
+    "Sì, avanto, prego!",
+    "Sì, avante, prego!"
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Sì,",
+     "Di,",
+     "Dove,"
+    ]
+   }
+  },
+  {
+   "id": "ciao-u1-58",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "permesso",
+    "buonasera"
+   ],
+   "text": "Permesso, buonasera!",
+   "means": "May I come in? Good evening!",
+   "words": [
+    [
+     "Permesso,"
+    ],
+    [
+     "buonasera"
+    ]
+   ],
+   "punct": "!",
+   "literal": [
+    [
+     "May I,"
+    ],
+    [
+     "good evening"
+    ]
+   ],
+   "english": [
+    0,
+    1
+   ],
+   "moved": [],
+   "wrong": [
+    "Permessa, buonasera!",
+    "Permesso, buonasero!"
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Permesso,",
+     "Molto,",
+     "Dove,"
+    ]
+   }
+  },
+  {
+   "id": "ciao-u1-59",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "buongiorno",
+    "si-accomodi"
+   ],
+   "text": "Buongiorno, si accomodi!",
+   "means": "Good morning, please take a seat! (polite)",
+   "words": [
+    [
+     "Buongiorno,"
+    ],
+    [
+     "si"
+    ],
+    [
+     "accomodi"
+    ]
+   ],
+   "punct": "!",
+   "literal": [
+    [
+     "Good morning,"
+    ],
+    [
+     "please take a seat"
+    ]
+   ],
+   "english": [
+    0,
+    1
+   ],
+   "moved": [],
+   "wrong": [
+    "Buongiorno, si accomodo!",
+    "Buongiorno, se accomodi!"
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "si",
+     "io",
+     "di"
+    ]
+   }
+  },
+  {
+   "id": "ciao-u1-60",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "prego",
+    "si-accomodi"
+   ],
+   "text": "Prego, si accomodi qui.",
+   "means": "Please, take a seat here. (polite)",
+   "words": [
+    [
+     "Prego,"
+    ],
+    [
+     "si"
+    ],
+    [
+     "accomodi"
+    ],
+    [
+     "qui",
+     "qui"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "Please,"
+    ],
+    [
+     "take a seat"
+    ],
+    [
+     "here"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2
+   ],
+   "moved": [],
+   "wrong": [
+    "Prego, si accomodi a qui.",
+    "Prego, si accomodo qui."
+   ],
+   "gap": {
+    "index": 3,
+    "options": [
+     "qui",
+     "di",
+     "a"
+    ]
+   }
+  },
+  {
+   "id": "ciao-u1-61",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "benvenuto"
+   ],
+   "text": "Benvenuto a Roma, Marco!",
+   "means": "Welcome to Rome, Marco!",
+   "words": [
+    [
+     "Benvenuto"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "Roma,"
+    ],
+    [
+     "Marco"
+    ]
+   ],
+   "punct": "!",
+   "literal": [
+    [
+     "Welcome"
+    ],
+    [
+     "to"
+    ],
+    [
+     "Rome,"
+    ],
+    [
+     "Marco"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "moved": [],
+   "wrong": [
+    "Benvenuto in Roma, Marco!",
+    "Benvenuta a Roma, Marco!"
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "a",
+     "in",
+     "di"
+    ]
+   }
+  },
+  {
+   "id": "ciao-u1-62",
+   "topic": "talk",
+   "concepts": [
+    "gender"
+   ],
+   "chunks": [
+    "benvenuto"
+   ],
+   "text": "Benvenuta, Emma!",
+   "means": "Welcome, Emma!",
+   "words": [
+    [
+     "Benvenuta,"
+    ],
+    [
+     "Emma"
+    ]
+   ],
+   "punct": "!",
+   "literal": [
+    [
+     "Welcome,"
+    ],
+    [
+     "Emma"
+    ]
+   ],
+   "english": [
+    0,
+    1
+   ],
+   "moved": [],
+   "wrong": [
+    "Benvenuto, Emma!",
+    "Benvenute, Emma!"
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Benvenuta,",
+     "Benvenuto,",
+     "Benvenuti,"
+    ]
+   }
+  },
+  {
+   "id": "ciao-u1-63",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "ti-presento"
+   ],
+   "text": "Ti presento Sara.",
+   "means": "This is Sara.",
+   "words": [
+    [
+     "Ti"
+    ],
+    [
+     "presento"
+    ],
+    [
+     "Sara"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "I introduce to you"
+    ],
+    [
+     "Sara"
+    ]
+   ],
+   "english": [
+    0,
+    1
+   ],
+   "moved": [],
+   "wrong": [
+    "Te presento Sara.",
+    "Tu presento Sara."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "presento",
+     "sono",
+     "abito"
+    ]
+   }
+  },
+  {
+   "id": "ciao-u1-64",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "ti-presento"
+   ],
+   "text": "Emma, ti presento Marco e Giulia.",
+   "means": "Emma, this is Marco and Giulia.",
+   "words": [
+    [
+     "Emma,"
+    ],
+    [
+     "ti"
+    ],
+    [
+     "presento"
+    ],
+    [
+     "Marco"
+    ],
+    [
+     "e",
+     "e"
+    ],
+    [
+     "Giulia"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "Emma,"
+    ],
+    [
+     "I introduce to you"
+    ],
+    [
+     "Marco"
+    ],
+    [
+     "and"
+    ],
+    [
+     "Giulia"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "moved": [],
+   "wrong": [
+    "Emma, te presento Marco e Giulia.",
+    "Emma, ti presento Marco y Giulia."
+   ],
+   "gap": {
+    "index": 4,
+    "options": [
+     "e",
+     "è",
+     "in"
+    ]
+   }
+  },
+  {
+   "id": "ciao-u1-65",
+   "topic": "talk",
+   "concepts": [
+    "no-subject"
+   ],
+   "chunks": [
+    "vengo-da"
+   ],
+   "text": "Vengo da Milano.",
+   "means": "I come from Milan.",
+   "words": [
+    [
+     "Vengo"
+    ],
+    [
+     "da"
+    ],
+    [
+     "Milano"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "I come from"
+    ],
+    [
+     "Milan"
+    ]
+   ],
+   "english": [
+    0,
+    1
+   ],
+   "moved": [],
+   "wrong": [
+    "Vengo di Milano.",
+    "Viengo da Milano."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "da",
+     "di",
+     "in"
+    ]
+   }
+  },
+  {
+   "id": "ciao-u1-66",
+   "topic": "talk",
+   "concepts": [
+    "negation"
+   ],
+   "chunks": [
+    "vengo-da"
+   ],
+   "text": "Non sono italiana, vengo da Madrid.",
+   "means": "I'm not Italian, I come from Madrid.",
+   "words": [
+    [
+     "Non",
+     "non"
+    ],
+    [
+     "sono",
+     "essere"
+    ],
+    [
+     "italiana,",
+     "italiano"
+    ],
+    [
+     "vengo"
+    ],
+    [
+     "da"
+    ],
+    [
+     "Madrid"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "Not"
+    ],
+    [
+     "I am"
+    ],
+    [
+     "Italian,"
+    ],
+    [
+     "I come from"
+    ],
+    [
+     "Madrid"
+    ]
+   ],
+   "english": [
+    1,
+    0,
+    2,
+    3,
+    4
+   ],
+   "moved": [
+    "Non"
+   ],
+   "wrong": [
+    "Non sono italiana, vengo di Madrid.",
+    "Sono non italiana, vengo da Madrid."
+   ],
+   "gap": {
+    "index": 3,
+    "options": [
+     "vengo",
+     "sono",
+     "abito"
+    ]
+   }
+  },
+  {
+   "id": "ciao-u1-67",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "mi-scusi",
+    "non-importa"
+   ],
+   "text": "Mi scusi! Non importa.",
+   "means": "I'm sorry! It doesn't matter. (polite)",
+   "words": [
+    [
+     "Mi"
+    ],
+    [
+     "scusi!"
+    ],
+    [
+     "Non"
+    ],
+    [
+     "importa"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "Excuse me!"
+    ],
+    [
+     "It doesn't matter"
+    ]
+   ],
+   "english": [
+    0,
+    1
+   ],
+   "moved": [],
+   "wrong": [
+    "Mi scusi! No importa.",
+    "Me scusi! Non importa."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "Non",
+     "No",
+     "Di"
+    ]
+   }
+  },
+  {
+   "id": "ciao-u1-68",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "non-importa",
+    "va-benissimo"
+   ],
+   "text": "Non importa, Luca, va benissimo!",
+   "means": "It doesn't matter, Luca, that's perfectly fine!",
+   "words": [
+    [
+     "Non"
+    ],
+    [
+     "importa,"
+    ],
+    [
+     "Luca,"
+    ],
+    [
+     "va"
+    ],
+    [
+     "benissimo"
+    ]
+   ],
+   "punct": "!",
+   "literal": [
+    [
+     "It doesn't matter,"
+    ],
+    [
+     "Luca,"
+    ],
+    [
+     "that's perfectly fine"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2
+   ],
+   "moved": [],
+   "wrong": [
+    "Non importa, Luca, va benissima!",
+    "No importa, Luca, va benissimo!"
+   ],
+   "gap": {
+    "index": 4,
+    "options": [
+     "benissimo",
+     "molto",
+     "di"
+    ]
+   }
+  },
+  {
+   "id": "ciao-u1-69",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "non-c-e-problema"
+   ],
+   "text": "Sì, non c'è problema!",
+   "means": "Yes, no problem!",
+   "words": [
+    [
+     "Sì,",
+     "sì"
+    ],
+    [
+     "non"
+    ],
+    [
+     "c'è"
+    ],
+    [
+     "problema"
+    ]
+   ],
+   "punct": "!",
+   "literal": [
+    [
+     "Yes,"
+    ],
+    [
+     "no problem"
+    ]
+   ],
+   "english": [
+    0,
+    1
+   ],
+   "moved": [],
+   "wrong": [
+    "Sì, no c'è problema!",
+    "Sì, non è c'è problema!"
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "non",
+     "no",
+     "e"
+    ]
+   }
+  },
+  {
+   "id": "ciao-u1-70",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "non-c-e-problema"
+   ],
+   "text": "Sì, Paolo, non c'è problema!",
+   "means": "Yes, Paolo, no problem!",
+   "words": [
+    [
+     "Sì,",
+     "sì"
+    ],
+    [
+     "Paolo,"
+    ],
+    [
+     "non"
+    ],
+    [
+     "c'è"
+    ],
+    [
+     "problema"
+    ]
+   ],
+   "punct": "!",
+   "literal": [
+    [
+     "Yes,"
+    ],
+    [
+     "Paolo,"
+    ],
+    [
+     "no problem"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2
+   ],
+   "moved": [],
+   "wrong": [
+    "Sì, Paolo, no c'è problema!",
+    "Sì, Paolo, non c'è problemo!"
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "non",
+     "no",
+     "e"
+    ]
+   }
+  },
+  {
+   "id": "ciao-u1-71",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "non-fa-niente"
+   ],
+   "text": "Non fa niente, Sara.",
+   "means": "Never mind, Sara.",
+   "words": [
+    [
+     "Non"
+    ],
+    [
+     "fa"
+    ],
+    [
+     "niente,"
+    ],
+    [
+     "Sara"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "Never mind,"
+    ],
+    [
+     "Sara"
+    ]
+   ],
+   "english": [
+    0,
+    1
+   ],
+   "moved": [],
+   "wrong": [
+    "No fa niente, Sara.",
+    "Non fa nienta, Sara."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Non",
+     "No",
+     "Di"
+    ]
+   }
+  },
+  {
+   "id": "ciao-u1-72",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "non-fa-niente"
+   ],
+   "text": "No, no, non fa niente!",
+   "means": "No, no, never mind!",
+   "words": [
+    [
+     "No,",
+     "no"
+    ],
+    [
+     "no,",
+     "no"
+    ],
+    [
+     "non"
+    ],
+    [
+     "fa"
+    ],
+    [
+     "niente"
+    ]
+   ],
+   "punct": "!",
+   "literal": [
+    [
+     "No,"
+    ],
+    [
+     "no,"
+    ],
+    [
+     "never mind"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2
+   ],
+   "moved": [],
+   "wrong": [
+    "No, no, no fa niente!",
+    "No, no, non fa nienta!"
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "non",
+     "sì",
+     "di"
+    ]
+   }
+  },
+  {
+   "id": "ciao-u1-73",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "come-va",
+    "tutto-a-posto"
+   ],
+   "text": "Come va? Tutto a posto!",
+   "means": "How's it going? Everything's fine!",
+   "words": [
+    [
+     "Come"
+    ],
+    [
+     "va?"
+    ],
+    [
+     "Tutto"
+    ],
+    [
+     "a"
+    ],
+    [
+     "posto"
+    ]
+   ],
+   "punct": "!",
+   "literal": [
+    [
+     "How's it going?"
+    ],
+    [
+     "Everything's fine"
+    ]
+   ],
+   "english": [
+    0,
+    1
+   ],
+   "moved": [],
+   "wrong": [
+    "Come va? Tutto in posto!",
+    "Coma va? Tutto a posto!"
+   ],
+   "gap": {
+    "index": 3,
+    "options": [
+     "a",
+     "in",
+     "di"
+    ]
+   }
+  },
+  {
+   "id": "ciao-u1-74",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "tutto-a-posto",
+    "e-tu"
+   ],
+   "text": "Tutto a posto, e tu?",
+   "means": "Everything's fine, and you?",
+   "words": [
+    [
+     "Tutto"
+    ],
+    [
+     "a"
+    ],
+    [
+     "posto,"
+    ],
+    [
+     "e"
+    ],
+    [
+     "tu"
+    ]
+   ],
+   "punct": "?",
+   "literal": [
+    [
+     "Everything's fine,"
+    ],
+    [
+     "and you"
+    ]
+   ],
+   "english": [
+    0,
+    1
+   ],
+   "moved": [],
+   "wrong": [
+    "Tutto a posto, e ti?",
+    "Tutto in posto, e tu?"
+   ],
+   "gap": {
+    "index": 4,
+    "options": [
+     "tu",
+     "sei",
+     "sono"
+    ]
+   }
+  },
+  {
+   "id": "ciao-u1-75",
+   "topic": "talk",
+   "concepts": [],
+   "chunks": [
+    "va-benissimo",
+    "a-domani"
+   ],
+   "text": "Va benissimo, a domani!",
+   "means": "That's great, see you tomorrow!",
+   "words": [
+    [
+     "Va"
+    ],
+    [
+     "benissimo,"
+    ],
+    [
+     "a"
+    ],
+    [
+     "domani"
+    ]
+   ],
+   "punct": "!",
+   "literal": [
+    [
+     "That's great,"
+    ],
+    [
+     "see you tomorrow"
+    ]
+   ],
+   "english": [
+    0,
+    1
+   ],
+   "moved": [],
+   "wrong": [
+    "Va benissima, a domani!",
+    "Va benissimo, in domani!"
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Va",
+     "Sono",
+     "Sei"
     ]
    }
   },
@@ -11279,6 +13761,2373 @@
      "non",
      "anche",
      "molto"
+    ]
+   }
+  },
+  {
+   "id": "lavoro-85",
+   "topic": "work",
+   "concepts": [],
+   "chunks": [
+    "buongiorno"
+   ],
+   "text": "Buongiorno, dottore!",
+   "means": "Good morning, doctor!",
+   "words": [
+    [
+     "Buongiorno,"
+    ],
+    [
+     "dottore",
+     "dottore"
+    ]
+   ],
+   "punct": "!",
+   "literal": [
+    [
+     "Good morning,"
+    ],
+    [
+     "doctor"
+    ]
+   ],
+   "english": [
+    0,
+    1
+   ],
+   "moved": [],
+   "wrong": [
+    "Buongiorno, dottoro!",
+    "Buongiorna, dottore!"
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "dottore",
+     "lavoro",
+     "ufficio"
+    ]
+   }
+  },
+  {
+   "id": "lavoro-86",
+   "topic": "work",
+   "concepts": [
+    "present"
+   ],
+   "text": "Il dottore lavora in ospedale.",
+   "means": "The doctor works at the hospital.",
+   "words": [
+    [
+     "Il",
+     "il"
+    ],
+    [
+     "dottore",
+     "dottore"
+    ],
+    [
+     "lavora",
+     "lavorare"
+    ],
+    [
+     "in",
+     "in"
+    ],
+    [
+     "ospedale",
+     "ospedale"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "The doctor"
+    ],
+    [
+     "works"
+    ],
+    [
+     "in"
+    ],
+    [
+     "hospital"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "moved": [],
+   "wrong": [
+    "Lo dottore lavora in ospedale.",
+    "Il dottore lavora a ospedale."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Il",
+     "Lo",
+     "La"
+    ]
+   }
+  },
+  {
+   "id": "lavoro-87",
+   "topic": "work",
+   "concepts": [],
+   "chunks": [
+    "arrivederci",
+    "grazie-mille"
+   ],
+   "text": "Arrivederci, dottoressa, grazie mille!",
+   "means": "Goodbye, doctor, thanks a lot!",
+   "words": [
+    [
+     "Arrivederci,"
+    ],
+    [
+     "dottoressa,",
+     "dottoressa"
+    ],
+    [
+     "grazie"
+    ],
+    [
+     "mille"
+    ]
+   ],
+   "punct": "!",
+   "literal": [
+    [
+     "Goodbye,"
+    ],
+    [
+     "doctor,"
+    ],
+    [
+     "thanks a lot"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2
+   ],
+   "moved": [],
+   "wrong": [
+    "Arrivederci, dottora, grazie mille!",
+    "Arrivederci, dottoressa, grazie milla!"
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "dottoressa,",
+     "scuola,",
+     "lingua,"
+    ]
+   }
+  },
+  {
+   "id": "lavoro-88",
+   "topic": "work",
+   "concepts": [
+    "gender"
+   ],
+   "text": "La dottoressa è francese.",
+   "means": "The doctor is French.",
+   "words": [
+    [
+     "La",
+     "il"
+    ],
+    [
+     "dottoressa",
+     "dottoressa"
+    ],
+    [
+     "è",
+     "essere"
+    ],
+    [
+     "francese",
+     "francese"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "The doctor"
+    ],
+    [
+     "is"
+    ],
+    [
+     "French"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2
+   ],
+   "moved": [],
+   "wrong": [
+    "Il dottoressa è francese.",
+    "La dottoressa è francesa."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "La",
+     "Il",
+     "Lo"
+    ]
+   }
+  },
+  {
+   "id": "lavoro-89",
+   "topic": "work",
+   "concepts": [
+    "no-subject"
+   ],
+   "text": "Faccio il dentista a Roma.",
+   "means": "I'm a dentist in Rome.",
+   "words": [
+    [
+     "Faccio",
+     "fare"
+    ],
+    [
+     "il",
+     "il"
+    ],
+    [
+     "dentista",
+     "dentista"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "Roma"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "I do"
+    ],
+    [
+     "the dentist"
+    ],
+    [
+     "in"
+    ],
+    [
+     "Rome"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "moved": [],
+   "wrong": [
+    "Faccio dentista a Roma.",
+    "Faccio il dentista in Roma."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "il",
+     "lo",
+     "uno"
+    ]
+   }
+  },
+  {
+   "id": "lavoro-90",
+   "topic": "work",
+   "concepts": [
+    "present"
+   ],
+   "text": "Anna è dentista, lavora a Milano.",
+   "means": "Anna is a dentist, she works in Milan.",
+   "words": [
+    [
+     "Anna"
+    ],
+    [
+     "è",
+     "essere"
+    ],
+    [
+     "dentista,",
+     "dentista"
+    ],
+    [
+     "lavora",
+     "lavorare"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "Milano"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "Anna"
+    ],
+    [
+     "is"
+    ],
+    [
+     "dentist,"
+    ],
+    [
+     "works"
+    ],
+    [
+     "in"
+    ],
+    [
+     "Milan"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "moved": [],
+   "wrong": [
+    "Anna è dentisto, lavora a Milano.",
+    "Anna è dentista, lavora in Milano."
+   ],
+   "gap": {
+    "index": 3,
+    "options": [
+     "lavora",
+     "lavori",
+     "lavoro"
+    ]
+   }
+  },
+  {
+   "id": "lavoro-91",
+   "topic": "work",
+   "concepts": [
+    "present"
+   ],
+   "text": "Paolo fa l'operaio.",
+   "means": "Paolo is a factory worker.",
+   "words": [
+    [
+     "Paolo"
+    ],
+    [
+     "fa",
+     "fare"
+    ],
+    [
+     "l'operaio",
+     "operaio"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "Paolo"
+    ],
+    [
+     "does"
+    ],
+    [
+     "the worker"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2
+   ],
+   "moved": [],
+   "wrong": [
+    "Paolo fa il operaio.",
+    "Paolo fa operaio."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "fa",
+     "fai",
+     "faccio"
+    ]
+   }
+  },
+  {
+   "id": "lavoro-92",
+   "topic": "work",
+   "concepts": [
+    "present"
+   ],
+   "text": "Luca e Marco sono operai.",
+   "means": "Luca and Marco are factory workers.",
+   "words": [
+    [
+     "Luca"
+    ],
+    [
+     "e",
+     "e"
+    ],
+    [
+     "Marco"
+    ],
+    [
+     "sono",
+     "essere"
+    ],
+    [
+     "operai",
+     "operaio"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "Luca"
+    ],
+    [
+     "and"
+    ],
+    [
+     "Marco"
+    ],
+    [
+     "are"
+    ],
+    [
+     "workers"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "moved": [],
+   "wrong": [
+    "Luca e Marco sono operaio.",
+    "Luca e Marco è operai."
+   ],
+   "gap": {
+    "index": 3,
+    "options": [
+     "sono",
+     "è",
+     "siamo"
+    ]
+   }
+  },
+  {
+   "id": "lavoro-93",
+   "topic": "work",
+   "concepts": [
+    "present"
+   ],
+   "text": "Lucia fa la casalinga.",
+   "means": "Lucia is a housewife.",
+   "words": [
+    [
+     "Lucia"
+    ],
+    [
+     "fa",
+     "fare"
+    ],
+    [
+     "la",
+     "il"
+    ],
+    [
+     "casalinga",
+     "casalinga"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "Lucia"
+    ],
+    [
+     "does"
+    ],
+    [
+     "the housewife"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2
+   ],
+   "moved": [],
+   "wrong": [
+    "Lucia fa il casalinga.",
+    "Lucia fa casalinga."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "la",
+     "il",
+     "lo"
+    ]
+   }
+  },
+  {
+   "id": "lavoro-94",
+   "topic": "work",
+   "concepts": [
+    "present"
+   ],
+   "text": "La casalinga lavora molto.",
+   "means": "The housewife works a lot.",
+   "words": [
+    [
+     "La",
+     "il"
+    ],
+    [
+     "casalinga",
+     "casalinga"
+    ],
+    [
+     "lavora",
+     "lavorare"
+    ],
+    [
+     "molto",
+     "molto"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "The housewife"
+    ],
+    [
+     "works"
+    ],
+    [
+     "a lot"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2
+   ],
+   "moved": [],
+   "wrong": [
+    "La casalinga lavora molta.",
+    "La casalinga lavoro molto."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "casalinga",
+     "lavoro",
+     "ufficio"
+    ]
+   }
+  },
+  {
+   "id": "lavoro-95",
+   "topic": "work",
+   "concepts": [
+    "present"
+   ],
+   "text": "Elena fa la badante.",
+   "means": "Elena is a carer.",
+   "words": [
+    [
+     "Elena"
+    ],
+    [
+     "fa",
+     "fare"
+    ],
+    [
+     "la",
+     "il"
+    ],
+    [
+     "badante",
+     "badante"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "Elena"
+    ],
+    [
+     "does"
+    ],
+    [
+     "the carer"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2
+   ],
+   "moved": [],
+   "wrong": [
+    "Elena fa il badante.",
+    "Elena fa badante."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "la",
+     "il",
+     "lo"
+    ]
+   }
+  },
+  {
+   "id": "lavoro-96",
+   "topic": "work",
+   "concepts": [
+    "gender"
+   ],
+   "text": "La badante è spagnola.",
+   "means": "The carer is Spanish.",
+   "words": [
+    [
+     "La",
+     "il"
+    ],
+    [
+     "badante",
+     "badante"
+    ],
+    [
+     "è",
+     "essere"
+    ],
+    [
+     "spagnola",
+     "spagnolo"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "The carer"
+    ],
+    [
+     "is"
+    ],
+    [
+     "Spanish"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2
+   ],
+   "moved": [],
+   "wrong": [
+    "La badante è spagnolo.",
+    "La badanta è spagnola."
+   ],
+   "gap": {
+    "index": 3,
+    "options": [
+     "spagnola",
+     "spagnolo",
+     "italiano"
+    ]
+   }
+  },
+  {
+   "id": "lavoro-97",
+   "topic": "work",
+   "concepts": [
+    "no-subject"
+   ],
+   "text": "Sono studentessa e faccio la baby-sitter.",
+   "means": "I'm a student and I work as a babysitter.",
+   "words": [
+    [
+     "Sono",
+     "essere"
+    ],
+    [
+     "studentessa",
+     "studente"
+    ],
+    [
+     "e",
+     "e"
+    ],
+    [
+     "faccio",
+     "fare"
+    ],
+    [
+     "la",
+     "il"
+    ],
+    [
+     "baby-sitter",
+     "baby-sitter"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "I am"
+    ],
+    [
+     "student"
+    ],
+    [
+     "and"
+    ],
+    [
+     "I do"
+    ],
+    [
+     "the babysitter"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "moved": [],
+   "wrong": [
+    "Sono studentessa e faccio baby-sitter.",
+    "Sono studentessa e fa la baby-sitter io."
+   ],
+   "gap": {
+    "index": 4,
+    "options": [
+     "la",
+     "lo",
+     "un"
+    ]
+   }
+  },
+  {
+   "id": "lavoro-98",
+   "topic": "work",
+   "concepts": [
+    "present"
+   ],
+   "text": "La baby-sitter parla inglese.",
+   "means": "The babysitter speaks English.",
+   "words": [
+    [
+     "La",
+     "il"
+    ],
+    [
+     "baby-sitter",
+     "baby-sitter"
+    ],
+    [
+     "parla",
+     "parlare"
+    ],
+    [
+     "inglese",
+     "inglese"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "The babysitter"
+    ],
+    [
+     "speaks"
+    ],
+    [
+     "English"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2
+   ],
+   "moved": [],
+   "wrong": [
+    "La baby-sitter parli inglese.",
+    "La baby-sitter parla inglesa."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "parla",
+     "parli",
+     "parlo"
+    ]
+   }
+  },
+  {
+   "id": "lavoro-99",
+   "topic": "work",
+   "concepts": [
+    "present"
+   ],
+   "text": "Irina fa la colf a Roma.",
+   "means": "Irina is a domestic worker in Rome.",
+   "words": [
+    [
+     "Irina"
+    ],
+    [
+     "fa",
+     "fare"
+    ],
+    [
+     "la",
+     "il"
+    ],
+    [
+     "colf",
+     "colf"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "Roma"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "Irina"
+    ],
+    [
+     "does"
+    ],
+    [
+     "the domestic worker"
+    ],
+    [
+     "in"
+    ],
+    [
+     "Rome"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "moved": [],
+   "wrong": [
+    "Irina fa la colf in Roma.",
+    "Irina fa colf a Roma."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "la",
+     "il",
+     "lo"
+    ]
+   }
+  },
+  {
+   "id": "lavoro-100",
+   "topic": "work",
+   "concepts": [
+    "present"
+   ],
+   "text": "Anche Giulia fa la colf.",
+   "means": "Giulia is a domestic worker too.",
+   "words": [
+    [
+     "Anche",
+     "anche"
+    ],
+    [
+     "Giulia"
+    ],
+    [
+     "fa",
+     "fare"
+    ],
+    [
+     "la",
+     "il"
+    ],
+    [
+     "colf",
+     "colf"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "Also"
+    ],
+    [
+     "Giulia"
+    ],
+    [
+     "does"
+    ],
+    [
+     "the domestic worker"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "moved": [],
+   "wrong": [
+    "Anche Giulia fa il colf.",
+    "Anche Giulia fai la colf."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "fa",
+     "fai",
+     "faccio"
+    ]
+   }
+  },
+  {
+   "id": "lavoro-101",
+   "topic": "work",
+   "concepts": [
+    "question"
+   ],
+   "text": "Chi è il capo qui?",
+   "means": "Who's the boss here?",
+   "words": [
+    [
+     "Chi",
+     "chi"
+    ],
+    [
+     "è",
+     "essere"
+    ],
+    [
+     "il",
+     "il"
+    ],
+    [
+     "capo",
+     "capo"
+    ],
+    [
+     "qui",
+     "qui"
+    ]
+   ],
+   "punct": "?",
+   "literal": [
+    [
+     "Who"
+    ],
+    [
+     "is"
+    ],
+    [
+     "the boss"
+    ],
+    [
+     "here"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "moved": [],
+   "wrong": [
+    "Chi è lo capo qui?",
+    "Chi sei il capo qui?"
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Chi",
+     "Che",
+     "Di"
+    ]
+   }
+  },
+  {
+   "id": "lavoro-102",
+   "topic": "work",
+   "concepts": [
+    "present"
+   ],
+   "text": "Il capo è in ufficio.",
+   "means": "The boss is at the office.",
+   "words": [
+    [
+     "Il",
+     "il"
+    ],
+    [
+     "capo",
+     "capo"
+    ],
+    [
+     "è",
+     "essere"
+    ],
+    [
+     "in",
+     "in"
+    ],
+    [
+     "ufficio",
+     "ufficio"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "The boss"
+    ],
+    [
+     "is"
+    ],
+    [
+     "in"
+    ],
+    [
+     "office"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "moved": [],
+   "wrong": [
+    "Il capo è a ufficio.",
+    "Lo capo è in ufficio."
+   ],
+   "gap": {
+    "index": 3,
+    "options": [
+     "in",
+     "a",
+     "di"
+    ]
+   }
+  },
+  {
+   "id": "lavoro-103",
+   "topic": "work",
+   "concepts": [
+    "question"
+   ],
+   "chunks": [
+    "ciao",
+    "che-lavoro-fai"
+   ],
+   "text": "Ciao, che lavoro fai?",
+   "means": "Hi, what's your job?",
+   "words": [
+    [
+     "Ciao,"
+    ],
+    [
+     "che"
+    ],
+    [
+     "lavoro"
+    ],
+    [
+     "fai"
+    ]
+   ],
+   "punct": "?",
+   "literal": [
+    [
+     "Hi,"
+    ],
+    [
+     "what job do you do"
+    ]
+   ],
+   "english": [
+    0,
+    1
+   ],
+   "moved": [],
+   "wrong": [
+    "Ciao, chi lavoro fai?",
+    "Ciao, che lavoro fa tu?"
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "che",
+     "chi",
+     "dove"
+    ]
+   }
+  },
+  {
+   "id": "lavoro-104",
+   "topic": "work",
+   "concepts": [
+    "question"
+   ],
+   "chunks": [
+    "che-lavoro-fai"
+   ],
+   "text": "E tu, che lavoro fai adesso?",
+   "means": "And you, what's your job now?",
+   "words": [
+    [
+     "E",
+     "e"
+    ],
+    [
+     "tu,",
+     "tu"
+    ],
+    [
+     "che"
+    ],
+    [
+     "lavoro"
+    ],
+    [
+     "fai"
+    ],
+    [
+     "adesso",
+     "adesso"
+    ]
+   ],
+   "punct": "?",
+   "literal": [
+    [
+     "And"
+    ],
+    [
+     "you,"
+    ],
+    [
+     "what job do you do"
+    ],
+    [
+     "now"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "moved": [],
+   "wrong": [
+    "E ti, che lavoro fai adesso?",
+    "E tu, chi lavoro fai adesso?"
+   ],
+   "gap": {
+    "index": 5,
+    "options": [
+     "adesso",
+     "un",
+     "il"
+    ]
+   }
+  },
+  {
+   "id": "lavoro-105",
+   "topic": "work",
+   "concepts": [
+    "no-subject"
+   ],
+   "chunks": [
+    "faccio-il"
+   ],
+   "text": "Faccio il commesso.",
+   "means": "I work as a shop assistant.",
+   "words": [
+    [
+     "Faccio"
+    ],
+    [
+     "il"
+    ],
+    [
+     "commesso",
+     "commesso"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "I do the"
+    ],
+    [
+     "shop assistant"
+    ]
+   ],
+   "english": [
+    0,
+    1
+   ],
+   "moved": [],
+   "wrong": [
+    "Faccio lo commesso.",
+    "Faccio commesso."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "il",
+     "lo",
+     "la"
+    ]
+   }
+  },
+  {
+   "id": "lavoro-106",
+   "topic": "work",
+   "concepts": [
+    "no-subject"
+   ],
+   "chunks": [
+    "faccio-il"
+   ],
+   "text": "Faccio il cuoco in un albergo.",
+   "means": "I work as a cook in a hotel.",
+   "words": [
+    [
+     "Faccio"
+    ],
+    [
+     "il"
+    ],
+    [
+     "cuoco",
+     "cuoco"
+    ],
+    [
+     "in",
+     "in"
+    ],
+    [
+     "un",
+     "uno"
+    ],
+    [
+     "albergo",
+     "albergo"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "I do the"
+    ],
+    [
+     "cook"
+    ],
+    [
+     "in"
+    ],
+    [
+     "a"
+    ],
+    [
+     "hotel"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "moved": [],
+   "wrong": [
+    "Faccio lo cuoco in un albergo.",
+    "Faccio il cuoco in una albergo."
+   ],
+   "gap": {
+    "index": 4,
+    "options": [
+     "un",
+     "una",
+     "uno"
+    ]
+   }
+  },
+  {
+   "id": "lavoro-107",
+   "topic": "work",
+   "concepts": [
+    "no-subject"
+   ],
+   "chunks": [
+    "cercare-lavoro"
+   ],
+   "text": "Cerco lavoro a Milano.",
+   "means": "I'm looking for work in Milan.",
+   "words": [
+    [
+     "Cerco"
+    ],
+    [
+     "lavoro"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "Milano"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "I look for work"
+    ],
+    [
+     "in"
+    ],
+    [
+     "Milan"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2
+   ],
+   "moved": [],
+   "wrong": [
+    "Cerco lavoro in Milano.",
+    "Cerco di lavoro a Milano."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "a",
+     "in",
+     "di"
+    ]
+   }
+  },
+  {
+   "id": "lavoro-108",
+   "topic": "work",
+   "concepts": [
+    "present"
+   ],
+   "chunks": [
+    "cercare-lavoro"
+   ],
+   "text": "Anche Luca cerca lavoro.",
+   "means": "Luca is looking for work too.",
+   "words": [
+    [
+     "Anche",
+     "anche"
+    ],
+    [
+     "Luca"
+    ],
+    [
+     "cerca"
+    ],
+    [
+     "lavoro"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "Also"
+    ],
+    [
+     "Luca"
+    ],
+    [
+     "looks for work"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2
+   ],
+   "moved": [],
+   "wrong": [
+    "Anche Luca cerco lavoro.",
+    "Anche Luca cerca di lavoro."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Anche",
+     "In",
+     "Di"
+    ]
+   }
+  },
+  {
+   "id": "lavoro-109",
+   "topic": "work",
+   "concepts": [
+    "no-subject"
+   ],
+   "chunks": [
+    "cercare-lavoro"
+   ],
+   "text": "Sono disoccupato, cerco lavoro.",
+   "means": "I'm unemployed, I'm looking for work.",
+   "words": [
+    [
+     "Sono",
+     "essere"
+    ],
+    [
+     "disoccupato,",
+     "disoccupato"
+    ],
+    [
+     "cerco"
+    ],
+    [
+     "lavoro"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "I am"
+    ],
+    [
+     "unemployed,"
+    ],
+    [
+     "I look for work"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2
+   ],
+   "moved": [],
+   "wrong": [
+    "Faccio disoccupato, cerco lavoro.",
+    "Sono disoccupato, cerco di lavoro."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Sono",
+     "Faccio",
+     "Abito"
+    ]
+   }
+  },
+  {
+   "id": "lavoro-110",
+   "topic": "work",
+   "concepts": [
+    "gender"
+   ],
+   "text": "Sara è disoccupata.",
+   "means": "Sara is unemployed.",
+   "words": [
+    [
+     "Sara"
+    ],
+    [
+     "è",
+     "essere"
+    ],
+    [
+     "disoccupata",
+     "disoccupato"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "Sara"
+    ],
+    [
+     "is"
+    ],
+    [
+     "unemployed"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2
+   ],
+   "moved": [],
+   "wrong": [
+    "Sara è disoccupato.",
+    "Sara fa disoccupata."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "disoccupata",
+     "disoccupato",
+     "italiano"
+    ]
+   }
+  },
+  {
+   "id": "lavoro-111",
+   "topic": "work",
+   "concepts": [
+    "present"
+   ],
+   "text": "Luca lavora in fabbrica.",
+   "means": "Luca works in a factory.",
+   "words": [
+    [
+     "Luca"
+    ],
+    [
+     "lavora",
+     "lavorare"
+    ],
+    [
+     "in",
+     "in"
+    ],
+    [
+     "fabbrica",
+     "fabbrica"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "Luca"
+    ],
+    [
+     "works"
+    ],
+    [
+     "in"
+    ],
+    [
+     "factory"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "moved": [],
+   "wrong": [
+    "Luca lavoro in fabbrica.",
+    "Luca lavora a fabbrica."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "in",
+     "a",
+     "di"
+    ]
+   }
+  },
+  {
+   "id": "lavoro-112",
+   "topic": "work",
+   "concepts": [
+    "no-subject"
+   ],
+   "text": "Lavoro in una fabbrica.",
+   "means": "I work in a factory.",
+   "words": [
+    [
+     "Lavoro",
+     "lavoro"
+    ],
+    [
+     "in",
+     "in"
+    ],
+    [
+     "una",
+     "uno"
+    ],
+    [
+     "fabbrica",
+     "fabbrica"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "I work"
+    ],
+    [
+     "in"
+    ],
+    [
+     "a"
+    ],
+    [
+     "factory"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "moved": [],
+   "wrong": [
+    "Lavoro in un fabbrica.",
+    "Lavoro di una fabbrica."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "una",
+     "un",
+     "uno"
+    ]
+   }
+  },
+  {
+   "id": "lavoro-113",
+   "topic": "work",
+   "concepts": [
+    "present"
+   ],
+   "text": "Paolo lavora in un cantiere.",
+   "means": "Paolo works on a building site.",
+   "words": [
+    [
+     "Paolo"
+    ],
+    [
+     "lavora",
+     "lavorare"
+    ],
+    [
+     "in",
+     "in"
+    ],
+    [
+     "un",
+     "uno"
+    ],
+    [
+     "cantiere",
+     "cantiere"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "Paolo"
+    ],
+    [
+     "works"
+    ],
+    [
+     "in"
+    ],
+    [
+     "a"
+    ],
+    [
+     "building site"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "moved": [],
+   "wrong": [
+    "Paolo lavora in una cantiere.",
+    "Paolo lavora in uno cantiere."
+   ],
+   "gap": {
+    "index": 3,
+    "options": [
+     "un",
+     "una",
+     "uno"
+    ]
+   }
+  },
+  {
+   "id": "lavoro-114",
+   "topic": "work",
+   "concepts": [
+    "present"
+   ],
+   "text": "Il cantiere è a Roma.",
+   "means": "The building site is in Rome.",
+   "words": [
+    [
+     "Il",
+     "il"
+    ],
+    [
+     "cantiere",
+     "cantiere"
+    ],
+    [
+     "è",
+     "essere"
+    ],
+    [
+     "a",
+     "a"
+    ],
+    [
+     "Roma"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "The building site"
+    ],
+    [
+     "is"
+    ],
+    [
+     "in"
+    ],
+    [
+     "Rome"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "moved": [],
+   "wrong": [
+    "Lo cantiere è a Roma.",
+    "Il cantiere è in Roma."
+   ],
+   "gap": {
+    "index": 0,
+    "options": [
+     "Il",
+     "Lo",
+     "La"
+    ]
+   }
+  },
+  {
+   "id": "lavoro-115",
+   "topic": "work",
+   "concepts": [
+    "present"
+   ],
+   "text": "Oggi il turno è facile.",
+   "means": "Today the shift is easy.",
+   "words": [
+    [
+     "Oggi",
+     "oggi"
+    ],
+    [
+     "il",
+     "il"
+    ],
+    [
+     "turno",
+     "turno"
+    ],
+    [
+     "è",
+     "essere"
+    ],
+    [
+     "facile",
+     "facile"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "Today"
+    ],
+    [
+     "the shift"
+    ],
+    [
+     "is"
+    ],
+    [
+     "easy"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "moved": [],
+   "wrong": [
+    "Oggi lo turno è facile.",
+    "Oggi il turno è facila."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "il",
+     "lo",
+     "la"
+    ]
+   }
+  },
+  {
+   "id": "lavoro-116",
+   "topic": "work",
+   "concepts": [
+    "no-subject"
+   ],
+   "text": "Faccio il turno con Paolo.",
+   "means": "I do the shift with Paolo.",
+   "words": [
+    [
+     "Faccio",
+     "fare"
+    ],
+    [
+     "il",
+     "il"
+    ],
+    [
+     "turno",
+     "turno"
+    ],
+    [
+     "con",
+     "con"
+    ],
+    [
+     "Paolo"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "I do"
+    ],
+    [
+     "the shift"
+    ],
+    [
+     "with"
+    ],
+    [
+     "Paolo"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "moved": [],
+   "wrong": [
+    "Faccio lo turno con Paolo.",
+    "Fa il turno con Paolo io."
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "il",
+     "lo",
+     "la"
+    ]
+   }
+  },
+  {
+   "id": "lavoro-117",
+   "topic": "work",
+   "concepts": [
+    "present"
+   ],
+   "chunks": [
+    "orario-di-lavoro"
+   ],
+   "text": "Sì, l'orario di lavoro è molto bello!",
+   "means": "Yes, the working hours are really nice!",
+   "words": [
+    [
+     "Sì,",
+     "sì"
+    ],
+    [
+     "l'orario"
+    ],
+    [
+     "di"
+    ],
+    [
+     "lavoro"
+    ],
+    [
+     "è",
+     "essere"
+    ],
+    [
+     "molto",
+     "molto"
+    ],
+    [
+     "bello",
+     "bello"
+    ]
+   ],
+   "punct": "!",
+   "literal": [
+    [
+     "Yes,"
+    ],
+    [
+     "the working hours"
+    ],
+    [
+     "is"
+    ],
+    [
+     "very"
+    ],
+    [
+     "nice"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "moved": [],
+   "wrong": [
+    "Sì, il orario di lavoro è molto bello!",
+    "Sì, l'orario di lavoro è molta bello!"
+   ],
+   "gap": {
+    "index": 5,
+    "options": [
+     "molto",
+     "di",
+     "in"
+    ]
+   }
+  },
+  {
+   "id": "lavoro-118",
+   "topic": "work",
+   "concepts": [
+    "negation"
+   ],
+   "chunks": [
+    "orario-di-lavoro"
+   ],
+   "text": "Qui l'orario di lavoro non è facile.",
+   "means": "The working hours here aren't easy.",
+   "words": [
+    [
+     "Qui",
+     "qui"
+    ],
+    [
+     "l'orario"
+    ],
+    [
+     "di"
+    ],
+    [
+     "lavoro"
+    ],
+    [
+     "non",
+     "non"
+    ],
+    [
+     "è",
+     "essere"
+    ],
+    [
+     "facile",
+     "facile"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "Here"
+    ],
+    [
+     "the working hours"
+    ],
+    [
+     "not"
+    ],
+    [
+     "is"
+    ],
+    [
+     "easy"
+    ]
+   ],
+   "english": [
+    1,
+    0,
+    3,
+    2,
+    4
+   ],
+   "moved": [
+    "non"
+   ],
+   "wrong": [
+    "Qui il orario di lavoro non è facile.",
+    "Qui l'orario di lavoro è non facile."
+   ],
+   "gap": {
+    "index": 4,
+    "options": [
+     "non",
+     "no",
+     "di"
+    ]
+   }
+  },
+  {
+   "id": "lavoro-119",
+   "topic": "work",
+   "concepts": [
+    "present"
+   ],
+   "chunks": [
+    "busta-paga"
+   ],
+   "text": "La busta paga è qui.",
+   "means": "The payslip is here.",
+   "words": [
+    [
+     "La"
+    ],
+    [
+     "busta"
+    ],
+    [
+     "paga"
+    ],
+    [
+     "è",
+     "essere"
+    ],
+    [
+     "qui",
+     "qui"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "The payslip"
+    ],
+    [
+     "is"
+    ],
+    [
+     "here"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2
+   ],
+   "moved": [],
+   "wrong": [
+    "Il busta paga è qui.",
+    "La busta paga è a qui."
+   ],
+   "gap": {
+    "index": 4,
+    "options": [
+     "qui",
+     "di",
+     "un"
+    ]
+   }
+  },
+  {
+   "id": "lavoro-120",
+   "topic": "work",
+   "concepts": [
+    "question"
+   ],
+   "chunks": [
+    "busta-paga"
+   ],
+   "text": "Di chi è la busta paga?",
+   "means": "Whose payslip is it?",
+   "words": [
+    [
+     "Di",
+     "di"
+    ],
+    [
+     "chi",
+     "chi"
+    ],
+    [
+     "è",
+     "essere"
+    ],
+    [
+     "la"
+    ],
+    [
+     "busta"
+    ],
+    [
+     "paga"
+    ]
+   ],
+   "punct": "?",
+   "literal": [
+    [
+     "Of"
+    ],
+    [
+     "whom"
+    ],
+    [
+     "is"
+    ],
+    [
+     "the payslip"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "moved": [],
+   "wrong": [
+    "Da chi è la busta paga?",
+    "Di chi è il busta paga?"
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "chi",
+     "che",
+     "come"
+    ]
+   }
+  },
+  {
+   "id": "lavoro-121",
+   "topic": "work",
+   "concepts": [
+    "present"
+   ],
+   "chunks": [
+    "busta-paga"
+   ],
+   "text": "I contributi sono in busta paga.",
+   "means": "The contributions are on the payslip.",
+   "words": [
+    [
+     "I",
+     "il"
+    ],
+    [
+     "contributi",
+     "contributo"
+    ],
+    [
+     "sono",
+     "essere"
+    ],
+    [
+     "in",
+     "in"
+    ],
+    [
+     "busta"
+    ],
+    [
+     "paga"
+    ]
+   ],
+   "punct": ".",
+   "literal": [
+    [
+     "The contributions"
+    ],
+    [
+     "are"
+    ],
+    [
+     "on"
+    ],
+    [
+     "the payslip"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "moved": [],
+   "wrong": [
+    "Gli contributi sono in busta paga.",
+    "I contributi è in busta paga."
+   ],
+   "gap": {
+    "index": 2,
+    "options": [
+     "sono",
+     "è",
+     "siamo"
+    ]
+   }
+  },
+  {
+   "id": "lavoro-122",
+   "topic": "work",
+   "concepts": [
+    "question"
+   ],
+   "text": "Cosa sono i contributi?",
+   "means": "What are social security contributions?",
+   "words": [
+    [
+     "Cosa",
+     "cosa"
+    ],
+    [
+     "sono",
+     "essere"
+    ],
+    [
+     "i",
+     "il"
+    ],
+    [
+     "contributi",
+     "contributo"
+    ]
+   ],
+   "punct": "?",
+   "literal": [
+    [
+     "What"
+    ],
+    [
+     "are"
+    ],
+    [
+     "the contributions"
+    ]
+   ],
+   "english": [
+    0,
+    1,
+    2
+   ],
+   "moved": [],
+   "wrong": [
+    "Cosa è i contributi?",
+    "Cosa sono il contributi?"
+   ],
+   "gap": {
+    "index": 1,
+    "options": [
+     "sono",
+     "è",
+     "sei"
     ]
    }
   },
@@ -108753,6 +113602,95 @@
    ]
   },
   {
+   "id": "buona-giornata",
+   "title": "Buona giornata!",
+   "unit": "ciao",
+   "theme": "talk",
+   "words": [],
+   "phrases": [
+    "come-va",
+    "buon-pomeriggio",
+    "buona-giornata",
+    "buona-serata",
+    "a-dopo",
+    "a-piu-tardi",
+    "molto-piacere",
+    "grazie-a-te",
+    "mi-scusi",
+    "anch-io",
+    "neanch-io"
+   ],
+   "concept": null,
+   "items": [
+    "ciao-u1-33",
+    "ciao-u1-34",
+    "ciao-u1-35",
+    "ciao-u1-36",
+    "ciao-u1-37",
+    "ciao-u1-38",
+    "ciao-u1-39",
+    "ciao-u1-40",
+    "ciao-u1-41",
+    "ciao-u1-42",
+    "ciao-u1-43",
+    "ciao-u1-44",
+    "ciao-u1-45",
+    "ciao-u1-46",
+    "ciao-u1-47",
+    "ciao-u1-48",
+    "ciao-u1-49",
+    "ciao-u1-50",
+    "ciao-u1-51",
+    "ciao-u1-52",
+    "ciao-u1-53",
+    "ciao-u1-54"
+   ]
+  },
+  {
+   "id": "avanti",
+   "title": "Avanti!",
+   "unit": "ciao",
+   "theme": "talk",
+   "words": [],
+   "phrases": [
+    "avanti",
+    "permesso",
+    "si-accomodi",
+    "benvenuto",
+    "ti-presento",
+    "vengo-da",
+    "non-importa",
+    "non-c-e-problema",
+    "non-fa-niente",
+    "tutto-a-posto",
+    "va-benissimo"
+   ],
+   "concept": null,
+   "items": [
+    "ciao-u1-55",
+    "ciao-u1-56",
+    "ciao-u1-57",
+    "ciao-u1-58",
+    "ciao-u1-59",
+    "ciao-u1-60",
+    "ciao-u1-61",
+    "ciao-u1-62",
+    "ciao-u1-63",
+    "ciao-u1-64",
+    "ciao-u1-65",
+    "ciao-u1-66",
+    "ciao-u1-67",
+    "ciao-u1-68",
+    "ciao-u1-69",
+    "ciao-u1-70",
+    "ciao-u1-71",
+    "ciao-u1-72",
+    "ciao-u1-73",
+    "ciao-u1-74",
+    "ciao-u1-75"
+   ]
+  },
+  {
    "id": "che-lavoro-fai",
    "title": "Che lavoro fai?",
    "unit": "lavoro",
@@ -109306,6 +114244,187 @@
     "lavoro-81",
     "lavoro-82",
     "lavoro-83"
+   ]
+  },
+  {
+   "id": "altri-mestieri",
+   "title": "Altri mestieri",
+   "unit": "lavoro",
+   "theme": "work",
+   "words": [
+    {
+     "lemma": "dottore",
+     "forms": [
+      "dottore"
+     ],
+     "article": "il",
+     "means": "doctor, also how you speak to one: buongiorno, dottore (say dot-TOH-reh). Medico is the job, dottore also the title"
+    },
+    {
+     "lemma": "dottoressa",
+     "forms": [
+      "dottoressa"
+     ],
+     "article": "la",
+     "means": "a woman doctor, also how you speak to her (say dot-to-REHS-sa)"
+    },
+    {
+     "lemma": "dentista",
+     "forms": [
+      "dentista"
+     ],
+     "article": "il",
+     "means": "dentist, a man or a woman: il dentista, la dentista (say den-TEES-ta)"
+    },
+    {
+     "lemma": "operaio",
+     "forms": [
+      "operaio",
+      "operai"
+     ],
+     "article": "l'",
+     "means": "factory or building worker; plural operai (say o-peh-RAH-yo)"
+    },
+    {
+     "lemma": "casalinga",
+     "forms": [
+      "casalinga"
+     ],
+     "article": "la",
+     "means": "housewife: casa is in it (say ka-za-LEEN-ga)"
+    },
+    {
+     "lemma": "badante",
+     "forms": [
+      "badante"
+     ],
+     "article": "la",
+     "means": "someone paid to look after an older person at home; il badante for a man (say ba-DAHN-teh)"
+    },
+    {
+     "lemma": "baby-sitter",
+     "forms": [
+      "baby-sitter"
+     ],
+     "article": "la",
+     "means": "babysitter, as in English; il baby-sitter for a man"
+    },
+    {
+     "lemma": "colf",
+     "forms": [
+      "colf"
+     ],
+     "article": "la",
+     "means": "someone paid to clean and help in a home, short for collaboratrice familiare (say kolf)"
+    },
+    {
+     "lemma": "capo",
+     "forms": [
+      "capo"
+     ],
+     "article": "il",
+     "means": "boss, the person in charge (say KAH-po)"
+    }
+   ],
+   "phrases": [],
+   "concept": null,
+   "items": [
+    "lavoro-85",
+    "lavoro-86",
+    "lavoro-87",
+    "lavoro-88",
+    "lavoro-89",
+    "lavoro-90",
+    "lavoro-91",
+    "lavoro-92",
+    "lavoro-93",
+    "lavoro-94",
+    "lavoro-95",
+    "lavoro-96",
+    "lavoro-97",
+    "lavoro-98",
+    "lavoro-99",
+    "lavoro-100",
+    "lavoro-101",
+    "lavoro-102"
+   ]
+  },
+  {
+   "id": "cerco-lavoro",
+   "title": "Cerco lavoro",
+   "unit": "lavoro",
+   "theme": "work",
+   "words": [
+    {
+     "lemma": "disoccupato",
+     "forms": [
+      "disoccupato",
+      "disoccupata"
+     ],
+     "means": "unemployed, out of work; disoccupata for a woman (say dee-zok-koo-PAH-to)"
+    },
+    {
+     "lemma": "fabbrica",
+     "forms": [
+      "fabbrica"
+     ],
+     "article": "la",
+     "means": "factory; in fabbrica = in a factory, at the factory (stress on the first syllable: FAHB-bree-ka)"
+    },
+    {
+     "lemma": "cantiere",
+     "forms": [
+      "cantiere"
+     ],
+     "article": "il",
+     "means": "building site (say kan-TYEH-reh)"
+    },
+    {
+     "lemma": "turno",
+     "forms": [
+      "turno"
+     ],
+     "article": "il",
+     "means": "shift, your working time when people take turns (say TOOR-no)"
+    },
+    {
+     "lemma": "contributo",
+     "forms": [
+      "contributi"
+     ],
+     "article": "i",
+     "means": "contributi, always plural here: the money paid from your wages for pension and sickness (i = the, for several; say kon-tree-BOO-tee)"
+    }
+   ],
+   "phrases": [
+    "che-lavoro-fai",
+    "faccio-il",
+    "cercare-lavoro",
+    "orario-di-lavoro",
+    "busta-paga"
+   ],
+   "concept": null,
+   "items": [
+    "lavoro-103",
+    "lavoro-104",
+    "lavoro-105",
+    "lavoro-106",
+    "lavoro-107",
+    "lavoro-108",
+    "lavoro-109",
+    "lavoro-110",
+    "lavoro-111",
+    "lavoro-112",
+    "lavoro-113",
+    "lavoro-114",
+    "lavoro-115",
+    "lavoro-116",
+    "lavoro-117",
+    "lavoro-118",
+    "lavoro-119",
+    "lavoro-120",
+    "lavoro-121",
+    "lavoro-122"
    ]
   },
   {

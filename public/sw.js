@@ -1,7 +1,7 @@
 // Service worker: keeps the app shell available offline. Pages that change who you are or what you can reach
 // (sign-in, consent, the gate, every API, MCP, uploads) always go to the network and are never cached.
 
-const VERSION = "shell-760";
+const VERSION = "shell-761";
 // The whole app shell, so it works offline straight after install. Bump VERSION (and the ?v= in app/index.html)
 // whenever these change.
 const SHELL = [
@@ -338,6 +338,7 @@ const SHELL = [
   "/js/study/game-modes.js",
   "/js/study/concept-focus.js",
   "/js/study/concepts-sheet.js",
+  "/js/study/pictograms.js",
   "/js/study/pictures.js",
   "/js/study/reactions.js",
   "/js/study/reactions/kit.js",
@@ -598,6 +599,7 @@ const NEVER_CACHE = [
   "/models/",
   // The word pictures: study/pictures.js keeps them in its own cache, under names carrying their hashes, across deploys.
   "/pictures/",
+  "/pictograms/",
 ];
 // The speech model's libraries live in the speech cache beside the model (store.js), so a new app version doesn't
 // throw them away while the model stays.

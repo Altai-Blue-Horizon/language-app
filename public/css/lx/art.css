@@ -37,5 +37,8 @@
 }
 @layer lx.components {
   [data-part="picture"] { display: block; width: 100%; aspect-ratio: 1; background: var(--art-tile); }
-  [data-part="picture"] > svg { display: block; width: 100%; height: 100%; }
+  [data-part="picture"] > svg, [data-part="picture"] > img { display: block; width: 100%; height: 100%; }
+  /* ARASAAC's pictograms (study/pictograms.js) have black outlines and no ground of their own: always on white, in every theme. */
+  [data-part="picture"]:has(> .lx-pictogram) { background: #fff; }
+  .lx-pictogram { box-sizing: border-box; padding: 6%; object-fit: contain; }
 }

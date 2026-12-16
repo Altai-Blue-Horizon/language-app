@@ -20,5 +20,6 @@ What we change and add on top of it is described in [`docs/strategy.md`](docs/st
 ## License
 
 - **Code:** GNU Affero General Public License, version 3 ([`LICENSE`](LICENSE)), as Lexicommons'.
-- **Content** (courses, packs, word pictures): Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0), as Lexicommons'. Lexicommons content is credited as "Lexicommons and its contributors (https://lexicommons.com)".
+- **Content** (courses, packs, Lexicommons' word pictures): Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0), as Lexicommons'. Lexicommons content is credited as "Lexicommons and its contributors (https://lexicommons.com)".
+- **Word pictures from [ARASAAC](https://arasaac.org)** (`public/pictograms/`): CC BY-NC-SA 4.0, author Sergio Palao, owner the Government of Aragon (Spain). They may not be used commercially.
 - Third-party parts keep their own licences; see [`NOTICE`](NOTICE).

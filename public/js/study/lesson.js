@@ -170,8 +170,15 @@ export function seeStep(entry, pool, { isNew = false, again = false } = {}) {
   return { kind: "see", unit: entry.thing.unit, target: entry.thing.lemma ?? null, phrase: entry.thing.phrase ?? null, text: entry.text, options: shuffled, correct: shuffled.findIndex((one) => one.key === entry.key), skill: "read", ...(isNew ? { isNew: true, meaning: "new" } : {}), ...(again ? { again: true } : {}) };
 }
 
-/** A thing's drawing, where it has one that's drawn: what a question about it by itself shows beside its English. */
-const pictureOf = (entry) => (entry.thing.picture && hasPicture(entry.thing.picture) ? { picture: entry.thing.picture } : {});
+/**
+ * A thing's drawing, where it has one that's drawn: what its card, and a question about it by itself, shows beside its English. One for the card
+ * only (cardPicture: it fits another word too, or is a symbol) does here, the English says which it is; where the drawing is all that says what
+ * the thing means (Tap the picture, Repeat the word), only its `picture` may be asked.
+ */
+const pictureOf = ({ thing }) => {
+  const picture = thing.picture ?? thing.cardPicture;
+  return picture && hasPicture(picture) ? { picture } : {};
+};
 
 /** A new thing's introduction card (strategy, Items first): the thing, what it means, its sound and its drawing; no question. */
 export function introStep(entry) {
@@ -193,7 +200,7 @@ export function wordStep(entry, pool) {
  */
 export function speakWordStep(entry, kind) {
   if (!entry.text || (kind !== "say-word" && kind !== "repeat-word")) return null;
-  const picture = pictureOf(entry);
+  const picture = kind === "repeat-word" && !entry.thing.picture ? {} : pictureOf(entry);
   // Repeat the word is Tap the picture's twin: the word you hear, and its drawing. A word with none isn't asked this way.
   if (kind === "repeat-word" && !picture.picture) return null;
   return { kind, unit: entry.thing.unit, target: entry.thing.lemma ?? null, phrase: entry.thing.phrase ?? null, means: entry.means, ...picture, text: entry.text, ...(entry.thing.article ? { article: entry.thing.article } : {}), skill: kind === "say-word" ? "say" : "sound" };
