@@ -26,9 +26,8 @@ Rafael and Claude redesigned the app (strategy, "The concept" and "The first lau
    - Open: about 25 of the new A1 words are also taught in the A2 draft (branch `content/italian-a1-b1`) and leave it when A2 is worked on.
    - **Clean-up** (17 Dec 2026, approved by Rafael): the old parts not needed any more are parked (`parked/README.md`, items 22 and 27–30). His study progress on app-test was cleared the same day at his request (Undo until 24 Dec).
    - **The older lessons read again** (17 Dec): 91 of 1,572 sentences have better wrong answers (`docs/reviews/it-a1.md`).
-   - **Next:** step 4.
-4. **Learning a set.** Batches, the ladder (recognise → find it → recall), planted words, "I know this".
-5. **Reviews and Test me.** Due words most urgent first, questions at the word's tier, misses repaired in the session.
+4. **Learning a set** (done 17 Dec, the logic without screens: `public/js/vocab/sets.js`, `questions.js`, `grade.js`, `learn.js`, `scripts/test-vocab-learn.mjs`). Batches, the ladder (recognise → find it → recall), planted words, "I know this". Simulated learners on all 153 sets: about 3.5 questions a word, 91% right. Its screens come with step 6.
+5. **Reviews and Test me** (next). Due words most urgent first, questions at the word's tier, misses repaired in the session.
 6. **The hub's screens.** The hub, a set's page, a word's page, the session and review screens, as in the mockups.
 7. **The app around it.** Three tabs (Map, Vocabulary, Statistics), the profile with the settings, the map showing word sets; the old tabs and Me removed.
 8. **Rafael's test on his phone (staging),** fixes, then the first live deploy (phase 1 closes), his account starting clean.

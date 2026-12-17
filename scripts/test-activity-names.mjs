@@ -34,7 +34,10 @@ const unnamed = (nameOf, kinds) =>
   });
 
 // (A talk with your AI, practice:<kind>, is parked with the AI: parked/ai/scripts/test-activity-names-practice.txt.)
-const recorded = [...Object.keys(TESTS), "reader"];
+// The Vocabulary hub names its answers by the question's kind (vocab/learn.js): every kind questions.js makes, read from its code.
+const hub = [...new Set([...readFileSync(join(APP, "public/js/vocab/questions.js"), "utf8").matchAll(/(?:kind: |choice\()"([a-z-]+)"/g)].map((m) => `vocab-${m[1]}`))];
+assert(hub.length >= 6, `only ${hub} read from questions.js`);
+const recorded = [...Object.keys(TESTS), "reader", ...hub];
 
 // Every string an `activity:` key is given in the code (a literal, or each one in a ternary), where it sits as an object's key.
 function activityStrings(files) {

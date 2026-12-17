@@ -30,6 +30,15 @@ const OWN = {
   // The tier card, read once on the Practice tab (know/tier-card.js).
   "tier-card": "Read about tiers",
   reader: "Reading",
+  // The Vocabulary hub's (vocab/learn.js: "vocab-" and the question's kind).
+  "vocab-card": "Met in a word set",
+  "vocab-pick-picture": "Choose its picture",
+  "vocab-pick-means": "Choose its meaning",
+  "vocab-pick-word": "Choose the word",
+  "vocab-build": "Build the word",
+  "vocab-type": "Type the word",
+  "vocab-say": "Say the word",
+  "vocab-know-this": "I know this",
 };
 
 /** The activity's name, or null for one nothing here knows (a newer device's, say). */
