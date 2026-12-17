@@ -25,7 +25,8 @@ Rafael and Claude redesigned the app (strategy, "The concept" and "The first lau
    - **The whole of A1 built** (17 Dec 2026, Rafael: "please finish A1 carefully"): 49 more lessons in the other 20 units, two of them new (*Paesi e nazionalità* in Lugano, *La salute* in Pescara, each with a story and a speaking task). The course has 22 units, 153 lessons and 2,585 sentences; every new sentence was read by a separate reviewer (`docs/reviews/it-a1.md`). All 1,443 words and phrases have been looked at for a picture: 1,229 have one, 609 of those may also be the question.
    - Open: about 25 of the new A1 words are also taught in the A2 draft (branch `content/italian-a1-b1`) and leave it when A2 is worked on.
    - **Clean-up** (17 Dec 2026, approved by Rafael): the old parts not needed any more are parked (`parked/README.md`, items 22 and 27–30). His study progress on app-test was cleared the same day at his request (Undo until 24 Dec).
-   - **Next** (approved, 17 Dec): a second look at the 100 older A1 lessons for exercises whose "wrong" answer is also right Italian; then step 4.
+   - **The older lessons read again** (17 Dec): 91 of 1,572 sentences have better wrong answers (`docs/reviews/it-a1.md`).
+   - **Next:** step 4.
 4. **Learning a set.** Batches, the ladder (recognise → find it → recall), planted words, "I know this".
 5. **Reviews and Test me.** Due words most urgent first, questions at the word's tier, misses repaired in the session.
 6. **The hub's screens.** The hub, a set's page, a word's page, the session and review screens, as in the mockups.

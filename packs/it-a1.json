@@ -4504,7 +4504,7 @@
    "moved": [],
    "wrong": [
     "Sono da Roma.",
-    "Sono di Roma io sono."
+    "Io è di Roma."
    ],
    "gap": {
     "index": 1,
@@ -4850,14 +4850,14 @@
    "moved": [],
    "wrong": [
     "Abito in Milano.",
-    "Abita a Milano io."
+    "Io abita a Milano."
    ],
    "gap": {
     "index": 1,
     "options": [
      "a",
-     "di",
-     "non"
+     "in",
+     "di"
     ]
    }
   },
@@ -4993,7 +4993,7 @@
    "moved": [],
    "wrong": [
     "Abito a qui.",
-    "Abito di qui io."
+    "Io abita qui."
    ],
    "gap": {
     "index": 1,
@@ -6091,8 +6091,8 @@
    ],
    "moved": [],
    "wrong": [
-    "Cosa cosa.",
-    "Cosi cosi."
+    "Cosi cosi.",
+    "Cossì cossì."
    ],
    "gap": {
     "index": 0,
@@ -6153,14 +6153,14 @@
    ],
    "wrong": [
     "Non c'è mala, grazie.",
-    "Non è male c'è, grazie."
+    "Non ce male, grazie."
    ],
    "gap": {
-    "index": 3,
+    "index": 1,
     "options": [
-     "grazie",
-     "prego",
-     "piacere"
+     "c'è",
+     "è",
+     "ho"
     ]
    }
   },
@@ -10855,7 +10855,7 @@
    ],
    "moved": [],
    "wrong": [
-    "Che lavoro Sara fa?",
+    "Che lavoro fanno Sara?",
     "Chi lavoro fa Sara?"
    ],
    "gap": {
@@ -10908,7 +10908,7 @@
    "moved": [],
    "wrong": [
     "Lavoro in Milano.",
-    "Lavori a Milano io."
+    "Io lavora a Milano."
    ],
    "gap": {
     "index": 1,
@@ -11082,7 +11082,7 @@
     "options": [
      "in",
      "a",
-     "di"
+     "con"
     ]
    }
   },
@@ -11575,13 +11575,13 @@
    "moved": [],
    "wrong": [
     "Lavoro con il Marco.",
-    "Lavori con Marco io."
+    "Io lavora con Marco."
    ],
    "gap": {
     "index": 1,
     "options": [
      "con",
-     "di",
+     "in",
      "a"
     ]
    }
@@ -12436,7 +12436,7 @@
    "moved": [],
    "wrong": [
     "Cosa studia tu?",
-    "Cosa tu studi?"
+    "Cose studi?"
    ],
    "gap": {
     "index": 0,
@@ -12607,11 +12607,11 @@
     "Come parla bene tu!"
    ],
    "gap": {
-    "index": 0,
+    "index": 2,
     "options": [
-     "Come",
-     "Cosa",
-     "Che"
+     "bene",
+     "buono",
+     "buona"
     ]
    }
   },
@@ -12665,14 +12665,14 @@
    "moved": [],
    "wrong": [
     "Adesso studio sola italiano.",
-    "Adesso studi solo italiano io."
+    "Adesso io studi solo italiano."
    ],
    "gap": {
-    "index": 2,
+    "index": 0,
     "options": [
-     "solo",
-     "un",
-     "il"
+     "Adesso",
+     "Chi",
+     "Con"
     ]
    }
   },
@@ -12719,7 +12719,7 @@
    ],
    "wrong": [
     "Cose studia Sara?",
-    "Cosa Sara studia?"
+    "Cosa studiano Sara?"
    ],
    "gap": {
     "index": 0,
@@ -14317,7 +14317,7 @@
     "options": [
      "a",
      "di",
-     "con"
+     "alla"
     ]
    }
   },
@@ -14980,8 +14980,8 @@
     "index": 4,
     "options": [
      "non",
-     "anche",
-     "molto"
+     "no",
+     "niente"
     ]
    }
   },
@@ -18597,7 +18597,7 @@
    "moved": [],
    "wrong": [
     "Siamo di quattro.",
-    "Siamo quattro in."
+    "Siamo in quatro."
    ],
    "gap": {
     "index": 1,
@@ -19201,7 +19201,7 @@
    "moved": [],
    "wrong": [
     "Sono undici euri.",
-    "È undici euro."
+    "Sono undice euro."
    ],
    "gap": {
     "index": 0,
@@ -19434,13 +19434,13 @@
    "moved": [],
    "wrong": [
     "Sono quindici euri, signora.",
-    "È quindici euro, signora."
+    "Sono quindice euro, signora."
    ],
    "gap": {
     "index": 0,
     "options": [
      "Sono",
-     "È",
+     "Siamo",
      "Sei"
     ]
    }
@@ -20354,7 +20354,7 @@
    "moved": [],
    "wrong": [
     "Prendo una caffè.",
-    "Prendi un caffè io."
+    "Prendo un cafè."
    ],
    "gap": {
     "index": 1,
@@ -21735,7 +21735,7 @@
    ],
    "wrong": [
     "Oggi pagha Sara!",
-    "Oggi paga di Sara!"
+    "Oggi pagare Sara!"
    ],
    "gap": {
     "index": 0,
@@ -23445,11 +23445,11 @@
     "Havete un tavolo per due?"
    ],
    "gap": {
-    "index": 0,
+    "index": 1,
     "options": [
-     "Avete",
-     "Siete",
-     "Sono"
+     "un",
+     "una",
+     "uno"
     ]
    }
   },
@@ -23781,7 +23781,7 @@
    "moved": [],
    "wrong": [
     "Mangio una panino.",
-    "Mangia un panino io."
+    "Mangio un pannino."
    ],
    "gap": {
     "index": 1,
@@ -25810,15 +25810,15 @@
    ],
    "moved": [],
    "wrong": [
-    "Prendi la dolce?",
-    "Prendi lo dolce?"
+    "Prendi lo dolce?",
+    "Prendi il dolci?"
    ],
    "gap": {
     "index": 1,
     "options": [
      "il",
-     "la",
-     "lo"
+     "lo",
+     "i"
     ]
    }
   },
@@ -26138,14 +26138,14 @@
    "moved": [],
    "wrong": [
     "Mi piace i dolci.",
-    "Mi piacciono le dolci."
+    "Mi piacciono gli dolci."
    ],
    "gap": {
     "index": 2,
     "options": [
      "i",
-     "le",
-     "gli"
+     "gli",
+     "il"
     ]
    }
   },
@@ -35030,15 +35030,15 @@
    ],
    "moved": [],
    "wrong": [
-    "Paolo lavora in mattina.",
+    "Paolo lavora del mattina.",
     "Paolo lavoro di mattina."
    ],
    "gap": {
     "index": 2,
     "options": [
      "di",
-     "in",
-     "da"
+     "del",
+     "al"
     ]
    }
   },
@@ -35487,10 +35487,11 @@
     "Quando il supermercato aprono?"
    ],
    "gap": {
-    "index": 0,
+    "index": 2,
     "options": [
-     "Quando",
-     "Che"
+     "il",
+     "la",
+     "lo"
     ]
    }
   },
@@ -36403,8 +36404,8 @@
    ],
    "moved": [],
    "wrong": [
-    "Un caffè e un cornetto? È due euro e cinquanta.",
-    "Una caffè e un cornetto? Sono due euro e cinquanta."
+    "Una caffè e un cornetto? Sono due euro e cinquanta.",
+    "Un caffè e un cornetto? Sono due euri e cinquanta."
    ],
    "gap": {
     "index": 0,
@@ -36676,15 +36677,15 @@
    ],
    "moved": [],
    "wrong": [
-    "Settanta euro? Sono troppo!",
+    "Settanta euri? È troppo!",
     "Settanta euro? È tropo!"
    ],
    "gap": {
-    "index": 2,
+    "index": 3,
     "options": [
-     "È",
-     "Sono",
-     "Ha"
+     "troppo",
+     "troppi",
+     "tutti"
     ]
    }
   },
@@ -36822,8 +36823,8 @@
    ],
    "moved": [],
    "wrong": [
-    "Ecco il conto: è novanta euro.",
-    "Ecco la conto: sono novanta euro."
+    "Ecco la conto: sono novanta euro.",
+    "Ecco il conto: sono novanta euri."
    ],
    "gap": {
     "index": 1,
@@ -36883,8 +36884,8 @@
    ],
    "moved": [],
    "wrong": [
-    "Un cento euro? No, grazie!",
-    "Cento euri? No, grazie!"
+    "Cento euri? No, grazie!",
+    "Cento euro? Non, grazie!"
    ],
    "gap": {
     "index": 2,
@@ -41954,14 +41955,15 @@
    ],
    "moved": [],
    "wrong": [
-    "Sono diciannove anni.",
+    "Io sono diciannove anni.",
     "Ho diciannove anno."
    ],
    "gap": {
-    "index": 0,
+    "index": 2,
     "options": [
-     "Ho",
-     "Sono"
+     "anni",
+     "anno",
+     "età"
     ]
    }
   },
@@ -42435,7 +42437,7 @@
    ],
    "wrong": [
     "Che età è Nonna Rosa?",
-    "Che anni ha Nonna Rosa?"
+    "Che età hanno Nonna Rosa?"
    ],
    "gap": {
     "index": 2,
@@ -48784,7 +48786,7 @@
    "moved": [],
    "wrong": [
     "Com'è il nonna di Luca?",
-    "Come la nonna di Luca?"
+    "Com'è la nonno di Luca?"
    ],
    "gap": {
     "index": 1,
@@ -48888,7 +48890,7 @@
    "moved": [],
    "wrong": [
     "Giulia è basso.",
-    "Giulia è corta."
+    "Giulia ha bassa."
    ],
    "gap": {
     "index": 2,
@@ -59288,7 +59290,7 @@
    ],
    "wrong": [
     "La maglietta giallo è carina.",
-    "La gialla maglietta è carina."
+    "Il maglietta gialla è carina."
    ],
    "gap": {
     "index": 2,
@@ -59428,7 +59430,7 @@
    ],
    "wrong": [
     "Vorrei una camicia bianco.",
-    "Vorrei una bianca camicia."
+    "Vorrei un camicia bianca."
    ],
    "gap": {
     "index": 3,
@@ -59627,7 +59629,7 @@
    ],
    "wrong": [
     "Il maglione grigia è caldo.",
-    "Il grigio maglione è caldo."
+    "La maglione grigio è caldo."
    ],
    "gap": {
     "index": 0,
@@ -59840,7 +59842,7 @@
    ],
    "wrong": [
     "Paolo ha un cappello marrona.",
-    "Paolo ha un cappello castano."
+    "Paolo ha una cappello marrone."
    ],
    "gap": {
     "index": 2,
@@ -59903,7 +59905,7 @@
     "arancione"
    ],
    "wrong": [
-    "Ho una giacca arancia.",
+    "Ho un giacca arancione.",
     "Ho una giacca aranciona."
    ],
    "gap": {
@@ -60188,7 +60190,7 @@
    "moved": [],
    "wrong": [
     "Preferisci la rosso o il blu?",
-    "Preferisci il rosso o la blu?"
+    "Preferisci il rossa o il blu?"
    ],
    "gap": {
     "index": 1,
@@ -61265,7 +61267,7 @@
    "moved": [],
    "wrong": [
     "Questo cappello? No, preferisco quel.",
-    "Questo cappello? No, preferisco quella."
+    "Questa cappello? No, preferisco quello."
    ],
    "gap": {
     "index": 4,
@@ -61439,7 +61441,7 @@
    "moved": [],
    "wrong": [
     "Chi taglia porta?",
-    "Che taglio porta?"
+    "Quale taglie porta?"
    ],
    "gap": {
     "index": 0,
@@ -61500,7 +61502,7 @@
    "moved": [],
    "wrong": [
     "Porto il taglia quaranta.",
-    "Sono la taglia quaranta."
+    "Porto la taglio quaranta."
    ],
    "gap": {
     "index": 1,
@@ -67078,7 +67080,7 @@
    "moved": [],
    "wrong": [
     "Il centro è lontana?",
-    "Il centro lontano è?"
+    "La centro è lontano?"
    ],
    "gap": {
     "index": 0,
@@ -68196,7 +68198,7 @@
    "moved": [],
    "wrong": [
     "Gira a sinistro, poi sempre dritto.",
-    "Gira a sinistra, poi dritto sempre."
+    "Gira al sinistra, poi sempre dritto."
    ],
    "gap": {
     "index": 3,
@@ -68847,11 +68849,11 @@
     "Come vai in il centro?"
    ],
    "gap": {
-    "index": 0,
+    "index": 2,
     "options": [
-     "Come",
-     "Chi",
-     "Quanto"
+     "in",
+     "a",
+     "di"
     ]
    }
   },
@@ -69441,7 +69443,7 @@
     "non"
    ],
    "wrong": [
-    "In centro vado non in macchina.",
+    "In centro no vado in macchina.",
     "In centro non vado in la macchina."
    ],
    "gap": {
@@ -70424,7 +70426,7 @@
    "moved": [],
    "wrong": [
     "Scendo di San Marco.",
-    "Scendo al San Marco."
+    "Scendo a il San Marco."
    ],
    "gap": {
     "index": 1,
@@ -72046,7 +72048,7 @@
    "moved": [],
    "wrong": [
     "C'è una bar di fronte all'albergo.",
-    "C'è un bar di fronte l'albergo."
+    "C'è un bar di fronte al albergo."
    ],
    "gap": {
     "index": 1,
@@ -78380,15 +78382,15 @@
    ],
    "moved": [],
    "wrong": [
-    "In che piano abiti?",
+    "A chi piano abiti?",
     "A che piano abita tu?"
    ],
    "gap": {
-    "index": 0,
+    "index": 1,
     "options": [
-     "A",
-     "In",
-     "Di"
+     "che",
+     "chi",
+     "come"
     ]
    }
   },
@@ -90044,7 +90046,7 @@
     "pranzo"
    ],
    "wrong": [
-    "Al pranzo mangio un panino.",
+    "A pranzo mangio un panini.",
     "A pranzo mangio una panino."
    ],
    "gap": {
@@ -91078,7 +91080,7 @@
    "moved": [],
    "wrong": [
     "Faccio il doccia la mattina.",
-    "Faccio la doccia nella mattina."
+    "Faccio la doccia la mattino."
    ],
    "gap": {
     "index": 3,
@@ -91576,7 +91578,7 @@
    "moved": [],
    "wrong": [
     "Chi cucini stasera?",
-    "Chi cucino stasera?"
+    "Chi cucina alla stasera?"
    ],
    "gap": {
     "index": 1,
@@ -101234,7 +101236,7 @@
    "moved": [],
    "wrong": [
     "Gioco al computer con il mio fratello.",
-    "Suono al computer con mio fratello."
+    "Gioco alla computer con mio fratello."
    ],
    "gap": {
     "index": 4,
@@ -102693,10 +102695,11 @@
     "Sì, vengo volentiero!"
    ],
    "gap": {
-    "index": 2,
+    "index": 1,
     "options": [
-     "volentieri",
-     "molto"
+     "vengo",
+     "vieni",
+     "viene"
     ]
    }
   },
@@ -107532,8 +107535,8 @@
    ],
    "moved": [],
    "wrong": [
-    "Che tempo è oggi a Trento?",
-    "Che tempo fai oggi a Trento?"
+    "Cosa tempo fa oggi a Trento?",
+    "Che tempo fà oggi a Trento?"
    ],
    "gap": {
     "index": 4,
@@ -107788,11 +107791,11 @@
     "Oggi piove in Trento."
    ],
    "gap": {
-    "index": 1,
+    "index": 2,
     "options": [
-     "pioggia",
-     "piove",
-     "neve"
+     "a",
+     "di",
+     "con"
     ]
    }
   },
@@ -110020,14 +110023,14 @@
    "moved": [],
    "wrong": [
     "La compleanno di Sara è a ottobre.",
-    "Il compleanno da Sara è a ottobre."
+    "Il compleanno di Sara sono a ottobre."
    ],
    "gap": {
-    "index": 2,
+    "index": 0,
     "options": [
-     "a",
-     "di",
-     "da"
+     "Il",
+     "La",
+     "Lo"
     ]
    }
   },
@@ -110574,7 +110577,7 @@
    "moved": [],
    "wrong": [
     "In estate vado alla mare.",
-    "In estate vado a mare."
+    "In estate vado a il mare."
    ],
    "gap": {
     "index": 3,
@@ -111009,7 +111012,7 @@
    "moved": [],
    "wrong": [
     "Che bello fiore! Come si chiama?",
-    "Che bel fiore! Come ti chiama?"
+    "Che bella fiore! Come si chiama?"
    ],
    "gap": {
     "index": 1,
@@ -116509,7 +116512,7 @@
     "inclusa"
    ],
    "wrong": [
-    "È ottanta euro a notte, colazione inclusa.",
+    "Sono ottanta euro a notte, colazzione inclusa.",
     "Sono ottanta euro a notte, colazione incluso."
    ],
    "gap": {
@@ -118985,7 +118988,7 @@
    "moved": [],
    "wrong": [
     "Conosci dove abita Luca?",
-    "Sai dove abiti Luca?"
+    "Sai dove abitano Luca?"
    ],
    "gap": {
     "index": 0,
@@ -120373,14 +120376,15 @@
    ],
    "moved": [],
    "wrong": [
-    "Che vista! È bellissimo!",
+    "Che vista! È bellissimi!",
     "Che vista! È molto bellissima!"
    ],
    "gap": {
-    "index": 3,
+    "index": 2,
     "options": [
-     "bellissima",
-     "bellissimo"
+     "È",
+     "Ha",
+     "Hai"
     ]
    }
   },
@@ -124013,7 +124017,7 @@
    ],
    "wrong": [
     "Ho una penna blu e una matita rosso.",
-    "Ho una penna blu e una rossa matita."
+    "Ho un penna blu e una matita rossa."
    ],
    "gap": {
     "index": 7,
@@ -124197,10 +124201,11 @@
     "Ascoltiate, per favore!"
    ],
    "gap": {
-    "index": 0,
+    "index": 1,
     "options": [
-     "Ascolto,",
-     "Ascoltate,"
+     "per",
+     "di",
+     "a"
     ]
    }
   },
@@ -124245,15 +124250,15 @@
    ],
    "moved": [],
    "wrong": [
-    "Guardate alla lavagna!",
-    "Guardate il lavagna!"
+    "Guardate il lavagna!",
+    "Guardate la lavagne!"
    ],
    "gap": {
     "index": 1,
     "options": [
      "la",
-     "alla",
-     "il"
+     "il",
+     "le"
     ]
    }
   },
@@ -124376,10 +124381,11 @@
     "Repete, per favore!"
    ],
    "gap": {
-    "index": 0,
+    "index": 1,
     "options": [
-     "Ripete,",
-     "Ripeti,"
+     "per",
+     "di",
+     "a"
     ]
    }
   },
@@ -124424,15 +124430,15 @@
    ],
    "moved": [],
    "wrong": [
-    "Ripeti tutti insieme!",
+    "Ripetete tutti insiemi!",
     "Ripetette tutti insieme!"
    ],
    "gap": {
-    "index": 0,
+    "index": 1,
     "options": [
-     "Ripeti",
-     "Ripete",
-     "Ripetete"
+     "tutti",
+     "tutto",
+     "molto"
     ]
    }
   },
@@ -124746,14 +124752,15 @@
    ],
    "moved": [],
    "wrong": [
-    "Apre la finestra, per favore.",
+    "Apri la finestre, per favore.",
     "Apri il finestra, per favore."
    ],
    "gap": {
-    "index": 0,
+    "index": 1,
     "options": [
-     "Apre",
-     "Apri"
+     "la",
+     "il",
+     "lo"
     ]
    }
   },
@@ -124888,7 +124895,7 @@
    ],
    "moved": [],
    "wrong": [
-    "Chiude la porta, per favore.",
+    "Chiudi la porte, per favore.",
     "Chiudi il porta, per favore."
    ],
    "gap": {
@@ -125008,7 +125015,7 @@
    "moved": [],
    "wrong": [
     "Rispondi a italiano, per favore.",
-    "Risponde in italiano, per favore."
+    "Rispondi in italiana, per favore."
    ],
    "gap": {
     "index": 1,
@@ -137619,11 +137626,11 @@
     "No ho soldi."
    ],
    "gap": {
-    "index": 1,
+    "index": 0,
     "options": [
-     "ho",
-     "sono",
-     "sto"
+     "Non",
+     "No",
+     "Niente"
     ]
    }
   },
@@ -137953,10 +137960,11 @@
     "Firmi qui, por favore."
    ],
    "gap": {
-    "index": 0,
+    "index": 2,
     "options": [
-     "Firmo",
-     "Firmi"
+     "per",
+     "di",
+     "a"
     ]
    }
   },
@@ -138260,7 +138268,7 @@
    "english": null,
    "moved": [],
    "wrong": [
-    "Oggi compro niente.",
+    "Oggi compro non niente.",
     "Oggi no compro niente."
    ],
    "gap": {
@@ -138523,7 +138531,7 @@
    "moved": [],
    "wrong": [
     "Marco spendi molto in vestiti.",
-    "Marco spenda molto in vestiti."
+    "Marco spendono molto in vestiti."
    ],
    "gap": {
     "index": 1,
@@ -139064,15 +139072,15 @@
    "english": null,
    "moved": [],
    "wrong": [
-    "Leggo le emails la sera.",
-    "Leggo gli email la sera."
+    "Leggo i email la sera.",
+    "Leggo le email il sera."
    ],
    "gap": {
     "index": 1,
     "options": [
-     "i",
      "le",
-     "gli"
+     "i",
+     "il"
     ]
    }
   },
@@ -139440,7 +139448,7 @@
     "Ti"
    ],
    "wrong": [
-    "Ti mando un email con le foto.",
+    "Ti mando uno email con le foto.",
     "Ti mando un'email con i foto."
    ],
    "gap": {
@@ -140551,9 +140559,9 @@
    "gap": {
     "index": 4,
     "options": [
-     "da",
-     "a",
-     "di"
+     "di",
+     "del",
+     "in"
     ]
    }
   },
@@ -145108,7 +145116,7 @@
    "english": null,
    "moved": [],
    "wrong": [
-    "Il medico dice che è niente.",
+    "Il medico dice che no è niente.",
     "Il medico dici che non è niente."
    ],
    "gap": {
@@ -150047,7 +150055,7 @@
    "moved": [],
    "wrong": [
     "Il sabato Emma fa la compra.",
-    "Il sabato Emma fa spesa."
+    "Il sabato Emma fa il spesa."
    ],
    "gap": {
     "index": 0,
@@ -151371,7 +151379,7 @@
     "rosso"
    ],
    "wrong": [
-    "Il rosso peperone è dolce.",
+    "Il peperone rosso è dolca.",
     "Il peperone rossa è dolce."
    ],
    "gap": {
@@ -154932,15 +154940,15 @@
    ],
    "moved": [],
    "wrong": [
-    "Basto così, grazie.",
+    "Basta cosi, grazie.",
     "Basta cosa, grazie."
    ],
    "gap": {
-    "index": 0,
+    "index": 1,
     "options": [
-     "Basta",
-     "Basto",
-     "Basti"
+     "così,",
+     "cosa,",
+     "come,"
     ]
    }
   },
@@ -165048,7 +165056,7 @@
     "options": [
      "non",
      "no",
-     "mai"
+     "niente"
     ]
    }
   },
@@ -171436,7 +171444,7 @@
     "options": [
      "quindi",
      "anche",
-     "perché"
+     "di"
     ]
    }
   },
@@ -171808,15 +171816,15 @@
    ],
    "moved": [],
    "wrong": [
-    "Cari Sara e Chiara, ho una bella notizia!",
-    "Cara Sara e Chiara, ho una bella notizia!"
+    "Caro Sara e Chiara, ho una bella notizia!",
+    "Care Sara e Chiara, ho un bella notizia!"
    ],
    "gap": {
     "index": 0,
     "options": [
      "Care",
      "Cari",
-     "Cara"
+     "Caro"
     ]
    }
   },
@@ -172033,7 +172041,7 @@
     "options": [
      "quindi",
      "anche",
-     "perché"
+     "di"
     ]
    }
   },
@@ -174333,8 +174341,8 @@
     "index": 0,
     "options": [
      "Comunque,",
-     "Come,",
-     "Quando,"
+     "Quando,",
+     "Ogni,"
     ]
    }
   },
@@ -174912,14 +174920,14 @@
    "moved": [],
    "wrong": [
     "Rispondo il messaggio di Marco.",
-    "Rispondo al messaggio da Marco."
+    "Rispondo alla messaggio di Marco."
    ],
    "gap": {
     "index": 1,
     "options": [
      "al",
      "il",
-     "del"
+     "alla"
     ]
    }
   },
@@ -175314,8 +175322,8 @@
     "index": 3,
     "options": [
      "vieni",
-     "venire",
-     "venuto"
+     "venuto",
+     "venuta"
     ]
    }
   },
@@ -175370,8 +175378,8 @@
     "index": 2,
     "options": [
      "per",
-     "da",
-     "di"
+     "di",
+     "del"
     ]
    }
   },

@@ -108,3 +108,20 @@ units' new stories and speaking tasks (*paesi*, *salute*) included.
 article.
 
 **Left:** the word-for-word lines still put "not" after the verb, as everywhere in the course.
+
+## 17 Dec 2026, the older lessons read again
+
+**Why:** after A1 was finished, the first 1,572 sentences were read a second time with a stricter eye: is a version or a gap choice the app
+calls wrong in fact right Italian, above all where the sentence doesn't say who is speaking?
+
+**Reviewers:** three separate Claude agents, briefed as native teachers of Italian, each a third, every sentence read.
+
+**Found:** 96 sentences: 29 where a right answer could have been marked wrong (*È undici euro* after *Ecco il conto*, *Apre la finestra, per
+favore* as a polite request, *vado a mare*), 67 where the wrong version was right Italian with another meaning, or no sentence at all
+(*Abita a Milano io*). No error in a right sentence or its English.
+
+**Changed:** 91 of them have new wrong versions or gap choices, each a real beginner's mistake. Gap choices are words the course itself
+uses, so the app doesn't replace them by chance words.
+
+**Kept on purpose:** *i gnocchi* stays wrong (many say it, the standard is *gli gnocchi*), and so does *Sono caldo* for *I'm hot*, the
+classic mistake.
