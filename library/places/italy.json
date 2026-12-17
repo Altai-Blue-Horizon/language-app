@@ -23,6 +23,7 @@
     "cagliari": { "name": "Cagliari", "lat": 39.22, "lon": 9.12 },
     "trento": { "name": "Trento", "lat": 46.07, "lon": 11.12 },
     "ancona": { "name": "Ancona", "lat": 43.62, "lon": 13.52 },
+    "pescara": { "name": "Pescara", "lat": 42.46, "lon": 14.21 },
     "lecce": { "name": "Lecce", "lat": 40.35, "lon": 18.17 },
     "lugano": { "name": "Lugano", "lat": 46.00, "lon": 8.95 },
     "bellinzona": { "name": "Bellinzona", "lat": 46.19, "lon": 9.02 }

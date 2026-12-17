@@ -2,13 +2,14 @@
 # cards show their pictograms, on white in light and dark; Italian's pictograms are kept on the device, so without a connection a lesson
 # still shows them; Settings → About credits ARASAAC. Saves /tmp/pictograms-*.png.
 #   python3 tests/e2e/pictograms.py   (serves public/ and a library itself; exit 0 = pass)   PLANT=1: the list is missing (must fail)
-import os, re, shutil, subprocess, sys, tempfile, time
+import json, os, re, shutil, subprocess, sys, tempfile, time
 from playwright.sync_api import sync_playwright
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 PORT = 8797
 BASE = f"http://localhost:{PORT}"
 ME = '{"user":{"id":"u-e2e","name":"Aigerim"},"roles":[],"accountSync":false,"features":{},"plan":null,"passkeys":[],"providers":{}}'
+LISTED = len(json.load(open(os.path.join(ROOT, "public/pictograms/it.json")))["files"])
 failures = []
 def check(ok, what):
     print(("ok    " if ok else "FAIL  ") + what)
@@ -80,9 +81,11 @@ try:
             check(bool(seen) and all(one["ok"] and one["w"] >= 60 and abs(one["w"] - one["h"]) < 2 for one in seen), f"{scheme}: each loaded, square and big enough to read")
             check(bool(seen) and all(one["ground"] == "rgb(255, 255, 255)" for one in seen), f"{scheme}: each on white")
             if scheme == "light":
+                page.evaluate("location.hash = '#today'") # the app keeps them while Home is open, and stops when the page changes
+                page.wait_for_timeout(2500)
                 kept = page.evaluate("""async () => { const { keepPicturesForOffline } = await import("/js/study/pictures.js"); await keepPicturesForOffline("it");
                   const keys = await (await caches.open("lx-pictures-v1")).keys(); return keys.filter((one) => /\\/pictograms\\/\\d+\\.png/.test(one.url)).length; }""")
-                check(kept >= 90, f"every pictogram is kept on the device ({kept})")
+                check(kept == LISTED, f"every pictogram is kept on the device ({kept})")
                 page.route("**/pictograms/**", lambda route: route.abort())
                 offline = page.evaluate("""async () => { const m = await import("/js/study/pictures.js?offline"); await m.loadWordPictures("it"); const { picture } = m.picturesOf("w:casa");
                   return Boolean(picture) && await m.loadPictures([picture]); }""")

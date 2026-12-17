@@ -1,6 +1,6 @@
 # Status
 
-Updated: 15 Dec 2026 (night)
+Updated: 17 Dec 2026
 
 ## Where we are
 
@@ -22,7 +22,9 @@ Rafael and Claude redesigned the app (strategy, "The concept" and "The first lau
    - 15 Dec 2026, evening: an OpenMoji review page was made (https://claude.ai/artifact/FANrjfPgPDbvPWPHmHXQMU, 259 words, 53 doubtful), then Rafael chose ARASAAC only (strategy, Pictures). Lexicommons' own drawings (`public/pictures/`) match about 315 Italian A1 words but are not used for now.
    - 15 Dec 2026, night: ARASAAC's pictures were searched for all of Italian A1 and checked by Claude (Rafael: "audit this step yourself"), and the A1 list completed against two public A1 lists: "Italian A1: the complete list" (https://claude.ai/artifact/TTK82d7PpuJ5xZT8R5zvPx): 1,131 words and 316 phrases in 22 units and 151 sets, 1,248 with a picture; its `list.json` holds every entry with its picture. Two units are new (*paesi*, *salute*), 53 sets are new.
    - **First two units built** (Rafael: yes): *Ciao!* and *Che lavoro fai?* with four new lessons (*Buona giornata!*, *Avanti!*, *Altri mestieri*, *Cerco lavoro*: 41 new things, 81 sentences; reviewed, `docs/reviews/it-a1.md`) and ARASAAC pictures for 103 of their 142 words and phrases (`public/pictograms/`, `study/pictograms.js`). The course has 104 lessons now. The other 18 units keep Lexicommons' drawings until their turn.
-   - **Next, after Rafael has looked at the two units on app-test:** the other units in the same way (lessons from `list.json`, review, pictures; add each unit to `DONE` in `scripts/test-pictograms.mjs`). To settle on the way: about 25 of the new A1 words are also taught in the A2 draft (branch `content/italian-a1-b1`) and leave it.
+   - **The whole of A1 built** (17 Dec 2026, Rafael: "please finish A1 carefully"): 49 more lessons in the other 20 units, two of them new (*Paesi e nazionalità* in Lugano, *La salute* in Pescara, each with a story and a speaking task). The course has 22 units, 153 lessons and 2,585 sentences; every new sentence was read by a separate reviewer (`docs/reviews/it-a1.md`). All 1,443 words and phrases have been looked at for a picture: 1,229 have one, 609 of those may also be the question.
+   - Open: about 25 of the new A1 words are also taught in the A2 draft (branch `content/italian-a1-b1`) and leave it when A2 is worked on.
+   - **Next:** step 4, after Rafael has looked at some of the new lessons on app-test.
 4. **Learning a set.** Batches, the ladder (recognise → find it → recall), planted words, "I know this".
 5. **Reviews and Test me.** Due words most urgent first, questions at the word's tier, misses repaired in the session.
 6. **The hub's screens.** The hub, a set's page, a word's page, the session and review screens, as in the mockups.

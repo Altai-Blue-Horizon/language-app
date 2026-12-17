@@ -121,6 +121,9 @@
      "lesson": "it-a1/alla-cassa"
     },
     {
+     "lesson": "it-a1/qualcosa-da-bere"
+    },
+    {
      "speed": true
     },
     {
@@ -157,6 +160,15 @@
     },
     {
      "lesson": "it-a1/preferisco"
+    },
+    {
+     "lesson": "it-a1/a-tavola"
+    },
+    {
+     "lesson": "it-a1/vorrei-prenotare"
+    },
+    {
+     "lesson": "it-a1/a-me-piace"
     },
     {
      "speed": true
@@ -197,6 +209,15 @@
      "lesson": "it-a1/da-trenta-a-cento"
     },
     {
+     "lesson": "it-a1/un-quarto-d-ora"
+    },
+    {
+     "lesson": "it-a1/la-settimana-prossima"
+    },
+    {
+     "lesson": "it-a1/ogni-giorno"
+    },
+    {
      "speed": true
     },
     {
@@ -233,6 +254,12 @@
     },
     {
      "lesson": "it-a1/una-foto"
+    },
+    {
+     "lesson": "it-a1/grandi-e-piccoli"
+    },
+    {
+     "lesson": "it-a1/ti-amo"
     },
     {
      "speed": true
@@ -273,6 +300,15 @@
      "lesson": "it-a1/tutti-e-due"
     },
     {
+     "lesson": "it-a1/ricco-o-povero"
+    },
+    {
+     "lesson": "it-a1/pieno-o-vuoto"
+    },
+    {
+     "lesson": "it-a1/qualcuno-o-nessuno"
+    },
+    {
      "speed": true
     },
     {
@@ -309,6 +345,12 @@
     },
     {
      "lesson": "it-a1/lo-prendo"
+    },
+    {
+     "lesson": "it-a1/che-cosa-indossi"
+    },
+    {
+     "lesson": "it-a1/posso-provarlo"
     },
     {
      "speed": true
@@ -349,6 +391,18 @@
      "lesson": "it-a1/vicino-alla-piazza"
     },
     {
+     "lesson": "it-a1/in-macchina-o-in-taxi"
+    },
+    {
+     "lesson": "it-a1/luoghi-della-citta"
+    },
+    {
+     "lesson": "it-a1/come-arrivo-a"
+    },
+    {
+     "lesson": "it-a1/entrata-e-uscita"
+    },
+    {
      "speed": true
     },
     {
@@ -385,6 +439,15 @@
     },
     {
      "lesson": "it-a1/la-mia-camera"
+    },
+    {
+     "lesson": "it-a1/al-primo-piano"
+    },
+    {
+     "lesson": "it-a1/le-cose-di-casa"
+    },
+    {
+     "lesson": "it-a1/accendere-e-spegnere"
     },
     {
      "speed": true
@@ -425,6 +488,15 @@
      "lesson": "it-a1/la-mia-settimana"
     },
     {
+     "lesson": "it-a1/in-bagno"
+    },
+    {
+     "lesson": "it-a1/vado-e-torno"
+    },
+    {
+     "lesson": "it-a1/prima-di-dopo-di"
+    },
+    {
      "speed": true
     },
     {
@@ -461,6 +533,15 @@
     },
     {
      "lesson": "it-a1/vuoi-venire"
+    },
+    {
+     "lesson": "it-a1/fare-sport"
+    },
+    {
+     "lesson": "it-a1/nel-tempo-libero"
+    },
+    {
+     "lesson": "it-a1/buona-idea"
     },
     {
      "speed": true
@@ -501,6 +582,12 @@
      "lesson": "it-a1/gli-animali"
     },
     {
+     "lesson": "it-a1/c-e-il-sole"
+    },
+    {
+     "lesson": "it-a1/in-campagna"
+    },
+    {
      "speed": true
     },
     {
@@ -539,6 +626,12 @@
      "lesson": "it-a1/una-gita"
     },
     {
+     "lesson": "it-a1/viaggiare"
+    },
+    {
+     "lesson": "it-a1/una-camera-per-due"
+    },
+    {
      "speed": true
     },
     {
@@ -568,13 +661,54 @@
      "lesson": "it-a1/come-si-dice"
     },
     {
-     "lesson": "it-a1/paesi"
-    },
-    {
      "speaking": "it-a1/scuola-prima-lezione"
     },
     {
+     "lesson": "it-a1/in-aula"
+    },
+    {
+     "lesson": "it-a1/un-esercizio"
+    },
+    {
+     "lesson": "it-a1/ho-una-domanda"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "paesi",
+   "title": "Paesi e nazionalità",
+   "canDo": "Say where you come from and which languages you speak",
+   "place": "lugano",
+   "needs": [
+    "scuola"
+   ],
+   "path": [
+    {
+     "lesson": "it-a1/paesi"
+    },
+    {
      "lesson": "it-a1/nazionalita"
+    },
+    {
+     "story": "it-a1/paesi-storia"
+    },
+    {
+     "lesson": "it-a1/in-europa"
+    },
+    {
+     "lesson": "it-a1/nel-mondo"
+    },
+    {
+     "lesson": "it-a1/parlo-un-po-d-italiano"
+    },
+    {
+     "speaking": "it-a1/paesi-presentati"
     },
     {
      "speed": true
@@ -590,7 +724,7 @@
    "canDo": "Use the post office, the bank and the phone, and ask for help",
    "place": "ancona",
    "needs": [
-    "scuola"
+    "paesi"
    ],
    "path": [
     {
@@ -612,7 +746,51 @@
      "speaking": "it-a1/servizi-borsa"
     },
     {
+     "lesson": "it-a1/allo-sportello"
+    },
+    {
+     "lesson": "it-a1/qual-e-il-tuo-numero"
+    },
+    {
+     "lesson": "it-a1/mi-puo-aiutare"
+    },
+    {
+     "speed": true
+    },
+    {
+     "test": true
+    }
+   ]
+  },
+  {
+   "id": "salute",
+   "title": "La salute",
+   "canDo": "Name parts of the body, say what hurts and get help",
+   "place": "pescara",
+   "needs": [
+    "servizi"
+   ],
+   "path": [
+    {
      "lesson": "it-a1/dal-medico"
+    },
+    {
+     "lesson": "it-a1/il-viso"
+    },
+    {
+     "story": "it-a1/salute-storia"
+    },
+    {
+     "lesson": "it-a1/il-corpo"
+    },
+    {
+     "lesson": "it-a1/mi-sento-male"
+    },
+    {
+     "speaking": "it-a1/salute-dal-medico"
+    },
+    {
+     "lesson": "it-a1/chiami-un-ambulanza"
     },
     {
      "speed": true
@@ -628,7 +806,7 @@
    "canDo": "Shop for food at the market and in shops, with quantities",
    "place": "catania",
    "needs": [
-    "servizi"
+    "salute"
    ],
    "path": [
     {
@@ -651,6 +829,9 @@
     },
     {
      "lesson": "it-a1/al-supermercato"
+    },
+    {
+     "lesson": "it-a1/quanto-fa"
     },
     {
      "speed": true
@@ -691,6 +872,12 @@
      "lesson": "it-a1/numeri-grandi"
     },
     {
+     "lesson": "it-a1/trecento"
+    },
+    {
+     "lesson": "it-a1/dove-abiti"
+    },
+    {
      "speed": true
     },
     {
@@ -729,6 +916,9 @@
      "lesson": "it-a1/com-e-andata"
     },
     {
+     "lesson": "it-a1/feste-e-vacanze"
+    },
+    {
      "speed": true
     },
     {
@@ -765,6 +955,9 @@
     },
     {
      "lesson": "it-a1/una-bella-notizia"
+    },
+    {
+     "lesson": "it-a1/e-vero"
     },
     {
      "speed": true

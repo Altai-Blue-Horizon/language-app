@@ -89,3 +89,22 @@ domestic workers who all had foreign names.
 di lavoro è molto bello!* and *Sì, Paolo, non c'è problema!*
 
 **Left:** nothing from the checklist.
+
+## 17 Dec 2026, review of the other 49 new lessons
+
+**Reviewers:** three separate Claude agents, the same fixed checklist (`it-a1-2026-12-14/CHECKLIST.md`), each a third of the units; the
+units' new stories and speaking tasks (*paesi*, *salute*) included.
+
+**Found:** 522 findings (297 must, 225 should). Nearly all were about the exercises, few about the Italian:
+
+- gaps on a verb in a sentence that doesn't say who acts, where another person of the verb is right too (*Ho / Ha solo mezz'ora*); the
+  largest group. The gap moved to another word, or the sentence got its *tu*;
+- other gap options and wrong versions that are correct Italian in another sense (*il cinema di Luca*, *Ci sposano?*);
+- wrong versions no learner would write (*Ama io la mia famiglia*), now real mistakes (*Io ama*);
+- word-for-word lines with the wrong sense (*cucina* = cooks, *sei* = six) or a singular for a plural;
+- a dozen unnatural sentences (*Per il primo prendo*, *La sveglia non è corretta*) and a few notes (*dopo di te*, *un'adulta*).
+
+**Changed:** all of them. One replacement was written differently (*Arriva la nostra ambulanza!*), as the lesson needs the word without its
+article.
+
+**Left:** the word-for-word lines still put "not" after the verb, as everywhere in the course.

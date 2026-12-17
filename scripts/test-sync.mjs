@@ -911,7 +911,7 @@ await test("progress: kept rows go only once the account says the clear is final
     (error) => ok(/7 days/.test(error.message), error.message),
   );
   // Undo's days are judged when the account writes it, not only when it reads.
-  const listed = (await clearsApi.listClears(USER)).find((c) => c.id === batch.id);
+  const listed = (await at$(C + 7 * DAY + 60_000, () => clearsApi.listClears(USER))).find((c) => c.id === batch.id); // at that moment, not on the day the test runs
   eq([listed.undone, listed.final], [false, false], "in force, not yet final");
   await at$(C + 7 * DAY + 60_000, () => H.progress.undoClear(batch.id)).catch(() => {});
   await at$(C + 8 * DAY, () => H.progress.refreshClears());
