@@ -1,0 +1,8 @@
+  { name: "language-row", group: "Explore", about: "The languages to find packs in, the one you're learning first, in a row that scrolls sideways" },
+  { name: "language-choice", group: "Explore", about: "One language: its name and how many packs (selected: the one shown)", states: ["selected"] },
+  { name: "featured-pack", group: "Explore", about: "One pack to start with: why, its title, what it is, a sentence from it" },
+  { name: "topic-grid", group: "Explore", about: "Topics as tiles" },
+  { name: "topic-tile", group: "Explore", about: "One topic, opening its packs" },
+  { name: "pack-shelf", group: "Explore", about: "Packs in a row that scrolls sideways" },
+  { name: "pack-card", group: "Explore", about: "A pack on a shelf: its title, what it is, its level, size and who made it" },
+  { name: "pack-cover", group: "Explore", about: "A pack's cover: its drawing, or a designed one with its title" },

@@ -10,10 +10,8 @@ import { knows, studiedUnits } from "../study/progress.js";
 import { LANGUAGES } from "../lang/index.js";
 import { BOOK_ID } from "./book-format.js";
 import { registerSync } from "../sync.js";
-import { sampleKey } from "../study/sample-mode.js";
 
-// The sample learner's own while it's on (study/sample-mode.js), and the two below.
-const KEY = sampleKey("lx.reader.bank.v1");
+const KEY = "lx.reader.bank.v1";
 const listeners = new Set();
 
 // One bank per language: { nl: { <lemma>: { added, gone?, at?, book? } } }. A removed word stays as a mark, so a later
@@ -89,7 +87,7 @@ export function addWord(lang, lemma, { at = null, book = null, quiet = false } =
 
 // "Not yet": words passed over in "Words you already know", per language. They stop being offered there, and still
 // come up as suggestions as you read.
-const NOT_YET_KEY = sampleKey("lx.reader.notyet.v1");
+const NOT_YET_KEY = "lx.reader.notyet.v1";
 function notYetAll() {
   try {
     return JSON.parse(localStorage.getItem(NOT_YET_KEY) ?? "{}") ?? {};
@@ -215,7 +213,7 @@ export function clearBanks() {
 }
 
 // The suggestions' count, per book: { pages: new pages read since you last added a word, hw: the furthest word read }.
-const SUGGEST_KEY = sampleKey("lx.reader.suggest.v1");
+const SUGGEST_KEY = "lx.reader.suggest.v1";
 export function suggestClock(book) {
   try {
     return { pages: 0, hw: -1, ...JSON.parse(localStorage.getItem(SUGGEST_KEY) ?? "{}")?.[book] };

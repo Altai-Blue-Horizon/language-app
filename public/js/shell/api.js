@@ -1,6 +1,5 @@
 // The app's own API (cookie session). A 401 means signed out: go to sign-in and come back here after.
 
-import { turnSampleOff } from "../study/sample-mode.js";
 import { fetchRetrying } from "../lx/retry.js";
 
 export class SignedOut extends Error {}
@@ -93,6 +92,4 @@ export function forgetMe() {
   } catch {
     // Nothing kept.
   }
-  // Signed out, the sample learner goes too: the next start is the next person's own (study/sample-mode.js).
-  turnSampleOff();
 }

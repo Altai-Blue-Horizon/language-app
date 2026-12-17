@@ -273,36 +273,6 @@ export function coverPicture(book) {
   return Number.isInteger(i) ? (book.pictures?.[i] ?? null) : null;
 }
 
-// A book's kind, from what it says about itself. Non-fiction first (it holds "fiction"), and history etc. after fiction, so science fiction is fiction.
-function kindOfBook(book) {
-  if (["novel", "stories", "children", "nonfiction"].includes(book?.kind)) return book.kind;
-  const about = [book?.subjects, book?.topics].flat().filter((s) => typeof s === "string").join(" ").toLowerCase();
-  if (/non-?fiction/.test(about)) return "nonfiction";
-  if (/child|kids|fairy|nursery|picture book/.test(about)) return "children";
-  if (/short stor|stories|tales/.test(about)) return "stories";
-  if (/fiction|novel/.test(about)) return "novel";
-  if (/history|science|biograph|essay|memoir|travel|nature/.test(about)) return "nonfiction";
-  return null;
-}
-
-/** The shelf's books with no cover of their own that have a drawing of their own (book-<id>), of what the book is about. */
-const DRAWN_BOOKS = new Set(["carroll-alice-wonderland-opening"]);
-
-/**
- * A drawn cover for a book with none of its own: a drawing's id in public/pictures/ (loadPictures, then pictureNode, cropped to the
- * cover from the square's middle). A shelf book's own drawing first; for any other book, its kind (novel, stories, children, nonfiction) comes from its kind, subjects or topics; a book
- * that says none gets one from its id, so a shelf isn't one drawing. Its color follows its id, so the same book always looks the same.
- */
-/** A book's own drawing (DRAWN_BOOKS), or null: the shelf never gives a book a drawing of its kind, which would repeat across books. */
-export const ownDrawingOf = (book) => (typeof book?.id === "string" && DRAWN_BOOKS.has(book.id) ? `book-${book.id}` : null);
-
-export function coverOfBook(book) {
-  if (typeof book?.id === "string" && DRAWN_BOOKS.has(book.id)) return `book-${book.id}`;
-  const hash = [...String(book?.id ?? book?.title ?? "")].reduce((h, c) => Math.imul(h ^ c.charCodeAt(0), 16777619) >>> 0, 2166136261);
-  const kind = kindOfBook(book) ?? ["novel", "stories", "children", "nonfiction"][hash % 4];
-  return `book-${kind}${(hash >>> 2) & 1 ? "-2" : ""}`;
-}
-
 /** A sentence's hash: 12 hex of the SHA-256 of its words joined by spaces. A re-weave redoes what changed. */
 export async function sentenceHash(words, s, e) {
   return (await sha256Hex(words.slice(s, e).join(" "))).slice(0, 12);

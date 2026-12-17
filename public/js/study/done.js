@@ -13,12 +13,11 @@
 import { evidenceBefore, evidenceSince, onProgressChange } from "./progress.js";
 import { addDays, checkRecord, dayKey, recordKey, streakOf } from "../know/streak.js";
 import { registerSync } from "../sync.js";
-import { sampleKey } from "./sample-mode.js";
 
-/** The log's keys, as yours are named (the sample learner's are its own: sample-mode.js). */
+/** The log's keys, as yours are named. */
 export const DONE_KEYS = { log: "lx.streak.v1", since: "lx.streak.since" };
-const KEY = sampleKey(DONE_KEYS.log);
-const SINCE_KEY = sampleKey(DONE_KEYS.since);
+const KEY = DONE_KEYS.log;
+const SINCE_KEY = DONE_KEYS.since;
 const READ_MINUTES = 5;
 const READ_GAP = 3 * 60_000; // a gap between page turns counts up to this much
 const TALK_TURNS = 3;

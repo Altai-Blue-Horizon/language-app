@@ -1,11 +1,11 @@
-// The app: four tabs (Home, Study, Knowledge, Explore) and Settings, on hash routes:
+// The app: three tabs (Practice, Learn, Me) and Settings, on hash routes:
 //   #today · #study · #study/path[/<lesson>] ·
-//   #study/session/<mode>[/<arg>][?from=today|know|path|explore] ·
+//   #study/session/<mode>[/<arg>][?from=today|know|path] ·
 //   #know · #know/<unit> · #know/skills ·
 //   #know/list/<kind>/<skill> · #know/grammar · #know/common · #know/words/<start> · #know/week · #know/days ·
-//   #explore · #settings[/<section>]
-// An address of no page opens Home (#today, the address from before it was called Home). Read, Translate, the AI section and Practice are
-// parked (parked/reader, parked/translator, parked/ai): their addresses open Home until they come back.
+//   #settings[/<section>]
+// An address of no page opens Home (#today, the address from before it was called Home). Read, Translate, the AI section, Practice and Explore
+// are parked (parked/): their addresses open Home until they come back.
 // Built from the design system (lx/ui.js) under the person's appearance (lx/theme.js). A session opens over the
 // Study page, so closing it lands back where you were.
 
@@ -25,7 +25,7 @@ import { startYourPacks } from "../study/pack-changes.js";
 import { startSync, syncNow } from "../sync.js";
 import { loadFrequency } from "../study/frequency.js";
 import { warmWhileIdle } from "../study/warm-idle.js";
-import { fromFor, learning, learningFrom, learningFromName, learningName, onLearningChange, setLearning } from "../study/learning.js";
+import { fromFor, learning, learningFrom, onLearningChange, setLearning } from "../study/learning.js";
 import { runSession } from "../study/session.js";
 import { SignedOut, whoAmI } from "./api.js";
 import { renderStudy } from "./study.js";
@@ -35,14 +35,9 @@ import { mayNeedWelcome, needsWelcome, openWelcome } from "./welcome.js";
 import { applyInterface, onInterfaceShown, speaks } from "./interface-language.js";
 import { htmlDir, htmlLang, languageLabel, t } from "../lx/i18n.js";
 import { watchLook } from "./look-watch.js";
-import { renderTodo, TODO_TABS } from "./todo.js";
 import { renderToday } from "../know/today.js";
 import { renderKnow } from "../know/page.js";
-import { renderExplore } from "../explore/explore.js";
 import { copyOf, followSwipeBack, picture, slide as slidePage } from "./page-slide.js";
-import { sampleAtStart } from "../study/sample-mode.js";
-import { SAMPLE_PRESETS } from "../study/sample-learner.js";
-import { sampleMark as sampleMarkOf } from "./sample-mark.js";
 
 // How long a fresh device's start waits for the account's own copy of its progress (sync.js) before asking what to learn.
 const BRING_WAIT = 6_000;
@@ -82,10 +77,10 @@ async function bringProgress(started) {
   if (!splash) drop();
 }
 
-const PAGES = { today: "Practice", study: "Learn", know: "Me", explore: "Explore" };
+const PAGES = { today: "Practice", study: "Learn", know: "Me" };
 // Practice, Learn and Me (strategy "The app's tabs"; Rafael, 13 Dec 2026): Practice is Home's page (the app opens on it), Learn is Study's
-// (the map, for a language with a course: study/learn-page.js), Me is Knowledge's (your words, your statistics). Explore keeps its page and
-// address, reached from Me until it comes back as a tab of its own.
+// (the map, for a language with a course: study/learn-page.js), Me is Knowledge's (your words, your statistics). Explore is parked
+// (parked/packs-and-explore).
 const tabs = () => [
   ["today", "Practice", "refresh"],
   ["study", "Learn", "compass"],
@@ -174,7 +169,7 @@ function phoneHasItsOwnBack() {
 }
 let noAppSwipe = false;
 const SESSION = /^#study\/session(\/|$)/;
-/** A tab's own page (Home, Study, Knowledge, Explore, the AI tab, Settings' menu). */
+/** A tab's own page (Practice, Learn, Me, Settings' menu). */
 function isTabsOwnPage(route) {
   const [first, ...rest] = routeOf(route).slice(1).split("/");
   return rest.length === 0 && (first === "settings" || tabs().some(([id]) => id === first));
@@ -291,7 +286,7 @@ const OLD_ADDRESSES = [
   [/^#\/?settings\/appearance\/colours(?=[/?]|$)/, "#settings/appearance/colors"],
 ];
 
-// "#settings/study/quick?from=study" → tab "settings", rest ["study", "quick"], params { from: "study" }.
+// "#settings/voice?from=study" → tab "settings", rest ["voice"], params { from: "study" }.
 function parseRoute() {
   for (const [old, now] of OLD_ADDRESSES) if (old.test(location.hash)) history.replaceState(history.state, "", location.hash.replace(old, now));
   const [path, query = ""] = location.hash.replace(/^#\/?/, "").split("?");
@@ -466,18 +461,10 @@ sidebar?.addEventListener?.("change", () => {
   focused?.focus({ preventScroll: true });
 });
 
-// The sample learner, while it's on (study/sample-mode.js): its mark on every page's header, so the progress shown is never taken for your
-// own, with Off a tap away (back to yours at once). The same glass as the language; the preset's name is its tooltip. An admin's tool, in
-// English only.
-function sampleMark() {
-  const name = SAMPLE_PRESETS.find((preset) => preset.id === sampleAtStart()?.preset)?.name ?? "";
-  return sampleMarkOf(name, () => import("../study/sample-start.js").then(({ stopSample }) => stopSample()));
-}
-
 function setHeader(title, back) {
   const language = { code: learning(), name: languageLabel(learning()), href: "#settings/language" };
   // Before the account is known (the app's frame at its start), the settings button is drawn without initials.
-  const next = ui.appHeader(title, { initials: state.me ? initials(state.me.user.name) : "", back, language, mark: sampleAtStart() ? sampleMark() : undefined, onSettings: () => (location.hash = "#settings") });
+  const next = ui.appHeader(title, { initials: state.me ? initials(state.me.user.name) : "", back, language, onSettings: () => (location.hash = "#settings") });
   header.replaceWith(next);
   header = next;
   barFor(state.view?.host);
@@ -503,8 +490,8 @@ function openSession(rest, params = {}, entrance = state.session ? "push" : "up"
   const [, mode = "quick", ...args] = rest;
   closeSession({ push: entrance === "push", now: entrance === "now" });
   state.sessionRoute = rest.join("/");
-  // A session started from Today, the Knowledge page, the path or Explore's lessons goes back there when it's over (Study otherwise).
-  const back = params.from === "today" ? "#today" : params.from === "know" ? "#know" : params.from === "path" ? "#study/path" : params.from === "explore" ? "#explore" : params.from === "settings" ? "#settings/study" : "#study";
+  // A session started from Today, the Knowledge page or the path goes back there when it's over (Study otherwise).
+  const back = params.from === "today" ? "#today" : params.from === "know" ? "#know" : params.from === "path" ? "#study/path" : params.from === "settings" ? "#settings/study" : "#study";
   state.session = runSession(app, mode, args.join("/") || undefined, {
     entrance,
     onExit: () => {
@@ -540,12 +527,11 @@ function closeSession({ push = false, now = false } = {}) {
 // draw over the page in view.
 const views = new Map();
 // The pages kept: each tab's, and Settings' menu (Practice and the rest are pages under a tab, built when opened).
-const KEPT_TABS = new Set(["today", "study", "know", "explore", "settings"]);
-// The pages that take the wider column on a wide screen (data-column="wide" on the app: shell.css, 1280 and up): the grids, Study's, Explore's
-// and Knowledge's own pages, Your words, the days and the topics. Their lists and forms (Your packs, the path, a topic, a pack's page, Browse,
-// Add your own) keep the 720 column: a list's switches sat 900 px from their names at 960 (the director, 9 Nov 2026). The column's move
+const KEPT_TABS = new Set(["today", "study", "know", "settings"]);
+// The pages that take the wider column on a wide screen (data-column="wide" on the app: shell.css, 1280 and up): the grids, Study's and
+// Knowledge's own pages, Your words, the days. Their lists and forms (the path) keep the 720 column: a list's switches sat 900 px from their names at 960 (the director, 9 Nov 2026). The column's move
 // between the two rides the page's push.
-const WIDE_PAGES = new Set(["study", "know", "know/words", "know/days", "know/ideas", "explore", "explore/topics"]);
+const WIDE_PAGES = new Set(["study", "know", "know/words", "know/days", "know/ideas"]);
 // The pages that are one block centered as a whole on a wide screen (data-column="center": shell.css, 1280 and up), their way back with them,
 // not a 720 column at the frame's start: the path (Where you are), whose winding path sat left of the middle of its ground (the director,
 // 11 Nov 2026).
@@ -693,9 +679,7 @@ function build(host, tab, rest, params, { inSession }) {
   if (tab === "study") return renderStudy(host, inSession ? (params.from === "path" ? ["path"] : []) : rest, params);
   if (tab === "settings") return renderSettings(host, rest, ctx, params);
   if (tab === "today") return renderToday(host);
-  if (tab === "know") return renderKnow(host, rest, { asTab: true });
-  if (tab === "explore") return renderExplore(host, rest, params);
-  return { title: renderTodo(host, tab) };
+  return renderKnow(host, rest, { asTab: true });
 }
 
 /**
@@ -1287,11 +1271,6 @@ async function start() {
     render(false, { kind, from, system: !fresh && at !== from && !mine });
   };
   addEventListener("hashchange", followEntry);
-  // A page that became another in this entry (route.js replaceRoute): drawn in place, the record following the address.
-  addEventListener("lx-route-replaced", () => {
-    nav.routes[nav.i] = routeOf(location.hash);
-    render(false, { kind: null, from: nav.i, replaced: true });
-  });
   // The language you're learning: the lang attribute and labels every builder gives its text (ui.js), and on a change
   // its frequency list and the page in view, in that language.
   const followLanguage = () => ui.setTargetLanguage(learning(), languageLabel(learning()), learningFrom(), languageLabel(learningFrom()));

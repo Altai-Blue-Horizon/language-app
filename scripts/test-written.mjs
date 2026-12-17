@@ -2,6 +2,7 @@
 // Nederlands, Parijs, T-shirt) shown so and everyday words as their keys; a sentence's start never counts; one lowercase place mid-sentence
 // keeps the key; Dutch's IJ; German's nouns as they are; a script with no case untouched; books kept on the device, vetoing and forgotten.
 // Each rule first fails on a plant. Usage: node scripts/test-written.mjs (exit 0 = pass)
+import { packFile, packNames } from "./fixtures/courses.mjs";
 import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -16,7 +17,7 @@ const check = (name, ok, detail = "") => {
   console.log(`${ok ? "ok  " : "FAIL"}  ${name}${!ok && detail ? `: ${detail}` : ""}`);
   if (!ok) fails.push(name);
 };
-const pack = (file) => JSON.parse(readFileSync(join(ROOT, "packs", file), "utf8"));
+const pack = (file) => JSON.parse(readFileSync(packFile(file), "utf8"));
 const tallyOf = (lang, sentences) => {
   const t = W.writingTally(lang);
   for (const words of sentences) t.add(words);
@@ -96,7 +97,7 @@ check("kept across a start: a book's Nederland", again.writtenOf("nl", "nederlan
 
 // 8. Every Dutch pack: the decision from the capitalized candidates is a full sweep's, and takes well under a millisecond.
 const { readdirSync } = await import("node:fs");
-const all = ["path-nl.json", ...readdirSync(join(ROOT, "packs")).filter((f) => /^words-nl-\d+\.json$/.test(f))].flatMap((f) => pack(f).items.filter((item) => Array.isArray(item.words)).map((item) => item.words));
+const all = ["path-nl.json", ...packNames().filter((f) => /^words-nl-\d+\.json$/.test(f))].flatMap((f) => pack(f).items.filter((item) => Array.isArray(item.words)).map((item) => item.words));
 const big = tallyOf("nl", all);
 const sweep = new Map();
 for (const [lemma, [mid, cap, form]] of big) if (mid > 0 && cap === mid) sweep.set(lemma, form ?? W.capitalized(lemma, "nl"));

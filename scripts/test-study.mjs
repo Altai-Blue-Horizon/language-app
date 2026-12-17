@@ -4,7 +4,8 @@
 // Usage: node scripts/test-study.mjs --list <frequency.nl.json>   (exit 0 = pass; 2 = no list given)
 // Dutch's grammar as the library has it, first: packs/path-nl.json uses its later patterns (scripts/fixtures/library-grammar.mjs).
 import "./fixtures/library-grammar.mjs";
-import { readFileSync, readdirSync } from "node:fs";
+import { packFile, packNames } from "./fixtures/courses.mjs";
+import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { TESTS, allEvidence, clearProgress, conceptState, record, studiedUnits, unitState } from "../public/js/study/progress.js";
@@ -13,21 +14,21 @@ import { GAMES, lessonFinished, lessonSession, lessonsSkippedBy, markLessonsDone
 import * as planModule from "../public/js/study/plan.js";
 import { WAYS, getStudySettings, resetStudySettings, setStudySetting } from "../public/js/study/settings.js";
 import { ITEMS, LESSONS, PACKS as SHOWN_PACKS, PATTERNS, WORDS, packWords, sentenceUnits } from "../public/js/study/content.js";
-import { packKnown } from "../public/js/study/pack-known.js";
 import { deletePack, savePack, setPackOn } from "../public/js/study/packs.js";
 import { useFrequency } from "../public/js/study/frequency.js";
 import { fillChoices, heardChoices, isNotFirst, lemmaOfForm, lemmasOf, shortMeaning, targetOf, wordsInOrder } from "../public/js/study/new-words.js";
 import { typedResult, typedWord } from "../public/js/study/typed.js";
 import { typedRight } from "../public/js/study/attribute.js";
 import { sourceOf } from "../public/js/know/summary.js";
-import { pathLessons, refreshPictures, taughtForm } from "../public/js/study/path.js";
+import { pathLessons, taughtForm } from "../public/js/study/path.js";
 import { anchorOf, clearPlaces, markedOn, pathSync, setAnchor, setPlace } from "../public/js/study/path-place.js";
-import { LESSON_QUESTIONS, isQuestion, englishTiles, meaningOfThing, seeStep, setPictures, setStories, shownThing, translateStep, wordStep } from "../public/js/study/lesson.js";
+import { LESSON_QUESTIONS, isQuestion, englishTiles, meaningOfThing, seeStep, setPictures, shownThing, translateStep, wordStep } from "../public/js/study/lesson.js";
 import { rewordingOf, wordForWord } from "../public/js/study/reword.js";
 import { literalOkText } from "./literal-ok.mjs";
 import { clearFinished, finishedLesson, finishedPractice, lessonsFinished, practicedToday, practicesSinceLesson } from "../public/js/study/done.js";
 import { checkPack } from "../public/js/study/pack-format.js";
 import { knowledge } from "../public/js/know/summary.js";
+import { givePictures } from "../public/js/study/pictures.js";
 import { setLearning } from "../public/js/study/learning.js";
 import notChoices from "../public/js/lang/not-a-choice.nl.js";
 
@@ -37,9 +38,11 @@ if (listAt < 0) {
   process.exit(2);
 }
 const APP = join(dirname(fileURLToPath(import.meta.url)), "..");
-const read = (name) => JSON.parse(readFileSync(join(APP, "packs", name), "utf8"));
-const PACKS = readdirSync(join(APP, "packs")).filter((name) => /^(path-nl|words-nl-\d+)\.json$/.test(name)).sort();
+const read = (name) => JSON.parse(readFileSync(packFile(name), "utf8"));
+const PACKS = packNames().filter((name) => /^(path-nl|words-nl-\d+)\.json$/.test(name)).sort();
 if (!PACKS.includes("path-nl.json")) throw new Error("packs/path-nl.json is missing");
+// The words Lexicommons' Dutch lessons had a drawing for, as a list of pictures: the picture questions' rules are tested on them.
+givePictures("nl", { language: "nl", files: new Map(), units: new Map(read("path-nl.json").lessons.flatMap((lesson) => (lesson.words ?? []).filter((word) => word.picture).map((word) => [`w:${word.lemma}`, { picture: word.picture, card: false }]))) });
 for (const name of PACKS) {
   const saved = await savePack(read(name));
   if (!saved.ok) throw new Error(`${name}: ${JSON.stringify(saved.errors?.slice(0, 2))}`);
@@ -638,7 +641,7 @@ await test("every lesson on the path is in a unit, written or worked out, in ord
 // Nature and weather, a topic pack, saved here as one of yours (it can't lean on the library's topics as a library pack does: it carries the
 // bands'). only: every other pack off, the built-in starter too, as a learner who wants just this pack has it.
 async function withWeather(fn, { only = true } = {}) {
-  const weather = JSON.parse(readFileSync(join(APP, "packs", "nl-weather-1.json"), "utf8"));
+  const weather = JSON.parse(readFileSync(packFile("nl-weather-1.json"), "utf8"));
   const topics = Object.assign({}, ...PACKS.map((name) => read(name).topics ?? {}), weather.topics);
   const saved = await savePack({ ...weather, topics });
   ok(saved.ok !== false, JSON.stringify(saved.errors?.slice(0, 2)));
@@ -1314,58 +1317,6 @@ await test("where a pack you added goes syncs, and a place set on this device st
   ok(pathSync.check(pathSync.records().nl, "nl"), "its own record doesn't pass its check");
 });
 
-await test("a word with no picture in its lesson gets its language's map's (pictures.js), on the path and in Practice, once the map is in", async () => {
-  const worked = pathLessons().find((lesson) => lesson.worked && lesson.things.some((thing) => thing.lemma));
-  const lemma = worked.things.find((thing) => thing.lemma).lemma;
-  ok(!worked.things.find((thing) => thing.lemma === lemma).picture, `${lemma} has a picture before any map`);
-  const realFetch = globalThis.fetch;
-  globalThis.fetch = async (url) => (String(url).endsWith("/pictures/words.nl.json") ? new Response(JSON.stringify({ language: "nl", words: { [lemma]: "bicycle", koffie: "tea" } }), { status: 200, headers: { "content-type": "application/json" } }) : realFetch(url));
-  try {
-    eq(await refreshPictures("nl"), true);
-    const again = pathLessons().find((lesson) => lesson.id === worked.id).things.find((thing) => thing.lemma === lemma);
-    eq(again.picture, "bicycle", "the path's word");
-    // A lesson's own picture stays: the map only fills in.
-    eq(pathLessons()[0].things.find((thing) => thing.lemma === "koffie").picture, "coffee");
-    return `${lemma} → ${again.picture}`;
-  } finally {
-    globalThis.fetch = realFetch;
-  }
-});
-
-await test("a drawing a lesson's own picture names is kept for offline with no words line naming it (pictures.js keepPicturesForOffline reads the lessons studying draws on)", async () => {
-  // path-nl's lessons as the content view has them, an empty words map, and one drawing no lesson names: every lesson's drawing kept, that one not.
-  const drawn = [...new Set(LESSONS.flatMap((lesson) => (lesson.words ?? []).map((word) => word.picture)).filter((id) => typeof id === "string"))];
-  ok(drawn.length >= 20, `only ${drawn.length} lesson drawings in path-nl`);
-  const ids = [...drawn, "no-lesson-draws-this"];
-  const names = ["fetch", "caches", "requestIdleCallback"];
-  const saved = names.map((name) => [name, Object.getOwnPropertyDescriptor(globalThis, name)]);
-  const stored = new Map();
-  const asked = [];
-  try {
-    globalThis.caches = { open: async () => ({ match: async (url) => stored.get(url), put: async (url, response) => stored.set(url, response), keys: async () => [], delete: async () => false }) };
-    globalThis.requestIdleCallback = (fn) => setImmediate(() => fn({ timeRemaining: () => 50 }));
-    globalThis.fetch = async (url) => {
-      if (url === "/pictures/manifest.json") return Response.json({ pictures: Object.fromEntries(ids.map((id) => [id, { file: `${id}.svg`, h: "t" }])) });
-      if (url === "/pictures/words.nl.json") return Response.json({ language: "nl", words: {} });
-      asked.push(String(url));
-      return new Response("<svg/>");
-    };
-    // Its own copy of pictures.js (a fresh list and words), on the content view this test has.
-    const { keepPicturesForOffline } = await import("../public/js/study/pictures.js?lesson-drawings");
-    const result = await keepPicturesForOffline("nl");
-    eq(drawn.filter((id) => !asked.includes(`/pictures/${id}.svg?h=t`)), [], "lesson drawings not kept");
-    ok(!asked.includes("/pictures/no-lesson-draws-this.svg?h=t"), "a drawing no lesson and no words line names was kept");
-    return `${drawn.length} lesson drawings kept with an empty words map (${result.kept} kept)`;
-  } finally {
-    for (const [name, descriptor] of saved) {
-      if (descriptor) Object.defineProperty(globalThis, name, descriptor);
-      else delete globalThis[name];
-    }
-    // That copy said which drawings exist (setPictures) for its stand-in list: back to the default.
-    setPictures(null);
-  }
-});
-
 await test("Practice this slips in up to 3 questions on its concept, none on a sentence the session still has coming, and nothing when there's nothing to ask", () => {
   const end = doLesson(T0);
   const unit = "p:present";
@@ -1378,34 +1329,6 @@ await test("Practice this slips in up to 3 questions on its concept, none on a s
   eq(slipInSteps(unit, { have: every, now: end }).length, 0, "with every sentence already coming");
   eq(slipInSteps("p:no-such-thing", { now: end }).length, 0);
   return steps.map((step) => step.kind).join(", ");
-});
-
-await test("a picture question's wrong choices are ones with a story first, when they're as fair as the rest: never over this lesson's own, never another kind", () => {
-  setPictures(() => true);
-  try {
-    const thing = (lemma, picture, article = "de") => ({ unit: `w:${lemma}`, lemma, text: lemma, means: `the ${lemma}`, ...(article ? { article } : {}), picture, forms: [lemma] });
-    const entry = (one, own = false) => ({ key: one.lemma, thing: one, own, ...shownThing(one) });
-    const answer = entry(thing("bed", "bed"), true);
-    const known = ["stoel", "tafel", "lamp", "deur", "bank", "kast", "raam", "fiets"].map((lemma) => entry(thing(lemma, lemma)));
-    const pool = [answer, ...known];
-    const without = seeStep(answer, pool).options.map((option) => option.key);
-    setStories((id) => id === "deur" || id === "bank");
-    const withStories = seeStep(answer, pool).options.map((option) => option.key);
-    ok(withStories.includes("deur") && withStories.includes("bank"), `the storied ones aren't offered: ${withStories}`);
-    // This lesson's own still come first: a story never beats them.
-    const own = entry(thing("kast", "kast"), true);
-    const fairer = seeStep(answer, [answer, own, ...known.filter((one) => one.key !== "kast")]).options.map((option) => option.key);
-    ok(fairer.includes("kast"), `this lesson's own word left out for a story: ${fairer}`);
-    // A word of another kind isn't made fairer by its story.
-    setStories((id) => id === "lopen");
-    const verb = { ...entry(thing("lopen", "lopen", null)) };
-    const kinds = seeStep(answer, [answer, verb, ...known]).options.map((option) => option.key);
-    ok(!kinds.includes("lopen"), `a verb with a story offered against a noun: ${kinds}`);
-    return `${without.join(", ")} → ${withStories.join(", ")}`;
-  } finally {
-    setPictures(null);
-    setStories(null);
-  }
 });
 
 await test("two words sharing a drawing never share a screen, and a wrong choice is never the answer's drawing", () => {

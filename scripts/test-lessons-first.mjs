@@ -16,6 +16,7 @@
 //   switch       Dutch's lessons here, then Spanish picked 20 s on: Spanish's own wait starts at its own sync, path-es coming until it lands
 // The packs.js from before (path-nl fetched last, the view told once at the end, no lessonsComing) fails "new" and "old-catalog".
 // node scripts/test-lessons-first.mjs (exit 0 = pass)
+import { packFile } from "./fixtures/courses.mjs";
 import { spawnSync } from "node:child_process";
 import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -85,7 +86,7 @@ const until = async (cond, ms = 60_000) => {
 };
 
 // The library: two word bands, then path-nl, as the live catalog lists them.
-const read = (name) => JSON.parse(readFileSync(join(HERE, "../packs", name), "utf8"));
+const read = (name) => JSON.parse(readFileSync(packFile(name), "utf8"));
 const builtIn = BUILT_IN.map((pack) => ({ ...pack, builtIn: true }));
 const raws = [read("words-nl-01.json"), read("words-nl-02.json"), ...(SCENARIO === "none" ? [] : [read("path-nl.json")]), ...(SCENARIO === "switch" ? [read("path-es.json")] : [])];
 const served = new Map();

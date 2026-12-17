@@ -23,7 +23,6 @@ export default {
   "home.gettingReady": ["Getting {language} ready", "Home (know/today.js): a card's title while the first lessons of the language you're learning download. {language}: its name."],
   "home.itNeedsAConnectionThe": ["It needs a connection the first time.", "Home (know/today.js, pickNext): the line under a card's title."],
   "home.itsFirstLessonsAreOn": ["Its first lessons are on their way.", "Home (know/today.js, pickNext): words on the screen."],
-  "home.findMoreInExplore": ["Find more in Explore", "Home (know/today.js, pickNext): a link's or a line's words."],
   "home.theresNothingNewToStudy": ["There's nothing new to study right now.", "Home (know/today.js, pickNext): the line under a card's title."],
   "home.yourProgress": ["Your progress", "Home (know/today.js, progressNode): a section's heading."],
   "home.allOfIt": ["All of it", "Home (know/today.js, progressNode): a button's or a link's words."],

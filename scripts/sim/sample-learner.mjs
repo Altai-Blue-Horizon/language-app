@@ -13,9 +13,9 @@
 //     is due. So a week away brings misses, and what's left due at the end is slipping;
 //   - the done log the streak counts holds every lesson, practice and session, on its own day.
 
-import { addDays, dayKey } from "../know/streak.js";
-import { kindOf, nextMemory, recallAt, strengthAt } from "./scheduler.js";
-import { HELP } from "./progress.js";
+import { addDays, dayKey } from "../../public/js/know/streak.js";
+import { kindOf, nextMemory, recallAt, strengthAt } from "../../public/js/study/scheduler.js";
+import { HELP } from "../../public/js/study/progress.js";
 
 const DAY = 86_400_000;
 

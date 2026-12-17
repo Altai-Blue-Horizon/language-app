@@ -10,7 +10,7 @@
 //   - An answer works out again only the units it touched (progress.js tells its listeners which); anything else that changes the evidence (a
 //     sync's rows from before, a clear, an Undo, another tab, the units a pack's patterns count as) works the language out again on its next
 //     read (progress.js evidenceEpoch).
-//   - It's kept on the device (IndexedDB, through sampleDb so the sample learner has its own), so a start uses it instead of replaying the
+//   - It's kept on the device (IndexedDB), so a start uses it instead of replaying the
 //     whole evidence log: a kept snapshot is used while the evidence's fingerprint (progress.js evidenceStamp) and the scheduler's model
 //     (scheduler.js modelStamp) are what they were when it was kept.
 //   - Its listeners hear an answer, a rebuild, a word bank change, and the day's turn (a word you understood may have lapsed overnight).
@@ -20,14 +20,13 @@ import { canonicalUnit, evidenceEpoch, evidenceStamp, memoryNow, onProgressChang
 import { KINDS, SKILLS, dueAtOf, modelStamp } from "../study/scheduler.js";
 import { learning } from "../study/learning.js";
 import { bankEntry, bankWords, inBank, onBankChange } from "../read/bank.js";
-import { sampleDb } from "../study/sample-mode.js";
 
 /** The read strength's level a unit must reach to be one you understand well: 3, holding 10 days or more (scheduler.js LEVEL_DAYS). */
 export const UNDERSTOOD_LEVEL = 3;
 
 // Kept snapshots of another shape are worked out again.
 const SCHEMA = 6; // 5: an entry's placedAt (a placement's seed, progress.js placedSeedOf); 6: the writing memory (four memories, 14 Dec 2026)
-const DB = sampleDb("lexicommons-word-index");
+const DB = "lexicommons-word-index";
 const STORE = "languages";
 const KEPT = /^[wcp]:/; // the units it keeps: words, phrases and ideas (patterns)
 const WORDISH = /^[wc]:/; // the ones that are words you know: words and phrases

@@ -24,7 +24,6 @@
 // across the device's tabs.
 
 import { sha256Hex } from "./lx/hash.js";
-import { sampleOn } from "./study/sample-mode.js";
 import { onReconnect } from "./lx/retry.js";
 
 export const SYNC_FORMAT = "lexicommons-sync";
@@ -804,12 +803,6 @@ const cleanWith = new Map();
  * devices asks without it, and counts.
  */
 export function syncNow({ quietly = false } = {}) {
-  // The sample learner's progress never reaches your storage, nor yours this device: nothing syncs while it's on (study/sample-mode.js).
-  if (sampleOn()) {
-    status = { ...status, syncing: false, error: "Paused while the sample learner is on." };
-    tell();
-    return Promise.resolve(syncStatus());
-  }
   // This device's progress is another account's: nothing of it goes to this account, and nothing of this account's comes here.
   if (ownedByAnother()) {
     status = { ...status, syncing: false, error: null };
@@ -860,7 +853,6 @@ const notKept = new Map();
 export const notKeptWithAccount = (kindId) => new Map(notKept.get(kindId) ?? []);
 async function syncAll({ quietly = false } = {}) {
   countedBySync = new Set();
-  if (sampleOn()) return "Paused while the sample learner is on.";
   if (ownedByAnother()) return null;
   // A device with no owner yet is this account's from here on.
   if (!deviceOwner()) keepOwner({ tag: accountTag, syncedAt: null });
@@ -915,7 +907,7 @@ async function syncAll({ quietly = false } = {}) {
 
 let soonTimer = null;
 function soon() {
-  if (!accountTag || sampleOn()) return;
+  if (!accountTag) return;
   clearTimeout(soonTimer);
   soonTimer = setTimeout(() => syncNow({ quietly: true }), SYNC_TIMING.afterChange);
 }
@@ -923,8 +915,7 @@ function soon() {
 let started = false;
 /** Starts syncing for the account signed in (once per page): soon, after changes, on coming back, every 15 minutes. */
 export async function startSync({ account, store = false } = {}) {
-  // Not while the sample learner is on: nothing of this device's is read or sent for syncing (study/sample-mode.js).
-  if (started || !account || sampleOn()) return;
+  if (started || !account) return;
   started = true;
   // Whether the site keeps the account's own copy of your progress (the first storage synced with, above).
   accountStore = Boolean(store);

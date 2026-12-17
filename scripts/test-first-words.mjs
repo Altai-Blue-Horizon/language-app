@@ -4,7 +4,8 @@
 // fail; a word's meaning for a form; the wrong choices; a due word back in a sentence you haven't had; a missed card
 // retried on its own word; the data file against the packs; the plan's time.
 // Usage: node scripts/test-first-words.mjs --list <frequency.nl.json>   (exit 0 = pass; 2 = no list given)
-import { readFileSync, readdirSync } from "node:fs";
+import { packFile, packNames } from "./fixtures/courses.mjs";
+import { readFileSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -23,10 +24,10 @@ if (listAt < 0) {
   process.exit(2);
 }
 const APP = join(dirname(fileURLToPath(import.meta.url)), "..");
-const PACKS = readdirSync(join(APP, "packs"))
+const PACKS = packNames()
   .filter((name) => /^words-nl-\d+\.json$/.test(name))
   .sort()
-  .map((name) => JSON.parse(readFileSync(join(APP, "packs", name), "utf8")));
+  .map((name) => JSON.parse(readFileSync(packFile(name), "utf8")));
 for (const pack of PACKS) {
   const saved = await savePack(pack);
   if (!saved.ok) throw new Error(`${pack.id}: ${JSON.stringify(saved.errors?.slice(0, 2))}`);

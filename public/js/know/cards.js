@@ -12,7 +12,6 @@ import { writtenName } from "../study/content.js";
 import { renderConcept } from "./concept.js";
 import { isUnderstood, startedWords, understoodUnits } from "./word-index.js";
 import { FLOOR, INSET, PILE_HEIGHT, hashOf, layOut, liftOf, riseOf, seeded, sinkLaw, viewOf, wallsOf } from "./pile.js";
-import { sampleKey } from "../study/sample-mode.js";
 
 const PAINTS = ["sun", "teal", "violet", "paper"];
 const TILE_H = 36;
@@ -58,10 +57,10 @@ export const paintOf = (unit) => PAINTS[hashOf(unit) % PAINTS.length];
  *
  * Drawn on a canvas, each tile from a sheet drawn once; two fingers zoom in, and the words are drawn again at that size, so they read.
  */
-// Which words were outlines last time (the sample learner's its own while it's on: study/sample-mode.js). The pile itself is never kept: before
+// Which words were outlines last time. The pile itself is never kept: before
 // 9 Nov 2026 lx.know.pile.v2 kept where every tile lay, and it's taken off the device at the first visit since.
-const OUTLINES = (lang) => sampleKey(`lx.know.pile.v3:${lang}`);
-const OLD_PILE = (lang) => sampleKey(`lx.know.pile.v2:${lang}`);
+const OUTLINES = (lang) => `lx.know.pile.v3:${lang}`;
+const OLD_PILE = (lang) => `lx.know.pile.v2:${lang}`;
 const FRAME = 1000 / 60;
 const turnOf = (a) => ((((-a + Math.PI / 2) % Math.PI) + Math.PI) % Math.PI) - Math.PI / 2; // the same box, read the right way up
 const readOutlines = (lang) => {

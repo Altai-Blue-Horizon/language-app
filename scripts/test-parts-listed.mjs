@@ -19,7 +19,7 @@ const started = performance.now();
 const OWED = {
   "mini-tile": "desk-know", "week-glasses": "desk-know", "week-tinta": "desk-know", "hundreds-strip": "desk-know", "common-page": "desk-know",
   hundred: "desk-know", "hundred-head": "desk-know", "idea-card": "desk-know", "word-pile": "desk-know", "word-tile": "desk-know", "word-shelf": "desk-know",
-  "concept-practice": "desk-study", "game-toggle": "desk-study", "game-toggles": "desk-study", "learn-more": "desk-study", "learn-sheet": "desk-study",
+  "concept-practice": "desk-study", "learn-more": "desk-study", "learn-sheet": "desk-study",
   "word-picture": "desk-study", "other-gender": "desk-study", "session-idea": "desk-study", "step-tags": "desk-study", reword: "desk-study",
   "streak-calendar": "desk-read", "streak-month": "desk-read", "streak-month-days": "desk-read", "streak-day": "desk-read",
   // (ai-practice, reader-parallel and reader-offer, owed to desk-read, are parked with the AI and the reader.)

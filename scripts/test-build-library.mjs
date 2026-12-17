@@ -57,10 +57,10 @@ try {
 check("live: a pack still waiting for its review is refused", /waiting for its review/.test(refused ?? ""), refused ?? "built");
 // (No course plans for these made-up lists: a plan names the packs it uses, so it belongs to the real list.)
 const noPlans = mkdtempSync(join(tmpdir(), "no-plans-"));
-const checkedLive = await buildLibrary({ live: true, ours: { languages: { it: ["starter-it"] }, awaitingReview: ["starter-kk"] }, coursesDir: noPlans }).catch((error) => error);
-check("live: checked packs go", !(checkedLive instanceof Error) && checkedLive.packs["starter-it"], String(checkedLive?.message ?? ""));
-const wrong = await buildLibrary({ ours: { languages: { kk: ["starter-it"] } }, coursesDir: noPlans }).catch((error) => error.message);
-check("a pack listed under another language is refused", /not starter-it in kk/.test(wrong ?? ""), String(wrong));
+const checkedLive = await buildLibrary({ live: true, ours: { languages: { it: ["it-a1"] }, awaitingReview: ["starter-kk"] }, coursesDir: noPlans }).catch((error) => error);
+check("live: checked packs go", !(checkedLive instanceof Error) && checkedLive.packs["it-a1"], String(checkedLive?.message ?? ""));
+const wrong = await buildLibrary({ ours: { languages: { kk: ["it-a1"] } }, coursesDir: noPlans }).catch((error) => error.message);
+check("a pack listed under another language is refused", /not it-a1 in kk/.test(wrong ?? ""), String(wrong));
 
 console.log(failed ? `${failed} failed` : "all passed");
 process.exit(failed ? 1 : 0);

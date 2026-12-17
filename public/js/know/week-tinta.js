@@ -13,10 +13,9 @@ import * as ui from "../lx/ui.js";
 import * as motion from "../lx/motion.js";
 import { dayKey } from "./streak.js";
 import { learning } from "../study/learning.js";
-import { sampleKey } from "../study/sample-mode.js";
 
 // Per language: { done } the week's number this device last showed, { thrown } the day (dayKey) he last threw.
-const SEEN = sampleKey("lx.know.weekSeen");
+const SEEN = "lx.know.weekSeen";
 const readSeen = () => {
   try {
     const all = JSON.parse(localStorage.getItem(SEEN) ?? "null");

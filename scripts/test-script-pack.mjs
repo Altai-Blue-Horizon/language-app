@@ -8,6 +8,7 @@
 // row) only while nothing's taught and some letters are still new (a letter shown but not yet asked is), never for a deck that isn't a script. Another copy's dir to see it fail on one
 // from before.
 //   node scripts/test-script-pack.mjs [<app dir>]   (exit 0 = pass)
+import { packFile } from "./fixtures/courses.mjs";
 import { readFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
@@ -23,7 +24,7 @@ const progress = await from("public/js/study/progress.js");
 const deck = await from("public/js/study/deck.js");
 
 // kana-ja is read from the copy that has it (this one), so a copy from before is tested on the same letters.
-const KANA = JSON.parse(readFileSync(join(HERE, "packs/kana-ja.json"), "utf8"));
+const KANA = JSON.parse(readFileSync(packFile("kana-ja.json"), "utf8"));
 
 let failed = 0;
 async function test(name, fn) {
@@ -51,7 +52,7 @@ await test("the pack's check keeps teaches: \"script\" on kana-ja, and refuses a
   };
   refused((p) => (p.teaches = "letters"), /teaches is "script"/);
   refused((p) => (p.items[3] = { id: "gap", text: "あいう", cloze: { at: 1, answer: "い" } }), /only cards of a letter/);
-  const starter = JSON.parse(readFileSync(join(APP, "packs/starter-ja.json"), "utf8"));
+  const starter = JSON.parse(readFileSync(packFile("starter-ja.json"), "utf8"));
   const sentences = checkPack({ ...structuredClone(starter), teaches: "script" }, { installed: [] });
   assert(!sentences.pack && sentences.errors.some((e) => /only cards of a letter/.test(e.message)) && sentences.errors.some((e) => /no lessons/.test(e.message)), "starter-ja as a script pack taken");
   const plain = checkPack(structuredClone(starter), { installed: [] });
@@ -142,7 +143,7 @@ await test("the catalog says a pack teaches a script (catalogueEntry, packRefs),
   const { catalogueEntry, packRefs } = await from("public/js/study/pack-format.js");
   const entry = catalogueEntry(KANA, "0123456789ab");
   assert(entry.teaches === "script", `kana-ja's entry: ${JSON.stringify(entry)}`);
-  const starter = JSON.parse(readFileSync(join(APP, "packs/starter-ja.json"), "utf8"));
+  const starter = JSON.parse(readFileSync(packFile("starter-ja.json"), "utf8"));
   assert(catalogueEntry(starter, "0123456789ab").teaches === undefined, "starter-ja's entry says it teaches a script");
   const refs = packRefs({ packs: { ja: [entry, catalogueEntry(starter, "ba9876543210")] } }, "ja");
   assert(refs[0].teaches === "script" && refs[1].teaches === undefined, `refs: ${JSON.stringify(refs.map((r) => [r.id, r.teaches]))}`);
@@ -158,13 +159,11 @@ await test("Home holds the link: decided once a visit (a held card that can't kn
   return "seen moving in the browser by lx-langs' kana-hold-check (A, B and a planted grow)";
 });
 
-await test("Home's first card and Study's rows offer it through scriptFirst, beside lesson 1's Start and door", () => {
+await test("Home's first card offers it through scriptFirst, beside lesson 1's Start and door", () => {
   const today = readFileSync(join(APP, "public/js/know/today.js"), "utf8");
-  const study = readFileSync(join(APP, "public/js/shell/study.js"), "utf8");
   const home = readFileSync(join(APP, "public/js/i18n/en/home.js"), "utf8");
   assert(/const script = letters === "on" \? scriptFirst\(true, now\) : null;/.test(today) && /secondary: \{ text: t\("home\.lettersFirst"/.test(today) && /href: "#study\/session\/lesson\?from=today"/.test(today), "Home's first card");
   assert(/"home\.lettersFirst": \["First, the letters: \{name\}"/.test(home), "its words");
-  assert(/scriptFirst\(study\.firstTime\)/.test(study), "Study's rows");
 });
 
 console.log(failed ? `${failed} FAILED` : "all passed");

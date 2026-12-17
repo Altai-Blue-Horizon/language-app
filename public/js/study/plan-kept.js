@@ -3,7 +3,7 @@
 // with nothing changed reads them back instead. Each language's record is used only while its key is what it was when it was kept: this
 // app's version, the language's packs (each one's version or, for yours, when it changed, and whether it's on, in their order), the
 // frequency list, the shared grammar's revision and where your packs sit on the path (path-place.js anchors). Anything else, and it's worked
-// out again and kept again. Kept through sampleDb, so the sample learner has its own (sample-mode.js SAMPLE_DBS).
+// out again and kept again.
 // shell/main.js reads the kept records at start (loadPlanKept), beside the evidence and the word index.
 
 import { allPacks, isPackOn, yourPacks } from "./packs.js";
@@ -11,11 +11,10 @@ import { frequencyVersion } from "./frequency.js";
 import { grammarNow } from "../lang/grammar.js";
 import { anchorsOn } from "./path-place.js";
 import { scriptOf } from "./script.js";
-import { sampleDb } from "./sample-mode.js";
 
 // Kept records of another shape are worked out again.
 const SCHEMA = 1;
-const DB = sampleDb("lexicommons-plan");
+const DB = "lexicommons-plan";
 const STORE = "languages";
 const SAVE_AFTER = 2000; // ms after the last part kept: one write for a start's parts
 

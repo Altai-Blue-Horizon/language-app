@@ -47,11 +47,6 @@ let hasPicture = () => false;
 export const setPictures = (fn) => {
   hasPicture = fn ?? (() => false);
 };
-// Whether a drawing has a story it plays when it's tapped (reactions.js, which says so as it loads; Node has none unless a test says so).
-let hasStory = () => false;
-export const setStories = (fn) => {
-  hasStory = fn ?? (() => false);
-};
 
 /**
  * A lesson's things in the order its sentences first use them, left to right (study/course-plan.js lessonProblems checks a lesson
@@ -136,9 +131,7 @@ function wrongFor(entry, pool, seed, { pictured = false } = {}) {
   const near = once(pool.length > 80 ? [...pool.filter((one) => one.own), ...pool.slice(start, start + 80), ...pool.slice(0, Math.max(0, start + 80 - pool.length))] : pool);
   const usable = near.filter((one) => one.key !== entry.key && fold(one.means) !== fold(entry.means) && one.text !== entry.text && (!pictured || (one.thing.picture && hasPicture(one.thing.picture))));
   const kind = (one) => (one.thing.article ? "noun" : one.thing.phrase ? "phrase" : "word");
-  // A picture with a story comes first among those as fair as it (the same kind, from the same place), so every story gets its turn to be seen.
-  const told = (one) => pictured && kind(one) === kind(entry) && hasStory(one.thing.picture);
-  const rank = (one) => (kind(one) === kind(entry) ? 0 : 2) + (one.own ? 0 : 1) - (told(one) ? 0.5 : 0);
+  const rank = (one) => (kind(one) === kind(entry) ? 0 : 2) + (one.own ? 0 : 1);
   // Two choices saying the same (je and jouw are both "your") or written the same would be one choice twice on the screen: the first only.
   const said = new Set();
   const written = new Set();

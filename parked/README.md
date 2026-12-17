@@ -22,11 +22,44 @@ Lexicommons features that the app doesn't use yet. Each one is kept here with it
 | 19 | Pricing page | `pricing/` | As "Support us", later | 4 Dec 2026 |
 | 20 | Cloud storage (Google Drive, Dropbox, OneDrive) | `cloud-storage/` | No plan: progress goes with the account | 4 Dec 2026 |
 | 21 | Admin feature flags and "see as learner" | `admin-tools/` | With our server | 4 Dec 2026 |
-| 22 | The other ~115 languages' course files | stay in place, not published | One language at a time, when Rafael wants it | moved to step 5 (Rafael, 4 Dec 2026) |
+| 22 | Lexicommons' other languages: their course files, grammars, notes, the Dutch word list and the books | `foreign-courses/` | One language at a time, when Rafael wants it | 17 Dec 2026 (Rafael) |
 | 23 | Lexicommons' old server (`src/`) | `server/` | Model for our server in step 4 | 4 Dec 2026 |
 | 26 | Lexicommons' extra pages: the try-out without an account (/try/), the design-system gallery (/design/), the edge swipe test (/edge-test/) | `demo-pages/` | Not planned | 10 Dec 2026 (Rafael) |
 | 25 | The public front page (Lexicommons' home page: its videos, facts and claims) | `front-page/` | Not planned: the NGO's website presents the app | 10 Dec 2026 (Rafael: the address opens the app) |
 | 24 | Tinta, Lexicommons' character (the ink drop), and its splash | stays in place, inactive (`lx/ui.js` CHARACTER_SHOWN, `lx/theme-boot.js` CHARACTER_SPLASH) | When our own mascot comes (phase 4), in the same place | 10 Dec 2026 (Rafael: the drop off every screen, the NGO's mark at loading and sign-in) |
+| 27 | Explore and packs: Explore, the grammar's pages, Add your own pack, Your packs, a pack's page, editing one | `packs-and-explore/` | Own word lists: phase 6; the grammar with the Grammar hub | 17 Dec 2026 (Rafael) |
+| 28 | More ways to study: each game by itself, Choose the games and each game's settings, the quick session, study a topic, choose your concepts | `more-ways/` | Not planned: the hubs replace it | 17 Dec 2026 (Rafael) |
+| 29 | The sample learner (an admin's made-up learner), and the try-out's leftovers | `sample-learner/` | Not planned | 17 Dec 2026 (Rafael) |
+| 30 | Lexicommons' word drawings (739) and their little animations | `word-drawings/` | Not planned: ARASAAC's pictures replaced them | 17 Dec 2026 (Rafael) |
+
+## 22, 27–30 – The clean-up of 17 December 2026
+
+Rafael (17 Dec 2026): "There are a lot of old relicts of the former version. Please no patchwork." He approved parking these five parts now;
+the old Practice tab, lessons, Me tab, tiers and streak follow at the switch (launch plan, step 7). The five share files, so one patch holds
+every change to the app's other files and tests: `wiring-cleanup-2026-12-17.patch`. Each folder also has what was cut out of shared files:
+`wording-removed.txt`, `styles-removed.css`, `parts-removed.txt`, and short `.js` files that name where they came from.
+
+What a learner sees: no Explore row on Me, no "More ways to study" on Learn, no Games in Settings → Study, no "Choose the games" button in a
+session. Their old addresses open the tab they were under. Before a language's course has arrived, Learn says it is on its way (or couldn't
+be downloaded). Settings → Admin keeps the first run and the sound test.
+
+- **27:** `shell/settings-packs.js` held the language page too; that is now `shell/settings-language.js`. The packs you made stay on your
+  device and in your account (`study/packs.js`, `pack-changes.js`, `pack-authoring.js` stay: they also load and check our own course), there
+  is only no page for them now.
+- **28:** the old learning engine still knows the games' settings (`study/settings.js`) and plays every game; a choice made before stays until
+  Settings → Study → Reset study settings. Both go with the old engine at the switch. A choice of concepts (`lx.study.focus.v1`) is no longer
+  read, so it can't narrow a session nobody can widen again.
+- **29:** `study/sample-mode.js` gave every store a second name while the sample or the try-out was on; the stores now simply have their
+  names, the same as before, so no learner data moves. The made-up learner itself is a testing tool now (`scripts/sim/sample-learner.mjs`).
+- **30:** `study/pictures.js` was rewritten for ARASAAC's pictures alone. The drawing of a phone on Home's "Add to your Home Screen" card is
+  no word's picture and stays (`public/icons/install-phone.svg`). The rules for drawings still hold our symbols (`scripts/art-rules.mjs`).
+- **22:** the app never published these files. About 35 tests of the old learning engine still study with them, so they read them from here,
+  through one helper (`scripts/fixtures/courses.mjs`); they are parked with the engine at the switch. `packs/` and `library/` now hold only
+  what the app offers: Italian A1 and the small Kazakh starter.
+
+Left in place on purpose: the languages' own rules and names (`public/js/lang/`) and the flags, which the first run, Settings → Language and
+the checks read; the small Dutch starter inside the app (`public/js/packs/`), which is what the old engine's content is before any
+course arrives (it goes with the engine; since this clean-up it no longer puts Dutch in Settings → Language); Lexicommons' browser checks (`scripts/*-check.mjs`), which nothing runs.
 
 ## 26 – The extra pages
 
@@ -34,8 +67,8 @@ Three of Lexicommons' pages on the app's address, which still showed its name an
 `js/try/`, `css/try.css`), the design-system gallery (`design/`, `js/design*.js`, `css/design.css`, opened from Settings → Admin) and the
 edge swipe test (`edge-test/`, also in Admin). Rafael (10 Dec 2026) parked all three; the admin sound test stays. With them, their browser
 checks (`try-check.mjs`, `design-check.mjs`). `wiring.patch`: the two Admin rows, and the gallery's state in
-`scripts/fixtures/i18n-areas.json` (i18n-walk's walk of /design/). The try-out's own storage rule (`study/sample-mode.js`) stays in the
-app with its test, `test-try-stores.mjs`, for when a try-out comes back.
+`scripts/fixtures/i18n-areas.json` (i18n-walk's walk of /design/). The try-out's own storage rule (`study/sample-mode.js`) was
+parked with the sample learner (29).
 
 ## 25 – The front page
 

@@ -6,7 +6,6 @@
 
 import { cleanReport, ERROR_LIMITS, groupKey, RELOAD, startedAgainByItself } from "./error-clean.js";
 import { crashedLastTime } from "../speech/probe-guard.js";
-import { demoPage, sampleOn } from "../study/sample-mode.js";
 
 const sent = new Set();
 // Noise that says nothing about our code: the browser's ResizeObserver note, and a fetch the page itself called off.
@@ -23,9 +22,7 @@ function version() {
 
 function send(kind, error, message, file, line, col) {
   try {
-    // Nothing goes out while the sample learner is on (study/sample-mode.js); the try-out's errors do (/api/errors takes a signed-out page's,
-    // checked and capped as ever), so a stranger's crash on /try/ reaches us too.
-    if (sent.size >= ERROR_LIMITS.perPage || (sampleOn() && !demoPage())) return;
+    if (sent.size >= ERROR_LIMITS.perPage) return;
     const isError = error instanceof Error;
     if (isError && error.name === "AbortError") return;
     const raw = isError ? error.message : message ?? (error === undefined ? "" : String(error));

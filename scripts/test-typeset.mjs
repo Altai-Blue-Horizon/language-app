@@ -2,6 +2,7 @@
 // show them (study/pack-format.js shownItem, which Study's content.js and Practice's cards use). A rendering rule only: what's stored and what answers are matched
 // against never change. Pure, so it runs in Node: `node scripts/test-typeset.mjs` (exit 0 = pass).
 
+import { packFile } from "./fixtures/courses.mjs";
 import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -82,7 +83,7 @@ test("only French has spaceBefore so far, and each one maps a mark to a space", 
   }
 });
 
-const FR = JSON.parse(readFileSync(join(HERE, "../packs/starter-fr.json"), "utf8"));
+const FR = JSON.parse(readFileSync(packFile("starter-fr.json"), "utf8"));
 test("French starter: typeset never changes the words a typed or spoken answer is matched on", () => {
   for (const item of FR.items) {
     for (const text of [itemSentence(item), ...item.wrong, ...(item.otherGender ? [item.otherGender.text] : [])]) eq(words(typeset("fr", text), "fr").join(" "), words(text, "fr").join(" "));

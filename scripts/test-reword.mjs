@@ -5,13 +5,14 @@
 
 // Dutch's grammar as the library has it, first: packs/path-nl.json uses its later patterns (scripts/fixtures/library-grammar.mjs).
 import "./fixtures/library-grammar.mjs";
+import { packFile } from "./fixtures/courses.mjs";
 import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { englishWords, rewordingOf, wordForWord } from "../public/js/study/reword.js";
 
 const APP = join(dirname(fileURLToPath(import.meta.url)), "..");
-const path = JSON.parse(readFileSync(join(APP, "packs/path-nl.json"), "utf8"));
+const path = JSON.parse(readFileSync(packFile("path-nl.json"), "utf8"));
 const item = (id) => {
   const found = path.items.find((one) => one.id === id);
   if (!found) throw new Error(`path-nl has no ${id}`);

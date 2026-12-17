@@ -4,6 +4,7 @@
 // (the page does it in the frame the card comes into view). Then no tilt: nothing under public/ listens to the phone's tilt or motion or asks
 // to (deviceorientation, devicemotion, their permission), nor ships the physics the tilt needed (Rapier, planck), a planted listener caught
 // first. Usage: node scripts/test-pile-drop.mjs [<app dir>]   (exit 0 = pass)
+import { packFile } from "./fixtures/courses.mjs";
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { dirname, join, relative, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
@@ -23,7 +24,7 @@ const check = (name, fn) => {
 
 // Tiles as the card makes them (cards.js: TILE_H 36, a word's width its letters' and 13 px each side, 52 at least), from the path's words.
 const TILE_H = 36;
-const path = JSON.parse(readFileSync(join(APP, "packs", "path-nl.json"), "utf8"));
+const path = JSON.parse(readFileSync(packFile("path-nl.json"), "utf8"));
 const names = [...new Set(path.items.flatMap((item) => item.words.map(([text]) => text.replace(/[.,!?¿¡:;]/g, ""))))].filter(Boolean);
 const tilesOf = (n) => Array.from({ length: n }, (_, i) => {
   const name = names[i % names.length];

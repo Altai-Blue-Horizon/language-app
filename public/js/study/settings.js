@@ -268,7 +268,7 @@ function synced(path, value) {
 // When each setting was set here. A device that kept settings before they went to other devices (before 12 Nov 2026) has none: what it
 // chose then (each setting not at its default) counts as set at the dawn of time (1), so a new device takes it and any choice made since,
 // on any device, wins over it. That's worked out in memory and written with the first setting set or brought here, so opening a page
-// writes nothing (the try-out keeps only its own stores).
+// writes nothing.
 function readTimes() {
   try {
     const raw = localStorage.getItem(TIMES);

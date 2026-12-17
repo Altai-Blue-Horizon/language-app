@@ -1,0 +1,81 @@
+// Cut from scripts/test-study.mjs (17 Dec 2026).
+await test("a word with no picture in its lesson gets its language's map's (pictures.js), on the path and in Practice, once the map is in", async () => {
+  const worked = pathLessons().find((lesson) => lesson.worked && lesson.things.some((thing) => thing.lemma));
+  const lemma = worked.things.find((thing) => thing.lemma).lemma;
+  ok(!worked.things.find((thing) => thing.lemma === lemma).picture, `${lemma} has a picture before any map`);
+  const realFetch = globalThis.fetch;
+  globalThis.fetch = async (url) => (String(url).endsWith("/pictures/words.nl.json") ? new Response(JSON.stringify({ language: "nl", words: { [lemma]: "bicycle", koffie: "tea" } }), { status: 200, headers: { "content-type": "application/json" } }) : realFetch(url));
+  try {
+    eq(await refreshPictures("nl"), true);
+    const again = pathLessons().find((lesson) => lesson.id === worked.id).things.find((thing) => thing.lemma === lemma);
+    eq(again.picture, "bicycle", "the path's word");
+    // A lesson's own picture stays: the map only fills in.
+    eq(pathLessons()[0].things.find((thing) => thing.lemma === "koffie").picture, "coffee");
+    return `${lemma} → ${again.picture}`;
+  } finally {
+    globalThis.fetch = realFetch;
+  }
+});
+
+await test("a drawing a lesson's own picture names is kept for offline with no words line naming it (pictures.js keepPicturesForOffline reads the lessons studying draws on)", async () => {
+  // path-nl's lessons as the content view has them, an empty words map, and one drawing no lesson names: every lesson's drawing kept, that one not.
+  const drawn = [...new Set(LESSONS.flatMap((lesson) => (lesson.words ?? []).map((word) => word.picture)).filter((id) => typeof id === "string"))];
+  ok(drawn.length >= 20, `only ${drawn.length} lesson drawings in path-nl`);
+  const ids = [...drawn, "no-lesson-draws-this"];
+  const names = ["fetch", "caches", "requestIdleCallback"];
+  const saved = names.map((name) => [name, Object.getOwnPropertyDescriptor(globalThis, name)]);
+  const stored = new Map();
+  const asked = [];
+  try {
+    globalThis.caches = { open: async () => ({ match: async (url) => stored.get(url), put: async (url, response) => stored.set(url, response), keys: async () => [], delete: async () => false }) };
+    globalThis.requestIdleCallback = (fn) => setImmediate(() => fn({ timeRemaining: () => 50 }));
+    globalThis.fetch = async (url) => {
+      if (url === "/pictures/manifest.json") return Response.json({ pictures: Object.fromEntries(ids.map((id) => [id, { file: `${id}.svg`, h: "t" }])) });
+      if (url === "/pictures/words.nl.json") return Response.json({ language: "nl", words: {} });
+      asked.push(String(url));
+      return new Response("<svg/>");
+    };
+    // Its own copy of pictures.js (a fresh list and words), on the content view this test has.
+    const { keepPicturesForOffline } = await import("../public/js/study/pictures.js?lesson-drawings");
+    const result = await keepPicturesForOffline("nl");
+    eq(drawn.filter((id) => !asked.includes(`/pictures/${id}.svg?h=t`)), [], "lesson drawings not kept");
+    ok(!asked.includes("/pictures/no-lesson-draws-this.svg?h=t"), "a drawing no lesson and no words line names was kept");
+    return `${drawn.length} lesson drawings kept with an empty words map (${result.kept} kept)`;
+  } finally {
+    for (const [name, descriptor] of saved) {
+      if (descriptor) Object.defineProperty(globalThis, name, descriptor);
+      else delete globalThis[name];
+    }
+    // That copy said which drawings exist (setPictures) for its stand-in list: back to the default.
+    setPictures(null);
+  }
+});
+
+await test("a picture question's wrong choices are ones with a story first, when they're as fair as the rest: never over this lesson's own, never another kind", () => {
+  setPictures(() => true);
+  try {
+    const thing = (lemma, picture, article = "de") => ({ unit: `w:${lemma}`, lemma, text: lemma, means: `the ${lemma}`, ...(article ? { article } : {}), picture, forms: [lemma] });
+    const entry = (one, own = false) => ({ key: one.lemma, thing: one, own, ...shownThing(one) });
+    const answer = entry(thing("bed", "bed"), true);
+    const known = ["stoel", "tafel", "lamp", "deur", "bank", "kast", "raam", "fiets"].map((lemma) => entry(thing(lemma, lemma)));
+    const pool = [answer, ...known];
+    const without = seeStep(answer, pool).options.map((option) => option.key);
+    setStories((id) => id === "deur" || id === "bank");
+    const withStories = seeStep(answer, pool).options.map((option) => option.key);
+    ok(withStories.includes("deur") && withStories.includes("bank"), `the storied ones aren't offered: ${withStories}`);
+    // This lesson's own still come first: a story never beats them.
+    const own = entry(thing("kast", "kast"), true);
+    const fairer = seeStep(answer, [answer, own, ...known.filter((one) => one.key !== "kast")]).options.map((option) => option.key);
+    ok(fairer.includes("kast"), `this lesson's own word left out for a story: ${fairer}`);
+    // A word of another kind isn't made fairer by its story.
+    setStories((id) => id === "lopen");
+    const verb = { ...entry(thing("lopen", "lopen", null)) };
+    const kinds = seeStep(answer, [answer, verb, ...known]).options.map((option) => option.key);
+    ok(!kinds.includes("lopen"), `a verb with a story offered against a noun: ${kinds}`);
+    return `${without.join(", ")} → ${withStories.join(", ")}`;
+  } finally {
+    setPictures(null);
+    setStories(null);
+  }
+});
+

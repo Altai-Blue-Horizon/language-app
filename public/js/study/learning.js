@@ -5,10 +5,8 @@
 // A learner's own languages first: the language you're learning may be one (lang/own-languages.js).
 import "../lang/own-languages.js";
 import { LANGUAGES, languageName } from "../lang/index.js";
-import { sampleKey } from "./sample-mode.js";
 
-// The sample learner's own while it's on (sample-mode.js): Dutch, until it picks another.
-const KEY = sampleKey("lx.learning.v1");
+const KEY = "lx.learning.v1";
 const DEFAULT = { lang: "nl", from: "en" };
 const listeners = new Set();
 

@@ -226,9 +226,6 @@
     }
   }
 
-  .lx-todo { display: flex; flex-direction: column; align-items: center; gap: var(--space-3); text-align: center; }
-  .lx-todo p { max-width: 52ch; margin: 0; color: var(--ink-2); line-height: 1.6; }
-
   .lx-inline-form { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); }
   /* Its lines 12 px apart when they hold small buttons (Explore's and Read's filters): components.css's "rows of small controls". */
   .lx-inline-form:has(> [data-part="button"][data-size="sm"]) { row-gap: 12px; }
@@ -311,11 +308,6 @@
    * asked, and its answer with the language's words marked (by weight, as well as their lang). */
   :is(.lx-ai-form, .lx-ask-sheet) textarea[data-part="text-field"] { min-height: 96px; font-family: var(--type-ui); font-size: max(16px, var(--size-16)); }
 
-  /* Study's page: your packs and the ways to study, each a heading over its rows or tiles. */
-  .lx-study-packs,
-  .lx-study-ways { display: flex; flex-direction: column; gap: var(--space-3); }
-  .lx-study-note { margin: 0; font-size: var(--size-14); line-height: 1.45; }
-
   /* ---------- Settings and its pages, as docs/design-bible.md has them. A row you press has no box and no tile: a quiet symbol on the root, nothing but its words deeper in. Space groups them, not lines. ---------- */
   [data-part="list-row"] > svg[data-symbol] { flex: none; width: 30px; height: 30px; color: var(--ink-2); }
   [data-settings] { display: flex; flex-direction: column; gap: var(--space-4); }
@@ -325,9 +317,6 @@
   [data-settings] [data-part="list-row"] { min-height: 52px; padding-block: var(--space-1); }
   /* Settings → Downloads with nothing on the device: where the big downloads come from, quietly, under the empty state's words. */
   .lx-empty-more { display: block; margin-top: var(--space-2); color: var(--ink-3); font-size: var(--size-14); }
-  /* Settings → Admin: the sample learner's row opens a sheet but is drawn as its neighbors are (no box), so the four read as one list. */
-  .lx-admin :is(a, button)[data-part="list-row"][data-opens="sheet"] { width: calc(100% + 2 * var(--space-3)); margin: 0 calc(-1 * var(--space-3)); border: 0; border-radius: var(--radius-12); box-shadow: none; }
-  .lx-admin :is(a, button)[data-part="list-row"][data-opens="sheet"]:active { transform: none; }
   /* A value here is a row of its own (a flag beside a name), ending where the row's does. One wider than its room wraps onto a second line, never cut:
      held to one line it lost its start with no ellipsis (a flex row's text has none), "ecorded, then Xander" on a 320 px phone. */
   [data-settings] .lx-row-value { display: inline-flex; align-items: center; justify-content: flex-end; gap: 6px; max-width: 60%; color: var(--ink-2); white-space: normal; overflow-wrap: anywhere; }
@@ -351,8 +340,6 @@
   @media (hover: hover) { [data-settings] .lx-segmented-stack [data-part="segment"]:not(:active):hover { background: var(--fill-hover); } }
   /* A page's one way forward among its rows (Download Whisper, Download a translator): the solid button, the full width. */
   [data-settings] .lx-row-go { padding-block: var(--space-3) var(--space-2); list-style: none; }
-  /* A pack's about, whole, as the first thing under About it (settings-packs.js aboutRows). */
-  [data-settings] .lx-pack-about > p { margin: 0; padding-block: var(--space-2); color: var(--ink-2); }
   /* The same list from radio rows (ui.pickList, ui.radioRow): no circle; the chosen one bold with the check, the rest in the quieter ink. */
   .lx-choice-title { margin: 0; padding-block: var(--space-2) 0; color: var(--ink-1); font-size: var(--size-16); }
   :is([data-settings], .lx-choice-list) .lx-row-control > [data-part="radio"] { width: 24px; height: 24px; border: 0; border-radius: 0; background: none; }

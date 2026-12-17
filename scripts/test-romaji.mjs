@@ -6,6 +6,7 @@
 // swap read 今's いま into 見ています, match.js); and what
 // stays wrong: a missing っ, ん for な, the wrong particle, another word; Dutch typing and Chinese untouched. Another copy's dir to see it fail.
 //   node scripts/test-romaji.mjs [<app dir>]   (exit 0 = pass)
+import { packFile } from "./fixtures/courses.mjs";
 import { existsSync, readFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
@@ -35,8 +36,8 @@ async function test(name, fn) {
 const assert = (cond, message) => {
   if (!cond) throw new Error(message);
 };
-const STARTER = JSON.parse(readFileSync(join(HERE, "packs/starter-ja.json"), "utf8"));
-const KANA = existsSync(join(HERE, "packs/kana-ja.json")) ? JSON.parse(readFileSync(join(HERE, "packs/kana-ja.json"), "utf8")) : null;
+const STARTER = JSON.parse(readFileSync(packFile("starter-ja.json"), "utf8"));
+const KANA = existsSync(packFile("kana-ja.json")) ? JSON.parse(readFileSync(packFile("kana-ja.json"), "utf8")) : null;
 
 await test("the table, by cases: っ, ん, な-row after n, long vowels three ways, particles, the keyboard's spellings", () => {
   assert(typeof romaji.toKana === "function", "lang/romaji.js has no toKana");

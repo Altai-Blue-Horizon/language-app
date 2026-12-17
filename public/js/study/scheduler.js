@@ -156,8 +156,8 @@ function step(kind, memory, at, grade, day = dayNumber(at)) {
 }
 
 /**
- * One answer on a strength's memory (none yet: its first), by the rules replay() uses: the memory after it. The sample learner
- * (study/sample-learner.js) studies by it, so what it's asked and gets right is what this scheduler would have asked.
+ * One answer on a strength's memory (none yet: its first), by the rules replay() uses: the memory after it. The Vocabulary hub
+ * (vocab/memory.js) counts each answer by it.
  */
 export const nextMemory = (kind, memory, at, grade, day) => step(kind, memory, at, grade, dayNumber(at, day)).memory;
 

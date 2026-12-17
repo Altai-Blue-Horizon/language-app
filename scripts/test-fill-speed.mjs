@@ -4,7 +4,8 @@
 // running, in order (plan.js firstFresh), and the forms are walked in a seeded order until two will do. On the real path and word bands, in Node:
 //   node scripts/test-fill-speed.mjs --list <frequency.nl.json> [<app dir>]   (exit 0 = pass; 2 = no list given)
 // <app dir>: another copy's modules on these packs, to see it fail on one from before (its Fill plan takes about 40 s here).
-import { readFileSync, readdirSync } from "node:fs";
+import { packFile, packNames } from "./fixtures/courses.mjs";
+import { readFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
@@ -27,8 +28,8 @@ const { savePack } = await from("public/js/study/packs.js");
 const { useFrequency } = await from("public/js/study/frequency.js");
 const { fillChoices, isHeavy, lemmaOfForm, isNotFirst } = await from("public/js/study/new-words.js");
 
-for (const name of readdirSync(join(HERE, "packs")).filter((n) => /^(path-nl|words-nl-\d+)\.json$/.test(n)).sort()) {
-  const saved = await savePack(JSON.parse(readFileSync(join(HERE, "packs", name), "utf8")));
+for (const name of packNames().filter((n) => /^(path-nl|words-nl-\d+)\.json$/.test(n)).sort()) {
+  const saved = await savePack(JSON.parse(readFileSync(packFile(name), "utf8")));
   if (!saved.ok) throw new Error(`${name}: ${JSON.stringify(saved.errors?.slice(0, 2))}`);
 }
 useFrequency(JSON.parse(readFileSync(process.argv[listAt + 1], "utf8")));

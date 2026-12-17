@@ -7,6 +7,7 @@
 // it's written, open behind you, never skipped. Usage:
 //   node scripts/test-new-ideas.mjs --list <frequency.nl.json> [<app dir>]   (exit 0 = pass; 2 = no list given)
 // <app dir>: another copy's modules on these packs (its own grammar), to see it fail on one from before.
+import { packFile } from "./fixtures/courses.mjs";
 import { readFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
@@ -34,7 +35,7 @@ const { pathBuild, pathLessons } = await from("public/js/study/path.js");
 const place = await from("public/js/study/path-place.js");
 const { clearFinished, finishedLesson } = await from("public/js/study/done.js");
 
-const read = (name) => JSON.parse(readFileSync(join(HERE, "packs", name), "utf8"));
+const read = (name) => JSON.parse(readFileSync(packFile(name), "utf8"));
 for (const name of ["words-nl-01.json", "words-nl-02.json"]) {
   const saved = await savePack(read(name));
   if (!saved.ok) throw new Error(`${name}: ${JSON.stringify(saved.errors?.slice(0, 2))}`);

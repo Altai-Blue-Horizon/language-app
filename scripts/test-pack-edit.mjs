@@ -2,6 +2,7 @@
 // everything but what they changed stays, a spelling fix carries through a sentence's detail, a rewrite says so and comes out a simple item, a plain card's
 // fill-in follows its text, a new item is as small as a text and what it means, and a change puts back exactly. Exit 0 = pass.
 //   node scripts/test-pack-edit.mjs
+import { packFile } from "./fixtures/courses.mjs";
 import { readFileSync } from "node:fs";
 import { applyChange, editItem, inverseOf, simpleItem, withInverse } from "../public/js/study/pack-authoring.js";
 import { checkPack, itemSentence } from "../public/js/study/pack-format.js";
@@ -24,7 +25,7 @@ const eq = (got, want, what = "") => {
 const ok = (value, what) => {
   if (!value) throw new Error(what);
 };
-const read = (name) => JSON.parse(readFileSync(new URL(`../packs/${name}.json`, import.meta.url), "utf8"));
+const read = (name) => JSON.parse(readFileSync(packFile(`${name}.json`), "utf8"));
 const nl = read("words-nl-01");
 const ja = read("starter-ja");
 const item = (pack, id) => pack.items.find((one) => one.id === id);

@@ -5,7 +5,8 @@
 // sentence's ideas against their language's examples (the library's longer explanations, as the catalog names them): how many could
 // show twice before, and none now; and after-answer.js taking its examples from it (a planted line of the code from before caught).
 //   node scripts/test-rule-examples.mjs [<app dir>]   another copy's dir to see it fail on one from before (exit 0 = pass)
-import { existsSync, readFileSync, readdirSync } from "node:fs";
+import { libraryFile, packFile, packNames, parkedSeed } from "./fixtures/courses.mjs";
+import { existsSync, readFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
@@ -50,13 +51,13 @@ test("the card's sentence left out as written, case and marks aside; the others 
 test("every path pack's sentences against their language's examples: none shown twice now (and how many could be before)", () => {
   const { examplesBeside } = helper ?? {};
   assert(examplesBeside, "no examplesBeside");
-  const seed = JSON.parse(readFileSync(join(APP, "library/catalogue-seed.json"), "utf8"));
+  const seed = parkedSeed();
   const counts = [];
   const twice = [];
-  for (const name of readdirSync(join(APP, "packs")).filter((one) => /^path-[a-z-]+\.json$/.test(one)).sort()) {
-    const pack = JSON.parse(readFileSync(join(APP, "packs", name), "utf8"));
+  for (const name of packNames().filter((one) => /^path-[a-z-]+\.json$/.test(one)).sort()) {
+    const pack = JSON.parse(readFileSync(packFile(name), "utf8"));
     const url = seed.grammar?.[pack.language]?.more?.url;
-    const file = url && join(APP, url.replace(/^\/library\//, "library/"));
+    const file = url && libraryFile(url.replace(/^\/library\//, ""));
     if (!file || !existsSync(file)) continue;
     const more = JSON.parse(readFileSync(file, "utf8")).concepts ?? {};
     let before = 0;

@@ -8,7 +8,8 @@
 //     public pack (not through the relay) never laid out this way.
 // node scripts/test-ai-pack-path.mjs --list <frequency.nl.json>   (exit 0 = pass; 2 = no list given)
 import "./fixtures/library-grammar.mjs";
-import { readFileSync, readdirSync } from "node:fs";
+import { packFile, packNames } from "./fixtures/courses.mjs";
+import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { clearProgress, record, unitState } from "../public/js/study/progress.js";
@@ -30,8 +31,8 @@ if (listAt < 0) {
   process.exit(2);
 }
 const APP = join(dirname(fileURLToPath(import.meta.url)), "..");
-const read = (name) => JSON.parse(readFileSync(join(APP, "packs", name), "utf8"));
-for (const name of readdirSync(join(APP, "packs")).filter((n) => /^(path-nl|words-nl-\d+)\.json$/.test(n)).sort()) {
+const read = (name) => JSON.parse(readFileSync(packFile(name), "utf8"));
+for (const name of packNames().filter((n) => /^(path-nl|words-nl-\d+)\.json$/.test(n)).sort()) {
   const saved = await savePack(read(name));
   if (!saved.ok) throw new Error(`${name}: ${JSON.stringify(saved.errors?.slice(0, 2))}`);
 }

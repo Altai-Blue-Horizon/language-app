@@ -202,8 +202,11 @@ setContentPrepare(prepare);
 /** The language the content is in ("nl"). */
 export const contentLanguage = () => language;
 
-/** The languages there's a pack for on this device (on or off), in the registry's order: what you can learn here. */
-export const packLanguages = () => [...new Set(allPacks().map((pack) => pack.language))].sort((a, b) => Object.keys(LANGUAGES).indexOf(a) - Object.keys(LANGUAGES).indexOf(b));
+/**
+ * The languages there's a pack for on this device (on or off), in the registry's order: what you can learn here. The starter inside the app
+ * (Lexicommons' Dutch: what the content is before any course arrives) is no course of ours, so it offers no language.
+ */
+export const packLanguages = () => [...new Set(allPacks().filter((pack) => !pack.builtIn).map((pack) => pack.language))].sort((a, b) => Object.keys(LANGUAGES).indexOf(a) - Object.keys(LANGUAGES).indexOf(b));
 
 /** Calls fn() whenever the content changes (a pack arrived or went, or you switched language). Returns a function that stops it. */
 export function onContentChange(fn) {

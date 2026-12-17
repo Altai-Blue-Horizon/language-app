@@ -7,7 +7,8 @@
 
 // Dutch's grammar as the library has it, first: packs/path-nl.json uses its later patterns (scripts/fixtures/library-grammar.mjs).
 import "./fixtures/library-grammar.mjs";
-import { readFileSync, readdirSync } from "node:fs";
+import { packFile, packNames } from "./fixtures/courses.mjs";
+import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -24,10 +25,10 @@ const { savePack, setPackOn } = await import("../public/js/study/packs.js");
 const { useFrequency, rankOf } = await import("../public/js/study/frequency.js");
 const { pathLessons } = await import("../public/js/study/path.js");
 const { targetOf } = await import("../public/js/study/new-words.js");
-const S = await import("../public/js/study/sample-learner.js");
+const S = await import("./sim/sample-learner.mjs");
 const index = await import("../public/js/know/word-index.js");
 
-for (const name of readdirSync(join(APP, "packs")).filter((n) => /^(path-nl|words-nl-\d+)\.json$/.test(n)).sort()) await savePack(JSON.parse(readFileSync(join(APP, "packs", name), "utf8")));
+for (const name of packNames().filter((n) => /^(path-nl|words-nl-\d+)\.json$/.test(n)).sort()) await savePack(JSON.parse(readFileSync(packFile(name), "utf8")));
 useFrequency(JSON.parse(readFileSync(process.argv[listAt + 1], "utf8")));
 const course = S.courseOf({ lang: "nl", lessons: pathLessons(), items: content.ITEMS, sentenceUnits: content.sentenceUnits, conceptsOf: content.conceptsOf, targetOf });
 const NOW = new Date(2026, 10, 6, 15, 0).getTime();

@@ -1340,8 +1340,8 @@ export function animateStrength(meter, from, to, { delay = 0 } = {}) {
 // ---------- app shell ----------
 
 // The tabs' drawings: Practice (today) its loop, Learn (study) a place on the map, Me (know) the plain person icon (no drawing of its own yet:
-// the icon named by the tab); Explore keeps its own for when it's a tab again.
-const TAB_SYMBOL = { today: "practice", study: "theme-places", read: "tabs2-read", explore: "tabs2-explore", ai: "tabs2-ai" };
+// the icon named by the tab).
+const TAB_SYMBOL = { today: "practice", study: "theme-places", read: "tabs2-read", ai: "tabs2-ai" };
 /** A tab's symbol: one color, from currentColor, so the row and its purple copy draw the same shape. */
 const tabSymbol = (id, iconName) => {
   const name = TAB_SYMBOL[id];
@@ -1494,8 +1494,7 @@ export function backButton({ label, href, onclick, aria, part } = {}) {
  * of its own: Translate). Where they'd meet, the pill is its chevron alone (data-pill="chevron"), its name still said ("Back to …").
  * back.tab: the way back is to a tab (Settings' menu), which a wide screen's sidebar already has: data-back="tab" (shell.css hides the pill there).
  */
-/** mark: a node at the header's end, before the language, on every page (shell/main.js: the sample learner's). */
-export function appHeader(title, { onSettings, initials = "?", back, language, mark } = {}) {
+export function appHeader(title, { onSettings, initials = "?", back, language } = {}) {
   if (back)
     return el(
       "header",
@@ -1503,7 +1502,6 @@ export function appHeader(title, { onSettings, initials = "?", back, language, m
       backButton({ part: "app-back", href: back.href, label: back.label, aria: back.label ? t("core.backTo", { page: back.label }) : undefined }),
       // The page's own title repeated: a screen reader has it already in the page (only back.title, the bar's own, is read).
       el("div", { part: "bar-title", "data-fixed": back.title ? "" : undefined, "aria-hidden": back.title ? undefined : "true" }, el("span", {}, back.title ?? "")),
-      mark ? el("div", { class: "lx-header-end" }, mark) : null,
     );
   return el(
     "header",
@@ -1512,7 +1510,6 @@ export function appHeader(title, { onSettings, initials = "?", back, language, m
     el(
       "div",
       { class: "lx-header-end" },
-      mark ?? null,
       language ? headerLanguage(language) : null,
       // Your initials; where the header has no room for them (large text on a narrow phone: shell/main.js fitTitle), a gear instead.
       onSettings === false ? null : el("button", { part: "settings-button", type: "button", "aria-label": t("core.settings"), onclick: onSettings }, el("span", { class: "lx-initials" }, initials), icon("gear")),
@@ -1965,25 +1962,7 @@ export function loadFailed(error, retry, { offline = t("core.loadFailed.offline"
   return node;
 }
 
-export function emptyState(words, { pose = null, react = null, size = 64, tag = "div", art = null, ...attrs } = {}) {
-  if (art) {
-    // A drawing for this screen (its box, explore.css .lx-empty-art, there from the first frame): the drawing in it as soon as it's in,
-    // faded in if that's after the screen was seen. If it can't be had, Tinta takes the box the same way. Never Tinta first with the
-    // drawing put over it a moment later (a flash, and the box growing under the words).
-    const box = el("span", { class: "lx-empty-art" });
-    const node = el(tag, { part: "empty-state", ...attrs }, box, words);
-    let seen = false;
-    requestAnimationFrame(() => (seen = true));
-    import("../study/pictures.js").then(async ({ loadPictures, pictureNode }) => {
-      const drawn = await loadPictures([art]);
-      const shown = drawn ? pictureNode(art) : pose || react ? character({ state: pose ?? "idle", size, hidden: true }) : null;
-      if (!shown) return;
-      box.append(shown);
-      if (seen && motion.motionOn()) shown.animate?.([{ opacity: 0 }, { opacity: 1 }], { duration: 240, easing: "ease-out" });
-      if (!drawn && react) requestAnimationFrame(() => shown.isConnected && playCharacter(shown, react));
-    });
-    return node;
-  }
+export function emptyState(words, { pose = null, react = null, size = 64, tag = "div", ...attrs } = {}) {
   const tinta = pose || react ? character({ state: pose ?? "idle", size, hidden: true }) : null;
   if (react) requestAnimationFrame(() => tinta.isConnected && playCharacter(tinta, react));
   return el(tag, { part: "empty-state", ...attrs }, tinta, words);
@@ -2487,13 +2466,12 @@ export function subnav(links, active, label = t("core.sections")) {
 // ---------- study ----------
 
 /** The top of a session: close, progress, step count. */
-export function sessionBar({ onClose, closeHref, states = [], step = "", onGames = null }) {
+export function sessionBar({ onClose, closeHref, states = [], step = "" }) {
   const close = closeHref
     ? el("a", { part: "icon-button", href: closeHref, "aria-label": t("core.endSession"), title: t("core.endSession") }, icon("cross"))
     : iconButton("cross", t("core.endSession"), { onclick: onClose });
   const count = el("span", { class: "lx-mono lx-small lx-muted lx-session-count" }, step);
-  const games = onGames ? iconButton("sliders", t("core.chooseGames"), { onclick: onGames }) : null;
-  const bar = el("div", { part: "session-bar" }, close, sessionProgress(states), count, games);
+  const bar = el("div", { part: "session-bar" }, close, sessionProgress(states), count);
   bar.lxProgress = bar.querySelector('[data-part="session-progress"]');
   bar.lxCount = count;
   return bar;
@@ -2924,25 +2902,6 @@ export function searchField({ label, value = "", name = "q", onsubmit, oninput }
 }
 
 /**
- * The languages to find packs in, the one you're learning first: [{ lang, name, sub, href, selected }], each with its
- * flag beside its name. A choice with onclick instead of href is a button (All languages, opening the rest).
- */
-export function languageRow(choices, { label = t("core.languages") } = {}) {
-  return el(
-    "nav",
-    { part: "language-row", "aria-label": label },
-    choices.map((c) =>
-      el(
-        c.href ? "a" : "button",
-        { part: "language-choice", href: c.href, type: c.href ? undefined : "button", onclick: c.onclick, state: c.selected ? "selected" : undefined, "aria-current": c.selected ? "page" : undefined },
-        el("span", { class: "lx-choice-name" }, c.lang ? languageFlag(c.lang) : null, c.name),
-        c.sub ? el("span", { class: "lx-choice-sub" }, c.sub) : null,
-      ),
-    ),
-  );
-}
-
-/**
  * A sentence from a pack: the sentence, its literal line when it has one, and its natural English. onMore: its own
  * "…" menu (without it, none); or more, a "…" made already (moreMenu), with status, a line under the sentence about
  * what it did (askStatus). lang: the sentence's language.
@@ -2979,48 +2938,6 @@ export function sentenceRow({ text, words, literal, punct, natural, lang, onMore
     onMore ? iconButton("more", moreLabel, { onclick: onMore }) : more ?? null,
   );
 }
-
-/**
- * One pack to start with: why (kicker), its title, a line about it, its facts (language: its language, whose flag leads
- * them), and a sentence from it (sentenceRow).
- */
-export function featuredPack({ kicker, title, about, meta, language, sample, href, character: tinta = null, cover = null }) {
-  return el(
-    "a",
-    { part: "featured-pack", href },
-    // Tinta presenting the pack (present), in its top corner, its curl over the title.
-    tinta,
-    cover,
-    el(
-      "span",
-      { class: "lx-feature-text" },
-      kicker ? el("span", { class: "lx-feature-kicker" }, kicker) : null,
-      el("h2", {}, title),
-      about ? el("span", { class: "lx-feature-about" }, about) : null,
-      meta ? el("span", { class: "lx-feature-meta" }, language ? languageFlag(language) : null, meta) : null,
-    ),
-    sample ?? null,
-  );
-}
-
-/** Topics as tiles: [{ name, icon, href }]. */
-export const topicGrid = (topics, { label = t("core.topics") } = {}) =>
-  el("nav", { part: "topic-grid", "aria-label": label }, topics.map((t) => el("a", { part: "topic-tile", href: t.href }, icon(t.icon ?? "tag"), el("span", {}, t.name))));
-
-/** A pack on a shelf: its title, a line about it, its facts (language · level · size · who), its flag leading them. */
-export function packCard({ title, about, meta, language, href, cover = null }) {
-  return el(
-    "a",
-    { part: "pack-card", href },
-    cover,
-    el("span", { class: "lx-pack-title" }, title),
-    about ? el("span", { class: "lx-pack-about" }, about) : null,
-    meta ? el("span", { class: "lx-pack-meta" }, language ? languageFlag(language) : null, meta) : null,
-  );
-}
-
-/** Packs in a row that scrolls sideways. */
-export const packShelf = (cards, { label } = {}) => el("div", { part: "pack-shelf", "aria-label": label }, cards);
 
 /**
  * A form's or a page's main action pinned low, in reach, above the tab bar on a page and at a sheet's foot (above the keys

@@ -462,3 +462,9 @@ OpenMoji covered about 260 of Italian A1's 798 words, many only roughly. ARASAAC
 - **A word with two senses is taught as a phrase the second time** (*il primo* = the first course, beside *primo* = first; *un secondo* beside *secondo*), because a word has one entry and one meaning in the pack. The pronouns *gli, le, vi, ne* are taught as phrases with *piacere* (*gli piace*, *ne vorrei*), which is how they're met at A1.
 - **A word that begins with a vowel needs one sentence without its article** (*la mia auto*, not only *l'auto*): the course check only counts a word as used in its plain form.
 - **All of A1's pictures are kept on the phone at once:** 1,067 files, 6.4 MB, fetched in the background a few at a time, as Lexicommons' were. That is about the size of two photos; looked at again if it turns out to be too much on a slow connection.
+
+## 17 Dec 2026: The clean-up before the hub (Rafael: "no patchwork")
+
+- **Parked whole, not hidden:** Explore and packs, More ways to study, the sample learner, Lexicommons' drawings and the other languages' courses (`parked/README.md`, items 22 and 27–30). Screens, settings, styles, wording and links went together; what only they used went with them.
+- **Tests of the old engine keep their Dutch course, from `parked/`,** through one helper (`scripts/fixtures/courses.mjs`). Moving some 35 tests to Italian now would be work thrown away: they test the old lessons and Practice, which leave at the switch (step 7). What the hub keeps is tested on Italian or made-up content.
+- **No second name for stores:** with the sample learner and the try-out gone, every store has one name, unchanged, so nobody's answers move.

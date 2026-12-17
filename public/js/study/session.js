@@ -8,7 +8,6 @@ import * as ui from "../lx/ui.js";
 import { el } from "../lx/ui.js";
 import { icon } from "../lx/icons.js";
 import * as motion from "../lx/motion.js";
-import { prepareReactions, reactToAnswer } from "./reactions.js";
 import { englishOrderTexts, orderDiffers } from "../lx/literal-case.js";
 import { CHUNKS, ITEMS, READINGS, aboutOf, conceptsOf, contentLanguage, describe, itemById, nameLang, sentence, sentenceUnits, shownName } from "./content.js";
 import { learningFrom, learningFromName, learningLocale, learningName } from "./learning.js";
@@ -28,7 +27,6 @@ import { MORE_LESSONS, beforeFirstWords, planSession, setHearing, setRecorded, s
 import { pathThing, taughtForm } from "./path.js";
 import { lessonsComing, onLessonsComing } from "./packs.js";
 import { getStudySettings } from "./settings.js";
-import { gamesSheet } from "./games-sheet.js";
 import * as voice from "./voice.js";
 import { play as playSound } from "../lx/sound.js";
 import { chooseEngine, loadingText, readyWhisper, speechApi, wakeSpeech } from "./speaking.js";
@@ -334,11 +332,7 @@ function afterLessons(start) {
   };
 }
 
-/**
- * tryOut (the try-out page, /try/): its summary says what the lesson taught and nothing that promises more (no streak, no "they're yours",
- * nothing about keeping it), and its bar is the page's own actions ([{ label, variant, onclick }]), each ending the session first.
- */
-function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", tryOut = null } = {}) {
+function startSession(host, mode, arg, { onExit, onRestart, entrance = "up" } = {}) {
   // Find your level (study/placement.js) is a session of its own kind: its questions come one at a time as it finds where you are.
   const plan = mode === "placement" ? placementPlan(arg) : planSession(mode, arg);
   // What's kept of an answer: in a placement, only what was right (a word you were never taught isn't a memory that failed); else all of it.
@@ -401,7 +395,7 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
   formsReady(contentLanguage()).catch(() => {});
 
   // (A placement's cross asks whether to stop there: stopPlacement.)
-  const sessionBar = ui.sessionBar({ onClose: () => (placing() ? stopPlacement() : end()), states: plan.steps.map(() => "upcoming"), step: "", onGames: plan.instead && !plan.placement ? () => gamesSheet({ current: wayOfStep(plan.steps[index]), onClose: gamesChanged }) : null });
+  const sessionBar = ui.sessionBar({ onClose: () => (placing() ? stopPlacement() : end()), states: plan.steps.map(() => "upcoming"), step: "" });
   // See the idea again: in a lesson, once its idea has been met, every step after it (the planner marks them, step.idea) has the idea's
   // card a press away, the same sheet an answer opens. Nothing is graded and the step waits under it.
   const ideaButton = el("button", { type: "button", part: "session-idea", hidden: true, onclick: () => openIdea() }, symbol("theme-idea", { size: 22 }), el("span", {}, t("study.idea.again")));
@@ -1540,16 +1534,12 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
     const text = el("span", { lang, "data-word": step.text, class: "lx-see-text" }, reading ? ui.wordLabel({ text: step.text, reading, hidden: known }, lang) : step.text);
     const speak = voice.hearsWord(step.text) ? ui.speakButton(() => voice.speakWord(step.text), { label: "Say it" }) : null;
     // The words are beside each drawing, so the drawing says nothing more to a screen reader.
-    // A picture reacts to the answer (reactions.js): decoration on a game that's already answered.
-    const pictureIds = step.options.map((option) => (pictured ? (option.picture ?? null) : null));
-    prepareReactions(pictureIds);
     const game = ui.pictureChoices(step.options.map((option) => ({ label: shownChoice(option.label, "means"), picture: pictured && option.picture ? heldPicture(option.picture) : null })), step.correct, {
       onAnswer: ({ correct, picked }) => {
         if (current.answered) return;
         record([{ concept: step.unit, outcome: correct ? "right" : "wrong", activity: "see", ...TESTS.see, options: step.options.length, ...(correct ? {} : { said: step.options[picked].label.slice(0, 300) }) }]);
         touched.add(step.unit);
         finishStep(correct ? "right" : "wrong", { feedbackMeaning: correct ? "right" : "wrong", title: correct ? "Right" : "Not quite", text: `${step.text}: ${step.options[step.correct].label}` });
-        reactToAnswer(game, pictureIds, step.correct, picked);
       },
     });
     game.classList.add("lx-game");
@@ -2127,19 +2117,13 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
     setBar(null, el("p", { class: "lx-small lx-muted" }, `Tap ${withArticle(learningName())} word, then its ${learningFromName()}.`));
   }
 
-  // The way to study a step is, as Settings name them: a card is "cards", and a deck's step is its game.
-  function wayOfStep(step) {
-    const kind = step?.kind === "deck" ? step.game : step?.kind;
-    return kind === "card" ? "cards" : kind;
-  }
-
   // What a deck's steps need from the screen (deck-steps.js).
   const deckScreen = { show, setBar, prompt, finishStep, fit, settings, touched, results, sayTapped, afterAnswerSound, tileSounds, sayCard: (step) => drawSay(step, false), advance: () => advance(), current: () => current, index: () => index };
 
   // ---------- games that can't be played for now ----------
 
   // Can't listen now, Can't speak now, a game turned off here: this question and those after it become others on the same sentence or word. Nothing's counted
-  // for the swap, and that sense isn't asked again in this session; what you've set for next time is Choose the games'. A new thing's first showing stays.
+  // for the swap, and that sense isn't asked again in this session. A new thing's first showing stays.
   let soundOff = false;
   let speechOff = false;
   const asideNow = () => {
@@ -2241,15 +2225,6 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
         plan.steps.splice(i, 1);
       }
     }
-  }
-  function gamesChanged() {
-    // On the summary the session is over and counted: there's nothing to swap, and nothing to count again.
-    if (index >= plan.steps.length) return;
-    const before = plan.steps[index];
-    putAside();
-    if (index >= plan.steps.length) return summary();
-    if (plan.steps[index] !== before) renderStep();
-    else updateProgress();
   }
   // An order step too tall for this screen at its tightest (fit): the sentence is asked the next way instead, the planner's own (plan.instead, as
   // Can't listen now has it), every game of tiles set aside (Put it in order, Listening's order, What does it say?: one of them in its place was
@@ -2485,8 +2460,8 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
       else if (plan.practice) finishedPractice();
       else if (mode === "game") finishedGame();
       else finishedSession();
-      // Something worth keeping is on this device now: ask the browser to keep it (keep-here.js). (A try-out keeps nothing.)
-      if (!tryOut) keepStorage();
+      // Something worth keeping is on this device now: ask the browser to keep it (keep-here.js).
+      keepStorage();
     }
     const moment = momentOf({ before: atStart.streak, after: streakNow(), wordsBefore: atStart.words, wordsAfter: wordsKnown() });
     updateProgress();
@@ -2496,7 +2471,7 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
     const minutes = Math.max(1, Math.round((Date.now() - startedAt) / 60000));
     // A lesson's own end (Rafael, 14 Dec 2026): what moved, in tiers, and how far the lesson is.
     // Its numbers are the counter's (study/session-count.js): questions only, a missed one's "once more" among them.
-    if (plan.lesson && !plan.lesson.full && !tryOut) return lessonEnd({ questions: questionCount(plan.steps), right: plan.steps.filter((step, i) => isQuestion(step) && results[i] === "right").length, minutes });
+    if (plan.lesson && !plan.lesson.full) return lessonEnd({ questions: questionCount(plan.steps), right: plan.steps.filter((step, i) => isQuestion(step) && results[i] === "right").length, minutes });
     const stat = (value, label, format) => {
       const strong = el("strong", {}, format(value));
       motion.countUp(strong, value, { format });
@@ -2552,9 +2527,7 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
     if (tally) edge(tally, "receipt");
     // What a lesson taught, in a line. A lesson of one idea taught no words: it says what it taught.
     const taughtLine =
-      plan.lesson && taught && tryOut
-        ? el("p", { class: "lx-muted" }, `${taught} new ${taught === 1 ? "word" : "words"} in this lesson.`)
-        : plan.lesson && taught
+      plan.lesson && taught
         ? el("p", { class: "lx-muted" }, `${taught} new. They're yours now: they'll come up when you practice.`)
         : plan.lesson && !taught && plan.lesson.idea && !plan.lesson.units.length
           ? el("p", { class: "lx-muted" }, `New: ${plan.lesson.idea.name}. It'll come up when you practice.`)
@@ -2566,25 +2539,16 @@ function startSession(host, mode, arg, { onExit, onRestart, entrance = "up", try
         { part: "session-summary", ...(plan.lesson ? { "data-kind": "lesson" } : plan.practice ? { "data-kind": "practice" } : {}) },
         el("h2", {}, plan.lesson?.full ? "Unit done" : plan.lesson ? "Lesson done" : plan.practice ? "Practice done" : accuracy >= 80 ? "Nicely done" : "Session done"),
         taughtLine,
-        ...(tryOut
-          ? [tally].filter(Boolean)
-          : [
-              nudge,
-              celebration(moment, { unit: Boolean(plan.lesson?.full) }),
-              tally,
-              // Once, on the first summary, where this browser's progress is about to be left behind (keep-here.js): an iPhone's browser before
-              // the Home Screen app, another app's browser.
-              ...[keepNoteOnce()].filter(Boolean),
-            ].filter(Boolean)),
+        ...[
+          nudge,
+          celebration(moment, { unit: Boolean(plan.lesson?.full) }),
+          tally,
+          // Once, on the first summary, where this browser's progress is about to be left behind (keep-here.js): an iPhone's browser before
+          // the Home Screen app, another app's browser.
+          keepNoteOnce(),
+        ].filter(Boolean),
       ),
     );
-    if (tryOut) {
-      // The try-out's own way on (its next lesson, its end), each ending the session first: no reminder ask, nothing about practice.
-      const actions = tryOut.actions.map(({ label, variant = "gray", onclick }) => ui.button(label, { variant, size: "lg", onclick: () => (end(), onclick()) }));
-      current = { answered: true, continue: () => (end(), tryOut.actions.at(-1)?.onclick()) };
-      setBar(null, el("div", { class: "lx-answer-actions" }, ...actions));
-      return;
-    }
     setBar(null, el("div", { class: "lx-answer-actions" }, again, done));
   }
 

@@ -301,7 +301,6 @@ export function learnPage(page) {
       { class: "lx-learn" },
       ui.segmented([["map", t("study.learn.map")], ["path", t("study.learn.path")]], which, show, t("study.learn.viewLabel")),
       body,
-      ui.group(null, [ui.listRow({ icon: "cards", title: t("study.learn.moreWays"), href: "#study/more" })]),
     ),
   );
   show(which);

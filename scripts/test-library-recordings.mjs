@@ -7,6 +7,7 @@
 // each word timed in order.
 //   node scripts/test-library-recordings.mjs   (exit 0 = pass)
 
+import { packFile } from "./fixtures/courses.mjs";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -17,7 +18,7 @@ import { checkPack, packUrl, packVersion } from "../public/js/study/pack-format.
 import { audioUrl, audioVersion, fitAudio } from "../public/js/study/pack-audio.js";
 
 const APP = join(dirname(fileURLToPath(import.meta.url)), "..");
-const full = JSON.parse(readFileSync(join(APP, "packs/it-a1.json"), "utf8"));
+const full = JSON.parse(readFileSync(packFile("it-a1.json"), "utf8"));
 
 // The first two lessons' sentences, as a pack of their own (no lessons): every one of them recorded.
 const slice = (pack) => {

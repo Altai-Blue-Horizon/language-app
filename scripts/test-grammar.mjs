@@ -8,6 +8,7 @@
 // parked/server/scripts/test-grammar.mjs. Runs in Node:
 // `node scripts/test-grammar.mjs` (exit 0 = pass).
 
+import { libraryFile } from "./fixtures/courses.mjs";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { dirname } from "node:path";
@@ -98,7 +99,7 @@ await test("every pattern id ever published is still in its language (the frozen
   // Published = revision 1 inside the app, and every revision in library/grammar/<code>/ (a library revision can add ids
   // the app's revision 1 never had). Still there = in revision 1 or in the language's newest library revision.
   const revisions = (code) => {
-    const dir = join(APP, "library/grammar", code);
+    const dir = libraryFile(`grammar/${code}`);
     if (!existsSync(dir)) return [];
     return readdirSync(dir)
       .filter((name) => /^[0-9a-f]{12}\.json$/.test(name))

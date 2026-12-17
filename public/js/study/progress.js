@@ -43,10 +43,8 @@ import { CHARACTERS, onScriptChange, scriptOf } from "./script.js";
 import { chosenHere, learning, setLearning } from "./learning.js";
 import { canonical, hashText, registerSync } from "../sync.js";
 import { dayKey, isDayKey } from "../know/streak.js";
-import { SAMPLE_DB_SUFFIX, sampleDb, sampleOn } from "./sample-mode.js";
 
-// The sample learner's own while it's on (sample-mode.js): never yours.
-const DB = sampleDb("lexicommons-study");
+const DB = "lexicommons-study";
 const STORE = "evidence";
 const KEPT = "kept"; // rows a clear took, kept for Undo: { key, row, clear }
 const CLEARS = "clears"; // clears: { id, before, at, undone }
@@ -83,29 +81,6 @@ function openDb(name) {
     request.onsuccess = () => resolve(request.result);
     request.onerror = () => reject(request.error);
   });
-}
-
-/**
- * The sample learner's evidence, written before its first start (study/sample-start.js): every row into the sample's own database, which is
- * emptied first. It names no other database, so it can never write yours.
- */
-export async function seedSampleEvidence(rows) {
-  const database = await openDb(`lexicommons-study${SAMPLE_DB_SUFFIX}`);
-  try {
-    await new Promise((resolve, reject) => {
-      const tx = database.transaction([STORE, KEPT, CLEARS], "readwrite");
-      const store = tx.objectStore(STORE);
-      store.clear();
-      tx.objectStore(KEPT).clear();
-      tx.objectStore(CLEARS).clear();
-      for (const row of rows) store.add(stripped(row));
-      tx.oncomplete = () => resolve();
-      tx.onerror = tx.onabort = () => reject(tx.error);
-    });
-  } finally {
-    database.close();
-  }
-  return rows.length;
 }
 
 /** One transaction over the stores named: action(...stores) returns a function giving the result once it's done. */
@@ -279,8 +254,7 @@ export async function loadProgress() {
 
 // ---------- changing it: memory at once, then IndexedDB, then the app's other tabs ----------
 
-// The sample learner's tabs talk among themselves, never to yours (sample-mode.js).
-const tabs = typeof BroadcastChannel === "function" ? new BroadcastChannel(sampleDb("lx-progress")) : null;
+const tabs = typeof BroadcastChannel === "function" ? new BroadcastChannel("lx-progress") : null;
 if (tabs) tabs.onmessage = (event) => change(event.data, { fromTab: true });
 let saving = Promise.resolve();
 let unsaved = 0;
@@ -1164,8 +1138,6 @@ const finalIds = (listed) => new Set((Array.isArray(listed) ? listed : []).filte
  * final (in force, and past Undo by enough that none can still be on its way). Resolves to how many clears changed here.
  */
 export async function refreshClears() {
-  // The sample learner asks your account nothing (sample-mode.js).
-  if (sampleOn()) return 0;
   const answer = await account("/api/progress/clears");
   const listed = (Array.isArray(answer) ? answer : []).map(clearOf).filter(Boolean);
   const markers = listed.filter((m) => newerClear(m, clears.get(m.id)));
@@ -1184,7 +1156,6 @@ export async function refreshClears() {
  */
 export async function clearProgress({ everywhere = false } = {}) {
   if (!everywhere) return commit({ wipe: true });
-  if (sampleOn()) throw new Error("Turn the sample learner off first: clearing everywhere is your own progress.");
   // Later than every row here (one from a device whose clock ran ahead too), so it covers them all.
   let before = Date.now();
   for (const row of cache) before = Math.max(before, row.at + 1);
@@ -1208,7 +1179,6 @@ export function clearedProgress(now = Date.now()) {
  * each of them as it syncs. Resolves to how many came back here.
  */
 export async function undoClear(id) {
-  if (sampleOn()) throw new Error("Turn the sample learner off first: that clear was your own progress.");
   const m = clears.get(id);
   if (!m || m.undone) return 0;
   const before = cache.length;

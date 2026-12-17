@@ -3,7 +3,7 @@
 // one flat shape. The grand stop (unit) is a gold medal with the crown on its face (--art-stop-rim, -rim-wall, -rim-wall-dark, -mark).
 // The path sets the tokens on each button per state; css/lx/art.css holds the defaults and the theme's-ink fallback. A press moves
 // .lx-stop-top (the face and the near half of the walls) by 1.13, 1.30 units of 96 onto .lx-stop-lip (the far half): half as deep.
-// Made by docs/design/symbols/solid/extrude.py and pack.py from the theme symbols. Held to lx/art-rules.js by scripts/test-art.mjs.
+// Made by docs/design/symbols/solid/extrude.py and pack.py from the theme symbols. Held to scripts/art-rules.mjs by scripts/test-art.mjs.
 
 const SVG_NS = "http://www.w3.org/2000/svg";
 const STOPS = {

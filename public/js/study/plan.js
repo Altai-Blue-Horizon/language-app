@@ -38,7 +38,6 @@ import { picturesOf } from "./pictures.js";
 import { introStep, isQuestion, lessonSteps, nextThings, poolOf, seeStep, shownThing, speakWordStep, translateStep, typeWordStep, wordStep } from "./lesson.js";
 import { NEW_MEETINGS, byUrgency, earlierUnitsShare, exerciseLadder, interleave, readsWord, wholeSentenceFits } from "./ladder.js";
 import { ideaLine, ideaName } from "./idea-parts.js";
-import { conceptLabel, focusNow } from "./concept-focus.js";
 import { lastLessonFinished, lessonsFinished, practicedToday, practicesDone, practicesSinceLesson } from "./done.js";
 import { addMarked, markedOn, placeAt, placeOn, placementOn } from "./path-place.js";
 import { TESTS, asked as askedRow, canonicalUnit, climbsIfRight, conceptState, evidenceSince, evidenceVersion, gradeOf, itemEvidence, langOf, latestBefore, memoryNow, recentEvidence, record, studiedUnits, unitEvidence, unitState } from "./progress.js";
@@ -353,8 +352,8 @@ export function planStale(now = Date.now()) {
 }
 /** Whether Home's plan at `now` is worked out (warmPlan has nothing to do): its first draw is then short. */
 export const planWarm = (now = Date.now()) => wordsWarm() && pathWarm() && sharedFresh(now) && poolsOf.get(shared.view.st)?.build === pathBuild();
-function context(now, focus = null) {
-  return withPlanState(viewOf(now, focus));
+function context(now) {
+  return withPlanState(viewOf(now));
 }
 /**
  * A unit's state at `now` for a plan, as unitState gives it, read from the word index (know/word-index.js) with nothing replayed: a year's
@@ -481,18 +480,17 @@ function* placesSteps() {
   return places;
 }
 const hasUnit = (item, unit) => (unit.startsWith("w:") ? item.words.some(([, lemma]) => lemma === unit.slice(2)) : sentenceUnits(item).includes(unit));
-// Whether something this device can say has a unit (and, kept to some concepts, is one of theirs): from the first sentence that has it on.
-function heardIn(unit, places, kept) {
+// Whether something this device can say has a unit: from the first sentence that has it on.
+function heardIn(unit, places) {
   for (let i = places.item(unit); i < ITEMS.length; i++) {
     const item = ITEMS[i];
-    if (hasUnit(item, unit) && (!kept || conceptsOf(item).some((one) => kept.has(one))) && hears(item)) return true;
+    if (hasUnit(item, unit) && hears(item)) return true;
   }
   return false;
 }
 
-/** focus: the concepts a session keeps to (concept-focus.js), or null: then only sentences with one of them, and only their words for the word games. */
-function viewOf(now, focus = null) {
-  const steps = viewSteps(now, focus);
+function viewOf(now) {
+  const steps = viewSteps(now);
   for (;;) {
     const step = steps.next();
     if (step.done) return step.value;
@@ -500,7 +498,7 @@ function viewOf(now, focus = null) {
 }
 // Sentences a piece of the view takes before it yields (warmPlan): a few ms on a phone slowed 4×.
 const VIEW_PIECE = 2000;
-function* viewSteps(now, focus = null) {
+function* viewSteps(now) {
   const states = new Map();
   const memory = memoryNow();
   const lang = contentLanguage();
@@ -508,13 +506,11 @@ function* viewSteps(now, focus = null) {
     if (!states.has(unit)) states.set(unit, planState(unit, lang, now, memory));
     return states.get(unit);
   };
-  const kept = focus?.length ? new Set(focus.map((id) => `p:${id}`)) : null;
   const infos = [];
   const byId = new Map(); // made as they come, so no piece makes it whole
   for (let order = 0; order < ITEMS.length; order++) {
     if (order && order % VIEW_PIECE === 0) yield;
     const info = new ItemInfo(ITEMS[order], order, st, lang);
-    if (kept && !info.units.some((unit) => kept.has(unit))) continue;
     infos.push(info);
     byId.set(info.item.id, info);
   }
@@ -525,7 +521,6 @@ function* viewSteps(now, focus = null) {
   yield;
   const met = wordEntries({ lang, kinds: /^[wcp]:/ }).map((entry) => entry.unit);
   const metSet = new Set(met);
-  const inView = kept ? new Set(infos.flatMap((info) => info.units)) : null;
   // Whether it's due, read from the index's entry as stateOf reads it (a strength you train due by its kept curve), so only what's due gets a
   // state worked out and a place looked up: a year's learner has met 20,000 units, and a few hundred are due.
   const dueNow = (unit) => {
@@ -546,7 +541,6 @@ function* viewSteps(now, focus = null) {
   }
   yield;
   const order = [...dueWords, ...[...places.others.keys()].filter((unit) => metSet.has(unit.startsWith("p:") ? canonicalUnit(unit, lang) : unit) && dueNow(unit))]
-    .filter((unit) => !inView || inView.has(unit))
     .sort((a, b) => places.at(a) - places.at(b));
   yield;
   const due = [];
@@ -557,7 +551,7 @@ function* viewSteps(now, focus = null) {
     if (!s.due) continue;
     let skill = dueSkill(s);
     // Hearing it can't come due where nothing could say it: the next strength due, or nothing today.
-    if (skill === "hear" && !heardIn(unit, places, kept)) {
+    if (skill === "hear" && !heardIn(unit, places)) {
       skill = ["read", "write", "say"].filter((other) => s.strengths[other]?.due).sort((a, b) => s.strengths[a].recall - s.strengths[b].recall)[0];
       if (!skill) continue;
     }
@@ -573,9 +567,7 @@ function* viewSteps(now, focus = null) {
     for (const unit of waiting) states.set(unit, { ...st(unit), due: false, slipping: false, waiting: true });
   }
   yield;
-  // Kept to some concepts: the words and phrases of their sentences are what the word games may ask.
-  const focused = kept ? { ids: focus, units: new Set(infos.flatMap((info) => [...info.words.map((word) => `w:${word}`), ...(info.item.chunks ?? []).map((id) => `c:${id}`)])) } : null;
-  return { st, infos, due, now, byId, focus: focused };
+  return { st, infos, due, now, byId };
 }
 /** What a plan reads at `now` (its unit states, the sentences, what's due): for scripts/test-plan-speed.mjs, which holds it to unitState. */
 export const planView = (now = Date.now()) => viewOf(now);
@@ -641,7 +633,7 @@ function placedLessonsNow() {
 }
 
 /** What one plan keeps as it goes, over the view. */
-function withPlanState({ st, infos, due, now, byId, focus }) {
+function withPlanState({ st, infos, due, now, byId }) {
   // The words met in this plan count as known for the steps after them.
   const meeting = new Set();
   const placed = placedLessonsNow();
@@ -717,7 +709,7 @@ function withPlanState({ st, infos, due, now, byId, focus }) {
   // Nothing studied in this language: no sentence has been had, so none is resting (resting reads a sentence's own history).
   let noHistory = null;
   const unstudied = () => (noHistory ??= studiedUnits(contentLanguage()).length === 0);
-  return { st, infos, due, now, byId, focus, meeting, known, knownRanked, unstudied, newIn, newInAtMost, pastFirst, placed, canHear: (item) => hears(item), patternName: (id) => PATTERNS[id]?.name, formMet: (thing) => formMet(thing, now) };
+  return { st, infos, due, now, byId, meeting, known, knownRanked, unstudied, newIn, newInAtMost, pastFirst, placed, canHear: (item) => hears(item), patternName: (id) => PATTERNS[id]?.name, formMet: (thing) => formMet(thing, now) };
 }
 
 // Patterns and phrases in the order the deck first teaches them (until patterns name what they build on, the deck's
@@ -968,7 +960,7 @@ function readableSentences(ctx, used, count) {
 function sentenceInfo(lemma, ctx, used) {
   // Only the plan's own sentences: while a session keeps to some concepts (concept-focus.js), the others aren't in it.
   // Nothing studied yet and no concepts chosen: every sentence is in the plan and none has been had or is resting, so nothing asks.
-  const fresh = !ctx.focus && ctx.unstudied();
+  const fresh = ctx.unstudied();
   const pick = (leaveOut) =>
     sentenceForWord(lemma, {
       known: ctx.known,
@@ -1434,7 +1426,6 @@ function* poolSteps(ctx) {
   for (const unit of new Set(studiedUnits(language))) {
     if (++n % POOL_PIECE === 0) yield;
     if (!/^[wc]:/.test(unit) || ctx.st(unit).isNew) continue;
-    if (ctx.focus && !ctx.focus.units.has(unit)) continue;
     const key = unit.slice(2);
     if (unit.startsWith("w:") && (!WORDS[key] || isHeavy(key))) continue;
     if (unit.startsWith("c:") && !CHUNKS[key]) continue;
@@ -1455,7 +1446,7 @@ function practiceOf(ctx, settings, { countOnly = false } = {}) {
   const allowed = Object.keys(WAYS).filter((way) => settings.quick.include[way]);
   const pool = practicePool(ctx);
   // A pack's plain items have no concepts, so none of them while a session keeps to some.
-  const plain = ctx.focus ? { due: [], fresh: [] } : plainOfDay(ctx.now);
+  const plain = plainOfDay(ctx.now);
   if (!pool.length && !plain.due.length && ITEMS.length) plain.fresh = [];
   if (!pool.length && !plain.due.length && !plain.fresh.length) return countOnly ? 0 : [];
   const random = seededRandom(`${dayKey(ctx.now)}:${practicesDone()}:${pool.length}`);
@@ -1835,12 +1826,6 @@ export function studyOverview(now = Date.now()) {
  */
 export function planSession(mode, arg, now = Date.now()) {
   const plan = plannedSession(mode, arg, now);
-  // Kept to some concepts and nothing to ask: say that's why, and how to widen it.
-  if (lastContext?.focus && !plan.steps.length) {
-    plan.empty = `Nothing with ${lastContext.focus.ids.map(conceptLabel).join(", ")} to ask right now. Choose more concepts on Study, or clear them.`;
-    plan.pose = "shrug";
-  }
-  if (lastContext?.focus) plan.focus = lastContext.focus.ids;
   if (lastContext && mode !== "deck") {
     const ctx = lastContext;
     const settings = getStudySettings();
@@ -2050,7 +2035,7 @@ function rulesPlan(ctx, settings, { lesson = null, lessons = null, count = quest
  */
 export function planByRules(mode, arg, now = Date.now()) {
   const settings = getStudySettings();
-  const ctx = context(now, mode === "practice" ? focusNow() : null);
+  const ctx = context(now);
   if (mode === "lesson") {
     const lessons = pathLessons();
     const lesson = arg ? lessons.find((one) => one.id === arg) : nextLesson(ctx, lessons);
@@ -2066,7 +2051,6 @@ export function planByRules(mode, arg, now = Date.now()) {
 }
 
 let lastContext = null;
-const FOCUSED = new Set(["practice", "quick", "reviews", "topic", "game", "slipping", "gap"]);
 function plannedSession(mode, arg, now) {
   lastContext = null;
   if (mode === "deck") return deckSession(arg, now);
@@ -2074,8 +2058,7 @@ function plannedSession(mode, arg, now) {
   const allWays = Object.keys(WAYS);
   const onlyPlain = !ITEMS.length && mode === "practice" && (({ due, fresh }) => due.length + fresh.length > 0)(plainOfDay(now));
   if (!ITEMS.length && !onlyPlain) return { title: "Study", steps: [], empty: `There's nothing to study yet: no ${learningName()} pack is turned on. Turn one on in Settings → Study → Packs.`, pose: "off" };
-  // Practice, the quick session, reviews, a topic, the games and what's slipping keep to the concepts you chose (concept-focus.js); a lesson and a deck never.
-  const ctx = context(now, FOCUSED.has(mode) ? focusNow() : null);
+  const ctx = context(now);
   lastContext = ctx;
   // An old link to the day (a reminder, a bookmark): what you do now.
   if (mode === "day") return plannedSession(practiceOf(ctx, settings, { countOnly: true }) ? "practice" : "lesson", undefined, now);
@@ -2140,7 +2123,7 @@ function plannedSession(mode, arg, now) {
     const allowed = allWays.filter((w) => w !== "cards" && w !== "match");
     const parts = choose(ctx, { allowed, room: 8, newCount: 0, settings, withNew: false, withFill: false });
     // What's due of a pack's plain items, its share of the 8 (none while it keeps to some concepts: they have none).
-    const plain = ctx.focus ? { due: [], fresh: [] } : plainOfDay(now);
+    const plain = plainOfDay(now);
     const asked = plainSteps(plain.due.slice(0, plainShare({ ...plain, fresh: [] }, { goal: 8, others: parts.retries.length + parts.due.length, dueElsewhere: ctx.due.length }).due), [], { allowed, now }).asked;
     if (!parts.retries.length && !parts.due.length && !asked.length) return { title: "Reviews", steps: [], empty: "Nothing is due yet. Come back later, or start a quick session.", pose: "lounge" };
     return { title: "Reviews", steps: [...toSteps(parts, ctx, { allowed, settings, match: false }), ...asked] };

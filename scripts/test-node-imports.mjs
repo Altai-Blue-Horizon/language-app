@@ -7,7 +7,6 @@ import { fileURLToPath } from "node:url";
 
 const MODULES = [
   "public/js/study/plan.js",
-  "public/js/study/concept-focus.js",
   "public/js/study/concept-shape.js",
   "public/js/study/progress.js",
   "public/js/study/scheduler.js",

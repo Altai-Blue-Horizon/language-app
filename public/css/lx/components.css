@@ -106,46 +106,6 @@
   [data-part="app-header"][data-shed="3"] [data-part="header-language"] { display: none; }
   [data-part="header-language"]:active { background: var(--fill-active); }
   @media (hover: hover) { [data-part="header-language"]:hover { color: var(--ink-1); background: var(--fill-hover); } }
-  /* The sample learner's mark (shell/sample-mark.js; shown on /design), while it's on: the same glass as the language, its word, then Off, a button of its
-     own behind a hairline. Quiet, and on every page's header, so the progress shown is never taken for your own. */
-  [data-part="app-header"] [data-part="sample-mark"] {
-    display: inline-flex;
-    flex: none;
-    align-items: center;
-    height: 32px;
-    padding: 0 2px 0 10px;
-    border: 1px solid var(--bar-edge);
-    border-radius: var(--radius-full);
-    background: var(--bar-glass);
-    -webkit-backdrop-filter: var(--bar-filter);
-    backdrop-filter: var(--bar-filter);
-    box-shadow: var(--bar-rim), 0 4px 14px -6px rgba(0, 0, 0, 0.35);
-    color: var(--bar-ink);
-    font: 600 var(--size-12) / 1 var(--type-ui);
-    letter-spacing: 0.04em;
-    white-space: nowrap;
-  }
-  [data-part="sample-mark"] .lx-sample-off {
-    position: relative;
-    height: 28px;
-    margin-left: 8px;
-    padding: 0 10px;
-    border: 0;
-    border-left: 1px solid var(--bar-edge);
-    border-radius: 0 var(--radius-full) var(--radius-full) 0;
-    background: none;
-    color: inherit;
-    font: 700 var(--size-12) / 1 var(--type-ui);
-    letter-spacing: 0.04em;
-  }
-  /* Its reach, 44 px tall (components.css's rule for every small control). */
-  [data-part="sample-mark"] .lx-sample-off::before { content: ""; position: absolute; inset: min(0px, calc((100% - 44px) / 2)); }
-  [data-part="sample-mark"] .lx-sample-off:active { background: color-mix(in srgb, var(--bar-ink) 16%, transparent); }
-  @media (hover: hover) { [data-part="sample-mark"] .lx-sample-off:hover { background: color-mix(in srgb, var(--bar-ink) 9%, transparent); } }
-  /* On a narrow phone the mark takes the language's place, so the page's title stays whole (the language is a tap away in Settings). */
-  @media (max-width: 359.98px) {
-    [data-part="app-header"]:has(> .lx-header-end > [data-part="sample-mark"]) [data-part="header-language"] { display: none; }
-  }
 
   /* The tab bar sits at the bottom on a phone; inside [data-part="app"] it's fixed to the screen. */
   [data-part="tab-bar"] {
@@ -1140,7 +1100,7 @@
      starts: a row's lines, a page head's line under its title, a pack's About, a page's quiet line (Study's packs, Everyday's ink), a folded
      explanation, a source's credit, a book's credits. A phone's column is narrower than the measure, so nothing changes there. (Not a block
      of words like Everyday's hundreds: a run of single words, not lines to read.) */
-  :is(.lx-row-title, .lx-row-sub, .lx-page-head > p, .lx-pack-about > p, .lx-packs-line, .lx-know-caption, .lx-quiet-body > p, [data-part="credit"]) { max-width: var(--measure); }
+  :is(.lx-row-title, .lx-row-sub, .lx-page-head > p, .lx-know-caption, .lx-quiet-body > p, [data-part="credit"]) { max-width: var(--measure); }
   .lx-row-end { display: flex; flex: none; align-items: center; gap: var(--space-2); color: var(--ink-3); font-size: var(--size-14); }
   .lx-row-value { display: block; flex: 0 1 auto; min-width: 0; max-width: 50%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-align: right; }
   [data-part="list-row"][data-state="soon"] .lx-row-title { color: var(--ink-3); }
@@ -1881,7 +1841,7 @@
   :is([data-part="tab"], [data-part="order-toggle"], [data-part="radio"], [data-part="subnav-link"]:not([data-state="active"]), [data-part="speak-button"]:not([data-state="playing"])):active,
   :is([data-part="section-head"], [data-part="sentence-row"]) [data-part="icon-button"]:active,
   [data-part="request-row"] .lx-request-main:active { background: var(--fill-active); color: var(--ink-1); }
-  :is([data-part="segment"][aria-pressed="true"], [data-part="subnav-link"][data-state="active"], :is([data-part="choice"], [data-part="match-item"])[data-state="selected"], [data-part="language-choice"][data-state="selected"], [data-part="speak-button"][data-state="playing"], [data-part="switch"], [data-part="theme-swatch"], [data-part="mic-button"], [data-part="button"][data-variant="danger"]:not(:disabled)):active,
+  :is([data-part="segment"][aria-pressed="true"], [data-part="subnav-link"][data-state="active"], :is([data-part="choice"], [data-part="match-item"])[data-state="selected"], [data-part="speak-button"][data-state="playing"], [data-part="switch"], [data-part="theme-swatch"], [data-part="mic-button"], [data-part="button"][data-variant="danger"]:not(:disabled)):active,
   [data-part="app"] > [data-part="tab-bar"] [data-part="tab"][data-state="active"]:active { filter: brightness(0.88); }
   [data-part="section-link"]:active { color: var(--ink-1); }
   /* The browser's own tap flash: never. Every control has its own pressed state (below), and the flash paints a press in another
@@ -2135,67 +2095,9 @@
   }
   [data-part="language-mark"][data-size="lg"] { width: 28px; height: 21px; border-radius: 3px; font-size: 12px; vertical-align: -4px; }
   [data-part="header-language"] [data-part="language-mark"] { margin: 0; }
-  /* A flag after words on its line ("Dutch, from [flag] English"): as far from them as from its name. */
-  [data-part="language-flag"].lx-flag-mid { margin-inline-start: 0.4em; }
   [data-part="search-field"] { position: relative; display: flex; align-items: center; }
   [data-part="search-field"] > .lx-icon { position: absolute; left: var(--space-3); width: 18px; height: 18px; color: var(--ink-3); pointer-events: none; }
   [data-part="search-field"] [data-part="text-field"] { width: 100%; padding-left: calc(var(--space-3) + 28px); }
-
-  /* The languages: a row that scrolls sideways to the screen's edges; the one shown is filled. */
-  [data-part="language-row"] {
-    display: flex;
-    gap: var(--space-2);
-    margin-inline: calc(-1 * var(--space-4));
-    padding: 0 var(--space-4) var(--space-1);
-    overflow-x: auto;
-    overscroll-behavior-x: contain;
-    scrollbar-width: none;
-  }
-  [data-part="language-row"]::-webkit-scrollbar { display: none; }
-  [data-part="language-choice"] {
-    display: flex;
-    flex: none;
-    flex-direction: column;
-    gap: 2px;
-    min-width: 96px;
-    padding: var(--space-3) var(--space-4);
-    border: 1px solid var(--edge);
-    border-radius: var(--radius-16);
-    background: var(--well);
-    color: var(--ink-1);
-    text-decoration: none;
-  }
-  [data-part="language-choice"] { font: inherit; text-align: left; cursor: pointer; }
-  [data-part="language-choice"] .lx-choice-name { display: flex; align-items: center; font: 500 var(--size-16) / 1.2 var(--type-ui); white-space: nowrap; }
-  [data-part="language-choice"] .lx-choice-sub { color: var(--ink-3); font-size: var(--size-12); line-height: 1.3; }
-  [data-part="language-choice"][data-state="selected"] { border-color: var(--ink-1); background: var(--ink-1); color: var(--canvas); }
-  [data-part="language-choice"][data-state="selected"] .lx-choice-sub { color: var(--canvas); }
-  @media (hover: hover) { [data-part="language-choice"]:not([data-state="selected"]):hover { border-color: var(--edge-strong); } }
-  [data-part="language-choice"]:not([data-state="selected"]):active { background: var(--fill-active); }
-
-  /* One pack to start with. */
-  [data-part="featured-pack"] {
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-2);
-    padding: var(--space-5);
-    border: 1px solid var(--edge);
-    border-radius: var(--radius-24);
-    background: var(--well);
-    color: var(--ink-1);
-    text-decoration: none;
-  }
-  [data-part="featured-pack"] .lx-feature-kicker { color: var(--ink-2); font: 500 var(--size-14) / 1.2 var(--type-ui); }
-  /* Tinta presenting the pack, in its top corner, its curl over the title; the kicker and title keep clear of it. */
-  [data-part="featured-pack"]:has(> [data-part="character"]) { position: relative; }
-  [data-part="featured-pack"] > [data-part="character"] { position: absolute; top: var(--space-3); inset-inline-end: var(--space-3); }
-  [data-part="featured-pack"]:has(> [data-part="character"]) > :is(.lx-feature-kicker, h2) { padding-inline-end: calc(var(--character-size, 64px) + var(--space-2)); }
-  [data-part="featured-pack"] h2 { margin: 0; font: 500 var(--size-28) / 1.1 var(--type-head); letter-spacing: var(--track-head); overflow-wrap: anywhere; }
-  [data-part="featured-pack"] .lx-feature-about { margin: 0; color: var(--ink-2); line-height: 1.45; }
-  [data-part="featured-pack"] .lx-feature-meta { margin: 0; color: var(--ink-3); font-size: var(--size-14); }
-  [data-part="featured-pack"] [data-part="sentence-row"] { margin-top: var(--space-2); }
-  @media (hover: hover) { [data-part="featured-pack"]:hover { border-color: var(--edge-strong); } }
-  [data-part="featured-pack"]:active { background: var(--fill-active); }
 
   /* A sentence from a pack, with its literal line and its English. */
   [data-part="sentence-row"] { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; gap: var(--space-2); padding: var(--space-4); border-radius: var(--radius-16); background: var(--fill); }
@@ -2204,59 +2106,6 @@
   [data-part="sentence-row"] .lx-sentence-en { margin: 0; color: var(--ink-3); font-size: var(--size-14); line-height: 1.4; }
   [data-part="sentence-row"] > [data-part="icon-button"] { margin: calc(-1 * var(--space-2)) calc(-1 * var(--space-2)) 0 0; border-color: transparent; background: transparent; color: var(--ink-3); }
   @media (hover: hover) { [data-part="sentence-row"] > [data-part="icon-button"]:hover { color: var(--ink-1); } }
-
-  /* Topics as tiles. */
-  [data-part="topic-grid"] { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: var(--space-2); }
-  [data-part="topic-tile"] {
-    display: flex;
-    align-items: center;
-    gap: var(--space-3);
-    min-height: 56px;
-    padding: var(--space-3) var(--space-4);
-    border: 1px solid var(--hair);
-    border-radius: var(--radius-16);
-    background: var(--well);
-    color: var(--ink-1);
-    font: 500 var(--size-14) / 1.25 var(--type-ui);
-    text-decoration: none;
-  }
-  [data-part="topic-tile"] .lx-icon { flex: none; width: 18px; height: 18px; color: var(--ink-2); }
-  @media (hover: hover) { [data-part="topic-tile"]:hover { border-color: var(--edge); } }
-  [data-part="topic-tile"]:active { background: var(--fill-active); }
-
-  /* Packs on a shelf: a row that scrolls sideways to the screen's edges. */
-  [data-part="pack-shelf"] {
-    display: grid;
-    grid-auto-flow: column;
-    grid-auto-columns: minmax(220px, 72%);
-    gap: var(--space-3);
-    margin-inline: calc(-1 * var(--space-4));
-    padding: 0 var(--space-4) var(--space-1);
-    overflow-x: auto;
-    overscroll-behavior-x: contain;
-    scroll-padding-inline: var(--space-4);
-    scroll-snap-type: x proximity;
-    scrollbar-width: none;
-  }
-  [data-part="pack-shelf"]::-webkit-scrollbar { display: none; }
-  [data-part="pack-shelf"] > [data-part="pack-card"] { scroll-snap-align: start; }
-  [data-part="pack-card"] {
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-1);
-    min-width: 0;
-    padding: var(--space-4);
-    border: 1px solid var(--hair);
-    border-radius: var(--radius-16);
-    background: var(--well);
-    color: var(--ink-1);
-    text-decoration: none;
-  }
-  [data-part="pack-card"] .lx-pack-title { font: 500 var(--size-16) / 1.3 var(--type-ui); overflow-wrap: anywhere; }
-  [data-part="pack-card"] .lx-pack-about { display: -webkit-box; overflow: hidden; color: var(--ink-2); font-size: var(--size-14); line-height: 1.4; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
-  [data-part="pack-card"] .lx-pack-meta { margin-top: auto; padding-top: var(--space-2); color: var(--ink-3); font-size: var(--size-12); }
-  @media (hover: hover) { [data-part="pack-card"]:hover { border-color: var(--edge); } }
-  [data-part="pack-card"]:active { background: var(--fill-active); }
 
   /* A page's main action, pinned low within reach; the page scrolls under it. A sticky box stops at the scroller's
    * padding, and the app's page keeps --space-7 of it beyond the tab bar's own room: so it pins that much lower, and a
@@ -2380,7 +2229,6 @@
   [data-part="way-tile"] .lx-way-art { display: grid; place-items: center; width: 56px; height: 56px; color: var(--ink-1); }
   [data-part="way-tile"] .lx-way-art > svg { width: 56px; height: 56px; }
   [data-part="way-tile"] .lx-way-art > .lx-icon { width: 36px; height: 36px; }
-  [data-part="way-tile"] .lx-way-art-held { width: 100%; height: 100%; }
   /* Long names may break, never short words: WebKit hyphenated "Tap the picture" as "pic-ture" on a 390-wide tile (7 Nov 2026). */
   [data-part="way-tile"] .lx-way-name { min-width: 0; max-width: 100%; overflow-wrap: anywhere; hyphens: auto; hyphenate-limit-chars: 9 4 4; -webkit-hyphenate-limit-before: 4; -webkit-hyphenate-limit-after: 4; }
   [data-part="way-tile"]:active { transform: translateY(calc(3px * var(--lift, 1))); box-shadow: 0 calc(2px * var(--lift, 1)) 0 var(--line-strong); }

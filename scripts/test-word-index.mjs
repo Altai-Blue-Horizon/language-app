@@ -1,4 +1,4 @@
-// The word index (know/word-index.js), in Node, on the sample learner's year (study/sample-learner.js, from the real Dutch path and word packs):
+// The word index (know/word-index.js), in Node, on the sample learner's year (scripts/sim/sample-learner.mjs, from the real Dutch path and word packs):
 //   - what it says equals what the evidence says worked out from scratch (unitState at each moment, the rule as it was in summary.js before
 //     the index, and strengthsOver for Over time), now, days and months on (words lapse), after answers, after a sync's rows from before,
 //     after a clear and its Undo, and from a kept snapshot; every comparison is shown first to have something to find (the truth changes
@@ -11,7 +11,8 @@
 
 // Dutch's grammar as the library has it, first: packs/path-nl.json uses its later patterns (scripts/fixtures/library-grammar.mjs).
 import "./fixtures/library-grammar.mjs";
-import { readFileSync, readdirSync } from "node:fs";
+import { packFile, packNames } from "./fixtures/courses.mjs";
+import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { performance } from "node:perf_hooks";
@@ -48,14 +49,14 @@ const { useFrequency } = await import("../public/js/study/frequency.js");
 const { pathLessons } = await import("../public/js/study/path.js");
 const { targetOf } = await import("../public/js/study/new-words.js");
 const { setLearning } = await import("../public/js/study/learning.js");
-const S = await import("../public/js/study/sample-learner.js");
+const S = await import("./sim/sample-learner.mjs");
 const { KNOWN_AT, kindOf, knownUntil, recallAt, replay } = await import("../public/js/study/scheduler.js");
 const { addWord, inBank } = await import("../public/js/read/bank.js");
 const W = await import("../public/js/know/word-index.js");
 const summary = await import("../public/js/know/summary.js");
 
-for (const name of readdirSync(join(APP, "packs")).filter((n) => /^(path-nl|words-nl-\d+)\.json$/.test(n)).sort()) {
-  const saved = await savePack(JSON.parse(readFileSync(join(APP, "packs", name), "utf8")));
+for (const name of packNames().filter((n) => /^(path-nl|words-nl-\d+)\.json$/.test(n)).sort()) {
+  const saved = await savePack(JSON.parse(readFileSync(packFile(name), "utf8")));
   if (!saved.ok) throw new Error(`${name}: ${JSON.stringify(saved.errors?.slice(0, 2))}`);
 }
 useFrequency(JSON.parse(readFileSync(process.argv[listAt + 1], "utf8")));

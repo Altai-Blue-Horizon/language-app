@@ -6,7 +6,7 @@
 // 3 (7 Nov 2026): quick-start, meet-card, meet-title and meet-means gone; no screen drew them, so a look that styles them matches nothing.
 // 4 (4 Dec 2026, this app): the reader's, Translate's and the AI's own parts gone with them (parked/reader, parked/translator, parked/ai); a
 // look that styles them matches nothing until they come back.
-export const THEMING_SURFACE_VERSION = 4;
+export const THEMING_SURFACE_VERSION = 5;
 
 /** Attributes a part can carry, besides data-part. */
 export const STATE_ATTRIBUTES = {
@@ -44,7 +44,6 @@ export const PARTS = [
   { name: "settings-button", group: "App shell", about: "Top-right button that opens settings" },
   { name: "app-back", group: "App shell", about: "The back link at the top of a page inside Settings" },
   { name: "bar-title", group: "App shell", about: "A page's title in the bar, centered over the way back's row: it comes in as the page's large title goes under the bar, and stays on a page with no large title of its own (data-fixed); on a computer, Translate's heading" },
-  { name: "sample-mark", group: "App shell", about: "An admin's sample learner in use: Sample and Off, where the language you're learning sits in the bar" },
   { name: "page-title", group: "App shell", about: "A page's large title" },
   { name: "tab-bar", group: "App shell", about: "Bottom navigation (a sidebar on wide screens)" },
   { name: "tab", group: "App shell", about: "One tab (variant settings: only in the wide-screen sidebar)", states: ["active"], variants: ["settings"] },
@@ -133,7 +132,7 @@ export const PARTS = [
   // The library (the Read tab)
   { name: "book-list", group: "Library", about: "Books: a grid (your library) or a row that scrolls sideways (a shelf)", variants: ["grid", "row"] },
   { name: "book-tile", group: "Library", about: "A book: its cover, its title, a line about it, how far you are" },
-  { name: "picture", group: "Surfaces", about: "A word picture: our own drawing of what a word means, on its tile, sized by what holds it, colored by the art tokens (study/pictures.js)" },
+  { name: "picture", group: "Surfaces", about: "A word picture: ARASAAC's pictogram of what a word means, on its tile, sized by what holds it (study/pictures.js)" },
   { name: "book-cover", group: "Library", about: "A book's cover, always one: its own picture, art made for it (an AI's SVG, as an image), or its title on a plain cover", variants: ["picture", "art", "type"] },
   { name: "book-progress", group: "Library", about: "How far into a book you are (--progress, 0 to 1)" },
   { name: "continue-card", group: "Library", about: "The book you're reading: its cover, where you are, how much you'd follow, and Continue at the foot" },
@@ -155,13 +154,6 @@ export const PARTS = [
   { name: "language-flag", group: "Explore", about: "A language's flag, always beside its name or code (data-size lg: larger)" },
   { name: "language-mark", group: "Explore", about: "Where a flag would be for a learner's own language (one the app doesn't list has none): its name's first two letters in a flag's box (data-size lg: larger)" },
   { name: "search-field", group: "Explore", about: "A search field with its icon; Enter searches" },
-  { name: "language-row", group: "Explore", about: "The languages to find packs in, the one you're learning first, in a row that scrolls sideways" },
-  { name: "language-choice", group: "Explore", about: "One language: its name and how many packs (selected: the one shown)", states: ["selected"] },
-  { name: "featured-pack", group: "Explore", about: "One pack to start with: why, its title, what it is, a sentence from it" },
-  { name: "topic-grid", group: "Explore", about: "Topics as tiles" },
-  { name: "topic-tile", group: "Explore", about: "One topic, opening its packs" },
-  { name: "pack-shelf", group: "Explore", about: "Packs in a row that scrolls sideways" },
-  { name: "pack-card", group: "Explore", about: "A pack on a shelf: its title, what it is, its level, size and who made it" },
   { name: "sentence-row", group: "Explore", about: "A sentence from a pack: the sentence, its literal line, its English, and its own … menu when it has one" },
   { name: "pinned-actions", group: "Explore", about: "A page's main action pinned low, in reach (Add pack on a pack's page)" },
   // Today and the Knowledge page (css/lx/know.css)
@@ -176,7 +168,6 @@ export const PARTS = [
   { name: "know-headline", group: "Knowledge", about: "The Knowledge page's headline: how much of everyday language what you know covers, as a ring and a sentence, and what you know by kind" },
   { name: "stat-tiles", group: "Knowledge", about: "Home's numbers at a glance, each opening what's behind it" },
   { name: "stat-tile", group: "Knowledge", about: "One number: what it counts, and a line under it" },
-  { name: "pack-cover", group: "Explore", about: "A pack's cover: its drawing, or a designed one with its title" },
   { name: "share-ring", group: "Knowledge", about: "That share as a ring: the arc is the share itself, its number inside" },
   { name: "growth-chart", group: "Knowledge", about: "What you know over time: a bar a day for four weeks, today last, with its scale" },
   { name: "growth-day", group: "Knowledge", about: "One day's bar (--fill: its height, 0 to 1)", states: ["today"] },
@@ -202,8 +193,6 @@ export const PARTS = [
   { name: "know-section", group: "Knowledge", about: "One of the Knowledge page's cards after Your words (This week, the ideas, Everyday, Over time): its title, the number with its mark and what it counts, then what it shows" },
   { name: "know-door", group: "Knowledge", about: "A card's way into its own page: Everyday's hundreds or Over time's chart, the whole of it one link" },
   // Session
-  { name: "study-door", group: "Session", about: "A way in on Study: Practice, or a new lesson on a ticket (data-door practice, lesson)" },
-  { name: "path-strip", group: "Session", about: "Where you are on Study: a few stops of the path, in its ink, with Tinta at your place" },
   { name: "session-tally", group: "Session", about: "A session's numbers and what moved, on a till receipt" },
   { name: "concept-row", group: "Session", about: "The way in after a question: a sentence's concepts, under the result (data-outcome right, wrong)" },
   { name: "concept-chip", group: "Session", about: "One concept to press in the row; it opens a sheet over the question" },

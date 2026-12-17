@@ -4,18 +4,15 @@
 
 import { el } from "../lx/ui.js";
 import { icon } from "../lx/icons.js";
-import { loadPictures, pictureNode } from "../study/pictures.js";
 import { t } from "../lx/i18n.js";
 
-/** The install card's drawing: lex-art's phone in its stand, the app's own icon on its screen (in the screen's slant); a plain phone until it's here. */
-function installArt() {
-  const icon = () => el("img", { class: "lx-hc-phone-icon", src: "/icons/icon.svg", alt: "", width: 40, height: 40 });
-  const art = el("div", { class: "lx-hc-art", "aria-hidden": "true" }, el("span", { class: "lx-hc-phone" }, el("span", { class: "lx-hc-phone-screen" }, icon())));
-  loadPictures(["card-install"])
-    .then((found) => found && art.replaceChildren(el("span", { class: "lx-hc-drawn" }, pictureNode("card-install"), icon())))
-    .catch(() => {});
-  return art;
-}
+/** The install card's drawing: a phone in its stand, the app's own icon on its screen (in the screen's slant). */
+const installArt = () =>
+  el(
+    "div",
+    { class: "lx-hc-art", "aria-hidden": "true" },
+    el("span", { class: "lx-hc-drawn" }, el("img", { class: "lx-hc-stand", src: "/icons/install-phone.svg", alt: "" }), el("img", { class: "lx-hc-phone-icon", src: "/icons/icon.svg", alt: "" })),
+  );
 
 /** Adding Lexicommons to the Home Screen (a phone that hasn't, once something's finished), as a door: the phone, its title and one line; the card shows how, its cross is Not now. */
 export function installCard({ inApp, onDismiss }) {

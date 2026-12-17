@@ -1,0 +1,4 @@
+  "know.explore": ["Explore", "The Me tab: the row that opens Explore (packs and courses to add). One word."],
+  "home.findMoreInExplore": ["Find more in Explore", "Home (know/today.js, pickNext): a link's or a line's words."],
+  "core.languages": ["Languages", "The label for screen readers of a row of languages to choose from."],
+  "core.topics": ["Topics", "The label for screen readers of a grid of topics."],

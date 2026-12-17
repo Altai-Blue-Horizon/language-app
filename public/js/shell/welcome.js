@@ -14,12 +14,10 @@ import { streakExport } from "../study/done.js";
 import { speaks } from "./interface-language.js";
 import { SITE_FACTS } from "../site-facts.js";
 import { keepNote } from "./keep-here.js";
-import { sampleKey } from "../study/sample-mode.js";
 
 const CATALOGUE = "/library/catalogue.json";
-// (Through sampleKey: the sample learner's and the try-out's own, so a try-out never marks this browser's real first run done.)
-const DONE = sampleKey("lx.welcome.v1");
-const LEARNING = sampleKey("lx.learning.v1");
+const DONE = "lx.welcome.v1";
+const LEARNING = "lx.learning.v1";
 // Among the languages with a full course, the ones most people come for lead, then the rest by name (which languages have one is never
 // written here: fullCourse below).
 const FIRST = ["nl", "es", "fr", "de", "it", "pt", "ja", "ko", "zh"];

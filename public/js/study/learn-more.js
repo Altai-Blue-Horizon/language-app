@@ -20,7 +20,7 @@ import { CHUNKS, ITEMS, WORDS, contentLanguage, describe, sentence as itemSenten
 import { conceptState, itemEvidence } from "./progress.js";
 import { formNow, notesNow } from "./notes.js";
 import { glossOfForm, lemmaOfForm, meaningOfWord, sentencesWith } from "./new-words.js";
-import { pictureFits, sentenceSenses } from "./learn-senses.js";
+import { sentenceSenses } from "./learn-senses.js";
 import { writtenOf } from "./written.js";
 import { pathThing } from "./path.js";
 import { loadPictures, pictureNode, picturesOf } from "./pictures.js";
@@ -311,17 +311,8 @@ function wordBody(lemma, { shown, item, nav, practice, lessonIdea }) {
   // The word as a dictionary has it, a noun with its article (de koffie, drinken); the form the question showed leads its forms.
   const title = article ? articled(article, writtenName(`w:${lemma}`)) : shownName(`w:${lemma}`);
   const gloss = WORDS[lemma] ?? thing?.means ?? "";
-  // The drawing of the lesson that first taught it (path.js pathThing, its picture field) only beside a sentence that uses the sense that lesson
-  // teaches, read as this drawer reads a sentence (learn-senses.js pictureFits): halen's dog fetching a stick never over "we caught the train",
-  // nor kaart's greeting card over a map. A sentence of another sense, or one that doesn't tell, shows none: a missing picture rather than a
-  // wrong one. With no sentence of its own (the page from Knowledge, or a sentence it isn't in), or with one of that lesson's own, its drawing.
-  const own = item ? sentenceRead(item) : null;
-  const at = own ? own.lemmas.indexOf(lemma) : -1;
-  // (HAVE, BE or "no" as the lesson's English: the sentence's own English against the lesson's own sentences', learn-senses.js usesIn.)
-  const lessonLines = () => thing.lessonPicture.map((id) => ITEMS.find((one) => one.id === id)).filter((one) => one && sentenceRead(one).lemmas.includes(lemma)).map((one) => ({ means: one.means ?? "", literal: (one.literal ?? []).map(([text]) => text).join(" ") }));
-  const fits = !thing?.lessonPicture || at < 0 || thing.lessonPicture.includes(item.id) || pictureFits(own.glosses, own.literal, at, thing.means, { means: item.means ?? "", lesson: lessonLines() });
   const { picture: plain, cardPicture = plain } = thing ?? picturesOf(`w:${lemma}`);
-  const picture = fits ? cardPicture ?? null : null;
+  const picture = cardPicture ?? null;
   const items = sentencesWith(lemma);
   const forms = formsOf(lemma, items, shown).filter((one) => one.form !== lower(lemma) || one.line);
   // Forms with a line of their own as rows; the rest named together after them, as the packs write them.

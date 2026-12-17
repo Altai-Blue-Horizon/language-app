@@ -11,7 +11,8 @@
 // Nothing is spoken. Exit 0 = pass.
 //   node scripts/test-speech-track.mjs
 
-import { readFileSync, readdirSync } from "node:fs";
+import { packFile, packNames } from "./fixtures/courses.mjs";
+import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -48,13 +49,13 @@ function ok(name, pass, detail = "") {
 
 // ---- letters to shapes, every starter ---------------------------------------------------------------------------------
 {
-  const packs = readdirSync(join(APP, "packs")).filter((f) => /^starter-.+\.json$/.test(f));
+  const packs = packNames().filter((f) => /^starter-.+\.json$/.test(f));
   const dutch = JSON.parse(readFileSync(join(APP, "public/audio/starter-word-order/manifest.json"), "utf8"));
   const empty = [];
   let words = 0;
   const langs = new Set();
   for (const file of packs) {
-    const pack = JSON.parse(readFileSync(join(APP, "packs", file), "utf8"));
+    const pack = JSON.parse(readFileSync(packFile(file), "utf8"));
     const lang = pack.language ?? file.slice(8, -5);
     langs.add(lang);
     for (const item of pack.items) {

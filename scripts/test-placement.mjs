@@ -24,6 +24,7 @@
 // <app dir>: another copy's modules on these packs, to see it fail on one from before.
 import "./fixtures/library-grammar.mjs";
 import { extraTiles } from "../public/js/study/word-tiles.js";
+import { packFile } from "./fixtures/courses.mjs";
 import { readFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
@@ -48,7 +49,7 @@ const place = await from("public/js/study/path-place.js");
 const { knowledge } = await from("public/js/know/summary.js");
 
 const COURSES = ["nl", "es", "fr", "de", "pt", "it", "ru", "ja"];
-const read = (name) => JSON.parse(readFileSync(join(HERE, "packs", name), "utf8"));
+const read = (name) => JSON.parse(readFileSync(packFile(name), "utf8"));
 let failed = 0;
 let passed = 0;
 const ok = (cond, what) => {

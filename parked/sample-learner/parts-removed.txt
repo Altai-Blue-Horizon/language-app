@@ -1,0 +1,1 @@
+  { name: "sample-mark", group: "App shell", about: "An admin's sample learner in use: Sample and Off, where the language you're learning sits in the bar" },

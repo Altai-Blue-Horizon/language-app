@@ -6,6 +6,7 @@
 // tiles or choices of it (it's read only by the pack's check, the grading and the answer's drawer: a scan of public/js, then every lesson,
 // Practice and game a starter plans, read for its words).
 //   node scripts/test-other-gender.mjs [<app dir>]   another copy's dir to see it fail on one from before (exit 0 = pass)
+import { packFile } from "./fixtures/courses.mjs";
 import { readFileSync, readdirSync, statSync } from "node:fs";
 import { dirname, join, relative, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
@@ -37,7 +38,7 @@ async function test(name, fn) {
 const assert = (cond, message) => {
   if (!cond) throw new Error(message);
 };
-const read = (name) => JSON.parse(readFileSync(join(APP, "packs", name), "utf8"));
+const read = (name) => JSON.parse(readFileSync(packFile(name), "utf8"));
 
 // The packs as they'll be published: each with otherGender on a few of its sentences (the lines of docs/languages/speaker-gender).
 const OTHER = {

@@ -27,10 +27,7 @@ const reset = () => {
   builds++;
 };
 onContentChange(reset);
-/**
- * A word's drawing, for a word a lesson doesn't name one for: its language's map (pictures.js), once it's in. The path is laid out again when
- * it arrives, so its words have their pictures. Resolves to whether there's a map.
- */
+/** The words' pictures: the language's list (pictures.js), once it's in. The path is laid out again when it arrives. Resolves to whether there's a list. */
 export function refreshPictures(language = contentLanguage()) {
   return loadWordPictures(language).then((ok) => {
     if (ok) reset();
@@ -40,13 +37,10 @@ export function refreshPictures(language = contentLanguage()) {
 onContentChange(() => refreshPictures());
 onFrequency(reset);
 
-// lessonPicture: its drawing is the lesson's own (its word's picture field), drawn for the sense the lesson teaches (its means), with the ids of
-// that lesson's sentences, whose sense it is; else the word's drawing from its language's words, if it has one. ARASAAC's pictogram for the word
-// or phrase comes before both, and may be for its card only (pictures.js picturesOf).
-const wordThing = (word, lesson = null) => ({ unit: `w:${word.lemma}`, lemma: word.lemma, text: word.lemma, ...(word.article ? { article: word.article } : {}), ...picturesOf(`w:${word.lemma}`, word.picture), ...(typeof word.picture === "string" && picturesOf(`w:${word.lemma}`, word.picture).picture === word.picture ? { lessonPicture: lesson?.items ?? [] } : {}), means: word.means || WORDS[word.lemma] || "", forms: word.forms ?? [] });
+const wordThing = (word) => ({ unit: `w:${word.lemma}`, lemma: word.lemma, text: word.lemma, ...(word.article ? { article: word.article } : {}), ...picturesOf(`w:${word.lemma}`), means: word.means || WORDS[word.lemma] || "", forms: word.forms ?? [] });
 const thingsOf = (lesson) => [
   ...(lesson.phrases ?? []).filter((id) => CHUNKS[id]).map((id) => ({ unit: `c:${id}`, phrase: id, text: CHUNKS[id].text, ...picturesOf(`c:${id}`), means: CHUNKS[id].en, forms: [] })),
-  ...(lesson.words ?? []).map((word) => wordThing(word, lesson)),
+  ...(lesson.words ?? []).map((word) => wordThing(word)),
 ];
 
 // The worked-out lessons from what was kept (planKey's record, as pathLessons keeps them): each unit one object, as asLessons makes them.

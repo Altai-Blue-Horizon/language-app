@@ -4,10 +4,8 @@
 import { registerSync } from "../sync.js";
 import { setPlaced } from "./progress.js";
 import { CHARACTERS, ROMANIZATIONS } from "./script.js";
-import { sampleKey } from "./sample-mode.js";
 
-// The sample learner's own while it's on (sample-mode.js): never yours.
-const KEY = sampleKey("lx.path.v1");
+const KEY = "lx.path.v1";
 const listeners = new Set();
 function load() {
   try {

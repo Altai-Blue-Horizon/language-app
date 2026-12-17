@@ -5,14 +5,13 @@
 //                                    use's colors · css · images; themes (yours, import, recent looks) and
 //                                    themes/<id> (one of yours); flags (every flag's theme). (#settings/appearance/customize, the old single page,
 //                                    opens the menu; #settings/appearance/share opens themes.)
-//   #settings/study[/<way>]          practice, the quick session, remembering, the games and each one's own settings, resetting them
+//   #settings/study[/<way>]          your place, a session's size, practice, remembering, and resetting them
 //                                    (#settings/study/say, Say it's page before 6 Nov, opens Speaking)
 //   #settings/voice                  Sound and speech: voices, speaking (Say it's options too), sound effects, saying the words you tap
 //   #settings/downloads              what's downloaded on this device, each with its size and Remove (settings-downloads.js)
-//   #settings/study/packs/<id>       a pack's page (settings-packs.js); the list is Study's (#study/packs), and its old address opens it
 //   #settings/streak                 your streak, how it counts, and pausing it (settings-streak.js), from Home's streak
 //   #settings/install[/<id>]         Add to Home Screen: this device's steps, or any device's (settings-install.js), from About
-//   #settings/admin                  an admin's: the sample learner, the first run, the sound test, the design system
+//   #settings/admin                  an admin's: the first run, the sound test, the design system
 //   #settings/report                 Report a bug: what happened, a screenshot, and what goes along, shown (settings-report.js)
 //   #settings/language · ai · sync (Sync across devices) · data · about
 // Every value from the server goes in as text, never as HTML.
@@ -25,7 +24,7 @@ import { SIGN_IN_WAYS } from "../lx/brands.js";
 import * as theme from "../lx/theme.js";
 import { flagPicker, statusLine, themePicker } from "../lx/appearance.js";
 import { lookToast } from "./look-watch.js";
-import { ITEMS, contentLanguage } from "../study/content.js";
+import { contentLanguage } from "../study/content.js";
 import { placementOn } from "../study/path-place.js";
 import { clearPlacement, courseHere, undoPlacement } from "../study/placement.js";
 import { allEvidence, clearedProgress, clearProgress, UNDO_CLEAR_DAYS, undoClear } from "../study/progress.js";
@@ -34,30 +33,22 @@ import { bankExport, clearBanks } from "../read/bank.js";
 import { streakExport, streakNow } from "../study/done.js";
 import { streakSettings } from "./settings-streak.js";
 import { emailPage, emailRows } from "./settings-email.js";
-import { installAboutRow, installSettings, thisDevice } from "./settings-install.js";
-import { GAMES, planSession } from "../study/plan.js";
-import { LENGTHS, WAYS, getStudySettings, resetStudySettings, setStudySetting } from "../study/settings.js";
+import { installAboutRow, installSettings } from "./settings-install.js";
+import { getStudySettings, resetStudySettings, setStudySetting } from "../study/settings.js";
 import { DEFAULT_SIZE, SIZES, minutesFor } from "../study/session-size.js";
-import { cardItem } from "../study/session.js";
-import { targetOf } from "../study/new-words.js";
 import { currentVoiceName } from "../study/voice.js";
 import { engineName, speakingSettings, voicesSettings } from "./settings-voice.js";
 import { setSoundEffects } from "../lx/sound.js";
 import { t } from "../lx/i18n.js";
 import { themeLabel } from "../lx/theme-names.js";
-import { replaceRoute } from "./route.js";
 import { reportPage } from "./settings-report.js";
 import { downloadsPage } from "./settings-downloads.js";
-import { languageSettings, packSettings, packsSettings, packsSummary } from "./settings-packs.js";
-import { packEditSettings } from "./settings-pack-edit.js";
-import { picturesPage } from "./settings-pictures.js";
-import { learning, learningFromName, learningName } from "../study/learning.js";
+import { languageSettings } from "./settings-language.js";
+import { learning, learningName } from "../study/learning.js";
 import * as sync from "/js/sync.js";
 import { api, del, forgetMe, post, whoAmI } from "./api.js";
 import { openWelcome } from "./welcome.js";
-import { readSample, sampleOn } from "../study/sample-mode.js";
 import { newVersionReady, onNewVersionReady, reloadIntoNewVersion, runningVersion } from "./new-version.js";
-import { SAMPLE_PRESETS } from "../study/sample-learner.js";
 
 /** The version running: what the page's own script was asked for. */
 const appVersion = () => {
@@ -145,18 +136,6 @@ export function wordsRow(title, ...words) {
   });
 }
 
-/** An empty state with its drawing, where this device has it: Tinta in its pose until then, and if it never comes. */
-export function drawnEmpty(id, words, pose) {
-  const state = ui.emptyState(words, { pose });
-  import("../study/pictures.js")
-    .then(async ({ loadPictures, pictureNode }) => {
-      const tinta = state.querySelector('[data-part="character"]');
-      if (tinta && (await loadPictures([id]))) ui.arrive(tinta, el("span", { class: "lx-empty-picture" }, pictureNode(id)));
-    })
-    .catch(() => {});
-  return state;
-}
-
 export const emptyRow = (text) => el("li", { part: "list-row", class: "lx-row-empty" }, el("span", { class: "lx-row-text lx-muted" }, text));
 // A group named as a choice is (its words over what's in it, no heading): see ui.namedGroup.
 export const labelled = (label, ...children) => el("section", { class: "lx-group", "aria-label": label }, el("p", { class: "lx-choice-title" }, label), ...children);
@@ -204,7 +183,7 @@ function menu(page, ctx) {
     ]),
     adminGroup,
   );
-  // Admin, for an admin only (their own section: the sample learner, the first run, the sound test, the design system).
+  // Admin, for an admin only (their own section: the first run, the sound test, the design system).
   whoAmI()
     .then((me) => {
       if (me?.roles?.includes("admin") && adminGroup.isConnected) adminGroup.querySelector("ul")?.append(ui.listRow({ symbol: "key-q", icon: "key", title: "Admin", href: "#settings/admin" }));
@@ -481,12 +460,6 @@ function layoutPage(page) {
 const toAppearance = { href: "#settings/appearance", label: "Appearance" };
 // ---------- Study ----------
 
-function describeQuick(s) {
-  const ways = Object.keys(WAYS).filter((w) => s.quick.include[w]).length;
-  const all = Object.keys(WAYS).length;
-  return `${LENGTHS[s.quick.length].label} · ${s.quick.newPerSession} new${ways === all ? "" : ` · ${ways} of ${all} ways`}`;
-}
-
 // Find your level (study/placement.js), for a language with a course to place you on: taking it again (from where it placed you), and going
 // back to the start, with an Undo while its message is up. The group redraws itself in place.
 const UNDO_FOR = 8000;
@@ -549,7 +522,6 @@ function studyMenu(page) {
       ui.listRow({ title: t("settings.size.title"), value: sizeName(s.session.size), href: "#settings/study/size" }),
       ui.listRow({ title: "Practice", href: "#settings/study/practice" }),
       ui.listRow({ title: "Remembering", value: describeMemory(s), href: "#settings/study/memory" }),
-      ui.listRow({ title: "Games", value: `${Object.keys(WAYS).filter((way) => s.quick.include[way]).length} of ${Object.keys(WAYS).length}`, href: "#settings/study/games" }),
     ]),
     ui.group(null, [
       twoStepRow({
@@ -565,19 +537,6 @@ function studyMenu(page) {
     msg,
   );
   return { title: "Study" };
-}
-
-// Each game's own settings. A row says only what's unusual: that the game is off.
-function gamesMenu(page) {
-  const s = getStudySettings();
-  page.replaceChildren(
-    ui.pageTitle("Games"),
-    // Across the games, first (under twenty games it went unseen): a right answer's word-for-word line too (study/session.js finishStep), each
-    // game's own switch still turning it off there.
-    ui.group(null, [ui.switchRow({ title: t("settings.games.literalRight"), checked: s.right.literal, onchange: (on) => setStudySetting("right.literal", on) })]),
-    ui.group(null, Object.keys(WAYS).map((way) => ui.listRow({ title: WAYS[way], value: s.quick.include[way] ? undefined : "Off", href: way === "say" ? "#settings/study/speaking?from=games" : `#settings/study/${way}` }))),
-  );
-  return { title: "Games", back: { href: "#settings/study", label: "Study" } };
 }
 
 const STRENGTHS = [
@@ -677,138 +636,6 @@ function practiceSettings(page, back) {
     ]),
   );
   return { title: "Practice", back };
-}
-
-function quickSettings(page, back) {
-  const s = getStudySettings();
-  const msg = message();
-  const preview = el("div", { class: "lx-quick-preview" });
-  const renderPreview = () => {
-    const plan = planSession("quick");
-    preview.replaceChildren(el("p", { class: "lx-small lx-muted", "data-steps": plan.steps.length }, plan.steps.length ? `Right now that's ${plan.steps.length} steps.` : plan.empty));
-  };
-  const include = Object.entries(WAYS).map(([way, label]) =>
-    ui.switchRow({
-      title: label,
-      checked: s.quick.include[way],
-      onchange: (checked, input) => {
-        const now = getStudySettings().quick.include;
-        if (!checked && !Object.entries(now).some(([w, on]) => on && w !== way)) {
-          input.checked = true;
-          msg.say("A quick session needs at least one way to study.", "wrong");
-          return;
-        }
-        setStudySetting(`quick.include.${way}`, checked);
-        renderPreview();
-      },
-    }),
-  );
-  page.replaceChildren(
-    ui.pageTitle("Quick session"),
-    ui.group(null, [
-      ui.choiceRow({
-        title: "How long",
-        options: Object.entries(LENGTHS).map(([id, l]) => [id, l.label]),
-        value: s.quick.length,
-        onchange: (value) => (setStudySetting("quick.length", value), renderPreview()),
-      }),
-      ui.choiceRow({
-        title: "New words",
-        options: [[0, "None"], [1, "1"], [2, "2"], [3, "3"], [5, "5"]],
-        value: s.quick.newPerSession,
-        onchange: (value) => (setStudySetting("quick.newPerSession", value), renderPreview()),
-      }),
-    ]),
-    preview,
-    ui.namedGroup("Games it can use", include),
-    msg,
-    ui.group(null, [
-      wordsRow(
-        "What's in a quick session",
-        "Sentences you just missed, then what's due, then new words, then what's weakest.",
-        Object.values(LENGTHS).map((l) => `${l.label}: ${l.steps} steps, ${l.about}.`).join(" "),
-        "Each new word is introduced, then comes back as a game later in the same session. For each sentence it picks a game that tests what's due, gentler while it's new, from the ones on here.",
-      ),
-    ]),
-  );
-  renderPreview();
-  return { title: "Quick session", back };
-}
-
-function cardSettings(page, back) {
-  const preview = el("div", { class: "lx-card-preview" });
-  const renderPreview = () => {
-    const c = getStudySettings().cards;
-    const card = ui.studyCard(cardItem(ITEMS[0], { target: targetOf(ITEMS[0]) }), { reveal: "external", onWord: () => {}, literal: { show: c.literal, start: c.reveal, flip: c.flip, position: c.position, natural: c.natural } });
-    preview.replaceChildren(card);
-    requestAnimationFrame(() => card.lxReveal());
-  };
-  const s = getStudySettings();
-  const set = (path) => (value) => (setStudySetting(path, value), renderPreview());
-  page.replaceChildren(
-    ui.pageTitle("Study cards"),
-    preview,
-    ui.namedGroup(
-      `The ${learningName()}-order line`,
-      [
-        ui.switchRow({ title: `Show the ${learningName()}-order line`, checked: s.cards.literal, onchange: set("cards.literal") }),
-        ui.choiceRow({ title: "When the meaning shows", options: [["slide", `Slides into ${learningName()} order`], ["dutch", `In ${learningName()} order`], ["english", `In ${learningFromName()} order`]], value: s.cards.reveal, onchange: set("cards.reveal") }),
-        ui.switchRow({ title: "Order switch", checked: s.cards.flip, onchange: set("cards.flip") }),
-        ui.choiceRow({ title: "Where it sits", options: [["below", "Below the sentence"], ["above", "Above it"]], value: s.cards.position, onchange: set("cards.position") }),
-      ],
-    ),
-    ui.group(null, [ui.switchRow({ title: "Show natural English with the meaning", checked: s.cards.natural, onchange: set("cards.natural") }), ui.switchRow({ title: "Use in your day and quick sessions", checked: s.quick.include.cards, onchange: (value) => setStudySetting("quick.include.cards", value) })]),
-  );
-  renderPreview();
-  return { title: "Study cards", back };
-}
-
-function gameSettings(page, way, back) {
-  const s = getStudySettings();
-  const set = (path) => (value) => setStudySetting(path, value);
-  const hintRow = () => ui.switchRow({ title: `Offer the ${learningName()}-order hint`, checked: s[way].hint, onchange: set(`${way}.hint`) });
-  const literalRow = () => ui.switchRow({ title: `Show the ${learningName()}-order line with the answer`, checked: s[way].literal, onchange: set(`${way}.literal`) });
-  // Each way's own options, above its help.
-  const own = {
-    arrange: () => [
-      ui.group(
-        null,
-        [
-          ui.choiceRow({ title: "What you put in order", options: [["mix", `${learningFromName()} for new sentences, then ${learningName()}`], ["dutch", `The ${learningName()} words`], ["english", `The ${learningFromName()}, in ${learningName()} order`]], value: s.arrange.tiles, onchange: set("arrange.tiles") }),
-          ui.switchRow({ title: "One stray tile", sub: "A word that isn't in the sentence", checked: s.arrange.stray, onchange: set("arrange.stray") }),
-        ],
-      ),
-    ],
-    type: () => [
-      ui.group(null, [
-        ui.choiceRow({ title: "From", options: [["english", "The English"], ["audio", "What you hear"]], value: s.type.from, onchange: set("type.from") }),
-        ui.choiceRow({ title: "Accents", options: [["forgiving", "Forgiving"], ["strict", "Strict"]], value: s.type.accents, onchange: set("type.accents") }),
-      ]),
-    ],
-    listen: () => [
-      ui.group(
-        null,
-        [ui.choiceRow({ title: "After you hear it", options: [["mix", "Depends on how well you know it"], ["meaning", "Pick what it means"], ["order", "Put the words in order"], ["type", "Type what you heard"]], value: s.listen.mode, onchange: set("listen.mode") })],
-      ),
-    ],
-    repeat: () => [
-      ui.group(null, [ui.choiceRow({ title: "When you see the sentence", options: [["after", "After you've said it"], ["always", "While you listen"]], value: s.repeat.show, onchange: set("repeat.show") })]),
-      ui.group(null, [ui.listRow({ title: "Speaking", value: engineName(), href: "#settings/study/speaking" })]),
-    ],
-  };
-  // A game with no settings of its own (Type the word, Type in the gap, Type what it says, Say the word, Repeat the word) has no hint or
-  // word-for-word line to offer: only whether it's used. (Their rows read its settings, and opening one of these games' pages threw.)
-  const lines = !s[way] ? [] : way === "listen" || way === "repeat" ? [literalRow()] : [hintRow(), literalRow()];
-  const groups =
-    way === "match"
-      ? [ui.group(null, [ui.choiceRow({ title: "Pairs in a round", options: [[4, "4"], [5, "5"], [6, "6"]], value: s.match.pairs, onchange: set("match.pairs") })])]
-      : [...(own[way]?.() ?? []), ...(lines.length ? [ui.group(null, lines)] : [])];
-  page.replaceChildren(
-    ui.pageTitle(GAMES[way].name),
-    ui.group(null, [ui.switchRow({ title: "Use in your day and quick sessions", checked: s.quick.include[way], onchange: (value) => setStudySetting(`quick.include.${way}`, value) })]),
-    ...groups,
-  );
-  return { title: GAMES[way].name, back };
 }
 
 // ---------- Your AI ----------
@@ -1066,8 +893,6 @@ function deleteAccountGroup(msg) {
         title: "Delete my account",
         confirm: "Press again to delete it for good",
         action: async () => {
-          // Deleting clears this device's own progress, which the sample learner stands in for: it goes first (study/sample-mode.js).
-          if (sampleOn()) return msg.say("Turn the sample learner off first, in Admin.", "wrong");
           try {
             await del("/api/me", { confirm: "delete my account" });
             await clearThisDevice();
@@ -1139,7 +964,7 @@ function picturesRow() {
 
 // ---------- Admin ----------
 
-/** Admin: what only an admin uses, in one place (the 6 Nov audit): the sample learner, the pictures, the first run, the sound test (the
+/** Admin: what only an admin uses, in one place (the 6 Nov audit): the first run, the sound test (the
  * design system and the edge test are parked: parked/demo-pages/). */
 function adminPage(page) {
   const body = el("div", { class: "lx-stack" }, ui.loadingState());
@@ -1148,9 +973,7 @@ function adminPage(page) {
     .then((me) => {
       if (!page.isConnected) return;
       if (!me?.roles?.includes("admin")) return body.replaceChildren(el("p", { class: "lx-muted" }, "This is for an admin."));
-      // One look for the four: a symbol as the root's, the value where there is one, and the end saying what a press does (the
-      // sample learner's sheet with no chevron, the first run starting here, the two pages with theirs). No box on the sheet's row
-      // here (shell.css .lx-admin), so the list reads as one.
+      // One look for them: a symbol as the root's, and the end saying what a press does (the first run starting here, the pages with theirs).
       body.replaceChildren(
         el(
           "section",
@@ -1158,8 +981,6 @@ function adminPage(page) {
           el(
             "ul",
             { part: "list" },
-            sampleRow(),
-            ui.listRow({ symbol: "deck-q", title: "Pictures", href: "#settings/admin/pictures" }),
             ui.listRow({ symbol: "path-q", title: "See the first run", trailing: el("span"), onclick: () => openWelcome() }),
             // Temporary: a link from elsewhere would open the browser, and it's the Home Screen app this measures (public/sound-test/).
             ui.listRow({ symbol: "speaker", title: "Sound test", href: "/sound-test/" }),
@@ -1171,62 +992,16 @@ function adminPage(page) {
   return { title: "Admin" };
 }
 
-// For an admin: the app as a made-up learner sees it, weeks or months in (study/sample-mode.js). Its row says which one is on; its sheet
-// picks one, or Off. Picking makes it and reloads onto it; the code that does is loaded only then.
-function sampleRow() {
-  const on = SAMPLE_PRESETS.find((preset) => preset.id === readSample()?.preset);
-  return ui.listRow({
-    symbol: "games-q",
-    title: "Sample learner",
-    value: on ? on.name : "Off",
-    opens: "sheet",
-    onclick: () => {
-      const sheet = ui.sheetLayer({ label: "Sample learner" });
-      const status = el("p", { class: "lx-small lx-muted", role: "status" });
-      let busy = false;
-      const choose = async (id) => {
-        if (busy) return;
-        busy = true;
-        const preset = SAMPLE_PRESETS.find((one) => one.id === id);
-        status.textContent = preset ? `Making ${preset.name.toLowerCase()}…` : "Going back to your own progress…";
-        try {
-          const { startSample, stopSample } = await import("../study/sample-start.js");
-          if (preset) await startSample(id);
-          else await stopSample();
-        } catch (error) {
-          status.textContent = error.message;
-          busy = false;
-        }
-      };
-      const current = on?.id ?? "";
-      sheet.lxBody.append(
-        el("h2", { class: "lx-sheet-title" }, "Sample learner"),
-        el("p", {}, "The app as a made-up learner sees it, on this device only. Your own progress stays as it is, and nothing is sent anywhere while it's on."),
-        el(
-          "ul",
-          { part: "list" },
-          ui.radioRow({ title: "Off", sub: "Your own progress", name: "sample", value: "", checked: !current, onchange: choose }),
-          ...SAMPLE_PRESETS.map((preset) => ui.radioRow({ title: preset.name, sub: preset.about, name: "sample", value: preset.id, checked: current === preset.id, onchange: choose })),
-        ),
-        status,
-      );
-      sheet.lxOpen();
-    },
-  });
-}
-
 /**
  * Renders a Settings page into `page`. rest = the route after #settings; params.from = "study" when the quick
  * session's gear opened it (its back link then returns to Study). Returns { title, back, dispose }.
  */
 export function renderSettings(page, rest, ctx, params = {}) {
-  const [section, sub, part, deeper] = rest;
+  const [section, sub] = rest;
   page.setAttribute("data-settings", "");
   const toStudy = params.from === "study" ? { href: "#study", label: "Study" } : { href: "#settings/study", label: "Study" };
-  const toGames = params.from === "study" ? toStudy : { href: "#settings/study/games", label: "Games" };
   const toVoice = { href: "#settings/voice", label: "Sound and speech" };
-  // Speaking holds Say it's settings too (the 6 Nov audit): from Games or Study's gear, its back goes there.
-  const toSpeaking = params.from === "games" ? { href: "#settings/study/games", label: "Games" } : params.from === "study" ? toStudy : toVoice;
+  const toSpeaking = params.from === "study" ? toStudy : toVoice;
   let view;
   if (section === "account" && sub === "email") view = emailPage(page);
   else if (section === "account") view = account(page, ctx, params);
@@ -1239,29 +1014,18 @@ export function renderSettings(page, rest, ctx, params = {}) {
     view = appearance(page);
   }
   else if (section === "voice") view = voiceMenu(page);
-  else if (section === "study" && sub === "games") view = gamesMenu(page);
   else if (section === "study" && sub === "size") view = sizeSettings(page, toStudy);
   else if (section === "study" && (sub === "practice" || sub === "day")) view = practiceSettings(page, toStudy);
-  else if (section === "study" && sub === "quick") view = quickSettings(page, toStudy);
   else if (section === "study" && sub === "memory") view = memorySettings(page, toStudy);
-  else if (section === "study" && sub === "cards") view = cardSettings(page, toGames);
   else if (section === "study" && (sub === "voices" || sub === "listening")) {
     // The page's first address (26 Oct) opens it under its new name.
     if (sub === "listening") history.replaceState(history.state, "", "#settings/study/voices");
     view = voicesSettings(page, toVoice);
   } else if (section === "study" && (sub === "speaking" || sub === "say")) {
     // Say it's own page (before 6 Nov) is part of Speaking now.
-    if (sub === "say") history.replaceState(history.state, "", `#settings/study/speaking?from=${params.from === "study" ? "study" : "games"}`);
-    view = speakingSettings(page, sub === "say" && params.from !== "study" ? { href: "#settings/study/games", label: "Games" } : toSpeaking);
+    if (sub === "say") history.replaceState(history.state, "", "#settings/study/speaking");
+    view = speakingSettings(page, toSpeaking);
   }
-  else if (section === "study" && sub === "packs" && part && deeper === "edit") view = packEditSettings(page, decodeURIComponent(part));
-  else if (section === "study" && sub === "packs" && part) view = packSettings(page, decodeURIComponent(part));
-  else if (section === "study" && sub === "packs") {
-    // Your packs live on Study (6 Nov): the old address becomes Study's, in this entry, once this draw is done.
-    view = packsSettings(page, { href: "#study", label: "Study" });
-    queueMicrotask(() => /^#settings\/study\/packs(\?|$)/.test(location.hash) && replaceRoute("#study/packs"));
-  }
-  else if (section === "study" && GAMES[sub]) view = gameSettings(page, sub, toGames);
   else if (section === "study") view = studyMenu(page);
   else if (section === "streak") view = streakSettings(page, params);
   else if (section === "language") view = languageSettings(page);
@@ -1270,7 +1034,6 @@ export function renderSettings(page, rest, ctx, params = {}) {
   else if (section === "install") view = installSettings(page, sub, ctx, params);
   else if (section === "about") view = about(page, ctx);
   else if (section === "report") view = reportPage(page, ctx);
-  else if (section === "admin" && sub === "pictures") view = picturesPage(page);
   else if (section === "admin") view = adminPage(page);
   else if (section === "downloads") view = downloadsPage(page, params.from === "speaking" ? { href: "#settings/study/speaking", label: "Speaking" } : undefined);
   else view = menu(page, ctx);

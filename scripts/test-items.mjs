@@ -2,8 +2,8 @@
 // kept from before version 2 reading as version 2 without being checked again. Pure, so it runs in Node:
 // `node scripts/test-items.mjs` (exit 0 = pass).
 
-import { readFileSync, readdirSync } from "node:fs";
-import { dirname, join } from "node:path";
+import { packNames, readPack } from "./fixtures/courses.mjs";
+import { dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { buildView, checkedProof, checkPack, compareVersions, itemSentence, PACK_VERSION, packVersion, proofHolds, upgradeChange, upgradePack } from "../public/js/study/pack-format.js";
 import { gamesOf, isSentence, itemOthers, orderedItem, plainItems, sentencesOf, upgradeItem } from "../public/js/study/pack-items.js";
@@ -124,9 +124,8 @@ await test("a plain item plays only what it carries", () => {
 });
 
 await test("every pack here is at version 2, says its text, and reads back as itself", () => {
-  const dir = join(HERE, "../packs");
-  for (const name of readdirSync(dir).filter((file) => file.endsWith(".json"))) {
-    const pack = JSON.parse(readFileSync(join(dir, name), "utf8"));
+  for (const name of packNames()) {
+    const pack = readPack(name);
     eq(pack.version, PACK_VERSION, name);
     ok(!("cards" in pack), `${name} has cards`);
     for (const item of pack.items) {

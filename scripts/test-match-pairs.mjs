@@ -4,6 +4,7 @@
 // game instead. On path-nl's lesson 1 and a week of Practice after it, in Node. Usage:
 //   node scripts/test-match-pairs.mjs --list <frequency.nl.json> [<app dir>]   (exit 0 = pass; 2 = no list given)
 // <app dir>: another copy's modules on these packs, to see it fail on one from before.
+import { packFile } from "./fixtures/courses.mjs";
 import { readFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
@@ -34,7 +35,7 @@ const { setStudySetting } = await from("public/js/study/settings.js");
 // both ways and the rest are asked together, as this is about.
 setStudySetting("session.size", "big");
 
-const read = (name) => JSON.parse(readFileSync(join(HERE, "packs", name), "utf8"));
+const read = (name) => JSON.parse(readFileSync(packFile(name), "utf8"));
 for (const name of ["path-nl.json", "words-nl-01.json", "words-nl-02.json"]) {
   const saved = await savePack(read(name));
   if (!saved.ok) throw new Error(`${name}: ${JSON.stringify(saved.errors?.slice(0, 2))}`);

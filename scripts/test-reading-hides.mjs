@@ -10,6 +10,7 @@
 // (after-answer.js ruleText, 9 Nov 2026),
 // each form with the language's text touching it as one quote, so its reading hangs over that kana (new-words.js ruleQuotes, ui.quotedText).
 //   node scripts/test-reading-hides.mjs [<app dir>]   another copy's dir to see it fail on one from before (exit 0 = pass)
+import { packFile } from "./fixtures/courses.mjs";
 import { readFileSync, readdirSync, statSync } from "node:fs";
 import { dirname, join, relative, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
@@ -93,7 +94,7 @@ await test("readingHides: a first right answer, a lesson's answers and level 2 k
 await test("a word named anywhere (content.js shownName) follows the same rule, on starter-ja's and starter-ar's words", async () => {
   const said = [];
   for (const [lang, lemma] of [["ja", "飲む"], ["ar", "شرب"]]) {
-    const pack = JSON.parse(readFileSync(join(APP, `packs/starter-${lang}.json`), "utf8"));
+    const pack = JSON.parse(readFileSync(packFile(`starter-${lang}.json`), "utf8"));
     const saved = await savePack(structuredClone(pack));
     assert(saved.ok, `starter-${lang} not saved: ${JSON.stringify(saved.errors?.slice(0, 2))}`);
     setLearning(lang);
@@ -122,10 +123,10 @@ await test("a stray tile shows its reading as the sentence's words do (new-words
   const judge = (tile, cases) => cases.flatMap(([text, want]) => (JSON.stringify(tile(text)) === JSON.stringify(want) ? [] : [`${text}: ${JSON.stringify(tile(text))}, should be ${JSON.stringify(want)}`]));
   const said = [];
   for (const [lang, file, cases] of [
-    ["ru", "packs/path-ru.json", [["молоко", ["молоко", "молоко", "молоко́"]], ["Мама", ["Мама", "мама", "Ма́ма"]], ["мама", ["мама", "мама", "ма́ма"]], ["воду", ["воду", "вода", "во́ду"]], ["в", ["в"]]]],
-    ["ja", "packs/starter-ja.json", [["お水", ["お水", "水", "おみず"]], ["コーヒー", ["コーヒー"]]]],
+    ["ru", "path-ru.json", [["молоко", ["молоко", "молоко", "молоко́"]], ["Мама", ["Мама", "мама", "Ма́ма"]], ["мама", ["мама", "мама", "ма́ма"]], ["воду", ["воду", "вода", "во́ду"]], ["в", ["в"]]]],
+    ["ja", "starter-ja.json", [["お水", ["お水", "水", "おみず"]], ["コーヒー", ["コーヒー"]]]],
   ]) {
-    const saved = await savePack(structuredClone(JSON.parse(readFileSync(join(APP, file), "utf8"))));
+    const saved = await savePack(structuredClone(JSON.parse(readFileSync(packFile(file), "utf8"))));
     assert(saved.ok, `${file} not saved: ${JSON.stringify(saved.errors?.slice(0, 2))}`);
     setLearning(lang);
     await new Promise((done) => setTimeout(done, 20));
@@ -149,10 +150,10 @@ await test("an idea's card draws its sentence, its examples, a part's chip and i
   const judge = (read, cases) => cases.flatMap(([text, joined, want]) => (read(text, joined) === want ? [] : [`${text}: ${read(text, joined)}, should be ${want}`]));
   const said = [];
   for (const [lang, file, cases] of [
-    ["ru", "packs/path-ru.json", [["Мы готовы.", false, "Мы готовы.(гото́вы)"], ["Он уже готов.", false, "Он уже(уже́) готов.(гото́в)"], ["Мама в машине.", false, "Мама(Ма́ма) в машине.(маши́не)"]]],
-    ["ja", "packs/starter-ja.json", [["お水を飲みます。", true, "お水(おみず)を飲みます(のみます)。"], ["コーヒーを飲みます。", true, "コーヒーを飲みます(のみます)。"]]],
+    ["ru", "path-ru.json", [["Мы готовы.", false, "Мы готовы.(гото́вы)"], ["Он уже готов.", false, "Он уже(уже́) готов.(гото́в)"], ["Мама в машине.", false, "Мама(Ма́ма) в машине.(маши́не)"]]],
+    ["ja", "starter-ja.json", [["お水を飲みます。", true, "お水(おみず)を飲みます(のみます)。"], ["コーヒーを飲みます。", true, "コーヒーを飲みます(のみます)。"]]],
   ]) {
-    const saved = await savePack(structuredClone(JSON.parse(readFileSync(join(APP, file), "utf8"))));
+    const saved = await savePack(structuredClone(JSON.parse(readFileSync(packFile(file), "utf8"))));
     assert(saved.ok, `${file} not saved: ${JSON.stringify(saved.errors?.slice(0, 2))}`);
     setLearning(lang);
     await new Promise((done) => setTimeout(done, 20));
@@ -190,7 +191,7 @@ await test("an idea's card draws its sentence, its examples, a part's chip and i
 await test("a rule's own words (its name, short line, why, explanation, contrasts, a mistake's sentences) draw their forms' readings, never hidden: the grammar's and its longer file's own (lang/grammar.js readings), never a pack's (new-words.js readingsOfRuleText; after-answer.js ruleText; learn-more.js's idea row)", async () => {
   const words = await from("public/js/study/new-words.js");
   assert(typeof words.readingsOfRuleText === "function", "new-words.js has no readingsOfRuleText (rule text drawn as its text alone, the rule from before)");
-  const saved = await savePack(structuredClone(JSON.parse(readFileSync(join(APP, "packs/starter-ja.json"), "utf8"))));
+  const saved = await savePack(structuredClone(JSON.parse(readFileSync(packFile("starter-ja.json"), "utf8"))));
   assert(saved.ok, "starter-ja not saved");
   setLearning("ja");
   await new Promise((done) => setTimeout(done, 20));

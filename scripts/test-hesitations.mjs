@@ -3,7 +3,8 @@
 // (Portuguese's um, a; German's um, at; Dutch's Oh,) right typed exactly (study/typed.js) and said exactly (the matcher); and the controls:
 // a hesitation the sentence hasn't got still dropped, one doubled dropped to the sentence's count, the word itself left out still missing.
 //   node scripts/test-hesitations.mjs [<app dir>]   another copy's dir to see it fail on one from before (exit 0 = pass)
-import { readFileSync, readdirSync } from "node:fs";
+import { packFile, packNames } from "./fixtures/courses.mjs";
+import { readFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
@@ -35,9 +36,9 @@ const assert = (cond, message) => {
 // The words the matcher takes for hesitations (speech/match.js FILLERS), as a sentence's word would be compared.
 const HESITATIONS = new Set(["eh", "ehm", "euh", "uh", "uhm", "um", "hm", "hmm", "mm", "mmm", "ah", "oh"]);
 const plain = (text) => String(text).replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, "").toLocaleLowerCase();
-const packs = readdirSync(join(APP, "packs"))
+const packs = packNames()
   .filter((name) => name.endsWith(".json"))
-  .map((name) => JSON.parse(readFileSync(join(APP, "packs", name), "utf8")))
+  .map((name) => JSON.parse(readFileSync(packFile(name), "utf8")))
   .filter((pack) => (pack.items ?? []).some((item) => (item.words ?? []).some(([text]) => HESITATIONS.has(plain(text)))));
 
 await test("every pack's sentences with a word that's also a hesitation: right typed exactly and said exactly", async () => {

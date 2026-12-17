@@ -1,6 +1,6 @@
 // The literal line's capitals in English order (public/js/lx/literal-case.js): the chunk that leads takes the capital,
 // the old first chunk gives it up unless it's "I" or a name, everything else keeps its case. Exit 0 = pass.
-import { readdirSync, readFileSync } from "node:fs";
+import { packNames, readPack } from "./fixtures/courses.mjs";
 import { englishOrderTexts, flipsOrder, keepsCapital, orderDiffers } from "../public/js/lx/literal-case.js";
 
 let passed = 0;
@@ -42,10 +42,9 @@ same(orderDiffers({ literal: [{ text: "We" }, { text: "go", moved: true }], mean
 same(orderDiffers({}), false, "nothing at all");
 
 // Across every pack: how many have something to show, and nothing with chunks that change places counted as the same.
-const dir = new URL("../packs/", import.meta.url);
 const count = { items: 0, flips: 0, differs: 0, same: 0 };
-for (const file of readdirSync(dir).filter((name) => name.endsWith(".json"))) {
-  const pack = JSON.parse(readFileSync(new URL(file, dir), "utf8"));
+for (const file of packNames()) {
+  const pack = readPack(file);
   for (const item of pack.items ?? []) {
     if (!item.literal?.length) continue;
     count.items++;

@@ -4,6 +4,7 @@
 // Usage: node scripts/test-plain-day.mjs   (exit 0 = pass)
 // Dutch's grammar as the library has it, first: packs/path-nl.json uses its later patterns (scripts/fixtures/library-grammar.mjs).
 import "./fixtures/library-grammar.mjs";
+import { packFile } from "./fixtures/courses.mjs";
 import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -20,7 +21,7 @@ import { setLearning } from "../public/js/study/learning.js";
 
 const APP = join(dirname(fileURLToPath(import.meta.url)), "..");
 for (const name of ["path-nl", "words-nl-01"]) {
-  const saved = await savePack(JSON.parse(readFileSync(join(APP, "packs", `${name}.json`), "utf8")));
+  const saved = await savePack(JSON.parse(readFileSync(packFile(`${name}.json`), "utf8")));
   if (!saved.ok) throw new Error(`${name}: ${JSON.stringify(saved.errors?.slice(0, 2))}`);
 }
 const DAY = 86_400_000;

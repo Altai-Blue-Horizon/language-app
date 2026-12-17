@@ -28,7 +28,7 @@ const allowedPath = resolve(ALLOWED ?? join(APP, "..", "docs", "self-host", "his
 const N = 8;
 const NOT_TEXT = /\.(png|jpe?g|webp|avif|gif|ico|woff2?|ttf|otf|mp3|ogg|wav|m4a|wasm|onnx|bin|pdf|zip|gz|apkg|sqlite)$/i;
 const SKIP_DIRS = new Set(["node_modules", ".wrangler", ".git", ".claude", "models", ".state-local"]);
-const NOT_REMARKS = ["packs/", "public/js/lang/"];
+const NOT_REMARKS = ["packs/", "parked/foreign-courses/", "public/js/lang/"];
 // The marks, built up from pieces so this file's own lines never carry one.
 const HIS = ["h", "is"].join("");
 const HE = ["h", "e"].join("");

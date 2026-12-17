@@ -4,7 +4,8 @@
 // pack here, each lesson word alone in the picker's pool, its strays drawn under many seeds: none is a word of the pack's sentences that
 // isn't also English (English being every path pack's sentences' English); a planted note after a colon caught first.
 //   node scripts/test-stray-english.mjs [<app dir>]   another copy's dir to see it fail on one from before (exit 0 = pass)
-import { readFileSync, readdirSync } from "node:fs";
+import { packFile, packNames } from "./fixtures/courses.mjs";
+import { readFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
@@ -26,7 +27,7 @@ const test = (name, fn) => {
   }
 };
 const bare = (word) => String(word).toLocaleLowerCase().replace(/^[^\p{L}]+|[^\p{L}']+$/gu, "");
-const packs = readdirSync(join(APP, "packs")).filter((name) => /^path-[a-z-]+\.json$/.test(name)).sort().map((name) => JSON.parse(readFileSync(join(APP, "packs", name), "utf8")));
+const packs = packNames().filter((name) => /^path-[a-z-]+\.json$/.test(name)).sort().map((name) => JSON.parse(readFileSync(packFile(name), "utf8")));
 // English: every word of every path pack's sentences' English, and of its lesson words' glosses' English side (after " = ", before any
 // colon, brackets out: "the dollar" makes dollar English, "d'eau = water" only water).
 const glossEnglish = (means) => String(means ?? "").replace(/\s*\([^)]*\)/g, "").split(";").map((sense) => sense.split(" = ").at(-1).split(":")[0]).join(" ");

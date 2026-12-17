@@ -1,0 +1,5 @@
+// The lines of scripts/test-art.mjs that held the games' drawings to its rules (17 Dec 2026):
+import { GAME_ART_NAMES, gameArtFile } from "../public/js/lx/game-art.js";
+// Study's game drawings, in their own module so the first load doesn't carry them: held to the same rules, and each game has its small one-ink one in symbols.js.
+check(`every game drawing passes (${GAME_ART_NAMES.length})`, GAME_ART_NAMES.flatMap((id) => checkArt(gameArtFile(id), { symbol: true }).map((p) => `${id}: ${p}`)));
+check("every game drawing has its small one in symbols.js", GAME_ART_NAMES.filter((id) => !SYMBOL_NAMES.includes(`game-${id}-q`)));

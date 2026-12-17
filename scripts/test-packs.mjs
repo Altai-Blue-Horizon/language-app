@@ -9,8 +9,9 @@
 // Dutch's grammar as the library has it, first: packs/path-nl.json uses its later patterns (scripts/fixtures/library-grammar.mjs).
 import "./fixtures/library-grammar.mjs";
 import { orderedItem } from "../public/js/study/pack-items.js";
+import { packFile, packNames, readPack } from "./fixtures/courses.mjs";
 import { createHash } from "node:crypto";
-import { existsSync, readdirSync, readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { LANGUAGES, directionOf, endMark, englishEnd, isOurLanguage, languageName, ourLanguages, ownLanguageProblem, sentenceEnds, useLanguage, withArticle, withOwnLanguage, withoutInvisible } from "../public/js/lang/index.js";
@@ -217,13 +218,7 @@ test("built-in packs never share an item id within a language (their ids are app
 // come back the same from your AI's form, and give every pattern in its language's catalog at least 3 sentences
 // across that language's packs here. A new language's pack only adds a file; nothing here changes.
 
-const PACKS_DIR = join(HERE, "../packs");
-const DEFAULTS = existsSync(PACKS_DIR)
-  ? readdirSync(PACKS_DIR)
-      .filter((name) => name.endsWith(".json"))
-      .sort()
-      .map((name) => ({ name, pack: JSON.parse(readFileSync(join(PACKS_DIR, name), "utf8")) }))
-  : [];
+const DEFAULTS = packNames().map((name) => ({ name, pack: readPack(name) }));
 const PATTERN_SENTENCES = 3;
 // The packs a device holds beside this one: the ones the app offers with it (library/ours.json), or, for a pack the app doesn't offer
 // (Lexicommons' own Italian since our course replaced it, 10 Dec 2026), the other packs of its language that aren't offered either.
@@ -544,7 +539,7 @@ test("Paiboon+: a Thai word's reading, over the whole word", () => {
   ok(readingOver("th") && needsReading("th", "ครับ") && !needsReading("th", "OK") && !needsReading("th", "2026"), "readingOver and needsReading");
 });
 test("Paiboon+: a Thai word left unread is warned about, saying how to write its reading", () => {
-  const pack = JSON.parse(readFileSync(join(HERE, "..", "packs", "starter-th.json"), "utf8"));
+  const pack = JSON.parse(readFileSync(packFile("starter-th.json"), "utf8"));
   const unread = copy(pack);
   const item = unread.items.find((it) => it.id === "hello-man");
   item.words[0] = [item.words[0][0], item.words[0][1]];
@@ -633,7 +628,7 @@ test("Jyutping: a syllable over each character, its tone number after it", () =>
   ok(readingOver("yue") && needsReading("yue", "學生") && !needsReading("yue", "，"), "readingOver and needsReading");
 });
 test("Jyutping: a Cantonese word left unread is warned about, saying how to write its reading", () => {
-  const pack = JSON.parse(readFileSync(join(HERE, "..", "packs", "starter-yue.json"), "utf8"));
+  const pack = JSON.parse(readFileSync(packFile("starter-yue.json"), "utf8"));
   const unread = copy(pack);
   const item = unread.items.find((it) => it.id === "student");
   item.words[2] = [item.words[2][0], item.words[2][1]];
@@ -1157,7 +1152,7 @@ for (const [name, [language, item]] of Object.entries(PHRASE_BESIDE)) {
 }
 test("the authoring form, its control: a word with the same dictionary form every time it's written keeps one form, there and back (as before)", () => {
   // path-pt's idea-infinitive-links-4 as landed (reworded around the bug): para both times para.
-  const item = JSON.parse(readFileSync(join(HERE, "../packs/path-pt.json"), "utf8")).items.find((one) => one.id === "idea-infinitive-links-4");
+  const item = JSON.parse(readFileSync(packFile("path-pt.json"), "utf8")).items.find((one) => one.id === "idea-infinitive-links-4");
   ok(item?.words.filter(([word]) => word === "para").length === 2, JSON.stringify(item?.words));
   const form = authoringItem(item, "pt");
   eq(form.lemmas.para, "para");
@@ -1193,7 +1188,7 @@ const READ_TWICE = {
   }),
 };
 const starterWith = (language, item) => {
-  const starter = JSON.parse(readFileSync(join(HERE, `../packs/starter-${language}.json`), "utf8"));
+  const starter = JSON.parse(readFileSync(packFile(`starter-${language}.json`), "utf8"));
   return checkPack({ ...starter, items: [...starter.items, item] }, { installed: [] });
 };
 for (const [language, item] of Object.entries(READ_TWICE)) {
@@ -1214,7 +1209,7 @@ for (const [language, item] of Object.entries(READ_TWICE)) {
 test("the authoring form's readings, its control: a word said the same every time it's written keeps one reading, there and back (as before)", () => {
   // path-ru's l035-7 (хочу́ both times) and path-ja's l001-9 (元気, げんき both times), as shipped.
   for (const [file, id, word, reading] of [["path-ru", "l035-7", "хочу", "хочу́"], ["path-ja", "l001-9", "元気", "げんき"]]) {
-    const pack = JSON.parse(readFileSync(join(HERE, `../packs/${file}.json`), "utf8"));
+    const pack = JSON.parse(readFileSync(packFile(`${file}.json`), "utf8"));
     const item = pack.items.find((one) => one.id === id);
     ok(item?.words.filter(([w]) => bareWord(w) === word).length === 2, `${file} ${id}: ${JSON.stringify(item?.words)}`);
     const form = authoringItem(item, pack.language);
@@ -1236,10 +1231,9 @@ test("the authoring form's readings, as an AI writes them: a list keeps each tim
   }
 });
 test("every pack the app ships, each sentence in your AI's form and back, is the same sentence", () => {
-  const dir = join(HERE, "../packs");
   let sentences = 0;
-  for (const file of readdirSync(dir).filter((name) => name.endsWith(".json"))) {
-    const pack = JSON.parse(readFileSync(join(dir, file), "utf8"));
+  for (const file of packNames()) {
+    const pack = readPack(file);
     for (const item of pack.items ?? []) {
       if (!item.words) continue;
       sentences++;

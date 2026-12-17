@@ -59,7 +59,6 @@ import { communityOverlay } from "./pack-corrections.js";
 import { learning, onLearningChange } from "./learning.js";
 import { keepOwnLanguage } from "../lang/own-languages.js";
 import { isOwnLanguage } from "../lang/index.js";
-import { demoPage } from "./sample-mode.js";
 import { canonical, registerBlobs, registerSync, winner } from "../sync.js";
 import { fetchRetrying, onReconnect } from "../lx/retry.js";
 
@@ -1348,8 +1347,7 @@ async function syncNow() {
   // The packs that carry the lessons first, then the rest (every view keeps the catalog's order: keepOrder above, orderLibrary): a newcomer's
   // first lesson is the path's, not the starter's (path-nl came last, 2–4 s after Dutch was picked, and a Start meanwhile opened the
   // starter's lesson, 7 Nov 2026). Once they're checked, studying has them at once, before the word bands come.
-  // The try-out (/try/) fetches the packs that carry the lessons and nothing more: two lessons are what it plays.
-  const queue = demoPage() ? defaults.filter((ref) => lessonIds.has(ref.id)) : [...defaults, ...kept];
+  const queue = [...defaults, ...kept];
   const ordered = [...queue.filter((ref) => lessonIds.has(ref.id)), ...queue.filter((ref) => !lessonIds.has(ref.id))];
   let lessonsLeft = ordered.filter((ref) => lessonIds.has(ref.id)).length;
   for (const ref of ordered) {
@@ -1392,8 +1390,8 @@ async function syncNow() {
     await prepareContent?.().catch(() => {});
     changedEverywhere();
   }
-  // Their recordings kept for offline, a little after (never in a start's way). Not for a try-out: nothing of it is kept.
-  if (!demoPage()) setTimeout(() => {
+  // Their recordings kept for offline, a little after (never in a start's way).
+  setTimeout(() => {
     keepRecordingsForOffline();
     // (Word pictures reach the lessons through this: imported when it's time, so nothing here waits on them.)
     import("./pictures.js").then(({ keepPicturesForOffline }) => keepPicturesForOffline(learning())).catch(() => {});

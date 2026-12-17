@@ -599,7 +599,7 @@ const previewLook = (look) => {
  * build-theme-tiles.mjs; Match device is Graphite and Paper split down the middle). Until the picture is here (offline, a first open, the
  * frame it decodes in) the tile is drawn from the theme's own colors at the same size, a ready-made one's backdrop too, so nothing moves
  * when it comes. A flag theme's tile has its flag as its mark, in the corner where Home has the flag of the language you're learning (the
- * picture leaves that one out: it's the sample learner's, not the theme's).
+ * picture leaves that one out).
  */
 // A ready-made tile's stand-in draws with its canvas, its edge and its backdrop alone (theme-presets.js readyStandIn), not the whole theme: a
 // page of 70 flags worked out 70 themes and styled 70 sets of 52 tokens, 510 ms at 4×.

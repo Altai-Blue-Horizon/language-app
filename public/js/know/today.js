@@ -21,7 +21,7 @@ import { KIND_ORDER, dayOf, growth, knowledge, sourceOf, sources, warmKnowledge,
 import { startedWords } from "./word-index.js";
 import { shownName } from "../study/content.js";
 import { growthChart, heldText, knowLinkCard, nextStep, statTiles, streakSpot, streakSummary, weekStrip } from "./ui.js";
-import { learning, learningName } from "../study/learning.js";
+import { learning } from "../study/learning.js";
 import { installOffer } from "../shell/settings-install.js";
 import { lessonsFinished, onDoneChange, streakNow } from "../study/done.js";
 import { scriptFirst } from "../study/deck.js";
@@ -29,7 +29,6 @@ import { dayKey } from "./streak.js";
 import { todayPose } from "./today-pose.js";
 import { symbol } from "../lx/symbols.js";
 import { formatDate, languageLabel, t } from "../lx/i18n.js";
-import { sampleKey } from "../study/sample-mode.js";
 
 const DAY = 86_400_000;
 const KIND_NAMES = { word: "home.count.word", pattern: "home.count.pattern", phrase: "home.count.phrase" };
@@ -161,14 +160,12 @@ function pickNext({ now, letters = "off" }) {
       variant: "new",
       title: t("home.gettingReady", { language: languageLabel(learning()) }),
       meta: navigator.onLine === false ? t("home.itNeedsAConnectionThe") : t("home.itsFirstLessonsAreOn"),
-      secondary: { text: t("home.findMoreInExplore"), href: "#explore" },
     };
   }
-  // Nothing due and nothing new: said plainly, with where to find more (the reader's "Read something" is parked).
+  // Nothing due and nothing new: said plainly.
   return {
     variant: "new",
     title: t("home.theresNothingNewToStudy"),
-    secondary: { text: t("home.findMoreInExplore"), href: "#explore" },
   };
 }
 
@@ -210,8 +207,7 @@ const plural = (n, one, many = `${one}s`) => `${n.toLocaleString()} ${n === 1 ? 
 // ---------- your progress ----------
 
 // Today's throw (Tinta's drip into today's square) plays once a day, the first time Today shows the day counting.
-// The sample learner's own while it's on (study/sample-mode.js).
-const THROWN = sampleKey("lx.today.thrown");
+const THROWN = "lx.today.thrown";
 const thrownOn = () => {
   try {
     return localStorage.getItem(THROWN);
@@ -226,7 +222,7 @@ const markThrown = (key) => {
 };
 
 // The first day back after days away: Tinta at the streak spot waves, once that day (Home has one Tinta, and the hello is his).
-const WAVED = sampleKey("lx.today.waved");
+const WAVED = "lx.today.waved";
 const wavedOn = () => {
   try {
     return localStorage.getItem(WAVED);

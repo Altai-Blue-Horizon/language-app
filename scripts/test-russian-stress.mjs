@@ -4,6 +4,7 @@
 // pack's check keeps a sentence's word readings and its own { lemma: reading }; the word shows its marks in place, never over it; typing
 // and what's said never need them (ё typed as е is right, forgiving). Latin's and Arabic's readings unchanged, as controls.
 //   node scripts/test-russian-stress.mjs [<app dir>]   another copy's dir to see it fail on one from before (exit 0 = pass)
+import { packFile } from "./fixtures/courses.mjs";
 import { readFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
@@ -129,7 +130,7 @@ await test("the pack's check keeps a Russian word's stress and the pack's own { 
   wrong.items[0].words[2][2] = "мо́локо́";
   const refused = checkPack(wrong, { installed: [] });
   assert(!refused.pack && refused.errors.some((e) => /stress/.test(e.message)), `two marks taken: ${JSON.stringify(refused.errors.slice(0, 1))}`);
-  const plain = checkPack(JSON.parse(readFileSync(join(APP, "packs/starter-ru.json"), "utf8")), { installed: [] });
+  const plain = checkPack(JSON.parse(readFileSync(packFile("starter-ru.json"), "utf8")), { installed: [] });
   assert(plain.pack && !plain.warnings.some((w) => /reading/i.test(w.message)), `the starter, which has no stress marks, warned: ${JSON.stringify(plain.warnings.slice(0, 2))}`);
 });
 

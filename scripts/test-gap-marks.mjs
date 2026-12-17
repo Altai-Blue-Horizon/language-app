@@ -1,7 +1,8 @@
 // A gap's marks (public/js/study/gap-marks.js): a closing mark after the gap and an opening one before it, never part of a choice, on cases
 // and on every gap of every pack in packs/. The rule from before (closing marks only) is the control: it left Spanish's "¿" inside every
 // choice ("¿Tienes", "¿Tenemos", "¿Tengo") and the sentence starting at the blank with no "¿" before it (exit 0 = pass).
-import { readdirSync, readFileSync } from "node:fs";
+import { packFile, packNames } from "./fixtures/courses.mjs";
+import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { bareChoice, gapMarks, GAP_TAIL } from "../public/js/study/gap-marks.js";
@@ -54,7 +55,7 @@ test("the control: the rule from before left the opening mark in every choice", 
 // Every gap of every pack here: the marks put back give the word as written, a choice is never empty, no choice of a gap whose word opens
 // with a mark still opens with it, and the session player's fillChoice is the game's choice. Dutch's gaps have no opening marks, so what
 // Dutch learners see is as before.
-const packs = readdirSync(join(APP, "packs")).filter((n) => n.endsWith(".json")).map((n) => JSON.parse(readFileSync(join(APP, "packs", n), "utf8")));
+const packs = packNames().filter((n) => n.endsWith(".json")).map((n) => JSON.parse(readFileSync(packFile(n), "utf8")));
 test("every gap of every pack: marks round trip, choices never empty, never an opening mark left in a choice, the player's choice the game's; none in Dutch", () => {
   const problems = [];
   const heads = {};

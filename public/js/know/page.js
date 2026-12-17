@@ -121,9 +121,7 @@ function knowledgePage(page, { asTab, focus = null }) {
   const lang = learning();
   const top = el("div", { class: "lx-stack lx-know-top" });
   const body = el("div", { class: "lx-know-board" });
-  // As the Me tab (Rafael, 13 Dec 2026): Explore's page is reached from here until it's a tab of its own again.
-  const explore = asTab ? ui.group(null, [ui.listRow({ icon: "compass", title: t("know.explore"), href: "#explore" })]) : null;
-  fill(page, asTab ? null : ui.pageTitle("What you know"), top, searchBox(lang), body, explore);
+  fill(page, asTab ? null : ui.pageTitle("What you know"), top, searchBox(lang), body);
   // A link to one card opens the page at it, and keeps it there through the draws that come as the page fills in (the word list arriving
   // grows the cards above it), until you touch or scroll the page yourself.
   let held = false;

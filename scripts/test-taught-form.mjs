@@ -4,7 +4,8 @@
 // drink)"), and that once showed "like to (after the verb: trinke gern" as a German tile and "regret (ik heb spijt" in Dutch.
 // Then every path pack here: each lesson word's taught form made of its own forms, never a gloss.
 //   node scripts/test-taught-form.mjs [<app dir>]   another copy's dir to see it fail on one from before (exit 0 = pass)
-import { readFileSync, readdirSync } from "node:fs";
+import { packFile, packNames } from "./fixtures/courses.mjs";
+import { readFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
@@ -45,13 +46,13 @@ test("the line's own x = y is still the form, a note after it or not (the contro
 // Every path pack here: a lesson word's taught form has no note in it (no bracket, no colon: "of: le livre de ma mère" was French's de)
 // and holds the word itself, alone or in its set phrase (tener que, in orde, mooi/mooie, du, de l').
 const bare = (text) => text.normalize("NFC").replace(/^[^\p{L}\p{M}\p{N}']+|[^\p{L}\p{M}\p{N}']+$/gu, "").toLocaleLowerCase();
-const packs = readdirSync(join(APP, "packs")).filter((name) => /^path-[a-z]+\.json$/.test(name));
+const packs = packNames().filter((name) => /^path-[a-z]+\.json$/.test(name));
 test(`every lesson word of ${packs.join(", ")} taught as its own form`, () => {
   if (!packs.length) throw new Error("no path packs");
   const wrong = [];
   let words = 0;
   for (const name of packs) {
-    const pack = JSON.parse(readFileSync(join(APP, "packs", name), "utf8"));
+    const pack = JSON.parse(readFileSync(packFile(name), "utf8"));
     for (const lesson of pack.lessons ?? [])
       for (const word of lesson.words ?? []) {
         words++;

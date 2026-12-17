@@ -101,12 +101,15 @@ try:
         page.reload(wait_until="networkidle")
         page.wait_for_timeout(3000)
         check(page.locator(".lx-learn-path").count() == 1, "the Path view is remembered")
-        page.evaluate("location.hash = '#study/more'")
-        page.wait_for_timeout(1500)
-        check(page.locator(".lx-learn").count() == 0, "More ways to study opens Study's own page")
-        page.evaluate("location.hash = '#know'")
-        page.wait_for_timeout(1500)
-        check(page.locator("a[href='#explore']").count() >= 1, "Me reaches Explore")
+        # The parked pages (Explore, your packs, More ways to study, each game's settings): nothing leads there, and an old address opens its tab.
+        dead = "a[href*='#explore'], a[href*='study/more'], a[href*='study/packs'], a[href*='study/games'], a[href*='study/topics']"
+        for address, wants in {"#study/more": ".lx-learn", "#study/packs": ".lx-learn", "#explore": "[data-part='page']", "#know": "[data-part='page']", "#settings/study/games": "[data-settings]", "#settings/study": "[data-settings]"}.items():
+            page.evaluate(f"location.hash = '{address}'")
+            page.wait_for_timeout(1200)
+            check(page.locator(wants).count() >= 1 and page.locator(dead).count() == 0, f"{address} opens, with no link to a parked page")
+        page.evaluate("location.hash = '#settings/language'")
+        page.wait_for_timeout(1200)
+        check(page.locator("input[name='learning']").count() == 1, "Settings → Language lists only the courses here (Italian), not the starter inside the app")
         check(not errors, f"no errors on the page ({errors})")
         browser.close()
 finally:

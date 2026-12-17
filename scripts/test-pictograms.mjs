@@ -103,8 +103,7 @@ check("a picture that fits only its word may be the question; one that also fits
   !picturesOf("w:casa").picture && "casa has no picture",
   ...[...cards].filter((unit) => picturesOf(unit).picture || !picturesOf(unit).cardPicture),
 ].filter(Boolean));
-check("a word looked at with none that fits has none, even where Lexicommons drew one", Object.keys(picturesOf("w:essere", "coffee")).length ? ["essere has one"] : []);
-check("a word the list doesn't name keeps Lexicommons' drawing", picturesOf("w:parolachenonesiste", "coffee").picture === "coffee" ? [] : [JSON.stringify(picturesOf("w:parolachenonesiste", "coffee"))]);
+check("a word looked at with none that fits has none, and so has one the list doesn't name", ["w:essere", "w:parolachenonesiste"].filter((unit) => Object.keys(picturesOf(unit)).length));
 const askedBy = new Map();
 for (const [unit, entry] of Object.entries(raw.it.units)) if (entry && !entry.card) askedBy.set(entry.id, [...(askedBy.get(entry.id) ?? []), unit]);
 const sharers = Object.entries(raw.it.units).filter(([unit, entry]) => entry && askedBy.has(entry.id) && askedBy.get(entry.id)[0] !== unit);

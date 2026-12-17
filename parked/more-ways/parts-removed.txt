@@ -1,0 +1,2 @@
+  { name: "study-door", group: "Session", about: "A way in on Study: Practice, or a new lesson on a ticket (data-door practice, lesson)" },
+  { name: "path-strip", group: "Session", about: "Where you are on Study: a few stops of the path, in its ink, with Tinta at your place" },

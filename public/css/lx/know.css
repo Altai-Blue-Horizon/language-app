@@ -436,7 +436,7 @@
      theme-presets.js progressInk, 3:1 on the canvas), else its way forward (--go). The step you're on is that ink part way to the page's
      ink, and part way to the canvas on a light theme: about midway in lightness between a step done and one to come. Drawings keep the
      art's palette: a word's tile, Home's book, an icon. */
-  :is([data-part="streak"] > svg, [data-part="week-day"] .lx-week-mark > svg, [data-part="streak-day"], [data-part="path-strip"] svg.lx-strip, .lx-tile-bar, .lx-hundred-bar > i, [data-part="know-link-card"] [data-part="growth-day"], [data-part="progress-step"]) {
+  :is([data-part="streak"] > svg, [data-part="week-day"] .lx-week-mark > svg, [data-part="streak-day"], .lx-tile-bar, .lx-hundred-bar > i, [data-part="know-link-card"] [data-part="growth-day"], [data-part="progress-step"]) {
     --art-violet: var(--progress-ink, var(--go));
     --art-violet-deep: var(--go-deep);
     --art-violet-lit: color-mix(in oklab, var(--progress-ink, var(--go)) 45%, var(--ink-1));
@@ -493,11 +493,8 @@
   /* The install card's drawing: lex-art's phone in its stand (card-install), the app's icon on its screen at the box it leaves for it (x 87.6–123.6,
      y 63–99 of its 200), slanted with the screen; a stand-in phone until the drawing lands. */
   .lx-hc-art { display: grid; place-items: center; width: 72px; height: 72px; }
-  .lx-hc-phone { display: grid; place-items: center; width: 40px; height: 70px; border: 3px solid var(--art-ink); border-radius: 10px; background: var(--art-ink); }
-  .lx-hc-phone-screen { display: grid; place-items: center; width: 100%; height: 100%; border-radius: 7px; background: var(--art-sky-pale); }
-  .lx-hc-phone-screen img { width: 22px; height: 22px; border-radius: 5px; }
   .lx-hc-drawn { position: relative; display: block; width: 100%; height: 100%; overflow: hidden; border-radius: 15px; }
-  .lx-hc-drawn > [data-part="picture"], .lx-hc-drawn > [data-part="picture"] > svg { display: block; width: 100%; height: 100%; }
+  .lx-hc-drawn > .lx-hc-stand { display: block; width: 100%; height: 100%; }
   .lx-hc-drawn > .lx-hc-phone-icon { position: absolute; left: 43.8%; top: 31.5%; width: 18%; height: 18%; border-radius: 22%; transform: skewX(-8.5deg); }
 
   /* ---- The book: Read's symbol drawn big, on Read's teal tile ---- */

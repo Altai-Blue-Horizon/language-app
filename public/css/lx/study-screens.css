@@ -19,61 +19,9 @@
 
   /* ---------- quiet rows, wherever they are ---------- */
   .lx-study-rows [data-part="list-row"] { min-height: 56px; }
-  /* Study a topic's sheet: each topic pack's own drawing in the row's art place, its size held while it comes. */
-  .lx-topic-cover { display: block; width: 34px; height: 34px; border-radius: var(--radius-8); overflow: hidden; }
-  [data-part="page"] > :is(.lx-study-ways, .lx-study-packs) { display: grid; gap: var(--space-3); }
-  .lx-study-ways [data-part="section-head"] { margin-top: var(--space-4); }
-
-  /* The games on Study's page (study/quick-play.js): their buttons are components.css's way-tile; the rows under them, as the rows above. */
-  .lx-quick-play { display: grid; gap: var(--space-3); }
-  /* Its games in sections by how they're answered (Tapping, Typing, Speaking), each a small heading over its own grid. */
-  .lx-game-mode { display: grid; gap: var(--space-2); }
-  /* Their headings hold no button: no room kept for one. */
-  .lx-game-mode > [data-part="section-head"] { min-height: 0; }
   /* What Study keeps to (study/concept-focus.js): a quiet state, not a thing to act on: the page's type, the names in full ink, Clear small. */
   /* One line: the names past what fits end in an ellipsis (the drawer has them in full). */
   .lx-focus-words { min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
-  /* A small phone (320 wide): Study's top goes tighter, so a whole row of games shows above the bar with nothing scrolled.
-     (Each :has() names its element, the page's view, whose child Study's games are (shell/main.js puts each page in a .lx-view): a bare
-     :has() makes the browser test every element on every change, even inside a media query that doesn't apply, and slowed every animation
-     on the page to about a quarter of its frames. Named as the page itself, it matched nothing once pages were put in their views.) */
-  @media (max-width: 359.98px) {
-    [data-part="page"] > .lx-view:has(> .lx-quick-play) { gap: var(--space-3); }
-    [data-part="page"] > .lx-view:has(> .lx-quick-play) .lx-study-doors { gap: var(--space-2); }
-    [data-part="page"] > .lx-view:has(> .lx-quick-play) [data-part="study-door"] { min-height: 60px; padding-block: 6px; }
-    [data-part="page"] > .lx-view:has(> .lx-quick-play) [data-part="study-door"] > svg[data-symbol] { width: 48px; height: 48px; }
-    [data-part="page"] > .lx-view:has(> .lx-quick-play) .lx-door-title { font-size: 18px; }
-    [data-part="page"] > .lx-view:has(> .lx-quick-play) [data-part="path-strip"] { padding-block: 0; }
-    [data-part="page"] > .lx-view:has(> .lx-quick-play) .lx-path-strip-title { font-size: var(--size-18, 18px); }
-    .lx-quick-play { gap: var(--space-2); }
-  }
-
-  /* ---------- Study on a computer ---------- */
-  /* The holder of Study's two foot lists (Study a topic, Your packs: shell/study.js): on a phone it has no box of its own, so each list
-     is a row of the page as before. */
-  .lx-study-foot { display: contents; }
-  /* On a computer Study's settings stand inside the Practice card, beside its arrow, and the card is whole: the bite out of its corner with
-     the gear in it is a phone's, where the gear sits over the card's edge; on a wide card it read as a circle cutting the card's border. The
-     card takes the doors' own border again (redesign.css hides it under the notch's drawing), and its words end clear of the gear. */
-  @media (min-width: 1024px) {
-    [data-part="study-door"][data-door="practice"] { border-color: var(--line-strong); box-shadow: 0 calc(3px * var(--lift, 1)) 0 var(--line-strong); }
-    [data-part="study-door"][data-door="practice"]:active { transform: translateY(calc(2px * var(--lift, 1))); box-shadow: 0 calc(1px * var(--lift, 1)) 0 var(--line-strong); }
-    [data-part="study-door"][data-door="practice"] > svg.lx-edge { display: none; }
-    [data-part="study-door"][data-door="practice"] > .lx-door-words { padding-inline-end: calc(44px - var(--space-2)); }
-    .lx-door-gear { top: calc(50% - 1.5px); inset-inline-end: calc(var(--space-4) + 2px + 20px + var(--space-1)); translate: 0 -50%; }
-  }
-  /* From 1280, in the frame's whole width (shell.css), two a row: the doors (one alone, a newcomer's first lesson, keeps half the frame at
-     its start: its name in a bar 960 px long read as a phone's row stretched), the two rows under the games, and the foot's two, so no
-     row's value sits a window away from its name. */
-  @media (min-width: 1280px) {
-    .lx-study-doors { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-4); }
-    .lx-quick-play > .lx-study-rows { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-4); }
-    .lx-study-foot { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-4); align-items: center; }
-    /* Your packs beside Study a topic takes that row's shape (components.css's row that opens a sheet), so the two are a pair: a bare
-       row beside a boxed one read as two kinds of thing. It keeps its chevron and its count: it still goes to a page. */
-    .lx-study-foot .lx-study-yours a[data-part="list-row"] { width: 100%; margin: var(--space-1) 0 calc(var(--space-1) + 3px); border: 2px solid var(--line-strong); border-radius: var(--radius-16); box-shadow: 0 calc(3px * var(--lift, 1)) 0 var(--line-strong); transition: transform 70ms var(--ease-standard), box-shadow 70ms var(--ease-standard), background-color var(--dur-150) var(--ease-standard); }
-    .lx-study-foot .lx-study-yours a[data-part="list-row"]:active { transform: translateY(calc(2px * var(--lift, 1))); box-shadow: 0 calc(1px * var(--lift, 1)) 0 var(--line-strong); }
-  }
 
   /* ---------- a lesson's page ---------- */
   .lx-lesson-where { margin: 0 0 var(--space-1); color: var(--ink-2); font-size: var(--size-14); }
@@ -82,60 +30,6 @@
 
   /* ---------- More lessons ---------- */
   .lx-more-lessons { display: grid; justify-items: start; gap: var(--space-2); }
-
-  /* ---------- Choose the games ---------- */
-  .lx-games-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-2) var(--space-3); }
-  .lx-games-all { display: flex; gap: var(--space-2); }
-  /* No word left alone on a last line (Study's "Games with whole sentences open after your first words." left "words." at 390). */
-  .lx-games-sub { margin: 0; color: var(--ink-2); font-size: var(--size-14); line-height: 1.35; text-wrap: pretty; }
-  /* Choose your concepts: a plain list, what's chosen bold with a check at its end (All concepts while none is picked). */
-  .lx-concept-choices .lx-choice-check { flex: none; display: grid; place-items: center; width: 28px; height: 28px; color: var(--go); visibility: hidden; }
-  .lx-concept-choices .lx-choice-check > :is(svg, .lx-icon) { width: 24px; height: 24px; stroke-width: 2.6; }
-  .lx-concept-choices [aria-pressed="true"] .lx-choice-check { visibility: visible; }
-  .lx-concept-choices [aria-pressed="true"] .lx-row-title { font-weight: 700; }
-  .lx-concept-choices [data-state="thin"] .lx-row-title { color: var(--ink-3); }
-  /* Choose the games: each game a small copy of its button on Study, and a toggle. On: Study's button (filled, a hard edge, its drawing in
-     color) with a check in its corner, so it never says so by color alone; off: an outline with no fill, its drawing in the page's ink. */
-  [data-part="game-toggles"] { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-2); padding-bottom: 4px; }
-  @media (max-width: 359px) { [data-part="game-toggles"] { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-  [data-part="game-toggle"] {
-    position: relative;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 6px;
-    min-width: 0;
-    min-height: 92px;
-    margin: 0 0 4px;
-    padding: var(--space-2) 4px 6px;
-    border: 2px solid var(--line);
-    border-radius: var(--radius-12, 12px);
-    background: none;
-    box-shadow: 0 calc(4px * var(--lift, 1)) 0 var(--line);
-    color: var(--ink-2);
-    font: 600 var(--size-12, 12px) / 1.2 var(--type-ui);
-    text-align: center;
-    cursor: pointer;
-    -webkit-tap-highlight-color: transparent;
-  }
-  [data-part="game-toggle"][aria-pressed="true"] { border-color: var(--line-strong); background: var(--fill); box-shadow: 0 calc(4px * var(--lift, 1)) 0 var(--line-strong); color: var(--ink-1); }
-  [data-part="game-toggle"]:active { transform: translateY(calc(3px * var(--lift, 1))); box-shadow: 0 calc(1px * var(--lift, 1)) 0 var(--line); }
-  [data-part="game-toggle"][aria-pressed="true"]:active { box-shadow: 0 calc(1px * var(--lift, 1)) 0 var(--line-strong); }
-  [data-part="game-toggle"] .lx-toggle-art { display: grid; place-items: center; width: 40px; height: 40px; }
-  [data-part="game-toggle"] .lx-toggle-art > svg { width: 40px; height: 40px; }
-  [data-part="game-toggle"] .lx-toggle-art[data-art="theme"] { color: var(--ink-3); }
-  /* Long names may break, never short words: WebKit hyphenated "Tap the picture" as "pic-ture" on a 390-wide tile (7 Nov 2026). */
-  [data-part="game-toggle"] .lx-toggle-name { min-width: 0; max-width: 100%; overflow-wrap: anywhere; hyphens: auto; hyphenate-limit-chars: 9 4 4; -webkit-hyphenate-limit-before: 4; -webkit-hyphenate-limit-after: 4; }
-  [data-part="game-toggle"] .lx-toggle-now { color: var(--ink-2); font-weight: 500; }
-  /* One that can't play on this device (game-modes.js blockedBy): quieter, as Study's own button is, its drawing in the page's ink, and why in a word. */
-  [data-part="game-toggle"][data-unavailable] { color: var(--ink-2); }
-  [data-part="game-toggle"][data-unavailable] .lx-toggle-art { color: var(--ink-3); }
-  [data-part="game-toggle"] .lx-toggle-why { color: var(--ink-2); font-size: var(--size-12); line-height: 1.25; }
-  /* The check: on its own small disc in the corner, in the way forward's color, the tile's line around it. Over the tile's top edge and level
-     with its side: hung past the side too, the sheet's own edge cut it off on every tile of the last column. */
-  [data-part="game-toggle"] .lx-toggle-check { position: absolute; top: -7px; right: -2px; display: none; place-items: center; width: 22px; height: 22px; border: 2px solid var(--line-strong); border-radius: 50%; background: var(--go); color: var(--on-go); }
-  [data-part="game-toggle"] .lx-toggle-check .lx-icon, [data-part="game-toggle"] .lx-toggle-check svg { width: 14px; height: 14px; }
-  [data-part="game-toggle"][aria-pressed="true"] .lx-toggle-check { display: grid; }
 
   /* ---------- Streak: the number first ---------- */
   .lx-settings-streak { display: grid; gap: var(--space-4); }

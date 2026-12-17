@@ -77,7 +77,7 @@ for (const f of cssFiles) {
   }
   for (const [m] of css.matchAll(/translateY\([1-6]px\)/g)) raw.push(`${f}: ${m}`);
 }
-check(`every lifted edge and every press down goes through --lift (${lifted} edges)`, !raw.length && lifted > 60, raw.slice(0, 3).join(" · "));
+check(`every lifted edge and every press down goes through --lift (${lifted} edges)`, !raw.length && lifted > 50, raw.slice(0, 3).join(" · "));
 const redesign = plantCss(read("public/css/lx/redesign.css"));
 const faced = ["choice", "picture-choice", "study-card"].filter((part) => new RegExp(`data-part="${part}"[^{]*\\{[^}]*background: var\\(--face, none\\)`).test(redesign));
 check("answers, picture answers and the study card take a theme's --face", faced.length === 3, `only ${faced}`);

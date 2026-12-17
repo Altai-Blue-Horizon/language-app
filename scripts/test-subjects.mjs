@@ -6,6 +6,7 @@
 // person (Él tomo, Lui bevo), a polite form left out (usted, Lei, o senhor), a pronoun dropped in mid-sentence (y yo tomo, e io no),
 // and dictation (what's heard is the very sentence). Said (Say it from its English): the matcher with the same variants.
 //   node scripts/test-subjects.mjs [<app dir>]   another copy's dir to see it fail on one from before (exit 0 = pass)
+import { packFile } from "./fixtures/courses.mjs";
 import { readFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
@@ -35,7 +36,7 @@ async function test(name, fn) {
 const assert = (cond, message) => {
   if (!cond) throw new Error(message);
 };
-const read = (name) => JSON.parse(readFileSync(join(APP, "packs", name), "utf8"));
+const read = (name) => JSON.parse(readFileSync(packFile(name), "utf8"));
 for (const name of ["path-es.json", "starter-it.json", "starter-pt.json", "path-nl.json"]) {
   const saved = await savePack(read(name));
   if (!saved.ok) throw new Error(`${name}: ${JSON.stringify(saved.errors?.slice(0, 2))}`);

@@ -10,8 +10,9 @@
 // In Node, the catalog and its files stood in, and IndexedDB and the workers (fixtures/stand-in-idb.mjs).  node scripts/test-content-slices.mjs (exit 0 = pass)
 import "./fixtures/library-grammar.mjs";
 import { standInIndexedDB } from "./fixtures/stand-in-idb.mjs";
+import { packFile, packNames } from "./fixtures/courses.mjs";
 import { isDeepStrictEqual } from "node:util";
-import { readFileSync, readdirSync } from "node:fs";
+import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -96,8 +97,8 @@ const shapeOf = () => ({
 const whole_ = (shape) => shape.items === shape.byId && shape.packs.length > 0;
 
 // The library: Dutch's word bands and its lessons, each checked as the library keeps it, at its version.
-const read = (name) => JSON.parse(readFileSync(join(HERE, "../packs", name), "utf8"));
-const bandNames = readdirSync(join(HERE, "../packs")).filter((name) => /^words-nl-\d+\.json$/.test(name)).sort();
+const read = (name) => JSON.parse(readFileSync(packFile(name), "utf8"));
+const bandNames = packNames().filter((name) => /^words-nl-\d+\.json$/.test(name)).sort();
 const raws = [...bandNames.map(read), read("path-nl.json")];
 const builtIn = BUILT_IN.map((pack) => ({ ...pack, builtIn: true }));
 const served = new Map();
