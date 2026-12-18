@@ -15,6 +15,7 @@ export const answerRow = (question, fields) => ({
   source: SOURCE,
   ...(question.from ? { from: question.from } : {}),
   ...(Number.isInteger(question.level) ? { level: question.level } : {}),
+  ...(question.filler ? { filler: true } : {}),
   ...fields,
 });
 

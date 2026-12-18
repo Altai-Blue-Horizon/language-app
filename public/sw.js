@@ -1,7 +1,7 @@
 // Service worker: keeps the app shell available offline. Pages that change who you are or what you can reach
 // (sign-in, consent, the gate, every API, MCP, uploads) always go to the network and are never cached.
 
-const VERSION = "shell-762";
+const VERSION = "shell-763";
 // The whole app shell, so it works offline straight after install. Bump VERSION (and the ?v= in app/index.html)
 // whenever these change.
 const SHELL = [
@@ -339,6 +339,19 @@ const SHELL = [
   "/css/lx/study-screens.css?v=755",
   "/css/lx/path-page.css?v=755",
   "/css/lx/learn.css?v=755",
+  "/css/lx/vocab.css?v=755",
+  "/js/vocab/badge.js",
+  "/js/vocab/grade.js",
+  "/js/vocab/hub-data.js",
+  "/js/vocab/hub-page.js",
+  "/js/vocab/judge.js",
+  "/js/vocab/learn.js",
+  "/js/vocab/memory.js",
+  "/js/vocab/questions.js",
+  "/js/vocab/reviews.js",
+  "/js/vocab/session-page.js",
+  "/js/vocab/sets.js",
+  "/js/vocab/turns.js",
   "/js/read/book-format.js",
   "/js/read/bank.js",
   "/audio/starter-word-order/manifest.json",

@@ -1,6 +1,6 @@
 # Status
 
-Updated: 17 Dec 2026
+Updated: 17 Dec 2026, night
 
 ## Where we are
 
@@ -28,7 +28,7 @@ Rafael and Claude redesigned the app (strategy, "The concept" and "The first lau
    - **The older lessons read again** (17 Dec): 91 of 1,572 sentences have better wrong answers (`docs/reviews/it-a1.md`).
 4. **Learning a set** (done 17 Dec, the logic without screens: `public/js/vocab/sets.js`, `questions.js`, `grade.js`, `learn.js`, `scripts/test-vocab-learn.mjs`). Batches, the ladder (recognise → find it → recall), planted words, "I know this". Simulated learners on all 153 sets: about 3.5 questions a word, 91% right. Its screens come with step 6.
 5. **Reviews and Test me** (done 17 Dec, the logic without screens: `public/js/vocab/reviews.js`, `judge.js`, `scripts/test-vocab-reviews.mjs`). Rafael decided the same day: a review asks at the stage of the next tier the word can reach; at most one tier down a day; a word comes back on the tier scale (1, 2, 4 days, a week …), the day after a miss. Simulated learners, 60 days: 74% right in reviews, words at tier 5+ 95% right when due. The 80–90% sweet spot is to be measured on Rafael's real answers once the screens are up. Due words most urgent first, questions at the word's tier, misses repaired in the session.
-6. **The hub's screens.** The hub, a set's page, a word's page, the session and review screens, as in the mockups.
+6. **The hub's screens** (built 17 Dec, night, at Rafael's word: "build it all"; on staging for his test). A fourth tab, Vocabulary, beside the old ones: the hub, a set's page, a word's page, learning a batch, a review, Test me and their ends, from the approved mockups (`public/js/vocab/hub-page.js`, `session-page.js`, `hub-data.js`, `badge.js`; `tests/e2e/vocab.py`). The same night Rafael decided: planting as on Memrise (each word recognised twice, found twice, typed twice, then bronze), every review typed or said (A), a set's tier is its weakest word's (`docs/decisions.md`). Not yet: Settings for batch and review size, and speaking (both stay at the strategy's defaults: 5, 20, speaking off). Measured: the simulated learner types a bronze word right the next day only 41% of the time (reviews 62% overall, the 80–90% sweet spot to be measured on Rafael's real answers).
 7. **The app around it.** Three tabs (Map, Vocabulary, Statistics), the profile with the settings, the map showing word sets; the old tabs and Me removed.
 8. **Rafael's test on his phone (staging),** fixes, then the first live deploy (phase 1 closes), his account starting clean.
 

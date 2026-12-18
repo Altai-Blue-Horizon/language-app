@@ -62,9 +62,11 @@ function tilesOf(thing, pool, seed) {
  *   recognise: pick-picture, pick-means (from the word, or its sound);
  *   find it:   pick-word, build (from its meaning or picture);
  *   recall:    type (from its meaning or picture, or its sound), say (where speaking is on).
- * graded: only questions whose answer counts (a review: no tiles, memory.js gradeOf). n: how often this thing was asked, so the exercise changes each time. sound, speaking: what this phone and the learner's settings allow.
+ * n: how often this thing was asked, so the exercise changes each time. sound, speaking: what this phone and the learner's settings allow.
+ * only: { kinds?, froms? }, the exercises a session wants here (learn.js: recognise once from the word, once from its sound; typed never from
+ * its sound while learning); where none of them can be made, any other of the level.
  */
-export function makeQuestion(thing, level, pool, { n = 0, seed = "", sound = true, speaking = false, graded = false } = {}) {
+export function makeQuestion(thing, level, pool, { n = 0, seed = "", sound = true, speaking = false, only = null } = {}) {
   const key = `${seed}:${thing.unit}:${level}:${n}`;
   const turn = (choices) => choices[(seeded(`${seed}:${thing.unit}:${level}`) + n) % choices.length];
   const choice = (kind, from, others) => ({ kind, unit: thing.unit, level, from, options: mixed([thing, ...others], `${key}:options`, (one) => one.unit).map((one) => one.unit) });
@@ -82,13 +84,25 @@ export function makeQuestion(thing, level, pool, { n = 0, seed = "", sound = tru
     for (const from of asks) {
       if (words) ways.push(() => choice("pick-word", from, words));
       // A word of one or two letters is nothing to build.
-      if (!graded && [...thing.text].length > 2) ways.push(() => ({ kind: "build", unit: thing.unit, level, from, ...tilesOf(thing, pool, key) }));
+      if ([...thing.text].length > 2) ways.push(() => ({ kind: "build", unit: thing.unit, level, from, ...tilesOf(thing, pool, key) }));
+      // Said right can stand in for a find-it answer (strategy, Learning a set), where speaking is on.
+      if (speaking && from === "means") ways.push(() => ({ kind: "say", unit: thing.unit, level, from }));
     }
   }
   if (level === RECALL || !ways.length) {
-    const asks = [...(thing.picture ? ["means", "picture"] : ["means"]), ...(sound ? ["sound"] : [])];
-    for (const from of asks) ways.push(() => ({ kind: "type", unit: thing.unit, level: RECALL, from }));
+    // Where no fair choice can be made at an easier level, the word is typed, at that level still (so it doesn't count as one of the typings
+    // that plant a word: memory.js) and never from its sound.
+    const asks = [...(thing.picture ? ["means", "picture"] : ["means"]), ...(sound && level === RECALL ? ["sound"] : [])];
+    for (const from of asks) ways.push(() => ({ kind: "type", unit: thing.unit, level, from }));
     if (speaking) for (const from of asks.filter((one) => one !== "sound")) ways.push(() => ({ kind: "say", unit: thing.unit, level: RECALL, from }));
+  }
+  if (only) {
+    const fits = (way) => {
+      const q = way();
+      return (!only.kinds || only.kinds.includes(q.kind)) && (!only.froms || only.froms.includes(q.from));
+    };
+    const wanted = ways.filter(fits);
+    if (wanted.length) return turn(wanted)();
   }
   return turn(ways)();
 }

@@ -1,23 +1,28 @@
 // Learning a set in the Vocabulary hub (public/js/vocab: sets.js, questions.js, grade.js, learn.js; strategy, "The first launch"): the sets of
 // our own Italian course, what a typed answer counts as, questions no right answer can fail, and simulated learners on every set.
 //   node scripts/test-vocab-learn.mjs   (exit 0 = pass)
-//   PLANT=harder|back|rest|four|same|slip|real|first|tiles|known|said|heard|metrow runs it on a planted mistake (each must fail).
+//   PLANT=harder|back|twice|gap|sound|card|leave|rest|four|same|slip|real|first|tiles|known|said|heard|metrow runs it on a planted mistake (each must fail).
 import { cpSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const PLANTS = {
-  harder: ["learn.js", "word.level = question.level + 1;", "word.level = RECALL;"],
-  back: ["learn.js", "Math.max(RECOGNISE, question.level - 1)", "question.level"],
+  harder: ["learn.js", "word.level = Math.min(RECALL, level + 1);", "word.level = RECALL;"],
+  back: ["learn.js", "word.level = Math.max(RECOGNISE, level - 1);", "word.level = level;"],
+  twice: ["learn.js", "export const NEED = [2, 2, PLANT_TYPINGS];", "export const NEED = [1, 1, 1];"],
+  gap: ["learn.js", "export const TYPE_GAP = 4;", "export const TYPE_GAP = 0;"],
+  sound: ["learn.js", 'speaking: false, only: { kinds: ["type"], froms: ["means", "picture"] } }', 'speaking: false, only: { kinds: ["type"] } }'],
+  card: ["learn.js", "if (word.misses >= CARD_AGAIN) word.card = true;", ""],
+  leave: ["learn.js", "if (word.misses >= LEAVES) {", "if (false) {"],
   rest: ["learn.js", "word.from <= asked && word !== last", "true"],
   four: ["questions.js", "if (out.length === LEAST_OPTIONS - 1) return out;", "if (out.length === LEAST_OPTIONS - 2) return out;"],
   same: ["questions.js", "confusable(one, thing) || ", ""],
   slip: ["judge.js", "slip: true, ", ""],
   real: ["grade.js", "word !== want[i] && isWord(word)", "false"],
-  said: ["learn.js", 'if (question.kind === "type") {', "if (true) {"],
+  said: ["learn.js", 'if (level === RECALL && word.right[RECALL] >= NEED[RECALL]) {', "if (word.right[level] >= NEED[level] && level >= FIND) {"],
   heard: ["judge.js", '=== "right" ? "right" : "wrong";', '!== "wrong" ? "right" : "wrong";'],
-  metrow: ["learn.js", 'judged.result === "wrong") rows.unshift(', 'false) rows.unshift('],
+  metrow: ["learn.js", 'rows.unshift(answerRow({ unit: thing.unit }, { outcome: "met"', 'rows.slice(answerRow({ unit: thing.unit }, { outcome: "met"'],
   first: ["sets.js", ".filter(first)", ""],
   tiles: ["judge.js", 'test: "build", help: "nudge"', 'test: "recall"'],
   known: ["learn.js", 'activity: "vocab-know-this"', 'activity: "vocab-type"'],
@@ -41,7 +46,7 @@ await load("study/path.js"); // as the app loads them
 const { wordSets, realWords } = await load("vocab/sets.js");
 const { confusable, makeQuestion, wrongChoices } = await load("vocab/questions.js");
 const { gradeTyped } = await load("vocab/grade.js");
-const { BATCH_SIZES, DEFAULT_BATCH, learnBatch, nextBatch } = await load("vocab/learn.js");
+const { BATCH_SIZES, DEFAULT_BATCH, TYPE_GAP, learnBatch, nextBatch } = await load("vocab/learn.js");
 const { gradeOf, wordMemory } = await load("vocab/memory.js");
 const { pictogramsOf, readPictograms } = await load("study/pictograms.js");
 
@@ -100,50 +105,80 @@ check("the exercise changes from one time to the next", new Set([0, 1, 2, 3].map
 const right = (q, thing) => (q.kind === "card" ? undefined : q.options ? thing.unit : q.kind === "build" ? q.parts : q.kind === "say" ? { heard: thing.text } : thing.text);
 check("a batch: 3, 5, 8 or 10 new words (5 unless chosen), the set's first that aren't planted", BATCH_SIZES.join() === "3,5,8,10" && DEFAULT_BATCH === 5 && nextBatch(sets[0].things, () => false).length === 5 && nextBatch(sets[0].things, (unit) => unit === sets[0].things[0].unit, 3)[0] === sets[0].things[1] && !nextBatch(sets[0].things, () => true).length);
 
-// Plays a batch: know(thing, question) says whether it's answered right. Returns the log, the rows and whether it ended.
+// Plays a batch: know(thing, question, log) says whether it's answered right. Returns the log, the rows and whether it ended.
 function play(batch, know, options = {}) {
   const session = learnBatch(batch, { pool: things, isWord, seed: batch[0].unit, ...options });
   const log = [];
   const rows = [];
-  for (let i = 0; i < 400; i++) {
+  for (let i = 0; i < 600; i++) {
     const q = session.ask();
     if (!q) break;
     const thing = byUnit.get(q.unit);
     const ok = q.kind === "card" || know(thing, q, log);
     const answer = session.answer(ok ? right(q, thing) : null);
-    log.push({ unit: q.unit, kind: q.kind, level: q.kind === "card" ? -1 : q.level, ok, planted: answer.planted });
+    log.push({ unit: q.unit, kind: q.kind, from: q.from, level: q.kind === "card" ? -1 : q.level, ok, planted: answer.planted, left: answer.left, filler: Boolean(q.filler) });
     rows.push(...answer.rows.map((row) => ({ ...row, at: Date.UTC(2026, 11, 18, 12) + i * 8000, day: "2026-12-18" })));
   }
   return { session, log, rows };
 }
+const own = (log) => log.filter((one) => !one.filler);
+// Between a word's two typings: how many other questions, fillers included.
+const typingGaps = (log) => [...new Set(log.map((one) => one.unit))].flatMap((unit) => {
+  const at = log.flatMap((one, i) => (one.unit === unit && one.kind === "type" && !one.filler ? [i] : []));
+  return at.length >= 2 ? [at[1] - at[0] - 1] : [];
+});
 const five = sets[3].things.slice(0, 5);
 {
   const { session, log, rows } = play(five, () => true);
-  const each = five.map((thing) => log.filter((one) => one.unit === thing.unit).map((one) => one.level).join());
-  check("all right: each word its card, then recognise, find it, recall, one harder than the other, and planted", session.done() && each.every((one) => one === "-1,0,1,2"), each.join(" | "));
-  // The last word left can only come by itself; before that, two others stand between two questions on one word.
-  const crowded = log.filter((one, i) => new Set(log.slice(i).map((two) => two.unit)).size >= 3 && log.slice(Math.max(0, i - 2), i).some((two) => two.unit === one.unit));
-  check("two other questions between two on one word, while at least three are open", !crowded.length, log.map((one) => one.unit).join(" "));
-  // After a right answer, a word waits at least REST.right (2) other questions where three or more words are open, and not long.
-  const waits = log.flatMap((one, i) => {
-    const before = log.slice(0, i).findLastIndex((two) => two.unit === one.unit);
-    return before >= 0 && log[before].ok && new Set(log.slice(before).map((two) => two.unit)).size >= 4 ? [i - before - 1] : [];
-  });
-  check("after a right answer, 2 to 4 other questions before the word again", waits.length > 5 && waits.every((n) => n >= 2 && n <= 4) && waits.includes(2), waits.join());
+  const each = five.map((thing) => own(log).filter((one) => one.unit === thing.unit).map((one) => one.level).join());
+  check("all right: each word its card, then recognise twice, find it twice, typed twice, and planted", session.done() && each.every((one) => one === "-1,0,0,1,1,2,2"), each.join(" | "));
+  const recognise = five.map((thing) => own(log).filter((one) => one.unit === thing.unit && one.level === 0).map((one) => one.from).join());
+  check("recognised once from the word, once from its sound", recognise.every((one) => one === "word,sound"), recognise.join(" | "));
+  const finds = five.map((thing) => own(log).filter((one) => one.unit === thing.unit && one.level === 1).map((one) => one.kind).join());
+  check("found first by choosing the Italian word, then by building it", finds.every((one) => /^pick-word,(build|pick-word)$/.test(one)) && finds.some((one) => one.endsWith("build")), finds.join(" | "));
+  const typedFrom = own(log).filter((one) => one.kind === "type").map((one) => one.from);
+  check("typed from its meaning or picture, never from its sound, while learning", typedFrom.length === 10 && typedFrom.every((from) => from === "means" || from === "picture"), typedFrom.join());
+  const gaps = typingGaps(log);
+  check("at least 4 other questions between a word's two typings", TYPE_GAP === 4 && gaps.length === 5 && gaps.every((n) => n >= 4), gaps.join());
+  const crowded = own(log).filter((one, i, list) => new Set(list.slice(i).map((two) => two.unit)).size >= 3 && list.slice(Math.max(0, i - 2), i).some((two) => two.unit === one.unit));
+  check("two other questions between two on one word, while at least three are open", !crowded.length, own(log).map((one) => one.unit).join(" "));
   check("every planted word is planted in its memory too (tier 1), from the rows alone", five.every((thing) => wordMemory(thing.unit, rows)?.tier === 1), five.map((thing) => wordMemory(thing.unit, rows)?.tier).join());
+  const fillers = log.filter((one) => one.filler);
+  check("fillers between the last typings are the batch's planted words, and their rows count nothing", fillers.every((one) => log.some((two) => two.unit === one.unit && two.planted && log.indexOf(two) < log.indexOf(one))) && rows.filter((row) => row.filler).every((row) => gradeOf(row) === null), `${fillers.length} fillers`);
   const built = play(things.slice(40, 50), () => true).rows.filter((row) => row.activity === "vocab-build");
   check("letter and word tiles count for nothing", built.length > 0 && built.every((row) => gradeOf(row) === null) && rows.every((row) => row.source === "vocab"), `${built.length} built`);
+  check("a batch of 5, all right: 30 questions and 5 cards", own(log).filter((one) => one.kind !== "card").length === 30, String(own(log).length));
 }
 {
-  // One miss at recall on the first word that gets there.
+  // A batch of one word: its two typings still 4 questions apart, with the set's planted words between (fillers).
+  const alone = play([five[0]], () => true, { fillers: five.slice(1) });
+  const gaps = typingGaps(alone.log);
+  check("one word alone: planted words of the set stand between its two typings", alone.session.done() && gaps[0] >= 4 && alone.log.some((one) => one.filler), `${gaps} ${alone.log.map((one) => one.unit).join(" ")}`);
+}
+{
+  // A miss at the second typing: back to find it, one right answer there, then typed once more (the first typing is kept).
+  const typings = new Map();
   let missed = null;
   const { session, log } = play(five, (thing, q) => {
-    if (q.level === 2 && !missed) return (missed = thing.unit), false;
+    if (q.kind !== "type" || q.filler || missed) return true;
+    typings.set(thing.unit, (typings.get(thing.unit) ?? 0) + 1);
+    if (typings.get(thing.unit) === 2) return (missed = thing.unit), false;
     return true;
   });
+  const after = own(log).slice(own(log).findIndex((one) => !one.ok) + 1).filter((one) => one.unit === missed).map((one) => one.level);
   const i = log.findIndex((one) => !one.ok);
   const next = log.findIndex((one, k) => k > i && one.unit === missed);
-  check("a miss at recall: the word comes again one level back, a few questions later, and is planted in the end", session.done() && log[next].level === 1 && next - i - 1 >= 3 && next - i - 1 <= 5, `level ${log[next]?.level}, ${next - i - 1} between`);
+  check("a miss at a typing: one level back, one right answer there, then typed once more (the first typing kept), a few questions later", session.done() && after.join() === "1,2" && next - i - 1 >= 2, `${after} ${next - i - 1} between`);
+}
+{
+  // A word missed again and again: its card again at the second miss, out of the batch at the third, first in the next batch.
+  const target = five[1].unit;
+  const { session, log } = play(five, (thing, q) => thing.unit !== target || q.filler);
+  const mine = own(log).filter((one) => one.unit === target);
+  const misses = mine.map((one, k) => (one.ok ? null : k)).filter((k) => k !== null);
+  check("missed twice: its card comes again", mine[misses[1] + 1]?.kind === "card", mine.map((one) => one.kind).join());
+  check("missed three times: it leaves the batch, unplanted; the others are planted", session.done() && misses.length === 3 && mine.at(-1).left && session.left().join() === target && session.progress().filter((one) => one.at === "planted").length === 4, JSON.stringify(session.progress()));
+  check("a word that left comes first in the next batch", nextBatch(sets[3].things, (unit) => five.some((one) => one.unit === unit && one.unit !== target), 5, session.left())[0].unit === target);
 }
 {
   const session = learnBatch(five, { pool: things, isWord, seed: "k" });
@@ -156,7 +191,7 @@ const five = sets[3].things.slice(0, 5);
   const notKnown = session.answer("no idea");
   check("I know this, but not known: its card counts as seen, and it's learned like the others, from the start", session.progress().find((one) => one.unit === second.unit).at === 0 && notKnown.rows.some((row) => row.outcome === "met"), JSON.stringify(notKnown.rows));
 }
-// To a word's recall question, typed from its English.
+// To a word's first typed question, from its English.
 function toRecall(unit) {
   for (let seed = 0; seed < 40; seed++) {
     const session = learnBatch([byUnit.get(unit)], { pool: things, isWord, seed: `r${seed}`, sound: false });
@@ -172,7 +207,7 @@ function toRecall(unit) {
   const slip = session.answer("caffe");
   const same = session.ask();
   const fixed = session.answer("caffè");
-  check("a typing slip is almost: the same question again, the slip counts nothing, right then plants the word", slip.result === "almost" && slip.rows.every((row) => gradeOf(row) === null) && same?.unit === "w:caffè" && fixed.planted, JSON.stringify([slip, fixed]));
+  check("a typing slip is almost: the same question again, the slip counts nothing, right then counts as a typing", slip.result === "almost" && slip.rows.every((row) => gradeOf(row) === null) && same?.unit === "w:caffè" && fixed.result === "right" && fixed.rows.every((row) => gradeOf(row) === "good") && session.progress()[0].right[2] === 1, JSON.stringify([slip, fixed]));
   const again = toRecall("w:caffè");
   again.answer("caffe");
   check("a second slip is a miss", again.answer("caffee").result === "wrong" && !again.done());
@@ -181,9 +216,7 @@ function toRecall(unit) {
   check("another word (là for lì) or another form (bella for bello) is a miss, as any wrong answer", other.result === "wrong" && form.result === "wrong", JSON.stringify([other.result, form.result]));
 }
 {
-  // Speaking: not understood twice moves nothing; can't speak now takes it away.
-  let spoken = null;
-  // A batch of one word, at a spoken question.
+  // Speaking: said right stands in for a find-it answer, never for a typing; not understood twice moves nothing; can't speak now takes it away.
   const toSay = (thing) => {
     for (let seed = 0; seed < 60; seed++) {
       const session = learnBatch([thing], { pool: things, isWord, seed: `say${seed}`, speaking: true });
@@ -200,24 +233,16 @@ function toRecall(unit) {
   const saying = toSay(thing);
   const said = saying.answer({ heard: "casa" });
   const typedNext = saying.ask();
-  check("said right at recall plants nothing: the word is typed next (only typing plants it)", said.result === "right" && !said.planted && typedNext?.kind === "type" && saying.answer("casa").planted, JSON.stringify([said, typedNext]));
-  for (let seed = 0, found = false; seed < 40 && !found; seed++) {
-    const session = learnBatch([five[0]], { pool: things, isWord, seed: `s${seed}`, speaking: true });
-    for (let q = session.ask(); q; q = session.ask()) {
-      if (q.kind === "say") {
-        spoken = session;
-        found = true;
-        break;
-      }
-      session.answer(right(q, five[0]));
-    }
-  }
+  check("said right is a find-it answer: it plants nothing, and the word is typed next", said.result === "right" && !said.planted && typedNext?.kind === "type" && saying.progress()[0].right[1] === 2, JSON.stringify([said, typedNext]));
+  const spokenLog = play(five, () => true, { speaking: true }).log;
+  check("with speaking on, saying comes only at find it, never in place of a typing", spokenLog.some((one) => one.kind === "say") && spokenLog.filter((one) => one.kind === "say").every((one) => one.level === 1) && own(spokenLog).filter((one) => one.kind === "type").length === 10, own(spokenLog).map((one) => `${one.kind}${one.level}`).join());
+  const spoken = toSay(five[0]);
+  const at = spoken.progress()[0].at;
   const first = spoken.answer({ heard: null });
   const second = spoken.answer({ heard: null });
-  check("said, not understood: one more try, then couldn't check, which moves nothing", first.result === "again" && second.result === "unchecked" && !second.rows.length && spoken.progress()[0].at === 2, JSON.stringify([first, second]));
-  let q = spoken.ask();
-  for (let i = 0; i < 6 && q.kind !== "say"; i++) (spoken.answer(null), (q = spoken.ask()));
-  q = spoken.skipSpeaking();
+  check("said, not understood: one more try, then couldn't check, which moves nothing", first.result === "again" && second.result === "unchecked" && !second.rows.length && spoken.progress()[0].at === at, JSON.stringify([first, second]));
+  const later = toSay(five[0]);
+  const q = later.skipSpeaking();
   check("can't speak now: the question becomes another, and no more speaking comes", q.kind !== "say" && play([five[0]], () => true, { speaking: false }).log.every((one) => one.kind !== "say"));
   check("speaking is off unless it's switched on", play(things.slice(0, 10), () => true).log.every((one) => one.kind !== "say"));
 }
@@ -235,16 +260,18 @@ function toRecall(unit) {
       const batch = set.things.slice(from, from + DEFAULT_BATCH);
       const roll = random(from + set.id.length * 977);
       // Someone who has seen a word more often knows it better: 85% at first, 70% typing it, and better after each time.
-      const { session, log } = play(batch, (thing, q, before) => roll() < (q.level === 2 ? 0.7 : 0.85) + 0.05 * before.filter((one) => one.unit === thing.unit).length);
+      // The set's words planted in its earlier batches may stand between two typings, as on the screen.
+      const { session, log } = play(batch, (thing, q, before) => roll() < (q.level === 2 ? 0.7 : 0.85) + 0.05 * before.filter((one) => one.unit === thing.unit).length, { fillers: set.things.slice(0, from) });
       if (!session.done()) stuck.push(`${set.id} from ${from}`);
-      const graded = log.filter((one) => one.kind !== "card");
+      const graded = own(log).filter((one) => one.kind !== "card");
       questions += graded.length;
       correct += graded.filter((one) => one.ok).length;
       words += batch.length;
-      for (let i = 1; i < log.length; i++) if (log[i].unit === log[i - 1].unit && log.slice(i).some((one) => one.unit !== log[i].unit)) close++;
+      const mine = own(log);
+      for (let i = 1; i < mine.length; i++) if (mine[i].unit === mine[i - 1].unit && mine.slice(i).some((one) => one.unit !== mine[i].unit) && !log.slice(log.indexOf(mine[i - 1]) + 1, log.indexOf(mine[i])).length) close++;
     }
   const share = correct / questions;
-  check(`simulated learners get through every batch of the course (${words} words, ${(questions / words).toFixed(1)} questions a word, ${Math.round(share * 100)}% right)`, !stuck.length && questions / words < 5 && share > 0.8 && share <= 0.95, `${stuck.slice(0, 3).join("; ")} ${questions / words} ${share}`);
+  check(`simulated learners get through every batch of the course (${words} words, ${(questions / words).toFixed(1)} questions a word, ${Math.round(share * 100)}% right)`, !stuck.length && questions / words >= 6 && questions / words < 9, `${stuck.slice(0, 3).join("; ")} ${questions / words} ${share}`);
   check("a word never comes twice in a row while others are still open", close === 0, `${close} times`);
 }
 

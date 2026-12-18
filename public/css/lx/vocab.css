@@ -1,0 +1,85 @@
+/* The Vocabulary hub (vocab/hub-page.js, vocab/session-page.js), as the approved mockups (canvas "Blue Horizon app – Vocabulary hub and map",
+   15 Dec 2026) draw it: white cards with thin lines on the theme's ground, one blue way forward, numbered tier badges. Everything from the
+   theme's tokens (tokens.css; Blue Horizon: ger white, white cards, glacier lines, altai sky), so every theme keeps working. */
+
+.lx-hub { display: flex; flex-direction: column; gap: var(--space-3); padding-bottom: var(--space-5); }
+.lx-hub-small { font-size: 13px; color: var(--ink-2); }
+.lx-hub-label { margin: var(--space-2) 0 0; font-size: 12px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--ink-2); font-family: var(--type-ui); }
+.lx-hub-h1 { margin: 0; font-family: var(--type-head); font-size: 26px; line-height: 1.25; font-weight: 600; color: var(--title-ink, var(--ink-1)); }
+.lx-hub-badge { flex-shrink: 0; display: inline-block; vertical-align: middle; }
+
+.lx-hub-numbers { display: flex; gap: var(--space-2); }
+.lx-hub-number { flex: 1; display: flex; flex-direction: column; padding: 8px 10px; background: var(--face, var(--chrome)); border: 1px solid var(--line, var(--edge)); border-radius: var(--radius-8, 8px); }
+.lx-hub-number strong { font-size: 20px; font-weight: 700; }
+.lx-hub-number[data-strong] strong { color: var(--title-ink, var(--go)); }
+.lx-hub-number span { font-size: 12px; color: var(--ink-2); }
+
+.lx-hub-actions { display: flex; flex-direction: column; gap: var(--space-2); }
+.lx-hub-go, .lx-hub-second, .lx-hub-quiet {
+  min-height: 48px; border-radius: var(--radius-8, 8px); font: inherit; font-family: var(--type-ui); font-weight: 700; font-size: 16px;
+  display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; box-sizing: border-box; cursor: pointer; padding: 0 var(--space-3);
+}
+.lx-hub-go { background: var(--go); color: var(--on-go); border: 0; min-height: 52px; }
+.lx-hub-go:disabled { opacity: .55; cursor: default; }
+.lx-hub-second { background: var(--face, var(--chrome)); color: var(--title-ink, var(--ink-1)); border: 1px solid var(--line, var(--edge)); }
+.lx-hub-quiet { background: transparent; color: var(--ink-2); border: 0; font-weight: 600; }
+.lx-hub-go .lx-icon, .lx-hub-second .lx-icon { width: 18px; height: 18px; }
+
+.lx-hub-sets { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+.lx-hub-set { position: relative; display: flex; flex-direction: column; gap: 6px; padding: 12px; background: var(--face, var(--chrome)); border: 1px solid var(--line, var(--edge)); border-radius: var(--radius-16, 16px); text-decoration: none; color: var(--ink-1); }
+.lx-hub-set-badge { position: absolute; top: 10px; right: 10px; }
+.lx-hub-set-title { font-weight: 700; font-size: 15px; padding-right: 28px; }
+.lx-hub-meter { display: block; height: 6px; border-radius: 3px; background: var(--well); overflow: hidden; }
+.lx-hub-meter > span { display: block; height: 6px; background: var(--go); }
+
+.lx-hub-pic { width: var(--pic); height: var(--pic); flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; border-radius: var(--radius-8, 8px); overflow: hidden; background: #fff; }
+.lx-hub-pic img { width: 100%; height: 100%; object-fit: contain; }
+.lx-hub-pic [data-part="picture"] { width: 100%; height: 100%; display: flex; }
+.lx-hub-aa { font-weight: 700; color: var(--ink-2); font-size: calc(var(--pic) * .38); }
+
+.lx-hub-sethead { display: flex; gap: var(--space-3); align-items: center; }
+.lx-hub-words { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.lx-hub-words li, .lx-hub-words a { display: flex; align-items: center; gap: var(--space-2); }
+.lx-hub-words li { background: var(--face, var(--chrome)); border: 1px solid var(--line, var(--edge)); border-radius: var(--radius-8, 8px); padding: 6px 10px; }
+.lx-hub-words a { flex: 1; text-decoration: none; color: inherit; min-height: 44px; }
+.lx-hub-word { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+
+.lx-hub-wordpage { align-items: center; text-align: center; }
+.lx-hub-wordline { display: flex; align-items: center; gap: var(--space-2); justify-content: center; }
+.lx-hub-means { margin: 0; font-size: 18px; color: var(--ink-1); }
+.lx-hub-tierbox { align-self: stretch; text-align: left; background: var(--face, var(--chrome)); border: 1px solid var(--line, var(--edge)); border-radius: var(--radius-8, 8px); padding: var(--space-3); }
+.lx-hub-tierbox p { margin: 6px 0 0; }
+.lx-hub-tierline { display: flex; align-items: center; gap: var(--space-2); font-size: 18px; }
+
+/* A session: a cover of its own over the app. */
+.lx-hub-session { position: fixed; inset: 0; z-index: 60; display: flex; flex-direction: column; background: var(--canvas); color: var(--ink-1); font-family: var(--type-ui); }
+.lx-hub-session-head { display: flex; align-items: center; gap: var(--space-2); padding: max(var(--space-2), env(safe-area-inset-top)) var(--space-3) var(--space-2); }
+.lx-hub-session-title { font-weight: 600; color: var(--ink-2); font-size: 14px; }
+.lx-hub-session-body { flex: 1; overflow-y: auto; padding: var(--space-3) var(--space-4); display: flex; flex-direction: column; gap: var(--space-3); align-items: stretch; max-width: 560px; width: 100%; margin: 0 auto; box-sizing: border-box; }
+.lx-hub-session-body > .lx-hub-pic { align-self: center; }
+.lx-hub-session-foot { padding: var(--space-3) var(--space-4) max(var(--space-4), env(safe-area-inset-bottom)); display: flex; flex-direction: column; gap: var(--space-2); max-width: 560px; width: 100%; margin: 0 auto; box-sizing: border-box; }
+.lx-hub-tag { align-self: flex-start; font-size: 12px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--ink-2); }
+.lx-hub-prompt { margin: 0; font-family: var(--type-head); font-size: 22px; font-weight: 600; color: var(--title-ink, var(--ink-1)); }
+.lx-hub-promptline { display: flex; align-items: center; justify-content: space-between; gap: var(--space-2); }
+.lx-hub-cue { margin: 0; font-size: 24px; font-weight: 700; text-align: center; }
+.lx-hub-cuepic { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.lx-hub-hear { align-self: center; width: 72px; height: 72px; border-radius: 36px; border: 1px solid var(--line, var(--edge)); background: var(--face, var(--chrome)); color: var(--go); display: flex; align-items: center; justify-content: center; cursor: pointer; }
+.lx-hub-hear .lx-icon { width: 32px; height: 32px; }
+.lx-hub-input { font: inherit; font-size: 20px; padding: 12px 14px; border-radius: var(--radius-8, 8px); border: 1px solid var(--line-strong, var(--edge-strong)); background: var(--face, var(--chrome)); color: var(--ink-1); width: 100%; box-sizing: border-box; }
+.lx-hub-letters { display: flex; gap: 6px; flex-wrap: wrap; }
+.lx-hub-letters button { min-width: 44px; min-height: 44px; font: inherit; font-size: 18px; border-radius: var(--radius-8, 8px); border: 1px solid var(--line, var(--edge)); background: var(--face, var(--chrome)); color: var(--ink-1); cursor: pointer; }
+.lx-hub-note { display: flex; gap: 6px; align-items: center; margin: 0; color: var(--m-slipping); }
+.lx-hub-note .lx-icon { width: 18px; height: 18px; }
+.lx-hub-result { display: flex; gap: var(--space-2); align-items: flex-start; padding: var(--space-3); border-radius: var(--radius-8, 8px); }
+.lx-hub-result > div { display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; }
+.lx-hub-result > div > .lx-hub-small, .lx-hub-result > div > .lx-hub-drop { flex-basis: 100%; }
+.lx-hub-result .lx-icon { width: 22px; height: 22px; flex-shrink: 0; }
+.lx-hub-result[data-meaning="right"] { background: var(--m-right-bg); border: 1px solid var(--m-right-edge); color: var(--m-right); }
+.lx-hub-result[data-meaning="wrong"] { background: var(--m-wrong-bg); border: 1px solid var(--m-wrong-edge); color: var(--m-wrong); }
+.lx-hub-result[data-meaning] strong, .lx-hub-result[data-meaning] span { color: var(--ink-1); }
+.lx-hub-drop { display: inline-flex; align-items: center; gap: 4px; }
+.lx-hub-drop .lx-icon { width: 14px; height: 14px; }
+.lx-hub-end { display: flex; flex-direction: column; gap: var(--space-2); }
+.lx-hub-end p { margin: 0; }
+.lx-hub-session-body[data-view="card"] { align-items: center; text-align: center; }
+.lx-hub-session-body[data-view="card"] > .lx-hub-tag { align-self: center; }

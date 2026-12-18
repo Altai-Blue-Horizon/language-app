@@ -2,6 +2,20 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 17 Dec 2026, night – Planting as on Memrise, reviews only from memory, a set's tier, the hub's screens (Rafael)
+
+Rafael asked for planting "a bit more like Memrise": several exercises per word in the session, typed twice, then bronze, silver a day
+later. An audit (Memrise's help: 6 tests for an item, 3–4 for easy ones; Pyc & Rawson 2009, Vaughn & Rawson: more right recalls in the
+first session help, with diminishing returns past about 3–5) gave the rule now in the strategy: card, recognise ×2, find it ×2, typed ×2
+at least 4 questions apart, a miss one level back keeping its right answers, the card again at a second miss, out of the batch at the
+third. memory.js plants a word at its second right typed answer on one day (PLANT_TYPINGS), so a session left halfway plants nothing it
+shouldn't. Rafael chose A: every review is typed or said; choices and tiles only teach (memory.js gradeOf counts recall only, so the
+stages by tier and `goingFor`/`stageOf` are gone). A set's tier is its weakest word's (memory.js setTier).
+
+The screens follow the approved mockups as a fourth tab, Vocabulary (vocab/hub-page.js, session-page.js, hub-data.js, badge.js;
+css/lx/vocab.css), beside the old tabs until launch step 7. A session is a cover of its own (not a route): a back closes it, and its
+answers are already recorded. Batch and review sizes are the strategy's defaults (5 and 20) until Settings has them.
+
 ## 17 Dec 2026 – A word comes back on the tier scale (Rafael)
 
 Until now FSRS decided when a word came back, and the tiers only recorded the gaps. The two disagreed: a word's first review came after

@@ -37,6 +37,7 @@ import { htmlDir, htmlLang, languageLabel, t } from "../lx/i18n.js";
 import { watchLook } from "./look-watch.js";
 import { renderToday } from "../know/today.js";
 import { renderKnow } from "../know/page.js";
+import { renderVocab } from "../vocab/hub-page.js";
 import { copyOf, followSwipeBack, picture, slide as slidePage } from "./page-slide.js";
 
 // How long a fresh device's start waits for the account's own copy of its progress (sync.js) before asking what to learn.
@@ -77,13 +78,15 @@ async function bringProgress(started) {
   if (!splash) drop();
 }
 
-const PAGES = { today: "Practice", study: "Learn", know: "Me" };
+const PAGES = { today: "Practice", study: "Learn", vocab: "Vocabulary", know: "Me" };
 // Practice, Learn and Me (strategy "The app's tabs"; Rafael, 13 Dec 2026): Practice is Home's page (the app opens on it), Learn is Study's
 // (the map, for a language with a course: study/learn-page.js), Me is Knowledge's (your words, your statistics). Explore is parked
 // (parked/packs-and-explore).
 const tabs = () => [
   ["today", "Practice", "refresh"],
   ["study", "Learn", "compass"],
+  // The Vocabulary hub (strategy, "The first launch"; vocab/hub-page.js), beside the old tabs until the app around it comes (launch step 7).
+  ["vocab", "Vocabulary", "book"],
   ["know", "Me", "user"],
 ];
 // The tab a page lives under: every page has its own now (Read, AI and Practice, which lived under another, are parked).
@@ -527,7 +530,7 @@ function closeSession({ push = false, now = false } = {}) {
 // draw over the page in view.
 const views = new Map();
 // The pages kept: each tab's, and Settings' menu (Practice and the rest are pages under a tab, built when opened).
-const KEPT_TABS = new Set(["today", "study", "know", "settings"]);
+const KEPT_TABS = new Set(["today", "study", "vocab", "know", "settings"]);
 // The pages that take the wider column on a wide screen (data-column="wide" on the app: shell.css, 1280 and up): the grids, Study's and
 // Knowledge's own pages, Your words, the days. Their lists and forms (the path) keep the 720 column: a list's switches sat 900 px from their names at 960 (the director, 9 Nov 2026). The column's move
 // between the two rides the page's push.
@@ -679,6 +682,7 @@ function build(host, tab, rest, params, { inSession }) {
   if (tab === "study") return renderStudy(host, inSession ? (params.from === "path" ? ["path"] : []) : rest, params);
   if (tab === "settings") return renderSettings(host, rest, ctx, params);
   if (tab === "today") return renderToday(host);
+  if (tab === "vocab") return renderVocab(host, rest);
   return renderKnow(host, rest, { asTab: true });
 }
 

@@ -1,0 +1,205 @@
+# The Vocabulary hub in a phone-sized browser (vocab/hub-page.js, vocab/session-page.js; strategy, "The first launch"; mockups approved 15 Dec
+# 2026): the tab; the hub's numbers, Review and Learn, the sets in course order; a whole batch learned (each word its card, recognised twice,
+# found twice, typed twice), planted at tier 1; the next day its review, every word typed, climbing to tier 2; a word's page; a set's page and
+# Test me. Saves screenshots to /tmp/vocab-*.png.
+#   python3 tests/e2e/vocab.py   (serves public/ and a library built for it itself, the account answered by a stand-in; exit 0 = pass)
+# PLANT=1 runs it on a planted mistake (each word typed once only before it's planted): it must fail.
+import json, os, re, shutil, subprocess, sys, tempfile, time
+from playwright.sync_api import sync_playwright
+
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+PORT = 8795
+BASE = f"http://localhost:{PORT}"
+PACK = json.load(open(os.path.join(ROOT, "packs/it-a1.json")))
+TEXT = {f"w:{lemma}": lemma for lemma in PACK["words"]}
+for lesson in PACK["lessons"]:
+    for word in lesson.get("words", []):
+        TEXT[f"w:{word['lemma']}"] = word["lemma"]
+for key, chunk in PACK["chunks"].items():
+    TEXT[f"c:{key}"] = chunk["text"]
+ME = '{"user":{"id":"u-e2e","name":"Aigerim"},"roles":[],"accountSync":false,"features":{},"plan":null,"passkeys":[],"providers":{}}'
+
+failures = []
+def check(ok, what):
+    print(("ok    " if ok else "FAIL  ") + what)
+    if not ok:
+        failures.append(what)
+
+def api(route):
+    if route.request.url.split("?")[0].endswith("/api/me"):
+        route.fulfill(status=200, content_type="application/json", body=ME)
+    else:
+        route.fulfill(status=503, content_type="application/json", body='{"error":"not here"}')
+
+site = tempfile.mkdtemp(prefix="vocab-")
+shutil.copytree(os.path.join(ROOT, "public"), site, dirs_exist_ok=True)
+if os.environ.get("PLANT"):
+    learn = os.path.join(site, "js/vocab/learn.js")
+    text = open(learn).read()
+    assert "export const NEED = [2, 2, PLANT_TYPINGS];" in text
+    open(learn, "w").write(text.replace("export const NEED = [2, 2, PLANT_TYPINGS];", "export const NEED = [2, 2, 1];"))
+subprocess.run(["node", os.path.join(ROOT, "scripts/build-library.mjs"), os.path.join(site, "library")], check=True, stdout=subprocess.DEVNULL)
+server = subprocess.Popen([sys.executable, "-m", "http.server", str(PORT), "-d", site], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+time.sleep(1)
+
+shots = set()  # the kinds of question already pictured (/tmp/vocab-q-<kind>.png), and a miss (/tmp/vocab-miss.png)
+def play(page, wrong=lambda kind, unit, n: False, limit=200):
+    """Answers the session on the screen until its end; wrong(kind, unit, n) says which to miss. Returns the questions [(kind, unit)]."""
+    asked = []
+    for _ in range(limit):
+        page.wait_for_selector(".lx-hub-session[data-kind]")
+        kind = page.get_attribute(".lx-hub-session", "data-kind")
+        unit = page.get_attribute(".lx-hub-session", "data-unit")
+        if kind == "end":
+            return asked
+        asked.append((kind, unit))
+        miss = wrong(kind, unit, len(asked))
+        if kind not in shots:
+            shots.add(kind)
+            page.wait_for_timeout(250)
+            page.screenshot(path=f"/tmp/vocab-q-{kind}.png")
+        if kind == "card":
+            page.click(".lx-hub-session-foot .lx-hub-go")
+            page.wait_for_timeout(60)
+            continue
+        if kind in ("pick-picture", "pick-means", "pick-word"):
+            if miss:
+                page.click(f".lx-hub-session-body [data-unit]:not([data-unit='{unit}']) >> nth=0")
+            else:
+                page.click(f".lx-hub-session-body [data-unit='{unit}']")
+        elif kind == "build":
+            parts = page.evaluate("[...document.querySelectorAll('.lx-hub-session [data-part=arrange-bank] [data-part=tile]')].map((t) => t.dataset.word)")
+            want = TEXT[unit].split(" ") if " " in TEXT[unit] else list(TEXT[unit])
+            if miss:
+                want = list(reversed(want))
+            used = set()
+            for part in want:
+                i = next(i for i, word in enumerate(parts) if word == part and i not in used)
+                used.add(i)
+                page.click(f".lx-hub-session [data-part=arrange-bank] [data-part=tile] >> nth={i}")
+            page.click(".lx-hub-session [data-part=arrange] button:has-text('Check'), .lx-hub-session-body button:has-text('Check')")
+        elif kind == "type":
+            page.fill(".lx-hub-input", "zzz" if miss else TEXT[unit])
+            page.click(".lx-hub-session-foot .lx-hub-go")
+        page.wait_for_selector(".lx-hub-result")
+        if miss and "miss" not in shots:
+            shots.add("miss")
+            page.screenshot(path="/tmp/vocab-miss.png")
+        page.click(".lx-hub-session-foot .lx-hub-go")
+        page.wait_for_timeout(40)
+    return asked
+
+numbers = lambda page: page.eval_on_selector_all(".lx-hub-number strong", "els => els.map((e) => Number(e.textContent))")
+
+try:
+    with sync_playwright() as p:
+        browser = p.chromium.launch(executable_path=os.environ.get("CHROME", "/usr/bin/google-chrome"), args=["--no-sandbox"])
+        context = browser.new_context(viewport={"width": 390, "height": 844}, reduced_motion="reduce", service_workers="block", has_touch=True)
+        page = context.new_page()
+        page.clock.install(time=time.time())
+        errors = []
+        page.on("pageerror", lambda e: errors.append(str(e)))
+        page.route("**/api/**", api)
+        page.add_init_script("localStorage.setItem('lx.welcome.v1', '1'); localStorage.setItem('lx.learning.v1', JSON.stringify({lang:'it',from:'en'}));")
+        page.goto(f"{BASE}/app/#vocab", wait_until="networkidle")
+        page.wait_for_timeout(5000)
+        tabs = page.eval_on_selector_all("[data-part='tab-bar'] > [data-part='tab']", "els => els.map((e) => e.getAttribute('title'))")
+        check("Vocabulary" in tabs, f"a Vocabulary tab ({tabs})")
+        page.wait_for_selector(".lx-hub-set")
+        sets = page.eval_on_selector_all(".lx-hub-set-title", "els => els.map((e) => e.textContent)")
+        check(len(sets) > 140 and sets[0] == "Ciao!", f"the hub: every set of Italian A1 as a card, in the course's order ({len(sets)}, first {sets[:2]})")
+        check(numbers(page) == [0, 0, 0] and page.is_disabled(".lx-hub-actions .lx-hub-go"), f"a clean start: 0 can recall, 0 learned, 0 due, nothing to review ({numbers(page)})")
+        learn = page.inner_text(".lx-hub-actions .lx-hub-second")
+        check("Ciao!" in learn, f"Learn goes on with the first set ({learn!r})")
+        page.screenshot(path="/tmp/vocab-hub.png")
+
+        # A batch, all right.
+        page.click(".lx-hub-actions .lx-hub-second")
+        page.wait_for_selector(".lx-hub-session")
+        page.wait_for_timeout(300)
+        page.screenshot(path="/tmp/vocab-card.png")
+        asked = play(page)
+        words = []
+        for _, unit in asked:
+            if unit not in words:
+                words.append(unit)
+        own = [(kind, unit) for kind, unit in asked]
+        ladder = {unit: [kind for kind, one in own if one == unit] for unit in words[:5]}
+        check(len(words) >= 5 and all(len(kinds) >= 7 and kinds[0] == "card" and kinds.count("type") >= 2 for kinds in ladder.values()), f"each word of the batch: its card, then at least six questions, typed twice ({ {u: k for u, k in list(ladder.items())[:2]} })")
+        end = page.inner_text(".lx-hub-session-body")
+        check("5 words planted" in end, f"the end: 5 words planted ({end[:80]!r})")
+        page.screenshot(path="/tmp/vocab-planted.png")
+        page.click(".lx-hub-session-foot .lx-hub-quiet")
+        page.wait_for_timeout(800)
+        check(numbers(page) == [0, 5, 0], f"the hub: 5 learned, none due today ({numbers(page)})")
+
+        # The next day: the review, every word typed, each climbing to tier 2.
+        page.clock.fast_forward("24:00:00")
+        page.reload(wait_until="networkidle")
+        page.wait_for_timeout(4000)
+        page.wait_for_selector(".lx-hub-set")
+        check(numbers(page)[2] == 5 and not page.is_disabled(".lx-hub-actions .lx-hub-go"), f"a day later the 5 are due ({numbers(page)})")
+        page.click(".lx-hub-actions .lx-hub-go")
+        page.wait_for_selector(".lx-hub-session")
+        page.wait_for_timeout(300)
+        page.screenshot(path="/tmp/vocab-review.png")
+        reviewed = play(page)
+        check(len(reviewed) == 5 and all(kind == "type" for kind, _ in reviewed), f"the review: each word once, typed from memory ({reviewed})")
+        end = page.inner_text(".lx-hub-session-body")
+        check("5 words reviewed" in end and "climbed a tier · 5" in end.lower(), f"the end: 5 reviewed, 5 climbed ({end[:120]!r})")
+        page.screenshot(path="/tmp/vocab-review-end.png")
+        page.click(".lx-hub-session-foot .lx-hub-quiet")
+        page.wait_for_timeout(800)
+        badges = page.eval_on_selector_all(".lx-hub-set >> nth=0 >> .lx-hub-badge", "els => els.map((e) => e.getAttribute('aria-label'))")
+
+        # A set's page and a word's page.
+        page.click(".lx-hub-set >> nth=0")
+        page.wait_for_timeout(1000)
+        tiers = page.eval_on_selector_all(".lx-hub-words .lx-hub-badge", "els => els.map((e) => e.getAttribute('aria-label'))")
+        check(tiers.count("Tier 2") == 5, f"the set's page: the 5 words at tier 2, the rest not started ({tiers})")
+        page.screenshot(path="/tmp/vocab-set.png")
+        page.click(".lx-hub-words a >> nth=0")
+        page.wait_for_timeout(800)
+        word = page.inner_text(".lx-hub-wordpage")
+        check("Tier 2" in word and "Next review" in word and "history" in word.lower(), f"a word's page: its tier, next review and history ({word[:160]!r})")
+        page.screenshot(path="/tmp/vocab-word.png")
+
+        # Test me on the second set: one wrong, the rest right; the right ones at tier 5.
+        page.evaluate("location.hash = '#vocab'")
+        page.wait_for_timeout(800)
+        page.click(".lx-hub-set >> nth=1")
+        page.wait_for_timeout(800)
+        page.click(".lx-hub-actions .lx-hub-second")
+        page.wait_for_selector(".lx-hub-session")
+        tested = play(page, wrong=lambda kind, unit, n: n == 1)
+        end = page.inner_text(".lx-hub-session-body")
+        check(all(kind == "type" for kind, _ in tested) and f"You knew {len(tested) - 1} of {len(tested)}" in end, f"Test me: each word typed once; the end counts the ones known ({len(tested)} asked, {end[:60]!r})")
+        page.screenshot(path="/tmp/vocab-test.png")
+        page.click(".lx-hub-session-foot .lx-hub-quiet")
+        page.wait_for_timeout(800)
+        tiers = page.eval_on_selector_all(".lx-hub-words .lx-hub-badge", "els => els.map((e) => e.getAttribute('aria-label'))")
+        check(tiers.count("Tier 5") == len(tested) - 1, f"…the words known start at tier 5 ({tiers})")
+
+        # A miss while learning: the answer shown, the word back a level later.
+        page.evaluate("location.hash = '#vocab'")
+        page.wait_for_timeout(800)
+        page.click(".lx-hub-actions .lx-hub-second")
+        page.wait_for_selector(".lx-hub-session")
+        missed = {}
+        def miss_first_typing(kind, unit, n):
+            if kind == "type" and not missed:
+                missed[unit] = n
+                return True
+            return False
+        asked = play(page, wrong=miss_first_typing)
+        unit = next(iter(missed))
+        after = [kind for kind, one in asked[missed[unit]:] if one == unit]
+        check(after[:1] in (["pick-word"], ["build"]) and after.count("type") >= 2, f"a miss at a typing: the word comes back a level down, then typed twice ({after})")
+        check(not errors, f"no errors on the page ({errors})")
+        browser.close()
+finally:
+    server.kill()
+    shutil.rmtree(site, ignore_errors=True)
+
+print("all passed" if not failures else f"{len(failures)} failed")
+sys.exit(1 if failures else 0)

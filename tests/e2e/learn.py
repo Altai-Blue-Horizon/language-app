@@ -50,7 +50,7 @@ try:
         page.goto(f"{BASE}/app/#today", wait_until="networkidle")
         page.wait_for_timeout(5000)
         tabs = page.eval_on_selector_all("[data-part='tab-bar'] > [data-part='tab']", "els => els.map((e) => e.getAttribute('title'))")
-        check(tabs[:3] == ["Practice", "Learn", "Me"], f"the tabs are Practice, Learn and Me ({tabs})")
+        check(tabs[:4] == ["Practice", "Learn", "Vocabulary", "Me"], f"the tabs are Practice, Learn, Vocabulary and Me ({tabs})")
         page.evaluate("location.hash = '#study'")
         page.wait_for_timeout(2000)
         check(page.locator(".lx-learn-map").count() == 1, "Learn opens on the map")

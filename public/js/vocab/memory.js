@@ -19,36 +19,40 @@ export const SOURCE = "vocab";
 /** The gaps (the learner's days) a tier is proven by: tier 2 after 1 day, tier 3 after 2 … tier 10 after 8 months. Tier 1: planted. */
 export const TIER_GAPS = [1, 2, 4, 7, 14, 30, 60, 120, 240];
 export const TIERS = 10;
-/** The first tier only recall (typed or said from memory) can prove (strategy: stages 1–2 recognise, 3–4 find it, 5+ recall). */
+/** The words "you can recall" in the hub's numbers: tier 5 (a week) and up. */
 export const RECALL_FROM = 5;
+/** The level of a question that recalls the word (questions.js RECALL), which a row carries as `level`. */
+const RECALL_LEVEL = 2;
+/** A new word is planted by this many right typed answers from memory on one day (strategy, Learning a set: typed twice). */
+export const PLANT_TYPINGS = 2;
 /** A test passed ("I know this", "Test me on this set": a typed recall row with one of these activities) starts the word here. */
 export const PASSED_ACTIVITIES = new Set(["vocab-know-this", "vocab-test-set"]);
 export const PASSED_TIER = 5;
-/** A choice counts only with at least this many options. */
+/** A choice (which only teaches) has at least this many options. */
 export const LEAST_OPTIONS = 4;
 
 /** The tier a remembered gap of `days` proves (1 for none: the same day proves nothing more). */
 export const provenBy = (days) => 1 + TIER_GAPS.filter((gap) => days >= gap).length;
 
 /**
- * What one answer counts as: "good", "again", or null (it counts for nothing). From memory only: a choice of at least 4 (`pick`) or
- * recall (`recall`); a "met" row (a card), help of any kind (tiles: `build`; a hint or the answer shown), a smaller choice and a typing
- * slip's first try count nothing (the slip's second try is its own row).
+ * What one answer counts as: "good", "again", or null (it counts for nothing). Only recall from memory counts (`recall`: typed or said;
+ * strategy, Ten tiers: only recall proves a tier). Choices and tiles teach; a "met" row (a card), help of any kind (the answer shown), a
+ * typing slip's first try and a filler between two typings count nothing (the slip's second try is its own row).
  */
 export function gradeOf(row) {
   if (row.source !== SOURCE) return null;
   if (row.outcome !== "right" && row.outcome !== "wrong") return null;
   if (row.help && row.help !== "none") return null;
-  if (row.slip) return null;
+  if (row.slip || row.filler) return null;
   if (row.test === "recall") return row.outcome === "right" ? "good" : "again";
-  if (row.test === "pick") return (row.options ?? 0) >= LEAST_OPTIONS ? (row.outcome === "right" ? "good" : "again") : null;
   return null;
 }
 
 /**
  * One word's memory from its rows (any order; others' rows are ignored), or null while it isn't planted yet.
  * { unit, tier, card, plantedAt, lastAt, lastDay, reviews, lapses, dueDay, recall(at) }; dueDay: the learner's day (scheduler.js dayNumber) it's due on.
- * Planted: the first right recall (typed or said from memory) or a passed test. Before that, answers teach but nothing is kept.
+ * Planted: by its second right typed answer from memory on one day (PLANT_TYPINGS), or by a passed test (typed once, tier 5). Before
+ * that, answers teach but nothing is kept.
  */
 export function wordMemory(unit, rows) {
   const kind = kindOf(unit);
@@ -62,15 +66,20 @@ export function wordMemory(unit, rows) {
   let lapses = 0;
   let missedDay = null;
   let droppedDay = null; // the day a miss last lowered the tier: at most one step a day
+  const typed = new Map(); // before it's planted: right typed answers from memory, by day
   for (const row of mine) {
     const grade = gradeOf(row);
     if (!grade) continue;
     const day = dayNumber(row.at, row.day);
     if (!memory) {
-      // Not planted yet: only typing it right from memory plants it (a passed test is typed too); anything else waits.
-      if (grade !== "good" || row.test !== "recall" || row.skill !== "write") continue;
+      // Not planted yet: only typing it right from memory plants it, twice on one day (a passed test once); anything else waits.
+      // (A typing asked at an easier level, where no fair choice could be made, isn't one of them: questions.js.)
+      if (grade !== "good" || row.test !== "recall" || row.skill !== "write" || (row.level ?? RECALL_LEVEL) !== RECALL_LEVEL) continue;
+      const passed = PASSED_ACTIVITIES.has(row.activity);
+      typed.set(day, (typed.get(day) ?? 0) + 1);
+      if (!passed && typed.get(day) < PLANT_TYPINGS) continue;
       memory = nextMemory(kind, null, row.at, "good", row.day);
-      tier = PASSED_ACTIVITIES.has(row.activity) ? PASSED_TIER : 1;
+      tier = passed ? PASSED_TIER : 1;
       plantedAt = row.at;
       lastDay = day;
       reviews = 1;
@@ -85,9 +94,9 @@ export function wordMemory(unit, rows) {
       missedDay = day;
       lapses++;
     } else {
-      // Remembered across the next tier's gap: one tier up, never more (tier 5 and up only by recall).
+      // Remembered across the next tier's gap: one tier up, never more.
       const next = tier + 1;
-      if (next <= TIERS && provenBy(gap) >= next && (row.test === "recall" || next < RECALL_FROM)) tier = next;
+      if (next <= TIERS && provenBy(gap) >= next) tier = next;
     }
     lastDay = day;
   }
@@ -130,4 +139,11 @@ export function counts(memories, today) {
     if (memory.dueDay <= today) due++;
   }
   return { recall, learned, due };
+}
+
+/** A set's tier: its weakest word's; 0 (none yet) while a word of it isn't planted (strategy, Progress; Rafael, 17 Dec 2026). */
+export function setTier(units, memories) {
+  let tier = Infinity;
+  for (const unit of units) tier = Math.min(tier, memories.get(unit)?.tier ?? 0);
+  return Number.isFinite(tier) ? tier : 0;
 }

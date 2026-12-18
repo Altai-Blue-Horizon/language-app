@@ -1,8 +1,8 @@
 // The reviews and "Test me on this set" in the Vocabulary hub (public/js/vocab/reviews.js; strategy, "The first launch"): the due words in
-// order, each at its tier's stage, a miss repaired in the session, Test me planting at tier 5; then simulated learners (scripts/sim/learner.mjs)
+// order, each asked from memory (typed or said), a miss repaired in the session (chosen or built, then typed), Test me planting at tier 5; then simulated learners (scripts/sim/learner.mjs)
 // learning and reviewing Italian A1 day after day, checked against the strategy's sweet spot.
 //   node scripts/test-vocab-reviews.mjs   (exit 0 = pass)
-//   PLANT=order|stage|tiles|repair|drop|passed|skip|shown runs it on a planted mistake (each must fail).
+//   PLANT=first|order|recall|repair|choose|drop|passed|skip|shown runs it on a planted mistake (each must fail).
 import { cpSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
@@ -10,12 +10,13 @@ import { makeLearner } from "./sim/learner.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const PLANTS = {
+  first: ["reviews.js", "first: firstTime && (result === \"right\" || result === \"wrong\")", "first: firstTime"],
   order: ["reviews.js", ".sort((a, b) => a[0] - b[0] ||", ".sort((a, b) => b[0] - a[0] ||"],
-  stage: ["reviews.js", "tier >= FIND_FROM ? FIND : RECOGNISE", "RECOGNISE"],
-  tiles: ["questions.js", "if (!graded && [...thing.text]", "if ([...thing.text]"],
-  repair: ["reviews.js", "      word.repair = true;\n      turns.next(word, REST.miss);", "      word.done = true;\n      turns.next(word);"],
+  recall: ["reviews.js", "makeQuestion(word.thing, RECALL, all, { n: (memories", "makeQuestion(word.thing, FIND, all, { n: (memories"],
+  repair: ["reviews.js", "if (activity || (judged.result", "if (true || (judged.result"],
+  choose: ["reviews.js", 'word.repair = judged.result === "right" ? 2 : 1;', "word.repair = 2;"],
   drop: ["memory.js", "tier = Math.max(1, tier - 1);", "tier = Math.max(1, tier);"],
-  passed: ["memory.js", "PASSED_ACTIVITIES.has(row.activity) ? PASSED_TIER : 1", "1"],
+  passed: ["memory.js", "tier = passed ? PASSED_TIER : 1;", "tier = 1;"],
   skip: ["reviews.js", "things.filter((one) => !planted(one.unit))", "things"],
   shown: ["reviews.js", 'from: "means", help: "answer" }', 'from: "means" }'],
 };
@@ -37,7 +38,7 @@ const { wordSets, realWords } = await load("vocab/sets.js");
 const { confusable } = await load("vocab/questions.js");
 const { learnBatch, nextBatch } = await load("vocab/learn.js");
 const { wordMemories, wordMemory } = await load("vocab/memory.js");
-const { DEFAULT_REVIEW, REVIEW_SIZES, dueWords, goingFor, moreDue, reviewSession, stageOf, testSet } = await load("vocab/reviews.js");
+const { DEFAULT_REVIEW, REVIEW_SIZES, dueWords, moreDue, reviewSession, testSet } = await load("vocab/reviews.js");
 const { dayNumber } = await load("study/scheduler.js");
 const { pictogramsOf, readPictograms } = await load("study/pictograms.js");
 
@@ -59,11 +60,11 @@ const dayOf = (time) => new Date(time - 5 * 3600_000).toISOString().slice(0, 10)
 const stamp = (rows, time) => rows.map((row, i) => ({ ...row, at: time + i * 1000, day: dayOf(time + i * 1000) }));
 const right = (q, thing) => (q.kind === "card" ? undefined : q.options ? thing.unit : q.kind === "build" ? q.parts : q.kind === "say" ? { heard: thing.text } : thing.text);
 
-// A word planted on day `day`, then answered right by recall on each of `then` (days after the start): its rows.
-const history = (unit, days) => days.flatMap((day, i) => stamp([{ concept: unit, source: "vocab", outcome: "right", test: "recall", skill: "write", activity: "vocab-type" }], START + day * DAY + i));
+// A word planted on the first of `days` (typed right twice), then typed right on each of the others (days after the start): its rows.
+const typedRow = (unit) => ({ concept: unit, source: "vocab", outcome: "right", test: "recall", skill: "write", activity: "vocab-type" });
+const history = (unit, days) => days.flatMap((day, i) => stamp(i ? [typedRow(unit)] : [typedRow(unit), typedRow(unit)], START + day * DAY + i));
 
 // ---------- stages, sizes ----------
-check("each tier's stage: 1–2 recognise, 3–4 find it, 5 and up recall", [1, 2, 3, 4, 5, 6, 10].map(stageOf).join() === "0,0,1,1,2,2,2", [1, 2, 3, 4, 5, 6, 10].map(stageOf).join());
 check("a review: 10, 20, 50 or all, 20 unless chosen; more due is offered at the end", REVIEW_SIZES.join() === "10,20,50,Infinity" && DEFAULT_REVIEW === 20 && moreDue(Array(27), 20) === 7 && moreDue(Array(5), 20) === 0);
 
 // ---------- what's due, in order ----------
@@ -98,48 +99,43 @@ function play(session, know) {
 {
   const dueThings = due.map((unit) => byUnit.get(unit));
   const { log } = play(reviewSession(dueThings, memories0, { now: today, pool: things, isWord, seed: "r" }), () => true);
-  const wrongStage = log.filter((one) => one.level !== stageOf(goingFor(memories0.get(one.unit), dayNumber(today))));
-  const tier4 = sample.find((thing, i) => tiers[i] === 4);
-  const m4 = memories0.get(tier4.unit);
-  const ask4 = (days) => reviewSession([tier4], memories0, { now: START + (m4.lastDay - dayNumber(START) + days) * DAY, pool: things, isWord, seed: "4" }).ask();
-  check("a tier-4 word a week on is typed (only recall proves tier 5); before that, it's a choice", ask4(7).kind === "type" && ask4(5).kind !== "type" && goingFor(m4, m4.lastDay + 7) === 5 && goingFor(m4, m4.lastDay + 5) === 4, `${ask4(7).kind} ${ask4(5).kind}`);
-  check("all right: each due word asked once, in order, at the stage of the tier it's going for", log.map((one) => one.unit).join() === due.join() && !wrongStage.length, JSON.stringify(wrongStage.slice(0, 3)));
+  check("all right: each due word asked once, in order, from memory (typed)", log.map((one) => one.unit).join() === due.join() && log.every((one) => one.kind === "type"), JSON.stringify(log.slice(0, 3)));
 }
 {
   // Every word of the course at every tier, over several reviews: never tiles, always 4 fair choices.
   const bad = [];
   const kinds = new Set();
-  for (const tier of [1, 3, 5])
+  for (const tier of [1, 2, 3, 5])
     for (let reviews = 0; reviews < 3; reviews++) {
       const memories = new Map(things.map((thing) => [thing.unit, { unit: thing.unit, tier, reviews, lastDay: 0 }]));
       const session = reviewSession(things, memories, { now: 0, pool: things, isWord, seed: "all" });
       for (let q = session.ask(); q; q = session.ask()) {
         const thing = byUnit.get(q.unit);
         kinds.add(`${tier}:${q.kind}`);
-        if (q.kind === "build") bad.push(`${q.unit}: tiles in a review`);
-        if (q.options && (q.options.length !== 4 || q.options.some((unit) => unit !== q.unit && confusable(byUnit.get(unit), thing)))) bad.push(`${q.unit}: options`);
+        if (q.kind !== "type" && q.kind !== "say") bad.push(`${q.unit} at tier ${tier}: ${q.kind} in a review`);
         session.answer(right(q, thing));
       }
     }
-  check(`reviews never use tiles (they prove nothing) and their choices are fair, on every word at every stage (${kinds.size} kinds)`, !bad.length && kinds.size >= 4, `${bad.slice(0, 4).join("; ")} ${[...kinds]}`);
+  check(`a review asks every word at every tier from memory, never a choice or tiles (only recall proves a tier) (${kinds.size} kinds)`, !bad.length && kinds.size >= 4, `${bad.slice(0, 4).join("; ")} ${[...kinds]}`);
+  const fresh = reviewSession([things[30]], new Map([[things[30].unit, { tier: 1, reviews: 1, lastDay: 0 }]]), { now: 0, pool: things, isWord, seed: "b" }).ask();
+  check("a bronze word the day after it was planted is typed: silver only by recall", fresh.kind === "type", fresh.kind);
   const turns = new Set([0, 1, 2, 3].map((reviews) => reviewSession([things[30]], new Map([[things[30].unit, { tier: 1, reviews, lastDay: 0 }]]), { now: 0, pool: things, seed: "t" }).ask().kind + "/" + reviewSession([things[30]], new Map([[things[30].unit, { tier: 1, reviews, lastDay: 0 }]]), { now: 0, pool: things, seed: "t" }).ask().from));
   check("the exercise turns from one review to the next", turns.size > 1, [...turns].join());
 }
 {
-  // A miss on the first due word: typed again later until typed right; its tier drops one step.
+  // A miss on a due word: chosen or built later, then typed until typed right; its tier drops one step.
   const dueThings = due.map((unit) => byUnit.get(unit));
   const missed = [...due].sort((a, b) => memories0.get(b).tier - memories0.get(a).tier)[0];
   let misses = 0;
-  const { log, rows } = play(reviewSession(dueThings, memories0, { now: today, pool: things, isWord, seed: "m" }), (thing) => thing.unit !== missed || misses++ >= 2);
+  const { log, rows } = play(reviewSession(dueThings, memories0, { now: today, pool: things, isWord, seed: "m" }), (thing, q) => thing.unit !== missed || q.kind !== "type" || misses++ >= 2);
   const times = log.filter((one) => one.unit === missed);
-  const gaps = log.flatMap((one, i) => (one.unit === missed && i ? [i - log.slice(0, i).findLastIndex((two) => two.unit === missed)] : [])).slice(1);
-  check("a miss: the word comes back, typed, until it's typed right, with other words between", times.length === 3 && times.slice(1).every((one) => one.kind === "type") && times.at(-1).ok && gaps.every((gap) => gap > 1 || log.length - log.indexOf(times[0]) <= due.length), JSON.stringify(times));
+  check("a miss: the word comes back, first to choose or build, then typed until it's typed right, with other words between", times.map((one) => (one.kind === "type" ? "type" : "find")).join() === "type,find,type,find,type" && times.at(-1).ok && (log.indexOf(times[1]) - log.indexOf(times[0]) > 1 || !log.slice(log.indexOf(times[0])).some((one) => one.unit !== missed)), JSON.stringify(times));
   const before = memories0.get(missed).tier;
   const after = wordMemory(missed, [...rows0, ...stamp(rows, today)]).tier;
   check(`…and its tier drops one step (${before} → ${after}), and only one, for the session's misses`, before > 1 && after === before - 1, `${before} → ${after}`);
   // The repair after a miss had its answer shown: it proves nothing, even on the learner's next day (a miss at 3:59 am, its repair at 4:01).
   const repaired = wordMemory(missed, [...rows0, ...stamp(rows, today)].concat(rows.filter((row) => row.help === "answer").map((row) => ({ ...row, at: today + DAY, day: dayOf(today + DAY) }))));
-  check("…its repairs record the answer shown, so they prove nothing, even the next day", rows.some((row) => row.help === "answer") && repaired.tier === after && repaired.dueDay === repaired.lastDay + 1 && rows.filter((row) => row.help === "answer").length === 2, `tier ${repaired.tier}, due in ${repaired.dueDay - repaired.lastDay}`);
+  check("…its repairs record the answer shown, so they prove nothing, even the next day", rows.some((row) => row.help === "answer") && repaired.tier === after && repaired.dueDay === repaired.lastDay + 1 && rows.filter((row) => row.help === "answer").length === 4, `tier ${repaired.tier}, due in ${repaired.dueDay - repaired.lastDay}`);
 }
 
 {
@@ -179,7 +175,7 @@ function play(session, know) {
   slips.ask();
   const first = slips.answer("caffe");
   const second = slips.answer("caffè");
-  check("…a typing slip gets its second try", first.result === "almost" && second.result === "right" && slips.done());
+  check("…a typing slip gets its second try, and only that answer is the word's first (the counter moves once)", first.result === "almost" && !first.first && second.result === "right" && second.first && slips.done());
 }
 
 // ---------- simulated learners, day after day ----------
@@ -253,8 +249,9 @@ function play(session, know) {
   const safeShare = safeRight / safe;
   console.log(`     ${DAYS} days: ${report.join("; ")}; reviews ${Math.round(share * 100)}% right; tier 5+ when due ${Math.round(safeShare * 100)}% right (${safe})`);
   // The sweet spot (80–90%) is measured on real answers (docs/status.md). The simulated learner is a model of assumptions; on it the design as
-  // decided gives about 74% (17 Dec 2026). This holds that figure, so a change that makes reviews harder or too easy shows.
-  check("simulated learners: reviews at 70–80% right (the model's 74–75%; the sweet spot itself is measured on real answers)", share >= 0.7 && share <= 0.8, share.toFixed(3));
+  // decided gives about 62% since every review is typed (17 Dec 2026, night: the day-after typing of a bronze word at 41%, tier 2 and up
+  // 86–95%; before, with choices at tiers 1–4, 74%). This holds that figure, so a change that makes reviews harder or too easy shows.
+  check("simulated learners: reviews at 55–70% right (the model's 62%; the sweet spot itself is measured on real answers)", share >= 0.55 && share <= 0.7, share.toFixed(3));
   check("…words at tier 5 or up are still right about 90% of the time when they're due", safe > 30 && safeShare >= 0.85, `${safeShare.toFixed(3)} of ${safe}`);
   check("…tiers climb at the learner's pace: after two months, words at tier 5 and up", lastTiers.filter((tier) => tier >= 5).length >= 20, lastTiers.join());
 }
