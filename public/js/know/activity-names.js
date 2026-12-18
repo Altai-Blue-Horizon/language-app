@@ -39,6 +39,7 @@ const OWN = {
   "vocab-type": "Type the word",
   "vocab-say": "Say the word",
   "vocab-know-this": "I know this",
+  "vocab-test-set": "Test me on this set",
 };
 
 /** The activity's name, or null for one nothing here knows (a newer device's, say). */

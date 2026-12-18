@@ -1,7 +1,7 @@
 // Learning a set in the Vocabulary hub (public/js/vocab: sets.js, questions.js, grade.js, learn.js; strategy, "The first launch"): the sets of
 // our own Italian course, what a typed answer counts as, questions no right answer can fail, and simulated learners on every set.
 //   node scripts/test-vocab-learn.mjs   (exit 0 = pass)
-//   PLANT=harder|back|rest|four|same|slip|real|first|tiles|known runs it on a planted mistake (each must fail).
+//   PLANT=harder|back|rest|four|same|slip|real|first|tiles|known|said|heard|metrow runs it on a planted mistake (each must fail).
 import { cpSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
@@ -14,7 +14,10 @@ const PLANTS = {
   four: ["questions.js", "if (out.length === LEAST_OPTIONS - 1) return out;", "if (out.length === LEAST_OPTIONS - 2) return out;"],
   same: ["questions.js", "confusable(one, thing) || ", ""],
   slip: ["judge.js", "slip: true, ", ""],
-  real: ["grade.js", "if (isWord(b)) continue;", ""],
+  real: ["grade.js", "word !== want[i] && isWord(word)", "false"],
+  said: ["learn.js", 'if (question.kind === "type") {', "if (true) {"],
+  heard: ["judge.js", '=== "right" ? "right" : "wrong";', '!== "wrong" ? "right" : "wrong";'],
+  metrow: ["learn.js", 'judged.result === "wrong") rows.unshift(', 'false) rows.unshift('],
   first: ["sets.js", ".filter(first)", ""],
   tiles: ["judge.js", 'test: "build", help: "nudge"', 'test: "recall"'],
   known: ["learn.js", 'activity: "vocab-know-this"', 'activity: "vocab-type"'],
@@ -64,7 +67,7 @@ check("every word has its text and its English", things.every((one) => one.text 
 const G = (typed, ...right) => gradeTyped(typed, right, isWord);
 const typedCases = [
   ["casa", ["casa"], "right"], [" Casa ", ["casa"], "right"], ["la casa", ["casa", "la casa"], "right"], ["l’amico", ["amico", "l'amico"], "right"], ["Buongiorno!", ["buongiorno"], "right"],
-  ["caffe", ["caffè"], "almost"], ["perche", ["perché"], "almost"], ["buon giorno", ["buongiorno"], "almost"], ["buongirono", ["buongiorno"], "almost"], ["grazzie", ["grazie"], "almost"], ["per favre", ["per favore"], "almost"],
+  ["caffe", ["caffè"], "almost"], ["perche", ["perché"], "almost"], ["perche e", ["perché è"], "wrong"], ["buon giorno", ["buongiorno"], "almost"], ["buongirono", ["buongiorno"], "almost"], ["grazzie", ["grazie"], "almost"], ["per favre", ["per favore"], "almost"], ["bku", ["blu"], "almost"],
   ["e", ["è"], "wrong"], ["si", ["sì"], "wrong"], ["cosa", ["casa"], "wrong"], ["ma", ["mi"], "wrong"], ["libro", ["casa"], "wrong"], ["", ["casa"], "wrong"], ["favore", ["per favore"], "wrong"],
 ];
 const typedWrong = typedCases.filter(([typed, right, want]) => G(typed, ...right) !== want);
@@ -121,8 +124,15 @@ const five = sets[3].things.slice(0, 5);
   // The last word left can only come by itself; before that, two others stand between two questions on one word.
   const crowded = log.filter((one, i) => new Set(log.slice(i).map((two) => two.unit)).size >= 3 && log.slice(Math.max(0, i - 2), i).some((two) => two.unit === one.unit));
   check("two other questions between two on one word, while at least three are open", !crowded.length, log.map((one) => one.unit).join(" "));
+  // After a right answer, a word waits at least REST.right (2) other questions where three or more words are open, and not long.
+  const waits = log.flatMap((one, i) => {
+    const before = log.slice(0, i).findLastIndex((two) => two.unit === one.unit);
+    return before >= 0 && log[before].ok && new Set(log.slice(before).map((two) => two.unit)).size >= 4 ? [i - before - 1] : [];
+  });
+  check("after a right answer, 2 to 4 other questions before the word again", waits.length > 5 && waits.every((n) => n >= 2 && n <= 4) && waits.includes(2), waits.join());
   check("every planted word is planted in its memory too (tier 1), from the rows alone", five.every((thing) => wordMemory(thing.unit, rows)?.tier === 1), five.map((thing) => wordMemory(thing.unit, rows)?.tier).join());
-  check("letter and word tiles count for nothing", play(things.slice(40, 50), () => true).rows.filter((row) => row.activity === "vocab-build").every((row) => gradeOf(row) === null) && rows.every((row) => row.source === "vocab"));
+  const built = play(things.slice(40, 50), () => true).rows.filter((row) => row.activity === "vocab-build");
+  check("letter and word tiles count for nothing", built.length > 0 && built.every((row) => gradeOf(row) === null) && rows.every((row) => row.source === "vocab"), `${built.length} built`);
 }
 {
   // One miss at recall on the first word that gets there.
@@ -133,7 +143,7 @@ const five = sets[3].things.slice(0, 5);
   });
   const i = log.findIndex((one) => !one.ok);
   const next = log.findIndex((one, k) => k > i && one.unit === missed);
-  check("a miss at recall: the word comes again one level back, a few questions later, and is planted in the end", session.done() && log[next].level === 1 && next - i >= 3, `level ${log[next]?.level}, ${next - i} later`);
+  check("a miss at recall: the word comes again one level back, a few questions later, and is planted in the end", session.done() && log[next].level === 1 && next - i - 1 >= 3 && next - i - 1 <= 5, `level ${log[next]?.level}, ${next - i - 1} between`);
 }
 {
   const session = learnBatch(five, { pool: things, isWord, seed: "k" });
@@ -143,8 +153,8 @@ const five = sets[3].things.slice(0, 5);
   check("I know this: typed once, planted at tier 5", check1.kind === "type" && planted && wordMemory(first.unit, rows.map((row) => ({ ...row, at: 1.8e12, day: "2026-12-18" })))?.tier === 5, JSON.stringify(rows));
   const second = session.ask();
   session.knowThis();
-  session.answer("no idea");
-  check("I know this, but not known: learned like the others, from the start", session.progress().find((one) => one.unit === second.unit).at === 0);
+  const notKnown = session.answer("no idea");
+  check("I know this, but not known: its card counts as seen, and it's learned like the others, from the start", session.progress().find((one) => one.unit === second.unit).at === 0 && notKnown.rows.some((row) => row.outcome === "met"), JSON.stringify(notKnown.rows));
 }
 // To a word's recall question, typed from its English.
 function toRecall(unit) {
@@ -167,18 +177,36 @@ function toRecall(unit) {
   again.answer("caffe");
   check("a second slip is a miss", again.answer("caffee").result === "wrong" && !again.done());
   const other = toRecall("w:lì").answer("là");
-  check("another word that means the same (là for lì) is no miss: asked again, nothing recorded", other.result === "other" && !other.rows.length, JSON.stringify(other));
   const form = toRecall("w:bello").answer("bella");
-  check("another form of it (bella for bello) is no miss either", form.result === "form" && !form.rows.length, JSON.stringify(form));
+  check("another word (là for lì) or another form (bella for bello) is a miss, as any wrong answer", other.result === "wrong" && form.result === "wrong", JSON.stringify([other.result, form.result]));
 }
 {
   // Speaking: not understood twice moves nothing; can't speak now takes it away.
   let spoken = null;
-  for (let seed = 0; seed < 40 && !spoken; seed++) {
+  // A batch of one word, at a spoken question.
+  const toSay = (thing) => {
+    for (let seed = 0; seed < 60; seed++) {
+      const session = learnBatch([thing], { pool: things, isWord, seed: `say${seed}`, speaking: true });
+      for (let q = session.ask(); q; q = session.ask()) {
+        if (q.kind === "say") return session;
+        session.answer(right(q, thing));
+      }
+    }
+    throw new Error(`no spoken question for ${thing.unit}`);
+  };
+  const thing = byUnit.get("w:casa");
+  const off = toSay(thing).answer({ heard: "caso" });
+  check("said, understood but different (caso for casa) is a miss", off.result === "wrong", JSON.stringify(off));
+  const saying = toSay(thing);
+  const said = saying.answer({ heard: "casa" });
+  const typedNext = saying.ask();
+  check("said right at recall plants nothing: the word is typed next (only typing plants it)", said.result === "right" && !said.planted && typedNext?.kind === "type" && saying.answer("casa").planted, JSON.stringify([said, typedNext]));
+  for (let seed = 0, found = false; seed < 40 && !found; seed++) {
     const session = learnBatch([five[0]], { pool: things, isWord, seed: `s${seed}`, speaking: true });
     for (let q = session.ask(); q; q = session.ask()) {
       if (q.kind === "say") {
         spoken = session;
+        found = true;
         break;
       }
       session.answer(right(q, five[0]));

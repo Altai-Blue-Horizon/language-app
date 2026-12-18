@@ -2,7 +2,7 @@
 // order, each at its tier's stage, a miss repaired in the session, Test me planting at tier 5; then simulated learners (scripts/sim/learner.mjs)
 // learning and reviewing Italian A1 day after day, checked against the strategy's sweet spot.
 //   node scripts/test-vocab-reviews.mjs   (exit 0 = pass)
-//   PLANT=order|stage|tiles|repair|drop|passed|skip runs it on a planted mistake (each must fail).
+//   PLANT=order|stage|tiles|repair|drop|passed|skip|shown runs it on a planted mistake (each must fail).
 import { cpSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
@@ -11,12 +11,13 @@ import { makeLearner } from "./sim/learner.mjs";
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const PLANTS = {
   order: ["reviews.js", ".sort((a, b) => a[0] - b[0] ||", ".sort((a, b) => b[0] - a[0] ||"],
-  stage: ["reviews.js", "tier >= 3 ? FIND : RECOGNISE", "RECOGNISE"],
+  stage: ["reviews.js", "tier >= FIND_FROM ? FIND : RECOGNISE", "RECOGNISE"],
   tiles: ["questions.js", "if (!graded && [...thing.text]", "if ([...thing.text]"],
-  repair: ["reviews.js", "      word.repair = true;\n      word.from = asked + REST.miss;", "      word.done = true;"],
+  repair: ["reviews.js", "      word.repair = true;\n      turns.next(word, REST.miss);", "      word.done = true;\n      turns.next(word);"],
   drop: ["memory.js", "tier = Math.max(1, tier - 1);", "tier = Math.max(1, tier);"],
-  passed: ["memory.js", "tier = PASSED_TIER;", "tier = 1;"],
+  passed: ["memory.js", "PASSED_ACTIVITIES.has(row.activity) ? PASSED_TIER : 1", "1"],
   skip: ["reviews.js", "things.filter((one) => !planted(one.unit))", "things"],
+  shown: ["reviews.js", 'from: "means", help: "answer" }', 'from: "means" }'],
 };
 let at = join(ROOT, "public");
 const plant = PLANTS[process.env.PLANT ?? ""];
@@ -67,12 +68,12 @@ check("a review: 10, 20, 50 or all, 20 unless chosen; more due is offered at the
 
 // ---------- what's due, in order ----------
 const sample = things.slice(0, 40).filter((one) => !one.phrase).slice(0, 8);
-// Planted on different days, the later ones fresher; tiers 1 (planted day 0) … up to 5 or more.
+// Planted on different days, the later ones fresher; one tier per gap long enough (0, 2: tier 2, not 3).
 const plans = [[0], [0, 1], [0, 1, 3], [0, 1, 3, 7], [0, 1, 3, 7, 14], [0, 2], [5], [0, 1, 3, 7, 14, 28]];
 const rows0 = sample.flatMap((thing, i) => history(thing.unit, plans[i]));
 const memories0 = wordMemories(rows0);
 const tiers = sample.map((thing) => memories0.get(thing.unit).tier);
-check("the words' tiers from their answers", tiers.join() === "1,2,3,4,5,3,1,6", tiers.join());
+check("the words' tiers from their answers", tiers.join() === "1,2,3,4,5,2,1,6", tiers.join());
 const today = START + 30 * DAY;
 const due = dueWords(memories0, today, dayOf(today));
 const chances = due.map((unit) => memories0.get(unit).recall(today));
@@ -136,6 +137,30 @@ function play(session, know) {
   const before = memories0.get(missed).tier;
   const after = wordMemory(missed, [...rows0, ...stamp(rows, today)]).tier;
   check(`…and its tier drops one step (${before} → ${after}), and only one, for the session's misses`, before > 1 && after === before - 1, `${before} → ${after}`);
+  // The repair after a miss had its answer shown: it proves nothing, even on the learner's next day (a miss at 3:59 am, its repair at 4:01).
+  const repaired = wordMemory(missed, [...rows0, ...stamp(rows, today)].concat(rows.filter((row) => row.help === "answer").map((row) => ({ ...row, at: today + DAY, day: dayOf(today + DAY) }))));
+  check("…its repairs record the answer shown, so they prove nothing, even the next day", rows.some((row) => row.help === "answer") && repaired.tier === after && repaired.dueDay === repaired.lastDay + 1 && rows.filter((row) => row.help === "answer").length === 2, `tier ${repaired.tier}, due in ${repaired.dueDay - repaired.lastDay}`);
+}
+
+{
+  // Speaking in a review: not understood twice moves nothing, and the word comes again later, not spoken.
+  let got = null;
+  for (let seed = 0; seed < 80 && !got; seed++) {
+    const words = things.slice(60, 64);
+    const memories = new Map(words.map((one) => [one.unit, { unit: one.unit, tier: 6, reviews: 0, lastDay: 0 }]));
+    const session = reviewSession(words, memories, { now: 0, pool: things, isWord, seed: `say${seed}`, speaking: true });
+    const q = session.ask();
+    if (q.kind === "say") got = { session, q };
+  }
+  const { session, q } = got;
+  session.answer({ heard: null });
+  const twice = session.answer({ heard: null });
+  let again = null;
+  for (let next = session.ask(); next && !again; next = session.ask()) {
+    if (next.unit === q.unit) again = next;
+    else session.answer(right(next, byUnit.get(next.unit)));
+  }
+  check("a review: said, not understood twice, moves nothing; the word comes again later, not spoken", twice.result === "unchecked" && !twice.rows.length && again && again.kind !== "say", JSON.stringify([twice, again]));
 }
 
 // ---------- Test me on this set ----------
@@ -204,8 +229,9 @@ function play(session, know) {
         }
       }
       // Then one new batch: new words keep coming, even with words still due.
-      const set = sets.find((one) => nextBatch(one.things, (unit) => memories.has(unit)).length);
-      const batch = nextBatch(set.things, (unit) => memories.has(unit) || rows.some((row) => row.concept === unit));
+      const planted = (unit) => memories.has(unit);
+      const set = sets.find((one) => nextBatch(one.things, planted).length);
+      const batch = nextBatch(set.things, planted);
       if (batch.length) {
         const session = learnBatch(batch, { pool: things, isWord, seed: `${seed}:${day}:new` });
         for (let q = session.ask(); q; q = session.ask()) {
@@ -228,7 +254,7 @@ function play(session, know) {
   console.log(`     ${DAYS} days: ${report.join("; ")}; reviews ${Math.round(share * 100)}% right; tier 5+ when due ${Math.round(safeShare * 100)}% right (${safe})`);
   // The sweet spot (80–90%) is measured on real answers (docs/status.md). The simulated learner is a model of assumptions; on it the design as
   // decided gives about 74% (17 Dec 2026). This holds that figure, so a change that makes reviews harder or too easy shows.
-  check("simulated learners: reviews at 70–95% right (the model's 74%; the sweet spot itself is measured on real answers)", share >= 0.7 && share <= 0.95, share.toFixed(3));
+  check("simulated learners: reviews at 70–80% right (the model's 74–75%; the sweet spot itself is measured on real answers)", share >= 0.7 && share <= 0.8, share.toFixed(3));
   check("…words at tier 5 or up are still right about 90% of the time when they're due", safe > 30 && safeShare >= 0.85, `${safeShare.toFixed(3)} of ${safe}`);
   check("…tiers climb at the learner's pace: after two months, words at tier 5 and up", lastTiers.filter((tier) => tier >= 5).length >= 20, lastTiers.join());
 }

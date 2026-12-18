@@ -475,10 +475,9 @@ OpenMoji covered about 260 of Italian A1's 798 words, many only roughly. ARASAAC
 - **Tests of the old engine keep their Dutch course, from `parked/`,** through one helper (`scripts/fixtures/courses.mjs`). Moving some 35 tests to Italian now would be work thrown away: they test the old lessons and Practice, which leave at the switch (step 7). What the hub keeps is tested on Italian or made-up content.
 - **No second name for stores:** with the sample learner and the try-out gone, every store has one name, unchanged, so nobody's answers move.
 
-## 17 Dec 2026: Learning a set, how the strategy's rules are read
+## 17 Dec 2026: Learning a set, how the strategy's rules are read (corrected the same evening)
 
-- **A word is in one set only,** the first lesson that has it. Where a later lesson takes it up again for another form (*al* = *a* + *il*), that is the Grammar hub's.
-- **A right answer is never called wrong:** choices leave out any word that could also be right (*lì* and *là* are both "there"). When another word that means the same is typed, or another form of the word (*bella* for *bello*), the app asks once more for this word and records nothing.
-- **"Almost"** is an accent, an apostrophe, a space or one letter off, in a word of 4 letters or more for letters, and never when it makes another word of the course (*e* for *è*, *cosa* for *casa*).
-- **Three or four words on their way at once,** with two other questions between two on one word (three after a miss). With fewer, two words just took turns and were typed from a few seconds' memory.
-- **Nothing is stored about a batch:** a word is planted or not from its answers; a batch left halfway starts those words again at their card.
+An audit against the strategy found rules the code had added. Removed: no one-letter slip in words under 4 letters, another form or a
+same-meaning word asked again without a miss, a hand-set stability for passed words, several tiers on one answer, a word planted by
+speaking, a heard word one letter off counted right. Kept, as how a rule is carried out: choices leave out words that could also be right
+(lì, là); a word is in the first set that has it; "a few questions later" is three. The full list: `docs/vocab-checklist.md`.

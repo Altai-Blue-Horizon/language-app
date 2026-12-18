@@ -1,10 +1,10 @@
 // A word's memory in the Vocabulary hub (public/js/vocab/memory.js; strategy, "The first launch"), rule by rule, on rows made here:
-// only the hub's answers count (a clean start); a word is planted by its first right recall; the ten tiers are proven by remembering
+// only the hub's answers count (a clean start); a word is planted by its first right typed recall; the ten tiers are proven by remembering
 // across gaps of the learner's days (1, 2, 4, 7, 14, 30, 60, 120, 240) and never by answers on the same day; only recall proves tier 5
 // and up; a miss lowers the tier one step (at most one a day), never below 1; help, hints, letter tiles, a choice of fewer than 4 and a typing slip's first
-// try count nothing; a passed test starts a word at tier 5; FSRS's due date follows the answers; the hub's numbers.
+// try count nothing; a passed test starts a word at tier 5; it comes back on the fixed scale, the next day after a miss; the hub's numbers.
 //   node scripts/test-vocab-memory.mjs   (exit 0 = pass)
-//   PLANT=gap|cap|clean|help|options|miss|oncea|nextday|plant|sameday|scale runs it on a planted mistake in memory.js (each must fail).
+//   PLANT=gap|cap|clean|help|jump|options|miss|oncea|nextday|plant|sameday|scale|typed runs it on a planted mistake in memory.js (each must fail).
 import { readFileSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
@@ -15,7 +15,9 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const FILE = join(ROOT, "public/js/vocab/memory.js");
 const PLANTS = {
   gap: ["TIER_GAPS.filter((gap) => days >= gap)", "TIER_GAPS.filter((gap) => days > gap)"],
-  cap: ['const proven = row.test === "recall" ? provenBy(gap) : Math.min(provenBy(gap), RECALL_FROM - 1);', "const proven = provenBy(gap);"],
+  cap: ['(row.test === "recall" || next < RECALL_FROM)', "true"],
+  jump: ["const next = tier + 1;", "const next = Math.max(tier + 1, provenBy(gap));"],
+  typed: [' || row.skill !== "write") continue;', ") continue;"],
   clean: ["  if (row.source !== SOURCE) return null;\n", ""],
   help: ['  if (row.help && row.help !== "none") return null;\n', ""],
   options: ["(row.options ?? 0) >= LEAST_OPTIONS", "true"],
@@ -23,7 +25,7 @@ const PLANTS = {
   oncea: ["if (droppedDay !== day) tier", "tier"],
   scale: ["lastDay + TIER_GAPS[Math.min(tier, TIER_GAPS.length) - 1]", "lastDay + 3"],
   nextday: ["missedDay === lastDay ? lastDay + 1", "false ? lastDay + 1"],
-  plant: ['if (grade !== "good" || row.test !== "recall") continue;', 'if (grade !== "good") continue;'],
+  plant: ['if (grade !== "good" || row.test !== "recall" || row.skill !== "write") continue;', 'if (grade !== "good") continue;'],
   sameday: ["const gap = day - lastDay;", "const gap = day - lastDay + 1;"],
 };
 async function load() {
@@ -51,7 +53,7 @@ const DAY = 86_400_000;
 const T0 = new Date(2026, 11, 15, 9).getTime(); // 9 am, the learner's day 15 Dec
 const at = (days, hours = 0) => T0 + days * DAY + hours * 3_600_000;
 // An answer the hub recorded (progress.js record's shape).
-const row = (unit, when, fields = {}) => ({ concept: unit, at: when, day: dayKey(when), source: SOURCE, outcome: "right", test: "recall", help: "none", activity: "vocab-type", ...fields });
+const row = (unit, when, fields = {}) => ({ concept: unit, at: when, day: dayKey(when), source: SOURCE, outcome: "right", test: "recall", skill: "write", help: "none", activity: "vocab-type", ...fields });
 const W = "w:caffè";
 const tierAfter = (rows) => wordMemory(W, rows)?.tier ?? 0;
 
@@ -109,7 +111,7 @@ const tierAfter = (rows) => wordMemory(W, rows)?.tier ?? 0;
   const tiles = [...planted, row(W, at(2), { test: "build", activity: "vocab-tiles" })];
   check("letter tiles count nothing", reviewsOf(tiles) === 1 && tierAfter(tiles) === 1, `${reviewsOf(tiles)} reviews`);
   const slip = [...planted, row(W, at(2), { outcome: "wrong", slip: true }), row(W, at(2, 0.01))];
-  check("a typing slip's first try counts nothing; the second, right, counts", reviewsOf(slip) === 2 && tierAfter(slip) === 3, `${reviewsOf(slip)} reviews, tier ${tierAfter(slip)}`);
+  check("a typing slip's first try counts nothing; the second, right, counts", reviewsOf(slip) === 2 && tierAfter(slip) === 2, `${reviewsOf(slip)} reviews, tier ${tierAfter(slip)}`);
   const missedSlip = [...planted, row(W, at(2), { outcome: "wrong", slip: true })];
   check("…and a slip alone is no miss", (wordMemory(W, missedSlip)?.lapses ?? -1) === 0, String(wordMemory(W, missedSlip)?.lapses));
 }
@@ -125,6 +127,12 @@ const tierAfter = (rows) => wordMemory(W, rows)?.tier ?? 0;
   check("never below 1", tierAfter(low) === 1, String(tierAfter(low)));
   const due = (rows) => wordMemory(W, rows).dueDay - wordMemory(W, rows).lastDay;
   check("a miss brings the word back the next day", due(missed) === 1 && due(twice) === 1 && due([...missed, row(W, at(21, 3))]) === 1, `${due(missed)} ${due(twice)}`);
+}
+
+// Planted only by typing.
+{
+  const said = [row(W, at(0), { skill: "say", activity: "vocab-say" })];
+  check("said right from memory plants nothing: only typing does", wordMemory(W, said) === null && wordMemory(W, [...said, row(W, at(0, 1))])?.tier === 1);
 }
 
 // A passed test.
@@ -158,7 +166,7 @@ const tierAfter = (rows) => wordMemory(W, rows)?.tier ?? 0;
   ];
   const memories = wordMemories(rows);
   const n = counts(memories, dayNumber(at(14, 2), dayKey(at(14, 2))));
-  check("words you can recall (tier 5+), learned (tier 1+), due: 2, 3 and the ones whose day has come", n.recall === 2 && n.learned === 3 && n.due >= 1, JSON.stringify(n));
+  check("words you can recall (tier 5+), learned (tier 1+), due today: 2, 3 and 1 (acqua, a day after it was planted)", n.recall === 2 && n.learned === 3 && n.due === 1, JSON.stringify(n));
 }
 
 console.log(failed ? `${failed} failed` : "all passed");

@@ -21,10 +21,9 @@ export const TIER_GAPS = [1, 2, 4, 7, 14, 30, 60, 120, 240];
 export const TIERS = 10;
 /** The first tier only recall (typed or said from memory) can prove (strategy: stages 1–2 recognise, 3–4 find it, 5+ recall). */
 export const RECALL_FROM = 5;
-/** A test passed ("I know this", "Test me on this set": a recall row with one of these activities) starts the word here, with a week's stability. */
+/** A test passed ("I know this", "Test me on this set": a typed recall row with one of these activities) starts the word here. */
 export const PASSED_ACTIVITIES = new Set(["vocab-know-this", "vocab-test-set"]);
 export const PASSED_TIER = 5;
-export const PASSED_STABILITY = 7;
 /** A choice counts only with at least this many options. */
 export const LEAST_OPTIONS = 4;
 
@@ -68,13 +67,10 @@ export function wordMemory(unit, rows) {
     if (!grade) continue;
     const day = dayNumber(row.at, row.day);
     if (!memory) {
-      // Not planted yet: only a right recall or a passed test plants it; anything else waits.
-      if (grade !== "good" || row.test !== "recall") continue;
+      // Not planted yet: only typing it right from memory plants it (a passed test is typed too); anything else waits.
+      if (grade !== "good" || row.test !== "recall" || row.skill !== "write") continue;
       memory = nextMemory(kind, null, row.at, "good", row.day);
-      if (PASSED_ACTIVITIES.has(row.activity)) {
-        memory = { ...memory, card: { ...memory.card, stability: Math.max(memory.card.stability, PASSED_STABILITY) } };
-        tier = PASSED_TIER;
-      } else tier = 1;
+      tier = PASSED_ACTIVITIES.has(row.activity) ? PASSED_TIER : 1;
       plantedAt = row.at;
       lastDay = day;
       reviews = 1;
@@ -89,9 +85,9 @@ export function wordMemory(unit, rows) {
       missedDay = day;
       lapses++;
     } else {
-      // Remembered across the gap: the tier it proves, up to the last before recall when the answer wasn't recall.
-      const proven = row.test === "recall" ? provenBy(gap) : Math.min(provenBy(gap), RECALL_FROM - 1);
-      tier = Math.max(tier, Math.min(TIERS, proven));
+      // Remembered across the next tier's gap: one tier up, never more (tier 5 and up only by recall).
+      const next = tier + 1;
+      if (next <= TIERS && provenBy(gap) >= next && (row.test === "recall" || next < RECALL_FROM)) tier = next;
     }
     lastDay = day;
   }
