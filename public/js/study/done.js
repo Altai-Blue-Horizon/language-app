@@ -10,7 +10,7 @@
 // Days from before this device kept the log count from the evidence (any studying, one thing each), so a streak
 // already under way isn't lost.
 
-import { evidenceBefore, evidenceSince, onProgressChange } from "./progress.js";
+import { clearedUntil, evidenceBefore, evidenceSince, onProgressChange } from "./progress.js";
 import { addDays, checkRecord, dayKey, recordKey, streakOf } from "../know/streak.js";
 import { registerSync } from "../sync.js";
 
@@ -32,6 +32,13 @@ function load() {
   return { things: {}, pauses: {} };
 }
 let log = load();
+
+// The things that count: those since the clears in force (progress.js). A clear ("Start again") starts the streak and the lessons done
+// again too; the log keeps them, so Undo brings them back, and every device reads the same.
+const standing = () => {
+  const since = clearedUntil();
+  return Object.entries(log.things).filter(([, thing]) => thing.at >= since);
+};
 
 // When this device started keeping the log: days before it count from the evidence.
 function firstRun() {
@@ -74,7 +81,7 @@ const hex16 = () => Array.from(crypto.getRandomValues(new Uint8Array(8)), (b) =>
 /** Records a finished thing under its key, once: true when it's new. */
 function finished(kind, id, at = Date.now()) {
   const key = `${kind}:${id}`;
-  if (log.things[key] || !recordKey(key)) return false;
+  if ((log.things[key] && log.things[key].at >= clearedUntil()) || !recordKey(key)) return false;
   log.things[key] = { at, day: dayKey(at) };
   save();
   return true;
@@ -87,20 +94,20 @@ export const finishedLesson = (id, at = Date.now()) => finished("lesson", encode
 export const finishedPractice = (at = Date.now()) => finished("practice", hex16(), at);
 
 /** The lessons you've finished, by id. */
-export const lessonsFinished = () => new Set(Object.keys(log.things).filter((key) => key.startsWith("lesson:")).map((key) => decodeURIComponent(key.slice(7))));
+export const lessonsFinished = () => new Set(standing().map(([key]) => key).filter((key) => key.startsWith("lesson:")).map((key) => decodeURIComponent(key.slice(7))));
 
 /** The lesson finished last (its first time), by id; null with none. */
 export function lastLessonFinished() {
   let last = null;
-  for (const [key, thing] of Object.entries(log.things)) if (key.startsWith("lesson:") && (!last || thing.at > last.at)) last = { id: decodeURIComponent(key.slice(7)), at: thing.at };
+  for (const [key, thing] of standing()) if (key.startsWith("lesson:") && (!last || thing.at > last.at)) last = { id: decodeURIComponent(key.slice(7)), at: thing.at };
   return last?.id ?? null;
 }
 
 /** Practices finished since the last lesson (or ever). */
 export function practicesSinceLesson() {
   let last = 0;
-  for (const [key, thing] of Object.entries(log.things)) if (key.startsWith("lesson:")) last = Math.max(last, thing.at);
-  return Object.entries(log.things).filter(([key, thing]) => key.startsWith("practice:") && thing.at > last).length;
+  for (const [key, thing] of standing()) if (key.startsWith("lesson:")) last = Math.max(last, thing.at);
+  return standing().filter(([key, thing]) => key.startsWith("practice:") && thing.at > last).length;
 }
 
 /** Forgets every finished thing (a test's fresh start). */
@@ -110,10 +117,10 @@ export function clearFinished() {
 }
 
 /** Practices finished, ever: what makes each one different. */
-export const practicesDone = () => Object.keys(log.things).filter((key) => key.startsWith("practice:")).length;
+export const practicesDone = () => standing().filter(([key]) => key.startsWith("practice:")).length;
 
 /** Whether you've finished a practice today. */
-export const practicedToday = (now = Date.now()) => Object.entries(log.things).some(([key, thing]) => key.startsWith("practice:") && thing.day === dayKey(now));
+export const practicedToday = (now = Date.now()) => standing().some(([key, thing]) => key.startsWith("practice:") && thing.day === dayKey(now));
 
 /** A study session finished (its summary is on the screen). */
 export const finishedSession = (at = Date.now()) => finished("session", hex16(), at);
@@ -190,7 +197,7 @@ export function endPause(id, now = Date.now()) {
 
 /** What was finished from `from` up to `to` (times), in order: [{ kind, id, at }] (kind: lesson, session, practice, read or talk; a lesson's id its own). */
 export function finishedBetween(from, to = Date.now()) {
-  return Object.entries(log.things)
+  return standing()
     .filter(([, thing]) => thing.at >= from && thing.at < to)
     .map(([key, thing]) => {
       const kind = key.slice(0, key.indexOf(":"));
@@ -202,7 +209,7 @@ export function finishedBetween(from, to = Date.now()) {
 
 /** The things finished on a day (a day key), oldest first: [{ kind, id, at }] (the streak page's day, know/streak-days.js). */
 export function thingsOn(day) {
-  return Object.entries(log.things)
+  return standing()
     .filter(([, thing]) => thing.day === day)
     .map(([key, thing]) => ({ kind: key.slice(0, key.indexOf(":")), id: key.slice(key.indexOf(":") + 1), at: thing.at }))
     .sort((a, b) => a.at - b.at);
@@ -211,7 +218,7 @@ export function thingsOn(day) {
 /** Finished things per day: { [dayKey]: n }. */
 export function thingsPerDay() {
   const out = {};
-  for (const t of Object.values(log.things)) out[t.day] = (out[t.day] ?? 0) + 1;
+  for (const [, t] of standing()) out[t.day] = (out[t.day] ?? 0) + 1;
   return out;
 }
 
@@ -221,7 +228,7 @@ export function streakNow({ now = Date.now() } = {}) {
   // day or after can't be one, and the evidence is in time order, so only the rows before it (and a day's worth past it) are read. A day's
   // key is the same through any quarter of an hour (every time zone is a whole number of quarters off, and the day turns at 4 am), so it's
   // made once a quarter, not once a row.
-  const firstThing = Math.min(...Object.values(log.things).map((t) => t.at));
+  const firstThing = Math.min(...standing().map(([, t]) => t.at));
   const start = Math.min(startedAt, firstThing);
   const until = dayKey(start);
   const before = new Set();

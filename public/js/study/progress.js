@@ -1164,6 +1164,12 @@ export async function clearProgress({ everywhere = false } = {}) {
   await commit({ markers: [made] });
 }
 
+/**
+ * The moment the clears in force reach: what was done before it is cleared (0: nothing is). For what's kept beside the evidence, such as
+ * the things you finished (done.js: the streak and the lessons done), so a clear starts those again too, and Undo brings them back.
+ */
+export const clearedUntil = () => cutoffOf(clears.values()).before;
+
 /** The clears Undo can still bring back, newest first: [{ id, at, rows (kept here), until }]. */
 export function clearedProgress(now = Date.now()) {
   const rows = new Map();

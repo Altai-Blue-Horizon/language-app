@@ -32,3 +32,9 @@ Rafael's feedback from testing, newest first. Each entry: date, what was noticed
 | 13 Dec 2026 | Mockups (canvas "Blue Horizon app – Practice, Learn, Me"): Practice with A (words that can climb a tier) and B (treasure shelf), the end-of-session screen, the map with the real outline, the path view: "yes, i like it so far" | Approved as direction; built in phase 1 steps 5–6. The new Practice leaves out the "Practice path" row (open to bring back) |
 | 10 Dec 2026 | On his second device (the computer), signed in to test1 after a lesson in Italian on the phone: Dutch shown as a language, Kazakh not | Done the same day: a new device follows the account's language (`docs/decisions.md`). Kazakh shows under Settings → Language → Add a language |
 | 10 Dec 2026 | test1 couldn't sign in | Done: the account had WordPress's default role, Subscriber; set to Learner. When adding a learner, pick the role Learner |
+
+## 18 Dec 2026 – After the reset, a streak was still there
+
+Rafael: "My account is still not fully reset. There is a streak still. Or a calendar entry." The clear of 17 Dec hid every answer, but the
+things finished (`study/done.js`: what the streak and the lessons done count) were kept beside the evidence and ignored the clear. Fixed: a
+clear in force starts them again too, and Undo brings them back (`progress.js clearedUntil`; test-streak). Status: fixed, on staging.

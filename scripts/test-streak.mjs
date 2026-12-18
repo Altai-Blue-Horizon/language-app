@@ -353,5 +353,39 @@ await test("Today's calm pose by the streak (know/today-pose.js): a rest day use
   eq(todayPose(null, "2026-10-04"), { pose: null, day: null }, "no streak");
 });
 
+// Starting again (Settings → your progress, cleared everywhere: progress.js clearProgress) starts the streak and the lessons done again too,
+// and Undo brings them back (Rafael, 18 Dec 2026: after his progress was cleared, his old streak and a studied Monday were still there).
+await test("a clear starts the streak, its days and the lessons done again; Undo brings them back", async () => {
+  const { clearsAccount } = await import("./fixtures/clears-account.mjs");
+  const progress = await import("../public/js/study/progress.js");
+  const account = clearsAccount();
+  const saved = globalThis.fetch;
+  globalThis.fetch = async (url, init = {}) => {
+    const json = (body) => new Response(JSON.stringify(body), { status: 200, headers: { "Content-Type": "application/json" } });
+    const path = String(url);
+    if (path === "/api/progress/clears") return json(init.method === "POST" ? await account.addClear("me", JSON.parse(init.body)) : await account.listClears("me"));
+    const undo = /^\/api\/progress\/clears\/([^/]+)\/undo$/.exec(path);
+    return json(await account.undoClear("me", undo[1]));
+  };
+  try {
+    await clearProgress();
+    done.clearFinished();
+    const now = Date.now();
+    const lastWeek = now - 4 * 86_400_000;
+    await record([{ concept: "w:ciao", at: lastWeek, outcome: "right", test: "recall", skill: "write", activity: "test" }]);
+    ok(done.finishedSession(lastWeek) && done.finishedLesson("it-a1/l1", lastWeek), "finished, last week");
+    ok(done.finishedSession(now - 60_000), "and today");
+    ok(done.streakNow({ now }).longest >= 1 && done.thingsOn(dayKey(lastWeek)).length, "counted before the clear");
+    await progress.clearProgress({ everywhere: true });
+    const after = done.streakNow({ now });
+    eq([after.days, after.longest ?? 0, done.thingsOn(dayKey(lastWeek)).length, done.thingsOn(dayKey(now - 60_000)).length, done.lessonsFinished().size], [0, 0, 0, 0, 0], "after the clear: days, longest, last week's and today's things, lessons done");
+    const [batch] = progress.clearedProgress();
+    await progress.undoClear(batch.id);
+    ok(done.thingsOn(dayKey(lastWeek)).length && done.streakNow({ now }).days >= 1, "Undo brings them back");
+  } finally {
+    globalThis.fetch = saved;
+  }
+});
+
 console.log(`\n${passed}/${passed + failed} passed`);
 process.exit(failed ? 1 : 0);
