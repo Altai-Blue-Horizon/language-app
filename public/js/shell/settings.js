@@ -1,15 +1,14 @@
-// Settings: a menu, and a page for each part of it (some with pages of their own):
+// The profile and the settings: a menu (titled Profile: your name, your language, the Vocabulary hub's sizes, then the rest), and a page for
+// each part of it (some with pages of their own):
 //   #settings                        the menu
 //   #settings/account                name, ways to sign in (passkeys, Google, GitHub), sign out
 //   #settings/appearance[/<page>]    animations, the theme (built-in or yours), text and layout; then the theme in
 //                                    use's colors · css · images; themes (yours, import, recent looks) and
 //                                    themes/<id> (one of yours); flags (every flag's theme). (#settings/appearance/customize, the old single page,
 //                                    opens the menu; #settings/appearance/share opens themes.)
-//   #settings/study[/<way>]          your place, a session's size, practice, remembering, and resetting them
-//                                    (#settings/study/say, Say it's page before 6 Nov, opens Speaking)
+//   #settings/study/voices · speaking  the voices and speaking (from Sound and speech; #settings/study/say opens Speaking)
 //   #settings/voice                  Sound and speech: voices, speaking (Say it's options too), sound effects, saying the words you tap
 //   #settings/downloads              what's downloaded on this device, each with its size and Remove (settings-downloads.js)
-//   #settings/streak                 your streak, how it counts, and pausing it (settings-streak.js), from Home's streak
 //   #settings/install[/<id>]         Add to Home Screen: this device's steps, or any device's (settings-install.js), from About
 //   #settings/admin                  an admin's: the first run, the sound test, the design system
 //   #settings/report                 Report a bug: what happened, a screenshot, and what goes along, shown (settings-report.js)
@@ -24,22 +23,20 @@ import { SIGN_IN_WAYS } from "../lx/brands.js";
 import * as theme from "../lx/theme.js";
 import { flagPicker, statusLine, themePicker } from "../lx/appearance.js";
 import { lookToast } from "./look-watch.js";
-import { contentLanguage } from "../study/content.js";
-import { placementOn } from "../study/path-place.js";
-import { clearPlacement, courseHere, undoPlacement } from "../study/placement.js";
 import { allEvidence, clearedProgress, clearProgress, UNDO_CLEAR_DAYS, undoClear } from "../study/progress.js";
 import { clearPacks, packsOff, yourPacks } from "../study/packs.js";
 import { bankExport, clearBanks } from "../read/bank.js";
-import { streakExport, streakNow } from "../study/done.js";
-import { streakSettings } from "./settings-streak.js";
+import { streakExport } from "../study/done.js";
 import { emailPage, emailRows } from "./settings-email.js";
 import { installAboutRow, installSettings } from "./settings-install.js";
 import { getStudySettings, resetStudySettings, setStudySetting } from "../study/settings.js";
-import { DEFAULT_SIZE, SIZES, minutesFor } from "../study/session-size.js";
 import { currentVoiceName } from "../study/voice.js";
 import { engineName, speakingSettings, voicesSettings } from "./settings-voice.js";
 import { setSoundEffects } from "../lx/sound.js";
 import { t } from "../lx/i18n.js";
+import { BATCH_SIZES } from "../vocab/learn.js";
+import { REVIEW_SIZES } from "../vocab/reviews.js";
+import { batchSize, choose, reviewSize } from "../vocab/settings.js";
 import { themeLabel } from "../lx/theme-names.js";
 import { reportPage } from "./settings-report.js";
 import { downloadsPage } from "./settings-downloads.js";
@@ -150,7 +147,7 @@ function menu(page, ctx) {
   const inUseNow = theme.themeInUse();
   const themeName = inUseNow.kind === "built-in" ? themeLabel(inUseNow.id, inUseNow.name) : inUseNow.name;
   const view = {
-    title: "Settings",
+    title: t("study.vocab.profile"),
     // Back to the tab you came from (tab: a wide screen's sidebar has every tab and Settings, so it hides this pill there: shell.css).
     get back() {
       return { href: ctx.lastTab, label: ctx.lastTabName, tab: true };
@@ -166,15 +163,17 @@ function menu(page, ctx) {
     ui.listRow({ symbol: "bug-q", icon: "help", title: t("settings.report.title"), href: "#settings/report" }),
   ]);
   page.replaceChildren(
-    ui.pageTitle("Settings"),
+    ui.pageTitle(t("study.vocab.profile")),
     el("ul", { part: "list", class: "lx-settings-you" }, el("li", { class: "lx-row-item" }, el("a", { part: "list-row", href: "#settings/account", class: "lx-profile-row" }, ui.avatar(ctx.me.user.name), el("span", { class: "lx-row-text" }, el("span", { class: "lx-row-title" }, ctx.me.user.name)), icon("chevron")))),
     // The root (6 Nov audit): what you're learning; how you study; how it looks; what's on this phone and yours; About, and Admin for an
     // admin. Grouped by space, no headings. Packs live on Study, Add to Home Screen in About. (The AI's row is parked with it: parked/ai.)
     ui.group(null, [ui.listRow({ symbol: "globe-q", icon: "globe", title: "Language", value: [ui.languageFlag(learning()), learningName()], href: "#settings/language" })]),
-    ui.group(null, [
-      ui.listRow({ symbol: "tabs2-study-a", icon: "cards", title: "Study", href: "#settings/study" }),
-      ui.listRow({ symbol: "speaker", icon: "speaker", title: "Sound and speech", href: "#settings/voice" }),
+    // The Vocabulary hub's sizes (strategy, "The first launch"; mockup "Profile and settings", 15 Dec 2026): chosen here, kept on this device.
+    ui.group(t("study.vocab.title"), [
+      ui.choiceRow({ title: t("study.vocab.batchSetting"), options: BATCH_SIZES.map((n) => [n, String(n)]), value: batchSize(), onchange: (batch) => choose({ batch }) }),
+      ui.choiceRow({ title: t("study.vocab.reviewSetting"), options: REVIEW_SIZES.map((n) => [n, n === Infinity ? t("study.vocab.all") : String(n)]), value: reviewSize(), onchange: (review) => choose({ review }) }),
     ]),
+    ui.group(null, [ui.listRow({ symbol: "speaker", icon: "speaker", title: "Sound and speech", href: "#settings/voice" })]),
     ui.group(null, [ui.listRow({ symbol: "palette-q", icon: "palette", title: "Appearance", value: themeName, href: "#settings/appearance" })]),
     ui.group(null, [
       ui.listRow({ symbol: "download-q", icon: "download", title: t("settings.downloads.title"), href: "#settings/downloads" }),
@@ -191,12 +190,6 @@ function menu(page, ctx) {
     .catch(() => {});
   // The tab's own page is kept while you're elsewhere (main.js): what its rows say is read again when it's shown, and drawn again if it changed.
   return view;
-}
-
-// The streak in Study's list: its days, or that it's paused.
-function streakValue() {
-  const s = streakNow();
-  return s.state === "paused" ? "Paused" : s.days === 1 ? "1 day" : `${s.days} days`;
 }
 
 // ---------- Sound and speech ----------
@@ -458,191 +451,8 @@ function layoutPage(page) {
 }
 
 const toAppearance = { href: "#settings/appearance", label: "Appearance" };
-// ---------- Study ----------
+// ---------- Sync across devices ----------
 
-// Find your level (study/placement.js), for a language with a course to place you on: taking it again (from where it placed you), and going
-// back to the start, with an Undo while its message is up. The group redraws itself in place.
-const UNDO_FOR = 8000;
-// Its own message, right under it (an Undo for UNDO_FOR, where the press was: at the page's end it fell under a 320 × 568 phone's tab bar).
-function placementGroup() {
-  if (!courseHere()) return null;
-  const msg = message();
-  const lang = contentLanguage();
-  const day = (at) => new Date(at).toLocaleDateString(undefined, { month: "short", day: "numeric" });
-  const draw = () => {
-    const placement = placementOn(lang);
-    const placed = placement?.placed;
-    const sub = placed ? (placed.unit ? `Last placed at unit ${placed.n}, on ${day(placed.at)}` : `Last placed past the whole course, on ${day(placed.at)}`) : placement?.taken ? `Last taken on ${day(placement.taken)}` : "About 20 questions";
-    const rows = [ui.listRow({ icon: "target", title: "Find your level", sub, href: "#study/session/placement/again?from=settings" })];
-    if (placed)
-      rows.push(
-        ui.listRow({
-          icon: "refresh",
-          title: "Start from the beginning",
-          sub: "The path goes back to lesson 1. Your answers stay.",
-          onclick: () => {
-            const before = clearPlacement(lang);
-            redraw();
-            const undo = ui.button("Undo", {
-              variant: "fade",
-              size: "sm",
-              onclick: () => {
-                undoPlacement(before, lang);
-                redraw();
-                msg.say("Your place is back", "right");
-              },
-            });
-            msg.say("Back at the beginning. Your answers stay.", "right");
-            msg.append(" ", undo);
-            setTimeout(() => undo.remove(), UNDO_FOR);
-          },
-        }),
-      );
-    // "Again" only once it's been taken; before that, what it does.
-    const note = placement?.taken ? "Taking it again can move you up or down. Lessons you've done stay done." : "Places you on the path. Lessons you've done stay done.";
-    return ui.group("Your place on the path", rows, note);
-  };
-  let group = draw();
-  const redraw = () => {
-    const next = draw();
-    group.replaceWith(next);
-    group = next;
-  };
-  return [group, msg];
-}
-
-function studyMenu(page) {
-  const s = getStudySettings();
-  const msg = message();
-  page.replaceChildren(
-    ui.pageTitle("Study"),
-    ...(placementGroup() ?? []),
-    // The 6 Nov audit: Quick session's row went with its entry (More ways), Streak's page opens from Home's streak; resetting is this page's.
-    ui.group(null, [
-      ui.listRow({ title: t("settings.size.title"), value: sizeName(s.session.size), href: "#settings/study/size" }),
-      ui.listRow({ title: "Practice", href: "#settings/study/practice" }),
-      ui.listRow({ title: "Remembering", value: describeMemory(s), href: "#settings/study/memory" }),
-    ]),
-    ui.group(null, [
-      twoStepRow({
-        title: "Reset study settings",
-        confirm: "Press again to reset them",
-        action: async () => {
-          resetStudySettings({ everywhere: true });
-          msg.say("Study settings are back to the defaults", "right");
-          studyMenu(page);
-        },
-      }),
-    ]),
-    msg,
-  );
-  return { title: "Study" };
-}
-
-const STRENGTHS = [
-  ["read", "Reading", "Understand it written"],
-  ["hear", "Hearing", "Understand it spoken"],
-  ["write", "Writing", "Type it yourself"],
-  ["say", "Speaking", "Say it yourself"],
-];
-const TARGETS = [
-  [0.85, "85%"],
-  [0.9, "90%"],
-  [0.95, "95%"],
-];
-
-function describeMemory(s) {
-  const on = STRENGTHS.filter(([id]) => s.memory.train[id]).map(([, name]) => name.toLowerCase());
-  const target = `${Math.round(s.memory.target * 100)}%`;
-  return on.length === STRENGTHS.length ? target : `${on.join(", ").replace(/^./, (c) => c.toUpperCase())} · ${target}`;
-}
-
-function memorySettings(page, back) {
-  const s = getStudySettings();
-  const msg = message();
-  // Each its name alone: what they mean is under How this works, on this page.
-  const train = STRENGTHS.map(([id, title]) =>
-    ui.switchRow({
-      title,
-      checked: s.memory.train[id],
-      onchange: (checked, input) => {
-        const now = getStudySettings().memory.train;
-        if (!checked && !STRENGTHS.some(([other]) => other !== id && now[other])) {
-          input.checked = true;
-          msg.say("Train at least one of them.", "wrong");
-          return;
-        }
-        setStudySetting(`memory.train.${id}`, checked);
-      },
-    }),
-  );
-  page.replaceChildren(
-    ui.pageTitle("Remembering"),
-    // What you train: the choice's own name, as a choice's title (no heading over a group).
-    el("section", { class: "lx-group", "aria-label": "What you train" }, el("p", { class: "lx-choice-title" }, "What you train"), el("ul", { part: "list" }, train)),
-    ui.group(null, [
-      ui.choiceRow({
-        title: "Bring things back at",
-        options: TARGETS,
-        value: s.memory.target,
-        onchange: (value) => setStudySetting("memory.target", value),
-      }),
-      wordsRow(
-        "How this works",
-        "Reading is understanding it written; hearing, understanding it spoken; writing, typing it yourself; speaking, saying it yourself.",
-        "For everything you study, the app predicts how likely you are to recall it now, and brings it back before that drops below your target.",
-        "Higher means more reviews and fresher memories; lower, fewer reviews. 90% is the usual.",
-        "Something you don't train never comes up as due and doesn't hold back a word's tier. Each counts only what really tests it: typing it from memory counts for writing, choosing it from tiles counts for nothing.",
-      ),
-    ]),
-    msg,
-  );
-  return { title: "Remembering", back };
-}
-
-// How long one session is, in Learn and in Practice (study/session-size.js; Rafael, 13 Dec 2026): the three sizes as a choice, the standard
-// one recommended, and how the app decides a session's new things.
-const SIZE_NAMES = { standard: () => t("settings.size.standard"), medium: () => t("settings.size.medium"), big: () => t("settings.size.big") };
-const sizeName = (id) => (SIZE_NAMES[id] ?? SIZE_NAMES[DEFAULT_SIZE])();
-function sizeSettings(page, back) {
-  const s = getStudySettings();
-  const rows = Object.entries(SIZES).map(([id, size]) =>
-    ui.radioRow({
-      title: sizeName(id),
-      sub: [t("settings.size.questions", { count: size.questions, minutes: minutesFor(size.questions) }), id === DEFAULT_SIZE ? t("settings.size.recommended") : null].filter(Boolean).join(" · "),
-      name: "session-size",
-      value: id,
-      checked: s.session.size === id,
-      onchange: (value) => setStudySetting("session.size", value),
-    }),
-  );
-  const choice = ui.group(null, rows, t("settings.size.how"));
-  choice.classList.add("lx-choice-cards");
-  page.replaceChildren(ui.pageTitle(t("settings.size.title"), t("settings.size.sub")), choice);
-  return { title: t("settings.size.title"), back };
-}
-
-function practiceSettings(page, back) {
-  const s = getStudySettings();
-  page.replaceChildren(
-    ui.pageTitle("Practice"),
-    ui.group(null, [
-      ui.choiceRow({
-        title: "Practices before a new lesson",
-        options: [[2, "2"], [3, "3"], [5, "5"]],
-        value: s.practice.suggestEvery,
-        onchange: (value) => setStudySetting("practice.suggestEvery", value),
-      }),
-    ]),
-  );
-  return { title: "Practice", back };
-}
-
-// ---------- Your AI ----------
-
-// ---------- Sync ----------
-
-/** Sync across devices: when your progress last went to your account's own copy, Sync now, and what's kept there. */
 function syncPage(page) {
   const msg = message();
   const state = el("ul", { part: "list" });
@@ -999,9 +809,7 @@ function adminPage(page) {
 export function renderSettings(page, rest, ctx, params = {}) {
   const [section, sub] = rest;
   page.setAttribute("data-settings", "");
-  const toStudy = params.from === "study" ? { href: "#study", label: "Study" } : { href: "#settings/study", label: "Study" };
   const toVoice = { href: "#settings/voice", label: "Sound and speech" };
-  const toSpeaking = params.from === "study" ? toStudy : toVoice;
   let view;
   if (section === "account" && sub === "email") view = emailPage(page);
   else if (section === "account") view = account(page, ctx, params);
@@ -1014,9 +822,6 @@ export function renderSettings(page, rest, ctx, params = {}) {
     view = appearance(page);
   }
   else if (section === "voice") view = voiceMenu(page);
-  else if (section === "study" && sub === "size") view = sizeSettings(page, toStudy);
-  else if (section === "study" && (sub === "practice" || sub === "day")) view = practiceSettings(page, toStudy);
-  else if (section === "study" && sub === "memory") view = memorySettings(page, toStudy);
   else if (section === "study" && (sub === "voices" || sub === "listening")) {
     // The page's first address (26 Oct) opens it under its new name.
     if (sub === "listening") history.replaceState(history.state, "", "#settings/study/voices");
@@ -1024,10 +829,8 @@ export function renderSettings(page, rest, ctx, params = {}) {
   } else if (section === "study" && (sub === "speaking" || sub === "say")) {
     // Say it's own page (before 6 Nov) is part of Speaking now.
     if (sub === "say") history.replaceState(history.state, "", "#settings/study/speaking");
-    view = speakingSettings(page, toSpeaking);
+    view = speakingSettings(page, toVoice);
   }
-  else if (section === "study") view = studyMenu(page);
-  else if (section === "streak") view = streakSettings(page, params);
   else if (section === "language") view = languageSettings(page);
   else if (section === "sync") view = syncPage(page);
   else if (section === "data") view = data(page);
@@ -1040,7 +843,7 @@ export function renderSettings(page, rest, ctx, params = {}) {
   return {
     title: view.title,
     get back() {
-      return view.back ?? { href: "#settings", label: "Settings" };
+      return view.back ?? { href: "#settings", label: t("study.vocab.profile") };
     },
     dispose: view.dispose,
     refresh: view.refresh,

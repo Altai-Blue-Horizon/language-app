@@ -33,12 +33,12 @@ def device(browser, name):
     page = context.new_page()
     errors = []
     page.on("pageerror", lambda e: errors.append(str(e)))
-    page.goto(f"{BASE}/login?next=%2Fapp%2F%23today")
+    page.goto(f"{BASE}/login?next=%2Fapp%2F%23vocab")
     page.fill("#signin-login", NICK)
     page.fill("#signin-password", PASSWORD)
     with page.expect_navigation():
         page.click("#signin-submit")
-    check(page.url == f"{BASE}/app/#today", f"{name}: signs in on the sign-in page ({page.url})")
+    check(page.url == f"{BASE}/app/#vocab", f"{name}: signs in on the sign-in page ({page.url})")
     page.wait_for_function("document.querySelector('[data-part=\"tab-bar\"], nav') !== null", timeout=20000)
     return context, page, errors
 

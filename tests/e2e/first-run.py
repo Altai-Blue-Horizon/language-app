@@ -52,7 +52,7 @@ with sync_playwright() as p:
     if new.count():
         new.click()
     page.wait_for_timeout(4000)
-    check("#today" in page.url or page.locator("[data-part='page']").count() > 0, f"then Home ({page.url})")
+    check("#vocab" in page.url or page.locator("[data-part='page']").count() > 0, f"then Home ({page.url})")
     drawn = page.evaluate("[...document.querySelectorAll('[data-part=\"character\"]')].filter((c) => c.offsetParent || c.querySelector('svg')).length")
     check(drawn == 0, f"on Home, still no character drawn ({drawn})")
     check(not errors, f"no errors on the page ({errors[:3]})")

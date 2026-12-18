@@ -1,0 +1,17 @@
+Wording cut out on 18 Dec 2026 (the switch), with the file it was in:
+
+public/js/i18n/en/welcome.js: "welcome.placement.question": ["Do you know some {language} already?", "The first run, right after a language with a full course is picked: the title of the second (and last) question. {language} is the language's name, as the list showed it."],
+public/js/i18n/en/welcome.js: "welcome.placement.lead": ["If you do, about 20 questions find where you start. You can stop whenever you like.", "The first run's second question: the line under its title, saying what answering yes leads to (a short check that places you on the path). One or two short sentences."],
+public/js/i18n/en/welcome.js: "welcome.placement.new": ["No, I'm new to it", "The first run's second question: the first answer, for someone who knows none of the language (they start with lesson 1). A few words."],
+public/js/i18n/en/welcome.js: "welcome.placement.newSub": ["Start with lesson 1", "The first run's second question: the small line under No, I'm new to it, saying where that answer leads. A few words."],
+public/js/i18n/en/welcome.js: "welcome.placement.few": ["A few words", "The first run's second question: the answer for someone who knows a little of the language (the check starts near the beginning). A few words."],
+public/js/i18n/en/welcome.js: "welcome.placement.by": ["Enough to get by", "The first run's second question: the answer for someone who can manage simple everyday things (the check starts a third of the way in). A few words."],
+public/js/i18n/en/welcome.js: "welcome.placement.talk": ["I can hold a conversation", "The first run's second question: the answer for someone who can talk in the language already (the check starts past halfway). A few words."],
+public/js/i18n/en/settings.js: "settings.size.title": ["Session size", "Settings → Study: the row, and the title of its page, where the learner picks how long one session is (Learn and Practice). Two words."],
+public/js/i18n/en/settings.js: "settings.size.sub": ["How long one session is, in Learn and in Practice. The app decides how many new things come in it, from how you're doing.", "Settings → Study → Session size: the line under the page's title. A sentence or two."],
+public/js/i18n/en/settings.js: "settings.size.standard": ["Standard", "Settings → Study → Session size: the shortest size, the default (15 questions). One word."],
+public/js/i18n/en/settings.js: "settings.size.medium": ["Medium", "Settings → Study → Session size: the middle size (25 questions). One word."],
+public/js/i18n/en/settings.js: "settings.size.big": ["Big", "Settings → Study → Session size: the longest size (40 questions). One word."],
+public/js/i18n/en/settings.js: "settings.size.questions": ["{count} questions · about {minutes} min", "Settings → Study → Session size: the line under a size, and the Study menu's row value. {count}: its questions; {minutes}: about how many minutes they take."],
+public/js/i18n/en/settings.js: "settings.size.recommended": ["Recommended", "Settings → Study → Session size: under the standard size. One word."],
+public/js/i18n/en/settings.js: "settings.size.how": ["Doing well? More new things come. Lots to review or a hard day? Fewer, and the session helps you catch up.", "Settings → Study → Session size: the note under the sizes, saying how the app decides the new things. Two short sentences."],

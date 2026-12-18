@@ -83,3 +83,31 @@
 .lx-hub-end p { margin: 0; }
 .lx-hub-session-body[data-view="card"] { align-items: center; text-align: center; }
 .lx-hub-session-body[data-view="card"] > .lx-hub-tag { align-self: center; }
+
+/* The Map (vocab/map-page.js): units, each with its word sets as circles along a winding path. */
+.lx-map { display: flex; flex-direction: column; gap: var(--space-5); padding-bottom: var(--space-5); }
+.lx-map-unit { display: flex; flex-direction: column; gap: 4px; }
+.lx-map-unit > p { margin: 0; }
+.lx-map-path { list-style: none; margin: var(--space-3) 0 0; padding: 0; display: flex; flex-direction: column; align-items: center; gap: var(--space-3); }
+.lx-map-stop { position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; transform: translateX(var(--side)); max-width: 46%; text-align: center; }
+.lx-map-circle { position: relative; width: 84px; height: 84px; border-radius: 42px; border: 2px solid var(--line, var(--edge)); background: var(--face, var(--chrome)); display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0; }
+.lx-map-circle .lx-hub-pic { border-radius: 32px; }
+.lx-map-badge { position: absolute; right: -6px; bottom: -6px; }
+.lx-map-stop[data-next] .lx-map-circle { border: 3px solid var(--go); }
+.lx-map-start { font-size: 12px; font-weight: 700; color: var(--on-go); background: var(--go); border-radius: 10px; padding: 1px 10px; }
+.lx-map-name { font-size: 14px; font-weight: 600; color: var(--ink-1); background: var(--canvas); padding: 0 4px; }
+
+/* Statistics (vocab/stats-page.js). */
+.lx-stats-card { background: var(--face, var(--chrome)); border: 1px solid var(--line, var(--edge)); border-radius: var(--radius-16, 16px); padding: var(--space-3); display: flex; flex-direction: column; gap: var(--space-2); }
+.lx-stats-card > h2 { margin: 0; }
+.lx-stats-card > p { margin: 0; }
+.lx-stats-tiers { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.lx-stats-tiers li { display: flex; align-items: center; gap: var(--space-2); }
+.lx-stats-tiers strong { min-width: 2.5em; text-align: right; font-size: 14px; }
+.lx-stats-track { flex: 1; height: 10px; border-radius: 5px; background: var(--well); overflow: hidden; }
+.lx-stats-track > span { display: block; height: 10px; background: var(--go); border-radius: 5px; }
+.lx-stats-bars { display: flex; align-items: flex-end; gap: 4px; height: 120px; }
+.lx-stats-bar { flex: 1; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; gap: 2px; min-width: 0; }
+.lx-stats-fill { width: 100%; background: var(--go); border-radius: 3px 3px 0 0; }
+.lx-stats-value { font-size: 11px; color: var(--ink-2); }
+.lx-stats-day { font-size: 11px; color: var(--ink-2); white-space: nowrap; }

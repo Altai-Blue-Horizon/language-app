@@ -22,9 +22,6 @@ const CHECK_EVERY = 60_000;
 /** Out of view at least this long, and the app may reload as it comes back. */
 export const AWAY = 30 * 60_000;
 
-/** Whether something's in progress that a reload would cut short: a session, or a practice open past its list. */
-export const busyRoute = (hash) => /^#study\/session/.test(hash) || /^#(study\/)?practice\/./.test(hash);
-
 /** The version this page runs: what its own script was asked for (main.js?v=), or null for a copy without one. */
 export function runningVersion() {
   const main = document.querySelector('script[src*="/js/shell/main.js"]');
@@ -62,8 +59,9 @@ function typedUnsent() {
 
 /** What would be lost to a reload now, or null when nothing would (the network is asked separately). */
 export function reloadBlocked() {
-  if (busyRoute(location.hash)) return "in progress";
   const holds = reloadHolds();
+  // A hub session open (vocab/session-page.js holds it): a reload would cut it short.
+  if (holds.includes("session")) return "in progress";
   if (holds.length) return `downloading (${holds.join(", ")})`;
   if (typedUnsent()) return "typed";
   if (navigator.onLine === false) return "offline";

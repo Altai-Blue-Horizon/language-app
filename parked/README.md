@@ -31,6 +31,7 @@ Lexicommons features that the app doesn't use yet. Each one is kept here with it
 | 28 | More ways to study: each game by itself, Choose the games and each game's settings, the quick session, study a topic, choose your concepts | `more-ways/` | Not planned: the hubs replace it | 17 Dec 2026 (Rafael) |
 | 29 | The sample learner (an admin's made-up learner), and the try-out's leftovers | `sample-learner/` | Not planned | 17 Dec 2026 (Rafael) |
 | 30 | Lexicommons' word drawings (739) and their little animations | `word-drawings/` | Not planned: ARASAAC's pictures replaced them | 17 Dec 2026 (Rafael) |
+| 31 | The old tabs: Practice (Home, its cards, the tier card), Learn (the map, lessons and their stops, Find your level), Me (your words and statistics), the old 8 tiers, the streak's page, the old learning engine's sessions and its Study settings | `old-tabs/` | Not planned as such: the hubs replace them; their lessons' content lives on as the word sets | 18 Dec 2026 (Rafael) |
 
 ## 22, 27–30 – The clean-up of 17 December 2026
 
@@ -198,3 +199,75 @@ What stays and what a learner sees: Explore's home is two rows, the language's g
 
 Left in place on purpose: `study/packs.js` still fetches a followed pack's fixes from the community (`/api/community/items/<id>/fixes`) and the pack relay had `sharedFromHere` (the relay itself is parked with the AI since 7 Dec 2026). Knowledge's idea sheet keeps its `extra` option (a caller's own row at its foot), now unused. The browser checks of these pages (`community-check`, `explore-*-check`, `grammar-suggest-check`, `requests-check`, `sharing-check`) are reviewed with the others in step 5.
 
+
+## 31 – The switch of 18 December 2026
+
+Rafael (18 Dec 2026), asked whether to park the old Practice tab, lessons, Me tab, old tiers and streak now or after Map and Statistics: "Switch
+now". The app has three tabs, Map, Vocabulary and Statistics, and the profile (Settings' first page). What was cut out of files that stay:
+`old-tabs/public/js/shell/settings-study-removed.js` (Study settings, the streak's value), `welcome-placement-removed.js` (the first run's
+Find your level), `wording-removed.txt`; the browser tests of the old screens are in `old-tabs/tests/e2e/`.
+
+**Not moved yet:** the app no longer loads these 60 files (nor do phones keep them: public/sw.js), but they still sit at their places,
+because about 80 tests of the old engine read them and each must be moved or adapted with care (AGENTS.md: tests are adapted, never simply
+deleted). Moving them, with those tests, is the next step:
+
+- `public/js/character/rig/inkdrop/today-throw.js`
+- `public/js/character/stand.js`
+- `public/js/know/activity-names.js`
+- `public/js/know/cards-more.js`
+- `public/js/know/cards.js`
+- `public/js/know/celebrate.js`
+- `public/js/know/celebration-ui.js`
+- `public/js/know/concept.js`
+- `public/js/know/everyday-page.js`
+- `public/js/know/home-cards.js`
+- `public/js/know/ideas-page.js`
+- `public/js/know/page.js`
+- `public/js/know/pile.js`
+- `public/js/know/practice-extras.js`
+- `public/js/know/share-card.js`
+- `public/js/know/streak-days.js`
+- `public/js/know/tier-card.js`
+- `public/js/know/time-page.js`
+- `public/js/know/today-pose.js`
+- `public/js/know/today.js`
+- `public/js/know/ui.js`
+- `public/js/know/week-page.js`
+- `public/js/know/week-tinta.js`
+- `public/js/know/words-page.js`
+- `public/js/lang/common-words.js`
+- `public/js/lang/form-concepts.js`
+- `public/js/lang/subjects.js`
+- `public/js/lx/shapes.js`
+- `public/js/lx/stop-art.js`
+- `public/js/lx/tier-art.js`
+- `public/js/lx/tier-badge.js`
+- `public/js/shell/settings-streak.js`
+- `public/js/shell/study.js`
+- `public/js/study/after-answer.js`
+- `public/js/study/attribute.js`
+- `public/js/study/concept-picture.js`
+- `public/js/study/concept-shape.js`
+- `public/js/study/course-network.js`
+- `public/js/study/course-now.js`
+- `public/js/study/course-progress.js`
+- `public/js/study/deck-steps.js`
+- `public/js/study/deck.js`
+- `public/js/study/gap-marks.js`
+- `public/js/study/ladder.js`
+- `public/js/study/learn-map-view.js`
+- `public/js/study/learn-more.js`
+- `public/js/study/learn-page.js`
+- `public/js/study/learn-senses.js`
+- `public/js/study/lesson-summary.js`
+- `public/js/study/path-layout.js`
+- `public/js/study/path-page.js`
+- `public/js/study/placement.js`
+- `public/js/study/plan.js`
+- `public/js/study/rule-examples.js`
+- `public/js/study/session.js`
+- `public/js/study/stop-page.js`
+- `public/js/study/stop-rules.js`
+- `public/js/study/subjects.js`
+- `public/js/study/typed.js`
+- `public/js/study/warm-idle.js`

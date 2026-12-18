@@ -13,8 +13,10 @@ import { record } from "../study/progress.js";
 import { hearsAnything, speakWord, stopSpeaking, unlockAudio } from "../study/voice.js";
 import { loadPictures, pictureNode } from "../study/pictures.js";
 import { dayKey } from "../know/streak.js";
-import { DEFAULT_BATCH, learnBatch, nextBatch } from "./learn.js";
-import { DEFAULT_REVIEW, dueWords, moreDue, reviewSession, testSet } from "./reviews.js";
+import { holdReload } from "../lx/reload-holds.js";
+import { learnBatch, nextBatch } from "./learn.js";
+import { dueWords, moreDue, reviewSession, testSet } from "./reviews.js";
+import { batchSize, reviewSize } from "./settings.js";
 import { hubBadge } from "./badge.js";
 import { hubMemories } from "./hub-data.js";
 
@@ -58,6 +60,8 @@ export function openVocabSession(start) {
   document.body.append(cover);
   unlockAudio();
   const hash = location.hash;
+  // An app update waits while it's open (shell/new-version.js): a reload would cut the session short.
+  const releaseReload = holdReload("session");
   // A tap that lands within a moment of the screen changing was meant for the screen before (a double tap on Check, or on "I don't know"
   // where "I know this" was): it's let go.
   const SETTLE = 300;
@@ -77,6 +81,7 @@ export function openVocabSession(start) {
   };
   const close = () => {
     clearTimeout(saying);
+    releaseReload();
     stopSpeaking();
     cover.remove();
     removeEventListener("hashchange", onHash);
@@ -96,12 +101,12 @@ export function openVocabSession(start) {
     sound = hearsAnything();
     const planted = (unit) => memories.has(unit);
     if (next.kind === "learn") {
-      const batch = nextBatch(next.set.things, planted, DEFAULT_BATCH, next.first ?? []);
+      const batch = nextBatch(next.set.things, planted, batchSize(), next.first ?? []);
       if (!batch.length) return endScreen({ ...next, planted: [], left: [] });
       const fillers = next.set.things.filter((thing) => planted(thing.unit));
       run = { ...next, batch, before: memories, session: learnBatch(batch, { pool: data.pool, isWord: data.isWord, seed, sound, fillers, id: `${seed}:${++runs}` }), answered: 0 };
     } else if (next.kind === "review") {
-      const things = next.due.slice(0, DEFAULT_REVIEW).map((unit) => data.byUnit.get(unit)).filter(Boolean);
+      const things = next.due.slice(0, reviewSize()).map((unit) => data.byUnit.get(unit)).filter(Boolean);
       run = { ...next, things, before: memories, session: reviewSession(things, memories, { pool: data.pool, isWord: data.isWord, seed, sound }), firsts: 0 };
     } else {
       const things = next.set.things.filter((thing) => !planted(thing.unit));
@@ -293,7 +298,7 @@ export function openVocabSession(start) {
         left.length ? el("p", { class: "lx-hub-small" }, t("study.vocab.leftNote", { count: left.length })) : null,
         remaining ? el("p", { class: "lx-hub-small" }, t("study.vocab.setLeft", { set: done.set.title, count: remaining })) : null,
       ];
-      if (remaining) buttons.push(el("button", { type: "button", class: "lx-hub-go", onclick: () => begin({ kind: "learn", data, set: done.set, first: left }) }, t("study.vocab.moreNew", { count: Math.min(remaining, DEFAULT_BATCH) }), icon("chevron")));
+      if (remaining) buttons.push(el("button", { type: "button", class: "lx-hub-go", onclick: () => begin({ kind: "learn", data, set: done.set, first: left }) }, t("study.vocab.moreNew", { count: Math.min(remaining, batchSize()) }), icon("chevron")));
       buttons.push(reviewButton());
     } else if (done.kind === "review") {
       const { right, wrong } = done.session.results();
@@ -308,7 +313,7 @@ export function openVocabSession(start) {
         wrong.length ? el("h2", { class: "lx-hub-label" }, t("study.vocab.backOne", { count: wrong.length })) : null,
         wrong.length ? el("p", { class: "lx-hub-small", lang }, wrong.map((unit) => shown(data.byUnit.get(unit))).join(", "), " · ", t("study.vocab.comeBackSoon")) : null,
       ];
-      if (more) buttons.push(el("button", { type: "button", class: "lx-hub-go", onclick: () => begin({ kind: "review", data, due: dueWords(after, Date.now(), dayKey(Date.now())).filter((unit) => data.byUnit.has(unit)) }) }, t("study.vocab.reviewMore", { count: Math.min(more, DEFAULT_REVIEW) }), icon("chevron")));
+      if (more) buttons.push(el("button", { type: "button", class: "lx-hub-go", onclick: () => begin({ kind: "review", data, due: dueWords(after, Date.now(), dayKey(Date.now())).filter((unit) => data.byUnit.has(unit)) }) }, t("study.vocab.reviewMore", { count: Math.min(more, reviewSize()) }), icon("chevron")));
     } else {
       const { right, wrong } = done.session.results();
       content = [
@@ -317,7 +322,7 @@ export function openVocabSession(start) {
         el("p", {}, t("study.vocab.testExplained", { right: right.length, wrong: wrong.length })),
         el("ul", { class: "lx-hub-words" }, done.things.map((thing) => row(thing, right.includes(thing.unit) ? hubBadge(5, { size: 24 }) : el("span", { class: "lx-hub-small" }, t("study.vocab.toLearnShort"))))),
       ];
-      if (wrong.length) buttons.push(el("button", { type: "button", class: "lx-hub-go", onclick: () => begin({ kind: "learn", data, set: done.set, first: wrong }) }, t("study.vocab.learnThese", { count: Math.min(wrong.length, DEFAULT_BATCH) }), icon("chevron")));
+      if (wrong.length) buttons.push(el("button", { type: "button", class: "lx-hub-go", onclick: () => begin({ kind: "learn", data, set: done.set, first: wrong }) }, t("study.vocab.learnThese", { count: Math.min(wrong.length, batchSize()) }), icon("chevron")));
     }
     buttons.push(doneButton);
     fill(body, el("div", { class: "lx-hub-end" }, ...content));

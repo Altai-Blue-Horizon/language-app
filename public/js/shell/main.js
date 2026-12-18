@@ -1,13 +1,10 @@
-// The app: three tabs (Practice, Learn, Me) and Settings, on hash routes:
-//   #today · #study · #study/path[/<lesson>] ·
-//   #study/session/<mode>[/<arg>][?from=today|know|path] ·
-//   #know · #know/<unit> · #know/skills ·
-//   #know/list/<kind>/<skill> · #know/grammar · #know/common · #know/words/<start> · #know/week · #know/days ·
-//   #settings[/<section>]
-// An address of no page opens Home (#today, the address from before it was called Home). Read, Translate, the AI section, Practice and Explore
-// are parked (parked/): their addresses open Home until they come back.
-// Built from the design system (lx/ui.js) under the person's appearance (lx/theme.js). A session opens over the
-// Study page, so closing it lands back where you were.
+// The app (strategy, "The first launch"; mockups approved 15 Dec 2026): three tabs, Map, Vocabulary and Statistics, the profile at the top
+// right, and Settings, on hash routes:
+//   #map · #vocab · #vocab/set/<id> · #vocab/word/<unit> · #stats · #settings[/<section>] (the profile and the settings)
+// An address of no page opens the Vocabulary hub (HOME). The old Practice, Learn and Me tabs are parked (parked/old-tabs), and so is
+// everything parked before them: their addresses open HOME until they come back.
+// Built from the design system (lx/ui.js) under the person's appearance (lx/theme.js). The hub's sessions open over its page
+// (vocab/session-page.js), so closing one lands back where you were.
 
 // First, so it's listening before anything else runs: what breaks reaches us, cleaned (lx/error-report.js).
 import "../lx/error-report.js";
@@ -17,27 +14,23 @@ import * as theme from "../lx/theme.js";
 import * as motion from "../lx/motion.js";
 import { allEvidence, loadProgress } from "../study/progress.js";
 import { loadWordIndex } from "../know/word-index.js";
-import { loadPlanKept } from "../study/plan-kept.js";
 import { loadPacks, onPacksChange, syncLibraryPacks } from "../study/packs.js";
 import { LANGUAGES } from "../lang/index.js";
 import { loadClips } from "../study/clips.js";
 import { startYourPacks } from "../study/pack-changes.js";
 import { startSync, syncNow } from "../sync.js";
 import { loadFrequency } from "../study/frequency.js";
-import { warmWhileIdle } from "../study/warm-idle.js";
 import { fromFor, learning, learningFrom, onLearningChange, setLearning } from "../study/learning.js";
-import { runSession } from "../study/session.js";
 import { SignedOut, whoAmI } from "./api.js";
-import { renderStudy } from "./study.js";
 import { watchForUpdates } from "./new-version.js";
 import { renderSettings } from "./settings.js";
 import { mayNeedWelcome, needsWelcome, openWelcome } from "./welcome.js";
 import { applyInterface, onInterfaceShown, speaks } from "./interface-language.js";
 import { htmlDir, htmlLang, languageLabel, t } from "../lx/i18n.js";
 import { watchLook } from "./look-watch.js";
-import { renderToday } from "../know/today.js";
-import { renderKnow } from "../know/page.js";
 import { renderVocab } from "../vocab/hub-page.js";
+import { renderMap } from "../vocab/map-page.js";
+import { renderStats } from "../vocab/stats-page.js";
 import { copyOf, followSwipeBack, picture, slide as slidePage } from "./page-slide.js";
 
 // How long a fresh device's start waits for the account's own copy of its progress (sync.js) before asking what to learn.
@@ -78,32 +71,30 @@ async function bringProgress(started) {
   if (!splash) drop();
 }
 
-const PAGES = { today: "Practice", study: "Learn", vocab: "Vocabulary", know: "Me" };
-// Practice, Learn and Me (strategy "The app's tabs"; Rafael, 13 Dec 2026): Practice is Home's page (the app opens on it), Learn is Study's
-// (the map, for a language with a course: study/learn-page.js), Me is Knowledge's (your words, your statistics). Explore is parked
-// (parked/packs-and-explore).
+// Each tab's name, through the translation system.
+const PAGES = { map: () => t("study.vocab.mapTitle"), vocab: () => t("study.vocab.title"), stats: () => t("study.vocab.statsTitle") };
+// Map, Vocabulary and Statistics (strategy, "The first launch": the map with its word sets, the Vocabulary hub, Statistics; Rafael, 18 Dec
+// 2026: the switch). The app opens on the hub, where the learning is. The profile is Settings' first page, behind the header's round button.
+const HOME_TAB = "vocab";
+const HOME = `#${HOME_TAB}`;
 const tabs = () => [
-  ["today", "Practice", "refresh"],
-  ["study", "Learn", "compass"],
-  // The Vocabulary hub (strategy, "The first launch"; vocab/hub-page.js), beside the old tabs until the app around it comes (launch step 7).
-  ["vocab", "Vocabulary", "book"],
-  ["know", "Me", "user"],
+  ["map", PAGES.map(), "compass"],
+  ["vocab", PAGES.vocab(), "book"],
+  ["stats", PAGES.stats(), "chart"],
 ];
 // The tab a page lives under: every page has its own now (Read, AI and Practice, which lived under another, are parked).
 const tabOf = (page) => page;
-const SETTINGS_TAB = ["settings", "Settings", "gear"];
+const settingsTab = () => ["settings", t("study.vocab.profile"), "gear"];
 // The tab lit for a page: its own.
 const litTab = ({ tab }) => (tab === "settings" ? "settings" : tabOf(tab));
 
 const state = {
   me: null,
   view: null, // the page in view: { key, tab, host, view, scroll } (main.js views)
-  session: null,
-  closing: false,
-  lastTab: "#today",
-  lastTabName: "Practice",
+  lastTab: HOME,
+  lastTabName: "",
   // The screen before Settings, by its route (Settings → Report a bug says it, as lx/bug-rules.js cleanContext keeps it: its names only).
-  lastScreen: "/app/#today",
+  lastScreen: `/app/${HOME}`,
   installPrompt: null,
   swiping: false, // a swipe back went: its pop is already drawn
   pending: null, // a picture of the page that left, until the page arriving is drawn and slides in
@@ -114,11 +105,11 @@ const state = {
 // a push) or back (an earlier one: a pop). Each entry keeps where its page was scrolled to, which back puts it at
 // again, and a picture of its page, which a swipe back shows underneath. In memory: a restart starts them again.
 const nav = { i: 0, routes: [], scrolls: [], pictures: [] };
-const routeOf = (hash) => `#${String(hash ?? "").replace(/^#\/?/, "").split("?")[0] || "today"}`;
+const routeOf = (hash) => `#${String(hash ?? "").replace(/^#\/?/, "").split("?")[0] || HOME_TAB}`;
 /** The tab a route is under (its tab's own id; Settings is its own). */
 function tabOfRoute(route) {
   const first = routeOf(route).slice(1).split("/")[0];
-  const tab = first in PAGES || first === "settings" ? first : "today";
+  const tab = first in PAGES || first === "settings" ? first : HOME_TAB;
   return tab === "settings" ? "settings" : tabOf(tab);
 }
 let swipe = null;
@@ -171,27 +162,26 @@ function phoneHasItsOwnBack() {
   noAppSwipe = true;
 }
 let noAppSwipe = false;
-const SESSION = /^#study\/session(\/|$)/;
-/** A tab's own page (Practice, Learn, Me, Settings' menu). */
+/** A tab's own page (Map, Vocabulary, Statistics, Settings' menu). */
 function isTabsOwnPage(route) {
   const [first, ...rest] = routeOf(route).slice(1).split("/");
   return rest.length === 0 && (first === "settings" || tabs().some(([id]) => id === first));
 }
-/** The entry a back goes to from here, when one may: the one before, never a session (going back into one would open it again). */
+/** The entry a back goes to from here, when one may: the one before. */
 function backEntry() {
   const route = nav.routes[nav.i - 1];
-  if (route === undefined || SESSION.test(route)) return null;
+  if (route === undefined) return null;
   return { i: nav.i - 1, route };
 }
 /** A tab's own page reached from another tab: the history goes back to its first entry, and that entry becomes this page. */
 function startAfresh() {
-  const href = location.hash || "#today";
+  const href = location.hash || HOME;
   if (nav.i === 0) return; // (the app opened on it: nothing before it to keep)
-  const home = routeOf(href) === "#today";
+  const home = routeOf(href) === HOME;
   // Already Home and then this tab's page.
-  if (!home && nav.i === 1 && nav.routes[0] === "#today") return;
+  if (!home && nav.i === 1 && nav.routes[0] === HOME) return;
   // To the first entry (Home's, or to become Home's), or straight to the second when the first is Home's already.
-  const to = !home && nav.routes[0] === "#today" ? 1 : 0;
+  const to = !home && nav.routes[0] === HOME ? 1 : 0;
   afresh = { href, home, phase: to === 0 ? "first" : "tab", expect: to, overtaken: null, from: nav.i, length: history.length, pressed: null };
   stepTo(to);
   setTimeout(() => {
@@ -203,7 +193,7 @@ function startAfresh() {
       afresh = null;
       for (const list of [nav.routes, nav.scrolls, nav.pictures]) list.length = 0;
       nav.i = 0;
-      nav.routes[0] = "#today";
+      nav.routes[0] = HOME;
       location.hash = href;
     }
     // (A history shorter than the app's record, which nothing should make: this entry stays as it is.)
@@ -224,7 +214,7 @@ function finishAfresh({ moved = true } = {}) {
   const i = home ? 0 : 1;
   history.replaceState({ ...(history.state ?? {}), lx: { i } }, "", href);
   nav.i = i;
-  nav.routes[0] = "#today";
+  nav.routes[0] = HOME;
   nav.routes[i] = routeOf(href);
 }
 // What the checks read (scripts/back-check.mjs): the app's record of the history, against the browser's.
@@ -259,7 +249,7 @@ function goBackTo(href) {
 addEventListener("click", (event) => {
   const link = event.target instanceof Element && event.target.closest('a[href^="#"]');
   if (!link || event.defaultPrevented || event.button > 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-  if (link.getAttribute("href") === (location.hash || "#today")) event.preventDefault();
+  if (link.getAttribute("href") === (location.hash || HOME)) event.preventDefault();
   else pressedLink = { href: link.getAttribute("href"), at: performance.now() };
 });
 
@@ -302,7 +292,13 @@ function parseRoute() {
     }
   };
   const parts = path.split("/").filter(Boolean).map(decode);
-  const tab = parts[0] && (parts[0] in PAGES || parts[0] === "settings") ? parts[0] : "today";
+  // An address of no page (an old one: #today, #study/…, #know): the hub, under its own address. (#welcome, the first run opened to look at,
+  // shows the hub under it and keeps its address: the start reads it.)
+  if (parts[0] && !(parts[0] in PAGES) && parts[0] !== "settings" && parts[0] !== "welcome") {
+    history.replaceState(history.state, "", HOME);
+    return parseRoute();
+  }
+  const tab = parts[0] && parts[0] !== "welcome" ? parts[0] : HOME_TAB;
   return { tab, rest: parts.slice(1), params: Object.fromEntries(new URLSearchParams(query)), path: `${tab}/${parts.slice(1).join("/")}` };
 }
 
@@ -479,49 +475,10 @@ function setTabs(active) {
   // The same tabs: the bubble moves over, from wherever it is. Different tabs (Read and AI swapped): a new bar.
   const key = tabs().map(([id]) => id).join();
   if (tabBar.isConnected && tabBar.lxKey === key) return tabBar.lxSetActive(active);
-  const next = ui.tabBar(tabs(), active, { settings: SETTINGS_TAB });
+  const next = ui.tabBar(tabs(), active, { settings: settingsTab() });
   next.lxKey = key;
   if (tabBar.isConnected) tabBar.replaceWith(next);
   tabBar = next;
-}
-
-/**
- * entrance: "push" when it follows a session that was up (the next one from a summary), else "up" (shell sessions are covers: session.js); "now"
- * when the phone made the move and animated it itself (its swipe forward): no move of the app's, and a session that was up goes at once too.
- */
-function openSession(rest, params = {}, entrance = state.session ? "push" : "up") {
-  const [, mode = "quick", ...args] = rest;
-  closeSession({ push: entrance === "push", now: entrance === "now" });
-  state.sessionRoute = rest.join("/");
-  // A session started from Today, the Knowledge page or the path goes back there when it's over (Study otherwise).
-  const back = params.from === "today" ? "#today" : params.from === "know" ? "#know" : params.from === "path" ? "#study/path" : params.from === "settings" ? "#settings/study" : "#study";
-  state.session = runSession(app, mode, args.join("/") || undefined, {
-    entrance,
-    onExit: () => {
-      state.session = null;
-      if (state.closing) return;
-      if (location.hash.startsWith("#study/session")) location.hash = back;
-      // The Study page underneath shows the new numbers.
-      render(true);
-    },
-    // Keep going after a finished day: the same run, with the next lesson's words.
-    onRestart: (next) => {
-      state.session = null;
-      openSession(next ? [...rest.slice(0, 2), next] : rest, params, "push");
-    },
-  });
-}
-
-// Ends a session because the route moved away from it (not because the person closed it). now: at once, with no move of its own.
-function closeSession({ push = false, now = false } = {}) {
-  if (!state.session) return;
-  state.closing = true;
-  try {
-    state.session.end({ push, now });
-  } finally {
-    state.closing = false;
-    state.session = null;
-  }
 }
 
 // Each tab's own page, kept while you're elsewhere: { key, tab, host, view, scroll }. Coming back to a tab shows it at
@@ -529,16 +486,8 @@ function closeSession({ push = false, now = false } = {}) {
 // drawn again from nothing. Each page draws into a host of its own (.lx-view), so one kept off the screen can never
 // draw over the page in view.
 const views = new Map();
-// The pages kept: each tab's, and Settings' menu (Practice and the rest are pages under a tab, built when opened).
-const KEPT_TABS = new Set(["today", "study", "vocab", "know", "settings"]);
-// The pages that take the wider column on a wide screen (data-column="wide" on the app: shell.css, 1280 and up): the grids, Study's and
-// Knowledge's own pages, Your words, the days. Their lists and forms (the path) keep the 720 column: a list's switches sat 900 px from their names at 960 (the director, 9 Nov 2026). The column's move
-// between the two rides the page's push.
-const WIDE_PAGES = new Set(["study", "know", "know/words", "know/days", "know/ideas"]);
-// The pages that are one block centered as a whole on a wide screen (data-column="center": shell.css, 1280 and up), their way back with them,
-// not a 720 column at the frame's start: the path (Where you are), whose winding path sat left of the middle of its ground (the director,
-// 11 Nov 2026).
-const CENTER_PAGES = new Set(["study/path"]);
+// The pages kept: each tab's, and Settings' menu (a set's or a word's page is built when it's opened).
+const KEPT_TABS = new Set(["map", "vocab", "stats", "settings"]);
 // Settings on a wide screen (1280 and up, the sidebar's): its menu in a pane of its own beside the page it opened (data-split="settings" on the
 // app: shell.css), its row lit, as a computer's settings are. Settings itself opens its first page (Account) there: its menu alone would be the
 // pane twice. The menu's way back to the menu is the pane beside it, so a first page has no back pill; a page further in keeps its own.
@@ -552,8 +501,8 @@ function placeAside(on, rest) {
   }
   if (!aside) {
     // (Not a page's view, .lx-view: no scene after it, and never taken for the page in view.)
-    const host = el("nav", { class: "lx-settings-aside", "aria-label": "Settings" });
-    aside = { host, view: build(host, "settings", [], {}, { inSession: false }) };
+    const host = el("nav", { class: "lx-settings-aside", "aria-label": t("study.vocab.profile") });
+    aside = { host, view: build(host, "settings", [], {}) };
   } else aside.view.refresh?.();
   if (page.firstElementChild !== aside.host) page.prepend(aside.host);
   app.setAttribute("data-split", "settings");
@@ -678,12 +627,11 @@ function shown(host) {
  * at most). place(): puts the page where it opens when that isn't its top (a card it was opened at), called while it's still unseen, right
  * before its first frame, so it never shows its top first and then scrolls.
  */
-function build(host, tab, rest, params, { inSession }) {
-  if (tab === "study") return renderStudy(host, inSession ? (params.from === "path" ? ["path"] : []) : rest, params);
+function build(host, tab, rest, params) {
   if (tab === "settings") return renderSettings(host, rest, ctx, params);
-  if (tab === "today") return renderToday(host);
-  if (tab === "vocab") return renderVocab(host, rest);
-  return renderKnow(host, rest, { asTab: true });
+  if (tab === "map") return renderMap(host);
+  if (tab === "stats") return renderStats(host);
+  return renderVocab(host, rest);
 }
 
 /**
@@ -725,28 +673,11 @@ function render(force = false, { kind = null, from = nav.i, replaced = false, sy
   // A swipe back that went: the page it moved off the screen is put back once the route is drawn, whichever way that goes.
   const swiped = state.swiping;
   let swipePlaced = false;
-  const inSession = tab === "study" && rest[0] === "session";
-  // A session sits over the Study page, so they share its key: opening one doesn't rebuild the page.
-  // Know draws as a tab of its own or as a page under Today (Settings → Appearance), so which it is goes in its key.
-  const asTab = "";
-  // A session started from the path (?from=path) sits over the path itself, so it shares the path's key: the path stays under it, as it was.
-  const overPath = inSession && params.from === "path";
-  // (Study's own page is "study/?": a session's key is that, so Study stays as it was under it, scrolled where you were. It was "study/", and
-  // every session built Study again under it and again after it, at its top: 6 Nov 2026, in and out of a game after scrolling jumped.)
-  const key = overPath ? "study/path?" : inSession ? "study/?" : `${path}?${new URLSearchParams(params)}${asTab}`;
+  const key = `${path}?${new URLSearchParams(params)}`;
   if (tab !== "settings") {
-    state.lastTab = inSession ? "#study" : `#${tab}`;
-    state.lastTabName = PAGES[tab] ?? "Practice";
+    state.lastTab = `#${tab}`;
+    state.lastTabName = (PAGES[tab] ?? PAGES[HOME_TAB])();
     state.lastScreen = `/app/#${path}`;
-  }
-  // Whether a session was over the page as this began (a move from under one never slides).
-  const wasOver = Boolean(state.session);
-  // Leaving a session by the route (Back, the phone's back): the page kept under it shows the new numbers, drawn again in place. A back the
-  // phone made and animated itself (its swipe from the edge) has already shown that page: the session goes in this frame, never slid down
-  // over it (8 Nov 2026).
-  if (!inSession && state.session) {
-    closeSession({ now: system && PHONE_ANIMATES_ITS_BACK });
-    force = true;
   }
 
   if (force || state.view?.key !== key) {
@@ -755,21 +686,20 @@ function render(force = false, { kind = null, from = nav.i, replaced = false, sy
     const changed = state.view?.key !== key;
     // Come to from another tab (a tab tapped, a link to another tab's page).
     const fromAnotherTab = changed && Boolean(state.view) && tabOf(state.view.tab) !== tabOf(tab);
-    // The same page drawn again (a session closed over it), when it has a quieter way than being built again: it stays, and draws itself again where
-    // it's scrolled to. (Built again, it showed nothing until it was drawn: the path, coming back from a lesson, was black for a moment.)
+    // The same page drawn again (forced), when it has a quieter way than being built again: it stays, and draws itself again where it's
+    // scrolled to.
     const redrawsItself = !changed && Boolean(state.view?.view?.refresh) && views.get(state.view.tab) !== state.view;
     // The page leaving: a tab's own page is kept as it is (where it's scrolled to as well), off the screen; any other
     // stops following what it listened to and goes. One drawn again in place (the same route, forced) goes too.
     const leaving = state.view?.host && !redrawsItself ? state.view : null;
     const leavingKept = Boolean(leaving) && views.get(leaving.tab) === leaving;
-    // Between two pages of one tab, not from under a session, nor after a swipe back (it drew the move), the
-    // pages slide; anything else comes in as before.
+    // Between two pages of one tab, not after a swipe back (it drew the move), the pages slide; anything else comes in as before.
     state.pending?.remove();
     state.pending = null;
     const afterSwipe = state.swiping;
     state.swiping = false;
     // (Settings' pages beside its menu change in place, as a computer's do.)
-    const slideKind = changed && kind && !afterSwipe && !wasOver && leaving && !inSession && motion.motionOn() && !(system && PHONE_ANIMATES_ITS_BACK) && !(tab === "settings" && SPLIT.matches) &&
+    const slideKind = changed && kind && !afterSwipe && leaving && motion.motionOn() && !(system && PHONE_ANIMATES_ITS_BACK) && !(tab === "settings" && SPLIT.matches) &&
       (state.lit ?? (leaving.tab === "settings" ? "settings" : tabOf(leaving.tab))) === litTab({ tab, rest, params }) ? kind : null;
     // A picture of the page leaving, made only if the arriving one has to be waited for (reveal's held): from its host as it was, in this task.
     let held = null;
@@ -789,9 +719,8 @@ function render(force = false, { kind = null, from = nav.i, replaced = false, sy
       if (leavingKept) leaving.view.hide?.();
       else leaving.view.dispose?.();
     }
-    // A tab's own page (no sub-page), and the page a session opens over: kept while you're elsewhere.
-    // (Not the path under a session started from it: that's the path's own page, not Study's, and it draws itself again when the session's over.)
-    const kept = KEPT_TABS.has(tab) && ((inSession && !overPath) || rest.length === 0);
+    // A tab's own page (no sub-page): kept while you're elsewhere.
+    const kept = KEPT_TABS.has(tab) && rest.length === 0;
     let entry = redrawsItself ? state.view : kept ? views.get(tab) : null;
     if (entry && entry.key !== key) {
       entry.view.dispose?.();
@@ -801,7 +730,7 @@ function render(force = false, { kind = null, from = nav.i, replaced = false, sy
     }
     let built = false;
     if (entry && !changed && force && !entry.view.refresh) {
-      // Asked to draw it again (a session closed over it), and it has no quieter way: built again.
+      // Asked to draw it again, and it has no quieter way: built again.
       entry.view.dispose?.();
       entry.host.remove();
       views.delete(tab);
@@ -810,7 +739,7 @@ function render(force = false, { kind = null, from = nav.i, replaced = false, sy
     if (!entry) {
       const host = el("div", { class: "lx-view" });
       page.append(host);
-      entry = { key, tab, host, scroll: 0, view: build(host, tab, rest, params, { inSession }) };
+      entry = { key, tab, host, scroll: 0, view: build(host, tab, rest, params) };
       if (kept) views.set(tab, entry);
       built = true;
     } else {
@@ -822,16 +751,11 @@ function render(force = false, { kind = null, from = nav.i, replaced = false, sy
       else entry.view.refresh?.({ now: true });
     }
     state.view = entry;
-    // (The page under a session: its own.)
-    const column = overPath ? "study/path" : inSession ? "study" : [tab, ...rest].join("/");
-    if (WIDE_PAGES.has(column)) app.setAttribute("data-column", "wide");
-    else if (CENTER_PAGES.has(column)) app.setAttribute("data-column", "center");
-    else app.removeAttribute("data-column");
     placeAside(tab === "settings" && SPLIT.matches, rest);
     setHeader(entry.view.title, entry.view.back);
     setTabs(litTab({ tab, rest, params }));
     document.title = `${entry.view.title} · ${t("core.appName")}`;
-    if (changed && !inSession) {
+    if (changed) {
       // The page scrolls in its own area (shell.css): a page kept goes back to where it was, a new one to the top, and
       // one gone back to where it was left (this entry's scroll).
       page.scrollTop = built ? 0 : entry.scroll;
@@ -872,23 +796,14 @@ function render(force = false, { kind = null, from = nav.i, replaced = false, sy
       else place();
     }
   }
-  if (tab === "today" && state.swiping) {
+  if (tab === HOME_TAB && state.swiping) {
     state.swiping = false;
     swipe?.settle();
   }
-  // Nothing else here put it back (no new page drawn, or a session opened over it): now.
+  // Nothing else here put it back (no new page drawn): now.
   if (swiped && !swipePlaced) {
     state.swiping = false;
     swipe?.settle();
-  }
-  // A different session's link while one is open replaces it.
-  // The page under a session where it was when the session opened: opening one can shorten how far the page scrolls (the tab bar goes), and it
-  // came back higher than it was left (6 Nov 2026). Put back once that page is in view again.
-  if (inSession && !state.session) state.under = { key: state.view?.key, y: page.scrollTop };
-  if (inSession && (!state.session || state.sessionRoute !== rest.join("/"))) openSession(rest, params, system && PHONE_ANIMATES_ITS_BACK ? "now" : undefined);
-  if (!inSession && state.under) {
-    if (state.view?.key === state.under.key && Math.abs(page.scrollTop - state.under.y) > 1) page.scrollTop = state.under.y;
-    state.under = null;
   }
 }
 
@@ -900,7 +815,7 @@ const ctx = {
     return state.lastTab;
   },
   get lastTabName() {
-    return state.lastTabName;
+    return state.lastTabName || PAGES[HOME_TAB]();
   },
   get lastScreen() {
     return state.lastScreen;
@@ -1059,7 +974,7 @@ function followKeyboard() {
 function drawFrame() {
   const route = parseRoute();
   const { tab, rest } = route;
-  setHeader(tab !== "settings" && rest.length === 0 ? (PAGES[tab] ?? "") : "");
+  setHeader(tab !== "settings" && rest.length === 0 ? (PAGES[tab]?.() ?? "") : "");
   setTabs(litTab(route));
   app.append(...frameParts());
   document.getElementById("root").replaceChildren(app);
@@ -1125,10 +1040,9 @@ async function start() {
   };
   swipe = followSwipeBack({
     page,
-    enabled: () => (installed() || checking()) && !noAppSwipe && !systemSwipes() && !afresh && !state.session && !document.documentElement.hasAttribute("data-scroll-lock") && !document.documentElement.hasAttribute("data-keyboard"),
+    enabled: () => (installed() || checking()) && !noAppSwipe && !systemSwipes() && !afresh && !document.documentElement.hasAttribute("data-scroll-lock") && !document.documentElement.hasAttribute("data-keyboard"),
     underneath: () => {
-      // Only to the page you came from in this tab, never back into a session (backEntry): closing one goes to its page as a new
-      // entry, so the entry before is the session you've finished, and going back there opens it again.
+      // Only to the page you came from in this tab (backEntry).
       const before = backEntry();
       const shot = before && nav.pictures[before.i];
       if (!shot || tabOfRoute(before.route) !== tabOfRoute(nav.routes[nav.i])) return null;
@@ -1148,15 +1062,14 @@ async function start() {
   // (Which recordings of your packs are on this device, so they play at once: study/clips.js.)
   // Who you are: the server's answer, or with no network the last one kept on this device (api.js whoAmI).
   // The word index's kept snapshot comes with the evidence, so a start reads it instead of replaying the evidence (know/word-index.js).
-  // The language's frequency list comes with them too: Home's first plan orders new words by it, and a list arriving after that draw had the
+  // The language's frequency list comes with them too (Lexicommons' Home ordered new words by it), and a list arriving after the first draw had the
   // path laid out again (a second long task at a year's learner on a slowed phone, 6 Nov 2026). It's waited for FREQUENCY_WAIT ms at most, so a
   // slow or missing list never holds the start: it arrives in the background, as before.
   const listFirst = Promise.race([loadFrequency(learning()), new Promise((resolve) => setTimeout(resolve, FREQUENCY_WAIT))]);
-  // What the plan works out from the study material, kept from the start before (study/plan-kept.js), comes with them too.
   // Tinta's drawing too, so every page's Tinta is drawn in the frame the page goes in: TINTA_WAIT ms at most, and past that a page's Tinta
   // holds its place with its kept first frame (character/firsts.js) until it comes.
   const tintaFirst = Promise.race([tintaComing.catch(() => {}), new Promise((resolve) => setTimeout(resolve, TINTA_WAIT))]);
-  const [me] = await Promise.all([whoAmI(), loadProgress(), loadPacks(), loadClips(), loadWordIndex(), loadPlanKept(), listFirst, tintaFirst]);
+  const [me] = await Promise.all([whoAmI(), loadProgress(), loadPacks(), loadClips(), loadWordIndex(), listFirst, tintaFirst]);
   state.me = me;
   // Public packs (the starter first) from the open library, in the background: studying starts on what this device has.
   // On a first run, once it's known which language: a device learning Spanish has no use for Dutch's word bands (welcome.js).
@@ -1182,7 +1095,7 @@ async function start() {
     let at = history.state?.lx?.i;
     if (goingTo && performance.now() - goingTo.at > 3000) goingTo = null;
     // (Not a link's own new entry, pressed since the step began: pressedLink.)
-    const linked = Boolean(goingTo && pressedLink && pressedLink.at >= goingTo.at && (location.hash || "#today") === pressedLink.href);
+    const linked = Boolean(goingTo && pressedLink && pressedLink.at >= goingTo.at && (location.hash || HOME) === pressedLink.href);
     if (typeof at !== "number" && goingTo && history.length === goingTo.length && !linked) {
       at = goingTo.i;
       history.replaceState({ ...(history.state ?? {}), lx: { i: at } }, "");
@@ -1210,7 +1123,7 @@ async function start() {
       if (afresh.overtaken === null && history.length > afresh.length) afresh.overtaken = afresh.from + (history.length - afresh.length);
       // At the first entry for another tab's page: it becomes Home's, and the history steps on to the second, which becomes the tab's page.
       if (afresh.overtaken === null && afresh.phase === "first" && !afresh.home) {
-        history.replaceState({ ...(history.state ?? {}), lx: { i: 0 } }, "", "#today");
+        history.replaceState({ ...(history.state ?? {}), lx: { i: 0 } }, "", HOME);
         afresh.phase = "tab";
         afresh.expect = 1;
         return void stepTo(afresh.expect, at);
@@ -1270,7 +1183,7 @@ async function start() {
     // A new entry before the step back came: the page you pressed is the one you're on (drawn as any new one); the step back, when it
     // comes, is undone (above). (5 Nov 2026: Home, then a page at once, lost the page to Home's address.)
     if (afresh && fresh) afresh.overtaken = nav.i;
-    else if (fresh && isTabsOwnPage(nav.routes[nav.i]) && tabOfRoute(nav.routes[nav.i]) !== tabOfRoute(nav.routes[from] ?? "#today")) startAfresh();
+    else if (fresh && isTabsOwnPage(nav.routes[nav.i]) && tabOfRoute(nav.routes[nav.i]) !== tabOfRoute(nav.routes[from] ?? HOME)) startAfresh();
     // The phone's own move: a step to an entry already made (back, or forward again) that the app didn't take (its steps are marked: appBack).
     render(false, { kind, from, system: !fresh && at !== from && !mine });
   };
@@ -1318,8 +1231,6 @@ async function start() {
   // Which words of the language you're learning are most used (new words come in that order); fetched in the
   // background, fine without.
   loadFrequency(learning());
-  // What a session's first step reads of the study material, worked out while the page is idle (study/warm-idle.js).
-  warmWhileIdle();
 }
 
 if ("serviceWorker" in navigator) {

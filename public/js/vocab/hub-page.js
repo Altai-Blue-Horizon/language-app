@@ -16,7 +16,7 @@ import { onCourseChange } from "../study/course.js";
 import { speakWord } from "../study/voice.js";
 import { dayKey } from "../know/streak.js";
 import { TIER_GAPS } from "./memory.js";
-import { DEFAULT_BATCH } from "./learn.js";
+import { batchSize } from "./settings.js";
 import { hubBadge } from "./badge.js";
 import { hubCounts, hubMemories, hubPictures, hubSets, nextSet, setNumbers, today } from "./hub-data.js";
 import { openVocabSession, thingPicture } from "./session-page.js";
@@ -123,7 +123,7 @@ function setPage(page, data, id) {
         "div",
         { class: "lx-hub-actions" },
         left
-          ? el("button", { type: "button", class: "lx-hub-go", onclick: () => startLearning(data, set) }, t("study.vocab.learnNew", { count: Math.min(left, DEFAULT_BATCH) }), icon("chevron"))
+          ? el("button", { type: "button", class: "lx-hub-go", onclick: () => startLearning(data, set) }, t("study.vocab.learnNew", { count: Math.min(left, batchSize()) }), icon("chevron"))
           : el("p", { class: "lx-muted" }, t("study.vocab.setPlanted")),
         left ? el("button", { type: "button", class: "lx-hub-second", onclick: () => startTest(data, set) }, icon("target"), t("study.vocab.testMe")) : null,
       ),

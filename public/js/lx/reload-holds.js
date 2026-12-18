@@ -1,5 +1,6 @@
-// What a reload would cut short that the page can't see on its own: a download the person started (Whisper's model, Translate's full
-// translator, a book from the shelf) goes on after they leave its page. Each holds the app's one reload of its own (shell/new-version.js)
+// What a reload would cut short that the page can't see on its own: a hub session open over the page (vocab/session-page.js, held as
+// "session"), and a download the person started (Whisper's model, Translate's full translator, a book from the shelf), which goes on after
+// they leave its page. Each holds the app's one reload of its own (shell/new-version.js)
 // while it runs. No imports, so the modules that download stay loadable in Node's tests.
 
 const holds = new Set();

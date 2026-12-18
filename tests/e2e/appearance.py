@@ -41,7 +41,7 @@ try:
         page.add_init_script("localStorage.setItem('lx.welcome.v1', '1'); localStorage.setItem('lx.learning.v1', JSON.stringify({lang:'it',from:'en'}));")
         # The first paint: what theme-boot.js put on before any module ran (read as the document is parsed).
         page.add_init_script("document.addEventListener('readystatechange', () => { if (document.readyState === 'interactive' && !window.__firstPaint) window.__firstPaint = { ready: document.documentElement.getAttribute('data-ready'), theme: document.documentElement.getAttribute('data-theme'), canvas: getComputedStyle(document.documentElement).getPropertyValue('--canvas').trim() }; });")
-        page.goto(f"{BASE}/app/#today", wait_until="networkidle")
+        page.goto(f"{BASE}/app/#vocab", wait_until="networkidle")
         page.wait_for_timeout(1500)
         first = page.evaluate("window.__firstPaint")
         check(first and first["ready"] == "abh" and first["theme"] == "paper" and first["canvas"] == "#f5f2ec", f"a new device's first paint is Blue Horizon ({first})")

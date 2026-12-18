@@ -2,6 +2,15 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 18 Dec 2026 – The switch: Map, Vocabulary, Statistics (Rafael)
+
+Rafael chose to switch at once rather than keep the old tabs until Map and Statistics existed. The shell (shell/main.js) has three tabs and
+opens on the hub (HOME); an old address opens the hub. The profile is Settings' first page, titled Profile, with the hub's sizes at the top
+(the mockup's "Profile and settings"), rather than a second page repeating Settings' rows. The Map's circles open learning in the hub (the
+map has no sessions of its own), a set fully planted its page; its "next" is the first set with no word planted. Statistics works everything
+out from the evidence and the memories each time it's drawn. The old tabs' files stop being loaded and leave the offline shell in this
+change; they move into parked/ with their tests in the next (about 80 old-engine tests read them, and each is moved or adapted with care).
+
 ## 17 Dec 2026, night – Planting as on Memrise, reviews only from memory, a set's tier, the hub's screens (Rafael)
 
 Rafael asked for planting "a bit more like Memrise": several exercises per word in the session, typed twice, then bronze, silver a day

@@ -91,7 +91,7 @@ const go = async (hash, then) => {
   });
   if (then) await then();
 };
-await page.goto(`${BASE}/app/#today`);
+await page.goto(`${BASE}/app/#vocab`);
 await page.waitForSelector('[data-part="tab-bar"]', { state: "attached", timeout: 30_000 });
 await page.waitForTimeout(2000);
 // Some study, so the pages show what a learner sees.

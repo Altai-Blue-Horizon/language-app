@@ -1339,14 +1339,8 @@ export function animateStrength(meter, from, to, { delay = 0 } = {}) {
 
 // ---------- app shell ----------
 
-// The tabs' drawings: Practice (today) its loop, Learn (study) a place on the map, Me (know) the plain person icon (no drawing of its own yet:
-// the icon named by the tab).
-const TAB_SYMBOL = { today: "practice", study: "theme-places", read: "tabs2-read", ai: "tabs2-ai" };
-/** A tab's symbol: one color, from currentColor, so the row and its purple copy draw the same shape. */
-const tabSymbol = (id, iconName) => {
-  const name = TAB_SYMBOL[id];
-  return SYMBOL_NAMES.includes(name) ? symbol(name, { size: 28 }) : icon(iconName);
-};
+/** A tab's drawing: the icon named by the tab (Map, Vocabulary, Statistics have no drawings of their own yet). */
+const tabSymbol = (id, iconName) => icon(iconName);
 
 // How the bubble moves: each edge is a spring, the leading edge quicker than the trailing one, so it stretches as it goes and settles with a little overshoot.
 const LENS = { lead: { k: 620, c: 38 }, trail: { k: 300, c: 29 } };

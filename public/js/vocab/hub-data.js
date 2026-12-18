@@ -12,11 +12,11 @@ import { dayNumber } from "../study/scheduler.js";
 import { realWords, wordSets } from "./sets.js";
 import { counts, setTier, wordMemories } from "./memory.js";
 
-let setsKept = null; // { lang, packs, course, sets, byUnit, setOf, isWord, pool }
+let setsKept = null; // { lang, packs, course, withPictures, units, sets, byUnit, setOf, isWord, pool }
 let memoriesKept = null; // { version, memories }
 
 /**
- * The language's word sets, or null while it has no course here: { sets, byUnit (unit → thing), setOf (unit → set), isWord, pool (every
+ * The language's word sets, or null while it has no course here: { units (the course's, each with its sets), sets, byUnit (unit → thing), setOf (unit → set), isWord, pool (every
  * thing: where wrong choices come from) }.
  */
 export function hubSets(lang = learning()) {
@@ -35,7 +35,9 @@ export function hubSets(lang = learning()) {
       setOf.set(thing.unit, set);
     }
   const withPictures = sets.some((set) => set.things.some((thing) => thing.picture || thing.cardPicture));
-  setsKept = { lang, packs, course, withPictures, sets, byUnit, setOf, isWord: realWords(pack), pool: [...byUnit.values()] };
+  // The course's units, in order, each with its place's name and its word sets (the Map's path).
+  const units = course.plan.units.map((unit, i) => ({ id: unit.id, n: i + 1, title: unit.title, canDo: unit.canDo ?? "", place: course.places?.[unit.place]?.name ?? unit.place, sets: sets.filter((set) => set.unit === unit.id) }));
+  setsKept = { lang, packs, course, withPictures, units, sets, byUnit, setOf, isWord: realWords(pack), pool: [...byUnit.values()] };
   return setsKept;
 }
 
