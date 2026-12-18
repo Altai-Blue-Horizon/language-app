@@ -4,7 +4,7 @@
 // (choices and tiles teach); a miss lowers the tier one step (at most one a day), never below 1; help, hints, letter tiles, choices, fillers and a typing slip's first
 // try count nothing; a passed test starts a word at tier 5; it comes back on the fixed scale, the next day after a miss; the hub's numbers.
 //   node scripts/test-vocab-memory.mjs   (exit 0 = pass)
-//   PLANT=easier|settier|gap|clean|help|jump|picks|filler|twice|miss|oncea|nextday|plant|sameday|scale|typed runs it on a planted mistake in memory.js (each must fail).
+//   PLANT=session|easier|settier|gap|clean|help|jump|picks|filler|twice|miss|oncea|nextday|plant|sameday|scale|typed runs it on a planted mistake in memory.js (each must fail).
 import { readFileSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
@@ -14,6 +14,7 @@ import { dayNumber } from "../public/js/study/scheduler.js";
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const FILE = join(ROOT, "public/js/vocab/memory.js");
 const PLANTS = {
+  session: ["const session = row.session ?? `day ${day}`;", "const session = `day ${day}`;"],
   easier: [" || (row.level ?? RECALL_LEVEL) !== RECALL_LEVEL) continue;", ") continue;"],
   settier: ["tier = Math.min(tier, memories.get(unit)?.tier ?? 0);", "tier = Math.min(tier, memories.get(unit)?.tier ?? Infinity);"],
   gap: ["TIER_GAPS.filter((gap) => days >= gap)", "TIER_GAPS.filter((gap) => days > gap)"],
@@ -77,6 +78,8 @@ const plant = (d = 0, unit = W) => [row(unit, at(d)), row(unit, at(d, 0.2))];
   check("typed right once plants nothing yet", wordMemory(W, [met, picked, tiles, row(W, at(0, 0.3))]) === null, String(tierAfter([met, picked, tiles, row(W, at(0, 0.3))])));
   check("typed right twice the same day plants it at tier 1 (bronze), back the next day", tierAfter([met, picked, tiles, row(W, at(0, 0.3)), row(W, at(0, 0.4))]) === 1 && wordMemory(W, [row(W, at(0, 0.3)), row(W, at(0, 0.4))]).dueDay - wordMemory(W, [row(W, at(0, 0.3)), row(W, at(0, 0.4))]).lastDay === 1);
   check("a typing asked in place of a choice (no fair choice at an easier level) doesn't plant it", wordMemory(W, [row(W, at(0), { level: 0 }), row(W, at(0, 0.1), { level: 1 })]) === null && tierAfter([row(W, at(0), { level: 2 }), row(W, at(0, 0.1), { level: 2 })]) === 1);
+  const sessions = [row(W, at(0), { session: "a" }), row(W, at(0, 1), { session: "b" })];
+  check("typed right once in a session left halfway, once in the next the same day: not planted yet (twice in one session)", wordMemory(W, sessions) === null && tierAfter([...sessions, row(W, at(0, 1.1), { session: "b" })]) === 1);
   check("typed right once one day and once the next plants nothing: twice on one day", wordMemory(W, [row(W, at(0)), row(W, at(1))]) === null);
   const between = [row(W, at(0)), row(W, at(0, 0.1), { filler: true }), row(W, at(0, 0.2), { outcome: "wrong" }), row(W, at(0, 0.3))];
   check("a miss between the two typings keeps the first: planted by the second", tierAfter(between) === 1 && wordMemory(W, [row(W, at(0)), row(W, at(0, 0.1), { filler: true })]) === null);

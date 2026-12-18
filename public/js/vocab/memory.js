@@ -12,6 +12,7 @@
 // Pure: the rows are given, so it runs in Node.
 
 import { dayNumber, kindOf, nextMemory, recallAt } from "../study/scheduler.js";
+import { RECALL } from "./questions.js";
 
 /** The hub's mark on every answer it records (progress.js row field `source`). */
 export const SOURCE = "vocab";
@@ -20,16 +21,12 @@ export const SOURCE = "vocab";
 export const TIER_GAPS = [1, 2, 4, 7, 14, 30, 60, 120, 240];
 export const TIERS = 10;
 /** The words "you can recall" in the hub's numbers: tier 5 (a week) and up. */
-export const RECALL_FROM = 5;
-/** The level of a question that recalls the word (questions.js RECALL), which a row carries as `level`. */
-const RECALL_LEVEL = 2;
-/** A new word is planted by this many right typed answers from memory on one day (strategy, Learning a set: typed twice). */
+const RECALL_FROM = 5;
+/** A new word is planted by this many right typed answers from memory in one learning session (strategy, Learning a set: typed twice). */
 export const PLANT_TYPINGS = 2;
 /** A test passed ("I know this", "Test me on this set": a typed recall row with one of these activities) starts the word here. */
 export const PASSED_ACTIVITIES = new Set(["vocab-know-this", "vocab-test-set"]);
 export const PASSED_TIER = 5;
-/** A choice (which only teaches) has at least this many options. */
-export const LEAST_OPTIONS = 4;
 
 /** The tier a remembered gap of `days` proves (1 for none: the same day proves nothing more). */
 export const provenBy = (days) => 1 + TIER_GAPS.filter((gap) => days >= gap).length;
@@ -51,8 +48,8 @@ export function gradeOf(row) {
 /**
  * One word's memory from its rows (any order; others' rows are ignored), or null while it isn't planted yet.
  * { unit, tier, card, plantedAt, lastAt, lastDay, reviews, lapses, dueDay, recall(at) }; dueDay: the learner's day (scheduler.js dayNumber) it's due on.
- * Planted: by its second right typed answer from memory on one day (PLANT_TYPINGS), or by a passed test (typed once, tier 5). Before
- * that, answers teach but nothing is kept.
+ * Planted: by its second right typed answer from memory in one learning session (PLANT_TYPINGS; a row's `session`, learn.js), or by a
+ * passed test (typed once, tier 5). Before that, answers teach but nothing is kept.
  */
 export function wordMemory(unit, rows) {
   const kind = kindOf(unit);
@@ -66,7 +63,7 @@ export function wordMemory(unit, rows) {
   let lapses = 0;
   let missedDay = null;
   let droppedDay = null; // the day a miss last lowered the tier: at most one step a day
-  const typed = new Map(); // before it's planted: right typed answers from memory, by day
+  const typed = new Map(); // before it's planted: right typed answers from memory, by learning session (rows without one: by day)
   for (const row of mine) {
     const grade = gradeOf(row);
     if (!grade) continue;
@@ -74,10 +71,11 @@ export function wordMemory(unit, rows) {
     if (!memory) {
       // Not planted yet: only typing it right from memory plants it, twice on one day (a passed test once); anything else waits.
       // (A typing asked at an easier level, where no fair choice could be made, isn't one of them: questions.js.)
-      if (grade !== "good" || row.test !== "recall" || row.skill !== "write" || (row.level ?? RECALL_LEVEL) !== RECALL_LEVEL) continue;
+      if (grade !== "good" || row.test !== "recall" || row.skill !== "write" || (row.level ?? RECALL) !== RECALL) continue;
       const passed = PASSED_ACTIVITIES.has(row.activity);
-      typed.set(day, (typed.get(day) ?? 0) + 1);
-      if (!passed && typed.get(day) < PLANT_TYPINGS) continue;
+      const session = row.session ?? `day ${day}`;
+      typed.set(session, (typed.get(session) ?? 0) + 1);
+      if (!passed && typed.get(session) < PLANT_TYPINGS) continue;
       memory = nextMemory(kind, null, row.at, "good", row.day);
       tier = passed ? PASSED_TIER : 1;
       plantedAt = row.at;

@@ -39,9 +39,10 @@ export function nextBatch(things, planted, size = DEFAULT_BATCH, first = []) {
 /**
  * A batch being learned. pool: the things wrong choices come from (the set's, and others of the course); isWord(text): a real word
  * (gradeTyped); fillers: things already planted that may stand between two typings when the batch has nothing else left (the batch's own
- * planted words come first). Returns { ask(), answer(given), knowThis(), skipSpeaking(), done(), progress(), left() }.
+ * planted words come first). id: the session's, on every row it gives, so a word is planted by two typings in this session (memory.js),
+ * never by one typed in a session left earlier. Returns { ask(), answer(given), knowThis(), skipSpeaking(), done(), progress(), left() }.
  */
-export function learnBatch(things, { pool = things, isWord = () => false, seed = "", sound = true, speaking = false, fillers = [] } = {}) {
+export function learnBatch(things, { pool = things, isWord = () => false, seed = "", sound = true, speaking = false, fillers = [], id = `learn ${seed}` } = {}) {
   // level null: its card to come. right: right answers per level (kept after a miss, so one right answer a level down takes it up again).
   // hold: the turn before which it isn't asked (its second typing). card: its card again (the second miss).
   const words = things.map((thing) => ({ thing, level: null, right: [0, 0, 0], misses: 0, card: false, planted: false, out: false, from: 0, hold: 0, n: 0 }));
@@ -102,7 +103,7 @@ export function learnBatch(things, { pool = things, isWord = () => false, seed =
     if (!now) throw new Error("there is no question to answer");
     const { question, word } = now;
     const { thing } = word;
-    const reply = (result, rows = [], { planted = false, left = false } = {}) => ({ result, rows, planted, left, right: thing.text });
+    const reply = (result, rows = [], { planted = false, left = false } = {}) => ({ result, rows: rows.map((row) => ({ ...row, session: id })), planted, left, right: thing.text });
     if (question.kind === "card") {
       if (word.level === null) word.level = RECOGNISE;
       word.card = false;

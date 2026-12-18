@@ -48,6 +48,8 @@ def play(page, wrong=lambda kind, unit, n: False, limit=200):
     asked = []
     for _ in range(limit):
         page.wait_for_selector(".lx-hub-session[data-kind]")
+        # A tap within a moment of the screen changing is let go (a double tap): as a person would, after a moment.
+        page.wait_for_timeout(320)
         kind = page.get_attribute(".lx-hub-session", "data-kind")
         unit = page.get_attribute(".lx-hub-session", "data-unit")
         if kind == "end":
@@ -60,7 +62,7 @@ def play(page, wrong=lambda kind, unit, n: False, limit=200):
             page.screenshot(path=f"/tmp/vocab-q-{kind}.png")
         if kind == "card":
             page.click(".lx-hub-session-foot .lx-hub-go")
-            page.wait_for_timeout(60)
+            page.wait_for_function("(unit) => document.querySelector('.lx-hub-session')?.dataset.kind !== 'card' || document.querySelector('.lx-hub-session')?.dataset.unit !== unit", arg=unit)
             continue
         if kind in ("pick-picture", "pick-means", "pick-word"):
             if miss:
@@ -82,11 +84,12 @@ def play(page, wrong=lambda kind, unit, n: False, limit=200):
             page.fill(".lx-hub-input", "zzz" if miss else TEXT[unit])
             page.click(".lx-hub-session-foot .lx-hub-go")
         page.wait_for_selector(".lx-hub-result")
+        page.wait_for_timeout(320)
         if miss and "miss" not in shots:
             shots.add("miss")
             page.screenshot(path="/tmp/vocab-miss.png")
         page.click(".lx-hub-session-foot .lx-hub-go")
-        page.wait_for_timeout(40)
+        page.wait_for_selector(".lx-hub-result", state="detached")
     return asked
 
 numbers = lambda page: page.eval_on_selector_all(".lx-hub-number strong", "els => els.map((e) => Number(e.textContent))")
@@ -180,6 +183,29 @@ try:
         tiers = page.eval_on_selector_all(".lx-hub-words .lx-hub-badge", "els => els.map((e) => e.getAttribute('aria-label'))")
         check(tiers.count("Tier 5") == len(tested) - 1, f"…the words known start at tier 5 ({tiers})")
 
+        # A double tap on Got it moves one screen on, never two: the cards come in the set's order, so one tap's next card is known first.
+        def open_learning():
+            page.evaluate("location.hash = '#vocab'")
+            page.wait_for_timeout(800)
+            page.click(".lx-hub-actions .lx-hub-second")
+            page.wait_for_selector(".lx-hub-session[data-kind='card']")
+            page.wait_for_timeout(320)
+            return page.get_attribute(".lx-hub-session", "data-unit")
+        first = open_learning()
+        page.click(".lx-hub-session-foot .lx-hub-go")
+        page.wait_for_function("(unit) => document.querySelector('.lx-hub-session')?.dataset.unit !== unit", arg=first)
+        one_on = page.get_attribute(".lx-hub-session", "data-unit")
+        page.wait_for_timeout(320)
+        page.click(".lx-hub-session-head button")
+        page.wait_for_timeout(300)
+        check(open_learning() == first, "closed after one card, the batch starts again where it did")
+        page.dblclick(".lx-hub-session-foot .lx-hub-go")
+        page.wait_for_function("(unit) => document.querySelector('.lx-hub-session')?.dataset.unit !== unit", arg=first)
+        page.wait_for_timeout(400)
+        check(page.get_attribute(".lx-hub-session", "data-unit") == one_on, f"a double tap on Got it moves one screen on, never two ({one_on})")
+        page.click(".lx-hub-session-head button")
+        page.wait_for_timeout(300)
+
         # A miss while learning: the answer shown, the word back a level later.
         page.evaluate("location.hash = '#vocab'")
         page.wait_for_timeout(800)
@@ -195,6 +221,32 @@ try:
         unit = next(iter(missed))
         after = [kind for kind, one in asked[missed[unit]:] if one == unit]
         check(after[:1] in (["pick-word"], ["build"]) and after.count("type") >= 2, f"a miss at a typing: the word comes back a level down, then typed twice ({after})")
+        # Pictures that can't come (offline before they were kept): a question about pictures is asked in words, never as empty tiles.
+        page.route(re.compile(r".*/pictograms/[0-9]+\.png.*"), lambda route: route.abort())
+        page.evaluate("caches.keys().then((keys) => Promise.all(keys.filter((key) => key.includes('pictures')).map((key) => caches.delete(key))))")
+        page.reload(wait_until="networkidle")
+        page.wait_for_timeout(3000)
+        page.wait_for_selector(".lx-hub-set")
+        empty = []
+        def look(kind, unit, n):
+            if kind in ("pick-picture", "pick-means") and page.locator(".lx-hub-session-body [data-part='picture-choices']").count():
+                empty.append(unit)
+            return False
+        asked = []
+        # (Which recognise questions are about pictures is the session's choice: sets are learned until one has come.)
+        for nth in range(2, 8):
+            page.evaluate("location.hash = '#vocab'")
+            page.wait_for_timeout(800)
+            page.click(f".lx-hub-set >> nth={nth}")
+            page.wait_for_timeout(800)
+            page.click(".lx-hub-actions .lx-hub-go")
+            page.wait_for_selector(".lx-hub-session")
+            asked += play(page, wrong=look)
+            page.click(".lx-hub-session-foot .lx-hub-quiet")
+            page.wait_for_timeout(400)
+            if any(kind == "pick-picture" for kind, _ in asked):
+                break
+        check(any(kind == "pick-picture" for kind, _ in asked) and not empty, f"with no pictures, a picture question is asked in words ({sum(kind == 'pick-picture' for kind, _ in asked)} asked, {len(empty)} as empty tiles)")
         check(not errors, f"no errors on the page ({errors})")
         browser.close()
 finally:

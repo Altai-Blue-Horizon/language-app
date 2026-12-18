@@ -8,7 +8,7 @@ const SVG = "http://www.w3.org/2000/svg";
 const COIN = 'circle cx="24" cy="24" r="20"';
 const GEM = 'path d="M24 3 L43 17 L36 43 L12 43 L5 17 Z" stroke-linejoin="round"';
 // [shape, fill, line, number's ink]
-export const BADGES = [
+const BADGES = [
   null,
   [COIN, "#B5713A", "#6E4120", "#FFFFFF"],
   [COIN, "#BCC4CE", "#56606C", "#1C2431"],

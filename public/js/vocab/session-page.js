@@ -10,7 +10,7 @@ import { icon } from "../lx/icons.js";
 import { t } from "../lx/i18n.js";
 import { learning } from "../study/learning.js";
 import { record } from "../study/progress.js";
-import { hearsWord, speakWord, stopSpeaking, unlockAudio } from "../study/voice.js";
+import { hearsAnything, speakWord, stopSpeaking, unlockAudio } from "../study/voice.js";
 import { loadPictures, pictureNode } from "../study/pictures.js";
 import { dayKey } from "../know/streak.js";
 import { DEFAULT_BATCH, learnBatch, nextBatch } from "./learn.js";
@@ -48,17 +48,36 @@ export function openVocabSession(start) {
   open?.close();
   const lang = learning();
   const { data } = start;
-  const sound = hearsWord(data.pool[0]?.text ?? "", { lang });
+  // Whether this phone can say the words: asked as each run begins (a browser's voices can come after the app's start).
+  let sound = hearsAnything();
   const cover = el("div", { class: "lx-hub-session", role: "dialog", "aria-modal": "true" });
   const head = el("div", { class: "lx-hub-session-head" });
   const body = el("div", { class: "lx-hub-session-body" });
   const foot = el("div", { class: "lx-hub-session-foot" });
   cover.append(head, body, foot);
   document.body.append(cover);
-  unlockAudio?.();
+  unlockAudio();
   const hash = location.hash;
+  // A tap that lands within a moment of the screen changing was meant for the screen before (a double tap on Check, or on "I don't know"
+  // where "I know this" was): it's let go.
+  const SETTLE = 300;
+  let changedAt = 0;
+  const changed = () => (changedAt = performance.now());
+  cover.addEventListener("click", (event) => {
+    if (performance.now() - changedAt < SETTLE && event.target.closest("button")) {
+      event.stopPropagation();
+      event.preventDefault();
+    }
+  }, true);
+  // The word said a moment after it's shown; never after the screen has moved on.
+  let saying = null;
+  const sayLater = (thing, wait) => {
+    clearTimeout(saying);
+    saying = setTimeout(() => say(thing), wait);
+  };
   const close = () => {
-    stopSpeaking?.();
+    clearTimeout(saying);
+    stopSpeaking();
     cover.remove();
     removeEventListener("hashchange", onHash);
     open = null;
@@ -71,14 +90,16 @@ export function openVocabSession(start) {
   // ---------- one run: learning a batch, a review, a test ----------
   let run = null;
   const seed = String(Date.now());
+  let runs = 0;
   function begin(next) {
     const memories = hubMemories();
+    sound = hearsAnything();
     const planted = (unit) => memories.has(unit);
     if (next.kind === "learn") {
       const batch = nextBatch(next.set.things, planted, DEFAULT_BATCH, next.first ?? []);
       if (!batch.length) return endScreen({ ...next, planted: [], left: [] });
       const fillers = next.set.things.filter((thing) => planted(thing.unit));
-      run = { ...next, batch, before: memories, session: learnBatch(batch, { pool: data.pool, isWord: data.isWord, seed, sound, fillers }), answered: 0 };
+      run = { ...next, batch, before: memories, session: learnBatch(batch, { pool: data.pool, isWord: data.isWord, seed, sound, fillers, id: `${seed}:${++runs}` }), answered: 0 };
     } else if (next.kind === "review") {
       const things = next.due.slice(0, DEFAULT_REVIEW).map((unit) => data.byUnit.get(unit)).filter(Boolean);
       run = { ...next, things, before: memories, session: reviewSession(things, memories, { pool: data.pool, isWord: data.isWord, seed, sound }), firsts: 0 };
@@ -100,11 +121,22 @@ export function openVocabSession(start) {
   }
 
   // ---------- a question ----------
-  function ask() {
+  async function ask() {
+    clearTimeout(saying);
+    // The screen before goes at once: nothing on it can be pressed while the next question gets ready.
+    changed();
+    fill(foot);
     const q = run.session.ask();
     if (!q) return endScreen(run);
-    header();
     const thing = data.byUnit.get(q.unit);
+    // A question about pictures waits for them (kept on the phone, or fetched); where they can't come (offline before they were kept), it's
+    // asked in words: the same question, its meaning in place of the pictures.
+    const others = (q.options ?? []).map((unit) => data.byUnit.get(unit));
+    const ids = q.kind === "pick-picture" ? others.map((one) => one.picture) : q.from === "picture" ? [thing.picture] : [];
+    const pictured = ids.length ? await loadPictures(ids) : true;
+    if (run.session.ask() !== q) return;
+    changed();
+    header();
     // What's asked, on the cover (and each choice's word on it): for its tests in a browser (tests/e2e/vocab.py).
     cover.dataset.unit = q.unit;
     cover.dataset.kind = body.dataset.view = q.kind;
@@ -114,19 +146,18 @@ export function openVocabSession(start) {
     // What the question shows: the word, its sound, its English, or its picture.
     const cue = () => {
       if (q.from === "sound") {
-        setTimeout(() => say(thing), 250);
+        sayLater(thing, 250);
         return el("button", { type: "button", class: "lx-hub-hear", onclick: () => say(thing), "aria-label": t("core.playAloud") }, icon("speaker"));
       }
       if (q.from === "word") return el("p", { class: "lx-hub-cue", lang }, shown(thing));
-      if (q.from === "picture") return el("div", { class: "lx-hub-cuepic" }, picture(thing.picture, 140));
+      if (q.from === "picture" && pictured) return el("div", { class: "lx-hub-cuepic" }, picture(thing.picture, 140));
       return el("div", { class: "lx-hub-cuepic" }, thing.picture || thing.cardPicture ? picture(thing.picture ?? thing.cardPicture, 96) : null, el("p", { class: "lx-hub-cue" }, thing.means));
     };
-    const others = (q.options ?? []).map((unit) => data.byUnit.get(unit));
     const right = (q.options ?? []).indexOf(q.unit);
     const quick = q.filler ? el("span", { class: "lx-hub-tag" }, t("study.vocab.quickOne")) : null;
-    if (q.kind === "pick-picture") {
+    if (q.kind === "pick-picture" && pictured) {
       fill(body, quick, prompt(t("study.vocab.whichPicture")), cue(), ui.pictureChoices(others.map((one) => ({ label: "", picture: picture(one.picture, 96) })), right, { onAnswer: ({ picked }) => answered(q, thing, q.options[picked]) }));
-    } else if (q.kind === "pick-means") {
+    } else if (q.kind === "pick-means" || q.kind === "pick-picture") {
       fill(body, quick, prompt(t("study.vocab.whatMeans")), cue(), ui.choiceList(others.map((one) => one.means), right, { onAnswer: ({ picked }) => answered(q, thing, q.options[picked]), lang: "en" }));
     } else if (q.kind === "pick-word") {
       fill(body, quick, prompt(t("study.vocab.whichWord")), cue(), ui.choiceList(others.map(shown), right, { onAnswer: ({ picked }) => answered(q, thing, q.options[picked]), lang }));
@@ -138,6 +169,7 @@ export function openVocabSession(start) {
   }
 
   function typing(q, thing, prompt, cue) {
+    changed();
     const input = el("input", { type: "text", class: "lx-hub-input", lang, autocomplete: "off", autocapitalize: "off", autocorrect: "off", spellcheck: "false", enterkeyhint: "done", "aria-label": t("study.vocab.yourAnswer"), placeholder: t("study.vocab.yourAnswer") });
     const letters = el(
       "div",
@@ -181,7 +213,7 @@ export function openVocabSession(start) {
       thing.note ? el("p", { class: "lx-hub-small" }, thing.note) : null,
       thing.forms?.length ? el("p", { class: "lx-hub-small", lang }, t("study.vocab.forms"), " ", thing.forms.join(", ")) : null,
     );
-    setTimeout(() => say(thing), 300);
+    sayLater(thing, 300);
     fill(
       foot,
       isNew
@@ -199,6 +231,7 @@ export function openVocabSession(start) {
 
   // ---------- an answer and what came of it ----------
   function answered(q, thing, given) {
+    clearTimeout(saying);
     const reply = run.session.answer(given);
     if (reply.rows.length) record(reply.rows);
     if (reply.first) run.firsts++;
@@ -225,6 +258,8 @@ export function openVocabSession(start) {
       else if (run.kind === "test") lines.push(el("span", { class: "lx-hub-small" }, t("study.vocab.toLearn")));
     }
     for (const field of body.querySelectorAll("input")) field.readOnly = true;
+    for (const letter of body.querySelectorAll(".lx-hub-letters button")) letter.disabled = true;
+    changed();
     fill(
       foot,
       el("div", { class: "lx-hub-result", "data-meaning": right ? "right" : "wrong" }, icon(right ? "check" : "cross"), el("div", {}, ...lines)),
@@ -235,6 +270,7 @@ export function openVocabSession(start) {
 
   // ---------- the end ----------
   function endScreen(done) {
+    changed();
     cover.dataset.kind = body.dataset.view = "end";
     fill(head, ui.iconButton("cross", t("study.vocab.close"), { onclick: close }));
     const after = hubMemories();
@@ -268,7 +304,7 @@ export function openVocabSession(start) {
         el("h1", { class: "lx-hub-h1" }, t("study.vocab.reviewed", { count: done.things.length })),
         el("p", {}, t("study.vocab.reviewRight", { right: right.length, again: wrong.length })),
         climbed.length ? el("h2", { class: "lx-hub-label" }, t("study.vocab.climbed", { count: climbed.length })) : null,
-        el("ul", { class: "lx-hub-words" }, climbed.map((unit) => row(data.byUnit.get(unit), el("span", { class: "lx-hub-drop" }, hubBadge(done.before.get(unit)?.tier ?? 1, { size: 20 }), icon("chevron"), hubBadge(after.get(unit)?.tier ?? 1, { size: 20 }))))),
+        el("ul", { class: "lx-hub-words" }, climbed.map((unit) => row(data.byUnit.get(unit), el("span", { class: "lx-hub-drop" }, hubBadge(done.before.get(unit)?.tier ?? 1, { size: 24 }), icon("chevron"), hubBadge(after.get(unit)?.tier ?? 1, { size: 24 }))))),
         wrong.length ? el("h2", { class: "lx-hub-label" }, t("study.vocab.backOne", { count: wrong.length })) : null,
         wrong.length ? el("p", { class: "lx-hub-small", lang }, wrong.map((unit) => shown(data.byUnit.get(unit))).join(", "), " · ", t("study.vocab.comeBackSoon")) : null,
       ];

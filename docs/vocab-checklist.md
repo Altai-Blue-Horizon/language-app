@@ -14,7 +14,7 @@ hub is pushed, a separate reviewer checks the code against this list (Rafael, 17
 | | A miss shows the answer (screen), steps back one level, needs one right answer there, keeps its right answers, comes again a few questions later (*how*: at least 3 other questions after a miss, 2 after a right answer, where there are any; 3–4 words open at once) | test-vocab-learn: a miss at a typing; two other questions between |
 | | Second miss: its card again; third: out of the batch, unplanted, first in the next | test-vocab-learn: missed twice; three times; comes first |
 | | Speaking on: said right can stand in for one find-it answer, never a typing (*how*: every other word, by its seed, says its second find-it answer; the screens don't offer speaking yet) | test-vocab-learn: said right is a find-it answer; saying only at find it |
-| | Planted (tier 1, bronze) by its **second right typed answer on one day**, asked at the recall level (a typing that stands in for a choice where no fair choice exists doesn't count, and is never from its sound); back the next day (*accepted*: a batch that runs past 4 am plants its words only once typed twice on the new day) | test-vocab-memory: typed once / twice / one day and the next / a miss between |
+| | Planted (tier 1, bronze) by its **second right typed answer in one learning session** (rows carry the session's id), asked at the recall level (a typing that stands in for a choice where no fair choice exists doesn't count, and is never from its sound); back the next day | test-vocab-memory: typed once / twice / two sessions / one day and the next / a miss between |
 | | Next batch offered when a batch is planted | test-vocab-learn: nextBatch |
 | Reviews | Due words, most likely forgotten first | test-vocab-reviews: what's due |
 | | 10, 20, 50 or all, 20 unless chosen; "more due: continue?" | test-vocab-reviews: sizes |
@@ -34,6 +34,6 @@ hub is pushed, a separate reviewer checks the code against this list (Rafael, 17
 | Speaking | Off unless on; "can't speak now"; not understood: one more try, then "couldn't check", moving nothing; understood but different is a miss; in a review, a word not understood twice comes again later, not spoken | test-vocab-learn: speaking |
 | Sweet spot | 80–90% right, measured on real answers; the simulated learner's figure is held so a change shows (62% since every review is typed, 17 Dec night; 55–70% band) | test-vocab-reviews: simulated learners |
 
-| Screens | The hub, a set's page, a word's page, learning, a review, Test me and their ends, as the approved mockups (15 Dec) | tests/e2e/vocab.py |
+| Screens | The hub, a set's page, a word's page, learning, a review, Test me and their ends, as the approved mockups (15 Dec); a tap in the moment the screen changes is let go (no double answers); pictures that can't come: the question in words | tests/e2e/vocab.py |
 
 **Open:** the simulated learner types a bronze word right the next day only 41% of the time (tier 2 and up 86–95%); measured on Rafael's real answers first.

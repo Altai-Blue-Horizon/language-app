@@ -2,11 +2,11 @@
 // A thing: { unit, text, also?, means, picture?, phrase? }: how it's written, other right ways to write it (with its article), its English,
 // its picture when that may be the question. Pure and seeded: the same word, level and try make the same question.
 
-import { LEAST_OPTIONS } from "./memory.js";
-
 export const RECOGNISE = 0;
 export const FIND = 1;
 export const RECALL = 2;
+/** A choice (which only teaches) has this many options: the right one and 3 that can't also be right. */
+export const LEAST_OPTIONS = 4;
 
 export const seeded = (text) => [...text].reduce((h, c) => Math.imul(h ^ c.charCodeAt(0), 16777619) >>> 0, 2166136261);
 const mixed = (list, seed, name = String) => [...list].map((one, i) => [seeded(`${seed}:${name(one)}:${i}`), one]).sort((a, b) => a[0] - b[0]).map(([, one]) => one);
