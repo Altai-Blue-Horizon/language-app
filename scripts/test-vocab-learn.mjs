@@ -13,10 +13,10 @@ const PLANTS = {
   rest: ["learn.js", "word.from <= asked && word !== last", "true"],
   four: ["questions.js", "if (out.length === LEAST_OPTIONS - 1) return out;", "if (out.length === LEAST_OPTIONS - 2) return out;"],
   same: ["questions.js", "confusable(one, thing) || ", ""],
-  slip: ["learn.js", "slip: true, ", ""],
+  slip: ["judge.js", "slip: true, ", ""],
   real: ["grade.js", "if (isWord(b)) continue;", ""],
   first: ["sets.js", ".filter(first)", ""],
-  tiles: ["learn.js", 'test: "build", help: "nudge"', 'test: "recall"'],
+  tiles: ["judge.js", 'test: "build", help: "nudge"', 'test: "recall"'],
   known: ["learn.js", 'activity: "vocab-know-this"', 'activity: "vocab-type"'],
 };
 let at = join(ROOT, "public/js");

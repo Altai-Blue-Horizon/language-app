@@ -62,9 +62,9 @@ function tilesOf(thing, pool, seed) {
  *   recognise: pick-picture, pick-means (from the word, or its sound);
  *   find it:   pick-word, build (from its meaning or picture);
  *   recall:    type (from its meaning or picture, or its sound), say (where speaking is on).
- * n: how often this thing was asked, so the exercise changes each time. sound, speaking: what this phone and the learner's settings allow.
+ * graded: only questions whose answer counts (a review: no tiles, memory.js gradeOf). n: how often this thing was asked, so the exercise changes each time. sound, speaking: what this phone and the learner's settings allow.
  */
-export function makeQuestion(thing, level, pool, { n = 0, seed = "", sound = true, speaking = false } = {}) {
+export function makeQuestion(thing, level, pool, { n = 0, seed = "", sound = true, speaking = false, graded = false } = {}) {
   const key = `${seed}:${thing.unit}:${level}:${n}`;
   const turn = (choices) => choices[(seeded(`${seed}:${thing.unit}:${level}`) + n) % choices.length];
   const choice = (kind, from, others) => ({ kind, unit: thing.unit, level, from, options: mixed([thing, ...others], `${key}:options`, (one) => one.unit).map((one) => one.unit) });
@@ -82,7 +82,7 @@ export function makeQuestion(thing, level, pool, { n = 0, seed = "", sound = tru
     for (const from of asks) {
       if (words) ways.push(() => choice("pick-word", from, words));
       // A word of one or two letters is nothing to build.
-      if ([...thing.text].length > 2) ways.push(() => ({ kind: "build", unit: thing.unit, level, from, ...tilesOf(thing, pool, key) }));
+      if (!graded && [...thing.text].length > 2) ways.push(() => ({ kind: "build", unit: thing.unit, level, from, ...tilesOf(thing, pool, key) }));
     }
   }
   if (level === RECALL || !ways.length) {

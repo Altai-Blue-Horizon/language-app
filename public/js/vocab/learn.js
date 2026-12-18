@@ -6,8 +6,8 @@
 // (progress.js record). Pure and seeded, so it runs in Node.
 
 import { SOURCE } from "./memory.js";
-import { gradeTyped } from "./grade.js";
-import { RECALL, RECOGNISE, confusable, makeQuestion } from "./questions.js";
+import { judgeAnswer } from "./judge.js";
+import { RECALL, RECOGNISE, makeQuestion } from "./questions.js";
 
 export const BATCH_SIZES = [3, 5, 8, 10];
 export const DEFAULT_BATCH = 5;
@@ -18,8 +18,6 @@ export const OPEN = { least: 3, most: 4 };
 
 /** The next batch of a set: its first words, in the set's order, that aren't planted yet ([] when all are). planted(unit): whether one is. */
 export const nextBatch = (things, planted, size = DEFAULT_BATCH) => things.filter((one) => !planted(one.unit)).slice(0, size);
-
-const PICKS = new Set(["pick-picture", "pick-means", "pick-word"]);
 
 /**
  * A batch being learned. pool: the things wrong choices come from (the set's, and others of the course); isWord(text): a real word
@@ -84,49 +82,19 @@ export function learnBatch(things, { pool = things, isWord = () => false, seed =
       rest(word, REST.right);
       return { result: "seen", rows: [row(word, { outcome: "met", test: "self", activity: "vocab-card" })], planted: false, right: thing.text };
     }
-    const activity = question.activity ?? `vocab-${question.kind}`;
-    let result;
-    let fields;
-    if (PICKS.has(question.kind)) {
-      result = given === thing.unit ? "right" : "wrong";
-      fields = { test: "pick", options: question.options.length, ...(result === "wrong" && given ? { said: byUnit.get(given)?.text } : {}) };
-    } else if (question.kind === "build") {
-      const join = (parts) => parts.join(question.by === "word" ? " " : "");
-      const built = Array.isArray(given) ? join(given) : "";
-      result = built === join(question.parts) ? "right" : "wrong";
-      // Tiles teach, but prove nothing (memory.js gradeOf).
-      fields = { test: "build", help: "nudge", ...(result === "wrong" && built ? { said: built } : {}) };
-    } else {
-      const spoken = question.kind === "say";
-      const text = spoken ? given?.heard ?? null : given;
-      if (spoken && given && !text) {
-        if (!now.tried) return (now.tried = true), { result: "again", rows: [], planted: false, right: thing.text };
-        // Couldn't check: nothing moves, and the word is asked again later, another way.
-        word.n++;
-        rest(word, REST.right);
-        return { result: "unchecked", rows: [], planted: false, right: thing.text };
-      }
-      result = text ? gradeTyped(text, [thing.text, ...(thing.also ?? [])], isWord) : "wrong";
-      // Heard, a letter's difference is the recognizer's spelling, not the learner's.
-      if (spoken && result === "almost") result = "right";
-      fields = { test: "recall", ...(text && result !== "right" ? { said: text } : {}) };
-      // Typed from its English, another word that means the same (là for lì) or another form of it (bella for bello) is no miss: once more, for
-      // this word as it's written, and nothing is recorded.
-      if (result === "wrong" && text && !now.tried && question.from !== "sound") {
-        const is = (one, forms = []) => gradeTyped(text, [one.text, ...(one.also ?? []), ...forms]) === "right";
-        const other = is({ text: thing.text }, thing.forms) ? "form" : [...byUnit.values()].some((one) => one.unit !== thing.unit && is(one) && confusable(one, thing)) ? "other" : null;
-        if (other) return (now.tried = true), { result: other, rows: [], planted: false, right: thing.text };
-      }
-      if (result === "almost") {
-        if (!now.tried) {
-          now.tried = true;
-          return { result, rows: [row(word, { outcome: "wrong", slip: true, skill: "write", activity, ...fields })], planted: false, right: thing.text };
-        }
-        result = "wrong"; // the second try is the answer
-      }
+    const judged = judgeAnswer(question, thing, given, { tried: now.tried, pool: [...byUnit.values()], isWord });
+    const { result } = judged;
+    if (!judged.final) {
+      now.tried = true;
+      return { result, rows: judged.fields ? [row(word, judged.fields)] : [], planted: false, right: thing.text };
     }
-    const skill = question.kind === "say" ? "say" : question.kind === "type" || question.kind === "build" ? "write" : question.from === "sound" ? "hear" : "read";
-    const rows = [row(word, { outcome: result, skill, activity, ...fields })];
+    if (result === "unchecked") {
+      // Couldn't check: nothing moves, and the word is asked again later, another way.
+      word.n++;
+      rest(word, REST.right);
+      return { result, rows: [], planted: false, right: thing.text };
+    }
+    const rows = [row(word, judged.fields)];
     word.n++;
     if (result === "right") {
       if (question.level === RECALL) {

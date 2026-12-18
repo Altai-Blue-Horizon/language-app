@@ -5,12 +5,13 @@
 // but are not read: a clean start in the hub (Rafael, 15 Dec 2026).
 //
 // Two parts, each with one job:
-//   - when the word comes back: FSRS (scheduler.js nextMemory, dueAtOf), on the answers that count;
-//   - its tier: proven, never predicted: remembered across a gap of the learner's days since the word's last counted answer.
+//   - its tier: proven, never predicted: remembered across a gap of the learner's days since the word's last counted answer;
+//   - when it comes back: on the same fixed scale, when the next tier can be proven (1 day, 2, 4, a week…), and the next day after a miss
+//     (Rafael, 17 Dec 2026). FSRS (scheduler.js nextMemory) only estimates how likely it is remembered, to put the most likely forgotten first.
 //
 // Pure: the rows are given, so it runs in Node.
 
-import { dayNumber, dueAtOf, kindOf, nextMemory, recallAt } from "../study/scheduler.js";
+import { dayNumber, kindOf, nextMemory, recallAt } from "../study/scheduler.js";
 
 /** The hub's mark on every answer it records (progress.js row field `source`). */
 export const SOURCE = "vocab";
@@ -47,7 +48,7 @@ export function gradeOf(row) {
 
 /**
  * One word's memory from its rows (any order; others' rows are ignored), or null while it isn't planted yet.
- * { unit, tier, card, plantedAt, lastAt, lastDay, reviews, lapses, dueAt(target), recall(at) }
+ * { unit, tier, card, plantedAt, lastAt, lastDay, reviews, lapses, dueDay, recall(at) }; dueDay: the learner's day (scheduler.js dayNumber) it's due on.
  * Planted: the first right recall (typed or said from memory) or a passed test. Before that, answers teach but nothing is kept.
  */
 export function wordMemory(unit, rows) {
@@ -60,6 +61,8 @@ export function wordMemory(unit, rows) {
   let lastDay = null;
   let reviews = 0;
   let lapses = 0;
+  let missedDay = null;
+  let droppedDay = null; // the day a miss last lowered the tier: at most one step a day
   for (const row of mine) {
     const grade = gradeOf(row);
     if (!grade) continue;
@@ -81,7 +84,9 @@ export function wordMemory(unit, rows) {
     memory = nextMemory(kind, memory, row.at, grade, row.day);
     reviews++;
     if (grade === "again") {
-      tier = Math.max(1, tier - 1);
+      if (droppedDay !== day) tier = Math.max(1, tier - 1);
+      droppedDay = day;
+      missedDay = day;
       lapses++;
     } else {
       // Remembered across the gap: the tier it proves, up to the last before recall when the answer wasn't recall.
@@ -101,7 +106,8 @@ export function wordMemory(unit, rows) {
     lastDay,
     reviews,
     lapses,
-    dueAt: (target = 0.9) => dueAtOf(kind, card.stability, +card.last_review, target),
+    // Missed on its last day: back the next day. Else when its next tier can be proven: tier 1 after 1 day, tier 4 after a week …
+    dueDay: missedDay === lastDay ? lastDay + 1 : lastDay + TIER_GAPS[Math.min(tier, TIER_GAPS.length) - 1],
     recall: (at) => recallAt(kind, card, at),
   };
 }
@@ -117,15 +123,15 @@ export function wordMemories(rows) {
   return out;
 }
 
-/** The hub's numbers: words you can recall (tier 5+), words learned (tier 1+), due now. */
-export function counts(memories, now, target = 0.9) {
+/** The hub's numbers: words you can recall (tier 5+), words learned (tier 1+), due today (today: the learner's day number). */
+export function counts(memories, today) {
   let recall = 0;
   let learned = 0;
   let due = 0;
   for (const memory of memories.values()) {
     learned++;
     if (memory.tier >= RECALL_FROM) recall++;
-    if (memory.dueAt(target) <= now) due++;
+    if (memory.dueDay <= today) due++;
   }
   return { recall, learned, due };
 }

@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, decision, reason.
 
+## 17 Dec 2026 – A word comes back on the tier scale (Rafael)
+
+Until now FSRS decided when a word came back, and the tiers only recorded the gaps. The two disagreed: a word's first review came after
+about 3 days, and a tier-4 word could come back before a week and prove nothing. Now one fixed scale does both: due when the next tier can
+be proven (memory.js TIER_GAPS: 1, 2, 4, 7, 14, 30, 60, 120, 240 days), the next day after a miss. FSRS stays only to order the due words.
+
 ## 15 Dec 2026 – Launch step 2: a word's memory in the Vocabulary hub
 
 `public/js/vocab/memory.js`, a new module beside the old learning block (which it doesn't touch). A word's memory is worked out from

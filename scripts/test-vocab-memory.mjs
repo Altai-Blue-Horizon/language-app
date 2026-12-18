@@ -1,14 +1,15 @@
 // A word's memory in the Vocabulary hub (public/js/vocab/memory.js; strategy, "The first launch"), rule by rule, on rows made here:
 // only the hub's answers count (a clean start); a word is planted by its first right recall; the ten tiers are proven by remembering
 // across gaps of the learner's days (1, 2, 4, 7, 14, 30, 60, 120, 240) and never by answers on the same day; only recall proves tier 5
-// and up; a miss lowers the tier one step, never below 1; help, hints, letter tiles, a choice of fewer than 4 and a typing slip's first
+// and up; a miss lowers the tier one step (at most one a day), never below 1; help, hints, letter tiles, a choice of fewer than 4 and a typing slip's first
 // try count nothing; a passed test starts a word at tier 5; FSRS's due date follows the answers; the hub's numbers.
 //   node scripts/test-vocab-memory.mjs   (exit 0 = pass)
-//   PLANT=gap|cap|clean|help|options|miss|plant|sameday runs it on a planted mistake in memory.js (each must fail).
+//   PLANT=gap|cap|clean|help|options|miss|oncea|nextday|plant|sameday|scale runs it on a planted mistake in memory.js (each must fail).
 import { readFileSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { dayKey } from "../public/js/know/streak.js";
+import { dayNumber } from "../public/js/study/scheduler.js";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const FILE = join(ROOT, "public/js/vocab/memory.js");
@@ -19,6 +20,9 @@ const PLANTS = {
   help: ['  if (row.help && row.help !== "none") return null;\n', ""],
   options: ["(row.options ?? 0) >= LEAST_OPTIONS", "true"],
   miss: ["tier = Math.max(1, tier - 1);", "tier = Math.max(1, tier);"],
+  oncea: ["if (droppedDay !== day) tier", "tier"],
+  scale: ["lastDay + TIER_GAPS[Math.min(tier, TIER_GAPS.length) - 1]", "lastDay + 3"],
+  nextday: ["missedDay === lastDay ? lastDay + 1", "false ? lastDay + 1"],
   plant: ['if (grade !== "good" || row.test !== "recall") continue;', 'if (grade !== "good") continue;'],
   sameday: ["const gap = day - lastDay;", "const gap = day - lastDay + 1;"],
 };
@@ -115,32 +119,33 @@ const tierAfter = (rows) => wordMemory(W, rows)?.tier ?? 0;
   const up = [row(W, at(0)), row(W, at(1)), row(W, at(3)), row(W, at(7)), row(W, at(14))]; // tier 5
   const missed = [...up, row(W, at(21), { outcome: "wrong" })];
   check("a miss lowers the tier one step (5 → 4)", tierAfter(missed) === 4, String(tierAfter(missed)));
+  const twice = [...missed, row(W, at(21, 1), { outcome: "wrong" }), row(W, at(21, 2), { outcome: "wrong" })];
+  check("more misses the same day lower it no further (5 → 4), the next day's does (→ 3)", tierAfter(twice) === 4 && tierAfter([...twice, row(W, at(22), { outcome: "wrong" })]) === 3, `${tierAfter(twice)}`);
   const low = [row(W, at(0)), row(W, at(2), { outcome: "wrong" }), row(W, at(3), { outcome: "wrong" })];
   check("never below 1", tierAfter(low) === 1, String(tierAfter(low)));
-  const due = (rows) => wordMemory(W, rows).dueAt();
-  check("a miss brings the word back sooner than a right answer would", due(missed) < due([...up, row(W, at(21))]), `${new Date(due(missed)).toISOString()} vs ${new Date(due([...up, row(W, at(21))])).toISOString()}`);
+  const due = (rows) => wordMemory(W, rows).dueDay - wordMemory(W, rows).lastDay;
+  check("a miss brings the word back the next day", due(missed) === 1 && due(twice) === 1 && due([...missed, row(W, at(21, 3))]) === 1, `${due(missed)} ${due(twice)}`);
 }
 
 // A passed test.
 {
   const passed = [row(W, at(0), { activity: "vocab-know-this" })];
   const m = wordMemory(W, passed);
-  check("'I know this', typed right: the word starts at tier 5, due in about a week", m?.tier === 5 && m.dueAt() - at(0) >= 6 * DAY, JSON.stringify({ tier: m?.tier, days: m && (m.dueAt() - at(0)) / DAY }));
+  check("'I know this', typed right: the word starts at tier 5, due when tier 6 can be proven (2 weeks)", m?.tier === 5 && m.dueDay - m.lastDay === 14, JSON.stringify({ tier: m?.tier, days: m && m.dueDay - m.lastDay }));
   const failedTest = [row(W, at(0), { activity: "vocab-test-set", outcome: "wrong" })];
   check("…typed wrong: it stays to learn", wordMemory(W, failedTest) === null, JSON.stringify(wordMemory(W, failedTest)?.tier));
 }
 
-// FSRS's due date grows with right answers.
+// The fixed scale: answered right on each due day, a word comes back after 1, 2, 4, 7, 14, 30, 60, 120 and 240 days.
 {
   const rows = [row(W, at(0))];
   const gaps = [];
-  for (let i = 0; i < 5; i++) {
+  for (let i = 0; i < 10; i++) {
     const m = wordMemory(W, rows);
-    const next = m.dueAt();
-    gaps.push(Math.round((next - rows.at(-1).at) / DAY));
-    rows.push(row(W, next + 3_600_000));
+    gaps.push(m.dueDay - m.lastDay);
+    rows.push(row(W, at(rows.length ? (rows.at(-1).at - T0) / DAY + m.dueDay - m.lastDay : 0)));
   }
-  check("each right answer on its day pushes the next one further out", gaps.every((g, i) => i === 0 || g > gaps[i - 1]), JSON.stringify(gaps));
+  check("right on each due day: back after 1, 2, 4, 7, 14, 30, 60, 120, 240 days, then every 240", gaps.join() === "1,2,4,7,14,30,60,120,240,240", gaps.join());
 }
 
 // The hub's numbers.
@@ -152,7 +157,7 @@ const tierAfter = (rows) => wordMemory(W, rows)?.tier ?? 0;
     row("w:pane", at(14), { outcome: "met", test: "self" }), // not planted
   ];
   const memories = wordMemories(rows);
-  const n = counts(memories, at(14, 2));
+  const n = counts(memories, dayNumber(at(14, 2), dayKey(at(14, 2))));
   check("words you can recall (tier 5+), learned (tier 1+), due: 2, 3 and the ones whose day has come", n.recall === 2 && n.learned === 3 && n.due >= 1, JSON.stringify(n));
 }
 
